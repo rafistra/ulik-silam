@@ -1,0 +1,21 @@
+{
+  "id": "tembakan-senapan-di-tepi-sungai-dan-mesin-kapal",
+  "jenis": "sfx",
+  "judul": "Tembakan senapan di tepi sungai dan mesin kapal menjauh",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "file": [
+    "sfx-05-tembakan-senapan-di-tepi-sungai-dan-mesin-kapal-menjauh.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "sfx/sfx-05-tembakan-senapan-di-tepi-sungai-dan-mesin-kapal-menjauh.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "buruh-minyak-1947",
+  "jenis": "tokoh",
+  "judul": "Buruh Minyak",
+  "versi": 1,
+  "status": "draf",
+  "era": "1947",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "tokoh": [
+    "Buruh Minyak"
+  ],
+  "file": [
+    "lembar-buruh-minyak.png"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Wajah dan tubuh",
+      "pilihan": "Lelaki Jawa ±25 tahun, kurus liat, kulit sawo matang",
+      "sumber": "Tokoh fiktif; perantau Jawa (kaltimkece; UPI)",
+      "status": "Rekaan"
+    },
+    {
+      "unsur": "Penutup kepala",
+      "pilihan": "Peci beludru/felt hitam usang",
+      "sumber": "Umum bagi lelaki Jawa Muslim 1940-an. v2: tidak ada foto buruh Sangasanga 1947 yang bisa dilihat. Foto terdekat yang ditemukan: KITLV 173270 (ladang BPM Sanga Sanga Dalam, ±1930) dan foto Sanga-Sanga 9 April 1948 (Alamy 2AGWEG4); gambar belum dilihat, Rafi perlu membuka dan mengunggahnya ke Gemini. Tidak ada deskripsi tertulis tentang pakaian buruh di sumber yang dibuka (kaltimkece, beritakaltim, kaltimnow, skripsi UPI)",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Badan atas",
+      "pilihan": "Singlet katun putih kusam di bawah kemeja kerja drill khaki lengan pendek bernoda minyak",
+      "sumber": "Pakaian kerja umum buruh industri 1940-an; foto album BPM/KNPM Borneo 1903–1907 di Rijksmuseum (NG-1990-15-A-45 dan seri \"Boorinstallatie\", buruh berpose di kaki menara) dibuka, tetapi deskripsinya tidak merinci pakaian. v2: KITLV 173270 dan Alamy 2AGWEG4 (lihat di atas) adalah rujukan terdekat; gambar belum dilihat. Bila foto menunjukkan buruh tanpa kemeja atau berkaus saja, ganti kemeja khaki di deskripsi tokoh baku dan tangan baku sekaligus",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Kain bawah dan sarung",
+      "pilihan": "Celana pendek katun cokelat; sarung katun kotak hijau-hitam polos di bahu, bukan batik",
+      "sumber": "Sarung kotak tenun umum di Jawa dan Kalimantan; dipilih agar tidak bermotif batik. Tidak ada sumber khusus Sangasanga",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Alas kaki",
+      "pilihan": "Tanpa alas kaki",
+      "sumber": "Tafsir dari status buruh harian; sepatu keselamatan modern dihindari. Tidak ada sumber khusus Sangasanga",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Benda",
+      "pilihan": "Kunci pipa besi panjang, kaleng oli",
+      "sumber": "Peralatan perawatan sumur; Rijksmuseum \"Spuiter\" (pipa bor bertumpuk)",
+      "status": "Tafsir"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "ilustrasi/lembar-buruh-minyak.png"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}

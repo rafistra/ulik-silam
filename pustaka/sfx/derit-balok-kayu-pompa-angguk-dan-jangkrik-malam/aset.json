@@ -1,0 +1,21 @@
+{
+  "id": "derit-balok-kayu-pompa-angguk-dan-jangkrik-malam",
+  "jenis": "sfx",
+  "judul": "Derit balok kayu pompa angguk dan jangkrik malam",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "file": [
+    "sfx-01-derit-balok-kayu-pompa-angguk-dan-jangkrik-malam.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "sfx/sfx-01-derit-balok-kayu-pompa-angguk-dan-jangkrik-malam.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}

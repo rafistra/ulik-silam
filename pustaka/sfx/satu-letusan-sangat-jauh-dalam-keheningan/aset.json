@@ -1,0 +1,21 @@
+{
+  "id": "satu-letusan-sangat-jauh-dalam-keheningan",
+  "jenis": "sfx",
+  "judul": "Satu letusan sangat jauh dalam keheningan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "file": [
+    "sfx-10-satu-letusan-sangat-jauh-dalam-keheningan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "sfx/sfx-10-satu-letusan-sangat-jauh-dalam-keheningan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}

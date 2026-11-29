@@ -1,0 +1,21 @@
+{
+  "id": "sepatu-bot-di-lantai-papan",
+  "jenis": "sfx",
+  "judul": "Sepatu bot di lantai papan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "file": [
+    "sfx-09-sepatu-bot-di-lantai-papan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "sfx/sfx-09-sepatu-bot-di-lantai-papan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}

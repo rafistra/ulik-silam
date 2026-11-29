@@ -1,0 +1,22 @@
+{
+  "id": "kapal-di-muara-buruh-minyak-sangasanga",
+  "jenis": "musik",
+  "judul": "Kapal di muara (Lega yang rapuh lalu tipuan dan pertempuran)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "file": [
+    "cue-2-kapal-di-muara.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "musik/cue-2-kapal-di-muara.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}

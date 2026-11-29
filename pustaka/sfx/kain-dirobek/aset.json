@@ -1,0 +1,21 @@
+{
+  "id": "kain-dirobek",
+  "jenis": "sfx",
+  "judul": "Kain dirobek",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "file": [
+    "sfx-04-kain-dirobek.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "sfx/sfx-04-kain-dirobek.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}

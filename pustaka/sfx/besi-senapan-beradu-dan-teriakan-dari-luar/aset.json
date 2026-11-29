@@ -1,0 +1,21 @@
+{
+  "id": "besi-senapan-beradu-dan-teriakan-dari-luar",
+  "jenis": "sfx",
+  "judul": "Besi senapan beradu dan teriakan dari luar",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "file": [
+    "sfx-03-besi-senapan-beradu-dan-teriakan-dari-luar.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "sfx/sfx-03-besi-senapan-beradu-dan-teriakan-dari-luar.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}

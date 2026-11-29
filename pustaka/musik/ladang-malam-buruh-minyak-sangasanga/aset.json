@@ -1,0 +1,22 @@
+{
+  "id": "ladang-malam-buruh-minyak-sangasanga",
+  "jenis": "musik",
+  "judul": "Ladang malam (Ritme pompa yang berderit, tegang, meledak di fajar perebutan)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "file": [
+    "cue-1-ladang-malam.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "musik/cue-1-ladang-malam.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}

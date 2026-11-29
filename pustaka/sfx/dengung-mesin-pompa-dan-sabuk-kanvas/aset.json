@@ -1,0 +1,21 @@
+{
+  "id": "dengung-mesin-pompa-dan-sabuk-kanvas",
+  "jenis": "sfx",
+  "judul": "Dengung mesin pompa dan sabuk kanvas",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "file": [
+    "sfx-02-dengung-mesin-pompa-dan-sabuk-kanvas.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "sfx/sfx-02-dengung-mesin-pompa-dan-sabuk-kanvas.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}

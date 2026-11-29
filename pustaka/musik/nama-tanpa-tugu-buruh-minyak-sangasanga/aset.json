@@ -1,0 +1,22 @@
+{
+  "id": "nama-tanpa-tugu-buruh-minyak-sangasanga",
+  "jenis": "musik",
+  "judul": "Nama tanpa tugu (Sunyi, berkabung, hangat di epilog)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "file": [
+    "cue-3-nama-tanpa-tugu.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "musik/cue-3-nama-tanpa-tugu.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}

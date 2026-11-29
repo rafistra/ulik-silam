@@ -10,8 +10,8 @@ Diperbarui: 2026-11-29 · 79 proyek
 | Brief | 0 | - |
 | Naskah terverifikasi | 29 | - |
 | Aset | 0 | 0 / 2 |
-| Rakit & render | 1 | 1 / 2 |
-| Tayang | 49 | - |
+| Rakit & render | 0 | 0 / 2 |
+| Tayang | 50 | - |
 | Evaluasi | 0 | - |
 
 ## Naskah terverifikasi
@@ -48,12 +48,6 @@ Diperbarui: 2026-11-29 · 79 proyek
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
 
-## Rakit & render
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| pov-buruh-minyak-sangasanga | POV: Kamu Buruh Minyak di Sangasanga 1947 (prioritas 5) | POV | Sejarah | 2026-11-29 | - | - |
-
 ## Tayang
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
@@ -62,6 +56,7 @@ Diperbarui: 2026-11-29 · 79 proyek
 | pov-sepaku-1-anak-balik-1942 | POV: Kamu Anak Suku Balik di Balikpapan, 1942 (prioritas 2) | POV | Sejarah | - | 1.390 | - |
 | pov-sepaku-2-orang-balik-2019 | POV: Kamu Orang Balik di Sepaku, 1970-an sampai 2019 (prioritas 3) | POV | Sejarah | - | 910 | - |
 | pov-roehana-koeddoes | POV: Kamu Roehana Koeddoes di Koto Gadang, 1912 (prioritas 4) | POV | Sejarah | 2026-11-23 | 1.047 | 1.248 |
+| pov-buruh-minyak-sangasanga | POV: Kamu Buruh Minyak di Sangasanga 1947 (prioritas 5) | POV | Sejarah | 2026-11-29 | - | - |
 | pov-kuyang-malam-persalinan | POV: Kamu Berjaga dari Kuyang di Malam Istrimu Melahirkan | POV | Legenda | 2026-11-28 | 145 | - |
 | pov-demang-lehman-batulicin | POV: Kamu Demang Lehman di Hari-Hari Terakhirmu, 1864 | POV | Sejarah | 2026-11-24 | 1.072 | 1.085 |
 | narasi-perpindahan-kayan-miau-baru-part-1 | Seberat Langit dan Bumi (Part 1) (judul kerja) | Narasi | Sejarah | 2026-11-21 | 23.350 | 1.641 |

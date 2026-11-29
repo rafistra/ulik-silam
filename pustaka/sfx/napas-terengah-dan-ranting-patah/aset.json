@@ -1,0 +1,21 @@
+{
+  "id": "napas-terengah-dan-ranting-patah",
+  "jenis": "sfx",
+  "judul": "Napas terengah dan ranting patah",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Sangasanga, Kutai Kartanegara",
+  "file": [
+    "sfx-08-napas-terengah-dan-ranting-patah.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-buruh-minyak-sangasanga",
+      "berkas": "sfx/sfx-08-napas-terengah-dan-ranting-patah.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-buruh-minyak-sangasanga"
+  ]
+}
