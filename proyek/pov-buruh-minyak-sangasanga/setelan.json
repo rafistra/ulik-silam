@@ -21,5 +21,37 @@
       "durasi": 10,
       "fadeKeluar": 2.5
     }
-  }
+  },
+  "EFEK_ADEGAN": {
+    "3": [
+      {
+        "efek": "kedip-pelita",
+        "x": 28,
+        "y": 53,
+        "kuat": 0.9
+      }
+    ],
+    "13": [
+      {
+        "efek": "kedip-pelita",
+        "x": 53,
+        "y": 23,
+        "kuat": 0.9
+      }
+    ],
+    "14": [
+      {
+        "efek": "vinyet-hening"
+      }
+    ],
+    "16": [
+      {
+        "efek": "kedip-pelita",
+        "x": 15,
+        "y": 37,
+        "kuat": 0.7
+      }
+    ]
+  },
+  "BUTIRAN_FILM": 0.6
 }
