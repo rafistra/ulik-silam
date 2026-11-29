@@ -230,6 +230,7 @@ export default function katalogPlugin() {
           }
           if (m && req.method === 'PATCH') {
             const body = await bacaBody(req);
+            // kunci lain (termasuk akun) ditolak: akun hanya diubah langsung di proyek.yaml
             const boleh = {
               tahap: (v) => data.TAHAP.includes(v),
               prioritas: (v) => v === null || Number.isInteger(v),

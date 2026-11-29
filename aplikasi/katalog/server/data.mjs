@@ -355,6 +355,11 @@ export function slugProyek() {
   return fs.readdirSync(dir).filter((s) => fs.existsSync(path.join(dir, s, 'proyek.yaml'))).sort();
 }
 
+/** Akun proyek dari kolom akun di proyek.yaml; tanpa kolom = ulik-silam. Hanya diubah di yaml, tidak lewat PATCH katalog. */
+export function akunProyek(meta) {
+  return meta.akun || 'ulik-silam';
+}
+
 export function daftarProyek() {
   return slugProyek().map((slug) => {
     const meta = bacaYaml(path.join(AKAR, 'proyek', slug, 'proyek.yaml'));
@@ -366,6 +371,7 @@ export function daftarProyek() {
       : cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i) || cariDi(sumber, 'ilustrasi', /^adegan-01\.(png|jpe?g|webp)$/i);
     return {
       slug,
+      akun: akunProyek(meta),
       judul: meta.judul || k?.judul || c?.judul || slug,
       format: meta.format || '',
       lapisan: meta.lapisan || k?.lapisan || c?.lapisan || [],
@@ -395,6 +401,7 @@ export function detailProyek(slug) {
     const c = cc?.hasil || null;
     return {
       slug,
+      akun: akunProyek(meta),
       meta,
       jenis: 'carousel',
       konsep: null,
@@ -426,6 +433,7 @@ export function detailProyek(slug) {
   });
   return {
     slug,
+    akun: akunProyek(meta),
     meta,
     jenis: 'video',
     konsep: k,
