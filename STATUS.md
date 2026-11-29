@@ -2,13 +2,13 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-11-29 · 79 proyek
+Diperbarui: 2026-11-29 · 80 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 0 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 29 | - |
+| Naskah terverifikasi | 30 | - |
 | Aset | 0 | 0 / 2 |
 | Rakit & render | 0 | 0 / 2 |
 | Tayang | 50 | - |
@@ -25,6 +25,7 @@ Diperbarui: 2026-11-29 · 79 proyek
 | pov-awak-teripang-marege | POV: Kamu Awak Perahu Teripang di Marege' 1803 | POV | Sejarah | - | - | - |
 | pov-frederick-de-houtman-aceh | POV: Kamu Tawanan Sultan Aceh Tahun 1599 | POV | Sejarah | - | - | - |
 | pov-imam-bonjol-pineleng | POV: Kamu Tuanku Imam Bonjol di Pembuangan Minahasa | POV | Sejarah | - | - | - |
+| pov-istri-penemu-intan-cempaka | POV: Kamu Istri Penemu Intan Sebesar Telur Merpati | POV | Sejarah | - | - | - |
 | pov-karaeng-pattingalloang | POV: Kamu Karaeng Pattingalloang di Makassar 1644 | POV | Sejarah | - | - | - |
 | pov-mas-marco-digoel | POV: Kamu Mas Marco, Dibuang ke Boven Digoel | POV | Sejarah | - | - | - |
 | pov-monginsidi-makassar | POV: Kamu Wolter Monginsidi di Makassar 1947 | POV | Sejarah | - | - | - |
