@@ -229,6 +229,14 @@ export const ButiranFilm: React.FC<{ kuat: number }> = ({ kuat }) => {
   );
 };
 
+/**
+ * Vinyet tepi gelap yang selalu menyala (setelan TEPI_GELAP; bawaan Ulik Malam 0,85 = token tepi-gelap): tepi layar
+ * menggelap ke `latar`, penonton hanya melihat bagian tengah. Tidak berdenyut, tidak ikut Ken Burns.
+ */
+export const TepiGelap: React.FC<{ kuat: number }> = ({ kuat }) => (
+  <AbsoluteFill style={{ pointerEvents: 'none', background: `radial-gradient(ellipse at 50% 45%, ${hex(WARNA.latar, 0)} 45%, ${hex(WARNA.latar, kuat)} 100%)` }} />
+);
+
 export const EFEK_MENEMPEL: NamaEfek[] = ['kedip-pelita', 'debu-cahaya'];
 
 /** Satu efek; `seed` membedakan adegan agar kedip dan debu tidak sama persis. */

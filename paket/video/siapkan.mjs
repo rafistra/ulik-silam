@@ -99,7 +99,11 @@ function bagianMentah(md, judul, level) {
   return b.slice(i + 1, j).join('\n').trim();
 }
 
-export function dataKonsep(k, konsepMd, peringatan = []) {
+/**
+ * Data komposisi dari hasil uraiKonsep. `akun` = akun proyek (proyek.yaml `akun`, cadangan hasil urai, bawaan ulik-silam);
+ * menentukan merek (pasangMerek) di komposisi.
+ */
+export function dataKonsep(k, konsepMd, peringatan = [], akun = k.akun || 'ulik-silam') {
   const reUtuh = (s) => new RegExp(`(?<![\\p{L}\\p{N}])${lepas(s)}(?![\\p{L}\\p{N}])`, 'iu');
   const kataKunciKonsep = ((bagianMentah(konsepMd, 'Teks dan subtitle', 3).match(/Kata kunci[^:\n]*:\s*(.+?)\.?(?=\.\s|\n|$)/i) || [])[1] || '')
     .split(/,\s*(?![^()]*\))/)
@@ -146,6 +150,7 @@ export function dataKonsep(k, konsepMd, peringatan = []) {
     k.caption.map((c) => ((c.catatan || '').match(/\*\*Judul di layar sampul:\*\*\s*(.+)/) || [])[1]).find(Boolean)?.trim() ||
     (bagianSeri ? k.judul.replace(/\s*\(Part\s*\d+\)/i, '') : k.judul).replace(/\s*\(judul kerja\)/i, '').trim();
   const proyek = {
+    akun,
     judul: k.judul,
     judulSampul,
     slug: k.slug,
@@ -157,6 +162,10 @@ export function dataKonsep(k, konsepMd, peringatan = []) {
     latar: k.latar,
     bagianSeri: bagianSeri ? `Part ${bagianSeri[1]}` : '',
     ulikan: { teks: k.ulikan?.teks || '', sumber: k.ulikan?.sumber || '' },
+    seri: k.seri ?? null,
+    jenisCerita: k.jenisCerita ?? null,
+    kataKunci: k.kataKunci ?? null,
+    kartuPenutup: k.kartuPenutup ?? null,
     suara: { model: k.suara?.model || 'Eleven v3', voice: k.suara?.voice || '', stability: k.suara?.stability || '', arahanBabak: k.suara?.arahanBabak || {} },
   };
   const peta = Object.fromEntries(
@@ -166,6 +175,11 @@ export function dataKonsep(k, konsepMd, peringatan = []) {
 }
 
 // ---------- berkas aset (bagian pindai dari scripts/cek-aset.mjs) ----------
+/** Logo yang dipakai video per akun (nama berkas di merek/<akun>/logo dan di folder merek/ aset proyek, tanpa ekstensi). */
+const LOGO_AKUN = {
+  'ulik-silam': { tanda: 'mata-nyala', wordmark: 'wordmark-krem' },
+  'ulik-malam': { tanda: 'nyala-pucat-tulang', wordmark: 'wordmark-tulang' },
+};
 const daftar = (dir) => (fs.existsSync(dir) ? fs.readdirSync(dir) : []);
 function cari1(akar, dir, dasar, eks) {
   const re = new RegExp(`^${lepas(dasar)}\\.(${eks.join('|')})$`, 'i');
@@ -217,10 +231,10 @@ export function pindaiAset(akar, d) {
       if (!kurang.sfx.includes(nama)) kurang.sfx.push(nama);
     }
   }
-  for (const m of [{ kunci: 'tanda', berkas: 'mata-nyala' }, { kunci: 'wordmark', berkas: 'wordmark-krem' }]) {
-    const f = cari1(akar, 'merek', m.berkas, ['svg', 'png']);
-    if (f) aset.merek[m.kunci] = f;
-    else kurang.merek.push(`merek/${m.berkas}.svg`);
+  for (const [kunci, berkas] of Object.entries(LOGO_AKUN[d.proyek.akun || 'ulik-silam'])) {
+    const f = cari1(akar, 'merek', berkas, ['svg', 'png']);
+    if (f) aset.merek[kunci] = f;
+    else kurang.merek.push(`merek/${berkas}.svg`);
   }
   for (const [nomor, p] of Object.entries(d.peta)) {
     const n = dua(nomor);
@@ -269,8 +283,11 @@ export function hitungJeda(akar, narasi, cacheDir, simpananLama = {}) {
   return { jeda, tanpaFfmpeg: gagal };
 }
 
-/** Font dan logo untuk proyek baru di $ASET_DIR (proyek lama sudah punya di public/). Hanya menyalin yang belum ada. */
-function salinMerek(lokasi) {
+/**
+ * Font dan logo akun dari merek/<akun>/ untuk proyek baru di $ASET_DIR (proyek lama sudah punya di public/).
+ * Hanya menyalin yang belum ada.
+ */
+function salinMerek(lokasi, akun = 'ulik-silam') {
   if (lokasi.lama && !lokasi.aset.startsWith(asetDir())) return;
   const salin = (dari, ke) => {
     if (fs.existsSync(dari) && !fs.existsSync(ke)) {
@@ -278,10 +295,10 @@ function salinMerek(lokasi) {
       fs.copyFileSync(dari, ke);
     }
   };
-  const merek = dirMerek();
+  const merek = dirMerek(akun);
   const font = path.join(merek, 'font');
   for (const f of daftar(font).filter((f) => f.endsWith('.woff2'))) salin(path.join(font, f), path.join(lokasi.aset, 'font', f));
-  for (const f of ['mata-nyala.svg', 'wordmark-krem.svg']) salin(path.join(merek, 'logo', f), path.join(lokasi.aset, 'merek', f));
+  for (const f of Object.values(LOGO_AKUN[akun]).map((b) => `${b}.svg`)) salin(path.join(merek, 'logo', f), path.join(lokasi.aset, 'merek', f));
 }
 
 const WARNA_BAWAAN = {
@@ -303,9 +320,13 @@ export function siapkan(slug, { basis = null, basisFont = null } = {}) {
   const konsepMd = fs.readFileSync(path.join(folder, 'KONSEP.md'), 'utf8').replace(/\r\n/g, '\n');
   const k = uraiKonsep(konsepMd);
   const peringatan = [];
-  const d = dataKonsep(k, konsepMd, peringatan);
   const lokasi = folderProyek(slug);
-  salinMerek(lokasi);
+  // Akun: proyek.yaml lebih dulu, cadangan baris Akun di KONSEP.md (hasil urai), bawaan ulik-silam.
+  const akun = lokasi.meta.akun || k.akun || 'ulik-silam';
+  dirMerek(akun); // galat bila akun tidak dikenal
+  if (lokasi.meta.akun && k.akun && lokasi.meta.akun !== k.akun) peringatan.push(`akun di proyek.yaml (${lokasi.meta.akun}) berbeda dari KONSEP.md (${k.akun}); dipakai proyek.yaml`);
+  const d = dataKonsep(k, konsepMd, peringatan, akun);
+  salinMerek(lokasi, akun);
   const { aset, kurang } = pindaiAset(lokasi.aset, d);
 
   // Simpanan lama dari proyek Remotion sebelum repo (src/generated, src/data) dipakai bila ada.

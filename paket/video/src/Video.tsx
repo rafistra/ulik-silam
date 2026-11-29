@@ -5,7 +5,7 @@ import { LAPISAN, ULIKAN } from './data/proyek';
 import { LapisanAudio } from './komponen/Audio';
 import { GradasiAtas, GradasiBawah } from './komponen/GradasiBawah';
 import { Ilustrasi, kenBurns } from './komponen/Ilustrasi';
-import { ButiranFilm, Efek, EFEK_MENEMPEL } from './komponen/Efek';
+import { ButiranFilm, Efek, EFEK_MENEMPEL, TepiGelap } from './komponen/Efek';
 import { DATA_PETA } from './data/peta';
 import { PetaRute } from './peta/PetaRute';
 import { KartuUlikan } from './komponen/KartuUlikan';
@@ -15,9 +15,9 @@ import { TeksLayar } from './komponen/TeksLayar';
 import { ASET, JEDA_NARASI } from './lib/data';
 import { muatFont } from './lib/font';
 import { hitungLini, jedaTerakhir, keWaktuNarasi, type AdeganLini } from './lib/lini';
-import { ADEGAN, KANVAS, KARTU_ULIKAN, LABEL_LAPISAN, WARNA } from './lib/merek';
+import { ADEGAN, KANVAS, KARTU, LABEL_LAPISAN, WARNA } from './lib/merek';
 import { kunciPerPotongan, pecahSubtitle, samarkan, waktuDariFrasa, waktuSubtitle } from './lib/subtitle';
-import { ADEGAN_FOTO_UTUH, EFEK_ADEGAN, FRASA_NARASI, BUTIRAN_FILM, GELAP_AWAL, KEJUTAN, POTONG_SUBTITLE, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT } from './data/setelan';
+import { ADEGAN_FOTO_UTUH, EFEK_ADEGAN, FRASA_NARASI, BUTIRAN_FILM, TEPI_GELAP, GELAP_AWAL, KEJUTAN, POTONG_SUBTITLE, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT } from './data/setelan';
 
 export type PropsVideo = { data: DataVideo; durasiNarasi: (number | null)[] };
 
@@ -174,7 +174,7 @@ const Label: React.FC = () => {
 export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
   pasangData(data);
   // Font dimuat di setiap halaman render; calculateMetadata tidak berjalan di tab render.
-  muatFont(data.basisFont);
+  muatFont(data.basisFont, data.proyek.akun);
   const lini = useMemo(() => hitungLini(durasiNarasi), [data, durasiNarasi]);
   const terakhir = lini.adegan[lini.adegan.length - 1];
   return (
@@ -184,6 +184,7 @@ export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
           <LapisanIlustrasi a={a} />
         </Sequence>
       ))}
+      {TEPI_GELAP > 0 ? <TepiGelap kuat={TEPI_GELAP} /> : null}
       <Sequence from={0} durationInFrames={lini.kartuMulai} name="Gradasi">
         <Gradasi />
       </Sequence>
@@ -202,7 +203,7 @@ export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
       <Sequence from={lini.adegan[0].mulai} durationInFrames={LABEL_LAPISAN.durasi} name="Label lapisan">
         <Label />
       </Sequence>
-      <Sequence from={lini.kartuMulai} durationInFrames={KARTU_ULIKAN.durasi} name="Kartu Ulikan">
+      <Sequence from={lini.kartuMulai} durationInFrames={KARTU.durasi} name="Kartu Ulikan">
         <KartuUlikan
           teks={ULIKAN.teks}
           sumber={ULIKAN.sumber}

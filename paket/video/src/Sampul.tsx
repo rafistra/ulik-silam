@@ -22,7 +22,7 @@ import { jepitPosisi, POSISI_BAWAAN, POTONG_TIKTOK, type PlatformSampul, type Po
 export const Sampul: React.FC<{ data: DataVideo; platform?: PlatformSampul; posisi?: PosisiSampul }> = ({ data, platform = 'youtube', posisi = POSISI_BAWAAN }) => {
   pasangData(data);
   // Font dimuat di halaman render itu sendiri (calculateMetadata berjalan di halaman lain saat render still).
-  muatFont(data.basisFont);
+  muatFont(data.basisFont, data.proyek.akun);
   const a = DAFTAR_ADEGAN.find((x) => x.nomor === SAMPUL_ADEGAN) ?? DAFTAR_ADEGAN[0];
   const src = ASET.sampul ?? ASET.ilustrasi(a.nomor);
   // Adegan berklip video: sampul memakai frame pertama klip.

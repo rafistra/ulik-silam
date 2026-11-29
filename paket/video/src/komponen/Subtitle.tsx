@@ -2,12 +2,12 @@ import React from 'react';
 import { BAYANGAN_TEKS, TIPE, WARNA, ZONA } from '../lib/merek';
 import { reUtuh } from '../lib/subtitle';
 
-/** Kata kunci (utuh, bukan bagian kata lain) diwarnai pelita. */
+/** Kata kunci (utuh, bukan bagian kata lain) diwarnai aksenTeks (Silam: pelita; Malam: bara-teks). */
 function warnai(teks: string, kataKunci: string[]): React.ReactNode {
   if (!kataKunci.length) return teks;
   return teks.split(reUtuh(kataKunci)).map((bag, i) =>
     i % 2 === 1 ? (
-      <span key={i} style={{ color: WARNA.pelita }}>
+      <span key={i} style={{ color: WARNA.aksenTeks }}>
         {bag}
       </span>
     ) : (

@@ -1,8 +1,12 @@
 // Data proyek yang sedang dirender. Diisi saat render lewat pasangData() (src/data/pasang.ts) dari props;
 // isinya disiapkan paket/video/siapkan.mjs dari KONSEP.md, setelan.json, dan berkas aset.
-import type { NamaLapisan } from '../lib/merek';
+import type { Akun, NamaLapisan } from '../lib/merek';
+
+export type JenisCerita = 'Legenda' | 'Urban Legend' | 'Kisah Nyata' | 'Rekaan';
 
 export interface DataProyek {
+  /** Akun pemilik (`akun` di proyek.yaml, cadangan baris Akun di KONSEP.md); menentukan merek lewat pasangMerek(). */
+  akun: Akun;
   judul: string;
   /** Judul di sampul: baris "Judul di layar sampul" di bagian caption KONSEP.md bila ada, selain itu judul. */
   judulSampul: string;
@@ -18,6 +22,14 @@ export interface DataProyek {
   /** Bagian seri (mis. "Part 1"); kosong = bukan seri. Tampil di sampul. */
   bagianSeri: string;
   ulikan: { teks: string; sumber: string };
+  /** Ulik Malam: seri dan episode (label `NAMA SERI - EPISODE N`); null = bukan seri atau Ulik Silam. */
+  seri: { nama: string; episode: number | null; total: number | null } | null;
+  /** Ulik Malam: jenis cerita (pengganti lapisan); null di Ulik Silam. */
+  jenisCerita: JenisCerita | null;
+  /** Ulik Malam: satu kata kunci judul (diwarnai bara-teks di sampul); null di Ulik Silam. */
+  kataKunci: string | null;
+  /** Ulik Malam: kartu penutup Bersambung atau Jejak; null di Ulik Silam (memakai `ulikan`). */
+  kartuPenutup: { jenis: 'Bersambung' | 'Jejak'; teks: string; sumber: string } | null;
   suara: { model: string; voice: string; stability: string; arahanBabak: Record<string, string> };
 }
 
@@ -32,6 +44,10 @@ export let LAPISAN: NamaLapisan[] = [];
 export let LATAR = '';
 export let BAGIAN_SERI = '';
 export let ULIKAN = { teks: '', sumber: '' };
+export let SERI: DataProyek['seri'] = null;
+export let JENIS_CERITA: DataProyek['jenisCerita'] = null;
+export let KATA_KUNCI: DataProyek['kataKunci'] = null;
+export let KARTU_PENUTUP: DataProyek['kartuPenutup'] = null;
 export let SUARA: DataProyek['suara'] = { model: 'Eleven v3', voice: '', stability: '', arahanBabak: {} };
 
 export function pasangProyek(d: DataProyek) {
@@ -46,5 +62,9 @@ export function pasangProyek(d: DataProyek) {
   LATAR = d.latar;
   BAGIAN_SERI = d.bagianSeri;
   ULIKAN = d.ulikan;
+  SERI = d.seri ?? null;
+  JENIS_CERITA = d.jenisCerita ?? null;
+  KATA_KUNCI = d.kataKunci ?? null;
+  KARTU_PENUTUP = d.kartuPenutup ?? null;
   SUARA = d.suara;
 }

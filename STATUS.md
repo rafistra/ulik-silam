@@ -2,13 +2,13 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-11-30 · 80 proyek
+Diperbarui: 2026-11-30 · 81 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 0 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 30 | - |
+| Naskah terverifikasi | 31 | - |
 | Aset | 0 | 0 / 2 |
 | Rakit & render | 0 | 0 / 2 |
 | Tayang | 50 | - |
@@ -105,3 +105,11 @@ Diperbarui: 2026-11-30 · 80 proyek
 | pov-mandor-romusha | POV: Kamu Mandor Romusha di Jalur Saketi–Bayah, 1943 | POV | Sejarah | 2026-10-18 | 1.024 | 1.666 |
 | pov-bangsawan-jawa | POV: Kamu Bangsawan Jawa di Abad ke-19 | POV | Sejarah | 2026-10-17 | 1.101 | 1.813 |
 | carousel-istri-istri-soekarno | Sembilan Istri Soekarno, atau Lebih? | Carousel | Sejarah | - | - | - |
+
+## Ulik Malam
+
+### Naskah terverifikasi
+
+| Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| malam-kos-putri-2-ketukan | Ketukan Lewat Tengah Malam | POV | Kos Putri | - | - | - |

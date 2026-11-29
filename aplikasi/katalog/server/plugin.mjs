@@ -200,6 +200,8 @@ export default function katalogPlugin() {
           let m = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/(video|render|studio)$/);
           if (m && m[2] === 'video' && req.method === 'GET') {
             const r = siapkan(m[1], { basisFont: '/media/merek/font' });
+            // Font Ulik Malam dari merek/ulik-malam/font; Ulik Silam tetap memakai URL lama (= merek/ulik-silam/font).
+            if (r.data.proyek.akun !== 'ulik-silam') r.data.basisFont = `/media/merek/${r.data.proyek.akun}/font`;
             r.data.basis = basisMedia(m[1], r.lokasi.aset);
             return kirimJson(res, 200, { data: r.data, kurang: r.kurang, peringatan: r.peringatan });
           }

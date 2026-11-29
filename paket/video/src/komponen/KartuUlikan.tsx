@@ -1,7 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from 'remotion';
 import type { Gerak } from '../data/adegan';
-import { KARTU_ULIKAN as K, TIPE, WARNA, ZONA } from '../lib/merek';
+import { KARTU as K, TIPE, WARNA, ZONA } from '../lib/merek';
 import { GradasiBawah } from './GradasiBawah';
 import { Ilustrasi } from './Ilustrasi';
 import { Tanda, Wordmark } from './Tanda';

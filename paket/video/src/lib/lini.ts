@@ -1,5 +1,5 @@
 // Lini waktu video: adegan (durasi dari rekaman narasi), kartu Ulikan.
-import { ADEGAN, KANVAS, KARTU_ULIKAN } from './merek';
+import { ADEGAN, KANVAS, KARTU } from './merek';
 import { ADEGAN_TERPAKAI, type AdeganTerpakai } from './data';
 import { GELAP_SESUDAH, KEJUTAN, SISIP_JEDA } from '../data/setelan';
 
@@ -111,7 +111,7 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
     return x;
   });
   const kartuMulai = t;
-  const total = t + KARTU_ULIKAN.durasi;
+  const total = t + KARTU.durasi;
   adegan.forEach((a, i) => {
     const sebelum = adegan[i - 1];
     const sesudah = adegan[i + 1];

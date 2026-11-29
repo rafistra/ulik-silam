@@ -1,24 +1,228 @@
-// Token identitas Ulik Silam (tema Malam), diselaraskan dengan sistem desain
-// https://claude.ai/artifact/VAzJGVmAGbxEvFpyD7jt6W (project/tokens.json, Oktober 2026).
-// Satu-satunya sumber warna, huruf, dan ukuran di proyek ini. Isinya sama untuk semua video.
+// Token identitas per akun, diselaraskan dengan sistem desain masing-masing:
+// - Ulik Silam (tema Malam): https://claude.ai/artifact/VAzJGVmAGbxEvFpyD7jt6W (merek/ulik-silam/tokens.json, Oktober 2026).
+// - Ulik Malam (tema Pekat): https://claude.ai/artifact/Wzc74inS8u33Kv3hJMNnJf (merek/ulik-malam/tokens.json).
+// Satu-satunya sumber warna, huruf, dan ukuran di proyek ini. Kedua set berbentuk sama; pasangMerek(akun) (dipanggil
+// pertama di pasangData) mengganti ekspor `let` di bawah. Komponen membaca token saat render (WARNA.tinta di dalam
+// komponen atau fungsi); jangan menyalinnya ke konstanta tingkat modul, karena salinan itu tidak ikut berganti akun.
 import type { CSSProperties } from 'react';
 
-export const WARNA = {
-  latar: '#14110F',
-  latarNaik: '#211913',
-  garis: '#4A3828',
-  tinta: '#EFE3C8',
-  tintaRedup: '#B5A486',
-  pelita: '#E8A33D',
-  tanah: '#3B2A1E',
-  bayang: '#14110FB8',
-} as const;
+export type Akun = 'ulik-silam' | 'ulik-malam';
 
-/** Pendar di sekitar tanda logo (token `cahaya`). */
-export const CAHAYA = '0 0 64px 8px #E8A33D59';
-/** Pendar yang sama sebagai filter, agar mengikuti bentuk tanda (box-shadow mengikuti kotak). */
-export const CAHAYA_FILTER = 'drop-shadow(0 0 24px #E8A33D59) drop-shadow(0 0 64px #E8A33D59)';
-export const BAYANGAN_TEKS = '0 2px 12px #14110FCC';
+type NamaTipe = 'judulSampul' | 'kutipan' | 'subtitle' | 'isi' | 'label' | 'labelSeri' | 'keterangan';
+type Tipe = CSSProperties & { fontFamily: string; fontSize: number; lineHeight: string };
+
+export interface Merek {
+  /**
+   * Warna. Peran yang namanya berbeda antar akun dipetakan ke kunci yang sama:
+   * - `pelita`: aksen grafis (isian, garis, nyala, pendar). Silam: pelita. Malam: bara (mata, garis penanda kartu).
+   * - `aksenTeks`: aksen sebagai teks, termasuk kata kunci subtitle. Silam: pelita-teks (= pelita). Malam: bara-teks.
+   * - `tanah`: warna suasana (pusat adegan pengganti gambar, blok sampul). Silam: tanah. Malam: kelam.
+   */
+  WARNA: { latar: string; latarNaik: string; garis: string; tinta: string; tintaRedup: string; pelita: string; aksenTeks: string; tanah: string; bayang: string };
+  /** Pendar di sekitar tanda logo (Silam: token `cahaya`; Malam: `pendar-mata`). */
+  CAHAYA: string;
+  /** Pendar yang sama sebagai filter, agar mengikuti bentuk tanda (box-shadow mengikuti kotak). */
+  CAHAYA_FILTER: string;
+  BAYANGAN_TEKS: string;
+  /** Keluarga huruf. `judul` = huruf judul sampul (Silam: serif yang sama; Malam: Oswald). */
+  HURUF: { serif: string; judul: string; sans: string };
+  TIPE: Record<NamaTipe, Tipe>;
+  /** Zona aman kanvas 1080 × 1920 (antarmuka TikTok dan Shorts); sama untuk kedua akun. */
+  ZONA: { atas: number; bawah: number; kiri: number; kanan: number };
+  ADEGAN: {
+    /** Jeda sebelum dan sesudah narasi, detik. */
+    jedaAwal: number;
+    jedaAkhir: number;
+    jedaHening: number;
+    crossfade: number;
+    pudarBabak: number;
+    zoomMaks: number;
+    tinggiGradasi: number;
+    tinggiGradasiAtas: number;
+  };
+  /** Kartu akhir (Silam: kartu Ulikan; Malam: kartu penutup Jejak/Bersambung). Naikkan `peredup` bila ilustrasi terakhir terlalu terang. */
+  KARTU: {
+    durasi: number;
+    peredup: number;
+    blur: number;
+    framePeredup: number;
+    frameMasuk: number;
+    naik: number;
+    pudarAkhir: number;
+    atas: number;
+    padding: number;
+    sudut: number;
+    tebalGaris: number;
+    jarak: number;
+    tanda: number;
+    tinggiWordmark: number;
+    jarakLogo: number;
+    logoDariBawah: number;
+  };
+  /**
+   * Bawaan efek per akun, dipasang di bawah setelan.json (kunci yang diisi setelan proyek selalu menang).
+   * `BUTIRAN_FILM`: kekuatan ButiranFilm; `TEPI_GELAP`: kepekatan vinyet tepi yang selalu menyala (0 = mati).
+   */
+  EFEK: { BUTIRAN_FILM: number; TEPI_GELAP: number };
+}
+
+const HURUF_SILAM = {
+  serif: '"Cormorant Garamond", Georgia, "Times New Roman", serif',
+  judul: '"Cormorant Garamond", Georgia, "Times New Roman", serif',
+  sans: '"Plus Jakarta Sans", "Segoe UI", sans-serif',
+};
+
+const ZONA_SAMA = { atas: 200, bawah: 460, kiri: 72, kanan: 180 };
+
+const ADEGAN_SAMA = {
+  jedaAwal: 0.3,
+  jedaAkhir: 0.6,
+  jedaHening: 1.5,
+  crossfade: 15,
+  pudarBabak: 12,
+  zoomMaks: 1.14,
+  tinggiGradasi: 900,
+  tinggiGradasiAtas: 720,
+};
+
+const LABEL_SILAM: Tipe = { fontFamily: HURUF_SILAM.sans, fontSize: 30, lineHeight: '36px', fontWeight: 800, letterSpacing: '0.16em', textTransform: 'uppercase' };
+
+/** Ulik Silam: nilai sama persis dengan sebelum token dipisah per akun (render proyek lama harus identik). */
+export const MEREK_SILAM: Merek = {
+  WARNA: {
+    latar: '#14110F',
+    latarNaik: '#211913',
+    garis: '#4A3828',
+    tinta: '#EFE3C8',
+    tintaRedup: '#B5A486',
+    pelita: '#E8A33D',
+    aksenTeks: '#E8A33D',
+    tanah: '#3B2A1E',
+    bayang: '#14110FB8',
+  },
+  CAHAYA: '0 0 64px 8px #E8A33D59',
+  CAHAYA_FILTER: 'drop-shadow(0 0 24px #E8A33D59) drop-shadow(0 0 64px #E8A33D59)',
+  BAYANGAN_TEKS: '0 2px 12px #14110FCC',
+  HURUF: HURUF_SILAM,
+  TIPE: {
+    judulSampul: { fontFamily: HURUF_SILAM.judul, fontSize: 104, lineHeight: '104px', fontWeight: 600 },
+    kutipan: { fontFamily: HURUF_SILAM.serif, fontSize: 52, lineHeight: '64px', fontWeight: 500, fontStyle: 'italic' },
+    subtitle: { fontFamily: HURUF_SILAM.sans, fontSize: 56, lineHeight: '72px', fontWeight: 700 },
+    isi: { fontFamily: HURUF_SILAM.sans, fontSize: 42, lineHeight: '58px', fontWeight: 500 },
+    label: LABEL_SILAM,
+    /** Ulik Silam tidak punya gaya label seri sendiri; "Part n" di sampul memakai `label`. */
+    labelSeri: LABEL_SILAM,
+    keterangan: { fontFamily: HURUF_SILAM.sans, fontSize: 30, lineHeight: '40px', fontWeight: 500 },
+  },
+  ZONA: ZONA_SAMA,
+  ADEGAN: ADEGAN_SAMA,
+  KARTU: {
+    durasi: 105,
+    peredup: 0.72,
+    blur: 8,
+    framePeredup: 15,
+    frameMasuk: 12,
+    naik: 24,
+    pudarAkhir: 30,
+    atas: 520,
+    padding: 48,
+    sudut: 20,
+    tebalGaris: 2,
+    jarak: 32,
+    tanda: 88,
+    tinggiWordmark: 96,
+    jarakLogo: 14,
+    logoDariBawah: 560,
+  },
+  EFEK: { BUTIRAN_FILM: 0, TEPI_GELAP: 0 },
+};
+
+const HURUF_MALAM = {
+  serif: '"IM Fell English", Georgia, "Times New Roman", serif',
+  judul: '"Oswald", "Arial Narrow", sans-serif',
+  sans: '"Archivo", system-ui, -apple-system, "Segoe UI", sans-serif',
+};
+
+/** Ulik Malam (tema Pekat), dari merek/ulik-malam/tokens.json. */
+export const MEREK_MALAM: Merek = {
+  WARNA: {
+    latar: '#0C0D10',
+    latarNaik: '#16181C',
+    garis: '#2E3238',
+    tinta: '#E4E1D9',
+    tintaRedup: '#9C9A93',
+    /** bara: isian grafis (mata, garis penanda), bukan teks kecil. */
+    pelita: '#C8312B',
+    /** bara-teks: satu kata kunci subtitle atau judul, penanda JEJAK dan BERSAMBUNG. */
+    aksenTeks: '#E8574C',
+    /** kelam. */
+    tanah: '#1B1F26',
+    bayang: '#0C0D10B8',
+  },
+  /** pendar-mata. */
+  CAHAYA: '0 0 48px 6px #C8312B59',
+  /** pendar-mata sebagai filter: dua lapis seperti Ulik Silam, radius diskalakan 48/64. */
+  CAHAYA_FILTER: 'drop-shadow(0 0 18px #C8312B59) drop-shadow(0 0 48px #C8312B59)',
+  /** Seperti Ulik Silam: warna latar dengan alfa CC. */
+  BAYANGAN_TEKS: '0 2px 12px #0C0D10CC',
+  HURUF: HURUF_MALAM,
+  TIPE: {
+    judulSampul: { fontFamily: HURUF_MALAM.judul, fontSize: 124, lineHeight: '124px', fontWeight: 500, textTransform: 'uppercase' },
+    kutipan: { fontFamily: HURUF_MALAM.serif, fontSize: 56, lineHeight: '66px', fontWeight: 400, fontStyle: 'italic' },
+    subtitle: { fontFamily: HURUF_MALAM.sans, fontSize: 56, lineHeight: '72px', fontWeight: 700 },
+    isi: { fontFamily: HURUF_MALAM.sans, fontSize: 42, lineHeight: '58px', fontWeight: 500 },
+    label: { fontFamily: HURUF_MALAM.sans, fontSize: 28, lineHeight: '34px', fontWeight: 800, letterSpacing: '0.2em', textTransform: 'uppercase' },
+    labelSeri: { fontFamily: HURUF_MALAM.sans, fontSize: 32, lineHeight: '38px', fontWeight: 800, letterSpacing: '0.2em', textTransform: 'uppercase' },
+    keterangan: { fontFamily: HURUF_MALAM.sans, fontSize: 30, lineHeight: '40px', fontWeight: 500 },
+  },
+  ZONA: ZONA_SAMA,
+  ADEGAN: ADEGAN_SAMA,
+  // Kartu penutup 3,5 dtk. Tata letaknya disusun komponen KartuPenutup; kunci selain durasi, peredup (redup-jejak),
+  // jarak (space-3), dan tanda (120 px) sementara mengikuti Ulik Silam.
+  KARTU: { ...MEREK_SILAM.KARTU, durasi: 105, peredup: 0.8, jarak: 32, tanda: 120 },
+  /** tepi-gelap 0,85 selalu menyala; butiran film (derau) bawaan 1. */
+  EFEK: { BUTIRAN_FILM: 1, TEPI_GELAP: 0.85 },
+};
+
+const SEMUA_MEREK: Record<Akun, Merek> = { 'ulik-silam': MEREK_SILAM, 'ulik-malam': MEREK_MALAM };
+
+export let AKUN: Akun = 'ulik-silam';
+export let WARNA = MEREK_SILAM.WARNA;
+export let CAHAYA = MEREK_SILAM.CAHAYA;
+export let CAHAYA_FILTER = MEREK_SILAM.CAHAYA_FILTER;
+export let BAYANGAN_TEKS = MEREK_SILAM.BAYANGAN_TEKS;
+export let HURUF = MEREK_SILAM.HURUF;
+export let TIPE = MEREK_SILAM.TIPE;
+export let ZONA = MEREK_SILAM.ZONA;
+export let ADEGAN = MEREK_SILAM.ADEGAN;
+export let KARTU = MEREK_SILAM.KARTU;
+export let EFEK_MEREK = MEREK_SILAM.EFEK;
+
+/** Token satu akun tanpa memasangnya. */
+export function merekAkun(akun: string | null | undefined): Merek {
+  const m = SEMUA_MEREK[(akun || 'ulik-silam') as Akun];
+  if (!m) throw new Error(`Akun merek tidak dikenal: ${akun} (sah: ${Object.keys(SEMUA_MEREK).join(', ')})`);
+  return m;
+}
+
+/** Pasang token akun; tanpa akun = Ulik Silam. Akun tidak dikenal = galat, bukan diam-diam jatuh ke Ulik Silam. */
+export function pasangMerek(akun?: string | null) {
+  const m = merekAkun(akun);
+  AKUN = (akun || 'ulik-silam') as Akun;
+  WARNA = m.WARNA;
+  CAHAYA = m.CAHAYA;
+  CAHAYA_FILTER = m.CAHAYA_FILTER;
+  BAYANGAN_TEKS = m.BAYANGAN_TEKS;
+  HURUF = m.HURUF;
+  TIPE = m.TIPE;
+  ZONA = m.ZONA;
+  ADEGAN = m.ADEGAN;
+  KARTU = m.KARTU;
+  EFEK_MEREK = m.EFEK;
+}
+
+// ---------- token khusus Ulik Silam (tidak berganti per akun) ----------
+// Label lapisan dan peta animasi hanya dipakai video Ulik Silam; Ulik Malam tidak menampilkan label lapisan.
 
 export type NamaLapisan = 'Sejarah' | 'Legenda' | 'Mitos' | 'Rekaan';
 
@@ -41,26 +245,8 @@ export const LAPISAN: Record<NamaLapisan, { warna: string; ikon: string }> = {
   },
 };
 
-export const HURUF = {
-  serif: '"Cormorant Garamond", Georgia, "Times New Roman", serif',
-  sans: '"Plus Jakarta Sans", "Segoe UI", sans-serif',
-} as const;
-
-export const TIPE = {
-  judulSampul: { fontFamily: HURUF.serif, fontSize: 104, lineHeight: '104px', fontWeight: 600 },
-  kutipan: { fontFamily: HURUF.serif, fontSize: 52, lineHeight: '64px', fontWeight: 500, fontStyle: 'italic' },
-  subtitle: { fontFamily: HURUF.sans, fontSize: 56, lineHeight: '72px', fontWeight: 700 },
-  isi: { fontFamily: HURUF.sans, fontSize: 42, lineHeight: '58px', fontWeight: 500 },
-  label: { fontFamily: HURUF.sans, fontSize: 30, lineHeight: '36px', fontWeight: 800, letterSpacing: '0.16em', textTransform: 'uppercase' },
-  keterangan: { fontFamily: HURUF.sans, fontSize: 30, lineHeight: '40px', fontWeight: 500 },
-} satisfies Record<string, CSSProperties>;
-
-/** Zona aman kanvas 1080 × 1920 (antarmuka TikTok dan Shorts). */
-export const ZONA = { atas: 200, bawah: 460, kiri: 72, kanan: 180 } as const;
-
 export const KANVAS = { lebar: 1080, tinggi: 1920, fps: 30 } as const;
 
-/** Kartu Ulikan. Naikkan `peredup` (mis. ke 0,8) bila ilustrasi terakhir terlalu terang atau ramai. */
 /**
  * Foto asli yang tampil utuh (tidak dipotong): foto yang sama diburamkan dan diredupkan memenuhi kanvas,
  * foto utuh di atasnya. Skala berakhir di 1, jadi tepi foto tidak pernah terpotong selama Ken Burns.
@@ -70,25 +256,6 @@ export const FOTO_UTUH = {
   blur: 32,
   skala: [0.94, 1] as [number, number],
 };
-
-export const KARTU_ULIKAN = {
-  durasi: 105,
-  peredup: 0.72,
-  blur: 8,
-  framePeredup: 15,
-  frameMasuk: 12,
-  naik: 24,
-  pudarAkhir: 30,
-  atas: 520,
-  padding: 48,
-  sudut: 20,
-  tebalGaris: 2,
-  jarak: 32,
-  tanda: 88,
-  tinggiWordmark: 96,
-  jarakLogo: 14,
-  logoDariBawah: 560,
-} as const;
 
 export const LABEL_LAPISAN = { durasi: 90, fade: 8, jarak: 16, tebalGaris: 3, sudut: 6, padding: '15px 32px 15px 26px', ukuranIkon: '1.33em', jarakIkon: 8 } as const;
 
@@ -132,16 +299,4 @@ export const PETA = {
   mulaiRute: 0.3,
   labelFade: 8,
   ikonMuncul: 10,
-} as const;
-
-export const ADEGAN = {
-  /** Jeda sebelum dan sesudah narasi, detik. */
-  jedaAwal: 0.3,
-  jedaAkhir: 0.6,
-  jedaHening: 1.5,
-  crossfade: 15,
-  pudarBabak: 12,
-  zoomMaks: 1.14,
-  tinggiGradasi: 900,
-  tinggiGradasiAtas: 720,
 } as const;

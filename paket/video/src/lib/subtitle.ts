@@ -4,13 +4,13 @@ import { LEBAR_HURUF, LEBAR_LAIN, UKURAN_UKUR } from './lebar-huruf';
 import { KANVAS, TIPE, ZONA } from './merek';
 
 const IDEAL = 38;
-/** Lebar kolom subtitle (kiri = kanan = zona kanan), disisakan 1,5% untuk kerning dan pembulatan. */
-const LEBAR_BARIS = (KANVAS.lebar - 2 * ZONA.kanan) * 0.985;
-const skala = TIPE.subtitle.fontSize / UKURAN_UKUR;
-const lebar = (s: string) => [...s].reduce((t, c) => t + (LEBAR_HURUF[c] ?? LEBAR_LAIN), 0) * skala;
+/** Lebar kolom subtitle (kiri = kanan = zona kanan), disisakan 1,5% untuk kerning dan pembulatan. Dibaca saat dipakai (token per akun). */
+const lebarBaris = () => (KANVAS.lebar - 2 * ZONA.kanan) * 0.985;
+const lebar = (s: string) => [...s].reduce((t, c) => t + (LEBAR_HURUF[c] ?? LEBAR_LAIN), 0) * (TIPE.subtitle.fontSize / UKURAN_UKUR);
 
 /** Muat paling banyak dua baris bila dibungkus per kata seperti browser (bungkus serakah = jumlah baris minimum). */
 export function muatDuaBaris(s: string): boolean {
+  const LEBAR_BARIS = lebarBaris();
   let baris = 1;
   let kini = '';
   for (const k of s.split(' ')) {
