@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './gaya.css';
-import { Kepala, Toast } from './komponen.jsx';
+import { Kepala, Toast, useAkun } from './komponen.jsx';
 import Papan from './halaman/Papan.jsx';
 import Katalog from './halaman/Katalog.jsx';
 import Konsep from './halaman/Konsep.jsx';
@@ -18,6 +18,7 @@ function rute() {
 function App() {
   const [r, setR] = useState(rute());
   const [cari, setCari] = useState('');
+  const [akun] = useAkun();
   useEffect(() => {
     const f = () => {
       setR(rute());
@@ -28,8 +29,8 @@ function App() {
   }, []);
   useEffect(() => {
     const judul = { papan: 'Papan produksi', katalog: 'Katalog konsep', pustaka: 'Pustaka aset', konsep: 'Konsep', identitas: 'Identitas merek', alat: 'Alat' }[r.hal] || 'Katalog';
-    document.title = `${judul} · Ulik Silam`;
-  }, [r.hal]);
+    document.title = `${judul} · ${akun === 'ulik-malam' ? 'Ulik Malam' : 'Ulik Silam'}`;
+  }, [r.hal, akun]);
 
   const kirimCari = (q) => {
     setCari(q);

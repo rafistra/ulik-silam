@@ -190,6 +190,14 @@ export function asetProyek(slug, meta, k) {
   const sfx = {};
   for (const x of k?.sfx || []) sfx[x.nomor] = cariDi(sumber, 'sfx', new RegExp(`^sfx-0*${x.nomor}-.*${AUDIO.source}`, 'i'));
   const sampul = cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i);
+  // Ulik Malam: rekaman dialog per kalimat di narasi/dialog/adegan-NN-K.* (K = urutan dialog di adegan itu).
+  const dialog = {};
+  for (const a of k?.adegan || []) {
+    (a.dialog || []).forEach((_, i) => {
+      dialog[`${a.nomor}-${i + 1}`] = cariDi(sumber, 'narasi/dialog', new RegExp(`^adegan-${dua(a.nomor)}-${i + 1}\\.`, 'i'));
+    });
+  }
+  const waktuDialog = cariDi(sumber, 'narasi/dialog', /^waktu\.json$/i);
   const lembar = {};
   for (const l of k?.lembarKarakter || []) {
     const n = slugNama(l.nama);
@@ -213,8 +221,9 @@ export function asetProyek(slug, meta, k) {
     narasi: hitung(Object.fromEntries(Object.entries(adegan).map(([n, v]) => [n, v.narasi || babak[(k.adegan.find((a) => a.nomor == n) || {}).babak]]))),
     musik: hitung(musik),
     sfx: hitung(sfx),
+    ...(Object.keys(dialog).length ? { dialog: hitung(dialog) } : {}),
   };
-  return { adegan, babak, musik, sfx, sampul, lembar, render, kelengkapan, adaFolder: sumber.length > 0 };
+  return { adegan, babak, musik, sfx, sampul, dialog, waktuDialog, lembar, render, kelengkapan, adaFolder: sumber.length > 0 };
 }
 
 /** Berkas per slide carousel: ilustrasi/slide-XX, arsip/slide-XX, render/tiktok/NN.png, render/instagram/NN.png. */
@@ -369,9 +378,11 @@ export function daftarProyek() {
     const gambar = c
       ? cariDi(sumber, 'ilustrasi', /^slide-01\.(png|jpe?g|webp)$/i)
       : cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i) || cariDi(sumber, 'ilustrasi', /^adegan-01\.(png|jpe?g|webp)$/i);
+    const akun = akunProyek(meta);
+    const malam = akun === 'ulik-malam';
     return {
       slug,
-      akun: akunProyek(meta),
+      akun,
       judul: meta.judul || k?.judul || c?.judul || slug,
       format: meta.format || '',
       lapisan: meta.lapisan || k?.lapisan || c?.lapisan || [],
@@ -389,8 +400,49 @@ export function daftarProyek() {
       tokoh: (k?.lembarKarakter || []).map((l) => l.nama),
       gambar,
       masalah: (c || k)?.validasi?.masalah?.length || 0,
+      // Ulik Malam: seri, episode, jenis cerita, kata kunci, dan sampul render terakhir (untuk kartu Papan).
+      ...(malam ? ringkasMalam(slug, meta, k, sumber) : {}),
     };
   });
+}
+
+const TINGKAT_PENAMPAKAN = ['-', 'tanda', 'sekilas', 'jelas'];
+/** Tingkat penampakan tertinggi di episode: dari penanda **Penampakan** di adegan; tanpa penanda = '-'. */
+export function tingkatPenampakan(k) {
+  let t = 0;
+  for (const a of k?.adegan || []) if (a.penampakan) t = Math.max(t, TINGKAT_PENAMPAKAN.indexOf(a.penampakan));
+  return TINGKAT_PENAMPAKAN[t] || '-';
+}
+
+/** Sampul render terakhir di folder render proyek: TikTok didahulukan (potongan 3:4 grid profil), lalu YouTube. */
+function sampulRender(sumber) {
+  for (const pl of ['tiktok', 'youtube']) {
+    let terbaik = null;
+    for (const s of sumber) {
+      const dir = s.renderAkar || path.join(s.akar, s.render || 'render');
+      const url = s.renderUrl || `${s.url}/render`;
+      for (const f of daftar(dir, new RegExp(`-sampul-${pl}\\.png$`, 'i'))) {
+        const mt = fs.statSync(path.join(dir, f)).mtimeMs;
+        if (!terbaik || mt > terbaik.mt) terbaik = { mt, url: `${url}/${encodeURIComponent(f)}` };
+      }
+    }
+    if (terbaik) return terbaik.url;
+  }
+  return null;
+}
+
+function ringkasMalam(slug, meta, k, sumber) {
+  return {
+    seri: meta.seri || '',
+    episode: meta.episode ?? k?.seri?.episode ?? null,
+    seriNama: k?.seri?.nama || meta.seri || '',
+    seriTotal: k?.seri?.total ?? null,
+    jenisCerita: k?.jenisCerita || '',
+    kataKunci: k?.kataKunci || '',
+    kartuPenutup: k?.kartuPenutup?.jenis || '',
+    penampakan: tingkatPenampakan(k),
+    sampulRender: sampulRender(sumber),
+  };
 }
 
 export function detailProyek(slug) {
@@ -449,6 +501,7 @@ export function detailProyek(slug) {
 
 // ---------- identitas merek ----------
 export function merek(akun = 'ulik-silam') {
+  if (!AKUN_SAH.includes(akun)) throw new Error(`Akun tidak dikenal: ${akun}`);
   const dir = dirMerek(akun);
   const baca = (f, json = true) => {
     const p = path.join(dir, f);
@@ -464,7 +517,7 @@ export function merek(akun = 'ulik-silam') {
       .map((m) => [m[1], m[2].trim()]),
   );
   const logo = daftar(path.join(dir, 'logo'), /\.svg$/i).map((f) => ({ berkas: f, url: `/media/merek/${akun}/logo/${encodeURIComponent(f)}` }));
-  return { tokens: baca('tokens.json'), identitas: baca('identitas.json'), versi, logo };
+  return { akun, tokens: baca('tokens.json'), identitas: baca('identitas.json'), versi, logo };
 }
 
 // ---------- media ----------

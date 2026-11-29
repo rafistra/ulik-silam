@@ -1,6 +1,6 @@
 // Bagian halaman proyek yang dipakai video dan carousel.
 import React, { useEffect, useState } from 'react';
-import { kirim, toast, DaftarLapisan } from '../komponen.jsx';
+import { kirim, toast, DaftarLapisan, JenisCerita, labelSeri } from '../komponen.jsx';
 
 /** Remah, judul, dan chip proyek. */
 export function JudulProyek({ slug, meta: m, konsep: k }) {
@@ -11,6 +11,20 @@ export function JudulProyek({ slug, meta: m, konsep: k }) {
           <a href="#/katalog">Katalog</a> <span className="redup">/ {slug}</span>
         </p>
         <h1>{m.judul || k?.judul}</h1>
+        {(m.akun || 'ulik-silam') === 'ulik-malam' ? (
+          <div className="baris-chip" style={{ alignItems: 'center' }}>
+            <JenisCerita nama={k?.jenisCerita} />
+            {k?.seri && (
+              <a className="label-seri" href={m.seri ? `#/seri/${m.seri}` : undefined}>
+                {labelSeri({ seriNama: k.seri.nama, episode: m.episode ?? k.seri.episode, seriTotal: k.seri.total })}
+              </a>
+            )}
+            <span className="pil">{m.tahap}</span>
+            {m.format && <span className="pil">{m.format}</span>}
+            {k?.versi && <span className="pil">{k.versi}</span>}
+            <span className="redup kecil">{m.latar || k?.latar}</span>
+          </div>
+        ) : (
         <div className="baris-chip" style={{ alignItems: 'center' }}>
           <DaftarLapisan lapisan={m.lapisan || k?.lapisan} />
           <span className="pil">{m.tahap}</span>
@@ -19,6 +33,7 @@ export function JudulProyek({ slug, meta: m, konsep: k }) {
           {k?.versi && <span className="pil">{k.versi}</span>}
           <span className="redup kecil">{m.latar || k?.latar}</span>
         </div>
+        )}
       </div>
     </div>
   );

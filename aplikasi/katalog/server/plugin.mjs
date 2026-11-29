@@ -184,7 +184,13 @@ export default function katalogPlugin() {
           }
           if (p === '/api/proyek' && req.method === 'GET') return kirimJson(res, 200, data.daftarProyek());
           if (p === '/api/pustaka' && req.method === 'GET') return kirimJson(res, 200, data.pustaka());
-          if (p === '/api/merek' && req.method === 'GET') return kirimJson(res, 200, data.merek());
+          if (p === '/api/merek' && req.method === 'GET') {
+            try {
+              return kirimJson(res, 200, data.merek(url.searchParams.get('akun') || 'ulik-silam'));
+            } catch (e) {
+              return kirimJson(res, 400, { galat: e.message });
+            }
+          }
 
           if (p === '/api/render' && req.method === 'GET') return kirimJson(res, 200, [...tugas.values()]);
           if (p === '/api/alat' && req.method === 'GET') return kirimJson(res, 200, { daftar: skemaAlat(), tugas: Object.fromEntries(alat.tugas) });
