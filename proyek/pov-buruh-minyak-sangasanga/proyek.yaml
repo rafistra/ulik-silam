@@ -12,10 +12,11 @@ merek: null
 adegan: 16
 lembar_karakter: ["Buruh Minyak"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
-render: ""
-tanggal_render: null
+render: "render/pov-buruh-minyak-sangasanga-2026-11-29-v6.mp4"
+tanggal_render: 2026-11-29
 tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "0-ide/pov-buruh-minyak-sangasanga.md"
 catatan: ""
+sampul: {"tiktok":{"x":-8.3,"y":5.7,"skala":1.25}}
