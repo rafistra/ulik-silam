@@ -126,20 +126,30 @@ const SEBELUMNYA = { atas: 280, fade: 10 };
 
 const TeksAdegan: React.FC<{ a: AdeganLini; kunciProyek?: string | null }> = ({ a, kunciProyek = null }) => {
   const f = useCurrentFrame();
-  const sebelumnya =
-    AKUN === 'ulik-malam' && a.indeks === 0 && (SERI?.episode ?? 0) >= 2 && /^Sebelumnya\b/i.test(a.teksLayar[0] ?? '') ? a.teksLayar[0] : null;
-  const lamaSebelumnya = sebelumnya ? Math.min(a.durasi, LABEL_LAPISAN.durasi) : 0;
+  const adaSebelumnya =
+    AKUN === 'ulik-malam' && a.indeks === 0 && (SERI?.episode ?? 0) >= 2 && /^Sebelumnya\b/i.test(a.teksLayar[0] ?? '');
+  // Adegan sangat pendek (< 3 frame) tidak muat pudar masuk-keluar: kalimatnya dilewati. Pudar diperpendek agar rentang
+  // interpolate selalu naik tegas (0 < pudar < lama − pudar < lama).
+  const lamaSebelumnya = adaSebelumnya && a.durasi >= 3 ? Math.min(a.durasi, LABEL_LAPISAN.durasi) : 0;
+  const sebelumnya = lamaSebelumnya > 0 ? a.teksLayar[0] : null;
+  const pudarSebelumnya = Math.min(SEBELUMNYA.fade, Math.floor((lamaSebelumnya - 1) / 2));
   const opSebelumnya = sebelumnya
-    ? interpolate(f, [0, SEBELUMNYA.fade, lamaSebelumnya - SEBELUMNYA.fade, lamaSebelumnya], [0, 1, 1, 0], jepit)
+    ? interpolate(f, [0, pudarSebelumnya, lamaSebelumnya - pudarSebelumnya, lamaSebelumnya], [0, 1, 1, 0], jepit)
     : 0;
-  const teksLayar = sebelumnya ? a.teksLayar.slice(1) : a.teksLayar;
+  const sisaTeks = adaSebelumnya ? a.teksLayar.slice(1) : a.teksLayar;
   // teks layar: berurutan, dibagi rata sepanjang adegan; atau satu teks di akhir adegan (setelan teksLayarAkhir).
   // Adegan di TEKS_LAYAR_BAIT menampilkan semua barisnya bersama sebagai satu bait (mis. gurindam dua baris).
   // Teks layar lain sesudah "Sebelumnya: …" baru mulai setelah kalimat itu hilang (`lamaSebelumnya`; 0 di Ulik Silam).
+  // Bila sisa adegan tidak muat pudar 10 + 10 frame per teks, teks layar lain itu dilewati (interpolate butuh rentang naik).
+  const ruangSesudah = (k: number) => (a.durasi - 12 - lamaSebelumnya) / Math.max(1, k);
+  const teksLayar = adaSebelumnya && ruangSesudah(TEKS_LAYAR_BAIT.includes(a.nomor) ? 1 : sisaTeks.length) <= 20 ? [] : sisaTeks;
   const daftarTeks = TEKS_LAYAR_BAIT.includes(a.nomor) && teksLayar.length > 1 ? [teksLayar.join('\n')] : teksLayar;
   const n = daftarTeks.length;
   const akhirSaja = n === 1 && a.teksLayarAkhir != null;
-  const ruang = akhirSaja ? Math.min(a.durasi - 12, Math.round(a.teksLayarAkhir! * KANVAS.fps)) : a.durasi - 12 - lamaSebelumnya;
+  // Dengan "Sebelumnya", teks akhir juga dibatasi ke sisa adegan sesudah kalimat itu (tidak menumpuk).
+  const ruang = akhirSaja
+    ? Math.min(a.durasi - 12 - lamaSebelumnya, Math.round(a.teksLayarAkhir! * KANVAS.fps))
+    : a.durasi - 12 - lamaSebelumnya;
   const awalTeks = akhirSaja ? a.durasi - 6 - ruang : 6 + lamaSebelumnya;
   const iTeks = n ? (f < awalTeks ? (akhirSaja ? -1 : 0) : Math.min(n - 1, Math.floor((f - awalTeks) / (ruang / n)))) : -1;
   const tMulai = awalTeks + Math.max(0, iTeks) * (ruang / n);
