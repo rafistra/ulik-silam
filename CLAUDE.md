@@ -17,8 +17,10 @@ Komunikasi dengan Rafi dalam Bahasa Indonesia. Prompt untuk generator AI (Gemini
 
 ## Batas kerja
 
-- Paling banyak 2 proyek sekaligus di tahap Aset dan Rakit & render (lihat `STATUS.md`).
-- Tahap setiap proyek disimpan di `proyek/<slug>/proyek.yaml`. `STATUS.md` dibuat ulang dari semua `proyek.yaml` dengan `python3 scripts/buat-status.py`; jangan diedit manual.
+- Paling banyak 2 proyek sekaligus di tahap Aset dan Rakit & render, dihitung gabungan kedua akun (lihat `STATUS.md`).
+- Tahap setiap proyek disimpan di `proyek/<slug>/proyek.yaml`. `STATUS.md` dibuat ulang dari semua `proyek.yaml` dengan `python3 scripts/buat-status.py` (Windows: `py -3` bila `python3` hanya alias Microsoft Store); jangan diedit manual.
+- Repo ini dipakai dua akun, Ulik Silam dan Ulik Malam. Kolom `akun` di `proyek.yaml` (`ulik-silam` atau `ulik-malam`; tidak ada = `ulik-silam`) menentukan merek `merek/<akun>/` yang dipakai render. Proyek Ulik Malam berslug `malam-...` dan mencatat `seri` dan `episode`; rencana serinya di `seri/<slug-seri>/` (`SERI.md`, `seri.yaml`).
+- Skill per akun: Ulik Silam memakai skill genre (`pov-sejarah`, `pov-mitos-legenda`, `pov-rekaan`, `narasi-sejarah`, `daftar-sejarah`, `carousel-ulik-silam`); Ulik Malam memakai `ulik-malam-konsep`. Produksi video kedua akun memakai `pov-produksi`.
 - Proyek Remotion lama (sebelum repo) tetap di folder `pov/` sebagai arsip. Path aslinya dicatat di `proyek.yaml` (`arsip_lama`).
 
 ## Aset berat
@@ -27,10 +29,22 @@ File berat ada di `$ASET_DIR` (lihat `.env`; bawaan folder `aset/` di repo ini, 
 
 ## Preferensi tetap
 
+Kedua akun:
+
 - Gaya ilustrasi: detailed vector art (Gemini), rasio 9:16.
 - Motif batik parang tidak dipakai di ilustrasi; batik lain boleh bila sesuai riset.
 - Pembuka nyala tidak dipakai lagi di video (sejak Oktober 2026).
+
+Ulik Silam:
+
 - Label lapisan Rekaan tidak boleh disembunyikan atau dikecilkan.
+
+Ulik Malam:
+
+- Ilustrasi tanpa merah jenuh; benda pusat ditonjolkan dengan cahaya, bukan warna merah.
+- Satu merah per layar (kata kunci subtitle, kata kunci judul sampul, atau penanda kartu penutup).
+- Sampul tanpa logo; logo hanya di kartu Bersambung dan Jejak dan sebagai foto profil.
+- Tanpa label lapisan di video maupun sampul; label seri dan kartu penutup menggantikannya.
 
 ## Setelah selesai
 

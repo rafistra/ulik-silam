@@ -60,7 +60,7 @@ Cek alat di awal sesi, diam-diam; pakai cadangan bila perlu dan sebutkan dalam s
 
 | Kebutuhan | Alat utama | Cadangan |
 | --- | --- | --- |
-| Rencana seri | Artifact tipe Docs berjudul "Seri Ulik Malam: <nama seri>" | File `SERI.md` yang dikirim ke Rafi |
+| Rencana seri | Di repo ulik-silam (Claude Code): `seri/<slug-seri>/SERI.md` dan `seri.yaml` (S.5). Di Claude Chat: Artifact tipe Docs berjudul "Seri Ulik Malam: <nama seri>" | File `SERI.md` yang dikirim ke Rafi |
 | Dokumen konsep episode | Artifact tipe Docs berjudul "Konsep Ulik Malam: <nama seri> - Episode <n>" | File `KONSEP.md` |
 | Sistem desain Ulik Malam | Artifact Design System "Ulik Malam" (README dan CERITA.md) | Aturan di skill ini |
 | Bank ide | Dokumen `claude/bank-ide-malam.md` di Project | Bagian "Ide cadangan" di akhir dokumen |
@@ -157,7 +157,15 @@ Hindari: ...
 - [ ] Peta penampakan mematuhi batas satu per episode dan tidak di setiap episode.
 - [ ] Nama seri 1–3 kata; label `NAMA SERI - EPISODE N` muat satu baris (±24 karakter).
 
-Tulis rencana di dokumen seri (atau chat bila Rafi hanya ingin cepat), akhiri dengan "Lanjut ke episode 1?". **Berhenti dan tunggu.**
+Tulis rencana di dokumen seri (atau chat bila Rafi hanya ingin cepat) dan simpan seperti S.5, akhiri dengan "Lanjut ke episode 1?". **Berhenti dan tunggu.**
+
+### S.5 Simpan rencana seri
+
+- **Di repo ulik-silam (Claude Code):** simpan rencana yang disetujui ke `seri/<slug-seri>/`. `<slug-seri>` adalah nama seri dalam kebab-case tanpa awalan `malam-` (misalnya `kos-putri`). Isinya:
+  - `SERI.md`: rencana seri lengkap (templat S.3), ditambah deskripsi tokoh baku setelah episode 1 disetujui (2B.1) dan status tiap episode.
+  - `seri.yaml`: kolom `nama`, `slug`, `jenis`, `template`, `jumlah`, `sudutPandang`, `warna`, `motifBunyi`, `tokohBaku`, dan `status`. Isinya sama dengan SERI.md; bila `seri/README.md` ada, ikuti contoh di sana.
+  - Katalog (halaman Seri dan kartu ide di Papan) dan `STATUS.md` membaca folder ini. Episode yang sudah punya proyek mencatat `seri: <slug-seri>` dan `episode: <n>` di `proyek/<slug>/proyek.yaml`.
+- **Di Claude Chat:** serahkan `SERI.md` di chat (atau dokumen Docs). Rafi menyimpannya ke `seri/<slug-seri>/` di repo.
 
 ## Tahap 1: Brief episode
 
@@ -216,13 +224,13 @@ Bagian lain diberi tanda "Dikerjakan di Tahap 2B".
 | 1:15 | ±1:10 | 9 sampai 11 | 3 sampai 4 | ±115 sampai 120 |
 | 1:30 | ±1:25 | 10 sampai 13 | 4 | ±145 sampai 150 |
 
-Narator Ulik Malam lebih lambat dari Ulik Silam, jadi kpm 125 sampai 130. pov-produksi menambahkan jeda 0,9 detik di setiap adegan, 1,5 detik di setiap adegan hening, dan 3,5 detik kartu penutup:
+Narator Ulik Malam lebih lambat dari Ulik Silam, jadi kpm 125 sampai 130. pov-produksi menambahkan jeda 0,9 detik di setiap adegan, 1,5 detik di setiap adegan hening, 0,3 detik di setiap kalimat dialog, dan 3,5 detik kartu penutup:
 
 ```
-kata maksimum = (target detik − 3,5 − 0,9 × jumlah adegan − 1,5 × jumlah adegan hening − durasi adegan bunyi kunci) × kpm / 60
+kata maksimum = (target detik − 3,5 − 0,9 × jumlah adegan − 1,5 × jumlah adegan hening − 0,3 × jumlah dialog − durasi adegan bunyi kunci) × kpm / 60
 ```
 
-Tag bunyi dan elipsis diperkirakan menambah ±0,5 detik masing-masing. Hitung dengan skrip bila shell tersedia.
+Kata maksimum ini mencakup kata narator ditambah kata dialog. Tag bunyi dan elipsis diperkirakan menambah ±0,5 detik masing-masing. Hitung dengan skrip bila shell tersedia; di repo ulik-silam, `npm run urai -- <KONSEP.md>` melaporkan perkiraan yang sama.
 
 **Sudut pandang.**
 
@@ -241,14 +249,19 @@ Tag bunyi dan elipsis diperkirakan menambah ±0,5 detik masing-masing. Hitung de
 
 **Dialog.** 2 sampai 4 kalimat per episode, ditaruh di momen penting, pendek dan datar. Di kolom Narasi, dialog ditulis sebagai kalimat tersendiri berformat `Nama: "kalimat"` (misalnya `Bu Kos: "Jangan dibuka."`), tanpa tag emosi narator di depannya; arahan suara tokoh ditulis di `### Dialog tokoh` (2B.3). Subtitle menampilkan dialog persis dalam format itu.
 
+- **Letak dialog:** di awal narasi adegan, di akhir narasi adegan, atau menjadi isi adegan sendiri (kolom Narasi hanya berisi dialog). Dialog di tengah narasi narator, atau di dalam kalimat narator (`Dinda berbisik: "..."`), ditolak validasi. Alasannya, potongan narator disambung dengan rekaman dialog tanpa dibelah.
+- **Tanda kutip ganda hanya untuk dialog.** Teks yang dibacakan narator (isi pesan, tulisan, papan) ditulis tanpa tanda kutip, misalnya `Sudah sampai rumah, tulisnya.`
+- Satu adegan boleh memuat lebih dari satu dialog, asalkan semuanya di awal atau di akhir.
+
 **Kail pembuka dan Sebelumnya.** Adegan 1 dibuka dengan kail 0–3 detik yang jelas sekali dengar. Untuk episode 2 dan seterusnya, kalimat "Sebelumnya: ..." ditulis di kolom Teks layar adegan 1 (bukan dibacakan narator), maks. ±10 kata.
 
-**Bunyi kunci.** Setiap bunyi kunci menjadi adegan pendek tersendiri (1,5 sampai 3 detik):
+**Bunyi kunci.** Setiap bunyi kunci menjadi adegan pendek tersendiri (1,5 sampai 4 detik):
 
 - Kolom `Bidikan dan visual` memuat `**Momen hening**` dan `**Bunyi kunci**`, plus visual yang bertahan (misalnya pintu dari jarak dekat).
-- Kolom Narasi berisi `-` (narator hening).
+- Kolom Narasi berisi `-` (narator hening). Narasi `-` hanya dipakai untuk adegan bunyi kunci.
 - Kolom Teks layar berisi kata bunyinya, misalnya `tok... tok... tok...`.
-- Bunyinya masuk tabel Efek suara dengan adegan itu.
+- Bunyinya masuk tabel Efek suara dengan adegan itu. Durasi adegan di video mengikuti panjang SFX itu (dibatasi 1,5 sampai 4 detik); kolom Waktu hanya perkiraan dan dipakai bila SFX belum ada.
+- Adegan ini tidak ditulis di `### Narasi lengkap (ElevenLabs)`, juga tidak sebagai baris pengganti `...` (2B.3).
 - Narator berhenti ±1 detik sebelum dan masuk lagi ±1 detik sesudah: akhiri adegan sebelumnya dengan elipsis dan buka adegan sesudahnya dengan kalimat pendek.
 
 **Adegan dan babak.** Setiap adegan 5 sampai 10 detik (adegan bunyi kunci lebih pendek). Akhir episode: cliffhanger yang berhenti tepat sebelum hal terburuk terjadi (episode belum terakhir), atau penutup terbuka yang terasa selesai (episode terakhir). Adegan terakhir langsung disambung kartu penutup; jangan menambah kalimat penutup.
@@ -296,7 +309,8 @@ Di `### Pakem dan sumber`:
 - [ ] Detail tersembunyi tertulis di visual dan peta kail.
 - [ ] Penampakan sesuai peta penampakan seri; paling banyak satu, didahului hening.
 - [ ] Jumpscare paling banyak satu, tidak di 3 detik pertama; tidak ada gore.
-- [ ] Dialog 2–4 kalimat berformat `Nama: "kalimat"`, tanpa tag narator.
+- [ ] Dialog 2–4 kalimat berformat `Nama: "kalimat"`, tanpa tag narator, hanya di awal atau akhir narasi adegan atau sebagai adegan sendiri. Tanda kutip ganda tidak dipakai di kolom Narasi selain untuk dialog.
+- [ ] Adegan penampakan bertanda `**Penampakan** <tingkat>.` di kolom visual (tingkat `tanda`, `sekilas`, atau `jelas`).
 - [ ] Setiap bunyi kunci adalah adegan dengan `**Momen hening**`, `**Bunyi kunci**`, Narasi `-`, dan kata bunyi di Teks layar.
 - [ ] Episode 2 dan seterusnya: "Sebelumnya: ..." di Teks layar adegan 1.
 - [ ] Akhir sesuai: cliffhanger atau penutup episode terakhir.
@@ -351,9 +365,12 @@ Detailed vector art illustration, clean crisp outlines, flat colors with subtle 
 
 **Suara narator (ElevenLabs):** `### Suara narator` berisi `**Model:** Eleven v3`, `**Voice:**` (voice khusus Ulik Malam, berbeda dari Ulik Silam; `-` bila belum dipilih), `**Stability:**` (default `Natural`), lalu arahan: tempo sedikit lebih lambat (±0,9×), nada rendah dan tenang, jelas di ponsel tanpa headset.
 
-**Narasi lengkap (ElevenLabs):** sama dengan pov-mitos-legenda 2B.3: satu blok per babak, satu paragraf per adegan, diakhiri `...`. Kalimat dialog dan adegan bunyi kunci (Narasi `-`) **tidak** dimasukkan ke blok narator; adegan bunyi kunci ditulis sebagai baris `...` saja agar urutan paragraf tetap sama dengan nomor adegan.
+**Narasi lengkap (ElevenLabs):** sama dengan pov-mitos-legenda 2B.3: satu blok per babak, satu paragraf per adegan yang punya teks narator, diakhiri `...`. Blok narator hanya memuat kalimat narator:
 
-**Dialog tokoh:** `### Dialog tokoh` berisi tabel `| Adegan | Tokoh | Kalimat | Arahan suara |` dan untuk tiap tokoh baris `**Voice <Tokoh>:** <voice ElevenLabs>`. Setiap kalimat digenerate terpisah dengan voice tokohnya. pov-produksi menyambungnya ke adegan yang sama.
+- Kalimat dialog dibuang dari paragraf adegannya (adegan 5 contoh: paragrafnya berhenti di `Lalu suara yang sangat ia kenal...`).
+- Adegan bunyi kunci (Narasi `-`) dan adegan yang isinya hanya dialog tidak ditulis sama sekali, tanpa baris pengganti `...`. pov-produksi melewati adegan itu saat memotong rekaman babak menjadi potongan per adegan.
+
+**Dialog tokoh:** `### Dialog tokoh` berisi tabel `| Adegan | Tokoh | Kalimat | Arahan suara |` (satu baris per kalimat dialog di naskah, kalimatnya persis sama) dan untuk tiap tokoh berdialog baris `**Voice <Tokoh>:** <voice ElevenLabs>` (`-` bila belum dipilih). Setiap kalimat direkam terpisah dengan voice tokohnya dan disimpan sebagai `narasi/dialog/adegan-<nn>-<k>.mp3` (k = urutan dialog di adegan itu). Di pov-produksi, alat `dialog` (`npm run alat -- dialog <slug>`, atau "Rakit dialog" di halaman Alat katalog) menyambungnya dengan potongan narator adegan yang sama.
 
 **Musik (Suno):** tabel cue sesuai kontrak (2 sampai 3 cue). Kolom Style of Music: dark ambient horror, drone rendah, tanpa drum, tanpa melodi yang mudah diingat, boleh gamelan atau gender wayang yang diperlambat dan sumbang, perkembangan suasana, durasi target dalam detik dan `m:ss`, "no vocals". Exclude Styles: drums, upbeat, pop, vocals. Musik turun ke nol 1 sampai 2 detik sebelum puncak.
 
@@ -382,7 +399,7 @@ Tabel kontrak `| # | Adegan | Bunyi | Kata kunci pustaka | Prompt generator AI |
 - [ ] Palet mengikuti warna suasana seri; kalimat suasana Ulik Malam dan kalimat "Avoid ..." wajib ada di setiap prompt adegan.
 - [ ] Penampakan di gambar sesuai tingkatnya; tidak ada close-up wajah makhluk atau gore.
 - [ ] Deskripsi tokoh baku sama persis dengan episode sebelumnya di seri ini (dicocokkan dengan skrip).
-- [ ] `### Narasi lengkap (ElevenLabs)` identik dengan kolom Narasi untuk kalimat narator; dialog di `### Dialog tokoh`.
+- [ ] `### Narasi lengkap (ElevenLabs)` identik dengan kolom Narasi untuk kalimat narator, tanpa kalimat dialog dan tanpa baris untuk adegan bunyi kunci atau adegan dialog saja; setiap dialog punya baris di `### Dialog tokoh` dan setiap tokohnya punya baris Voice.
 - [ ] Motif bunyi seri ada di tabel Efek suara; `**Adegan hening:**` memuat semua adegan bunyi kunci.
 - [ ] Kartu penutup sesuai posisi episode (Bersambung atau Jejak), teks ≤ ±15 kata.
 - [ ] Baris pertama caption menyatakan jenis cerita; 3 sampai 5 hashtag termasuk `#UlikMalam` dan tag seri.
@@ -394,8 +411,9 @@ Serahkan dengan ringkasan satu baris, 3 pilihan judul YouTube, 2 pilihan kartu p
 
 1. Isi `Versi` dengan `v1 · <tanggal>`.
 2. Ekspor ke `KONSEP.md` dan kirim sebagai file. Slug: `malam-<nama-seri>-<n>-<kata-kunci>`, kebab-case, misalnya `malam-kos-putri-2-ketukan`.
-3. Perbarui rencana seri: tandai episode ini selesai dan simpan deskripsi tokoh baku bila baru.
-4. Sampaikan: produksi dilanjutkan dengan skill pov-produksi di Claude Code, misalnya "Kerjakan produksi video Ulik Malam dari KONSEP.md ini dengan skill pov-produksi." Bila pov-produksi belum mendukung merek Ulik Malam (kolom `Akun`, sampul seri, label seri, kartu Bersambung, adegan tanpa narasi, dialog tokoh), sebutkan bahwa repo perlu diperbarui dulu sesuai spec dukungan Ulik Malam.
+3. Perbarui rencana seri: tandai episode ini selesai dan simpan deskripsi tokoh baku bila baru (di repo: `seri/<slug-seri>/SERI.md` dan `tokohBaku` di `seri.yaml`).
+4. Di repo ulik-silam, simpan juga `proyek/<slug>/KONSEP.md` dan jalankan `npm run urai -- proyek/<slug>/KONSEP.md`; serahkan hanya bila MASALAH 0.
+5. Sampaikan: produksi dilanjutkan dengan skill pov-produksi di Claude Code, misalnya "Kerjakan produksi video Ulik Malam dari KONSEP.md ini dengan skill pov-produksi." Repo ulik-silam sudah mendukung Ulik Malam (merek, label seri, sampul seri, kartu Bersambung dan Jejak, adegan bunyi kunci, dialog tokoh).
 
 ## Tahap R: Revisi
 
@@ -421,12 +439,16 @@ KONSEP.md episode mengikuti **Kontrak KONSEP.md v1.5** yang sama dengan Ulik Sil
    - `Template` = huruf dan nama template seri
    - `Latar` = tempat untuk catatan internal (tidak dipakai di sampul Ulik Malam)
    - Baris `Lapisan` **tidak diisi** (Ulik Malam tidak memakai label lapisan).
-3. `## Naskah adegan`: kolom persis kontrak. Tambahan penanda di kolom visual: `**Bunyi kunci**` (bersama `**Momen hening**`) dan `**Penampakan**` (dengan tingkat: tanda, sekilas, atau jelas). Narasi `-` hanya untuk adegan bunyi kunci. Dialog berformat `Nama: "kalimat"`.
+3. `## Naskah adegan`: kolom persis kontrak. Tambahan penanda di kolom visual, di awal sel:
+   - `**Momen hening** **Bunyi kunci**` untuk adegan bunyi kunci (Narasi `-`, kata bunyi di Teks layar).
+   - `**Penampakan** <tingkat>.` dengan tingkat `tanda`, `sekilas`, atau `jelas`, misalnya `**Penampakan** sekilas. A. Dari lantai, lewat celah bawah pintu: ...`. Pakai bentuk ini saja.
+   - Narasi `-` hanya untuk adegan bunyi kunci.
+   - Dialog berformat `Nama: "kalimat"` (nama 1–3 kata berhuruf kapital), sebagai kalimat tersendiri di awal atau akhir kolom Narasi, atau mengisi seluruh kolom. Tanda kutip ganda di kolom Narasi hanya untuk dialog.
 4. `## Prompt ilustrasi untuk Gemini`: ditambah baris `**Sampul · Adegan dasar:**` dengan satu blok kode, setelah prompt adegan terakhir.
 5. `## Panduan narasi dan audio`: ditambah `### Dialog tokoh` (setelah `### Narasi lengkap (ElevenLabs)`).
 6. `## Kartu Ulikan` diganti `## Kartu penutup` berisi `**Jenis:** Bersambung` atau `**Jenis:** Jejak`, `**Teks:** ...`, dan `**Sumber:** ...` (`-` untuk Bersambung).
 7. `## Catatan genre` berisi `### Rencana seri (ringkas)`, `### Peta kail`, `### Pakem dan sumber`, `### Verifikasi sumber`.
 
-Daftar periksa tambahan: baris `Akun`, `Seri`, `Episode`, `Jenis cerita`, dan `Kata kunci` terisi; kata kunci tertulis persis di `Judul`; `## Kartu penutup` memuat Jenis, Teks, dan Sumber; setiap adegan `**Bunyi kunci**` ber-Narasi `-` dan punya Teks layar; tidak ada baris `Lapisan`; setiap prompt (termasuk sampul) diakhiri penutup prompt.
+Daftar periksa tambahan: baris `Akun`, `Seri`, `Episode`, `Jenis cerita`, dan `Kata kunci` terisi; kata kunci tertulis persis di `Judul`; `## Kartu penutup` memuat Jenis, Teks, dan Sumber (Bersambung hanya di episode yang belum terakhir, Jejak hanya di episode terakhir dan wajib bersumber); setiap adegan `**Bunyi kunci**` ber-Narasi `-` dan punya Teks layar; setiap `**Penampakan**` punya tingkat; dialog hanya di awal atau akhir narasi adegan atau sebagai adegan sendiri, dan cocok dengan `### Dialog tokoh`; tidak ada baris `Lapisan`; ada prompt sampul; setiap prompt (termasuk sampul) diakhiri penutup prompt.
 
-Catatan: ekstensi ini membutuhkan dukungan di repo ulik-silam (pengurai `paket/urai-konsep`, komposisi `paket/video`, dan katalog). Sampai dukungan itu ada, pov-produksi mungkin memberi peringatan untuk baris dan bagian baru; konsepnya tetap disimpan apa adanya.
+Repo ulik-silam mendukung ekstensi ini (pengurai `paket/urai-konsep`, komposisi `paket/video`, alat `dialog`, dan katalog). Contoh episode yang lolos validasi: `paket/urai-konsep/contoh/malam-kos-putri-2-ketukan.md`. Bila bekerja di repo, periksa konsep dengan `npm run urai -- <KONSEP.md>` sebelum diserahkan.
