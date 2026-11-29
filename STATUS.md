@@ -118,4 +118,4 @@ Diperbarui: 2026-11-30 · 81 proyek
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| malam-kos-putri-2-ketukan | Ketukan Lewat Tengah Malam | POV | Kos Putri · Ep 2/3 | - | - | - |
+| malam-kos-putri-2-ketukan | Ketukan Lewat Tengah Malam | Narasi | Kos Putri · Ep 2/3 | - | - | - |
