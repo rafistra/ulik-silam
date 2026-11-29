@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Buruh Minyak di Sangasanga 1947 |
 | Slug | pov-buruh-minyak-sangasanga |
-| Versi | v3 · 2026-11-29 |
+| Versi | v4 · 2026-11-29 |
 | Lapisan | Sejarah |
 | Latar | Sangasanga, Kutai Kartanegara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -73,7 +73,7 @@ Garis batas durasi: narasi selesai ±2:48, ditambah ±5 detik elemen merek (pemb
 | --- | --- | --- | --- | --- | --- |
 | 1 | 0:00–0:08 | A. Malam, ladang sumur. Tangan kanan "kamu" menggenggam kunci pipa besi di samping pompa angguk berbalok ulin; tangan kiri meredupkan lentera badai. Di kejauhan, lampu tangsi Belanda di balik pepohonan. | [tense] Kamu buruh sumur minyak Belanda. [whispers] Malam ini, kamu akan menyerbu tangsi mereka. | Sangasanga, Kutai. Januari 1947. | Narator berbisik di akhir; derit balok pompa, jangkrik. |
 | 2 | 0:08–0:19 | B. Senja. "Kamu" (tampak tiga perempat dari belakang) melumasi poros pompa angguk; sabuk kanvas berputar, menara bor dan pipa berkarat di belakang. Rekan buruh lain lewat memikul pipa. | [calm] Kamu perantau dari Jawa. [calm] Tiap hari kamu merawat pompa yang mengangguk siang malam. [serious] Tapi tiap tetes minyaknya milik perusahaan Belanda. | - | Derit dan dengung pompa, sabuk kanvas berderak. |
-| 3 | 0:19–0:31 | A. Pondok kayu berlampu minyak. Budiono (wajah rekaan, bekas KNIL) bersandar ke meja rendah, menatap lurus ke "kamu"; beberapa lelaki berjongkok. Tangan "kamu" di lutut, jari meremas kain sarung. | [serious] Di pondok Sastromihardjo, rapat rahasia selesai. [serious] Budiono, bekas tentara KNIL yang membelot, akan memimpin serbuan. [whispers] Kalau satu orang bocor... namamu masuk daftar mereka. | - | Bisik-bisik, desis lampu minyak, hujan tipis di atap rumbia. |
+| 3 | 0:19–0:31 | A. Pondok kayu berlampu minyak. Budiono (wajah rekaan, bekas KNIL) bersandar ke meja rendah, menatap lurus ke "kamu"; beberapa lelaki berjongkok. Tangan "kamu" di lutut, jari meremas kain sarung. | [serious] Di pondok Sastromiharjo, rapat rahasia selesai. [serious] Budiono, bekas tentara KNIL yang membelot, akan memimpin serbuan. [whispers] Kalau satu orang bocor... namamu masuk daftar mereka. | - | Bisik-bisik, desis lampu minyak, hujan tipis di atap rumbia. |
 
 ### Babak 2: Fajar perebutan
 
@@ -87,7 +87,7 @@ Garis batas durasi: narasi selesai ±2:48, ditambah ±5 detik elemen merek (pemb
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 7 | 1:01–1:13 | A. Pos jaga di jembatan kayu. Tangan "kamu" memegang senapan rampasan; Soekasmo (wajah rekaan, tampak samping) berbicara kepada barisan pejuang dari beragam asal. | [serious] Kota minyak ini milik kalian sekarang, tapi untuk berapa hari? [calm] Soekasmo, ketua BPRI, meminta semua bertahan. [calm] Di pos jaga, kamu mendengar logat Jawa, Bugis, dan Banjar. | - | Suara orang berbicara bersahutan, air sungai di bawah jembatan. |
+| 7 | 1:01–1:13 | A. Pos jaga di jembatan kayu. Tangan "kamu" memegang senapan rampasan; Soekasmo (wajah rekaan, tampak samping) berbicara kepada barisan pejuang dari beragam asal. | [serious] Kota minyak ini milik kalian sekarang, tapi untuk berapa hari? [calm] Sukasmo, ketua BPRI, meminta semua bertahan. [calm] Di pos jaga, kamu mendengar logat Jawa, Bugis, dan Banjar. | - | Suara orang berbicara bersahutan, air sungai di bawah jembatan. |
 | 8 | 1:13–1:25 | B. Senja di ladang sumur. "Kamu" sendirian, rifle tersandar ke tiang, satu tangan menyentuh balok pompa yang masih mengangguk; wajah bimbang. | [curious] Kamu kembali ke sumurmu. [calm] Pompa tua itu masih mengangguk, seolah tak ada yang berubah. [sad] Untuk pertama kalinya, kamu tak tahu minyak ini milik siapa. | - | Derit pompa yang sama seperti adegan 2, sunyi. |
 | 9 | 1:25–1:35 | A. Subuh, tepi sungai berkabut. Tangan "kamu" menyibak pelepah nipah; di kejauhan siluet kapal pendarat rendah berbendera merah putih di tiang. | [tense] Kabarnya, Belanda menghimpun pasukan di Balikpapan. [tense] Lalu dari arah sungai, sebuah kapal muncul. [whispers] Di tiangnya... berkibar merah putih. | - | Dengung mesin diesel dari jauh, air beriak. |
 
@@ -164,7 +164,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:31):** Di pondok Sastromihardjo, rapat rahasia selesai. Budiono, bekas tentara KNIL yang membelot, akan memimpin serbuan. Kalau satu orang bocor... namamu masuk daftar mereka.
+**Adegan 3 · Narasi (0:19–0:31):** Di pondok Sastromiharjo, rapat rahasia selesai. Budiono, bekas tentara KNIL yang membelot, akan memimpin serbuan. Kalau satu orang bocor... namamu masuk daftar mereka.
 
 ```
 The viewer is Buruh Minyak: the hands and forearms in the foreground match the first-person panel of the Buruh Minyak reference image.
@@ -227,7 +227,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Kota milik kalian
 
-**Adegan 7 · Narasi (1:01–1:13):** Kota minyak ini milik kalian sekarang, tapi untuk berapa hari? Soekasmo, ketua BPRI, meminta semua bertahan. Di pos jaga, kamu mendengar logat Jawa, Bugis, dan Banjar.
+**Adegan 7 · Narasi (1:01–1:13):** Kota minyak ini milik kalian sekarang, tapi untuk berapa hari? Sukasmo, ketua BPRI, meminta semua bertahan. Di pos jaga, kamu mendengar logat Jawa, Bugis, dan Banjar.
 
 ```
 The viewer is Buruh Minyak: the hands and forearms in the foreground match the first-person panel of the Buruh Minyak reference image.
@@ -397,10 +397,10 @@ Pilih voice lelaki dewasa bernada hangat dan agak serak yang sanggup berbisik da
 
 [calm] Kamu perantau dari Jawa. [calm] Tiap hari kamu merawat pompa yang mengangguk siang malam. [serious] Tapi tiap tetes minyaknya milik perusahaan Belanda....
 
-[serious] Di pondok Sastromihardjo, rapat rahasia selesai. [serious] Budiono, bekas tentara KNIL yang membelot, akan memimpin serbuan. [whispers] Kalau satu orang bocor... namamu masuk daftar mereka....
+[serious] Di pondok Sastromiharjo, rapat rahasia selesai. [serious] Budiono, bekas tentara KNIL yang membelot, akan memimpin serbuan. [whispers] Kalau satu orang bocor... namamu masuk daftar mereka....
 ```
 
-Karakter: 466
+Karakter: 465
 
 **Babak 2: Fajar perebutan**
 
@@ -417,14 +417,14 @@ Karakter: 465
 **Babak 3: Kota milik kalian**
 
 ```
-[serious] Kota minyak ini milik kalian sekarang, tapi untuk berapa hari? [calm] Soekasmo, ketua BPRI, meminta semua bertahan. [calm] Di pos jaga, kamu mendengar logat Jawa, Bugis, dan Banjar....
+[serious] Kota minyak ini milik kalian sekarang, tapi untuk berapa hari? [calm] Sukasmo, ketua BPRI, meminta semua bertahan. [calm] Di pos jaga, kamu mendengar logat Jawa, Bugis, dan Banjar....
 
 [curious] Kamu kembali ke sumurmu. [calm] Pompa tua itu masih mengangguk, seolah tak ada yang berubah. [sad] Untuk pertama kalinya, kamu tak tahu minyak ini milik siapa....
 
 [tense] Kabarnya, Belanda menghimpun pasukan di Balikpapan. [tense] Lalu dari arah sungai, sebuah kapal muncul. [whispers] Di tiangnya... berkibar merah putih....
 ```
 
-Karakter: 532
+Karakter: 531
 
 **Babak 4: Bendera di tiang kapal**
 
@@ -509,6 +509,8 @@ Bunyi yang sulit: derit balok pompa kayu (1, 2) jarang ada di pustaka; cadangan:
 ### Teks dan subtitle
 
 Teks layar penanda: adegan 1 `Sangasanga, Kutai. Januari 1947.`, adegan 4 `Dini hari, 27 Januari 1947.`, adegan 13 `Hari-hari sesudahnya.`, adegan 14 `17 Maret 1947.`, adegan 15 `Sangasanga, hari ini.`. Kata kunci subtitle yang bisa ditebalkan: tangsi, merah dan putih, bohong, daftar, nama, Kota Juang.
+
+**Ejaan di subtitle:** Sastromiharjo → Sastromihardjo, Sukasmo → Soekasmo
 
 ## Kartu Ulikan
 
@@ -673,6 +675,7 @@ Semua gambar di bawah belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gem
 | v1 | 2026-11-07 | Konsep awal | - |
 | v2 | 2026-11-07 | Riset susulan (Tahap R). Sumber kedua ditemukan untuk bangsal buruh, 73 nama di tugu, lama penguasaan "tiga hari", kapal berbendera merah putih, dan angka 200 lawan 350 (kaltimnow, detikKalimantan, Diskominfo Kaltim, klausa, Wikipedia ID). Konflik jam (06.00 atau 09.00), tanggal mulai (26 atau 27), dan tanggal jatuhnya kota (29 atau 30) dicatat lebih lengkap; narasi tetap tidak menyebutnya. Visual adegan 5 diganti dari kantor perusahaan ke kantor douane di Muara; tahun 1928 dihapus dari prompt adegan 16. Catatan akurasi visual, Analisis konsep (jejak arsip Nationaal Archief), dan Sumber diperbarui; tabel referensi visual ditambahkan. Narasi, hook, deskripsi tokoh baku, dan tangan baku tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 | v3 | 2026-11-29 | Gerak klip video untuk adegan 1, 5, dan 9 (image-to-video dari ilustrasinya; 2B.2a). Narasi, prompt ilustrasi, dan audio tidak berubah | Belum ada aset; klip dibuat setelah ilustrasi adegan 1, 5, dan 9 disetujui |
+| v4 | 2026-11-29 | Pelafalan nama di narasi adegan 3 dan 7: Sastromihardjo ditulis Sastromiharjo dan Soekasmo ditulis Sukasmo agar dibaca benar oleh ElevenLabs; ejaan asli tetap tampil di subtitle lewat baris Ejaan di subtitle. Fakta, teks layar, prompt, dan caption tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 
