@@ -1,6 +1,7 @@
 // Menyiapkan data satu proyek untuk komposisi VideoUlikSilam (props `data`).
 // Pengganti scripts/dari-konsep.mjs dan scripts/cek-aset.mjs di proyek Remotion lama: tidak menulis kode,
 // hanya mengembalikan objek data. Yang ditulis hanya simpanan jeda di $ASET_DIR/_cache/<slug>/.
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -137,6 +138,8 @@ export function dataKonsep(k, konsepMd, peringatan = [], akun = k.akun || 'ulik-
     kataKunci: kataKunciAdegan(a.narasi, a.nomor),
     // Ulik Malam: adegan bunyi kunci (Narasi "-") tanpa rekaman narasi; durasinya dari SFX (durasiBunyi, diisi siapkan()).
     ...(a.bunyiKunci ? { bunyiKunci: true } : {}),
+    // Ulik Malam: dialog tokoh adegan ini ({ tokoh, teks, posisi }); hanya adegan yang punya dialog.
+    ...(akun === 'ulik-malam' && a.dialog?.length ? { dialog: a.dialog.map(({ tokoh, teks, posisi }) => ({ tokoh, teks, posisi })) } : {}),
   }));
 
   const berkasBunyi = new Map();
@@ -288,6 +291,87 @@ export function pasangDurasiBunyi(akar, d) {
   return peringatan;
 }
 
+// ---------- dialog tokoh (Ulik Malam) ----------
+/**
+ * Berkas dialog satu adegan (path relatif terhadap folder aset proyek):
+ * - rekaman: narasi/dialog/adegan-NN-K.<ext> (K = urutan dialog di adegan, mulai 1), direkam dengan voice tokohnya
+ * - hasil: narasi/potongan/adegan-NN.wav (narator + dialog, dirakit `npm run alat -- dialog <slug>`)
+ * - cadangan: narasi/dialog/narator/adegan-NN.wav (potongan narator asli sebelum dirakit; alat merakit ulang dari sini)
+ * - waktu: narasi/dialog/waktu.json, per nomor adegan: sidik hasil, rentang narator dan setiap dialog (detik) di berkas hasil
+ */
+export const BERKAS_DIALOG = {
+  rekaman: (nomor, k) => `narasi/dialog/adegan-${dua(nomor)}-${k}`,
+  hasil: (nomor) => `narasi/potongan/adegan-${dua(nomor)}.wav`,
+  cadangan: (nomor) => `narasi/dialog/narator/adegan-${dua(nomor)}.wav`,
+  waktu: 'narasi/dialog/waktu.json',
+};
+export const EKST_REKAMAN = EKST_AUDIO;
+
+/** Rekaman dialog ke-k adegan (path relatif) atau null. */
+export function cariRekamanDialog(akar, nomor, k) {
+  const rel = BERKAS_DIALOG.rekaman(nomor, k);
+  return cari1(akar, path.dirname(rel), path.basename(rel), EKST_AUDIO);
+}
+
+/** Sidik isi berkas (sha1 heksadesimal); null bila berkas tidak ada. */
+export function sidikBerkas(file) {
+  if (!fs.existsSync(file)) return null;
+  return crypto.createHash('sha1').update(fs.readFileSync(file)).digest('hex');
+}
+
+export function bacaWaktuDialog(akar) {
+  const f = path.join(akar, BERKAS_DIALOG.waktu);
+  if (!fs.existsSync(f)) return {};
+  try {
+    return JSON.parse(fs.readFileSync(f, 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
+/**
+ * Adegan berdialog: rekaman yang belum ada masuk kurang.narasi dengan nama berkas yang diharapkan; hasil rakitan alat
+ * dialog dipakai sebagai narasi adegan bila masih cocok (berkas hasil tidak berubah, dialognya sama dengan naskah),
+ * dan waktunya dipasang di aset.dialog untuk subtitle. Adegan tanpa dialog dan proyek Ulik Silam tidak tersentuh.
+ * Mengembalikan peringatan.
+ */
+export function pasangDialog(akar, d, aset, kurang, slug) {
+  const peringatan = [];
+  const berdialog = d.adegan.filter((a) => a.dialog?.length);
+  if (!berdialog.length) return peringatan;
+  const waktu = bacaWaktuDialog(akar);
+  aset.dialog = {};
+  for (const a of berdialog) {
+    const rekaman = a.dialog.map((_, i) => cariRekamanDialog(akar, a.nomor, i + 1));
+    a.dialog.forEach((x, i) => {
+      if (!rekaman[i]) kurang.narasi.push(`${BERKAS_DIALOG.rekaman(a.nomor, i + 1)}.mp3 (${x.tokoh}: "${x.teks}")`);
+    });
+    const e = waktu[String(a.nomor)];
+    const hasil = BERKAS_DIALOG.hasil(a.nomor);
+    const cocokNaskah = e && e.dialog?.length === a.dialog.length && e.dialog.every((x, i) => x.tokoh === a.dialog[i].tokoh && x.teks === a.dialog[i].teks);
+    const utuh = cocokNaskah && e.sidik && sidikBerkas(path.join(akar, hasil)) === e.sidik;
+    if (utuh) {
+      aset.narasi[a.nomor] = hasil;
+      // Adegan dialog saja (tanpa narator) yang tadinya tercatat kurang narasi sekarang sudah punya rekaman.
+      const i = kurang.narasi.indexOf(`adegan ${a.nomor}`);
+      if (i >= 0) kurang.narasi.splice(i, 1);
+      aset.dialog[a.nomor] = {
+        narator: e.narator ? { mulai: e.narator.mulai, akhir: e.narator.akhir } : null,
+        dialog: e.dialog.map(({ tokoh, teks, mulai, akhir }) => ({ tokoh, teks, mulai, akhir })),
+      };
+      // Rekaman dialog atau narasi pengganti (narasi/adegan-NN.*) yang diganti sesudah dirakit: hasil lama masih dipakai, tetapi diingatkan.
+      const berubah = (x) => {
+        const s = x?.sumber && x.sidikSumber ? sidikBerkas(path.join(akar, x.sumber)) : null;
+        return !!s && s !== x.sidikSumber; // rekaman yang hilang sudah tercatat di kurang.narasi
+      };
+      if (e.dialog.some(berubah) || berubah(e.narator))
+        peringatan.push(`adegan ${a.nomor}: rekaman berubah sejak dialog dirakit; jalankan ulang npm run alat -- dialog ${slug}`);
+    } else if (rekaman.every(Boolean))
+      peringatan.push(`adegan ${a.nomor}: rekaman dialog ${e && !cocokNaskah ? 'tidak cocok lagi dengan naskah' : 'belum dirakit ke narasi adegan'}; jalankan npm run alat -- dialog ${slug}`);
+  }
+  return peringatan;
+}
+
 // ---------- jeda di rekaman narasi (ffmpeg silencedetect), disimpan menurut ukuran dan waktu ubah berkas ----------
 const JEDA_DB = -35;
 const JEDA_MIN = 0.18;
@@ -365,6 +449,7 @@ export function siapkan(slug, { basis = null, basisFont = null } = {}) {
   salinMerek(lokasi, akun);
   const { aset, kurang } = pindaiAset(lokasi.aset, d);
   peringatan.push(...pasangDurasiBunyi(lokasi.aset, { adegan: d.adegan, aset }));
+  peringatan.push(...pasangDialog(lokasi.aset, d, aset, kurang, slug));
 
   // Simpanan lama dari proyek Remotion sebelum repo (src/generated, src/data) dipakai bila ada.
   const bacaLama = (rel) => (lokasi.lama && fs.existsSync(path.join(lokasi.lama, rel)) ? JSON.parse(fs.readFileSync(path.join(lokasi.lama, rel), 'utf8')) : null);

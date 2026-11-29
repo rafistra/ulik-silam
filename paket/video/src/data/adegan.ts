@@ -29,6 +29,9 @@ export interface Adegan {
   sfxKunci?: number;
   /** Durasi bunyi kunci (detik): panjang SFX kunci dibatasi 1,5–4, cadangan kolom Waktu (siapkan.mjs). */
   durasiBunyi?: number;
+  /** Ulik Malam: dialog tokoh di kolom Narasi (tidak termasuk 
+arasi), urut seperti di kolom Narasi. */
+  dialog?: { tokoh: string; teks: string; posisi: 'awal' | 'akhir' | 'penuh' }[];
 }
 
 export let NAMA_BABAK: Record<number, string> = {};

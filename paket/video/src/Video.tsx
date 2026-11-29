@@ -18,7 +18,7 @@ import { ASET, JEDA_NARASI } from './lib/data';
 import { muatFont } from './lib/font';
 import { hitungLini, jedaTerakhir, keWaktuNarasi, type AdeganLini } from './lib/lini';
 import { ADEGAN, AKUN, KANVAS, KARTU, LABEL_LAPISAN, WARNA } from './lib/merek';
-import { kunciPerPotongan, pecahSubtitle, reUtuh, samarkan, waktuDariFrasa, waktuSubtitle } from './lib/subtitle';
+import { kunciPerPotongan, pecahSubtitle, reUtuh, samarkan, susunDialog, waktuDariFrasa, waktuSubtitle } from './lib/subtitle';
 import { ADEGAN_FOTO_UTUH, EFEK_ADEGAN, FRASA_NARASI, BUTIRAN_FILM, TEPI_GELAP, GELAP_AWAL, KEJUTAN, POTONG_SUBTITLE, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT } from './data/setelan';
 
 export type PropsVideo = { data: DataVideo; durasiNarasi: (number | null)[] };
@@ -162,7 +162,21 @@ const TeksAdegan: React.FC<{ a: AdeganLini; kunciProyek?: string | null }> = ({ 
     return m && rapi(m.join(' ')) === rapi(a.narasi) ? m : null;
   }, [a.nomor, a.narasi]);
   // Adegan bunyi kunci: tanpa subtitle (bunyinya tampil sebagai Teks layar sepanjang adegan).
-  const potongan = useMemo(() => (a.bunyiKunci ? [] : manual ?? pecahSubtitle(a.narasi)), [manual, a.narasi, a.bunyiKunci]);
+  const potonganNarator = useMemo(() => (a.bunyiKunci ? [] : manual ?? pecahSubtitle(a.narasi)), [manual, a.narasi, a.bunyiKunci]);
+  const awal = a.narasiMulai - a.mulai;
+  const panjang = a.narasiDurasi ?? Math.max(1, a.durasi - awal - 18);
+  // Ulik Malam: adegan berdialog yang sudah dirakit alat dialog; dialog menjadi potongan sendiri pada waktu rekamannya.
+  const waktuDialog = a.narasiDurasi != null ? ASET.dialog(a.nomor) : null;
+  const { potongan, waktu } = useMemo(() => {
+    const jeda = a.narasiDurasi == null ? [] : JEDA_NARASI(a.nomor).map(([s, e]) => [s * KANVAS.fps, e * KANVAS.fps] as [number, number]);
+    const frasa = FRASA_NARASI[a.nomor];
+    const waktuNarator = (lama: number, jedaN: [number, number][]) => {
+      const dariFrasa = frasa && a.narasiDurasi != null ? waktuDariFrasa(potonganNarator, frasa, lama, jedaN) : null;
+      return dariFrasa ?? waktuSubtitle(potonganNarator, lama, jedaN, manual ? 12 : 0);
+    };
+    if (!waktuDialog) return { potongan: potonganNarator, waktu: waktuNarator(panjang, jeda) };
+    return susunDialog(potonganNarator, waktuDialog, KANVAS.fps, panjang, jeda, waktuNarator);
+  }, [potonganNarator, panjang, a.narasiDurasi, a.nomor, manual, waktuDialog]);
   const kunci = useMemo(() => {
     const k = kunciPerPotongan(potongan, a.kataKunci);
     // Ulik Malam: kata kunci episode diwarnai hanya di potongan pertama yang memuatnya (bukan di setiap kalimat).
@@ -172,14 +186,6 @@ const TeksAdegan: React.FC<{ a: AdeganLini; kunciProyek?: string | null }> = ({ 
     }
     return k;
   }, [potongan, a.kataKunci, kunciProyek]);
-  const awal = a.narasiMulai - a.mulai;
-  const panjang = a.narasiDurasi ?? Math.max(1, a.durasi - awal - 18);
-  const waktu = useMemo(() => {
-    const jeda = a.narasiDurasi == null ? [] : JEDA_NARASI(a.nomor).map(([s, e]) => [s * KANVAS.fps, e * KANVAS.fps] as [number, number]);
-    const frasa = FRASA_NARASI[a.nomor];
-    const dariFrasa = frasa && a.narasiDurasi != null ? waktuDariFrasa(potongan, frasa, panjang, jeda) : null;
-    return dariFrasa ?? waktuSubtitle(potongan, panjang, jeda, manual ? 12 : 0);
-  }, [potongan, panjang, a.narasiDurasi, a.nomor, manual]);
   // Waktu video → waktu rekaman narasi; selama jeda sisipan (SISIP_JEDA) subtitle kosong, dan potongan yang
   // sudah tampil sebelum jeda tidak muncul lagi sesudahnya (subtitle berikutnya menunggu narator bicara lagi).
   const r = keWaktuNarasi(a.sisip, f - awal);

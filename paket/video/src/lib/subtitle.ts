@@ -150,6 +150,52 @@ export function waktuDariFrasa(
   return hasil;
 }
 
+/** Waktu narasi adegan berdialog (Ulik Malam), dalam detik relatif awal berkas narasi; dari narasi/dialog/waktu.json. */
+export type WaktuDialog = {
+  /** Rentang potongan narator di berkas hasil; null untuk adegan dialog saja. */
+  narator: { mulai: number; akhir: number } | null;
+  dialog: { tokoh: string; teks: string; mulai: number; akhir: number }[];
+};
+
+/** Teks subtitle dialog: `Nama: "kalimat"` (dikenali komponen Subtitle; nama tampil tinta-redup). */
+export const teksDialog = (d: { tokoh: string; teks: string }) => `${d.tokoh}: "${d.teks}"`;
+
+/**
+ * Potongan dan waktu subtitle adegan berdialog. Setiap dialog menjadi satu potongan utuh (tidak dipecah) yang tampil
+ * sejak rekamannya mulai sampai bagian berikutnya mulai; potongan narator diwaktu di dalam rentang naratornya saja
+ * oleh `waktuNarator` (durasi dan jeda dalam frame, relatif awal rentang narator), lalu digeser ke tempatnya.
+ * Potongan narator terakhir bertahan sampai dialog sesudahnya mulai. Semua waktu dalam frame relatif awal narasi.
+ */
+export function susunDialog(
+  potonganNarator: string[],
+  wd: WaktuDialog,
+  fps: number,
+  durasi: number,
+  jeda: [number, number][],
+  waktuNarator: (durasi: number, jeda: [number, number][]) => [number, number][],
+): { potongan: string[]; waktu: [number, number][] } {
+  type Bagian = { mulai: number; potongan: string[]; waktu: [number, number][] };
+  const bagian: Bagian[] = wd.dialog.map((d) => ({ mulai: Math.round(d.mulai * fps), potongan: [teksDialog(d)], waktu: [] }));
+  if (wd.narator && potonganNarator.length) {
+    const a = Math.round(wd.narator.mulai * fps);
+    const z = Math.round(wd.narator.akhir * fps);
+    const jedaDalam = jeda.filter(([s, e]) => s > a && e < z).map(([s, e]) => [s - a, e - a] as [number, number]);
+    const w = waktuNarator(Math.max(1, z - a), jedaDalam).map(([m, e]) => [m + a, e + a] as [number, number]);
+    bagian.push({ mulai: a, potongan: potonganNarator, waktu: w });
+  }
+  bagian.sort((x, y) => x.mulai - y.mulai);
+  const potongan: string[] = [];
+  const waktu: [number, number][] = [];
+  bagian.forEach((b, i) => {
+    const sampai = i + 1 < bagian.length ? bagian[i + 1].mulai : Math.max(durasi, b.mulai + 1);
+    if (b.waktu.length) {
+      b.waktu.forEach(([m, e], j) => waktu.push([m, j === b.waktu.length - 1 ? sampai : Math.min(e, sampai)]));
+    } else waktu.push([b.mulai, sampai]);
+    potongan.push(...b.potongan);
+  });
+  return { potongan, waktu };
+}
+
 /** Menyamarkan kata di teks subtitle yang tampil (setelan SAMARKAN_SUBTITLE); narasi sumber tidak berubah. */
 export function samarkan(teks: string, peta: Record<string, string>): string {
   const kunci = Object.keys(peta);

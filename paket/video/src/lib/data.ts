@@ -6,6 +6,7 @@ import { DAFTAR_SFX, type Sfx } from '../data/audio';
 import { SETELAN_ADEGAN, SETELAN_SFX } from '../data/setelan';
 import type { KenBurnsKhusus } from '../komponen/Ilustrasi';
 import type { AsetPeta } from '../peta/PetaRute';
+import type { WaktuDialog } from './subtitle';
 
 export type AdeganTerpakai = Adegan & { teksLayarAkhir?: number; kenBurns?: KenBurnsKhusus };
 
@@ -22,6 +23,8 @@ export interface DaftarAset {
   merek: Peta;
   sampul: Peta;
   peta?: Record<string, AsetPeta>;
+  /** Ulik Malam: waktu narator dan dialog di narasi adegan hasil alat dialog (narasi/dialog/waktu.json); hanya adegan yang sudah dirakit. */
+  dialog?: Record<string, WaktuDialog>;
 }
 
 export interface DataPetaTerbangun {
@@ -62,6 +65,8 @@ export const ASET = {
     const e = daftar.peta?.[String(nomor)];
     return e && e.dasar ? e : null;
   },
+  /** Waktu narator dan dialog (detik, relatif awal berkas narasi) adegan berdialog yang sudah dirakit; null selain itu. */
+  dialog: (nomor: number): WaktuDialog | null => daftar.dialog?.[String(nomor)] ?? null,
   /** Gambar sampul khusus (`ilustrasi/sampul.*`); null = memakai ilustrasi adegan SAMPUL_ADEGAN. */
   get sampul() {
     return ambil(daftar.sampul, 'gambar');

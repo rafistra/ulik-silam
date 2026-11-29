@@ -33,6 +33,16 @@ export const DAFTAR_ALAT = [
     perintah: (v) => ['node', 'paket/video/alat.mjs', 'potong', v.slug, ...(v.babak ? v.babak.split(/\s+/) : [])],
   },
   {
+    id: 'dialog',
+    kelompok: 'Produksi',
+    judul: 'Rakit dialog',
+    keterangan:
+      'Ulik Malam: menyusun narasi adegan berdialog dari potongan narator dan rekaman dialog (narasi/dialog/adegan-NN-K) dengan jeda 0,3 detik, lalu menyamakan kerasnya ke −24 LUFS. Potongan narator asli dicadangkan di narasi/dialog/narator/; aman dijalankan ulang. Jalankan setelah Potong narasi.',
+    tulis: true,
+    isian: [{ nama: 'slug', label: 'Proyek', jenis: 'proyek' }],
+    perintah: (v) => ['node', 'paket/video/alat.mjs', 'dialog', v.slug, ...(v.tulis ? [] : ['--pratinjau'])],
+  },
+  {
     id: 'peta-dasar',
     kelompok: 'Produksi',
     judul: 'Data peta dasar',
