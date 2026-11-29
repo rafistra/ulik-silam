@@ -5,7 +5,9 @@
 // dialog posisi akhir; adegan dialog saja tanpa narator), dengan jeda 0,3 dtk di antaranya.
 // - Potongan narator: narasi pengganti public/narasi/adegan-NN.<ext> bila ada, selain itu potongan hasil `potong`.
 //   Potongan asli disimpan dulu di public/narasi/dialog/narator/adegan-NN.wav; jalan berikutnya merakit dari cadangan
-//   itu (dialog tidak menumpuk). Bila `potong` dijalankan ulang, potongan barunya dikenali (sidik berbeda) dan dicadangkan lagi.
+//   itu (dialog tidak menumpuk). Hasil rakitan dikenali dari sidiknya di waktu.json atau dari penanda di berkasnya
+//   (cadangan bila waktu.json hilang). Bila `potong` dijalankan ulang, potongan barunya (tanpa penanda) dicadangkan lagi.
+// - Hasil, cadangan, dan waktu.json ditulis atomik (berkas sementara lalu rename); waktu.json disimpan setiap adegan selesai.
 // - Kenyaringan setiap bagian disamakan ke −24 LUFS (gain tetap, puncak sejati paling tinggi −1 dBTP), seperti potong-narasi.
 // - Hening di tepi rekaman dialog dibuang, disisakan PAD detik (potongan narator tidak dipangkas lagi).
 // - Rentang narator dan suara setiap dialog (detik, tanpa sisa hening di tepinya) di berkas hasil ditulis ke public/narasi/dialog/waktu.json untuk subtitle.
@@ -30,6 +32,43 @@ const SEMENTARA = p('dialog-sementara');
 
 const konsep = bacaKonsep();
 const berdialog = konsep.adegan.filter((a) => a.dialog?.length);
+// Penanda di berkas hasil (chunk LIST/INFO ICMT): hasil rakitan tetap dikenali walau waktu.json hilang, rusak, atau
+// belum sempat ditulis (alat dihentikan di tengah jalan), sehingga tidak pernah dicadangkan sebagai potongan narator.
+const PENANDA = 'ulik-silam:rakit-dialog';
+function adaPenanda(file) {
+  if (!fs.existsSync(file)) return false;
+  const fd = fs.openSync(file, 'r');
+  try {
+    const b = Buffer.alloc(4096);
+    const n = fs.readSync(fd, b, 0, b.length, 0);
+    return b.subarray(0, n).includes(PENANDA);
+  } finally {
+    fs.closeSync(fd);
+  }
+}
+
+/** Tulis berkas lewat berkas sementara di folder yang sama lalu rename (tidak pernah setengah tertulis). */
+function tulisAtomik(file, tulis) {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  const tmp = `${file}.${process.pid}.tmp`;
+  try {
+    tulis(tmp);
+    fs.renameSync(tmp, file);
+  } finally {
+    fs.rmSync(tmp, { force: true });
+  }
+}
+
+// waktu.json yang rusak tidak diam-diam dianggap kosong: berhenti dan minta diperiksa.
+const fileWaktu = abs(BERKAS_DIALOG.waktu);
+if (fs.existsSync(fileWaktu)) {
+  try {
+    JSON.parse(fs.readFileSync(fileWaktu, 'utf8'));
+  } catch (e) {
+    console.error(`GAGAL ${BERKAS_DIALOG.waktu} tidak bisa dibaca (${e.message}). Perbaiki atau hapus berkas itu lalu jalankan ulang; hasil rakitan dikenali dari penandanya, jadi dialog tidak akan tergandakan.`);
+    process.exit(1);
+  }
+}
 const waktuLama = bacaWaktuDialog(AKAR);
 
 function durasiBerkas(file) {
@@ -111,7 +150,7 @@ function rencana(a) {
   const lama = waktuLama[String(a.nomor)];
   const sidikHasil = sidikBerkas(abs(hasil));
   // Hasil rakitan sebelumnya dikenali dari sidiknya; selain itu berkas di potongan/ adalah potongan narator baru.
-  const milikAlat = !!(sidikHasil && lama?.sidik === sidikHasil);
+  const milikAlat = !!(sidikHasil && (lama?.sidik === sidikHasil || adaPenanda(abs(hasil))));
   if (sidikHasil && !milikAlat) cadangkan = true;
   if (adaNarator) {
     const pengganti = cariBerkas(abs('narasi'), new RegExp(`^adegan-${n}\\.(${EKST_AUDIO.join('|')})$`, 'i')).sort()[0];
@@ -130,7 +169,7 @@ function rakit(r) {
   fs.mkdirSync(SEMENTARA, { recursive: true });
   if (r.cadangkan) {
     fs.mkdirSync(path.dirname(abs(r.cadangan)), { recursive: true });
-    fs.copyFileSync(abs(r.hasil), abs(r.cadangan));
+    tulisAtomik(abs(r.cadangan), (tmp) => fs.copyFileSync(abs(r.hasil), tmp));
   }
   const bagian = [];
   r.bagian.forEach((b, i) => {
@@ -158,9 +197,11 @@ function rakit(r) {
   });
   rantai.push(`${label.join('')}concat=n=${label.length}:v=0:a=1[k]`);
   const hasil = abs(r.hasil);
-  fs.mkdirSync(path.dirname(hasil), { recursive: true });
-  const x = ffmpeg(['-y', '-hide_banner', '-loglevel', 'error', ...masuk, '-filter_complex', rantai.join(';'), '-map', '[k]', '-c:a', 'pcm_s16le', '-ar', String(SR), '-ac', '1', hasil]);
-  if (x.kode !== 0) throw new Error(`ffmpeg gagal merakit ${r.hasil}: ${x.stderr.slice(-400)}`);
+  // Ditulis ke berkas sementara lalu di-rename: hasil tidak pernah setengah jadi. Penanda ikut ditulis (lihat adaPenanda).
+  tulisAtomik(hasil, (tmp) => {
+    const x = ffmpeg(['-y', '-hide_banner', '-loglevel', 'error', ...masuk, '-filter_complex', rantai.join(';'), '-map', '[k]', '-c:a', 'pcm_s16le', '-ar', String(SR), '-ac', '1', '-metadata', `comment=${PENANDA}`, '-bitexact', '-f', 'wav', tmp]);
+    if (x.kode !== 0) throw new Error(`ffmpeg gagal merakit ${r.hasil}: ${x.stderr.slice(-400)}`);
+  });
   for (const b of bagian) fs.rmSync(b.berkas, { force: true });
   // Waktu tiap bagian dari jumlah sampel (jeda tepat JEDA * SR sampel).
   let t = 0;
@@ -187,6 +228,7 @@ if (!berdialog.length) {
 }
 
 const waktuBaru = { ...waktuLama };
+const simpanWaktu = () => tulisAtomik(fileWaktu, (tmp) => fs.writeFileSync(tmp, JSON.stringify(waktuBaru, null, 2) + '\n'));
 let gagal = 0;
 console.log(pratinjau ? 'Pratinjau (tidak ada berkas yang ditulis):' : 'Merakit dialog:');
 for (const a of berdialog) {
@@ -211,6 +253,7 @@ for (const a of berdialog) {
   try {
     const { entri, bagian, selisih } = rakit(r);
     waktuBaru[String(a.nomor)] = entri;
+    simpanWaktu(); // segera, per adegan: alat yang dihentikan di tengah tidak meninggalkan hasil tanpa catatan
     for (const b of bagian)
       console.log(
         `    ${fmt(b.rentang.mulai)}–${fmt(b.rentang.akhir)}  ${b.jenis === 'narator' ? 'narator' : `${b.tokoh}`}  (${fmt(b.keras.i)} LUFS → gain ${b.gain >= 0 ? '+' : ''}${b.gain} dB)`,
@@ -227,20 +270,18 @@ for (const [nomor, e] of Object.entries(waktuLama)) {
   if (berdialog.some((a) => String(a.nomor) === nomor)) continue;
   const hasil = abs(e.berkas || BERKAS_DIALOG.hasil(+nomor));
   const cadangan = abs(BERKAS_DIALOG.cadangan(+nomor));
-  const milikAlat = sidikBerkas(hasil) === e.sidik;
+  const milikAlat = fs.existsSync(hasil) && (sidikBerkas(hasil) === e.sidik || adaPenanda(hasil));
   console.log(`\nadegan-${dua(+nomor)}: tidak berdialog lagi; ${milikAlat ? (fs.existsSync(cadangan) ? `potongan narator ${pratinjau ? 'akan dipulihkan' : 'dipulihkan'} dari cadangan` : `hasil rakitan ${pratinjau ? 'akan dihapus' : 'dihapus'} (tanpa cadangan narator)`) : 'catatan waktu dihapus'}`);
   if (pratinjau) continue;
   if (milikAlat) {
-    if (fs.existsSync(cadangan)) fs.copyFileSync(cadangan, hasil);
+    if (fs.existsSync(cadangan)) tulisAtomik(hasil, (tmp) => fs.copyFileSync(cadangan, tmp));
     else fs.rmSync(hasil, { force: true });
   }
   delete waktuBaru[nomor];
 }
 
 if (!pratinjau) {
-  const f = abs(BERKAS_DIALOG.waktu);
-  fs.mkdirSync(path.dirname(f), { recursive: true });
-  fs.writeFileSync(f, JSON.stringify(waktuBaru, null, 2) + '\n');
+  simpanWaktu();
   console.log(`\nWaktu dialog: ${BERKAS_DIALOG.waktu}`);
 }
 process.exit(gagal ? 1 : 0);
