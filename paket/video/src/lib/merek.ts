@@ -14,11 +14,14 @@ type Tipe = CSSProperties & { fontFamily: string; fontSize: number; lineHeight: 
 export interface Merek {
   /**
    * Warna. Peran yang namanya berbeda antar akun dipetakan ke kunci yang sama:
-   * - `pelita`: aksen grafis (isian, garis, nyala, pendar). Silam: pelita. Malam: bara (mata, garis penanda kartu).
+   * - `pelita`: warna nyala dan aksen umum yang dipakai komponen lama (kedip-pelita, debu-cahaya, label Ulikan, label Part,
+   *   rute peta). Silam: pelita. Malam: tinta (putih tulang = nyala pucat), BUKAN merah: Ulik Malam tidak punya pelita, dan
+   *   merah hanya boleh lewat `bara`/`aksenTeks` (satu merah per layar).
+   * - `bara`: tanda grafis merek (mata, garis penanda kartu, lingkaran cadangan Tanda). Silam: pelita. Malam: bara.
    * - `aksenTeks`: aksen sebagai teks, termasuk kata kunci subtitle. Silam: pelita-teks (= pelita). Malam: bara-teks.
    * - `tanah`: warna suasana (pusat adegan pengganti gambar, blok sampul). Silam: tanah. Malam: kelam.
    */
-  WARNA: { latar: string; latarNaik: string; garis: string; tinta: string; tintaRedup: string; pelita: string; aksenTeks: string; tanah: string; bayang: string };
+  WARNA: { latar: string; latarNaik: string; garis: string; tinta: string; tintaRedup: string; pelita: string; bara: string; aksenTeks: string; tanah: string; bayang: string };
   /** Pendar di sekitar tanda logo (Silam: token `cahaya`; Malam: `pendar-mata`). */
   CAHAYA: string;
   /** Pendar yang sama sebagai filter, agar mengikuti bentuk tanda (box-shadow mengikuti kotak). */
@@ -96,6 +99,8 @@ export const MEREK_SILAM: Merek = {
     tinta: '#EFE3C8',
     tintaRedup: '#B5A486',
     pelita: '#E8A33D',
+    /** Silam tidak punya token bara; tanda grafisnya pelita. */
+    bara: '#E8A33D',
     aksenTeks: '#E8A33D',
     tanah: '#3B2A1E',
     bayang: '#14110FB8',
@@ -151,8 +156,10 @@ export const MEREK_MALAM: Merek = {
     garis: '#2E3238',
     tinta: '#E4E1D9',
     tintaRedup: '#9C9A93',
+    /** Tidak ada pelita di Ulik Malam: peran nyala/aksen umum dipetakan ke tinta (putih tulang, "nyala pucat"), bukan merah. */
+    pelita: '#E4E1D9',
     /** bara: isian grafis (mata, garis penanda), bukan teks kecil. */
-    pelita: '#C8312B',
+    bara: '#C8312B',
     /** bara-teks: satu kata kunci subtitle atau judul, penanda JEJAK dan BERSAMBUNG. */
     aksenTeks: '#E8574C',
     /** kelam. */
@@ -161,9 +168,9 @@ export const MEREK_MALAM: Merek = {
   },
   /** pendar-mata. */
   CAHAYA: '0 0 48px 6px #C8312B59',
-  /** pendar-mata sebagai filter: dua lapis seperti Ulik Silam, radius diskalakan 48/64. */
+  /** Turunan, bukan token: pendar-mata sebagai filter, dua lapis seperti Ulik Silam, radius diskalakan 48/64. */
   CAHAYA_FILTER: 'drop-shadow(0 0 18px #C8312B59) drop-shadow(0 0 48px #C8312B59)',
-  /** Seperti Ulik Silam: warna latar dengan alfa CC. */
+  /** Turunan, bukan token: warna latar dengan alfa CC seperti Ulik Silam. Bayangan teks gelap selalu menyala (README Subtitle sistem desain). */
   BAYANGAN_TEKS: '0 2px 12px #0C0D10CC',
   HURUF: HURUF_MALAM,
   TIPE: {
