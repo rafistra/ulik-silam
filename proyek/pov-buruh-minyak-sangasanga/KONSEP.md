@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Buruh Minyak di Sangasanga 1947 |
 | Slug | pov-buruh-minyak-sangasanga |
-| Versi | v5 · 2026-11-29 |
+| Versi | v6 · 2026-11-29 |
 | Lapisan | Sejarah |
 | Latar | Sangasanga, Kutai Kartanegara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -57,7 +57,7 @@ Aspect ratio: 9:16
 
 | Babak | Waktu | Adegan | Hook pembuka babak | Open loop penutup | Isi |
 | --- | --- | --- | --- | --- | --- |
-| 1 Malam sebelum serbuan | 0:00–0:31 | 1–3 | Kamu buruh sumur minyak Belanda. | Kalau satu orang bocor... namamu masuk daftar mereka. | Hook: buruh sumur yang malam ini akan menyerbu tangsi; dunia ladang minyak BPM; rapat rahasia dan risiko daftar nama. |
+| 1 Malam sebelum serbuan | 0:00–0:31 | 1–3 | Kamu buruh sumur minyak Belanda di Sangasanga. | Kalau satu orang bocor... namamu masuk daftar mereka. | Hook: buruh sumur yang malam ini akan menyerbu tangsi; dunia ladang minyak BPM; rapat rahasia dan risiko daftar nama. |
 | 2 Fajar perebutan | 0:31–1:01 | 4–6 | Senapan pertama dalam hidupmu, kamu rampas dari gudang senjata mereka. | Tapi kapal yang mundur biasanya kembali... tidak sendirian. | Serbuan dini hari 27 Januari 1947, gudang senjata direbut, bendera Belanda dirobek birunya (di kantor douane Muara menurut kaltimkece dan kaltimnow), kapal Belanda pertama dipukul mundur. |
 | 3 Kota milik kalian | 1:01–1:35 | 7–9 | Kota minyak ini milik kalian sekarang, tapi untuk berapa hari? | Di tiangnya... berkibar merah putih. | Kota dikuasai BPRI; pesan bertahan Soekasmo; pejuang dari beragam asal; renungan di sumur; kapal berbendera merah putih muncul. |
 | 4 Bendera di tiang kapal | 1:35–2:08 | 10–12 | Bendera di kapal itu bohong. | Di belakangmu, mereka mulai membuka daftar. | Titik balik: tipuan bendera, warga menyambut, tembakan dari kapal, perlawanan timpang, mundur ke hutan. |
@@ -71,7 +71,7 @@ Garis batas durasi: narasi selesai ±2:48, ditambah ±5 detik elemen merek (pemb
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0:00–0:08 | A. Malam, ladang sumur. Tangan kanan "kamu" menggenggam kunci pipa besi di samping pompa angguk berbalok ulin; tangan kiri meredupkan lentera badai. Di kejauhan, lampu tangsi Belanda di balik pepohonan. | [tense] Kamu buruh sumur minyak Belanda. [whispers] Malam ini, kamu akan menyerbu tangsi mereka. | Sangasanga, Kutai. Januari 1947. | Narator berbisik di akhir; derit balok pompa, jangkrik. |
+| 1 | 0:00–0:08 | A. Malam, ladang sumur. Tangan kanan "kamu" menggenggam kunci pipa besi di samping pompa angguk berbalok ulin; tangan kiri meredupkan lentera badai. Di kejauhan, lampu tangsi Belanda di balik pepohonan. | [tense] Kamu buruh sumur minyak Belanda di Sangasanga. [whispers] Malam ini, kamu akan menyerbu tangsi mereka. | Sangasanga, Kutai. Januari 1947. | Narator berbisik di akhir; derit balok pompa, jangkrik. |
 | 2 | 0:08–0:19 | B. Senja. "Kamu" (tampak tiga perempat dari belakang) melumasi poros pompa angguk; sabuk kanvas berputar, menara bor dan pipa berkarat di belakang. Rekan buruh lain lewat memikul pipa. | [calm] Kamu perantau dari Jawa. [calm] Tiap hari kamu merawat pompa yang mengangguk siang malam. [serious] Tapi tiap tetes minyaknya milik perusahaan Belanda. | - | Derit dan dengung pompa, sabuk kanvas berderak. |
 | 3 | 0:19–0:31 | A. Pondok kayu berlampu minyak. Budiono (wajah rekaan, bekas KNIL) bersandar ke meja rendah, menatap lurus ke "kamu"; beberapa lelaki berjongkok. Tangan "kamu" di lutut, jari meremas kain sarung. | [serious] Di pondok Sastromiharjo, rapat rahasia selesai. [serious] Budiono, bekas tentara KNIL yang membelot, akan memimpin serbuan. [whispers] Kalau satu orang bocor... namamu masuk daftar mereka. | - | Bisik-bisik, desis lampu minyak, hujan tipis di atap rumbia. |
 
@@ -129,7 +129,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Malam sebelum serbuan
 
-**Adegan 1 · Narasi (0:00–0:08):** Kamu buruh sumur minyak Belanda. Malam ini, kamu akan menyerbu tangsi mereka.
+**Adegan 1 · Narasi (0:00–0:08):** Kamu buruh sumur minyak Belanda di Sangasanga. Malam ini, kamu akan menyerbu tangsi mereka.
 
 ```
 The viewer is Buruh Minyak: the hands and forearms in the foreground match the first-person panel of the Buruh Minyak reference image.
@@ -393,14 +393,14 @@ Pilih voice lelaki dewasa bernada hangat dan agak serak yang sanggup berbisik da
 **Babak 1: Malam sebelum serbuan**
 
 ```
-[tense] Kamu buruh sumur minyak Belanda. [whispers] Malam ini, kamu akan menyerbu tangsi mereka....
+[tense] Kamu buruh sumur minyak Belanda di Sangasanga. [whispers] Malam ini, kamu akan menyerbu tangsi mereka....
 
 [calm] Kamu perantau dari Jawa. [calm] Tiap hari kamu merawat pompa yang mengangguk siang malam. [serious] Tapi tiap tetes minyaknya milik perusahaan Belanda....
 
 [serious] Di pondok Sastromiharjo, rapat rahasia selesai. [serious] Budiono, bekas tentara KNIL yang membelot, akan memimpin serbuan. [whispers] Kalau satu orang bocor... namamu masuk daftar mereka....
 ```
 
-Karakter: 465
+Karakter: 479
 
 **Babak 2: Fajar perebutan**
 
@@ -677,6 +677,7 @@ Semua gambar di bawah belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gem
 | v3 | 2026-11-29 | Gerak klip video untuk adegan 1, 5, dan 9 (image-to-video dari ilustrasinya; 2B.2a). Narasi, prompt ilustrasi, dan audio tidak berubah | Belum ada aset; klip dibuat setelah ilustrasi adegan 1, 5, dan 9 disetujui |
 | v4 | 2026-11-29 | Pelafalan nama di narasi adegan 3 dan 7: Sastromihardjo ditulis Sastromiharjo dan Soekasmo ditulis Sukasmo agar dibaca benar oleh ElevenLabs; ejaan asli tetap tampil di subtitle lewat baris Ejaan di subtitle. Fakta, teks layar, prompt, dan caption tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 | v5 | 2026-11-29 | Kalimat penjaga prompt gerak klip adegan 1, 5, dan 9 ditambah larangan watermark dan logo. Narasi, prompt ilustrasi, dan audio tidak berubah | Belum ada klip; tidak ada yang dibuat ulang |
+| v6 | 2026-11-29 | Narasi adegan 1 disamakan dengan rekaman ElevenLabs: "Kamu buruh sumur minyak Belanda di Sangasanga." (tambahan "di Sangasanga", fakta tempat sudah terverifikasi di tabel). Kolom Narasi, baris prompt, Narasi lengkap babak 1, dan Struktur alur ikut diperbarui | Tidak ada; rekaman yang ada sudah memuat kalimat ini |
 
 ## Sumber
 
