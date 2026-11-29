@@ -348,7 +348,7 @@ export function pasangDialog(akar, d, aset, kurang, slug) {
     });
     const e = waktu[String(a.nomor)];
     const hasil = BERKAS_DIALOG.hasil(a.nomor);
-    const cocokNaskah = e && e.dialog?.length === a.dialog.length && e.dialog.every((x, i) => x.tokoh === a.dialog[i].tokoh && x.teks === a.dialog[i].teks);
+    const cocokNaskah = e && e.dialog?.length === a.dialog.length && e.dialog.every((x, i) => x.tokoh === a.dialog[i].tokoh && x.teks === a.dialog[i].teks && x.posisi === a.dialog[i].posisi);
     const utuh = cocokNaskah && e.sidik && sidikBerkas(path.join(akar, hasil)) === e.sidik;
     if (utuh) {
       aset.narasi[a.nomor] = hasil;
@@ -444,6 +444,7 @@ export function siapkan(slug, { basis = null, basisFont = null } = {}) {
   // Akun: proyek.yaml lebih dulu, cadangan baris Akun di KONSEP.md (hasil urai), bawaan ulik-silam.
   const akun = lokasi.meta.akun || k.akun || 'ulik-silam';
   dirMerek(akun); // galat bila akun tidak dikenal
+  if (!lokasi.meta.akun && k.akun === 'ulik-malam') peringatan.push('akun tidak ada di proyek.yaml; dipakai KONSEP.md (ulik-malam) — tambahkan `akun: ulik-malam`');
   if (lokasi.meta.akun && k.akun && lokasi.meta.akun !== k.akun) peringatan.push(`akun di proyek.yaml (${lokasi.meta.akun}) berbeda dari KONSEP.md (${k.akun}); dipakai proyek.yaml`);
   const d = dataKonsep(k, konsepMd, peringatan, akun);
   salinMerek(lokasi, akun);

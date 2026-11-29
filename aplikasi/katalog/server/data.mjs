@@ -365,9 +365,12 @@ export function slugProyek() {
   return fs.readdirSync(dir).filter((s) => fs.existsSync(path.join(dir, s, 'proyek.yaml'))).sort();
 }
 
-/** Akun proyek dari kolom akun di proyek.yaml; tanpa kolom = ulik-silam. Hanya diubah di yaml, tidak lewat PATCH katalog. */
-export function akunProyek(meta) {
-  return meta.akun || 'ulik-silam';
+/**
+ * Akun proyek: kolom akun di proyek.yaml lebih dulu, cadangan akun hasil urai KONSEP.md (sudah tersimpan per mtime),
+ * bawaan ulik-silam. Aturannya sama dengan paket/video/siapkan.mjs. Hanya diubah di yaml, tidak lewat PATCH katalog.
+ */
+export function akunProyek(meta, k = null) {
+  return meta.akun || k?.akun || 'ulik-silam';
 }
 
 export function daftarProyek() {
@@ -379,7 +382,7 @@ export function daftarProyek() {
     const gambar = c
       ? cariDi(sumber, 'ilustrasi', /^slide-01\.(png|jpe?g|webp)$/i)
       : cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i) || cariDi(sumber, 'ilustrasi', /^adegan-01\.(png|jpe?g|webp)$/i);
-    const akun = akunProyek(meta);
+    const akun = akunProyek(meta, k);
     const malam = akun === 'ulik-malam';
     return {
       slug,
@@ -488,7 +491,7 @@ export function detailProyek(slug) {
   });
   return {
     slug,
-    akun: akunProyek(meta),
+    akun: akunProyek(meta, k),
     meta,
     jenis: 'video',
     konsep: k,
