@@ -135,14 +135,23 @@ export function dataKonsep(k, konsepMd, peringatan = [], akun = k.akun || 'ulik-
     epilog: a.epilog,
     peta: !!a.petaAnimasi,
     kataKunci: kataKunciAdegan(a.narasi, a.nomor),
+    // Ulik Malam: adegan bunyi kunci (Narasi "-") tanpa rekaman narasi; durasinya dari SFX (durasiBunyi, diisi siapkan()).
+    ...(a.bunyiKunci ? { bunyiKunci: true } : {}),
   }));
 
   const berkasBunyi = new Map();
   const sfx = k.sfx.map((s) => {
     if (!berkasBunyi.has(s.bunyi)) berkasBunyi.set(s.bunyi, `sfx-${dua(s.nomor)}-${kebab(s.bunyi.replace(/\(.*?\)/g, '').split(':')[0])}`);
     const suasana = SUASANA.test(s.bunyi + ' ' + s.kataKunci);
-    return { nomor: s.nomor, adegan: s.adegan, bunyi: s.bunyi, berkas: berkasBunyi.get(s.bunyi), detik: /penutup/i.test(s.bunyi) ? -2.5 : 0, volume: suasana ? 0.3 : 0.5, ulang: suasana, opsional: /opsional/i.test(s.bunyi) };
+    // SFX pertama adegan bunyi kunci = bunyi kuncinya: diputar sekali (tidak diulang walau terbaca sebagai suasana).
+    const kunci = adegan.find((a) => a.nomor === s.adegan)?.bunyiKunci && !k.sfx.some((y) => y.adegan === s.adegan && y.nomor < s.nomor);
+    return { nomor: s.nomor, adegan: s.adegan, bunyi: s.bunyi, berkas: berkasBunyi.get(s.bunyi), detik: /penutup/i.test(s.bunyi) ? -2.5 : 0, volume: suasana ? 0.3 : 0.5, ulang: suasana && !kunci, opsional: /opsional/i.test(s.bunyi) };
   });
+  // Adegan bunyi kunci: nomor SFX kuncinya (dipakai lini.ts dan Audio.tsx).
+  for (const a of adegan) if (a.bunyiKunci) {
+    const x = sfx.find((y) => y.adegan === a.nomor);
+    if (x) a.sfxKunci = x.nomor;
+  }
   const cue = k.cueMusik.map((c) => ({ nomor: c.nomor, nama: c.nama, berkas: `cue-${c.nomor}-${kebab(c.nama)}`, babakAwal: c.babakAwal, babakAkhir: c.babakAkhir }));
 
   const bagianSeri = [k.ringkasan.Seri, k.ringkasan.Format, k.judul].map((s) => (s || '').match(/\bPart\s*(\d+)/i)).find(Boolean);
@@ -211,6 +220,8 @@ export function pindaiAset(akar, d) {
       if (detik) aset.klip[a.nomor] = detik;
       else kurang.ilustrasi.push(`${klip} (durasi klip tidak terbaca)`);
     }
+    // Adegan bunyi kunci (Narasi "-") tidak punya rekaman narasi: tidak dicari dan tidak dihitung kurang.
+    if (a.bunyiKunci) continue;
     const na = cari1(akar, 'narasi', `adegan-${n}`, EKST_AUDIO) || cari1(akar, 'narasi/potongan', `adegan-${n}`, ['wav']);
     if (na) aset.narasi[a.nomor] = na;
     else kurang.narasi.push(`adegan ${a.nomor}`);
@@ -250,6 +261,31 @@ export function pindaiAset(akar, d) {
     aset.peta[nomor] = e;
   }
   return { aset, kurang };
+}
+
+/** Batas durasi adegan bunyi kunci (detik), sama dengan perkiraan durasi di urai-konsep. */
+export const BUNYI_KUNCI = { min: 1.5, maks: 4 };
+
+/**
+ * Durasi adegan bunyi kunci (detik, tanpa jedaHening): panjang berkas SFX kuncinya, dibatasi 1,5–4 detik;
+ * cadangan rentang kolom Waktu (dibatasi sama) bila SFX belum ada atau panjangnya tidak terbaca.
+ * Mengisi a.durasiBunyi; mengembalikan peringatan.
+ */
+export function pasangDurasiBunyi(akar, d) {
+  const peringatan = [];
+  const jepit = (x) => +Math.min(BUNYI_KUNCI.maks, Math.max(BUNYI_KUNCI.min, x)).toFixed(3);
+  for (const a of d.adegan.filter((x) => x.bunyiKunci)) {
+    const rel = a.sfxKunci != null ? d.aset.sfx[a.sfxKunci] : null;
+    const detik = rel ? durasiKlip(path.join(akar, rel)) : null;
+    if (detik) {
+      a.durasiBunyi = jepit(detik);
+      if (a.durasiBunyi !== +detik.toFixed(3)) peringatan.push(`adegan ${a.nomor}: SFX bunyi kunci ${detik.toFixed(2)} dtk, durasi adegan dibatasi ${a.durasiBunyi} dtk`);
+    } else {
+      a.durasiBunyi = jepit(a.durasiCadangan ?? 2);
+      peringatan.push(`adegan ${a.nomor}: ${a.sfxKunci == null ? 'adegan bunyi kunci tanpa SFX di tabel Efek suara' : rel ? 'panjang SFX bunyi kunci tidak terbaca' : 'SFX bunyi kunci belum ada'}; durasi dari kolom Waktu (${a.durasiBunyi} dtk)`);
+    }
+  }
+  return peringatan;
 }
 
 // ---------- jeda di rekaman narasi (ffmpeg silencedetect), disimpan menurut ukuran dan waktu ubah berkas ----------
@@ -328,6 +364,7 @@ export function siapkan(slug, { basis = null, basisFont = null } = {}) {
   const d = dataKonsep(k, konsepMd, peringatan, akun);
   salinMerek(lokasi, akun);
   const { aset, kurang } = pindaiAset(lokasi.aset, d);
+  peringatan.push(...pasangDurasiBunyi(lokasi.aset, { adegan: d.adegan, aset }));
 
   // Simpanan lama dari proyek Remotion sebelum repo (src/generated, src/data) dipakai bila ada.
   const bacaLama = (rel) => (lokasi.lama && fs.existsSync(path.join(lokasi.lama, rel)) ? JSON.parse(fs.readFileSync(path.join(lokasi.lama, rel), 'utf8')) : null);

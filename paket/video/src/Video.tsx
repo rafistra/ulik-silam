@@ -161,7 +161,8 @@ const TeksAdegan: React.FC<{ a: AdeganLini; kunciProyek?: string | null }> = ({ 
     const rapi = (s: string) => s.replace(/\s+/g, ' ').trim();
     return m && rapi(m.join(' ')) === rapi(a.narasi) ? m : null;
   }, [a.nomor, a.narasi]);
-  const potongan = useMemo(() => manual ?? pecahSubtitle(a.narasi), [manual, a.narasi]);
+  // Adegan bunyi kunci: tanpa subtitle (bunyinya tampil sebagai Teks layar sepanjang adegan).
+  const potongan = useMemo(() => (a.bunyiKunci ? [] : manual ?? pecahSubtitle(a.narasi)), [manual, a.narasi, a.bunyiKunci]);
   const kunci = useMemo(() => {
     const k = kunciPerPotongan(potongan, a.kataKunci);
     // Ulik Malam: kata kunci episode diwarnai hanya di potongan pertama yang memuatnya (bukan di setiap kalimat).

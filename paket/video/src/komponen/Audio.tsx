@@ -11,11 +11,11 @@ const FADE_SUASANA = 15;
 /** Fade masuk dan keluar SFX di jeda sisipan, frame. */
 const FADE_JEDA = 6;
 
-/** Volume musik di frame global t: turun ke musikHening di adegan hening. */
+/** Volume musik di frame global t: turun ke musikHening di adegan hening dan adegan bunyi kunci. */
 function levelMusik(lini: Lini, t: number): number {
   let faktor = 1;
   for (const a of lini.adegan) {
-    if (!a.hening) continue;
+    if (!a.hening && !a.bunyiKunci) continue;
     const x = interpolate(t, [a.mulai - RAMPA_HENING, a.mulai, a.akhir, a.akhir + RAMPA_HENING], [0, 1, 1, 0], {
       extrapolateLeft: 'clamp',
       extrapolateRight: 'clamp',
@@ -140,7 +140,25 @@ export const LapisanAudio: React.FC<{ lini: Lini }> = ({ lini }) => {
         if (!src || !a) return null;
         // SFX yang diputar di jeda sisipan adegannya tidak diputar lagi di jadwal biasa.
         if (a.sisip.some((g) => g.sfx === s.nomor)) return null;
-        const dari = Math.max(0, Math.round(s.detik >= 0 ? a.mulai + s.detik * KANVAS.fps : a.akhir + s.detik * KANVAS.fps));
+        // Bunyi kunci: dihitung dari frame bunyinya (lini: setengah jedaHening sesudah awal adegan), dipotong di akhir adegan
+        // dengan fade pendek agar narasi adegan berikutnya masuk di atas hening.
+        const kunci = a.bunyiKunci && a.sfxKunci === s.nomor;
+        const dari = Math.max(0, Math.round(s.detik >= 0 ? (kunci ? a.narasiMulai : a.mulai) + s.detik * KANVAS.fps : a.akhir + s.detik * KANVAS.fps));
+        if (kunci) {
+          const durasi = Math.max(1, Math.min(lini.total - dari, a.akhir - dari, s.durasi != null ? Math.round(s.durasi * KANVAS.fps) : Infinity));
+          const fade = Math.min(Math.floor(durasi / 2), s.fadeKeluar ? Math.round(s.fadeKeluar * KANVAS.fps) : FADE_JEDA);
+          return (
+            <Sequence key={`s${s.nomor}`} from={dari} durationInFrames={durasi} name={`SFX ${s.nomor} ${s.bunyi} (bunyi kunci)`}>
+              <Html5Audio
+                src={src}
+                volume={(f) =>
+                  s.volume * SETELAN_AUDIO.sfx *
+                  (fade > 0 ? interpolate(f, [durasi - fade, durasi], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) : 1)
+                }
+              />
+            </Sequence>
+          );
+        }
         if (s.ulang) {
           const durasi = Math.max(1, a.akhir - dari);
           return (

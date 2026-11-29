@@ -46,6 +46,17 @@ export const bacaKonsep = () => JSON.parse(fs.readFileSync(p('konsep.json'), 'ut
 export const denganJeda = (s) => (/(\.\.\.|…)$/.test(s) ? s : s.replace(/\.$/, '') + '...');
 export const tanpaJedaAkhir = (s) => s.replace(/\.\.\.$/, '');
 
+/**
+ * Adegan yang diisi rekaman babak-N(-a|-b): adegan babak itu yang punya paragraf narator, urut; bagian a/b membagi
+ * daftar itu di tengah (a dapat yang lebih banyak). Adegan `tanpaNarator` (Ulik Malam: bunyi kunci ber-Narasi "-",
+ * dialog saja) dilewati agar paragraf sesudahnya tidak bergeser ke adegan yang salah.
+ */
+export function adeganBabak(adegan, babak, bagian = null) {
+  const semua = adegan.filter((a) => a.babak === +babak && !a.tanpaNarator);
+  const t = Math.ceil(semua.length / 2);
+  return bagian === 'a' ? semua.slice(0, t) : bagian === 'b' ? semua.slice(t) : semua;
+}
+
 export function kelompokBabak(adegan) {
   const m = new Map();
   for (const a of adegan) {
