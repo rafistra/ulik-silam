@@ -1,12 +1,20 @@
 // Memecah narasi bersih menjadi potongan subtitle: per kalimat, dan setiap potongan dijamin muat dua baris
 // pada lebar subtitle sebenarnya (diukur dengan tabel lebar huruf, bukan jumlah karakter).
-import { LEBAR_HURUF, LEBAR_LAIN, UKURAN_UKUR } from './lebar-huruf';
-import { KANVAS, TIPE, ZONA } from './merek';
+import { LEBAR_HURUF, LEBAR_HURUF_ARCHIVO, LEBAR_LAIN, LEBAR_LAIN_ARCHIVO, UKURAN_UKUR } from './lebar-huruf';
+import { AKUN, KANVAS, TIPE, ZONA, type Akun } from './merek';
 
 const IDEAL = 38;
 /** Lebar kolom subtitle (kiri = kanan = zona kanan), disisakan 1,5% untuk kerning dan pembulatan. Dibaca saat dipakai (token per akun). */
 const lebarBaris = () => (KANVAS.lebar - 2 * ZONA.kanan) * 0.985;
-const lebar = (s: string) => [...s].reduce((t, c) => t + (LEBAR_HURUF[c] ?? LEBAR_LAIN), 0) * (TIPE.subtitle.fontSize / UKURAN_UKUR);
+/** Tabel lebar huruf subtitle per akun (Silam: Plus Jakarta Sans 700; Malam: Archivo 700). */
+const TABEL_LEBAR: Record<Akun, { huruf: Record<string, number>; lain: number }> = {
+  'ulik-silam': { huruf: LEBAR_HURUF, lain: LEBAR_LAIN },
+  'ulik-malam': { huruf: LEBAR_HURUF_ARCHIVO, lain: LEBAR_LAIN_ARCHIVO },
+};
+const lebar = (s: string) => {
+  const t = TABEL_LEBAR[AKUN];
+  return [...s].reduce((n, c) => n + (t.huruf[c] ?? t.lain), 0) * (TIPE.subtitle.fontSize / UKURAN_UKUR);
+};
 
 /** Muat paling banyak dua baris bila dibungkus per kata seperti browser (bungkus serakah = jumlah baris minimum). */
 export function muatDuaBaris(s: string): boolean {

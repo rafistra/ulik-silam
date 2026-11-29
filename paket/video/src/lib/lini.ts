@@ -1,4 +1,4 @@
-// Lini waktu video: adegan (durasi dari rekaman narasi), kartu Ulikan.
+// Lini waktu video: adegan (durasi dari rekaman narasi), kartu akhir (Ulik Silam: kartu Ulikan; Ulik Malam: kartu penutup).
 import { ADEGAN, KANVAS, KARTU } from './merek';
 import { ADEGAN_TERPAKAI, type AdeganTerpakai } from './data';
 import { GELAP_SESUDAH, KEJUTAN, SISIP_JEDA } from '../data/setelan';

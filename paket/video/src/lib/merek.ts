@@ -56,6 +56,9 @@ export interface Merek {
     padding: number;
     sudut: number;
     tebalGaris: number;
+    /** Garis penanda di atas isi kartu (Malam: garis bara 96 × 4, lalu jarakGaris tambahan sebelum label). Silam: 0 (tidak dipakai). */
+    lebarGaris: number;
+    jarakGaris: number;
     jarak: number;
     tanda: number;
     tinggiWordmark: number;
@@ -68,6 +71,9 @@ export interface Merek {
    */
   EFEK: { BUTIRAN_FILM: number; TEPI_GELAP: number };
 }
+
+/** Opacity overlay ButiranFilm per satuan kekuatan BUTIRAN_FILM (Efek.tsx). */
+export const BUTIRAN_PER_KUAT = 0.18;
 
 const HURUF_SILAM = {
   serif: '"Cormorant Garamond", Georgia, "Times New Roman", serif',
@@ -133,6 +139,8 @@ export const MEREK_SILAM: Merek = {
     padding: 48,
     sudut: 20,
     tebalGaris: 2,
+    lebarGaris: 0,
+    jarakGaris: 0,
     jarak: 32,
     tanda: 88,
     tinggiWordmark: 96,
@@ -168,10 +176,13 @@ export const MEREK_MALAM: Merek = {
   },
   /** pendar-mata. */
   CAHAYA: '0 0 48px 6px #C8312B59',
-  /** Turunan, bukan token: pendar-mata sebagai filter, dua lapis seperti Ulik Silam, radius diskalakan 48/64. */
-  CAHAYA_FILTER: 'drop-shadow(0 0 18px #C8312B59) drop-shadow(0 0 48px #C8312B59)',
-  /** Turunan, bukan token: warna latar dengan alfa CC seperti Ulik Silam. Bayangan teks gelap selalu menyala (README Subtitle sistem desain). */
-  BAYANGAN_TEKS: '0 2px 12px #0C0D10CC',
+  /** pendar-mata sebagai filter, persis kelas `.um-pendar` di components/bundle.css sistem desain Ulik Malam. */
+  CAHAYA_FILTER: 'drop-shadow(0 0 18px #C8312B8C) drop-shadow(0 0 48px #C8312B59)',
+  /**
+   * Bayangan teks subtitle dan judul sampul, persis `.um-subtitle`/`.um-judul-sampul` di components/bundle.css sistem desain.
+   * Bayangan teks gelap selalu menyala (README Subtitle sistem desain).
+   */
+  BAYANGAN_TEKS: '0 2px 16px #0C0D10E6',
   HURUF: HURUF_MALAM,
   TIPE: {
     judulSampul: { fontFamily: HURUF_MALAM.judul, fontSize: 124, lineHeight: '124px', fontWeight: 500, textTransform: 'uppercase' },
@@ -184,11 +195,32 @@ export const MEREK_MALAM: Merek = {
   },
   ZONA: ZONA_SAMA,
   ADEGAN: ADEGAN_SAMA,
-  // Kartu penutup 3,5 dtk. Tata letaknya disusun komponen KartuPenutup; kunci selain durasi, peredup (redup-jejak),
-  // jarak (space-3), dan tanda (120 px) sementara mengikuti Ulik Silam.
-  KARTU: { ...MEREK_SILAM.KARTU, durasi: 105, peredup: 0.8, jarak: 32, tanda: 120 },
-  /** tepi-gelap 0,85 selalu menyala; butiran film (derau) bawaan 1. */
-  EFEK: { BUTIRAN_FILM: 1, TEPI_GELAP: 0.85 },
+  // Kartu penutup Bersambung/Jejak 3,5 dtk (README KartuBersambung/KartuJejak dan `.um-jejak` di components/bundle.css):
+  // tanpa kotak, isi mulai 600 px dari atas, garis bara 96 × 4 (+16 px), jarak antar blok space-3, peredup redup-jejak 0,8,
+  // blur 8 px, tanda Nyala Pucat 120 px 520 px dari bawah, tanpa wordmark, memudar ke latar di 1 detik terakhir.
+  // Pewaktuan masuk (peredup, naik) sama dengan kartu Ulik Silam.
+  KARTU: {
+    durasi: 105,
+    peredup: 0.8,
+    blur: 8,
+    framePeredup: 15,
+    frameMasuk: 12,
+    naik: 24,
+    pudarAkhir: 30,
+    atas: 600,
+    padding: 0,
+    sudut: 0,
+    tebalGaris: 4,
+    lebarGaris: 96,
+    jarakGaris: 16,
+    jarak: 32,
+    tanda: 120,
+    tinggiWordmark: 0,
+    jarakLogo: 0,
+    logoDariBawah: 520,
+  },
+  /** tepi-gelap 0,85 selalu menyala; derau 0,06 = opacity ButiranFilm, jadi kekuatan 0,06 / BUTIRAN_PER_KUAT (= 1/3). */
+  EFEK: { BUTIRAN_FILM: 0.06 / BUTIRAN_PER_KUAT, TEPI_GELAP: 0.85 },
 };
 
 const SEMUA_MEREK: Record<Akun, Merek> = { 'ulik-silam': MEREK_SILAM, 'ulik-malam': MEREK_MALAM };
