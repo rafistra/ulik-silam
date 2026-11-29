@@ -68,6 +68,7 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
   const RE_BUNYI_KUNCI = /\*\*Bunyi kunci\.?\*\*[.;]?\s*/;
   const RE_PENAMPAKAN = /\*\*Penampakan(?:\s*[:·(–-]?\s*(tanda|sekilas|jelas)\)?)?\.?\*\*(?:\s*(?:[:(·–-]\s*)?(tanda|sekilas|jelas)\)?)?[.;:]?\s*/i;
   // Dialog: kalimat tersendiri `Nama: "kalimat"` (nama 1–3 kata berhuruf kapital), di awal kolom atau setelah akhir kalimat.
+  const adeganKutipanTengah = new Set(); // adegan dengan dialog/kutipan di tengah kalimat narator
   const RE_DIALOG = /((?:\[[a-z][a-z ]*\]\s*)?)(\p{Lu}[\p{L}'’.-]*(?:\s+\p{Lu}[\p{L}'’.-]*){0,2}):\s*["“]([^"”]*)["”]/gu;
   const adaIsi = (s) => bersihkanTag(s).replace(/[\s.…,;:!?-]+/g, '') !== '';
   /** Pisahkan kolom Narasi menjadi teks narator dan dialog; posisi awal/akhir/penuh, dialog di tengah = masalah. */
@@ -95,6 +96,20 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
       if (adaSebelum && adaSesudah) masalah.push(`Adegan ${no}: dialog ${p.tokoh} di tengah narasi narator; dialog harus di awal atau akhir narasi adegan, atau menjadi adegan sendiri.`);
       dialog.push({ tokoh: p.tokoh, teks: p.teks, posisi: adaSebelum ? 'akhir' : adaSesudah ? 'awal' : 'penuh' });
     });
+    // Tanda kutip ganda di teks narator berarti dialog yang tidak berdiri sebagai kalimat sendiri
+    // (mis. `Dinda berbisik: "..."` atau `Lalu Dinda: "..." dari luar`). Ditolak, bukan dibacakan narator.
+    // Aturan: di Ulik Malam, tanda kutip ganda hanya untuk dialog; kutipan yang dibacakan narator ditulis tanpa tanda kutip.
+    for (const p of potongan) {
+      if (p.jenis !== 'narator') continue;
+      const km = p.teks.match(/[^.!?…"“”\]]*["“”][^"“”]*["“”]?/);
+      if (km) {
+        adeganKutipanTengah.add(+no);
+        masalah.push(
+          `Adegan ${no}: dialog atau kutipan di tengah kalimat narator ("${km[0].trim()}"); dialog ditulis sebagai kalimat tersendiri Nama: "kalimat" di awal atau akhir narasi adegan, kutipan yang dibacakan narator tanpa tanda kutip.`,
+        );
+        break;
+      }
+    }
     const narator = potongan
       .filter((p) => p.jenis === 'narator')
       .map((p) => p.teks.trim())
@@ -698,7 +713,9 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
       else terpakai.add(k);
     }
     dialogTokoh.forEach((r, i) => {
-      if (!terpakai.has(i)) masalah.push(`Dialog tokoh: baris adegan ${r.adegan} (${r.tokoh}: "${r.kalimat}") tidak ada di kolom Narasi naskah.`);
+      if (terpakai.has(i)) return;
+      if (adeganKutipanTengah.has(r.adegan)) masalah.push(`Dialog tokoh: baris adegan ${r.adegan} (${r.tokoh}: "${r.kalimat}") tidak terbaca sebagai dialog karena berada di tengah kalimat narator.`);
+      else masalah.push(`Dialog tokoh: baris adegan ${r.adegan} (${r.tokoh}: "${r.kalimat}") tidak ada di kolom Narasi naskah.`);
     });
     if (bagian('Dialog tokoh', 3))
       for (const t of new Set(dialogNaskah.map((d) => d.tokoh)))
