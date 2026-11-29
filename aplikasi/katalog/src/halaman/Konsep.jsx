@@ -313,6 +313,7 @@ function Naskah({ data, aktif, lompat }) {
           </h2>
           {daftar.map((a) => {
             const prompt = k.promptAdegan?.[a.nomor]?.prompt;
+            const gerak = k.promptGerak?.[a.nomor];
             const il = data.aset.adegan[a.nomor]?.ilustrasi;
             return (
               <article key={a.nomor} className={`adegan${aktif === a.nomor ? ' aktif' : ''}`} onClick={() => lompat(a)}>
@@ -325,6 +326,7 @@ function Naskah({ data, aktif, lompat }) {
                     {a.hening && <span className="pil pelita">Momen hening</span>}
                     {a.epilog && <span className="pil pelita">Epilog</span>}
                     {a.peta && <span className="pil pelita">Peta animasi</span>}
+                    {gerak && <span className="pil pelita">Klip video</span>}
                     <span className="redup kecil">{a.kata} kata</span>
                   </div>
                   <p className="narasi">
@@ -341,7 +343,7 @@ function Naskah({ data, aktif, lompat }) {
                   {a.teksLayar?.length > 0 && <p className="kecil">Teks layar: {a.teksLayar.join(' / ')}</p>}
                   {a.suara && <p className="redup kecil">Suara: {a.suara}</p>}
                   <details onClick={(e) => e.stopPropagation()}>
-                    <summary>Visual, prompt Gemini, dan prompt Flow</summary>
+                    <summary>{gerak ? 'Visual, prompt Gemini, prompt Flow, dan gerak klip' : 'Visual, prompt Gemini, dan prompt Flow'}</summary>
                     <p className="kecil" style={{ margin: '8px 0' }}>
                       {a.visual}
                     </p>
@@ -351,6 +353,17 @@ function Naskah({ data, aktif, lompat }) {
                         <div style={{ marginTop: 8 }}>
                           <Salin teks={prompt} label="Salin prompt Gemini" />{' '}
                           {flowPer[a.nomor] && <Salin teks={flowPer[a.nomor].teks} label={`Salin prompt Flow${flowPer[a.nomor].aset.length ? ` (${flowPer[a.nomor].aset.join(', ')})` : ''}`} />}
+                        </div>
+                      </>
+                    )}
+                    {gerak && (
+                      <>
+                        <p className="kecil" style={{ margin: '12px 0 8px' }}>
+                          Gerak klip (Flow, Frames to Video, ilustrasi adegan {a.nomor} sebagai frame awal){gerak.alasan ? `: ${gerak.alasan}` : ''}
+                        </p>
+                        <pre className="prompt">{gerak.prompt}</pre>
+                        <div style={{ marginTop: 8 }}>
+                          <Salin teks={gerak.prompt} label="Salin prompt gerak" />
                         </div>
                       </>
                     )}

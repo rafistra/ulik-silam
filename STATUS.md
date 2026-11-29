@@ -2,7 +2,7 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-11-28 · 79 proyek
+Diperbarui: 2026-11-29 · 79 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |

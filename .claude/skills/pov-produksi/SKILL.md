@@ -146,6 +146,8 @@ Cari di `pustaka/` (status `disetujui`) tokoh, musik, dan SFX yang cocok dengan 
 
 `npm run render -- <slug> --cek` dan tab Aset di katalog menyebut nama persis setiap berkas yang belum ada. Ekstensi bebas.
 
+Klip dari gerak klip (`**Gerak klip · Adegan <n>:**` di KONSEP.md, prompt-nya di tab Naskah): Rafi membuatnya di Google Flow (Frames to Video) dengan ilustrasi adegan yang sudah disetujui sebagai frame awal. Hasil mentah disimpan di `ilustrasi/asli/adegan-NN-asli.mp4`; yang dipakai disimpan sebagai `ilustrasi/adegan-NN.mp4` (dipotong atau dibalik dengan ffmpeg bila perlu), dan gambarnya tetap disimpan sebagai cadangan. Sebelum render, bandingkan frame klip dengan ilustrasinya: bila wajah atau busana bergeser, pindahkan klipnya ke `ilustrasi/asli/` agar adegan kembali memakai gambar.
+
 ### 2.4 Setelan per video (`proyek/<slug>/setelan.json`)
 
 Opsional. Kuncinya sama dengan nama di `paket/video/src/data/setelan.ts`, dan yang tidak diisi memakai bawaan. Yang paling sering dipakai:
@@ -280,6 +282,7 @@ Format ini dihasilkan skill genre (misalnya pov-sejarah) dan harus identik denga
 6. `## Prompt ilustrasi untuk Gemini` berisi:
    - `### Lembar karakter` dengan setiap lembar sebagai baris `**Lembar karakter · <Nama tokoh>**` diikuti satu blok kode prompt; nama tokoh unik dan ditulis persis sama di prompt adegan yang merujuknya (label lama `**0A · <Nama tokoh>**` dari kontrak v1 tetap diterima);
    - setiap adegan sebagai baris `**Adegan <n> · Narasi (<m:ss–m:ss>):** <narasi>` diikuti satu blok kode prompt; subjudul babak di antaranya boleh ada.
+   - opsional, tepat setelah blok prompt adegan yang dijadikan klip video: baris `**Gerak klip · Adegan <n>:** <alasan>` diikuti satu blok kode prompt gerak (bahasa Inggris, tanpa baris penutup); paling banyak 4 adegan, dibaca sebagai `promptGerak` dan tampil di tab Naskah katalog.
    - Setiap blok kode prompt diakhiri baris penutup dari bagian Gaya visual.
 6a. `## Peta animasi` (opsional; v1.4, diperluas di v1.5) untuk adegan yang kolom `Bidikan dan visual`-nya memuat `**Peta animasi**`. Satu subjudul per adegan peta, `### Adegan <n>`, berisi:
    - baris `**Bingkai:** <bujur barat>–<bujur timur> BT, <lintang selatan>–<lintang utara> LU` dalam derajat desimal (lintang selatan dan bujur barat ditulis negatif);

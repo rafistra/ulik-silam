@@ -221,6 +221,7 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
   // ---------- prompt ----------
   const lembarKarakter = [];
   const promptAdegan = {};
+  const promptGerak = {};
   {
     const b = bagian('Prompt ilustrasi untuk Gemini');
     if (b) {
@@ -231,6 +232,16 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
           const k = blokKodeSetelah(b.isi, i);
           if (!k) masalah.push(`Lembar karakter ${m[1]} tanpa blok kode.`);
           else lembarKarakter.push({ nama: m[1].trim(), prompt: k.isi.trim() });
+          continue;
+        }
+        m = b.isi[i].match(/^\*\*Gerak klip · Adegan (\d+):\*\*\s*(.*)$/);
+        if (m) {
+          const k = blokKodeSetelah(b.isi, i);
+          if (!k) masalah.push(`Gerak klip adegan ${m[1]} tanpa blok kode.`);
+          else {
+            if (promptGerak[m[1]]) masalah.push(`Gerak klip adegan ${m[1]} ganda.`);
+            promptGerak[+m[1]] = { alasan: m[2].trim(), prompt: k.isi.trim() };
+          }
           continue;
         }
         m = b.isi[i].match(/^\*\*Adegan (\d+) · Narasi \(([^)]*)\):\*\*\s*(.*)$/);
@@ -258,6 +269,9 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     lembarKarakter.forEach((l) => cekPenutup(`lembar karakter ${l.nama}`, l.prompt));
     Object.entries(promptAdegan).forEach(([n, p]) => cekPenutup(`adegan ${n}`, p.prompt));
   }
+  for (const n of Object.keys(promptGerak))
+    if (!promptAdegan[n]) masalah.push(`Gerak klip adegan ${n} tidak punya prompt adegan.`);
+  if (Object.keys(promptGerak).length > 4) peringatan.push(`${Object.keys(promptGerak).length} adegan bertanda klip; disarankan paling banyak 4.`);
   for (const a of adegan) {
     const p = promptAdegan[a.nomor];
     if (p && bersihkanTag(p.narasi) !== a.narasi) peringatan.push(`Adegan ${a.nomor}: narasi di baris prompt berbeda dari kolom Narasi (kolom Narasi yang dipakai).`);
@@ -599,6 +613,7 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     adegan,
     lembarKarakter,
     promptAdegan,
+    promptGerak,
     suara,
     narasiLengkap,
     cueMusik,

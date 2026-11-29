@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Buruh Minyak di Sangasanga 1947 |
 | Slug | pov-buruh-minyak-sangasanga |
-| Versi | v2 · 2026-11-07 |
+| Versi | v3 · 2026-11-29 |
 | Lapisan | Sejarah |
 | Latar | Sangasanga, Kutai Kartanegara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -143,6 +143,13 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+**Gerak klip · Adegan 1:** hook; balok pompa mengangguk dan nyala lentera mengecil saat diredupkan
+
+```
+The ironwood walking beam of the pumping unit nods slowly up and down and the canvas belt keeps turning; the left hand turns the lantern wick down and the amber flame shrinks and flickers. Far ahead the pale barracks lights shimmer faintly through the tree trunks. Very slow camera push-in toward the barracks.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no morphing.
+```
+
 **Adegan 2 · Narasi (0:08–0:19):** Kamu perantau dari Jawa. Tiap hari kamu merawat pompa yang mengangguk siang malam. Tapi tiap tetes minyaknya milik perusahaan Belanda.
 
 ```
@@ -199,6 +206,13 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+**Gerak klip · Adegan 5:** puncak babak 1; kain bendera berkibar di angin pagi
+
+```
+The torn blue strip twists and flutters in the morning wind while the red-over-white cloth lifts and billows as the two older men pull the halyard a little; in the crowd a few raised fists pump once and heads tilt upward. Static camera with a very slow tilt up toward the pole top.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no morphing.
+```
+
 **Adegan 6 · Narasi (0:49–1:01):** Beberapa jam kemudian, kapal Belanda pertama datang. Tembakan pecah di muara, dan mereka mundur. Tapi kapal yang mundur biasanya kembali... tidak sendirian.
 
 ```
@@ -252,6 +266,13 @@ Avoid parang batik pattern, modern hard hats, high-visibility vests, modern stee
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip · Adegan 9:** momen tegang; kabut bergerak dan kapal meluncur pelan di sungai
+
+```
+Fog drifts slowly across the river and droplets fall from the nipa fronds as the hands hold them apart, the fronds trembling slightly. Far out on the water the grey landing ship glides forward very slowly, its thin bow wave spreading and the red-over-white flag fluttering on the mast. Static camera, almost no camera movement.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no morphing.
 ```
 
 ### Babak 4: Bendera di tiang kapal
@@ -651,6 +672,7 @@ Semua gambar di bawah belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gem
 | --- | --- | --- | --- |
 | v1 | 2026-11-07 | Konsep awal | - |
 | v2 | 2026-11-07 | Riset susulan (Tahap R). Sumber kedua ditemukan untuk bangsal buruh, 73 nama di tugu, lama penguasaan "tiga hari", kapal berbendera merah putih, dan angka 200 lawan 350 (kaltimnow, detikKalimantan, Diskominfo Kaltim, klausa, Wikipedia ID). Konflik jam (06.00 atau 09.00), tanggal mulai (26 atau 27), dan tanggal jatuhnya kota (29 atau 30) dicatat lebih lengkap; narasi tetap tidak menyebutnya. Visual adegan 5 diganti dari kantor perusahaan ke kantor douane di Muara; tahun 1928 dihapus dari prompt adegan 16. Catatan akurasi visual, Analisis konsep (jejak arsip Nationaal Archief), dan Sumber diperbarui; tabel referensi visual ditambahkan. Narasi, hook, deskripsi tokoh baku, dan tangan baku tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
+| v3 | 2026-11-29 | Gerak klip video untuk adegan 1, 5, dan 9 (image-to-video dari ilustrasinya; 2B.2a). Narasi, prompt ilustrasi, dan audio tidak berubah | Belum ada aset; klip dibuat setelah ilustrasi adegan 1, 5, dan 9 disetujui |
 
 ## Sumber
 

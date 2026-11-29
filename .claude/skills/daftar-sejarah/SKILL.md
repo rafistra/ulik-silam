@@ -512,6 +512,28 @@ Aspect ratio: 9:16
 
 Isi contoh-contoh ini (busana, arsitektur, bentuk benteng, pakaian figuran) tetap harus diriset ulang untuk setiap video; jangan disalin sebagai fakta.
 
+### 2B.2a Gerak klip video (opsional)
+
+Sebagian adegan boleh dijadikan klip video pendek dari ilustrasinya sendiri (image-to-video: Google Flow, Frames to Video, ilustrasi adegan sebagai frame awal). Wajah, busana, dan latar sudah terkunci di frame awal, jadi konsistensi tetap terjaga; prompt hanya menambah gerak.
+
+- Pilih paling banyak 4 adegan per video, hanya bila gerak menambah sesuatu: adegan 1 (hook), puncak atau kejutan, dan satu momen suasana. Adegan dengan banyak tokoh, tokoh yang harus berjalan jauh atau menoleh penuh, gerak tangan rumit, teks di gambar, atau peta animasi tetap gambar.
+- Tulis tepat di bawah blok prompt adegan itu: baris `**Gerak klip · Adegan <n>:** <alasan singkat dalam Bahasa Indonesia>` diikuti satu blok kode prompt gerak.
+- Prompt gerak dalam bahasa Inggris, 2 sampai 4 kalimat, dan hanya menjelaskan gerak, bukan isi gambar (menjelaskan ulang isi gambar membuat generator menggambar ulang dan detail bergeser). Urutannya:
+  1. Gerak unsur kecil: api, asap, kabut, kain, rambut, air, daun, hujan, debu, kedip mata, napas, bibir yang bergerak pelan.
+  2. Gerak tokoh yang kecil dan sesuai naskah (menunduk, mengangkat tangan sedikit, menoleh sedikit); bidikan A: tangan "kamu" bergerak pelan di tempatnya.
+  3. Kamera: satu gerak pelan (very slow push-in, slight pan, static). Ken Burns di Remotion tetap berjalan di atas klip, jadi kamera di klip jangan cepat.
+  4. Momen kunci di 2 sampai 3 detik pertama, karena hanya sepanjang adegan yang terlihat.
+  5. Kalimat penjaga, persis: "Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no morphing."
+- Prompt gerak tidak memakai baris penutup Gemini (Aturan tetap 1 hanya untuk prompt ilustrasi).
+- Cara pakai untuk Rafi: buat ilustrasi adegan dulu sampai disetujui, unggah sebagai frame awal di Flow, tempel prompt gerak, lalu pilih hasil yang wajah dan busananya tidak berubah. Klip yang wajahnya bergeser ditolak walaupun geraknya bagus; adegan itu tetap gambar.
+
+Contoh:
+
+```
+The oil lamp flame flickers and leans in a faint draft, thin smoke curling upward; the old woman's lips move in a silent prayer and her sleeve stirs slightly. Very slow camera push-in toward her face.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no morphing.
+```
+
 ### 2B.3 Suara narator dan musik
 
 **Suara narator (ElevenLabs)**
@@ -761,6 +783,7 @@ Format ini dibaca otomatis oleh skill pov-produksi dan harus identik dengan kont
 6. `## Prompt ilustrasi untuk Gemini` berisi:
    - `### Lembar karakter` dengan setiap lembar sebagai baris `**Lembar karakter · <Nama tokoh>**` diikuti satu blok kode prompt; nama tokoh unik dan ditulis persis sama di prompt adegan yang merujuknya (label lama `**0A · <Nama tokoh>**` dari kontrak v1 tetap diterima);
    - setiap adegan sebagai baris `**Adegan <n> · Narasi (<m:ss–m:ss>):** <narasi>` diikuti satu blok kode prompt; subjudul babak di antaranya boleh ada.
+   - opsional, tepat setelah blok prompt adegan yang dijadikan klip video: baris `**Gerak klip · Adegan <n>:** <alasan>` diikuti satu blok kode prompt gerak (bahasa Inggris, tanpa baris penutup); paling banyak 4 adegan, dibaca sebagai `promptGerak` dan tampil di tab Naskah katalog.
    - Setiap blok kode prompt diakhiri baris penutup dari bagian Gaya visual.
 6a. `## Peta animasi` (opsional; v1.4, diperluas di v1.5) untuk adegan yang kolom `Bidikan dan visual`-nya memuat `**Peta animasi**`. Satu subjudul per adegan peta, `### Adegan <n>`, berisi:
    - baris `**Bingkai:** <bujur barat>–<bujur timur> BT, <lintang selatan>–<lintang utara> LU` dalam derajat desimal (lintang selatan dan bujur barat ditulis negatif);
