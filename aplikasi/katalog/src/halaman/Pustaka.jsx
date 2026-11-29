@@ -1,5 +1,5 @@
-import React, { useMemo, useState } from 'react';
-import { useData, kirim, toast, Memuat, Salin } from '../komponen.jsx';
+import React, { useEffect, useMemo, useState } from 'react';
+import { useData, useAkun, kirim, toast, Memuat, Salin } from '../komponen.jsx';
 
 const JENIS = [
   ['tokoh', 'Tokoh'],
@@ -17,9 +17,16 @@ export default function Pustaka({ cari, jenisAwal }) {
   const { data: proyek } = useData('/api/proyek');
   const [jenis, setJenis] = useState(jenisAwal || 'tokoh');
   const [status, setStatus] = useState('');
+  const [akunPilih] = useAkun();
+  // Saringan "dipakai di akun": bawaan mengikuti pemilih akun di kepala, bisa diganti di sini.
+  const [akun, setAkun] = useState(akunPilih === 'semua' ? '' : akunPilih);
+  useEffect(() => setAkun(akunPilih === 'semua' ? '' : akunPilih), [akunPilih]);
   const [buka, setBuka] = useState(null);
 
   const judulProyek = useMemo(() => Object.fromEntries((proyek || []).map((p) => [p.slug, p.judul])), [proyek]);
+  const akunProyek = useMemo(() => Object.fromEntries((proyek || []).map((p) => [p.slug, p.akun || 'ulik-silam'])), [proyek]);
+  /** Akun yang memakai kartu ini, dihitung dari proyek di dipakai_di. */
+  const akunKartu = (a) => new Set((a.dipakai_di || []).map((s) => akunProyek[s]).filter(Boolean));
   const hasil = useMemo(() => {
     if (!data) return [];
     const q = norm(cari);
@@ -27,9 +34,10 @@ export default function Pustaka({ cari, jenisAwal }) {
       (a) =>
         a.jenis === jenis &&
         (!status || a.status === status) &&
+        (!akun || akunKartu(a).has(akun)) &&
         (!q || norm([a.id, a.judul, a.era, a.wilayah, a.deskripsi, a.prompt, ...(a.dipakai_di || []).map((s) => judulProyek[s] || s)].join(' ')).includes(q)),
     );
-  }, [data, jenis, status, cari, judulProyek]);
+  }, [data, jenis, status, cari, judulProyek, akun, akunProyek]);
 
   if (!data) return <Memuat galat={galat} />;
   const hitung = (j) => data.filter((a) => a.jenis === j).length;
@@ -83,6 +91,16 @@ export default function Pustaka({ cari, jenisAwal }) {
             <option value="draf">Draf</option>
             <option value="disetujui">Disetujui</option>
             <option value="usang">Usang</option>
+          </select>
+        </div>
+        <div>
+          <label htmlFor="p-akun" className="label">
+            Dipakai di akun
+          </label>
+          <select id="p-akun" value={akun} onChange={(e) => setAkun(e.target.value)}>
+            <option value="">Semua</option>
+            <option value="ulik-silam">Ulik Silam</option>
+            <option value="ulik-malam">Ulik Malam</option>
           </select>
         </div>
         <div style={{ flex: '1 1 24px' }} />

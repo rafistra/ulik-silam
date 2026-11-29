@@ -108,8 +108,14 @@ Diperbarui: 2026-11-30 · 81 proyek
 
 ## Ulik Malam
 
+### Seri
+
+| Seri | Jenis | Template | Episode berproyek | Status |
+| --- | --- | --- | --- | --- |
+| Kos Putri (`seri/kos-putri`) | Urban Legend | A · Aturan | 2 dari 3 | berjalan |
+
 ### Naskah terverifikasi
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| malam-kos-putri-2-ketukan | Ketukan Lewat Tengah Malam | POV | Kos Putri | - | - | - |
+| malam-kos-putri-2-ketukan | Ketukan Lewat Tengah Malam | POV | Kos Putri · Ep 2/3 | - | - | - |

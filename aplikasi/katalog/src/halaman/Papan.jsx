@@ -6,6 +6,8 @@ export default function Papan() {
   const { data, galat, muatUlang } = useData('/api/proyek');
   const [akun] = useAkun();
   const [seri, setSeri] = useState('');
+  // Ide seri (seri/ tanpa proyek episode) tampil di Bank ide; tidak dimuat untuk akun Ulik Silam.
+  const { data: daftarSeriIde } = useData(akun === 'ulik-silam' ? null : '/api/seri');
   const [seret, setSeret] = useState(null);
   const [di, setDi] = useState(null);
   if (!data || !info) return <Memuat galat={galat} />;
@@ -25,6 +27,8 @@ export default function Papan() {
   const malam = akun === 'ulik-malam';
   const daftarSeri = [...new Map(data.filter((p) => p.akun === 'ulik-malam' && p.seri).map((p) => [p.seri, p.seriNama || p.seri])).entries()].sort((a, b) => a[1].localeCompare(b[1], 'id'));
   const tampil = data.filter((p) => cocokAkun(p, akun) && (!malam || !seri || p.seri === seri));
+  const ideSeri = akun === 'ulik-silam' ? [] : (daftarSeriIde || []).filter((s) => s.episodeAda === 0 && (!malam || !seri || s.slug === seri));
+  for (const s of daftarSeriIde || []) if (!daftarSeri.some(([x]) => x === s.slug)) daftarSeri.push([s.slug, s.nama]);
 
   return (
     <>
@@ -33,7 +37,9 @@ export default function Papan() {
           <h1>Papan produksi</h1>
           <p className="redup">Geser kartu ke kolom lain, atau pilih tahapnya di kartu. Yang diubah hanya proyek.yaml; commit tetap manual.</p>
         </div>
-        <p className="redup kecil">{tampil.length} proyek</p>
+        <p className="redup kecil">
+          {tampil.length} proyek{ideSeri.length ? ` · ${ideSeri.length} ide seri` : ''}
+        </p>
         {malam && daftarSeri.length > 0 && (
           <div className="saring-kanan">
             <label htmlFor="papan-seri" className="label">
@@ -109,7 +115,19 @@ export default function Papan() {
                   </select>
                 </a>
               ))}
-              {isi.length === 0 && <p className="kosong kecil">Belum ada proyek</p>}
+              {t === 'Bank ide' &&
+                ideSeri.map((s) => (
+                  <a key={`seri-${s.slug}`} className="kartu-papan malam ide-seri" href={`#/seri/${s.slug}`}>
+                    {akun === 'semua' && <LencanaAkun akun="ulik-malam" />}
+                    <span className="label-seri">IDE SERI · {s.jumlah || '?'} EPISODE</span>
+                    <span className="jdl">{s.nama}</span>
+                    <span className="baris-chip">
+                      <JenisCerita nama={s.jenis} />
+                    </span>
+                    <span className="redup kecil">Belum ada proyek episode. Buka halaman seri untuk membuat episode.</span>
+                  </a>
+                ))}
+              {isi.length === 0 && !(t === 'Bank ide' && ideSeri.length) && <p className="kosong kecil">Belum ada proyek</p>}
             </section>
           );
         })}

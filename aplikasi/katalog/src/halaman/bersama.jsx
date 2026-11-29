@@ -19,6 +19,11 @@ export function JudulProyek({ slug, meta: m, konsep: k }) {
                 {labelSeri({ seriNama: k.seri.nama, episode: m.episode ?? k.seri.episode, seriTotal: k.seri.total })}
               </a>
             )}
+            {!k?.seri && m.seri && (
+              <a className="label-seri" href={`#/seri/${m.seri}`}>
+                {`${m.seri} · EP ${m.episode ?? '?'}`}
+              </a>
+            )}
             <span className="pil">{m.tahap}</span>
             {m.format && <span className="pil">{m.format}</span>}
             {k?.versi && <span className="pil">{k.versi}</span>}

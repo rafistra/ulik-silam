@@ -1,0 +1,10 @@
+nama: "Kos Putri"
+slug: kos-putri
+jenis: "Urban Legend"
+template: "A · Aturan"
+jumlah: 3
+sudutPandang: Narator
+warna: {"nama": "Hijau pucat lampu neon lorong", "contoh": ["#b9dcc0", "#6f8c86", "#2a3330", "#121615"]}
+motifBunyi: "Tiga ketukan pelan berjarak sama"
+tokohBaku: ["Sari", "Dinda", "Bu Kos"]
+status: berjalan

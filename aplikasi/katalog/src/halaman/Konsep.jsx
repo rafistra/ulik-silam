@@ -347,6 +347,7 @@ function Naskah({ data, aktif, lompat }) {
   }, [k]);
   return (
     <>
+      {data.petaKail?.length > 0 && <PetaKail kail={data.petaKail} adegan={k.adegan} lompat={lompat} />}
       {flow.adegan.length > 0 && <BlokFlow flow={flow} />}
       {Object.entries(perBabak).map(([b, daftar]) => (
         <div key={b} style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
@@ -424,6 +425,69 @@ function Naskah({ data, aktif, lompat }) {
         </div>
       ))}
     </>
+  );
+}
+
+/** Ulik Malam: peta kail sebagai garis waktu; rentang lebih dari 15 detik tanpa kail ditandai (skill: setiap 10–15 detik ada yang baru). */
+const BATAS_KAIL = 15;
+function PetaKail({ kail, adegan, lompat }) {
+  const akhirAdegan = (a) => {
+    const m = (a.waktu || '').match(/(\d+):(\d{2})\s*$/);
+    return m ? +m[1] * 60 + +m[2] : 0;
+  };
+  const akhir = Math.max(...adegan.map(akhirAdegan), ...kail.map((x) => x.detik || 0), 1);
+  const titik = kail.filter((x) => x.detik != null).sort((a, b) => a.detik - b.detik);
+  const rentang = [];
+  titik.forEach((x, i) => {
+    const sampai = i + 1 < titik.length ? titik[i + 1].detik : akhir;
+    rentang.push({ dari: x.detik, sampai, lebih: sampai - x.detik > BATAS_KAIL });
+  });
+  if (titik.length && titik[0].detik > BATAS_KAIL) rentang.unshift({ dari: 0, sampai: titik[0].detik, lebih: true });
+  const lebih = rentang.filter((r) => r.lebih);
+  const pct = (d) => `${(100 * d) / akhir}%`;
+  const adeganDari = (teks) => adegan.find((a) => a.nomor === +String(teks).match(/\d+/)?.[0]);
+  return (
+    <div className="blok">
+      <h2 className="label">Peta kail</h2>
+      <div className="peta-kail" role="img" aria-label={`Garis waktu ${mmss(akhir)} dengan ${titik.length} kail`}>
+        {rentang.map((r, i) => (
+          <span key={i} className={`rentang${r.lebih ? ' lebih' : ''}`} style={{ left: pct(r.dari), width: pct(r.sampai - r.dari) }} />
+        ))}
+        {titik.map((x, i) => (
+          <button
+            key={i}
+            type="button"
+            className="kail"
+            style={{ left: pct(x.detik) }}
+            title={`${x.teksDetik} · ${x.kail}: ${x.isi}`}
+            onClick={() => {
+              const a = adeganDari(x.adegan);
+              if (a) lompat(a);
+            }}
+          >
+            <span className="sr">
+              {x.teksDetik} {x.kail}
+            </span>
+          </button>
+        ))}
+        <span className="skala kiri">0:00</span>
+        <span className="skala kanan">{mmss(akhir)}</span>
+      </div>
+      <ol className="daftar-kail kecil">
+        {kail.map((x, i) => (
+          <li key={i}>
+            <b>{x.teksDetik}</b> · {x.kail} <span className="redup">(adegan {x.adegan})</span>: {x.isi}
+          </li>
+        ))}
+      </ol>
+      {lebih.length > 0 ? (
+        <p className="kecil status-kurang">
+          {lebih.map((r) => `${mmss(r.dari)}–${mmss(r.sampai)} (${Math.round(r.sampai - r.dari)} detik)`).join(', ')} tanpa kail; lebih dari {BATAS_KAIL} detik.
+        </p>
+      ) : (
+        <p className="kecil status-ada">Tidak ada rentang lebih dari {BATAS_KAIL} detik tanpa kail.</p>
+      )}
+    </div>
   );
 }
 

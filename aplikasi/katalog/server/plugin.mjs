@@ -192,6 +192,21 @@ export default function katalogPlugin() {
             }
           }
 
+          // Seri Ulik Malam: daftar, rincian, dan episode baru (menulis proyek/<slug>/proyek.yaml tahap Bank ide).
+          if (p === '/api/seri' && req.method === 'GET') return kirimJson(res, 200, data.daftarSeri());
+          const ms = p.match(/^\/api\/seri\/([a-z0-9-]+)(\/episode)?$/);
+          if (ms && !ms[2] && req.method === 'GET') {
+            const d = data.detailSeri(ms[1]);
+            return d ? kirimJson(res, 200, d) : kirimJson(res, 404, { galat: 'Seri tidak ditemukan' });
+          }
+          if (ms && ms[2] && req.method === 'POST') {
+            try {
+              return kirimJson(res, 200, data.episodeBaru(ms[1]));
+            } catch (e) {
+              return kirimJson(res, 400, { galat: e.message });
+            }
+          }
+
           if (p === '/api/render' && req.method === 'GET') return kirimJson(res, 200, [...tugas.values()]);
           if (p === '/api/alat' && req.method === 'GET') return kirimJson(res, 200, { daftar: skemaAlat(), tugas: Object.fromEntries(alat.tugas) });
           const ma = p.match(/^\/api\/alat\/([a-z0-9-]+)$/);

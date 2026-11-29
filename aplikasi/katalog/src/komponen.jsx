@@ -51,6 +51,8 @@ export function useData(url) {
   const urlRef = useRef(url);
   urlRef.current = url;
   const muat = useCallback(async () => {
+    // url null = tidak perlu memuat apa pun (misalnya data seri saat akun Ulik Silam).
+    if (!urlRef.current) return setState({ data: null, galat: null, muat: false });
     try {
       const r = await fetch(urlRef.current);
       const d = await r.json();
