@@ -2,7 +2,7 @@
   "name": "urai-konsep",
   "version": "1.5.0",
   "private": true,
-  "description": "Pengurai KONSEP.md Ulik Silam (Kontrak v1 sampai v1.5)",
+  "description": "Pengurai KONSEP.md Ulik Silam dan Ulik Malam (Kontrak v1 sampai v1.5 + ekstensi Ulik Malam)",
   "type": "module",
   "main": "index.mjs",
   "exports": { ".": "./index.mjs", "./flow": "./flow.mjs" },

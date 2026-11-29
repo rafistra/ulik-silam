@@ -2,6 +2,7 @@
 // Pemakaian: node paket/urai-konsep/cli.mjs <KONSEP.md> [konsep.json]
 //            node paket/urai-konsep/cli.mjs --semua      (semua proyek/<slug>/KONSEP.md, menulis konsep.json di sebelahnya)
 //            node paket/urai-konsep/cli.mjs <KONSEP.md> --flow   (cetak prompt batch Google Flow, maks. 12 adegan per batch)
+// Akun Ulik Malam dikenali dari judul "# Konsep Ulik Malam:" atau baris Akun; contoh uji: paket/urai-konsep/contoh/malam-kos-putri-2-ketukan.md
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
