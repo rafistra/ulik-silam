@@ -43,7 +43,7 @@ Proyek lama (sebelum repo) tetap di folder `pov/` (`arsip_lama` di proyek.yaml);
 | Render | Tombol Render di katalog, atau `npm run render -- <slug>` | `--browser=<path Chrome>` bila Chrome Headless Shell tidak bisa diunduh |
 | Pratinjau dan cek visual | Pemutar Pratinjau di katalog | `npm run render -- <slug> --frames=a-b`, atau still lewat Remotion Studio (`--studio`) |
 | Teks dan prompt untuk Rafi | Halaman konsep di katalog (tombol salin) | Kutip dari KONSEP.md di chat |
-| Token dan logo merek | `merek/` di repo | Sistem desain Ulik Silam lewat alat Artifact |
+| Token dan logo merek | `merek/ulik-silam/` di repo | Sistem desain Ulik Silam lewat alat Artifact |
 
 ## Identitas Ulik Silam
 
@@ -91,7 +91,7 @@ Teks tidak boleh melewati: atas 200 px, bawah 460 px, kiri 72 px, kanan 180 px (
 
 ### Aset merek
 
-Tanda (`mata-nyala.svg`) dan wordmark (`wordmark-krem.svg`) ada di `merek/logo/` repo, font di `merek/font/`. Saat data proyek disiapkan, keduanya disalin otomatis ke `merek/` dan `font/` di folder aset proyek bila belum ada; jangan menggambar ulang atau mengetik wordmark dengan font. Bila sistem desain berubah, perbarui `merek/` lebih dulu (lihat CLAUDE.md repo), lalu `paket/video/src/lib/merek.ts`. Tidak ada SFX merek: pembuka nyala dan `desis-api` tidak dipakai lagi sejak Oktober 2026.
+Tanda (`mata-nyala.svg`) dan wordmark (`wordmark-krem.svg`) ada di `merek/ulik-silam/logo/` repo, font di `merek/ulik-silam/font/`. Saat data proyek disiapkan, keduanya disalin otomatis ke `merek/` dan `font/` di folder aset proyek bila belum ada; jangan menggambar ulang atau mengetik wordmark dengan font. Bila sistem desain berubah, perbarui `merek/ulik-silam/` lebih dulu (lihat CLAUDE.md repo), lalu `paket/video/src/lib/merek.ts`. Tidak ada SFX merek: pembuka nyala dan `desis-api` tidak dipakai lagi sejak Oktober 2026.
 
 ### Urutan video (sudah diterapkan di `paket/video`)
 
@@ -126,7 +126,7 @@ Hasil tahap ini: folder aset proyek siap diisi, daftar aset yang harus dibuat Ra
 
 ### 2.1 Folder dan tahap
 
-- Buat `$ASET_DIR/proyek/<slug>/` dengan subfolder `ilustrasi/`, `narasi/`, `musik/`, `sfx/` (dan `peta/` bila ada adegan peta). Font dan logo disalin otomatis dari `merek/` saat data disiapkan.
+- Buat `$ASET_DIR/proyek/<slug>/` dengan subfolder `ilustrasi/`, `narasi/`, `musik/`, `sfx/` (dan `peta/` bila ada adegan peta). Font dan logo disalin otomatis dari `merek/ulik-silam/` saat data disiapkan.
 - Ubah `tahap` di proyek.yaml menjadi `Aset` (lewat Papan di katalog atau tulis langsung, lalu `python3 scripts/buat-status.py`). Periksa batas kerja: paling banyak 2 proyek di tahap Aset dan Rakit & render. Bila penuh, beri tahu Rafi dan tanyakan proyek mana yang ditunda.
 
 ### 2.2 Pustaka

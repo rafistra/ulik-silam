@@ -11,7 +11,7 @@ Repo kerja akun **Ulik Silam** (TikTok, YouTube Shorts, Instagram): skill Claude
 | `CLAUDE.md` | Aturan kerja yang dibaca Claude Code di setiap sesi |
 | `STATUS.md` | Papan produksi: tahap dan status setiap proyek |
 | `.claude/skills/` | Skill Ulik Silam (konsep per genre, produksi, carousel) |
-| `merek/` | Salinan beku sistem desain: token, font, logo, templat |
+| `merek/<akun>/` | Salinan beku sistem desain per akun (`ulik-silam`, `ulik-malam`): token, font, logo, templat |
 | `pustaka/` | Kartu aset yang bisa dipakai ulang (tanpa file berat) |
 | `proyek/<slug>/` | Satu folder per video atau carousel |
 

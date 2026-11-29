@@ -1,5 +1,5 @@
 // Templat slide carousel Ulik Silam, dipakai bersama oleh pratinjau katalog dan render Remotion (paket/carousel/render.mjs).
-// Ukuran dari skill carousel-ulik-silam (bagian Identitas carousel); warna dari merek/tokens.json.
+// Ukuran dari skill carousel-ulik-silam (bagian Identitas carousel); warna dari merek/ulik-silam/tokens.json.
 import React from 'react';
 import './slide.css';
 import { VAR_WARNA, HURUF, WARNA_LAPISAN } from './token.js';

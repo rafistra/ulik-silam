@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { uraiKonsep } from '../../../paket/urai-konsep/index.mjs';
 import { uraiCarousel } from '../../../paket/urai-carousel/index.mjs';
 import { siapkanCarousel } from '../../../paket/carousel/siapkan.mjs';
+import { dirMerek, AKUN_SAH } from '../../../paket/video/merek.mjs';
 
 export const AKAR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 export const TAHAP = ['Bank ide', 'Brief', 'Naskah terverifikasi', 'Aset', 'Rakit & render', 'Tayang', 'Evaluasi'];
@@ -439,8 +440,8 @@ export function detailProyek(slug) {
 }
 
 // ---------- identitas merek ----------
-export function merek() {
-  const dir = path.join(AKAR, 'merek');
+export function merek(akun = 'ulik-silam') {
+  const dir = dirMerek(akun);
   const baca = (f, json = true) => {
     const p = path.join(dir, f);
     if (!fs.existsSync(p)) return null;
@@ -454,7 +455,7 @@ export function merek() {
       .filter(Boolean)
       .map((m) => [m[1], m[2].trim()]),
   );
-  const logo = daftar(path.join(dir, 'logo'), /\.svg$/i).map((f) => ({ berkas: f, url: `/media/merek/logo/${encodeURIComponent(f)}` }));
+  const logo = daftar(path.join(dir, 'logo'), /\.svg$/i).map((f) => ({ berkas: f, url: `/media/merek/${akun}/logo/${encodeURIComponent(f)}` }));
   return { tokens: baca('tokens.json'), identitas: baca('identitas.json'), versi, logo };
 }
 
@@ -470,7 +471,8 @@ export function pathMedia(urlPath) {
     if (!dir || !['public', 'out'].includes(bagian[2])) return null;
     return path.join(dir, ...bagian.slice(2));
   }
-  if (bagian[0] === 'merek') return path.join(AKAR, 'merek', ...bagian.slice(1));
+  // /media/merek/<akun>/..., atau URL lama tanpa akun (/media/merek/font/...) = merek Ulik Silam.
+  if (bagian[0] === 'merek') return AKUN_SAH.includes(bagian[1]) ? path.join(dirMerek(bagian[1]), ...bagian.slice(2)) : path.join(dirMerek(), ...bagian.slice(1));
   return null;
 }
 

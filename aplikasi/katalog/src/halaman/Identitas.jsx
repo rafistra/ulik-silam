@@ -3,7 +3,7 @@ import { Player } from '@remotion/player';
 import { Video, Sampul, hitungDurasiNarasi, hitungLini, KANVAS } from '../../../../paket/video/src/pemutar';
 import { useData, Memuat, Lapisan, WARNA_LAPISAN } from '../komponen.jsx';
 
-// Halaman baca-saja: identitas merek dari merek/ (tokens.json, identitas.json, logo/, VERSION).
+// Halaman baca-saja: identitas merek dari merek/ulik-silam/ (tokens.json, identitas.json, logo/, VERSION).
 // Ubah isi di berkas-berkas itu; halaman ini tidak menulis apa pun.
 
 const BAGIAN = [
@@ -36,7 +36,7 @@ export default function Identitas() {
   const { data, galat } = useData('/api/merek');
   if (!data) return <Memuat galat={galat} />;
   const { tokens, identitas: idn, versi, logo } = data;
-  if (!tokens || !idn) return <p className="kosong">merek/tokens.json atau merek/identitas.json tidak ditemukan.</p>;
+  if (!tokens || !idn) return <p className="kosong">merek/ulik-silam/tokens.json atau merek/ulik-silam/identitas.json tidak ditemukan.</p>;
   return (
     <>
       <div className="judul-hal">
@@ -44,7 +44,7 @@ export default function Identitas() {
           <span className="label">Identitas merek · baca saja</span>
           <h1>{idn.nama}</h1>
           <p className="redup">
-            Sumber: <code>merek/</code> (salinan beku sistem desain, versi {versi['sistem-desain'] || '-'}). Ubah isinya di berkas, bukan di sini.
+            Sumber: <code>merek/ulik-silam/</code> (salinan beku sistem desain, versi {versi['sistem-desain'] || '-'}). Ubah isinya di berkas, bukan di sini.
           </p>
         </div>
       </div>
@@ -529,7 +529,7 @@ function Sinkron({ idn, versi }) {
       <table className="tabel">
         <tbody>
           <tr>
-            <th scope="row">merek/VERSION</th>
+            <th scope="row">merek/ulik-silam/VERSION</th>
             <td>
               <code>{lokal || '-'}</code> (merek {versi.merek || '-'})
             </td>

@@ -6,12 +6,12 @@ Komunikasi dengan Rafi dalam Bahasa Indonesia. Prompt untuk generator AI (Gemini
 
 1. Jalankan `git pull` dan beri tahu Rafi bila ada konflik.
 2. Baca `STATUS.md` untuk tahu proyek mana yang sedang dikerjakan.
-3. Bandingkan `merek/VERSION` dengan sistem desain Ulik Silam (`https://claude.ai/artifact/VAzJGVmAGbxEvFpyD7jt6W`) bila alat Artifact tersedia di sesi ini. Bila berbeda, beri peringatan dan tawarkan sinkronisasi; jangan diam-diam memakai salah satunya.
+3. Bila alat Artifact tersedia di sesi ini, bandingkan merek setiap akun dengan sistem desainnya: `merek/ulik-silam/VERSION` dengan sistem desain Ulik Silam (`https://claude.ai/artifact/VAzJGVmAGbxEvFpyD7jt6W`) dan `merek/ulik-malam/VERSION` dengan sistem desain Ulik Malam (`https://claude.ai/artifact/Wzc74inS8u33Kv3hJMNnJf`). Bila berbeda, beri peringatan dan tawarkan sinkronisasi; jangan diam-diam memakai salah satunya.
 
 ## Sumber kebenaran
 
 - **Isi** (narasi, fakta, prompt, caption): `proyek/<slug>/KONSEP.md` atau `CAROUSEL.md`. Tidak ditulis ulang saat produksi.
-- **Tampilan**: `merek/` (salinan beku sistem desain). Token, warna, huruf, dan logo hanya diambil dari sini; jangan hard-code nilai lain.
+- **Tampilan**: `merek/<akun>/` (`merek/ulik-silam/`, `merek/ulik-malam/`; salinan beku sistem desain tiap akun). Token, warna, huruf, dan logo hanya diambil dari sini; jangan hard-code nilai lain.
 - **Aset pakai ulang**: `pustaka/`. Sebelum menulis prompt atau riset busana baru, cek dulu apakah tokoh, busana, latar, musik, atau SFX-nya sudah ada di pustaka.
 - **Aturan genre dan produksi**: skill di `.claude/skills/`. Di repo ini selalu pakai versi project ini (misalnya `pov-sejarah`), bukan skill akun claude.ai yang bernama sama (misalnya `pov-sejarah:pov-sejarah`); versi akun hanya untuk Claude Chat dan bisa tertinggal. Skill diubah di sini lebih dulu, lalu diunggah ulang ke claude.ai.
 

@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 import { createRequire } from 'node:module';
 import { folderProyek } from '../siapkan.mjs';
+export { dirMerek, AKUN_SAH } from '../merek.mjs';
 
 // Skrip ini berasal dari proyek Remotion lama. Path lama (public/, src/data/, node_modules/) dipetakan ke
 // folder aset proyek ($ASET_DIR/proyek/<slug>/) dan folder simpanan ($ASET_DIR/_cache/<slug>/).

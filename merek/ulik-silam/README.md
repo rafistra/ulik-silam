@@ -1,6 +1,6 @@
 # Paket merek Ulik Silam
 
-Salinan beku dari sistem desain Ulik Silam (`https://claude.ai/artifact/VAzJGVmAGbxEvFpyD7jt6W`). Sistem desain adalah sumber utama; folder ini adalah salinan yang dipakai produksi di semua device. Versi salinan dicatat di `VERSION`.
+Salinan beku dari sistem desain Ulik Silam (`https://claude.ai/artifact/VAzJGVmAGbxEvFpyD7jt6W`). Sistem desain adalah sumber utama; folder ini adalah salinan yang dipakai produksi di semua device. Versi salinan dicatat di `VERSION`. Folder ini `merek/ulik-silam/`; merek Ulik Malam ada di `merek/ulik-malam/`, dan token, huruf, serta logo kedua akun tidak dicampur.
 
 | Isi | Keterangan |
 | --- | --- |

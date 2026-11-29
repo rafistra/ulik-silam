@@ -20,7 +20,7 @@ Prinsipnya: **satu slide, satu gagasan; orang menggeser karena penasaran, bukan 
 | Ilustrasi per slide | `$ASET_DIR/proyek/<slug>/ilustrasi/slide-XX.<png/jpg/webp>` |
 | Foto atau karya arsip | `$ASET_DIR/proyek/<slug>/arsip/slide-XX.<png/jpg/webp>` |
 | Hasil render | `$ASET_DIR/proyek/<slug>/render/tiktok/NN.png`, `render/instagram/NN.png`, lembar kontak |
-| Tampilan (warna, huruf, logo, label lapisan) | `merek/` (`tokens.json`, `identitas.json`, `logo/`, `font/`); templat carousel di `paket/carousel` |
+| Tampilan (warna, huruf, logo, label lapisan) | `merek/ulik-silam/` (`tokens.json`, `identitas.json`, `logo/`, `font/`); templat carousel di `paket/carousel` |
 | Ilustrasi video yang dipakai ulang | `$ASET_DIR/proyek/<slug-video>/ilustrasi/adegan-XX.*` |
 | Tokoh, busana, latar yang sudah ada | `pustaka/` (kartu) dan `$ASET_DIR/pustaka/` (berkas) |
 | Tata letak acuan | Kanvas "Mockup Layout Carousel Ulik Silam" (`https://claude.ai/artifact/DFr62weova8Nfb7yJznS51`) |
@@ -41,7 +41,7 @@ Prinsipnya: **satu slide, satu gagasan; orang menggeser karena penasaran, bukan 
   | Di balik riset | Versi populer dibandingkan dengan versi bersumber | "Benarkah Fatmawati menjahit bendera sendirian?" |
   | Linimasa | Satu peristiwa atau hidup tokoh dari awal sampai akhir | "Dari Ende ke Bengkulu: 9 tahun pembuangan" |
 
-- **Di luar cakupan:** video (pakai skill genre: pov-sejarah, pov-rekaan, pov-mitos-legenda, narasi-sejarah, daftar-sejarah; produksi pakai pov-produksi), carousel iklan atau promosi berbayar, desain merek baru (ubah di sistem desain Ulik Silam lalu sinkronkan `merek/`), dan meme.
+- **Di luar cakupan:** video (pakai skill genre: pov-sejarah, pov-rekaan, pov-mitos-legenda, narasi-sejarah, daftar-sejarah; produksi pakai pov-produksi), carousel iklan atau promosi berbayar, desain merek baru (ubah di sistem desain Ulik Silam lalu sinkronkan `merek/ulik-silam/`), dan meme.
 - **Tokoh yang masih hidup:** hanya fakta publik yang terdokumentasi; tidak ada slide yang menilai watak atau moral, dan tidak ada berita pribadi terkini yang tidak berkaitan dengan topik.
 - **Topik kekerasan atau korban:** tanpa gambar grafis; tampilkan suasana sebelum atau sesudah, benda, atau siluet.
 
@@ -57,7 +57,7 @@ Prinsipnya: **satu slide, satu gagasan; orang menggeser karena penasaran, bukan 
    Ilustrasi selalu dibuat 9:16; versi Instagram memotongnya ke 4:5 saat render. Gaya hanya diganti bila Rafi memintanya.
 2. **Gemini tidak pernah menulis teks.** Semua teks (judul, isi, angka, label, sumber) dipasang oleh templat saat render. Setiap prompt memuat "text, letters, labels, watermarks" di kalimat "Avoid ...".
 3. **Verifikasi ketat**, dengan aturan yang sama dengan skill genre (ringkasannya di 2.3). Klaim yang tidak lolos tidak tampil sebagai fakta. Sumber, halaman, atau kutipan tidak pernah dikarang.
-4. **Tampilan hanya dari `merek/` dan `paket/carousel`.** Jangan menciptakan gaya lain per carousel dan jangan hard-code warna atau huruf di luar keduanya; yang berbeda hanya isi, lapisan, ilustrasi, dan arsip.
+4. **Tampilan hanya dari `merek/ulik-silam/` dan `paket/carousel`.** Jangan menciptakan gaya lain per carousel dan jangan hard-code warna atau huruf di luar keduanya; yang berbeda hanya isi, lapisan, ilustrasi, dan arsip.
 5. **Batas teks per slide** (dihitung dengan skrip):
 
    | Bagian | Batas |
@@ -86,15 +86,15 @@ Cek alat yang tersedia di awal sesi, diam-diam, lalu pakai cadangan bila perlu d
 | Ilustrasi pakai ulang | `$ASET_DIR/proyek/<slug-video>/ilustrasi/` dan `$ASET_DIR/pustaka/` | Minta Rafi melampirkan berkas yang dibutuhkan |
 | Riset dan verifikasi | Web search dan fetch halaman | Pengetahuan umum, setiap klaim berlabel "perlu dicek"; carousel tidak dirender sebagai final |
 | Pemeriksaan silang | Subagen terpisah yang belum melihat tabel verifikasi (alat Agent) | Periksa ulang sendiri dengan pencarian baru dan kata kunci berbeda |
-| Tampilan | `merek/` dan templat `paket/carousel/src/Slide.jsx` (dipakai bersama pratinjau katalog dan render) | - |
+| Tampilan | `merek/ulik-silam/` dan templat `paket/carousel/src/Slide.jsx` (dipakai bersama pratinjau katalog dan render) | - |
 | Render PNG | `npm run carousel -- <slug>` (Remotion, sama dengan video), atau tombol Render di tab Render katalog | Chrome Headless Shell yang terpasang (`--browser=<path>`) bila Remotion tidak bisa mengunduhnya |
 | Hitung kata dan cek tata letak | Skrip di shell | Hitung manual, sebutkan bahwa hasilnya perkiraan |
 
 ## Identitas carousel
 
-Sumber kebenarannya `merek/tokens.json` dan `merek/identitas.json`; ringkasan di bawah hanya untuk menulis naskah dan memeriksa hasil. Bila berbeda, `merek/` yang benar dan skill ini perlu diperbarui. Carousel selalu memakai tema Malam (gelap).
+Sumber kebenarannya `merek/ulik-silam/tokens.json` dan `merek/ulik-silam/identitas.json`; ringkasan di bawah hanya untuk menulis naskah dan memeriksa hasil. Bila berbeda, `merek/ulik-silam/` yang benar dan skill ini perlu diperbarui. Carousel selalu memakai tema Malam (gelap).
 
-### Warna (token di `merek/tokens.json`)
+### Warna (token di `merek/ulik-silam/tokens.json`)
 
 | Token | Dipakai untuk |
 | --- | --- |
@@ -110,7 +110,7 @@ Sumber kebenarannya `merek/tokens.json` dan `merek/identitas.json`; ringkasan di
 
 ### Huruf
 
-Cormorant Garamond (500, 600, 500 italic) dan Plus Jakarta Sans (500, 700, 800) dari `merek/font/`. Ukuran carousel belum ada di sistem desain; sampai ditambahkan ke sistem desain dan disinkronkan, ukuran ini berlaku dan dicatat di `paket/carousel`:
+Cormorant Garamond (500, 600, 500 italic) dan Plus Jakarta Sans (500, 700, 800) dari `merek/ulik-silam/font/`. Ukuran carousel belum ada di sistem desain; sampai ditambahkan ke sistem desain dan disinkronkan, ukuran ini berlaku dan dicatat di `paket/carousel`:
 
 | Gaya | Huruf | 9:16 ukuran / baris | 4:5 ukuran / baris | Berat | Dipakai untuk |
 | --- | --- | --- | --- | --- | --- |
@@ -137,7 +137,7 @@ Isi tidak boleh lebih kecil dari ukuran di tabel. Bila teks tidak muat, potong k
 - **Label lapisan** di kiri atas sampul, posisi dan gaya sama dengan video (gaya `label`, ikon 1,33em garis 1,9, garis tepi 3 px warna lapisan, latar `bayang`). Dua label berdampingan bila ada dua lapisan.
 - **Penanda halaman** di slide 2 sampai akhir: tanda logo 40 px + `03/08` (gaya `keterangan`, `tinta-redup`) di kiri atas, di dalam zona aman.
 - **Petunjuk geser** hanya di sampul: `GESER` (gaya `label`, `pelita`) dengan panah kecil, kanan bawah di dalam zona aman.
-- **Penutup** di slide terakhir: tanda logo 88 px + wordmark krem (`merek/logo/`), tengah horizontal, di bawah kalimat ajakan, lalu `ulik.silam`. Wordmark tidak pernah diketik ulang dengan font.
+- **Penutup** di slide terakhir: tanda logo 88 px + wordmark krem (`merek/ulik-silam/logo/`), tengah horizontal, di bawah kalimat ajakan, lalu `ulik.silam`. Wordmark tidak pernah diketik ulang dengan font.
 
 ### Jenis slide
 
@@ -362,7 +362,7 @@ Hasil tahap ini: PNG final per platform dan lembar kontak di `$ASET_DIR/proyek/<
 ### 4.1 Render
 
 - `npm run carousel -- <slug> --cek` memeriksa kesiapan render final: masalah kontrak, berkas ilustrasi (`ilustrasi/slide-XX`), dan foto (`arsip/slide-XX`), lalu melaporkan yang kurang dengan nama berkas persis. Isian `[diisi ...]` di caption dilaporkan sebagai peringatan.
-- `npm run carousel -- <slug>` merender final kedua platform dengan templat `paket/carousel` dan aset `merek/` (font dan logo disalin ke folder aset proyek bila belum ada): `render/tiktok/NN.png` (1080 × 1920) dan `render/instagram/NN.png` (1080 × 1350), masing-masing dengan `lembar-kontak.png`. Teks diambil persis dari `CAROUSEL.md`. Opsi `--platform=tiktok` atau `--platform=instagram` merender satu platform saja.
+- `npm run carousel -- <slug>` merender final kedua platform dengan templat `paket/carousel` dan aset `merek/ulik-silam/` (font dan logo disalin ke folder aset proyek bila belum ada): `render/tiktok/NN.png` (1080 × 1920) dan `render/instagram/NN.png` (1080 × 1350), masing-masing dengan `lembar-kontak.png`. Teks diambil persis dari `CAROUSEL.md`. Opsi `--platform=tiktok` atau `--platform=instagram` merender satu platform saja.
 - Render final **ditolak** selama ada masalah kontrak atau berkas yang kurang. Status lisensi foto tidak diperiksa saat render; Rafi yang memutuskan pemakaian foto. Untuk melihat hasil sebelum itu, pakai `--draf`: semua slide dirender (berkas yang kurang tampil sebagai penanda nama berkas), setiap slide bertanda DRAF, dan hasilnya disimpan terpisah di `render/draf/<platform>/`.
 - Katalog punya tombol Render final dan Render draf di tab Render, dengan progres dan galeri hasil; tombol final hanya aktif bila semua syarat terpenuhi.
 - Ilustrasi dari video lain (`Pakai ulang: <slug>/adegan-XX`) atau pustaka disalin otomatis ke `ilustrasi/slide-XX` saat render.

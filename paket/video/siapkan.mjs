@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { uraiKonsep } from '../urai-konsep/index.mjs';
 import { ffmpeg } from './ffmpeg.mjs';
+import { dirMerek } from './merek.mjs';
 
 /** Posisi gambar sampul sah: x, y −50…50 (% kanvas), skala 1–1,5. Sama dengan jepitPosisi di src/lib/sampul.ts. */
 function jepitPosisi(p) {
@@ -277,9 +278,10 @@ function salinMerek(lokasi) {
       fs.copyFileSync(dari, ke);
     }
   };
-  const font = path.join(AKAR, 'merek', 'font');
+  const merek = dirMerek();
+  const font = path.join(merek, 'font');
   for (const f of daftar(font).filter((f) => f.endsWith('.woff2'))) salin(path.join(font, f), path.join(lokasi.aset, 'font', f));
-  for (const f of ['mata-nyala.svg', 'wordmark-krem.svg']) salin(path.join(AKAR, 'merek', 'logo', f), path.join(lokasi.aset, 'merek', f));
+  for (const f of ['mata-nyala.svg', 'wordmark-krem.svg']) salin(path.join(merek, 'logo', f), path.join(lokasi.aset, 'merek', f));
 }
 
 const WARNA_BAWAAN = {
