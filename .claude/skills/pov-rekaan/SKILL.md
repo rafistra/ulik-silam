@@ -420,15 +420,16 @@ Sebagian adegan boleh dijadikan klip video pendek dari ilustrasinya sendiri (ima
   2. Gerak tokoh yang kecil dan sesuai naskah (menunduk, mengangkat tangan sedikit, menoleh sedikit); bidikan A: tangan "kamu" bergerak pelan di tempatnya.
   3. Kamera: satu gerak pelan (very slow push-in, slight pan, static). Ken Burns di Remotion tetap berjalan di atas klip, jadi kamera di klip jangan cepat.
   4. Momen kunci di 2 sampai 3 detik pertama, karena hanya sepanjang adegan yang terlihat.
-  5. Kalimat penjaga, persis: "Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no morphing."
+  5. Kalimat penjaga, persis: "Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing."
 - Prompt gerak tidak memakai baris penutup Gemini (Aturan tetap 1 hanya untuk prompt ilustrasi).
+- **Tanpa watermark.** Klip yang dipakai tidak boleh memuat watermark, logo, atau tulisan apa pun, termasuk tanda generator di pojok. Kalimat penjaga sudah melarangnya, tetapi watermark yang dipasang aplikasi (misalnya Veo di paket tertentu) tidak bisa dicegah lewat prompt: buat klip di paket atau alat yang tidak memasang watermark terlihat. Bila tetap ada, klip itu tidak dipakai dan adegannya tetap gambar (pov-produksi memeriksanya sebelum render).
 - Cara pakai untuk Rafi: buat ilustrasi adegan dulu sampai disetujui, unggah sebagai frame awal di Flow, tempel prompt gerak, lalu pilih hasil yang wajah dan busananya tidak berubah. Klip yang wajahnya bergeser ditolak walaupun geraknya bagus; adegan itu tetap gambar.
 
 Contoh:
 
 ```
 The oil lamp flame flickers and leans in a faint draft, thin smoke curling upward; the old woman's lips move in a silent prayer and her sleeve stirs slightly. Very slow camera push-in toward her face.
-Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no morphing.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ### 2B.3 Suara narator dan musik

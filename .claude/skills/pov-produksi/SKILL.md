@@ -146,7 +146,7 @@ Cari di `pustaka/` (status `disetujui`) tokoh, musik, dan SFX yang cocok dengan 
 
 `npm run render -- <slug> --cek` dan tab Aset di katalog menyebut nama persis setiap berkas yang belum ada. Ekstensi bebas.
 
-Klip dari gerak klip (`**Gerak klip · Adegan <n>:**` di KONSEP.md, prompt-nya di tab Naskah): Rafi membuatnya di Google Flow (Frames to Video) dengan ilustrasi adegan yang sudah disetujui sebagai frame awal. Hasil mentah disimpan di `ilustrasi/asli/adegan-NN-asli.mp4`; yang dipakai disimpan sebagai `ilustrasi/adegan-NN.mp4` (dipotong atau dibalik dengan ffmpeg bila perlu), dan gambarnya tetap disimpan sebagai cadangan. Sebelum render, bandingkan frame klip dengan ilustrasinya: bila wajah atau busana bergeser, pindahkan klipnya ke `ilustrasi/asli/` agar adegan kembali memakai gambar.
+Klip dari gerak klip (`**Gerak klip · Adegan <n>:**` di KONSEP.md, prompt-nya di tab Naskah): Rafi membuatnya di Google Flow (Frames to Video) dengan ilustrasi adegan yang sudah disetujui sebagai frame awal. Hasil mentah disimpan di `ilustrasi/asli/adegan-NN-asli.mp4`; yang dipakai disimpan sebagai `ilustrasi/adegan-NN.mp4` (dipotong atau dibalik dengan ffmpeg bila perlu), dan gambarnya tetap disimpan sebagai cadangan. Sebelum render, bandingkan frame klip dengan ilustrasinya dan periksa seluruh durasinya, terutama keempat pojok: bila wajah atau busana bergeser, atau ada watermark, logo, atau tulisan dari generator, pindahkan klipnya ke `ilustrasi/asli/` agar adegan kembali memakai gambar. Watermark tidak dihapus dengan memotong atau menutupinya; klipnya dibuat ulang tanpa watermark.
 
 ### 2.4 Setelan per video (`proyek/<slug>/setelan.json`)
 

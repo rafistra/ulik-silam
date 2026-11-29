@@ -271,6 +271,8 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
   }
   for (const n of Object.keys(promptGerak))
     if (!promptAdegan[n]) masalah.push(`Gerak klip adegan ${n} tidak punya prompt adegan.`);
+  for (const [n, g] of Object.entries(promptGerak))
+    if (!/watermark/i.test(g.prompt)) peringatan.push(`Gerak klip adegan ${n}: prompt tidak melarang watermark (kalimat penjaga 2B.2a).`);
   if (Object.keys(promptGerak).length > 4) peringatan.push(`${Object.keys(promptGerak).length} adegan bertanda klip; disarankan paling banyak 4.`);
   for (const a of adegan) {
     const p = promptAdegan[a.nomor];
