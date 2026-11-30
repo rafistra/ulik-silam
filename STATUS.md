@@ -2,15 +2,15 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-11-30 · 84 proyek
+Diperbarui: 2026-12-01 · 84 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 31 | - |
-| Aset | 1 | 1 / 2 |
-| Rakit & render | 1 | 1 / 2 |
+| Aset | 0 | 0 / 2 |
+| Rakit & render | 2 | 2 / 2 |
 | Tayang | 50 | - |
 | Evaluasi | 0 | - |
 
@@ -133,7 +133,7 @@ Diperbarui: 2026-11-30 · 84 proyek
 | malam-tali-pocong-2-bungkusan | Bungkusan Titipan | Narasi | Tali Pocong · Ep 2/3 | - | - | - |
 | malam-tali-pocong-3-pintu | Pintu Rumah Sendiri | Narasi | Tali Pocong · Ep 3/3 | - | - | - |
 
-### Aset
+### Rakit & render
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
