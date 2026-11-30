@@ -48,7 +48,7 @@ Pak Jono:
 ```
 Pak Jono, a Javanese village man of about fifty in rural Central Java in the late 1990s. Stocky build with a slight belly, dark weathered skin, broad face with heavy-lidded eyes, a thick greying moustache and deep lines around the mouth. Short greying hair, bare-headed. Wears a plain faded brown short-sleeved shirt and a faded blue-and-white large-check sarung that is his most recognizable item, with old black rubber sandals. Stands apart from other people, hands clasped behind his back, eyes fixed on one thing, never meeting anyone's gaze.
 ```
-Darman (sejak episode 2):
+Darman:
 
 ```
 Darman, a Javanese village man of about thirty, an ojek motorcycle-taxi driver in rural Central Java in the late 1990s. Medium build, dark tanned skin, square face with a short stubble shadow, alert narrow eyes, a slightly crooked front tooth. Short straight black hair pressed flat from wearing a helmet. Wears a faded olive-green canvas jacket over a plain white singlet, dark-blue work trousers and rubber sandals; an old black open-face helmet with a scratched visor hangs from his hand or the motorbike. Rides an old dark-blue underbone motorbike with no visible brand and a round left side mirror. Restless posture, always half-turned toward the road.
