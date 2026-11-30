@@ -10,7 +10,7 @@ Pak Jono menitipkan bungkusan kain kepada Darman, pengojek pangkalan, untuk dian
 | --- | --- |
 | Judul | Bungkusan Titipan |
 | Slug | malam-tali-pocong-2-bungkusan |
-| Versi | - |
+| Versi | v1 · 2026-11-30 |
 | Durasi | 1:15 maksimum, target ±1:10 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -469,7 +469,7 @@ Narasi episode ini tidak memuat klaim fakta lain. Rupa wajah, tanda kehadiran, d
 - [x] Tahap 1: brief disetujui
 - [x] Tahap 2A: naskah dan peta kail
 - [x] Tahap 2B: visual, audio, kartu penutup, judul dan caption
-- [ ] Serah terima KONSEP.md ke pov-produksi
+- [x] Serah terima KONSEP.md ke pov-produksi
 
 ## Sumber
 

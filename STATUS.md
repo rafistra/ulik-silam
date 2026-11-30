@@ -7,8 +7,8 @@ Diperbarui: 2026-11-30 · 83 proyek
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 1 | - |
-| Naskah terverifikasi | 30 | - |
+| Brief | 0 | - |
+| Naskah terverifikasi | 31 | - |
 | Aset | 0 | 0 / 2 |
 | Rakit & render | 1 | 1 / 2 |
 | Tayang | 50 | - |
@@ -126,14 +126,9 @@ Diperbarui: 2026-11-30 · 83 proyek
 | --- | --- | --- | --- | --- | --- | --- |
 | malam-kos-putri-1-kamar | Kamar Nomor Tujuh | Narasi | Kos Putri · Ep 1/3 | - | - | - |
 
-### Brief
-
-| Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| malam-tali-pocong-2-bungkusan | Bungkusan Titipan | Narasi | Tali Pocong · Ep 2/3 | - | - | - |
-
 ### Naskah terverifikasi
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
 | malam-tali-pocong-1-makam | Yang Hilang dari Makam | Narasi | Tali Pocong · Ep 1/3 | - | - | - |
+| malam-tali-pocong-2-bungkusan | Bungkusan Titipan | Narasi | Tali Pocong · Ep 2/3 | - | - | - |

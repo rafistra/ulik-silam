@@ -35,7 +35,7 @@ Hashtag: #UlikMalam #UlikMalamTaliPocong #kisahmistis #pocong
 
 ## Deskripsi tokoh baku
 
-Dipakai sama persis di setiap KONSEP.md episode seri ini. Lastri dan Darman ditulis di episode tempat mereka pertama muncul. Bu Warsi (istri almarhum) dan Mbah Sastro (sesepuh) muncul di episode 1 sebagai figuran; bila Bu Warsi muncul lagi di episode 3, jadikan tokoh tetap lewat Tahap R.
+Dipakai sama persis di setiap KONSEP.md episode seri ini. Lastri ditulis di episode tempat ia pertama muncul (episode 3). Bu Warsi (istri almarhum) dan Mbah Sastro (sesepuh) muncul di episode 1 sebagai figuran; bila Bu Warsi muncul lagi di episode 3, jadikan tokoh tetap lewat Tahap R.
 
 Bayu:
 
@@ -48,12 +48,18 @@ Pak Jono:
 ```
 Pak Jono, a Javanese village man of about fifty in rural Central Java in the late 1990s. Stocky build with a slight belly, dark weathered skin, broad face with heavy-lidded eyes, a thick greying moustache and deep lines around the mouth. Short greying hair, bare-headed. Wears a plain faded brown short-sleeved shirt and a faded blue-and-white large-check sarung that is his most recognizable item, with old black rubber sandals. Stands apart from other people, hands clasped behind his back, eyes fixed on one thing, never meeting anyone's gaze.
 ```
+Darman (sejak episode 2):
+
+```
+Darman, a Javanese village man of about thirty, an ojek motorcycle-taxi driver in rural Central Java in the late 1990s. Medium build, dark tanned skin, square face with a short stubble shadow, alert narrow eyes, a slightly crooked front tooth. Short straight black hair pressed flat from wearing a helmet. Wears a faded olive-green canvas jacket over a plain white singlet, dark-blue work trousers and rubber sandals; an old black open-face helmet with a scratched visor hangs from his hand or the motorbike. Rides an old dark-blue underbone motorbike with no visible brand and a round left side mirror. Restless posture, always half-turned toward the road.
+```
+
 ## Status episode
 
 | Episode | Judul kerja | Proyek | Status |
 | --- | --- | --- | --- |
 | 1 | Yang Hilang dari Makam | `malam-tali-pocong-1-makam` | konsep v1 selesai (2026-11-30) |
-| 2 | Bungkusan Titipan | `malam-tali-pocong-2-bungkusan` | brief |
+| 2 | Bungkusan Titipan | `malam-tali-pocong-2-bungkusan` | konsep v1 selesai (2026-11-30) |
 | 3 | Ketukan di Rumah Sendiri | - | belum |
 
 ## Sumber pakem (dicek sekilas)
