@@ -38,7 +38,38 @@ Asumsi:
 
 ## Gaya visual dan konsistensi tokoh
 
-Dikerjakan di Tahap 2B.
+Seluruh seri memakai satu arah warna: biru kelabu cahaya bulan di atas kabut tanah, dengan gelap yang luas di antara batang jati, pagar bambu, dan jalan tanah. Setiap adegan hanya punya satu sumber cahaya nyata: satu bohlam, lampu depan motor, atau cahaya bulan. Tanpa merah jenuh; lampu belakang motor digambar redup pucat, bukan merah menyala.
+
+| Babak | Suasana | Palet | Cahaya |
+| --- | --- | --- | --- |
+| 1 Titipan | Gelisah menjelang subuh | Biru kelabu subuh, putih pucat bohlam, hitam arang | Satu bohlam di gubuk pangkalan |
+| 2 Jalan jati | Diikuti | Biru kelabu kabut, kuning pucat lampu motor, hitam pekat | Lampu depan motor (adegan 6: lampu teras redup) |
+| 3 Spion | Sunyi yang membeku | Biru bulan, abu perak kaca spion, hitam pekat | Cahaya bulan di antara daun jati (adegan 10: satu bohlam di atas meja) |
+
+**Panduan bidikan 9:16.** Bidikan A memperlihatkan apa yang dilihat Darman: pangkalan, jalan di depan motor, kaca spion, isi bungkusan. Bidikan B menyorot tokoh dari sudut sedikit terlalu rendah. Bagian atas gambar dibiarkan gelap untuk teks layar. Tangan Darman di bidikan A: kulit cokelat gelap, lengan jaket kanvas hijau zaitun lusuh.
+
+**Catatan akurasi visual.** Desa Jawa Tengah akhir 1990-an: pangkalan ojek berupa gubuk bambu beratap seng di mulut desa, motor bebek tua tanpa merek yang terlihat, helm terbuka model lama, jalan tanah di hutan jati, rumah kayu dengan satu bohlam. Tanpa ponsel. Sosok di spion hanya siluet putih jauh berbungkus kain dengan ikatan di atas kepala, berdiri diam, tanpa wajah yang terlihat.
+
+**Deskripsi tokoh baku**
+
+Pak Jono:
+
+```
+Pak Jono, a Javanese village man of about fifty in rural Central Java in the late 1990s. Stocky build with a slight belly, dark weathered skin, broad face with heavy-lidded eyes, a thick greying moustache and deep lines around the mouth. Short greying hair, bare-headed. Wears a plain faded brown short-sleeved shirt and a faded blue-and-white large-check sarung that is his most recognizable item, with old black rubber sandals. Stands apart from other people, hands clasped behind his back, eyes fixed on one thing, never meeting anyone's gaze.
+```
+
+Darman:
+
+```
+Darman, a Javanese village man of about thirty, an ojek motorcycle-taxi driver in rural Central Java in the late 1990s. Medium build, dark tanned skin, square face with a short stubble shadow, alert narrow eyes, a slightly crooked front tooth. Short straight black hair pressed flat from wearing a helmet. Wears a faded olive-green canvas jacket over a plain white singlet, dark-blue work trousers and rubber sandals; an old black open-face helmet with a scratched visor hangs from his hand or the motorbike. Rides an old dark-blue underbone motorbike with no visible brand and a round left side mirror. Restless posture, always half-turned toward the road.
+```
+
+**Penutup prompt:**
+
+```
+Style: detailed vector art
+Aspect ratio: 9:16
+```
 
 ## Struktur alur
 
@@ -80,19 +111,300 @@ Dikerjakan di Tahap 2B.
 
 ## Prompt ilustrasi untuk Gemini
 
-Dikerjakan di Tahap 2B.
+### Lembar karakter
+
+**Lembar karakter · Darman**
+
+```
+Character reference sheet of Darman.
+Darman, a Javanese village man of about thirty, an ojek motorcycle-taxi driver in rural Central Java in the late 1990s. Medium build, dark tanned skin, square face with a short stubble shadow, alert narrow eyes, a slightly crooked front tooth. Short straight black hair pressed flat from wearing a helmet. Wears a faded olive-green canvas jacket over a plain white singlet, dark-blue work trousers and rubber sandals; an old black open-face helmet with a scratched visor hangs from his hand or the motorbike. Rides an old dark-blue underbone motorbike with no visible brand and a round left side mirror. Restless posture, always half-turned toward the road.
+Full-body front, side and back views in a relaxed natural standing pose, one three-quarter face portrait with a wary, uneasy expression, one detail panel of the old black open-face helmet, and one of the old dark-blue underbone motorbike with its round left side mirror. Plain light background.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading.
+Avoid saturated red, parang batik motif, modern logos, motorbike brand logos, printed slogans on clothing, extra or malformed hands and fingers, text, watermarks.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+### Babak 1: Titipan
+
+**Adegan 1 · Narasi (0:00–0:08):** Darman tidak pernah menolak titipan. Bayarannya selalu lebih besar... kalau isinya tidak boleh ditanya.
+
+```
+First-person view at a village motorcycle-taxi stand just before dawn in rural Central Java: a small bamboo shelter with a tin roof and a wooden bench, lit by a single bare pale bulb hanging from the roof. An old dark-blue underbone motorbike with no visible brand is parked in front; on its round left side mirror there is a small faint white smudge in one corner, like the mark of a cloth brushing past. Misty dirt road fading into darkness beyond.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of moonlit blue-grey, misty slate and deep charcoal, Indonesian setting.
+Avoid saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks, parang batik motif, corpses, mobile phones, modern logos, motorbike brand logos.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Adegan 2 · Narasi (0:08–0:14):** Pak Jono: "Jangan dibuka. Antar besok pagi." Ia datang sebelum subuh, tanpa sarung, napasnya pendek.
+
+```
+Same character as the Darman reference image.
+Medium shot from a slightly low angle under the single bulb of the bamboo shelter: Darman sits on the wooden bench, looking at a tightly tied brown cloth bundle the size of a small pillow that another man holds out to him with both hands. That man is: Pak Jono, a Javanese village man of about fifty in rural Central Java in the late 1990s. Stocky build with a slight belly, dark weathered skin, broad face with heavy-lidded eyes, a thick greying moustache and deep lines around the mouth. Short greying hair, bare-headed. Wears a plain faded brown short-sleeved shirt and a faded blue-and-white large-check sarung that is his most recognizable item, with old black rubber sandals. Stands apart from other people, hands clasped behind his back, eyes fixed on one thing, never meeting anyone's gaze. Today he is not wearing his sarung, only his brown shirt and loose dark trousers, and he looks out of breath, eyes fixed on the bundle.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of moonlit blue-grey, misty slate and deep charcoal, Indonesian setting.
+Avoid saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks, parang batik motif, corpses, mobile phones, modern logos, motorbike brand logos.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Adegan 3 · Narasi (0:14–0:21):** Darman: "Isinya apa, Pak?" Pak Jono tidak menjawab. Ia sudah berjalan pergi, tanpa menoleh lagi.
+
+```
+First-person view from the wooden bench of the bamboo shelter before dawn: in the foreground, Darman's right hand with dark tanned skin and a faded olive-green canvas sleeve holds a few folded banknotes. Beyond, the back of a stocky middle-aged man in a faded brown shirt walks quickly away down the misty dirt road, leaving the pale circle of the bulb's light.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of moonlit blue-grey, misty slate and deep charcoal, Indonesian setting.
+Avoid saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks, parang batik motif, corpses, mobile phones, modern logos, motorbike brand logos, readable banknote details.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+### Babak 2: Jalan jati
+
+**Adegan 4 · Narasi (0:21–0:27):** Malamnya, Darman mengantar penumpang terakhir lewat hutan jati.
+
+```
+First-person view at night from the seat of a moving old underbone motorbike: the headlight throws a pale yellowish beam down a narrow dirt road between tall dark teak trunks. A tightly tied brown cloth bundle hangs from the hook below the handlebars, swinging near the rider's knee in a faded olive-green canvas jacket.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of moonlit blue-grey, misty slate and deep charcoal, Indonesian setting.
+Avoid saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks, parang batik motif, corpses, mobile phones, modern logos, motorbike brand logos.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Adegan 5 · Narasi (0:27–0:30):** -
+
+```
+View looking back down a narrow dirt road through a teak forest at night, behind a motorbike: almost total darkness, only the faint dim pale glow of the motorbike's tail light touching the dust and the nearest teak trunks. No people and no creatures visible.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of moonlit blue-grey, misty slate and deep charcoal, Indonesian setting.
+Avoid saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks, parang batik motif, corpses, mobile phones, modern logos, motorbike brand logos, people, creatures, bright red tail light.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Adegan 6 · Narasi (0:30–0:37):** Lolongnya mengikuti, dari kampung ke kampung. Mbok Jum: "Mas, tadi ada yang ikut di belakang."
+
+```
+Same character as the Darman reference image.
+Medium shot at night in front of a small wooden house at the edge of the teak forest, lit only by a dim porch bulb: Mbok Jum, a thin Javanese woman of about sixty in a faded kebaya-style blouse, a plain dark kain and a headscarf, is stepping off the back of the motorbike holding an empty woven bamboo vegetable basket. She does not look back; one hand points behind her toward the dark road they came from. Darman sits on the motorbike, turning his head slowly toward where she points.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of moonlit blue-grey, misty slate and deep charcoal, Indonesian setting.
+Avoid saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks, parang batik motif, corpses, mobile phones, modern logos, motorbike brand logos, a figure on the road.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+### Babak 3: Spion
+
+**Adegan 7 · Narasi (0:37–0:40):** -
+
+```
+A dark dirt road in the middle of a teak forest at night: an old underbone motorbike stands still, its headlight fading to darkness. Only cold moonlight falls between the large teak leaves onto drifting ground mist. No people visible other than the shape of the motorbike.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of moonlit blue-grey, misty slate and deep charcoal, Indonesian setting.
+Avoid saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks, parang batik motif, corpses, mobile phones, modern logos, motorbike brand logos, people, creatures.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Adegan 8 · Narasi (0:40–0:50):** Darman tidak menoleh. Ia melirik spion... Ada yang berdiri jauh di belakang. Putih. Diam.
+
+```
+Close-up of the round left side mirror of an old motorbike at night, a small faint white smudge in one corner of the glass. In the reflection, far down the dark road behind, a small pale white figure wrapped in cloth and tied at the top of the head stands perfectly still in a patch of moonlight between teak trunks, partly cut off by the edge of the mirror; creature only partially visible or in silhouette.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of moonlit blue-grey, misty slate and deep charcoal, Indonesian setting.
+Avoid saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks, parang batik motif, corpses, mobile phones, modern logos, motorbike brand logos, a visible face, facial details, hopping pose, a figure close to the mirror.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Adegan 9 · Narasi (0:50–0:56):** Mesinnya hidup di engkolan ketujuh. Darman pulang tanpa berhenti.
+
+```
+Same character as the Darman reference image.
+Medium shot from a slightly low angle on the moonlit forest road: Darman stands beside the motorbike, one foot stamping down on the kick starter, his face wet with sweat, eyes fixed forward, refusing to look behind him. Teak trunks and mist in the darkness around him.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of moonlit blue-grey, misty slate and deep charcoal, Indonesian setting.
+Avoid saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks, parang batik motif, corpses, mobile phones, modern logos, motorbike brand logos, a figure in the background.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Adegan 10 · Narasi (0:56–1:09):** Lolong terakhir berhenti di depan rumahnya. Darman membuka bungkusan itu... Seutas tali kain putih. Masih berbau tanah.
+
+```
+First-person view inside a small wooden village house at night, looking down at a rough wooden table under a single bare bulb: a brown cloth bundle lies untied and open. Inside it rests one long strip of white cotton cloth tied in a simple knot, its ends stained with dark dry earth. Darman's hands with a faded olive-green canvas sleeve rest at the edge of the cloth.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of moonlit blue-grey, misty slate and deep charcoal, Indonesian setting.
+Avoid saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks, parang batik motif, corpses, mobile phones, modern logos, motorbike brand logos, body parts, corpse, bones.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Sampul · Adegan dasar:**
+
+```
+A rough wooden table in a dark village house at night under a single bare bulb, seen from a slightly low angle: a brown cloth bundle lies half open, and from inside it a single strip of white cotton cloth tied in a simple knot catches the cold light, its ends stained with dark earth. Behind the table, an open window shows a misty teak forest under moonlight. No people and no creature in the image.
+The lower third of the image falls into deep, nearly black shadow.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of moonlit blue-grey, misty slate and deep charcoal, Indonesian setting.
+Avoid saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks, parang batik motif, corpses, mobile phones, modern logos, motorbike brand logos, people, creatures, corpses.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
 
 ## Panduan narasi dan audio
 
-Dikerjakan di Tahap 2B.
+Bunyi memimpin: dengung bohlam dan jangkrik menjelang subuh, deru motor bebek tua di hutan jati, lalu lolong anjing yang mengikuti dan mesin yang mati di tengah hutan. Spion adalah momen paling sunyi episode ini.
+
+### Suara narator
+
+**Model:** Eleven v3
+
+**Voice:** -
+
+**Stability:** Natural
+
+Voice khusus Ulik Malam: perempuan atau pria dewasa bernada rendah dan tenang, tempo sedikit lebih lambat (±0,9×), tetap jelas di ponsel tanpa headset. Sama dengan episode 1.
+
+- **Babak 1 (Titipan):** datar, sedikit sinis di "kalau isinya tidak boleh ditanya".
+- **Babak 2 (Jalan jati):** makin tegang; "dari kampung ke kampung" pelan dan berjarak.
+- **Babak 3 (Spion):** hampir berbisik; "Putih. Diam." dua kata terpisah dengan jeda; kalimat terakhir datar tanpa dramatisasi.
+
+### Narasi lengkap (ElevenLabs)
+
+**Babak 1: Titipan**
+
+```
+[calm] Darman tidak pernah menolak titipan. [tense] Bayarannya selalu lebih besar... kalau isinya tidak boleh ditanya...
+
+[calm] Ia datang sebelum subuh, tanpa sarung, napasnya pendek...
+
+[tense] Pak Jono tidak menjawab. [whispers] Ia sudah berjalan pergi, tanpa menoleh lagi...
+```
+
+**Babak 2: Jalan jati**
+
+```
+[calm] Malamnya, Darman mengantar penumpang terakhir lewat hutan jati...
+
+[nervous] Lolongnya mengikuti, dari kampung ke kampung...
+```
+
+**Babak 3: Spion**
+
+```
+[whispers] Darman tidak menoleh. [tense] Ia melirik spion... [whispers] Ada yang berdiri jauh di belakang. [tense] Putih. Diam...
+
+[tense] Mesinnya hidup di engkolan ketujuh. [calm] Darman pulang tanpa berhenti...
+
+[tense] Lolong terakhir berhenti di depan rumahnya. [whispers] Darman membuka bungkusan itu... [tense] Seutas tali kain putih. [whispers] Masih berbau tanah...
+```
+
+### Dialog tokoh
+
+| Adegan | Tokoh | Kalimat | Arahan suara |
+| --- | --- | --- | --- |
+| 2 | Pak Jono | "Jangan dibuka. Antar besok pagi." | Laki-laki Jawa paruh baya, suara berat dan terengah, cepat, tidak mau berlama-lama |
+| 3 | Darman | "Isinya apa, Pak?" | Laki-laki tiga puluhan, santai dengan sedikit curiga, setengah bercanda |
+| 6 | Mbok Jum | "Mas, tadi ada yang ikut di belakang." | Perempuan tua desa, datar dan pelan, tanpa takut, seperti menyebut hal biasa |
+
+**Voice Pak Jono:** -
+
+**Voice Darman:** -
+
+**Voice Mbok Jum:** -
+
+### Musik (Suno)
+
+| Cue | Babak | Durasi target | Suasana |
+| --- | --- | --- | --- |
+| 1 · Titipan | 1–2 | 0:37 | Gelisah dan berjalan, turun ke nol sebelum lolong (adegan 5), masuk lagi tipis sampai Mbok Jum turun |
+| 2 · Spion | 3 | 0:32 | Diam sejak mesin mati, masuk sangat tipis setelah spion, berhenti mati saat bungkusan dibuka |
+
+Pengaturan: Custom, Instrumental. Musik turun ke nol satu detik sebelum adegan 5 dan adegan 7, tetap nol selama adegan 8 (spion), lalu masuk lagi pelan di adegan 9.
+
+**Cue 1**
+
+```
+Dark ambient horror, a low restless drone with a slow pulse like a distant engine, slowed and detuned gender wayang notes that hang too long, no drums, no memorable melody, starts quietly and grows uneasy, drops to complete silence for a few seconds, then returns very thin, about 37 seconds long (0:37), with a clear ending, instrumental, no vocals
+```
+
+Exclude Styles: `drums, upbeat, pop, vocals`
+
+**Cue 2**
+
+```
+Dark ambient horror, starts in near silence, a very thin cold drone slowly rising with sparse dissonant slowed gamelan tones, cold and still, tightens toward the end, ends abruptly in dead silence, about 32 seconds long (0:32), with a clear ending, instrumental, no vocals
+```
+
+Exclude Styles: `drums, upbeat, pop, vocals`
+
+### Efek suara
+
+| # | Adegan | Bunyi | Kata kunci pustaka | Prompt generator AI |
+| --- | --- | --- | --- | --- |
+| 1 | 1 | Jangkrik menjelang subuh dan dengung bohlam | jangkrik-malam | Crickets just before dawn in a quiet village, a faint electrical hum of a single bare light bulb, still air |
+| 2 | 3 | Langkah sandal menjauh di jalan tanah | langkah-kaki | Rubber sandals walking quickly away on a dirt road before dawn, fading into the distance, crickets |
+| 3 | 4 | Mesin motor bebek tua di jalan tanah | mesin motor bebek tua | An old small four-stroke underbone motorbike riding at moderate speed on a bumpy dirt road through a forest at night, wind |
+| 4 | 5 | Lolong anjing bersahutan dari kampung di kejauhan, berpindah mengikuti motor (motif bunyi seri) | lolong anjing bersahutan | Several village dogs howling one after another in the distance, the sound moving along with a passing motorbike through a misty night forest, no music |
+| 5 | 7 | Mesin tersendat lalu mati, mesin mendingin berdetik | mesin motor mati | An old motorbike engine sputtering and dying on a silent forest road at night, then complete silence with the slow ticking of a cooling engine |
+| 6 | 9 | Engkolan berulang, mesin menyala, motor menjauh | mesin motor menyala | Someone kick-starting an old motorbike several times, the engine finally catching and the bike riding quickly away into the night |
+| 7 | 10 | Lolong berhenti mendadak, kain dibuka pelan | gemerisik-kain | A dog howl cut off abruptly, then silence in a small room, a rough cloth bundle slowly untied and unfolded on a wooden table |
+
+**Adegan hening:** 5, 7
 
 ## Kartu penutup
 
-Dikerjakan di Tahap 2B.
+**Jenis:** Bersambung
+
+**Teks:** Darman tahu ke mana tali itu harus pulang.
+
+**Sumber:** -
 
 ## Judul, caption, dan hashtag
 
-Dikerjakan di Tahap 2B.
+### YouTube Shorts
+
+**Judul:** Bungkusan Titipan | Tali Pocong Ep. 2
+
+Alternatif judul: Ada yang Ikut di Belakang | Tali Pocong Ep. 2 / Yang Terlihat di Spion Motor | Tali Pocong Ep. 2
+
+```
+Legenda Jawa: kepercayaan rakyat, bukan ajaran agama.
+
+Pak Jono menitipkan bungkusan kain ke Darman: jangan dibuka, antar besok pagi.
+
+Malam itu, lolong anjing mengikuti motor Darman di jalan hutan jati, dari kampung ke kampung.
+
+Kamu pernah dititipi barang yang tidak boleh dibuka?
+
+Episode 1 di playlist Tali Pocong.
+
+#UlikMalam #UlikMalamTaliPocong #kisahmistis #pocong
+```
+
+### TikTok
+
+**Judul:** Bungkusan Titipan
+
+```
+Legenda Jawa: kepercayaan rakyat, bukan ajaran agama.
+
+Pak Jono menitipkan bungkusan kain ke Darman: jangan dibuka, antar besok pagi.
+
+Malam itu, lolong anjing mengikuti motor Darman di jalan hutan jati, dari kampung ke kampung.
+
+Kamu pernah dititipi barang yang tidak boleh dibuka?
+
+Episode 1 di playlist Tali Pocong.
+
+#UlikMalam #UlikMalamTaliPocong #kisahmistis #pocong
+```
 
 ## Catatan genre
 
@@ -156,7 +468,7 @@ Narasi episode ini tidak memuat klaim fakta lain. Rupa wajah, tanda kehadiran, d
 
 - [x] Tahap 1: brief disetujui
 - [x] Tahap 2A: naskah dan peta kail
-- [ ] Tahap 2B: visual, audio, kartu penutup, judul dan caption
+- [x] Tahap 2B: visual, audio, kartu penutup, judul dan caption
 - [ ] Serah terima KONSEP.md ke pov-produksi
 
 ## Sumber
