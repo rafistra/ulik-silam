@@ -1,22 +1,25 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Player } from '@remotion/player';
 import { Video, Sampul, hitungDurasiNarasi, hitungLini, KANVAS } from '../../../../paket/video/src/pemutar';
-import { useData, Memuat, Lapisan, WARNA_LAPISAN } from '../komponen.jsx';
+import { useData, useAkun, Memuat, Lapisan, WARNA_LAPISAN, JenisCerita, WARNA_JENIS, PilihAkun, AKUN, cocokAkun } from '../komponen.jsx';
 
-// Halaman baca-saja: identitas merek dari merek/ (tokens.json, identitas.json, logo/, VERSION).
-// Ubah isi di berkas-berkas itu; halaman ini tidak menulis apa pun.
+// Halaman baca-saja: identitas merek dari merek/<akun>/ (tokens.json, identitas.json, logo/, VERSION).
+// Akun mengikuti pemilih akun; "Semua" menampilkan Ulik Silam. Ubah isi di berkas-berkas itu; halaman ini tidak menulis apa pun.
 
-const BAGIAN = [
+const bagianAkun = (malam) => [
   ['inti', 'Inti merek'],
   ['logo', 'Logo'],
   ['warna', 'Warna'],
   ['huruf', 'Tipografi'],
-  ['lapisan', 'Lapisan'],
+  malam ? ['lapisan', 'Jenis cerita'] : ['lapisan', 'Lapisan'],
   ['ruang', 'Jarak dan zona aman'],
   ['video', 'Elemen video'],
+  ...(malam ? [['seri', 'Seri dan sampul']] : []),
   ['aturan', 'Aturan tetap'],
   ['sinkron', 'Status sinkron'],
 ];
+/** Nama keluarga huruf pertama dari tumpukan CSS di tokens.json. */
+const namaHuruf = (tumpukan) => (tumpukan || '').split(',')[0].replace(/["']/g, '').trim();
 
 // ---------- kontras ----------
 function rgb(hex) {
@@ -33,10 +36,14 @@ function kontras(a, b) {
 }
 
 export default function Identitas() {
-  const { data, galat } = useData('/api/merek');
-  if (!data) return <Memuat galat={galat} />;
+  const [pilihan] = useAkun();
+  const akun = pilihan === 'semua' ? 'ulik-silam' : pilihan;
+  const malam = akun === 'ulik-malam';
+  const { data, galat } = useData(`/api/merek?akun=${akun}`);
+  // Saat akun berganti, data lama masih ada satu render; tunggu data akun yang baru.
+  if (!data || data.akun !== akun) return <Memuat galat={galat} />;
   const { tokens, identitas: idn, versi, logo } = data;
-  if (!tokens || !idn) return <p className="kosong">merek/tokens.json atau merek/identitas.json tidak ditemukan.</p>;
+  if (!tokens || !idn) return <p className="kosong">merek/{akun}/tokens.json atau merek/{akun}/identitas.json tidak ditemukan.</p>;
   return (
     <>
       <div className="judul-hal">
@@ -44,26 +51,28 @@ export default function Identitas() {
           <span className="label">Identitas merek · baca saja</span>
           <h1>{idn.nama}</h1>
           <p className="redup">
-            Sumber: <code>merek/</code> (salinan beku sistem desain, versi {versi['sistem-desain'] || '-'}). Ubah isinya di berkas, bukan di sini.
+            Sumber: <code>merek/{akun}/</code> (salinan beku sistem desain, versi {versi['sistem-desain'] || '-'}). Ubah isinya di berkas, bukan di sini.
           </p>
         </div>
+        <PilihAkun pilihan={AKUN.filter(([id]) => id !== 'semua')} label="Akun merek" nilai={akun} />
       </div>
       <nav className="tab" aria-label="Bagian identitas">
-        {BAGIAN.map(([id, teks]) => (
+        {bagianAkun(malam).map(([id, teks]) => (
           <a key={id} href={`#/identitas`} onClick={(e) => { e.preventDefault(); document.getElementById(`id-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>
             {teks}
           </a>
         ))}
       </nav>
       <Inti idn={idn} logo={logo} />
-      <Logo idn={idn} logo={logo} tokens={tokens} />
-      <Warna tokens={tokens} />
+      <Logo idn={idn} logo={logo} tokens={tokens} akun={akun} />
+      <Warna key={`warna-${akun}`} tokens={tokens} malam={malam} />
       <Huruf tokens={tokens} />
-      <BagianLapisan idn={idn} />
+      {malam ? <BagianJenis idn={idn} /> : <BagianLapisan idn={idn} />}
       <Ruang tokens={tokens} />
-      <ElemenVideo tokens={tokens} />
-      <Aturan idn={idn} />
-      <Sinkron idn={idn} versi={versi} />
+      <ElemenVideo key={`video-${akun}`} tokens={tokens} akun={akun} />
+      {malam && <SeriDanSampul idn={idn} />}
+      <Aturan idn={idn} malam={malam} />
+      <Sinkron idn={idn} versi={versi} akun={akun} />
     </>
   );
 }
@@ -81,14 +90,21 @@ function Bagian({ id, judul, catatan, children }) {
 }
 
 // ---------- 1. inti ----------
+/** Tanda atau wordmark untuk latar gelap: berkas pertama di identitas.json dengan latar gelap (bukan avatar). */
+function logoGelap(idn, logo, wordmark) {
+  const b = (idn.logo.berkas || []).find((x) => x.latar === 'gelap' && /wordmark/.test(x.berkas) === wordmark && !/avatar/.test(x.berkas));
+  return logo.find((l) => l.berkas === b?.berkas) || null;
+}
+
 function Inti({ idn, logo }) {
-  const wm = logo.find((l) => l.berkas === 'wordmark-krem.svg');
+  const tanda = logoGelap(idn, logo, false);
+  const wm = logoGelap(idn, logo, true);
   return (
     <Bagian id="inti" judul="Inti merek">
       <div className="inti-merek">
         <div className="inti-logo">
-          <img src="/media/merek/logo/mata-nyala.svg" alt="Tanda Mata Nyala" width="112" height="112" className="pendar" />
-          {wm && <img src={wm.url} alt="Wordmark Ulik Silam" style={{ height: 64 }} />}
+          {tanda && <img src={tanda.url} alt={`Tanda ${idn.nama}`} width="112" height="112" className="pendar" />}
+          {wm && <img src={wm.url} alt={`Wordmark ${idn.nama}`} style={{ height: 64 }} />}
         </div>
         <p className="tagline">{idn.tagline}</p>
       </div>
@@ -129,7 +145,9 @@ function urutLogo(logo, idn) {
   return [...logo].sort((a, b) => i(a.berkas) - i(b.berkas));
 }
 
-function Logo({ idn, logo, tokens }) {
+function Logo({ idn, logo, tokens, akun }) {
+  // Tema pertama di tokens.json = gelap (Malam, Pekat), kedua = terang (Lontar, Kabut).
+  const [temaGelap, temaTerang] = tokens.color.themes.map((t) => t.id);
   const latar = (id) => tokens.color.tokens.find((t) => t.name === 'latar').value[id];
   const info = Object.fromEntries((idn.logo.berkas || []).map((b) => [b.berkas, b]));
   return (
@@ -147,7 +165,7 @@ function Logo({ idn, logo, tokens }) {
           const wordmark = /wordmark/.test(l.berkas);
           return (
             <figure key={l.berkas} className="kartu-logo">
-              <div className="bidang" style={{ background: terang ? latar('lontar') : latar('malam') }}>
+              <div className="bidang" style={{ background: terang ? latar(temaTerang) : latar(temaGelap) }}>
                 <div className="ruang-aman">
                   <img src={l.url} alt={i.nama || l.berkas} style={wordmark ? { width: '100%', maxWidth: 220 } : { width: 88, height: 88 }} />
                 </div>
@@ -158,7 +176,7 @@ function Logo({ idn, logo, tokens }) {
                   {l.berkas} · latar {i.latar || '-'}
                   {i.asal && i.asal !== 'sistem desain' ? ` · ${i.asal}` : ''}
                 </span>
-                <a className="tombol" href={l.url} download={`ulik-silam-${l.berkas}`}>
+                <a className="tombol" href={l.url} download={`${akun}-${l.berkas}`}>
                   Unduh SVG
                 </a>
               </figcaption>
@@ -166,7 +184,7 @@ function Logo({ idn, logo, tokens }) {
           );
         })}
       </div>
-      <p className="redup kecil">Garis putus-putus menandai ruang kosong minimal (selebar iris tanda) di sekeliling logo.</p>
+      <p className="redup kecil">Garis putus-putus menandai ruang kosong minimal (selebar {akun === 'ulik-malam' ? 'mata' : 'iris'} tanda) di sekeliling logo.</p>
       <ul className="daftar-aturan">
         {idn.logo.aturan.map((s) => (
           <li key={s}>{s}</li>
@@ -177,8 +195,12 @@ function Logo({ idn, logo, tokens }) {
 }
 
 // ---------- 3. warna ----------
-function Warna({ tokens }) {
-  const [tema, setTema] = useState('malam');
+const CATATAN_WARNA = {
+  silam: 'Malam adalah tema utama dan dipakai di semua video. Lontar untuk dokumen, presentasi, dan materi cetak. Angka kontras dihitung terhadap latar tema yang dipilih (AA teks biasa ≥ 4,5).',
+  malam: 'Pekat adalah tema utama dan dipakai di semua video. Kabut untuk dokumen dan materi cetak. Paling banyak satu unsur merah per layar. Angka kontras dihitung terhadap latar tema yang dipilih (AA teks biasa ≥ 4,5).',
+};
+function Warna({ tokens, malam }) {
+  const [tema, setTema] = useState(tokens.color.themes[0].id);
   const daftar = tokens.color.tokens;
   const nilai = (nama, t = tema) => {
     const v = daftar.find((x) => x.name === nama)?.value;
@@ -186,7 +208,7 @@ function Warna({ tokens }) {
   };
   const dasar = nilai('latar');
   return (
-    <Bagian id="warna" judul="Warna" catatan="Malam adalah tema utama dan dipakai di semua video. Lontar untuk dokumen, presentasi, dan materi cetak. Angka kontras dihitung terhadap latar tema yang dipilih (AA teks biasa ≥ 4,5).">
+    <Bagian id="warna" judul="Warna" catatan={CATATAN_WARNA[malam ? 'malam' : 'silam']}>
       <div role="radiogroup" aria-label="Tema" className="baris-chip">
         {tokens.color.themes.map((t) => (
           <button key={t.id} type="button" role="radio" aria-checked={tema === t.id} className={tema === t.id ? 'utama' : ''} onClick={() => setTema(t.id)}>
@@ -229,7 +251,7 @@ function Huruf({ tokens }) {
       {tokens.type.groups.map((g) => (
         <div key={g.name} className="grup-huruf">
           <h3 className="sub">
-            {g.name} · <span className="redup">{g.family === 'serif' ? 'Cormorant Garamond' : 'Plus Jakarta Sans'}</span>
+            {g.name} · <span className="redup">{namaHuruf(fam[g.family])}</span>
           </h3>
           {g.note && <p className="redup kecil">{g.note}</p>}
           {g.styles.map((s) => (
@@ -283,6 +305,28 @@ function BagianLapisan({ idn }) {
         ))}
       </div>
       <p className="peringatan-rekaan">{idn.aturanLapisan}</p>
+    </Bagian>
+  );
+}
+
+// ---------- 5. jenis cerita (Ulik Malam) ----------
+function BagianJenis({ idn }) {
+  return (
+    <Bagian id="lapisan" judul="Empat jenis cerita">
+      <div className="kisi-lapisan">
+        {(idn.jenisCerita || []).map((l) => (
+          <div key={l.nama} className="kartu-lapisan" style={{ borderColor: WARNA_JENIS[l.nama] }}>
+            <span className="besar">
+              <JenisCerita nama={l.nama} />
+            </span>
+            <p>{l.arti}</p>
+            <span className="redup kecil">
+              Ikon {l.ikon} · token <code>{l.token}</code>
+            </span>
+          </div>
+        ))}
+      </div>
+      <p className="peringatan-rekaan">{idn.aturanJenisCerita}</p>
     </Bagian>
   );
 }
@@ -361,14 +405,14 @@ function ZonaAman({ aman, tampil }) {
 }
 
 // ---------- 7. elemen video ----------
-const SLUG_AWAL = 'narasi-perpindahan-kayan-miau-baru-part-2';
+const SLUG_AWAL = { 'ulik-silam': 'narasi-perpindahan-kayan-miau-baru-part-2', 'ulik-malam': 'malam-kos-putri-2-ketukan' };
 
-function ElemenVideo({ tokens }) {
+function ElemenVideo({ tokens, akun }) {
   const { data: daftar } = useData('/api/proyek');
-  const pilihan = useMemo(() => (daftar || []).filter((p) => p.gambar && p.adegan > 0).sort((a, b) => a.judul.localeCompare(b.judul, 'id')), [daftar]);
+  const pilihan = useMemo(() => (daftar || []).filter((p) => cocokAkun(p, akun) && p.gambar && p.adegan > 0).sort((a, b) => a.judul.localeCompare(b.judul, 'id')), [daftar, akun]);
   const [slug, setSlug] = useState(null);
   useEffect(() => {
-    if (!slug && pilihan.length) setSlug((pilihan.find((p) => p.slug === SLUG_AWAL) || pilihan[0]).slug);
+    if (!slug && pilihan.length) setSlug((pilihan.find((p) => p.slug === SLUG_AWAL[akun]) || pilihan[0]).slug);
   }, [pilihan, slug]);
   const sp = tokens.spacing.tokens;
   const px = (n) => parseFloat(sp.find((t) => t.name === n)?.value || '0');
@@ -387,7 +431,7 @@ function ElemenVideo({ tokens }) {
           <select id="pilih-proyek" value={slug || ''} onChange={(e) => setSlug(e.target.value)} style={{ maxWidth: 420 }}>
             {pilihan.map((p) => (
               <option key={p.slug} value={p.slug}>
-                {p.judul} · {(p.lapisan || []).join(', ')}
+                {p.judul} · {p.akun === 'ulik-malam' ? p.jenisCerita : (p.lapisan || []).join(', ')}
               </option>
             ))}
           </select>
@@ -421,16 +465,17 @@ function PratinjauElemen({ slug, aman }) {
 
   const daftarMomen = useMemo(() => {
     if (!lini) return [];
-    const m = [{ id: 'label', nama: 'Label lapisan', frame: Math.round(KANVAS.fps * 1.2), ket: 'Kiri atas, tepat di bawah aman-atas, 3 detik pertama.' }];
+    const malam = dv.proyek?.akun === 'ulik-malam';
+    const m = [{ id: 'label', nama: malam ? 'Label seri' : 'Label lapisan', frame: Math.round(KANVAS.fps * 1.2), ket: 'Kiri atas, tepat di bawah aman-atas, 3 detik pertama.' }];
     const adaTeks = (a) => (a.teksLayar || []).length > 0;
     const denganTeks = lini.adegan.find((a) => a.indeks >= 1 && adaTeks(a)) || lini.adegan.find(adaTeks);
     if (denganTeks) m.push({ id: 'teks', nama: 'Teks layar', frame: denganTeks.mulai + Math.round(KANVAS.fps * 1.5), ket: `Gaya kutipan di sepertiga atas (adegan ${denganTeks.nomor}).` });
     const sub = lini.adegan.find((a) => a.narasiDurasi && a.indeks >= 1) || lini.adegan.find((a) => a.narasiDurasi);
     if (sub) m.push({ id: 'subtitle', nama: 'Subtitle', frame: sub.narasiMulai + Math.round(KANVAS.fps * 2), ket: `Dua baris, rata tengah, berakhir di atas aman-bawah (adegan ${sub.nomor}).` });
-    m.push({ id: 'ulikan', nama: 'Kartu Ulikan', frame: Math.min(lini.total - 1, lini.kartuMulai + Math.round(KANVAS.fps * 1.5)), ket: '3,5 detik di akhir, di atas adegan terakhir yang diredupkan.' });
+    m.push({ id: 'ulikan', nama: malam ? 'Kartu penutup' : 'Kartu Ulikan', frame: Math.min(lini.total - 1, lini.kartuMulai + Math.round(KANVAS.fps * 1.5)), ket: malam ? '3,5 detik di akhir: Bersambung atau Jejak, tanpa kotak, di atas adegan terakhir yang diredupkan.' : '3,5 detik di akhir, di atas adegan terakhir yang diredupkan.' });
     m.push({ id: 'sampul', nama: 'Sampul', frame: 0, ket: 'Gambar sampul dari komposisi Sampul.' });
     return m;
-  }, [lini]);
+  }, [lini, dv]);
   const aktif = daftarMomen.find((m) => m.id === momen) || daftarMomen[0];
 
   useEffect(() => {
@@ -492,9 +537,13 @@ function PratinjauElemen({ slug, aman }) {
           <input type="checkbox" checked={zona} onChange={(e) => setZona(e.target.checked)} />
           Tampilkan zona aman (area tertutup antarmuka TikTok dan Shorts)
         </label>
-        <p className="kecil redup">
-          Lapisan proyek ini: {(dv.proyek?.lapisan || []).join(', ') || '-'}. Label Rekaan tidak boleh disembunyikan atau dikecilkan.
-        </p>
+        {dv.proyek?.akun === 'ulik-malam' ? (
+          <p className="kecil redup">Ulik Malam tanpa label lapisan di video dan sampul; jenis cerita dinyatakan di baris pertama caption.</p>
+        ) : (
+          <p className="kecil redup">
+            Lapisan proyek ini: {(dv.proyek?.lapisan || []).join(', ') || '-'}. Label Rekaan tidak boleh disembunyikan atau dikecilkan.
+          </p>
+        )}
         <a className="tombol" href={`#/konsep/${slug}/render`} style={{ alignSelf: 'flex-start' }}>
           Buka konsep proyek
         </a>
@@ -503,10 +552,43 @@ function PratinjauElemen({ slug, aman }) {
   );
 }
 
-// ---------- 8. aturan tetap ----------
-function Aturan({ idn }) {
+// ---------- Ulik Malam: seri, sampul, dan aturan cerita ----------
+function SeriDanSampul({ idn }) {
   return (
-    <Bagian id="aturan" judul="Aturan tetap" catatan="Berlaku untuk semua genre dan dicek di setiap produksi.">
+    <Bagian id="seri" judul="Seri dan sampul" catatan="Aturan seri, sampul, dan batas seram dari identitas.json Ulik Malam.">
+      <h3 className="sub">Aturan seri</h3>
+      <ul className="daftar-aturan">
+        {(idn.seri || []).map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+      <h3 className="sub">Sampul dan logo</h3>
+      <ul className="daftar-aturan">
+        {(idn.logo.aturan || [])
+          .filter((s) => /sampul|profil/i.test(s))
+          .map((s) => (
+            <li key={s}>{s}</li>
+          ))}
+        {(idn.aturanTetap || [])
+          .filter((a) => /sampul/i.test(a.aturan))
+          .map((a) => (
+            <li key={a.aturan}>{a.aturan}</li>
+          ))}
+      </ul>
+      <h3 className="sub">Batas seram</h3>
+      <ul className="daftar-aturan">
+        {(idn.batasSeram || []).map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+    </Bagian>
+  );
+}
+
+// ---------- 8. aturan tetap ----------
+function Aturan({ idn, malam }) {
+  return (
+    <Bagian id="aturan" judul="Aturan tetap" catatan={malam ? 'Berlaku untuk semua jenis cerita dan dicek di setiap produksi.' : 'Berlaku untuk semua genre dan dicek di setiap produksi.'}>
       <ul className="daftar-aturan">
         {idn.aturanTetap.map((a) => (
           <li key={a.aturan}>
@@ -520,7 +602,7 @@ function Aturan({ idn }) {
 }
 
 // ---------- 9. status sinkron ----------
-function Sinkron({ idn, versi }) {
+function Sinkron({ idn, versi, akun }) {
   const sd = idn.sistemDesain || {};
   const lokal = versi['sistem-desain'];
   const sama = lokal && sd.versiTerakhirDicek && lokal === sd.versiTerakhirDicek;
@@ -529,7 +611,7 @@ function Sinkron({ idn, versi }) {
       <table className="tabel">
         <tbody>
           <tr>
-            <th scope="row">merek/VERSION</th>
+            <th scope="row">merek/{akun}/VERSION</th>
             <td>
               <code>{lokal || '-'}</code> (merek {versi.merek || '-'})
             </td>

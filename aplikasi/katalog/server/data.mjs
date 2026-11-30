@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { uraiKonsep } from '../../../paket/urai-konsep/index.mjs';
 import { uraiCarousel } from '../../../paket/urai-carousel/index.mjs';
 import { siapkanCarousel } from '../../../paket/carousel/siapkan.mjs';
+import { dirMerek, AKUN_SAH } from '../../../paket/video/merek.mjs';
 
 export const AKAR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 export const TAHAP = ['Bank ide', 'Brief', 'Naskah terverifikasi', 'Aset', 'Rakit & render', 'Tayang', 'Evaluasi'];
@@ -43,7 +44,8 @@ export function bacaYaml(file) {
   const data = {};
   if (!fs.existsSync(file)) return data;
   for (const b of fs.readFileSync(file, 'utf8').split(/\r?\n/)) {
-    const m = b.match(/^([a-z_]+):\s*(.*)$/);
+    // Kunci proyek.yaml huruf kecil; seri.yaml memakai camelCase (sudutPandang, motifBunyi, tokohBaku).
+    const m = b.match(/^([a-zA-Z_]+):\s*(.*)$/);
     if (!m) continue;
     let [, k, v] = m;
     if (/^[\["{]/.test(v)) {
@@ -189,6 +191,14 @@ export function asetProyek(slug, meta, k) {
   const sfx = {};
   for (const x of k?.sfx || []) sfx[x.nomor] = cariDi(sumber, 'sfx', new RegExp(`^sfx-0*${x.nomor}-.*${AUDIO.source}`, 'i'));
   const sampul = cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i);
+  // Ulik Malam: rekaman dialog per kalimat di narasi/dialog/adegan-NN-K.* (K = urutan dialog di adegan itu).
+  const dialog = {};
+  for (const a of k?.adegan || []) {
+    (a.dialog || []).forEach((_, i) => {
+      dialog[`${a.nomor}-${i + 1}`] = cariDi(sumber, 'narasi/dialog', new RegExp(`^adegan-${dua(a.nomor)}-${i + 1}\\.`, 'i'));
+    });
+  }
+  const waktuDialog = cariDi(sumber, 'narasi/dialog', /^waktu\.json$/i);
   const lembar = {};
   for (const l of k?.lembarKarakter || []) {
     const n = slugNama(l.nama);
@@ -212,8 +222,9 @@ export function asetProyek(slug, meta, k) {
     narasi: hitung(Object.fromEntries(Object.entries(adegan).map(([n, v]) => [n, v.narasi || babak[(k.adegan.find((a) => a.nomor == n) || {}).babak]]))),
     musik: hitung(musik),
     sfx: hitung(sfx),
+    ...(Object.keys(dialog).length ? { dialog: hitung(dialog) } : {}),
   };
-  return { adegan, babak, musik, sfx, sampul, lembar, render, kelengkapan, adaFolder: sumber.length > 0 };
+  return { adegan, babak, musik, sfx, sampul, dialog, waktuDialog, lembar, render, kelengkapan, adaFolder: sumber.length > 0 };
 }
 
 /** Berkas per slide carousel: ilustrasi/slide-XX, arsip/slide-XX, render/tiktok/NN.png, render/instagram/NN.png. */
@@ -354,6 +365,14 @@ export function slugProyek() {
   return fs.readdirSync(dir).filter((s) => fs.existsSync(path.join(dir, s, 'proyek.yaml'))).sort();
 }
 
+/**
+ * Akun proyek: kolom akun di proyek.yaml lebih dulu, cadangan akun hasil urai KONSEP.md (sudah tersimpan per mtime),
+ * bawaan ulik-silam. Aturannya sama dengan paket/video/siapkan.mjs. Hanya diubah di yaml, tidak lewat PATCH katalog.
+ */
+export function akunProyek(meta, k = null) {
+  return meta.akun || k?.akun || 'ulik-silam';
+}
+
 export function daftarProyek() {
   return slugProyek().map((slug) => {
     const meta = bacaYaml(path.join(AKAR, 'proyek', slug, 'proyek.yaml'));
@@ -363,8 +382,11 @@ export function daftarProyek() {
     const gambar = c
       ? cariDi(sumber, 'ilustrasi', /^slide-01\.(png|jpe?g|webp)$/i)
       : cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i) || cariDi(sumber, 'ilustrasi', /^adegan-01\.(png|jpe?g|webp)$/i);
+    const akun = akunProyek(meta, k);
+    const malam = akun === 'ulik-malam';
     return {
       slug,
+      akun,
       judul: meta.judul || k?.judul || c?.judul || slug,
       format: meta.format || '',
       lapisan: meta.lapisan || k?.lapisan || c?.lapisan || [],
@@ -382,8 +404,51 @@ export function daftarProyek() {
       tokoh: (k?.lembarKarakter || []).map((l) => l.nama),
       gambar,
       masalah: (c || k)?.validasi?.masalah?.length || 0,
+      // Ulik Malam: seri, episode, jenis cerita, kata kunci, dan sampul render terakhir (untuk kartu Papan).
+      ...(malam ? ringkasMalam(slug, meta, k, sumber) : {}),
     };
   });
+}
+
+const TINGKAT_PENAMPAKAN = ['-', 'tanda', 'sekilas', 'jelas'];
+/** Tingkat penampakan tertinggi di episode: dari penanda **Penampakan** di adegan; tanpa penanda = '-'. */
+export function tingkatPenampakan(k) {
+  let t = 0;
+  for (const a of k?.adegan || []) if (a.penampakan) t = Math.max(t, TINGKAT_PENAMPAKAN.indexOf(a.penampakan));
+  return TINGKAT_PENAMPAKAN[t] || '-';
+}
+
+/** Sampul render terakhir di folder render proyek: TikTok didahulukan (potongan 3:4 grid profil), lalu YouTube. */
+function sampulRender(sumber) {
+  for (const pl of ['tiktok', 'youtube']) {
+    let terbaik = null;
+    for (const s of sumber) {
+      const dir = s.renderAkar || path.join(s.akar, s.render || 'render');
+      const url = s.renderUrl || `${s.url}/render`;
+      for (const f of daftar(dir, new RegExp(`-sampul-${pl}\\.png$`, 'i'))) {
+        const mt = fs.statSync(path.join(dir, f)).mtimeMs;
+        if (!terbaik || mt > terbaik.mt) terbaik = { mt, url: `${url}/${encodeURIComponent(f)}` };
+      }
+    }
+    if (terbaik) return terbaik.url;
+  }
+  return null;
+}
+
+function ringkasMalam(slug, meta, k, sumber) {
+  // seri di proyek.yaml = slug folder seri/; nama seri (data lama) juga dikenali.
+  const s = cariSeri(meta.seri || k?.seri?.nama);
+  return {
+    seri: s?.slug || meta.seri || '',
+    episode: meta.episode ?? k?.seri?.episode ?? null,
+    seriNama: s?.nama || k?.seri?.nama || meta.seri || '',
+    seriTotal: s?.jumlah ?? k?.seri?.total ?? null,
+    jenisCerita: k?.jenisCerita || '',
+    kataKunci: k?.kataKunci || '',
+    kartuPenutup: k?.kartuPenutup?.jenis || '',
+    penampakan: tingkatPenampakan(k),
+    sampulRender: sampulRender(sumber),
+  };
 }
 
 export function detailProyek(slug) {
@@ -394,6 +459,7 @@ export function detailProyek(slug) {
     const c = cc?.hasil || null;
     return {
       slug,
+      akun: akunProyek(meta),
       meta,
       jenis: 'carousel',
       konsep: null,
@@ -425,6 +491,7 @@ export function detailProyek(slug) {
   });
   return {
     slug,
+    akun: akunProyek(meta, k),
     meta,
     jenis: 'video',
     konsep: k,
@@ -432,15 +499,273 @@ export function detailProyek(slug) {
     aset,
     catatanGenre: kk ? bagianMentah(kk.teks, 'Catatan genre') : '',
     sumberMd: kk ? bagianMentah(kk.teks, 'Sumber') : '',
+    petaKail: kk ? petaKail(kk.teks) : [],
     pustakaDipakai: pustaka()
       .filter((p) => (p.dipakai_di || []).includes(slug))
       .map(({ id, jenis, judul, status }) => ({ id, jenis, judul, status })),
   };
 }
 
+// ---------- seri Ulik Malam (seri/<slug>/SERI.md dan seri.yaml) ----------
+const DIR_SERI = () => path.join(AKAR, 'seri');
+export function slugSeri() {
+  const dir = DIR_SERI();
+  return fs.existsSync(dir) ? fs.readdirSync(dir).filter((s) => fs.existsSync(path.join(dir, s, 'seri.yaml'))).sort() : [];
+}
+function metaSeri(slug) {
+  const y = bacaYaml(path.join(DIR_SERI(), slug, 'seri.yaml'));
+  return { ...y, slug, nama: y.nama || slug };
+}
+/** Seri dari slug atau nama seri; null bila tidak ada folder seri/. */
+export function cariSeri(kunci) {
+  if (!kunci) return null;
+  const n = slugNama(String(kunci));
+  for (const s of slugSeri()) {
+    const m = metaSeri(s);
+    if (s === kunci || s === n || slugNama(m.nama) === n) return m;
+  }
+  return null;
+}
+
+const TINGKAT_RENCANA = (t) => {
+  const x = (t || '').toLowerCase();
+  return /jelas/.test(x) ? 'jelas' : /sekilas/.test(x) ? 'sekilas' : /tanda/.test(x) ? 'tanda' : '-';
+};
+
+/** Urai SERI.md: blok templat Tahap S di "## Rencana seri", lalu "## Deskripsi playlist" dan baris Hashtag. */
+export function uraiSeriMd(teks) {
+  const hasil = { rencana: {}, petaEpisode: [], playlist: '', hashtag: '' };
+  if (!teks) return hasil;
+  const t = teks.replace(/\r\n/g, '\n');
+  const blokRencana = (bagianMentah(t, 'Rencana seri').match(/```[^\n]*\n([\s\S]*?)```/) || [])[1] || '';
+  for (const b of blokRencana.split('\n')) {
+    const ep = b.match(/^\s*Episode\s+(\d+)\s*·\s*(.*)$/);
+    if (ep) {
+      const bagian = ep[2].split(/\s+·\s+/);
+      const e = { nomor: +ep[1], judul: bagian.shift() || '', kataKunci: '', isi: '', cliffhanger: '', detail: '', penampakan: '-' };
+      for (const x of bagian) {
+        if (/^kata kunci\s+/i.test(x)) e.kataKunci = x.replace(/^kata kunci\s+/i, '');
+        else if (/^cliffhanger\s+/i.test(x)) e.cliffhanger = x.replace(/^cliffhanger\s+/i, '');
+        else if (/^penutup\b/i.test(x)) e.cliffhanger = x;
+        else if (/^detail tersembunyi\s+/i.test(x)) e.detail = x.replace(/^detail tersembunyi\s+/i, '');
+        else if (/^penampakan\s+/i.test(x)) e.penampakan = TINGKAT_RENCANA(x.replace(/^penampakan\s+/i, ''));
+        else e.isi = e.isi ? `${e.isi} · ${x}` : x;
+      }
+      hasil.petaEpisode.push(e);
+      continue;
+    }
+    // Baris "Kunci: nilai | Kunci: nilai"
+    if (/^\s/.test(b) || !b.includes(':')) continue;
+    for (const pasang of b.split(/\s+\|\s+/)) {
+      const m = pasang.match(/^([^:]+):\s*(.*)$/);
+      if (m && m[2]) hasil.rencana[m[1].trim()] = m[2].trim();
+    }
+  }
+  const pl = bagianMentah(t, 'Deskripsi playlist');
+  hasil.playlist = ((pl.match(/```[^\n]*\n([\s\S]*?)```/) || [])[1] || '').trim();
+  hasil.hashtag = ((pl.match(/^Hashtag:\s*(.+)$/m) || [])[1] || '').trim();
+  return hasil;
+}
+
+/** Deskripsi tokoh baku per nama dari bagian Gaya visual KONSEP.md ("Nama:" lalu blok kode). */
+function tokohBakuKonsep(teks) {
+  const hasil = {};
+  if (!teks) return hasil;
+  const t = teks.replace(/\r\n/g, '\n');
+  const i = t.indexOf('**Deskripsi tokoh baku**');
+  if (i < 0) return hasil;
+  const sisa = t.slice(i + 24).split(/\n\*\*(?!Deskripsi)|\n## /)[0];
+  for (const m of sisa.matchAll(/^([^\n:`*]+):\s*\n+```[^\n]*\n([\s\S]*?)```/gm)) hasil[m[1].trim()] = m[2].trim();
+  return hasil;
+}
+
+const normTeks = (s) => (s || '').toString().toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
+
+/** Ringkasan semua seri (untuk menu Seri dan kartu ide di Papan). */
+export function daftarSeri() {
+  const proyek = daftarProyek().filter((p) => p.akun === 'ulik-malam');
+  return slugSeri().map((slug) => {
+    const m = metaSeri(slug);
+    const ep = proyek.filter((p) => p.seri === slug);
+    return { slug, nama: m.nama, jenis: m.jenis || '', template: m.template || '', jumlah: m.jumlah || null, status: m.status || '', episodeAda: ep.length, tahap: ep.map((p) => p.tahap) };
+  });
+}
+
+export function detailSeri(slug) {
+  if (!slugSeri().includes(slug)) return null;
+  const m = metaSeri(slug);
+  const fileMd = path.join(DIR_SERI(), slug, 'SERI.md');
+  const md = fs.existsSync(fileMd) ? fs.readFileSync(fileMd, 'utf8') : '';
+  const seriMd = uraiSeriMd(md);
+  const proyek = daftarProyek().filter((p) => p.akun === 'ulik-malam' && p.seri === slug);
+  const episode = proyek
+    .map((p) => {
+      const kk = konsep(p.slug);
+      const k = kk?.hasil;
+      const meta = bacaYaml(path.join(AKAR, 'proyek', p.slug, 'proyek.yaml'));
+      const st = k?.statistik;
+      const perkiraan = st ? (st.perkiraanDetik125 || st.perkiraanDetik130)?.denganMerek : null;
+      return {
+        slug: p.slug,
+        nomor: p.episode,
+        judul: p.judul,
+        kataKunci: p.kataKunci,
+        tahap: p.tahap,
+        durasiRender: meta.durasi_render ?? null,
+        perkiraanDetik: perkiraan ?? null,
+        penampakan: p.penampakan,
+        kartuPenutup: p.kartuPenutup,
+        tayanganTiktok: p.metrikTiktok?.views ?? null,
+        sampul: p.sampulRender || p.gambar,
+        adaRender: !!p.sampulRender,
+        totalKonsep: k?.seri?.total ?? null,
+        episodeKonsep: k?.seri?.episode ?? null,
+        motif: k?.ringkasan?.['Motif bunyi'] || '',
+        warna: k?.ringkasan?.['Warna seri'] || '',
+        sfxMotif: (k?.sfx || []).some((x) => /motif bunyi/i.test(x.bunyi)),
+        tokoh: tokohBakuKonsep(kk?.teks),
+      };
+    })
+    .sort((a, b) => (a.nomor ?? 99) - (b.nomor ?? 99));
+  return { ...m, md, ...seriMd, episode, konsistensi: periksaSeri(m, seriMd, episode) };
+}
+
+/** Pemeriksaan konsistensi antarepisode; setiap butir { aturan, ok, rincian[] }. */
+export function periksaSeri(m, seriMd, episode) {
+  const hasil = [];
+  const butir = (aturan, rincian, catatanOk) => hasil.push({ aturan, ok: rincian.length === 0, rincian: rincian.length ? rincian : catatanOk ? [catatanOk] : [] });
+  const jumlah = m.jumlah || episode[0]?.totalKonsep;
+
+  // Tokoh baku: deskripsi sama di setiap episode yang memuatnya.
+  const beda = [];
+  for (const nama of m.tokohBaku || []) {
+    const versi = episode.filter((e) => e.tokoh[nama]).map((e) => ({ nomor: e.nomor, d: normTeks(e.tokoh[nama]) }));
+    const acuan = versi[0];
+    for (const v of versi.slice(1)) if (v.d !== acuan.d) beda.push(`${nama}: deskripsi episode ${v.nomor} berbeda dengan episode ${acuan.nomor}`);
+  }
+  butir('Deskripsi tokoh baku sama di setiap episode', beda, episode.length < 2 ? 'Baru satu episode; dibandingkan setelah episode berikutnya ada.' : '');
+
+  // Motif bunyi ada di setiap episode.
+  const motif = normTeks(m.motifBunyi);
+  butir(
+    'Motif bunyi ada di setiap episode',
+    episode.filter((e) => !(e.sfxMotif || (motif && e.motif && (normTeks(e.motif).includes(motif) || motif.includes(normTeks(e.motif)))))).map((e) => `Episode ${e.nomor}: motif bunyi "${m.motifBunyi}" tidak ditemukan (Motif bunyi: ${e.motif || '-'})`),
+  );
+
+  // Penampakan sesuai rencana (peta episode di SERI.md).
+  const rencana = Object.fromEntries(seriMd.petaEpisode.map((p) => [p.nomor, p.penampakan]));
+  butir(
+    'Penampakan sesuai rencana seri',
+    episode
+      .filter((e) => rencana[e.nomor])
+      .filter((e) => {
+        const r = rencana[e.nomor] === 'tanda' ? '-' : rencana[e.nomor];
+        const a = e.penampakan === 'tanda' ? '-' : e.penampakan;
+        return r !== a;
+      })
+      .map((e) => `Episode ${e.nomor}: rencana ${rencana[e.nomor]}, naskah ${e.penampakan === '-' ? 'tanpa penampakan' : e.penampakan}`),
+  );
+
+  // Kartu Bersambung di episode yang belum terakhir, Jejak di episode terakhir.
+  butir(
+    'Kartu Bersambung/Jejak sesuai urutan',
+    episode
+      .filter((e) => e.kartuPenutup && jumlah)
+      .filter((e) => (e.nomor < jumlah ? e.kartuPenutup !== 'Bersambung' : e.kartuPenutup !== 'Jejak'))
+      .map((e) => `Episode ${e.nomor} dari ${jumlah}: kartu ${e.kartuPenutup}, seharusnya ${e.nomor < jumlah ? 'Bersambung' : 'Jejak'}`),
+  );
+
+  // Warna suasana seragam (baris Warna seri di setiap KONSEP.md = warna seri.yaml).
+  const warna = normTeks(m.warna?.nama || m.warna);
+  butir(
+    'Warna suasana seragam di setiap episode',
+    episode.filter((e) => warna && normTeks(e.warna) !== warna).map((e) => `Episode ${e.nomor}: Warna seri "${e.warna || '-'}", rencana "${m.warna?.nama || m.warna}"`),
+  );
+
+  // Kata kunci berbeda antarepisode.
+  const kk = {};
+  episode.forEach((e) => e.kataKunci && (kk[normTeks(e.kataKunci)] ||= []).push(e.nomor));
+  butir(
+    'Kata kunci berbeda di setiap episode',
+    Object.entries(kk)
+      .filter(([, n]) => n.length > 1)
+      .map(([k, n]) => `Kata kunci "${k}" dipakai episode ${n.join(', ')}`),
+  );
+
+  // Nomor episode proyek.yaml = KONSEP.md, dan jumlah episode sama.
+  butir(
+    'Nomor dan jumlah episode cocok dengan KONSEP.md',
+    episode.flatMap((e) => [
+      ...(e.episodeKonsep != null && e.nomor !== e.episodeKonsep ? [`${e.slug}: proyek.yaml episode ${e.nomor}, KONSEP.md episode ${e.episodeKonsep}`] : []),
+      ...(e.totalKonsep != null && jumlah && e.totalKonsep !== jumlah ? [`${e.slug}: KONSEP.md menyebut ${e.totalKonsep} episode, seri.yaml ${jumlah}`] : []),
+    ]),
+  );
+  return hasil;
+}
+
+/** Buat proyek/<slug>/proyek.yaml tahap Bank ide untuk episode berikutnya yang belum punya proyek. */
+export function episodeBaru(slugS) {
+  const d = detailSeri(slugS);
+  if (!d) throw new Error('Seri tidak ditemukan');
+  const ada = new Set(d.episode.map((e) => e.nomor));
+  const jumlah = d.jumlah || d.petaEpisode.length;
+  let n = 1;
+  while (ada.has(n)) n++;
+  if (jumlah && n > jumlah) throw new Error(`Semua ${jumlah} episode seri ${d.nama} sudah punya proyek.`);
+  const peta = d.petaEpisode.find((p) => p.nomor === n) || {};
+  const slug = ['malam', slugS, n, slugNama(peta.kataKunci || '')].filter((x) => x !== '').join('-');
+  const dir = path.join(AKAR, 'proyek', slug);
+  if (fs.existsSync(dir)) throw new Error(`proyek/${slug} sudah ada.`);
+  const q = (v) => JSON.stringify(v ?? '');
+  const baris = [
+    `judul: ${q(peta.judul || `${d.nama} - Episode ${n}`)}`,
+    `slug: ${slug}`,
+    'akun: ulik-malam',
+    `format: ${/pov/i.test(d.sudutPandang || '') ? 'POV' : 'Narasi'}`,
+    'lapisan: []',
+    `latar: ${q(d.rencana?.Latar || '')}`,
+    `seri: ${slugS}`,
+    `episode: ${n}`,
+    'tahap: Bank ide',
+    'prioritas: null',
+    'platform: ["TikTok", "YouTube Shorts"]',
+    'versi_konsep: ""',
+    'merek: null',
+    'render: ""',
+    'tanggal_render: null',
+    'tanggal_tayang: null',
+    'tautan: {tiktok: null, shorts: null}',
+    `asal_ide: ${q(`seri/${slugS}/SERI.md`)}`,
+    `catatan: ${q(`Episode ${n} dari ${jumlah || '?'} seri ${d.nama}; dibuat dari katalog. ${peta.isi ? `Isi: ${peta.isi}.` : ''}`.trim())}`,
+  ];
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'proyek.yaml'), baris.join('\n') + '\n');
+  return { slug, episode: n, status: perbaruiStatus() };
+}
+
+/** Peta kail dari "### Peta kail" (tabel | Detik | Kail | Adegan | Isi |) di KONSEP.md Ulik Malam. */
+function petaKail(teks) {
+  if (!teks) return [];
+  const t = teks.replace(/\r\n/g, '\n');
+  const i = t.search(/^### Peta kail\s*$/m);
+  if (i < 0) return [];
+  const bagian = t.slice(i).split('\n').slice(1);
+  const hasil = [];
+  for (const b of bagian) {
+    if (/^#{2,3} /.test(b)) break;
+    const sel = b.split('|').slice(1, -1).map((x) => x.trim());
+    if (sel.length < 4 || /^-+$/.test(sel[0]) || /^detik$/i.test(sel[0])) continue;
+    const m = sel[0].match(/(\d+(?:[.,]\d+)?)/);
+    const akhir = /^akhir/i.test(sel[0]);
+    hasil.push({ detik: m ? +m[1].replace(',', '.') : null, akhir, teksDetik: sel[0], kail: sel[1], adegan: sel[2], isi: sel[3] });
+  }
+  return hasil;
+}
+
 // ---------- identitas merek ----------
-export function merek() {
-  const dir = path.join(AKAR, 'merek');
+export function merek(akun = 'ulik-silam') {
+  if (!AKUN_SAH.includes(akun)) throw new Error(`Akun tidak dikenal: ${akun}`);
+  const dir = dirMerek(akun);
   const baca = (f, json = true) => {
     const p = path.join(dir, f);
     if (!fs.existsSync(p)) return null;
@@ -454,8 +779,8 @@ export function merek() {
       .filter(Boolean)
       .map((m) => [m[1], m[2].trim()]),
   );
-  const logo = daftar(path.join(dir, 'logo'), /\.svg$/i).map((f) => ({ berkas: f, url: `/media/merek/logo/${encodeURIComponent(f)}` }));
-  return { tokens: baca('tokens.json'), identitas: baca('identitas.json'), versi, logo };
+  const logo = daftar(path.join(dir, 'logo'), /\.svg$/i).map((f) => ({ berkas: f, url: `/media/merek/${akun}/logo/${encodeURIComponent(f)}` }));
+  return { akun, tokens: baca('tokens.json'), identitas: baca('identitas.json'), versi, logo };
 }
 
 // ---------- media ----------
@@ -470,11 +795,12 @@ export function pathMedia(urlPath) {
     if (!dir || !['public', 'out'].includes(bagian[2])) return null;
     return path.join(dir, ...bagian.slice(2));
   }
-  if (bagian[0] === 'merek') return path.join(AKAR, 'merek', ...bagian.slice(1));
+  // /media/merek/<akun>/..., atau URL lama tanpa akun (/media/merek/font/...) = merek Ulik Silam.
+  if (bagian[0] === 'merek') return AKUN_SAH.includes(bagian[1]) ? path.join(dirMerek(bagian[1]), ...bagian.slice(2)) : path.join(dirMerek(), ...bagian.slice(1));
   return null;
 }
 
 /** Folder yang dipantau untuk pembaruan langsung. */
 export function folderPantau() {
-  return [path.join(AKAR, 'proyek'), path.join(AKAR, 'pustaka'), path.join(AKAR, 'merek'), asetDir()].filter((d) => fs.existsSync(d));
+  return [path.join(AKAR, 'proyek'), path.join(AKAR, 'pustaka'), path.join(AKAR, 'merek'), path.join(AKAR, 'seri'), asetDir()].filter((d) => fs.existsSync(d));
 }

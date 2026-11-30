@@ -1,0 +1,150 @@
+{
+  "_catatan": "Teks identitas Ulik Malam untuk katalog dan skill. Sumber: sistem desain Ulik Malam (project/README.md, project/CERITA.md, komponen Logo dan grup aset Logos). Token visual ada di tokens.json; logo di logo/. Jenis cerita menggantikan lapisan Ulik Silam.",
+  "nama": "Ulik Malam",
+  "tagline": "Malam ini, kamu yang dilihat.",
+  "handle": "ulik.malam",
+  "akun": [
+    {
+      "platform": "TikTok",
+      "url": null
+    },
+    {
+      "platform": "YouTube Shorts",
+      "url": null
+    }
+  ],
+  "filosofi": "Ulik Malam adalah akun video 9:16 (TikTok dan YouTube Shorts) untuk cerita seram Nusantara dalam bentuk seri: legenda dan makhluk daerah, urban legend modern, kisah nyata yang kelam, dan fiksi horor. Metafora intinya adalah nyala yang pucat. Di Ulik Silam, pelita menerangi masa lalu dan kamu yang melihat. Di Ulik Malam, apinya sudah dingin dan pucat, dan dari dalamnya sebuah mata merah menatap balik.",
+  "arahVisual": "Nyala Pucat: latar pekat hitam dingin kebiruan, teks putih tulang, dan satu merah bara per layar sebagai mata yang menatap. Satu keluarga dengan Ulik Silam (bentuk tanda, kanvas, zona aman), tetapi warna, huruf, sudut, kartu penutup, sampul, dan nada berbeda total.",
+  "logo": {
+    "tanda": "Nyala Pucat: bentuk Mata Nyala Ulik Silam (lidah api yang menyapu turun menjadi kelopak atas sebuah mata) dalam putih tulang, dengan iris merah bara dan pupil celah tegak.",
+    "wordmark": "\"Ulik Malam\" dalam IM Fell English yang sudah diubah jadi kurva, dengan titik huruf i berupa titik merah bara. Jangan diset ulang dengan font.",
+    "aturan": [
+      "Di latar gelap pakai tanda dan wordmark tulang; di latar terang pakai tanda dan wordmark pekat (api gelap, iris tetap merah).",
+      "Lockup horizontal: tanda di kiri, wordmark di kanan, tinggi huruf kapital wordmark ± 0,6 × tinggi tanda, jarak space-3. Lockup bertumpuk: wordmark di bawah tanda.",
+      "Logo tampil di kartu Jejak dan Bersambung dan sebagai foto profil, tidak di sampul.",
+      "Ruang kosong minimal selebar mata tanda di sekeliling logo.",
+      "Jangan memutar, membalik, meregangkan, menambah garis tepi, bayangan jatuh, atau gradasi; satu-satunya efek yang boleh adalah pendar-mata.",
+      "Foto profil pakai avatar; di bawah 48px pakai tanda saja."
+    ],
+    "berkas": [
+      {
+        "berkas": "nyala-pucat-tulang.svg",
+        "nama": "Tanda tulang",
+        "latar": "gelap",
+        "asal": "sistem desain (ulik-malam-mark-tulang.svg)"
+      },
+      {
+        "berkas": "nyala-pucat-pekat.svg",
+        "nama": "Tanda pekat",
+        "latar": "terang",
+        "asal": "sistem desain (ulik-malam-mark-pekat.svg)"
+      },
+      {
+        "berkas": "wordmark-tulang.svg",
+        "nama": "Wordmark tulang",
+        "latar": "gelap",
+        "asal": "sistem desain (ulik-malam-wordmark-tulang.svg)"
+      },
+      {
+        "berkas": "wordmark-pekat.svg",
+        "nama": "Wordmark pekat",
+        "latar": "terang",
+        "asal": "sistem desain (ulik-malam-wordmark-pekat.svg)"
+      },
+      {
+        "berkas": "avatar.svg",
+        "nama": "Foto profil (1080 × 1080, aman dipotong lingkaran)",
+        "latar": "gelap",
+        "asal": "sistem desain (ulik-malam-avatar.svg)"
+      }
+    ]
+  },
+  "suara": [
+    "Boleh POV atau narator pencerita. Bila menyapa penonton, pakai \"kamu\"; jangan \"kalian\", jangan \"Anda\".",
+    "Mencekam pelan: bangun rasa takut dari detail indra (bunyi, bau, suhu, sesuatu yang sedikit salah tempat). Jangan memperlihatkan atau menamai makhluknya terlalu cepat.",
+    "Kalimat pendek. Beri jeda. Nada dingin dan tenang, seperti orang yang bercerita sambil berbisik, bukan berteriak.",
+    "Tidak sensasional: tanpa \"SERAM BANGET\", tanpa emoji di video, tanda seru hampir tidak pernah. Huruf kapital hanya untuk judul sampul dan label.",
+    "Hormati kepercayaan yang masih hidup: makhluk dan ritual daerah diceritakan dengan takzim, bukan bahan ejekan, dan tidak mengolok daerah atau suku asalnya. Pocong dan sosok sejenis boleh, sebagai sosok yang mencekam, tidak pernah sebagai bahan lucu."
+  ],
+  "jenisCerita": [
+    {
+      "nama": "Legenda",
+      "token": "lapis-legenda",
+      "ikon": "pohon mati",
+      "arti": "makhluk dan cerita seram daerah yang diwariskan"
+    },
+    {
+      "nama": "Urban Legend",
+      "token": "lapis-urban",
+      "ikon": "gedung dengan satu jendela menyala",
+      "arti": "cerita modern yang beredar, tidak terbukti"
+    },
+    {
+      "nama": "Kisah Nyata",
+      "token": "lapis-nyata",
+      "ikon": "berkas arsip",
+      "arti": "peristiwa yang tercatat dan bisa dibuktikan"
+    },
+    {
+      "nama": "Rekaan",
+      "token": "lapis-rekaan",
+      "ikon": "pena",
+      "arti": "fiksi horor orisinal"
+    }
+  ],
+  "aturanJenisCerita": "Jenis cerita menyatakan seberapa nyata sebuah cerita, bukan genrenya (semuanya horor). Satu seri, satu jenis. Sejak 29 November 2026 jenis cerita tidak ditampilkan di video maupun sampul; ia wajib ditulis di baris pertama caption setiap episode dan di deskripsi playlist. Pernyataan Rekaan dan Urban Legend di caption tidak boleh dihilangkan. Kisah Nyata hanya untuk peristiwa yang benar-benar tercatat; bila ragu, sebut Urban Legend. Narasi juga tidak boleh mengaku \"kisah nyata\" untuk cerita yang bukan.",
+  "batasSeram": [
+    "Jumpscare paling banyak satu per video, dibangun lebih dulu, dan tidak di tiga detik pertama. Rasa takut utama datang dari suasana dan suara.",
+    "Tanpa gore eksplisit. Luka, darah, dan tubuh rusak cukup disiratkan. Sampul tidak pernah menampilkan gore atau wajah makhluk dari dekat.",
+    "Kisah Nyata wajib bersumber dan menghormati korban: tanpa nama korban yang tidak pernah dipublikasikan, tanpa alamat pribadi, tanpa menjadikan tragedi bahan lelucon.",
+    "Urban Legend selalu diceritakan sebagai cerita yang beredar (\"katanya\", \"menurut cerita penghuni\"), tidak pernah sebagai fakta. Jangan menuding tempat usaha atau orang nyata sebagai angker atau pelaku.",
+    "Rekaan wajib dinyatakan sebagai fiksi di baris pertama caption dan di deskripsi playlist: horor rekaan paling mudah disangka kisah nyata.",
+    "Tidak menampilkan atau menjelaskan cara menyakiti diri, dan tidak meromantisasi kematian."
+  ],
+  "seri": [
+    "Setiap cerita adalah seri bersambung, idealnya 3 atau 6 episode supaya satu seri mengisi baris penuh di grid profil (3 video per baris).",
+    "Nama seri: 1–3 kata, menyebut tempat atau benda pusat cerita. Sama di semua episode.",
+    "Format label: NAMA SERI - EPISODE N, huruf kapital, tanpa ikon. Contoh: KOS PUTRI - EPISODE 2.",
+    "Judul episode berbeda tiap video, dengan satu kata kunci berupa benda, tempat, atau bunyi yang bisa dibayangkan; hindari kata abstrak.",
+    "Suasana warna per seri hanya untuk ilustrasi (arah warna adegan di prompt Gemini), tidak untuk tampilan antarmuka.",
+    "Episode 2 dan seterusnya dibuka dengan satu kalimat \"Sebelumnya…\" paling lama 3 detik (teks layar kutipan). Episode yang belum terakhir ditutup kartu Bersambung; episode terakhir ditutup kartu Jejak.",
+    "Satu playlist per seri di TikTok dan YouTube, plus tagar seri yang konsisten (#UlikMalamKosPutri)."
+  ],
+  "aturanTetap": [
+    {
+      "aturan": "Gaya ilustrasi detailed vector art (Gemini), 9:16: satu sumber cahaya nyata, ruang kosong gelap, palet dingin mengikuti warna suasana seri, tanpa merah jenuh.",
+      "sejak": null
+    },
+    {
+      "aturan": "Tanpa pembuka: video langsung dibuka dengan adegan 1; label seri di kiri atas sejak frame pertama, bertahan 3 detik. Tanpa label lapisan.",
+      "sejak": null
+    },
+    {
+      "aturan": "Tepi gelap: vinyet latar selalu menyala di tepi layar (tepi-gelap), ditambah derau film abu-abu (derau).",
+      "sejak": null
+    },
+    {
+      "aturan": "Paling banyak satu unsur merah per layar.",
+      "sejak": null
+    },
+    {
+      "aturan": "Sampul tanpa logo dan tanpa label lapisan; hanya adegan, label seri, dan judul episode dengan satu kata kunci bara-teks.",
+      "sejak": null
+    },
+    {
+      "aturan": "Kartu Bersambung (episode yang belum terakhir) atau kartu Jejak (episode terakhir) 3,5 detik di akhir video.",
+      "sejak": null
+    },
+    {
+      "aturan": "Jenis cerita tidak ditampilkan di video maupun sampul; wajib di baris pertama caption dan deskripsi playlist.",
+      "sejak": "29 November 2026"
+    }
+  ],
+  "bedaDenganSistemDesain": [],
+  "sistemDesain": {
+    "url": "https://claude.ai/artifact/Wzc74inS8u33Kv3hJMNnJf",
+    "versiTerakhirDicek": "1795965572-ad5b",
+    "dicek": "2026-11-30",
+    "catatan": "Salinan pertama, 30 November 2026. Nama berkas logo disingkat dari grup aset Logos (ulik-malam-mark-tulang.svg menjadi nyala-pucat-tulang.svg, dan seterusnya); isinya sama."
+  }
+}

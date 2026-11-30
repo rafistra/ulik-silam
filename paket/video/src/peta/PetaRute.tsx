@@ -99,8 +99,8 @@ function acak(seed: number) {
   };
 }
 
-/** Kotak teks yang dilarang untuk label peta: teks layar, subtitle, kolom kanan, zona atas. */
-const ZONA_TERLARANG = [
+/** Kotak teks yang dilarang untuk label peta: teks layar, subtitle, kolom kanan, zona atas. Dibaca saat render (ZONA per akun). */
+const zonaTerlarang = () => [
   { x0: 0, y0: 0, x1: W, y1: ZONA.atas + 20 },
   { x0: 0, y0: 280, x1: W - ZONA.kanan, y1: 400 },
   { x0: 0, y0: H - ZONA.bawah - 170, x1: W, y1: H },
@@ -141,8 +141,8 @@ function kotakLabel(xy: Titik2, teks: string, gaya: React.CSSProperties, rata: R
 }
 /** Jarak aman label dari zona teks; label yang masuk jarak ini memudar (lihat render). */
 const TEPI = 36;
-const ZONA_LABEL = [...ZONA_TERLARANG, { x0: -W, y0: -H, x1: ZONA.kiri - TEPI, y1: 2 * H }];
-const bebasZona = (k: Kotak) => !ZONA_LABEL.some((z) => tabrak(k, { x0: z.x0 - TEPI, y0: z.y0 - TEPI, x1: z.x1 + TEPI, y1: z.y1 + TEPI }));
+const zonaLabel = () => [...zonaTerlarang(), { x0: -W, y0: -H, x1: ZONA.kiri - TEPI, y1: 2 * H }];
+const bebasZona = (k: Kotak) => !zonaLabel().some((z) => tabrak(k, { x0: z.x0 - TEPI, y0: z.y0 - TEPI, x1: z.x1 + TEPI, y1: z.y1 + TEPI }));
 
 /** Pilih posisi label: titik rute dulu (tujuan paling penting), lalu sungai, lalu wilayah dan laut. */
 function susunLabel(
@@ -417,7 +417,7 @@ export const PetaRute: React.FC<{
     const xy: Titik2 = [x + l.dx, y + l.dy];
     const k = kotakLabel(xy, l.teks, l.gaya, l.rata, l.sudut);
     let dalam = 0;
-    for (const z of ZONA_LABEL) {
+    for (const z of zonaLabel()) {
       const e = { x0: z.x0 - TEPI, y0: z.y0 - TEPI, x1: z.x1 + TEPI, y1: z.y1 + TEPI };
       if (!tabrak(k, e)) continue;
       dalam = Math.max(dalam, Math.min(k.x1 - e.x0, e.x1 - k.x0, k.y1 - e.y0, e.y1 - k.y0));

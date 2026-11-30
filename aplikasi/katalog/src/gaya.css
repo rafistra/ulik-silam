@@ -1,10 +1,18 @@
-/* Token dari merek/tokens.json (tema Malam). Huruf dari merek/font. */
+/* Token dari merek/ulik-silam/tokens.json (tema Malam). Huruf dari merek/ulik-silam/font (URL lama /media/merek/font = merek Ulik Silam). */
 @font-face { font-family: 'Cormorant Garamond'; font-weight: 500; font-style: normal; font-display: swap; src: url('/media/merek/font/cormorant-garamond-latin-500-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Cormorant Garamond'; font-weight: 500; font-style: italic; font-display: swap; src: url('/media/merek/font/cormorant-garamond-latin-500-italic.woff2') format('woff2'); }
 @font-face { font-family: 'Cormorant Garamond'; font-weight: 600; font-style: normal; font-display: swap; src: url('/media/merek/font/cormorant-garamond-latin-600-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Plus Jakarta Sans'; font-weight: 500; font-display: swap; src: url('/media/merek/font/plus-jakarta-sans-latin-500-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Plus Jakarta Sans'; font-weight: 700; font-display: swap; src: url('/media/merek/font/plus-jakarta-sans-latin-700-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Plus Jakarta Sans'; font-weight: 800; font-display: swap; src: url('/media/merek/font/plus-jakarta-sans-latin-800-normal.woff2') format('woff2'); }
+/* Huruf Ulik Malam dari merek/ulik-malam/font (dimuat hanya bila dipakai). */
+@font-face { font-family: 'IM Fell English'; font-weight: 400; font-style: normal; font-display: swap; src: url('/media/merek/ulik-malam/font/im-fell-english-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'IM Fell English'; font-weight: 400; font-style: italic; font-display: swap; src: url('/media/merek/ulik-malam/font/im-fell-english-latin-400-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Oswald'; font-weight: 500; font-display: swap; src: url('/media/merek/ulik-malam/font/oswald-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Oswald'; font-weight: 600; font-display: swap; src: url('/media/merek/ulik-malam/font/oswald-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo'; font-weight: 500; font-display: swap; src: url('/media/merek/ulik-malam/font/archivo-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo'; font-weight: 700; font-display: swap; src: url('/media/merek/ulik-malam/font/archivo-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo'; font-weight: 800; font-display: swap; src: url('/media/merek/ulik-malam/font/archivo-latin-800-normal.woff2') format('woff2'); }
 
 :root {
   --latar: #14110f;
@@ -22,6 +30,21 @@
   --rekaan: #86a6c4;
   --serif: 'Cormorant Garamond', Georgia, serif;
   --sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  /* Ulik Malam (merek/ulik-malam/tokens.json, tema Pekat): dipakai unsur Ulik Malam di tampilan mana pun. */
+  --jenis-legenda: #86a873;
+  --jenis-urban: #7fc4cc;
+  --jenis-nyata: #e0cf98;
+  --jenis-rekaan: #b4a0e2;
+  --bara: #c8312b;
+  --bara-teks: #e8574c;
+  --kelam: #1b1f26;
+  --malam-latar: #0c0d10;
+  --malam-garis: #2e3238;
+  --malam-tinta: #e4e1d9;
+  --malam-redup: #9c9a93;
+  --pendar-mata: #c8312b59;
+  --judul-malam: 'Oswald', 'Arial Narrow', sans-serif;
+  --serif-malam: 'IM Fell English', Georgia, serif;
   color-scheme: dark;
 }
 
@@ -235,3 +258,109 @@ audio { width: 100%; height: 36px; }
 .galeri-render { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; }
 .galeri-render button { flex-direction: column; padding: 4px; min-height: 0; }
 .galeri-render img { width: 100%; border-radius: 4px; display: block; }
+
+/* ---------- akun ---------- */
+.pilih-akun { display: inline-flex; gap: 2px; padding: 3px; border-radius: 8px; border: 1px solid var(--garis); background: var(--naik); }
+.pilih-akun button { min-height: 36px; padding: 0 10px; border: 1px solid transparent; background: transparent; color: var(--redup); font-size: 13px; }
+.pilih-akun button.aktif { background: var(--latar); border-color: var(--garis-kuat); color: var(--tinta); }
+.lencana-akun { align-self: flex-start; font-size: 10.5px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; padding: 1px 7px; border-radius: 3px; border: 1px solid var(--garis); color: var(--redup); }
+.lencana-akun.ulik-malam { background: var(--kelam); border-color: var(--malam-garis); color: var(--malam-tinta); }
+.label-seri { font-family: var(--sans); font-size: 11.5px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--tinta); text-decoration: none; }
+a.label-seri:hover { text-decoration: underline; }
+.kata-kunci { color: var(--bara-teks); }
+.saring-kanan { margin-left: auto; display: flex; flex-direction: column; gap: 6px; }
+.kartu-papan.malam .jdl, .kartu-kat.malam .jdl { font-family: var(--judul-malam); font-weight: 500; text-transform: uppercase; letter-spacing: 0.01em; font-size: 19px; line-height: 22px; }
+.kartu-papan .sampul-mini { display: block; aspect-ratio: 3 / 4; border-radius: 4px; overflow: hidden; background: radial-gradient(ellipse 70% 60% at 50% 40%, var(--kelam) 0%, var(--malam-latar) 90%); }
+.kartu-papan .sampul-mini img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.kartu-kat.malam .gbr { background: radial-gradient(ellipse 70% 60% at 50% 40%, var(--kelam) 0%, var(--malam-latar) 90%); }
+.kartu-papan.ide-seri { border-style: dashed; cursor: pointer; }
+.adegan .narasi.dialog { font-style: italic; }
+.judul-caption { font-family: var(--serif); font-size: 22px; font-weight: 600; }
+.kartu-penutup { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 40px 28px; max-width: 560px; text-align: center; background: var(--malam-latar); border: 1px solid var(--malam-garis); border-radius: 4px; color: var(--malam-tinta); }
+.kartu-penutup .garis-bara { width: 48px; height: 2px; background: var(--bara); }
+.kartu-penutup .penanda { font-family: 'Archivo', var(--sans); font-size: 13px; font-weight: 800; letter-spacing: 0.2em; color: var(--bara-teks); }
+.kartu-penutup .teks { font-family: var(--serif-malam); font-style: italic; font-size: 26px; line-height: 32px; }
+.kartu-penutup .nama-seri { font-family: var(--judul-malam); font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--malam-redup); }
+.pendar-mata { filter: drop-shadow(0 0 16px var(--pendar-mata)); }
+.judul-hal > .pilih-akun { flex-direction: row; gap: 2px; }
+
+/* ---------- seri (Ulik Malam) ---------- */
+.kartu-seri { display: flex; flex-direction: column; gap: 8px; padding: 18px; border-radius: 10px; border: 1px solid var(--garis); background: var(--naik); text-decoration: none; color: var(--tinta); }
+.kartu-seri:hover { border-color: var(--garis-kuat); color: var(--tinta); }
+.kartu-seri .jdl { font-family: var(--judul-malam); font-size: 28px; line-height: 32px; font-weight: 500; text-transform: uppercase; }
+.kepala-seri { justify-content: space-between; align-items: flex-start; }
+.warna-seri { display: inline-flex; align-items: center; gap: 4px; }
+.warna-seri i { display: inline-block; width: 18px; height: 18px; border-radius: 2px; border: 1px solid var(--garis); }
+.warna-seri .kecil { margin-left: 6px; }
+.titik-penampakan { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.titik-penampakan i { display: inline-block; border-radius: 50%; background: var(--tinta); }
+.judul-episode { color: var(--tinta); text-decoration: none; font-weight: 700; }
+.judul-episode:hover { text-decoration: underline; }
+.rencana-episode { margin: 0; padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.rencana-episode li { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border: 1px solid var(--garis); border-radius: 6px; background: var(--latar); }
+.grid-profil { display: grid; grid-template-columns: repeat(3, minmax(0, 200px)); gap: 3px; }
+.petak-profil { position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: var(--malam-latar); display: flex; align-items: center; justify-content: center; text-align: center; }
+.petak-profil img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.petak-profil > div { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); }
+.daftar-konsistensi { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.daftar-konsistensi li.ok > span { color: var(--legenda); font-weight: 800; }
+.daftar-konsistensi li.gagal > span { color: var(--mitos); font-weight: 800; }
+.peta-kail { position: relative; height: 44px; margin: 6px 8px 18px; }
+.peta-kail .rentang { position: absolute; top: 18px; height: 6px; background: var(--garis); border-radius: 1px; }
+.peta-kail .rentang.lebih { background: var(--mitos); }
+.peta-kail .kail { position: absolute; top: 11px; width: 16px; height: 20px; min-height: 0; margin-left: -8px; padding: 0; border-radius: 2px; background: var(--tinta); border: 2px solid var(--latar); }
+.peta-kail .skala { position: absolute; top: 34px; font-size: 11px; color: var(--redup); }
+.peta-kail .skala.kiri { left: 0; }
+.peta-kail .skala.kanan { right: 0; }
+.daftar-kail { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 2px; }
+
+/* ---------- tema Ulik Malam ----------
+   Ditimpa hanya bila akun Ulik Malam dipilih (html[data-akun="ulik-malam"]); Semua dan Ulik Silam memakai tema di atas.
+   Nilai dari merek/ulik-malam/tokens.json (tema Pekat); huruf dari merek/ulik-malam/font. */
+:root[data-akun='ulik-malam'] {
+  --latar: #0c0d10;
+  --naik: #16181c;
+  --garis: #2e3238;
+  --garis-kuat: color-mix(in srgb, #2e3238 55%, #9c9a93);
+  --tinta: #e4e1d9;
+  --redup: #9c9a93;
+  --pelita: #e4e1d9;
+  --on-pelita: #0c0d10;
+  --tanah: #1b1f26;
+  --legenda: #86a873;
+  --mitos: #e8574c;
+  --serif: 'IM Fell English', Georgia, serif;
+  --sans: 'Archivo', system-ui, sans-serif;
+}
+[data-akun='ulik-malam'] h1,
+[data-akun='ulik-malam'] h2.serif,
+[data-akun='ulik-malam'] .babak-judul,
+[data-akun='ulik-malam'] .jdl,
+[data-akun='ulik-malam'] .jdl-alat,
+[data-akun='ulik-malam'] .angka b,
+[data-akun='ulik-malam'] .md h3 { font-family: var(--judul-malam); font-weight: 500; text-transform: uppercase; letter-spacing: 0.01em; }
+[data-akun='ulik-malam'] h1 { font-size: 40px; line-height: 46px; }
+[data-akun='ulik-malam'] .merek b { font-family: var(--serif-malam); font-weight: 400; }
+[data-akun='ulik-malam'] a:not(.tombol):not(.kartu-papan):not(.kartu-kat):not(.kartu-seri):not(.judul-episode) { text-decoration-color: var(--garis-kuat); }
+[data-akun='ulik-malam'] .kolom,
+[data-akun='ulik-malam'] .blok,
+[data-akun='ulik-malam'] .saring,
+[data-akun='ulik-malam'] .kartu-papan,
+[data-akun='ulik-malam'] .kartu-kat,
+[data-akun='ulik-malam'] .kartu-seri,
+[data-akun='ulik-malam'] .kartu-pus,
+[data-akun='ulik-malam'] .adegan,
+[data-akun='ulik-malam'] .layar,
+[data-akun='ulik-malam'] .kosong,
+[data-akun='ulik-malam'] .angka > div,
+[data-akun='ulik-malam'] button,
+[data-akun='ulik-malam'] .tombol,
+[data-akun='ulik-malam'] input,
+[data-akun='ulik-malam'] select,
+[data-akun='ulik-malam'] textarea { border-radius: 4px; }
+[data-akun='ulik-malam'] .kolom.seret { background: #1b1f26; }
+[data-akun='ulik-malam'] .kartu-kat .gbr,
+[data-akun='ulik-malam'] .kanvas-mini,
+[data-akun='ulik-malam'] .inti-merek { background: radial-gradient(ellipse 70% 60% at 45% 40%, #1b1f26 0%, #0c0d10 85%); }
+[data-akun='ulik-malam'] .pendar { filter: drop-shadow(0 0 32px var(--pendar-mata)); }
+[data-akun='ulik-malam'] .tagline { font-weight: 400; }

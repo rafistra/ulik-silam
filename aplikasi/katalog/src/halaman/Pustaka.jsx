@@ -17,9 +17,15 @@ export default function Pustaka({ cari, jenisAwal }) {
   const { data: proyek } = useData('/api/proyek');
   const [jenis, setJenis] = useState(jenisAwal || 'tokoh');
   const [status, setStatus] = useState('');
+  // Saringan "dipakai di akun", bawaan Semua. Aset yang belum dipakai proyek mana pun selalu tampil,
+  // supaya aset baru tidak terlewat saat mengecek pustaka sebelum menulis prompt.
+  const [akun, setAkun] = useState('');
   const [buka, setBuka] = useState(null);
 
   const judulProyek = useMemo(() => Object.fromEntries((proyek || []).map((p) => [p.slug, p.judul])), [proyek]);
+  const akunProyek = useMemo(() => Object.fromEntries((proyek || []).map((p) => [p.slug, p.akun || 'ulik-silam'])), [proyek]);
+  /** Akun yang memakai kartu ini, dihitung dari proyek di dipakai_di. */
+  const akunKartu = (a) => new Set((a.dipakai_di || []).map((s) => akunProyek[s]).filter(Boolean));
   const hasil = useMemo(() => {
     if (!data) return [];
     const q = norm(cari);
@@ -27,9 +33,10 @@ export default function Pustaka({ cari, jenisAwal }) {
       (a) =>
         a.jenis === jenis &&
         (!status || a.status === status) &&
+        (!akun || !(a.dipakai_di || []).length || akunKartu(a).has(akun)) &&
         (!q || norm([a.id, a.judul, a.era, a.wilayah, a.deskripsi, a.prompt, ...(a.dipakai_di || []).map((s) => judulProyek[s] || s)].join(' ')).includes(q)),
     );
-  }, [data, jenis, status, cari, judulProyek]);
+  }, [data, jenis, status, cari, judulProyek, akun, akunProyek]);
 
   if (!data) return <Memuat galat={galat} />;
   const hitung = (j) => data.filter((a) => a.jenis === j).length;
@@ -85,9 +92,19 @@ export default function Pustaka({ cari, jenisAwal }) {
             <option value="usang">Usang</option>
           </select>
         </div>
+        <div>
+          <label htmlFor="p-akun" className="label">
+            Dipakai di akun
+          </label>
+          <select id="p-akun" value={akun} onChange={(e) => setAkun(e.target.value)}>
+            <option value="">Semua</option>
+            <option value="ulik-silam">Ulik Silam (+ belum dipakai)</option>
+            <option value="ulik-malam">Ulik Malam (+ belum dipakai)</option>
+          </select>
+        </div>
         <div style={{ flex: '1 1 24px' }} />
         <p className="redup kecil" style={{ paddingBottom: 12 }}>
-          {hasil.length} kartu{cari ? ` · cari "${cari}"` : ''}
+          {hasil.length} kartu{akun ? ` · termasuk ${hasil.filter((a) => !(a.dipakai_di || []).length).length} yang belum dipakai` : ''}{cari ? ` · cari "${cari}"` : ''}
         </p>
         {draf.length > 0 && (
           <button type="button" className="utama" onClick={() => ubah(draf, 'disetujui')}>
@@ -166,6 +183,7 @@ function StatusDanAksi({ a, ubah }) {
 }
 
 function Dipakai({ a, judulProyek }) {
+  if (!(a.dipakai_di || []).length) return <span className="kecil redup">Belum dipakai proyek mana pun</span>;
   return (
     <span className="kecil">
       {(a.dipakai_di || []).map((s, i) => (

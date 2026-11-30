@@ -88,8 +88,14 @@ export let SISIP_JEDA: Record<number, { pada: number; lama: number; sfx: number;
  */
 export let EFEK_ADEGAN: Record<number, EfekAdegan[]> = {};
 
-/** Butiran film abu-abu di seluruh video sampai kartu Ulikan, kekuatan 0–2 (0 = mati, bawaan). Lihat ButiranFilm di Efek.tsx. */
+/** Butiran film abu-abu di seluruh video sampai kartu Ulikan, kekuatan 0–2 (0 = mati). Bawaan per akun dari merek (Ulik Silam 0, Ulik Malam 1). Lihat ButiranFilm di Efek.tsx. */
 export let BUTIRAN_FILM = 0;
+
+/**
+ * Vinyet tepi gelap yang selalu menyala di seluruh video, kepekatan 0–1 (0 = mati). Bawaan per akun dari merek
+ * (Ulik Silam 0; Ulik Malam 0,85 = token tepi-gelap); isi di setelan.json untuk menimpanya. Lihat TepiGelap di Efek.tsx.
+ */
+export let TEPI_GELAP = 0;
 
 /** Nomor adegan yang ilustrasinya dipakai di sampul (bawaan skill: 1). */
 export let SAMPUL_ADEGAN = 1;
@@ -113,7 +119,7 @@ export let SETELAN_AUDIO = {
   sfx: 1,
 };
 
-const BAWAAN = structuredClone({ SETELAN_ADEGAN, ADEGAN_FOTO_UTUH, GELAP_AWAL, GELAP_SESUDAH, KEJUTAN, SETELAN_SFX, SETELAN_MUSIK, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT, POTONG_SUBTITLE, FRASA_NARASI, SISIP_JEDA, SAMPUL_ADEGAN, SETELAN_PETA, SETELAN_AUDIO, EFEK_ADEGAN, BUTIRAN_FILM });
+const BAWAAN = structuredClone({ SETELAN_ADEGAN, ADEGAN_FOTO_UTUH, GELAP_AWAL, GELAP_SESUDAH, KEJUTAN, SETELAN_SFX, SETELAN_MUSIK, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT, POTONG_SUBTITLE, FRASA_NARASI, SISIP_JEDA, SAMPUL_ADEGAN, SETELAN_PETA, SETELAN_AUDIO, EFEK_ADEGAN, BUTIRAN_FILM, TEPI_GELAP });
 export type Setelan = Partial<{ [K in keyof typeof BAWAAN]: (typeof BAWAAN)[K] }>;
 
 /** Pasang setelan proyek; kunci yang tidak diisi kembali ke bawaan. */
@@ -133,6 +139,7 @@ export function pasangSetelan(d: Setelan = {}) {
   SAMPUL_ADEGAN = d.SAMPUL_ADEGAN ?? BAWAAN.SAMPUL_ADEGAN;
   EFEK_ADEGAN = d.EFEK_ADEGAN ?? BAWAAN.EFEK_ADEGAN;
   BUTIRAN_FILM = d.BUTIRAN_FILM ?? BAWAAN.BUTIRAN_FILM;
+  TEPI_GELAP = d.TEPI_GELAP ?? BAWAAN.TEPI_GELAP;
   SETELAN_PETA = d.SETELAN_PETA ?? BAWAAN.SETELAN_PETA;
   SETELAN_AUDIO = { ...BAWAAN.SETELAN_AUDIO, ...(d.SETELAN_AUDIO || {}) };
 }

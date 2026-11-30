@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { uraiCarousel } from '../urai-carousel/index.mjs';
+import { dirMerek } from '../video/merek.mjs';
 
 export const AKAR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const GAMBAR = /\.(png|jpe?g|webp)$/i;
@@ -47,9 +48,9 @@ export function siapkanCarousel(slug, { salinBerkas = true } = {}) {
   const lokasi = { aset: akar, render: path.join(akar, 'render'), cache: path.join(akar, '_cache') };
 
   if (salinBerkas) {
-    const font = path.join(AKAR, 'merek', 'font');
+    const font = path.join(dirMerek(), 'font');
     for (const f of daftar(font, /\.woff2$/)) salin(path.join(font, f), path.join(akar, 'font', f));
-    for (const f of ['mata-nyala.svg', 'wordmark-krem.svg']) salin(path.join(AKAR, 'merek', 'logo', f), path.join(akar, 'merek', f));
+    for (const f of ['mata-nyala.svg', 'wordmark-krem.svg']) salin(path.join(dirMerek(), 'logo', f), path.join(akar, 'merek', f));
   }
 
   const aset = {};
@@ -87,7 +88,7 @@ export function siapkanCarousel(slug, { salinBerkas = true } = {}) {
     if (src.jenis === 'pakai-ulang' && src.slide && !ilustrasi) kurang.ilustrasi.push(`ilustrasi/slide-${dua(src.slide)} (dipakai ulang slide ${s.nomor})`);
     if (perluArsip && !arsip) kurang.foto.push(`arsip/slide-${nn}`);
   }
-  for (const f of ['merek/mata-nyala.svg', 'merek/wordmark-krem.svg']) if (!fs.existsSync(path.join(akar, f)) && !fs.existsSync(path.join(AKAR, 'merek', 'logo', path.basename(f)))) kurang.merek.push(f);
+  for (const f of ['merek/mata-nyala.svg', 'merek/wordmark-krem.svg']) if (!fs.existsSync(path.join(akar, f)) && !fs.existsSync(path.join(dirMerek(), 'logo', path.basename(f)))) kurang.merek.push(f);
 
   const lisensiBelum = c.slide.filter((s) => s.foto?.lisensi === 'Belum dicek' || (s.sumber.jenis === 'arsip' && s.sumber.lisensi === 'Belum dicek')).map((s) => s.nomor);
   const isianCaption = c.caption.filter((x) => /\[diisi/.test(x.caption)).map((x) => x.platform);

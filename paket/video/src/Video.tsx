@@ -1,23 +1,25 @@
 import React, { useMemo } from 'react';
 import { AbsoluteFill, Easing, interpolate, random, Sequence, useCurrentFrame } from 'remotion';
 import { pasangData, type DataVideo } from './data/pasang';
-import { LAPISAN, ULIKAN } from './data/proyek';
+import { KATA_KUNCI, LAPISAN, SERI, ULIKAN } from './data/proyek';
 import { LapisanAudio } from './komponen/Audio';
 import { GradasiAtas, GradasiBawah } from './komponen/GradasiBawah';
 import { Ilustrasi, kenBurns } from './komponen/Ilustrasi';
-import { ButiranFilm, Efek, EFEK_MENEMPEL } from './komponen/Efek';
+import { ButiranFilm, Efek, EFEK_MENEMPEL, TepiGelap } from './komponen/Efek';
 import { DATA_PETA } from './data/peta';
 import { PetaRute } from './peta/PetaRute';
+import { KartuPenutup } from './komponen/KartuPenutup';
 import { KartuUlikan } from './komponen/KartuUlikan';
 import { LabelLapisan } from './komponen/LabelLapisan';
+import { LabelSeri } from './komponen/LabelSeri';
 import { Subtitle } from './komponen/Subtitle';
 import { TeksLayar } from './komponen/TeksLayar';
 import { ASET, JEDA_NARASI } from './lib/data';
 import { muatFont } from './lib/font';
 import { hitungLini, jedaTerakhir, keWaktuNarasi, type AdeganLini } from './lib/lini';
-import { ADEGAN, KANVAS, KARTU_ULIKAN, LABEL_LAPISAN, WARNA } from './lib/merek';
-import { kunciPerPotongan, pecahSubtitle, samarkan, waktuDariFrasa, waktuSubtitle } from './lib/subtitle';
-import { ADEGAN_FOTO_UTUH, EFEK_ADEGAN, FRASA_NARASI, BUTIRAN_FILM, GELAP_AWAL, KEJUTAN, POTONG_SUBTITLE, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT } from './data/setelan';
+import { ADEGAN, AKUN, KANVAS, KARTU, LABEL_LAPISAN, WARNA } from './lib/merek';
+import { kunciPerPotongan, pecahSubtitle, reUtuh, samarkan, susunDialog, waktuDariFrasa, waktuSubtitle } from './lib/subtitle';
+import { ADEGAN_FOTO_UTUH, EFEK_ADEGAN, FRASA_NARASI, BUTIRAN_FILM, TEPI_GELAP, GELAP_AWAL, KEJUTAN, POTONG_SUBTITLE, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT } from './data/setelan';
 
 export type PropsVideo = { data: DataVideo; durasiNarasi: (number | null)[] };
 
@@ -119,15 +121,36 @@ const LapisanGelap: React.FC<{ frame: number }> = ({ frame }) => {
   );
 };
 
-const TeksAdegan: React.FC<{ a: AdeganLini }> = ({ a }) => {
+/** Ulik Malam: kalimat "Sebelumnya: …" (Teks layar pertama adegan 1, episode 2 dst.) tampil bersama label seri, paling lama 3 dtk. */
+const SEBELUMNYA = { atas: 280, fade: 10 };
+
+const TeksAdegan: React.FC<{ a: AdeganLini; kunciProyek?: string | null }> = ({ a, kunciProyek = null }) => {
   const f = useCurrentFrame();
+  const adaSebelumnya =
+    AKUN === 'ulik-malam' && a.indeks === 0 && (SERI?.episode ?? 0) >= 2 && /^Sebelumnya\b/i.test(a.teksLayar[0] ?? '');
+  // Adegan sangat pendek (< 3 frame) tidak muat pudar masuk-keluar: kalimatnya dilewati. Pudar diperpendek agar rentang
+  // interpolate selalu naik tegas (0 < pudar < lama − pudar < lama).
+  const lamaSebelumnya = adaSebelumnya && a.durasi >= 3 ? Math.min(a.durasi, LABEL_LAPISAN.durasi) : 0;
+  const sebelumnya = lamaSebelumnya > 0 ? a.teksLayar[0] : null;
+  const pudarSebelumnya = Math.min(SEBELUMNYA.fade, Math.floor((lamaSebelumnya - 1) / 2));
+  const opSebelumnya = sebelumnya
+    ? interpolate(f, [0, pudarSebelumnya, lamaSebelumnya - pudarSebelumnya, lamaSebelumnya], [0, 1, 1, 0], jepit)
+    : 0;
+  const sisaTeks = adaSebelumnya ? a.teksLayar.slice(1) : a.teksLayar;
   // teks layar: berurutan, dibagi rata sepanjang adegan; atau satu teks di akhir adegan (setelan teksLayarAkhir).
   // Adegan di TEKS_LAYAR_BAIT menampilkan semua barisnya bersama sebagai satu bait (mis. gurindam dua baris).
-  const daftarTeks = TEKS_LAYAR_BAIT.includes(a.nomor) && a.teksLayar.length > 1 ? [a.teksLayar.join('\n')] : a.teksLayar;
+  // Teks layar lain sesudah "Sebelumnya: …" baru mulai setelah kalimat itu hilang (`lamaSebelumnya`; 0 di Ulik Silam).
+  // Bila sisa adegan tidak muat pudar 10 + 10 frame per teks, teks layar lain itu dilewati (interpolate butuh rentang naik).
+  const ruangSesudah = (k: number) => (a.durasi - 12 - lamaSebelumnya) / Math.max(1, k);
+  const teksLayar = adaSebelumnya && ruangSesudah(TEKS_LAYAR_BAIT.includes(a.nomor) ? 1 : sisaTeks.length) <= 20 ? [] : sisaTeks;
+  const daftarTeks = TEKS_LAYAR_BAIT.includes(a.nomor) && teksLayar.length > 1 ? [teksLayar.join('\n')] : teksLayar;
   const n = daftarTeks.length;
   const akhirSaja = n === 1 && a.teksLayarAkhir != null;
-  const ruang = akhirSaja ? Math.min(a.durasi - 12, Math.round(a.teksLayarAkhir! * KANVAS.fps)) : a.durasi - 12;
-  const awalTeks = akhirSaja ? a.durasi - 6 - ruang : 6;
+  // Dengan "Sebelumnya", teks akhir juga dibatasi ke sisa adegan sesudah kalimat itu (tidak menumpuk).
+  const ruang = akhirSaja
+    ? Math.min(a.durasi - 12 - lamaSebelumnya, Math.round(a.teksLayarAkhir! * KANVAS.fps))
+    : a.durasi - 12 - lamaSebelumnya;
+  const awalTeks = akhirSaja ? a.durasi - 6 - ruang : 6 + lamaSebelumnya;
   const iTeks = n ? (f < awalTeks ? (akhirSaja ? -1 : 0) : Math.min(n - 1, Math.floor((f - awalTeks) / (ruang / n)))) : -1;
   const tMulai = awalTeks + Math.max(0, iTeks) * (ruang / n);
   const tAkhir = tMulai + ruang / n;
@@ -138,16 +161,31 @@ const TeksAdegan: React.FC<{ a: AdeganLini }> = ({ a }) => {
     const rapi = (s: string) => s.replace(/\s+/g, ' ').trim();
     return m && rapi(m.join(' ')) === rapi(a.narasi) ? m : null;
   }, [a.nomor, a.narasi]);
-  const potongan = useMemo(() => manual ?? pecahSubtitle(a.narasi), [manual, a.narasi]);
-  const kunci = useMemo(() => kunciPerPotongan(potongan, a.kataKunci), [potongan, a.kataKunci]);
+  // Adegan bunyi kunci: tanpa subtitle (bunyinya tampil sebagai Teks layar sepanjang adegan).
+  const potonganNarator = useMemo(() => (a.bunyiKunci ? [] : manual ?? pecahSubtitle(a.narasi)), [manual, a.narasi, a.bunyiKunci]);
   const awal = a.narasiMulai - a.mulai;
   const panjang = a.narasiDurasi ?? Math.max(1, a.durasi - awal - 18);
-  const waktu = useMemo(() => {
+  // Ulik Malam: adegan berdialog yang sudah dirakit alat dialog; dialog menjadi potongan sendiri pada waktu rekamannya.
+  const waktuDialog = a.narasiDurasi != null ? ASET.dialog(a.nomor) : null;
+  const { potongan, waktu } = useMemo(() => {
     const jeda = a.narasiDurasi == null ? [] : JEDA_NARASI(a.nomor).map(([s, e]) => [s * KANVAS.fps, e * KANVAS.fps] as [number, number]);
     const frasa = FRASA_NARASI[a.nomor];
-    const dariFrasa = frasa && a.narasiDurasi != null ? waktuDariFrasa(potongan, frasa, panjang, jeda) : null;
-    return dariFrasa ?? waktuSubtitle(potongan, panjang, jeda, manual ? 12 : 0);
-  }, [potongan, panjang, a.narasiDurasi, a.nomor, manual]);
+    const waktuNarator = (lama: number, jedaN: [number, number][]) => {
+      const dariFrasa = frasa && a.narasiDurasi != null ? waktuDariFrasa(potonganNarator, frasa, lama, jedaN) : null;
+      return dariFrasa ?? waktuSubtitle(potonganNarator, lama, jedaN, manual ? 12 : 0);
+    };
+    if (!waktuDialog) return { potongan: potonganNarator, waktu: waktuNarator(panjang, jeda) };
+    return susunDialog(potonganNarator, waktuDialog, KANVAS.fps, panjang, jeda, waktuNarator);
+  }, [potonganNarator, panjang, a.narasiDurasi, a.nomor, manual, waktuDialog]);
+  const kunci = useMemo(() => {
+    const k = kunciPerPotongan(potongan, a.kataKunci);
+    // Ulik Malam: kata kunci episode diwarnai hanya di potongan pertama yang memuatnya (bukan di setiap kalimat).
+    if (kunciProyek) {
+      const i = potongan.findIndex((p) => reUtuh([kunciProyek]).test(p));
+      if (i >= 0) k[i] = [...k[i], kunciProyek];
+    }
+    return k;
+  }, [potongan, a.kataKunci, kunciProyek]);
   // Waktu video → waktu rekaman narasi; selama jeda sisipan (SISIP_JEDA) subtitle kosong, dan potongan yang
   // sudah tampil sebelum jeda tidak muncul lagi sesudahnya (subtitle berikutnya menunggu narator bicara lagi).
   const r = keWaktuNarasi(a.sisip, f - awal);
@@ -155,6 +193,8 @@ const TeksAdegan: React.FC<{ a: AdeganLini }> = ({ a }) => {
   const iSub = r == null ? -1 : waktu.findIndex(([m, z]) => r >= m && r < z && m >= jeda);
   return (
     <>
+      {sebelumnya && opSebelumnya > 0 ? <GradasiAtas opacity={opSebelumnya} /> : null}
+      {sebelumnya && opSebelumnya > 0 ? <TeksLayar teks={sebelumnya} posisi="atas" atas={SEBELUMNYA.atas} opacity={opSebelumnya} /> : null}
       {iTeks >= 0 ? <GradasiAtas opacity={opTeks} /> : null}
       {iTeks >= 0 ? <TeksLayar teks={daftarTeks[iTeks]} posisi={a.posisiTeksLayar} opacity={opTeks} /> : null}
       {iSub >= 0 ? <Subtitle teks={samarkan(potongan[iSub], SAMARKAN_SUBTITLE)} kataKunci={kunci[iSub]} /> : null}
@@ -165,18 +205,33 @@ const TeksAdegan: React.FC<{ a: AdeganLini }> = ({ a }) => {
 /** Gradasi di bawah adegan; di kartu Ulikan dilanjutkan dan dipudarkan oleh KartuUlikan sendiri. */
 const Gradasi: React.FC = () => <GradasiBawah opacity={1} />;
 
-const Label: React.FC = () => {
+/** Label awal video, 3 dtk dengan pudar masuk dan keluar: label lapisan (Ulik Silam) atau label seri (Ulik Malam, tanpa label lapisan). */
+const Label: React.FC<{ seri?: boolean }> = ({ seri = false }) => {
   const f = useCurrentFrame();
   const opacity = interpolate(f, [0, LABEL_LAPISAN.fade, LABEL_LAPISAN.durasi - LABEL_LAPISAN.fade, LABEL_LAPISAN.durasi], [0, 1, 1, 0], jepit);
-  return <LabelLapisan lapisan={LAPISAN} opacity={opacity} />;
+  return seri ? <LabelSeri opacity={opacity} /> : <LabelLapisan lapisan={LAPISAN} opacity={opacity} />;
 };
 
 export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
   pasangData(data);
   // Font dimuat di setiap halaman render; calculateMetadata tidak berjalan di tab render.
-  muatFont(data.basisFont);
+  muatFont(data.basisFont, data.proyek.akun);
   const lini = useMemo(() => hitungLini(durasiNarasi), [data, durasiNarasi]);
   const terakhir = lini.adegan[lini.adegan.length - 1];
+  const malam = AKUN === 'ulik-malam';
+  // Ulik Malam: kata kunci episode (judul) diwarnai bara-teks sekali saja, di adegan pertama yang menyebutnya.
+  const kunci = malam ? KATA_KUNCI : null;
+  const adeganKunci = kunci ? (lini.adegan.find((a) => reUtuh([kunci]).test(a.narasi))?.nomor ?? null) : null;
+  const ilustrasiKartu = {
+    nomor: terakhir.nomor,
+    src: ASET.ilustrasi(terakhir.nomor),
+    gerak: terakhir.gerak,
+    visual: terakhir.visual,
+    kbMulai: terakhir.vMulai,
+    kbAkhir: terakhir.kbAkhir,
+    // Klip video adegan terakhir berlanjut di bawah kartu dari frame tempat adegannya berhenti.
+    klip: ASET.klip(terakhir.nomor) ? { detik: ASET.klip(terakhir.nomor)!, frameAwal: lini.kartuMulai - terakhir.vMulai } : null,
+  };
   return (
     <AbsoluteFill style={{ background: WARNA.latar }}>
       {lini.adegan.map((a) => (
@@ -184,6 +239,7 @@ export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
           <LapisanIlustrasi a={a} />
         </Sequence>
       ))}
+      {TEPI_GELAP > 0 ? <TepiGelap kuat={TEPI_GELAP} /> : null}
       <Sequence from={0} durationInFrames={lini.kartuMulai} name="Gradasi">
         <Gradasi />
       </Sequence>
@@ -196,28 +252,18 @@ export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
         ))}
       {lini.adegan.map((a) => (
         <Sequence key={`t${a.nomor}`} from={a.mulai} durationInFrames={a.durasi} name={`Teks ${a.nomor}`}>
-          <TeksAdegan a={a} />
+          <TeksAdegan a={a} kunciProyek={a.nomor === adeganKunci ? kunci : null} />
         </Sequence>
       ))}
-      <Sequence from={lini.adegan[0].mulai} durationInFrames={LABEL_LAPISAN.durasi} name="Label lapisan">
-        <Label />
+      <Sequence from={lini.adegan[0].mulai} durationInFrames={LABEL_LAPISAN.durasi} name={malam ? 'Label seri' : 'Label lapisan'}>
+        <Label seri={malam} />
       </Sequence>
-      <Sequence from={lini.kartuMulai} durationInFrames={KARTU_ULIKAN.durasi} name="Kartu Ulikan">
-        <KartuUlikan
-          teks={ULIKAN.teks}
-          sumber={ULIKAN.sumber}
-          mulai={lini.kartuMulai}
-          ilustrasi={{
-            nomor: terakhir.nomor,
-            src: ASET.ilustrasi(terakhir.nomor),
-            gerak: terakhir.gerak,
-            visual: terakhir.visual,
-            kbMulai: terakhir.vMulai,
-            kbAkhir: terakhir.kbAkhir,
-            // Klip video adegan terakhir berlanjut di bawah kartu dari frame tempat adegannya berhenti.
-            klip: ASET.klip(terakhir.nomor) ? { detik: ASET.klip(terakhir.nomor)!, frameAwal: lini.kartuMulai - terakhir.vMulai } : null,
-          }}
-        />
+      <Sequence from={lini.kartuMulai} durationInFrames={KARTU.durasi} name={malam ? 'Kartu penutup' : 'Kartu Ulikan'}>
+        {malam ? (
+          <KartuPenutup mulai={lini.kartuMulai} ilustrasi={ilustrasiKartu} />
+        ) : (
+          <KartuUlikan teks={ULIKAN.teks} sumber={ULIKAN.sumber} mulai={lini.kartuMulai} ilustrasi={ilustrasiKartu} />
+        )}
       </Sequence>
       {BUTIRAN_FILM > 0 ? <ButiranFilm kuat={BUTIRAN_FILM} /> : null}
       <LapisanAudio lini={lini} />

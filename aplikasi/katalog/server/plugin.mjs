@@ -184,7 +184,28 @@ export default function katalogPlugin() {
           }
           if (p === '/api/proyek' && req.method === 'GET') return kirimJson(res, 200, data.daftarProyek());
           if (p === '/api/pustaka' && req.method === 'GET') return kirimJson(res, 200, data.pustaka());
-          if (p === '/api/merek' && req.method === 'GET') return kirimJson(res, 200, data.merek());
+          if (p === '/api/merek' && req.method === 'GET') {
+            try {
+              return kirimJson(res, 200, data.merek(url.searchParams.get('akun') || 'ulik-silam'));
+            } catch (e) {
+              return kirimJson(res, 400, { galat: e.message });
+            }
+          }
+
+          // Seri Ulik Malam: daftar, rincian, dan episode baru (menulis proyek/<slug>/proyek.yaml tahap Bank ide).
+          if (p === '/api/seri' && req.method === 'GET') return kirimJson(res, 200, data.daftarSeri());
+          const ms = p.match(/^\/api\/seri\/([a-z0-9-]+)(\/episode)?$/);
+          if (ms && !ms[2] && req.method === 'GET') {
+            const d = data.detailSeri(ms[1]);
+            return d ? kirimJson(res, 200, d) : kirimJson(res, 404, { galat: 'Seri tidak ditemukan' });
+          }
+          if (ms && ms[2] && req.method === 'POST') {
+            try {
+              return kirimJson(res, 200, data.episodeBaru(ms[1]));
+            } catch (e) {
+              return kirimJson(res, 400, { galat: e.message });
+            }
+          }
 
           if (p === '/api/render' && req.method === 'GET') return kirimJson(res, 200, [...tugas.values()]);
           if (p === '/api/alat' && req.method === 'GET') return kirimJson(res, 200, { daftar: skemaAlat(), tugas: Object.fromEntries(alat.tugas) });
@@ -200,6 +221,8 @@ export default function katalogPlugin() {
           let m = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/(video|render|studio)$/);
           if (m && m[2] === 'video' && req.method === 'GET') {
             const r = siapkan(m[1], { basisFont: '/media/merek/font' });
+            // Font Ulik Malam dari merek/ulik-malam/font; Ulik Silam tetap memakai URL lama (= merek/ulik-silam/font).
+            if (r.data.proyek.akun !== 'ulik-silam') r.data.basisFont = `/media/merek/${r.data.proyek.akun}/font`;
             r.data.basis = basisMedia(m[1], r.lokasi.aset);
             return kirimJson(res, 200, { data: r.data, kurang: r.kurang, peringatan: r.peringatan });
           }
@@ -230,6 +253,7 @@ export default function katalogPlugin() {
           }
           if (m && req.method === 'PATCH') {
             const body = await bacaBody(req);
+            // kunci lain (termasuk akun) ditolak: akun hanya diubah langsung di proyek.yaml
             const boleh = {
               tahap: (v) => data.TAHAP.includes(v),
               prioritas: (v) => v === null || Number.isInteger(v),

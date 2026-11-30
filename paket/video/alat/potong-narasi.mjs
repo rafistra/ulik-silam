@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Memotong public/narasi/babak-N.<ext> menjadi public/narasi/potongan/adegan-XX.wav.
+// Adegan tanpa paragraf narator (Ulik Malam: bunyi kunci ber-Narasi "-", dialog saja) dilewati; N = jumlah adegan ber-narator.
 // Titik potong: tengah N−1 jeda hening terpanjang (−35 dB, min. 0,3 dtk), atau babak-N.waktu.json bila ada.
 // Setiap potongan lalu dirapikan: hening di tepinya dibuang, disisakan PAD detik.
 import fs from 'node:fs';
-import { p, dua, EKST_AUDIO, ffmpeg, cariBerkas } from './lib.mjs';
+import { p, dua, EKST_AUDIO, ffmpeg, cariBerkas, adeganBabak } from './lib.mjs';
 
 const PAD = 0.12;
 const KPM = 132; // kata per menit untuk perkiraan
@@ -24,9 +25,7 @@ const RE = new RegExp(`^babak-(\\d+)(?:-([ab]))?\\.(${EKST_AUDIO.join('|')})$`, 
 const berkasBabak = () =>
   cariBerkas(DIR, RE).map((f) => {
     const [, n, bagian] = f.match(RE);
-    const semua = kebutuhan.adegan.filter((a) => a.babak === +n);
-    const t = Math.ceil(semua.length / 2);
-    const adegan = bagian === 'a' ? semua.slice(0, t) : bagian === 'b' ? semua.slice(t) : semua;
+    const adegan = adeganBabak(kebutuhan.adegan, n, bagian);
     const dasar = f.replace(/\.[^.]+$/, '');
     return { f, babak: +n, bagian, adegan, waktu: p('public/narasi', dasar + '.waktu.json') };
   });
@@ -61,6 +60,7 @@ function ukurKeras(file) {
 function potong(b) {
   const file = p('public/narasi', b.f);
   const N = b.adegan.length;
+  if (!N) return { gagal: `${b.f}: babak ${b.babak} tidak punya adegan ber-narator.` };
   const { durasi, hening } = analisis(file);
   const keras = ukurKeras(file);
   const gain = +Math.min(TARGET_LUFS - keras.i, PUNCAK_MAKS - keras.tp).toFixed(2);

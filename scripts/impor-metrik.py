@@ -2,7 +2,16 @@
 """Impor data penonton TikTok dan YouTube Shorts ke proyek/<slug>/proyek.yaml.
 
 Pemakaian:
-    python3 scripts/impor-metrik.py --youtube "<Table data.csv>" --tiktok "<Content.csv>" [--tiktok-studio <daftar.tsv>] [--periode-yt "2026-10-24..2026-11-21"] [--tahun 2026] [--tulis]
+    python3 scripts/impor-metrik.py [--akun ulik-silam|ulik-malam] --youtube "<Table data.csv>" --tiktok "<Content.csv>" [--tiktok-studio <daftar.tsv>] [--periode-yt "2026-10-24..2026-11-21"] [--tahun 2026] [--arsipkan] [--tulis]
+    python3 scripts/impor-metrik.py [--akun ulik-malam] --tanggal 2026-11-28 [--periode-yt ...] [--tulis]
+
+- --akun (bawaan ulik-silam): hanya proyek dengan `akun` itu di proyek.yaml yang dipetakan (tanpa `akun` = ulik-silam).
+  Ekspor TikTok dan YouTube Studio diambil per akun.
+- Ekspor disimpan di data/metrik/<tanggal>/<akun>/ dengan nama youtube-konten.csv, tiktok-konten.csv, dan
+  tiktok-studio-daftar.tsv. --tanggal membaca berkas dari folder itu; folder lama tanpa subfolder akun
+  (2026-11-22, 2026-11-28) tetap dibaca sebagai ulik-silam. --arsipkan menyalin berkas --youtube/--tiktok/
+  --tiktok-studio ke data/metrik/<tanggal atau hari ini>/<akun>/. Tanggal `diperbarui` di metrik memakai
+  --diperbarui, lalu --tanggal, lalu hari ini.
 
 - YouTube Studio: ekspor Konten (Table data.csv). Dicocokkan lewat judul YouTube Shorts di KONSEP.md.
 - TikTok Studio: ekspor Konten (Content.csv). Dicocokkan lewat awal caption TikTok di KONSEP.md.
@@ -17,6 +26,10 @@ import glob
 import json
 import os
 import re
+import shutil
+
+AKUN = ("ulik-silam", "ulik-malam")
+BERKAS_EKSPOR = {"youtube": "youtube-konten.csv", "tiktok": "tiktok-konten.csv", "tiktok_studio": "tiktok-studio-daftar.tsv"}
 
 AKAR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BULAN = {b: i for i, b in enumerate(["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], 1)}
@@ -101,6 +114,32 @@ def ganti_kunci(teks, kunci, nilai):
     return teks.rstrip("\n") + "\n" + baris + "\n"
 
 
+def akun_proyek(path):
+    """Nilai `akun` di proyek.yaml; tanpa kolom (atau tanpa proyek.yaml) berarti ulik-silam."""
+    if not os.path.exists(path):
+        return "ulik-silam"
+    m = re.search(r"^akun:\s*[\"']?([\w-]+)", open(path, encoding="utf-8").read(), re.M)
+    return m.group(1) if m else "ulik-silam"
+
+
+def handle_akun(akun):
+    path = os.path.join(AKAR, "merek", akun, "identitas.json")
+    try:
+        return json.load(open(path, encoding="utf-8"))["handle"]
+    except (OSError, ValueError, KeyError):
+        return akun.replace("-", ".")
+
+
+def folder_ekspor(tanggal, akun):
+    """data/metrik/<tanggal>/<akun>/; folder tanggal lama tanpa subfolder akun dibaca sebagai ulik-silam."""
+    dasar = os.path.join(AKAR, "data", "metrik", tanggal)
+    if os.path.isdir(os.path.join(dasar, akun)):
+        return os.path.join(dasar, akun)
+    if akun == "ulik-silam" and any(os.path.exists(os.path.join(dasar, b)) for b in BERKAS_EKSPOR.values()):
+        return dasar
+    return None
+
+
 def baca_yaml_flow(teks, kunci):
     m = re.search(rf"^{kunci}:\s*(\{{.*\}})\s*$", teks, re.M)
     if not m:
@@ -113,6 +152,10 @@ def baca_yaml_flow(teks, kunci):
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--akun", default="ulik-silam", choices=AKUN, help="akun yang ekspornya diimpor; hanya proyek akun ini yang dipetakan")
+    ap.add_argument("--tanggal", help="ambil ekspor dari data/metrik/<tanggal>/<akun>/ (folder lama tanpa subfolder akun = ulik-silam)")
+    ap.add_argument("--diperbarui", help="tanggal `diperbarui` di metrik (bawaan --tanggal, lalu hari ini)")
+    ap.add_argument("--arsipkan", action="store_true", help="salin berkas ekspor ke data/metrik/<tanggal atau hari ini>/<akun>/")
     ap.add_argument("--youtube")
     ap.add_argument("--tiktok")
     ap.add_argument("--tiktok-studio", help="TSV dari daftar Posts di TikTok Studio (id, tanggal, views, suka, komentar, caption_awal); melengkapi video di luar 15 teratas ekspor TikTok")
@@ -122,12 +165,50 @@ def main():
     ap.add_argument("--peta", default=os.path.join(AKAR, "data", "metrik", "pemetaan.json"), help="JSON {judul atau awal caption: slug} untuk video yang judulnya berubah saat diunggah")
     ap.add_argument("--tulis", action="store_true")
     a = ap.parse_args()
-    hari_ini = datetime.date.today().isoformat()
+    for t in (a.tanggal, a.diperbarui):
+        if t and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", t):
+            ap.error(f"tanggal harus YYYY-MM-DD: {t}")
+    hari_ini = a.diperbarui or a.tanggal or datetime.date.today().isoformat()
+
+    berkas_diisi = bool(a.youtube or a.tiktok or a.tiktok_studio)
+    folder = folder_ekspor(a.tanggal, a.akun) if a.tanggal else None
+    if a.tanggal and not folder and not berkas_diisi:
+        ap.error(f"tidak ada ekspor {a.akun} di data/metrik/{a.tanggal}/{a.akun}/")
+    if folder:
+        print(f"Ekspor {a.akun}: {os.path.relpath(folder, AKAR)}")
+        for kunci, nama in BERKAS_EKSPOR.items():
+            if not getattr(a, kunci) and os.path.exists(os.path.join(folder, nama)):
+                setattr(a, kunci, os.path.join(folder, nama))
+    if not (a.youtube or a.tiktok or a.tiktok_studio):
+        ap.error("isi minimal satu ekspor (--youtube, --tiktok, --tiktok-studio) atau --tanggal")
+
+    if a.arsipkan:
+        tujuan = os.path.join(AKAR, "data", "metrik", a.tanggal or datetime.date.today().isoformat(), a.akun)
+        for kunci, nama in BERKAS_EKSPOR.items():
+            asal = getattr(a, kunci)
+            if not asal:
+                continue
+            ke = os.path.join(tujuan, nama)
+            if os.path.abspath(asal) == os.path.abspath(ke):
+                continue
+            if not a.tulis:
+                print(f"ARSIP (pratinjau): {asal} -> {os.path.relpath(ke, AKAR)}")
+                continue
+            os.makedirs(tujuan, exist_ok=True)
+            shutil.copyfile(asal, ke)
+            print(f"ARSIP: {asal} -> {os.path.relpath(ke, AKAR)}")
 
     proyek = {}
+    lain_akun = 0
     for p in sorted(glob.glob(os.path.join(AKAR, "proyek", "*", "KONSEP.md"))):
         slug = os.path.basename(os.path.dirname(p))
+        if akun_proyek(os.path.join(os.path.dirname(p), "proyek.yaml")) != a.akun:
+            lain_akun += 1
+            continue
         proyek[slug] = judul_dan_caption(open(p, encoding="utf-8", errors="replace").read())
+    print(f"Akun {a.akun}: {len(proyek)} proyek ({lain_akun} proyek akun lain dilewati)")
+    if not proyek:
+        ap.error(f"tidak ada proyek dengan akun {a.akun}")
 
     hasil = {s: {} for s in proyek}
     tak_cocok = []
@@ -185,6 +266,7 @@ def main():
             })
 
     if a.tiktok_studio:
+        handle = handle_akun(a.akun)
         for r in baca_tiktok_studio(a.tiktok_studio):
             slug, sk = cari(r["caption_awal"], lambda s: mirip(r["caption_awal"], proyek[s][1].get("TikTok", "")))
             if sk < a.ambang:
@@ -198,7 +280,7 @@ def main():
                 continue
             simpan(slug, "tiktok", {
                 "tanggal": tanggal_tiktok(r["tanggal"], a.tahun),
-                "tautan": f"https://www.tiktok.com/@ulik.silam/video/{r['id']}",
+                "tautan": f"https://www.tiktok.com/@{handle}/video/{r['id']}",
                 "metrik": {"views": views[0], "suka": angka_studio(r["suka"])[0], "komentar": angka_studio(r["komentar"])[0], "bagikan": None, "sumber": "tiktok-studio", "diperbarui": hari_ini},
                 "skor": round(sk, 2), "judul": r["caption_awal"][:70],
             })

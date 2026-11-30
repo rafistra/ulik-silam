@@ -4,6 +4,7 @@
 //   node paket/video/alat.mjs peta-dasar <slug>          data peta dasar (Natural Earth) untuk adegan peta animasi
 //   node paket/video/alat.mjs peta-warna <slug>          palet peta dari ilustrasi adegan sekitarnya
 //   node paket/video/alat.mjs transkripsi <slug> <masuk.wav> <keluar.kata.json>   waktu kata lokal (whisper.cpp)
+//   node paket/video/alat.mjs dialog <slug> [--pratinjau]   Ulik Malam: rakit potongan narator + rekaman dialog tokoh per adegan
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -11,10 +12,10 @@ import { fileURLToPath } from 'node:url';
 import { siapkan, folderProyek, asetDir } from './siapkan.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
-const ALAT = { potong: 'potong-narasi.mjs', 'peta-dasar': 'peta-dasar.mjs', 'peta-warna': 'peta-warna.mjs', transkripsi: 'transkripsi.mjs' };
+const ALAT = { potong: 'potong-narasi.mjs', 'peta-dasar': 'peta-dasar.mjs', 'peta-warna': 'peta-warna.mjs', transkripsi: 'transkripsi.mjs', dialog: 'dialog.mjs' };
 const [alat, slug, ...sisa] = process.argv.slice(2);
 if (!ALAT[alat] || !slug) {
-  console.error('Pemakaian: node paket/video/alat.mjs <potong|peta-dasar|peta-warna|transkripsi> <slug> [argumen]');
+  console.error('Pemakaian: node paket/video/alat.mjs <potong|peta-dasar|peta-warna|transkripsi|dialog> <slug> [argumen]');
   process.exit(1);
 }
 const lokasi = folderProyek(slug);
@@ -27,11 +28,14 @@ const { data, konsep } = siapkan(slug);
 fs.mkdirSync(lokasi.cache, { recursive: true });
 fs.writeFileSync(path.join(lokasi.cache, 'konsep.json'), JSON.stringify(konsep, null, 2) + '\n');
 const babak = [...new Set(data.adegan.map((a) => a.babak))];
+// Ulik Malam: adegan tanpa kalimat narator (bunyi kunci ber-Narasi "-", adegan dialog saja) tidak punya paragraf di blok
+// Narasi lengkap babaknya (sama dengan urai-konsep); potong-narasi melewatinya.
+const malam = data.proyek.akun === 'ulik-malam';
 fs.writeFileSync(
   path.join(lokasi.cache, 'kebutuhan-aset.json'),
   JSON.stringify(
     {
-      adegan: konsep.adegan.map((a) => ({ nomor: a.nomor, babak: a.babak, kata: a.kata, hening: a.hening })),
+      adegan: konsep.adegan.map((a) => ({ nomor: a.nomor, babak: a.babak, kata: a.kata, hening: a.hening, ...(malam && !a.narasiSuara.trim() ? { tanpaNarator: true } : {}) })),
       babak,
       musik: data.cue.map((c) => ({ nomor: c.nomor, berkas: c.berkas })),
       sfx: data.sfx.map((s) => ({ nomor: s.nomor, berkas: s.berkas, opsional: s.opsional })),

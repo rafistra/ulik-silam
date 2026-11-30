@@ -1,20 +1,24 @@
 ---
 name: "pov-produksi"
-description: "Gunakan saat Rafi ingin memproduksi video 9:16 Ulik Silam dari KONSEP.md (POV, narasi, daftar; genre apa pun) di repo ulik-silam: menyiapkan proyek dan aset, memotong narasi, data peta, pemeriksaan aset, render lewat komposisi Remotion bersama (katalog atau npm run render), dan pembaruan dari KONSEP.md versi baru. Bukan untuk brainstorming atau menulis naskah."
+description: "Gunakan saat Rafi ingin memproduksi video 9:16 Ulik Silam atau Ulik Malam dari KONSEP.md (POV, narasi, daftar, episode seri horor; genre apa pun) di repo ulik-silam: menyiapkan proyek dan aset, memotong narasi, data peta, pemeriksaan aset, render lewat komposisi Remotion bersama (katalog atau npm run render), dan pembaruan dari KONSEP.md versi baru. Bukan untuk brainstorming atau menulis naskah."
 ---
 
 # POV Produksi: dari KONSEP.md sampai video jadi
 
 Skill ini mengubah KONSEP.md yang sudah disetujui menjadi video final **Ulik Silam** lewat repo `ulik-silam`. Sejak 22 November 2026 semua video dirender dari **satu komposisi Remotion bersama** (`paket/video`, komposisi `VideoUlikSilam`, `Sampul`, `LembarIkon`) yang digerakkan data; skill ini **tidak lagi membuat proyek Remotion per video**. Isi cerita tidak dinilai ulang di sini: naskah, fakta, prompt, dan caption sudah disetujui di skill genre. Komunikasi dengan Rafi dalam Bahasa Indonesia.
 
-Skill ini paling nyaman dijalankan di Claude Code di dalam repo `ulik-silam` di laptop Rafi (Windows), karena aset dan render ada di sana. Baca `CLAUDE.md` dan `README.md` repo di awal sesi.
+Komposisi yang sama juga merender video akun **Ulik Malam** (episode seri horor dari skill ulik-malam-konsep) dengan merek Ulik Malam. Perbedaannya dikumpulkan di bagian **Akun proyek dan Ulik Malam**; selain itu semua tahap berlaku untuk kedua akun.
+
+Skill ini paling nyaman dijalankan di Claude Code di dalam repo `ulik-silam` di laptop Rafi (Windows), karena aset dan render ada di sana. Baca `CLAUDE.md` dan `README.md` repo di awal sesi. Di laptop ini `python3` bisa jadi hanya alias Microsoft Store; bila begitu, jalankan skrip Python dengan `py -3`.
 
 ## Peta repo yang dipakai
 
 | Tempat | Isi |
 | --- | --- |
 | `proyek/<slug>/KONSEP.md` | Sumber kebenaran isi (Kontrak v1.5, di bawah) |
-| `proyek/<slug>/proyek.yaml` | Tahap produksi, prioritas, catatan, tautan, metrik. `STATUS.md` dibuat ulang dari semua berkas ini |
+| `proyek/<slug>/proyek.yaml` | Akun (`akun`; tidak ada = `ulik-silam`), tahap produksi, prioritas, catatan, tautan, metrik; untuk Ulik Malam juga `seri` dan `episode`. `STATUS.md` dibuat ulang dari semua berkas ini, dikelompokkan per akun |
+| `merek/<akun>/` | Salinan beku sistem desain per akun (`merek/ulik-silam/`, `merek/ulik-malam/`): token, font, logo |
+| `seri/<slug-seri>/` | Rencana seri Ulik Malam (`SERI.md`, `seri.yaml`) dari Tahap S skill ulik-malam-konsep |
 | `proyek/<slug>/setelan.json` | Setelan tangan per video (opsional, lihat 2.4) |
 | `$ASET_DIR/proyek/<slug>/` (bawaan `aset/proyek/<slug>/`, diabaikan git) | Folder aset: `ilustrasi/`, `narasi/`, `musik/`, `sfx/`, `peta/`, `merek/`, `font/`, dan `render/` |
 | `$ASET_DIR/_cache/<slug>/` | Simpanan mesin (jeda narasi, palet peta, props render); boleh dihapus |
@@ -43,7 +47,7 @@ Proyek lama (sebelum repo) tetap di folder `pov/` (`arsip_lama` di proyek.yaml);
 | Render | Tombol Render di katalog, atau `npm run render -- <slug>` | `--browser=<path Chrome>` bila Chrome Headless Shell tidak bisa diunduh |
 | Pratinjau dan cek visual | Pemutar Pratinjau di katalog | `npm run render -- <slug> --frames=a-b`, atau still lewat Remotion Studio (`--studio`) |
 | Teks dan prompt untuk Rafi | Halaman konsep di katalog (tombol salin) | Kutip dari KONSEP.md di chat |
-| Token dan logo merek | `merek/` di repo | Sistem desain Ulik Silam lewat alat Artifact |
+| Token dan logo merek | `merek/<akun>/` di repo | Sistem desain akun itu lewat alat Artifact (URL di CLAUDE.md) |
 
 ## Identitas Ulik Silam
 
@@ -91,7 +95,7 @@ Teks tidak boleh melewati: atas 200 px, bawah 460 px, kiri 72 px, kanan 180 px (
 
 ### Aset merek
 
-Tanda (`mata-nyala.svg`) dan wordmark (`wordmark-krem.svg`) ada di `merek/logo/` repo, font di `merek/font/`. Saat data proyek disiapkan, keduanya disalin otomatis ke `merek/` dan `font/` di folder aset proyek bila belum ada; jangan menggambar ulang atau mengetik wordmark dengan font. Bila sistem desain berubah, perbarui `merek/` lebih dulu (lihat CLAUDE.md repo), lalu `paket/video/src/lib/merek.ts`. Tidak ada SFX merek: pembuka nyala dan `desis-api` tidak dipakai lagi sejak Oktober 2026.
+Tanda (`mata-nyala.svg`) dan wordmark (`wordmark-krem.svg`) ada di `merek/ulik-silam/logo/` repo, font di `merek/ulik-silam/font/`. Saat data proyek disiapkan, keduanya disalin otomatis ke `merek/` dan `font/` di folder aset proyek bila belum ada; jangan menggambar ulang atau mengetik wordmark dengan font. Bila sistem desain berubah, perbarui `merek/ulik-silam/` lebih dulu (lihat CLAUDE.md repo), lalu `paket/video/src/lib/merek.ts`. Tidak ada SFX merek: pembuka nyala dan `desis-api` tidak dipakai lagi sejak Oktober 2026.
 
 ### Urutan video (sudah diterapkan di `paket/video`)
 
@@ -101,14 +105,40 @@ Video langsung dibuka dengan adegan 1 di frame 0; tidak ada pembuka nyala (dihap
 2. **Adegan** dengan Ken Burns, subtitle, dan teks layar seperti di komposisi bersama; adegan peta animasi seperti bagian Peta animasi.
 3. **Kartu Ulikan (105 frame, 3,5 dtk, selalu ada).** Langsung setelah adegan terakhir, tanpa kalimat penutup tetap dari narator. Ilustrasi adegan terakhir tetap tampil sebagai latar kartu dan Ken Burns-nya berlanjut tanpa lompatan (arah dan kecepatan sama). Dalam 15 frame pertama ilustrasi itu diredupkan dengan lapisan `latar` ber-opacity 0,72 (gambar tersisa ± 28%) dan diberi blur 8 px. Kotak kartu masuk bersamaan (fade 12 frame dan naik 24 px). Di atasnya: kotak `latarNaik` (kiri 72 px, kanan 180 px, atas 520 px, padding 48 px, sudut 20 px, garis 2 px `garis`, jarak antar-baris 32 px) berisi penanda ULIKAN (`label`, `pelita`), teks (`isi`, `tinta`), dan sumber (`keterangan`, `tintaRedup`) bila ada. Di bawahnya, tengah horizontal dan 560 px dari bawah: tanda 88 px + wordmark tinggi ± 96 px berdampingan dengan jarak 14 px. Pada 30 frame terakhir seluruh layar memudar ke `latar` penuh, dan musik memudar 1 dtk di akhir kartu. Bila ilustrasi adegan terakhir belum ada, placeholder-nya yang diredupkan.
 
+## Akun proyek dan Ulik Malam
+
+**Mengenali akun.** `siapkan.mjs` membaca akun dari `akun` di `proyek.yaml`, lalu dari KONSEP.md (judul `# Konsep Ulik Malam:` atau baris `Akun` di Ringkasan); tanpa keduanya, proyek milik `ulik-silam`. Bila proyek.yaml dan KONSEP.md berbeda, siapkan memberi peringatan; samakan `akun` di proyek.yaml (akun hanya diubah langsung di berkas itu, tidak lewat katalog). Slug Ulik Malam diawali `malam-`. Akun menentukan merek (`merek/<akun>/`), komponen varian, aturan validasi, dan pengelompokan di katalog dan `STATUS.md`. Batas 2 proyek di tahap Aset dan Rakit & render dihitung gabungan kedua akun.
+
+**Identitas Ulik Malam.** Sumber kebenaran: sistem desain Ulik Malam, `https://claude.ai/artifact/Wzc74inS8u33Kv3hJMNnJf` (README untuk warna, huruf, logo, seri, sampul, kartu; `CERITA.md` untuk cerita, ilustrasi, narasi, musik). Salinan produksinya `merek/ulik-malam/`, dan nilainya sudah dipasang di `paket/video/src/lib/merek.ts` (`MEREK_MALAM`). Ringkasnya: tema Pekat (latar `#0C0D10`, tinta `#E4E1D9`, tinta redup `#9C9A93`, garis `#2E3238`), `bara` `#C8312B` hanya untuk unsur grafis (garis kartu, tanda, pendar), `bara-teks` `#E8574C` untuk kata kunci, tanpa `pelita`; huruf IM Fell English (teks layar), Oswald (judul sampul), Archivo (subtitle, label, isi); tanda Nyala Pucat. Bawaan efek Ulik Malam: tepi gelap 0,85 dan derau film setara token `derau` 0,06; `setelan.json` proyek tetap bisa menimpanya.
+
+**Urutan video Ulik Malam** (sudah diterapkan di `paket/video`, tidak diatur per proyek):
+
+1. **Label seri** `NAMA SERI - EPISODE N` di adegan 1 (x 72, y 200), tinta, tanpa ikon, 3 dtk. Tidak ada label lapisan. Episode 2 dan seterusnya: Teks layar pertama adegan 1 yang diawali "Sebelumnya:" tampil bersama label seri, paling lama 3 dtk.
+2. **Adegan:** teks layar IM Fell English italic; subtitle Archivo; kata kunci episode berwarna `bara-teks` hanya sekali (di potongan subtitle pertama yang menyebutnya), sehingga paling banyak satu merah per layar. Dialog tampil sebagai satu potongan subtitle utuh `Nama: "kalimat"` (nama dalam tinta redup), waktunya dari rekaman dialog.
+3. **Adegan bunyi kunci:** tanpa narasi dan tanpa subtitle; Teks layar (kata bunyi) tampil sepanjang adegan; musik turun seperti adegan hening. Durasinya panjang SFX kunci (SFX pertama adegan itu di tabel Efek suara), dibatasi 1,5 sampai 4 dtk, ditambah jeda hening; bila SFX belum ada, rentang kolom Waktu dipakai dan siapkan memberi peringatan.
+4. **Kartu penutup (105 frame, 3,5 dtk):** Bersambung (`BERSAMBUNG - EPISODE N+1`, kalimat pengait, nama seri) di episode yang belum terakhir, atau Jejak (`JEJAK`, teks, sumber, nama seri) di episode terakhir. Garis bara 96 × 4, tanpa kotak, tanda Nyala Pucat 120 px berpendar, tanpa wordmark; ilustrasi adegan terakhir diburamkan dan diredupkan di belakangnya, lalu memudar ke latar di detik terakhir.
+5. **Sampul:** label seri di atas judul Oswald kapital (maks. 3 baris, kata kunci `bara-teks`), tepi gelap dan gradasi bawah; **tanpa logo dan tanpa label lapisan**. Dua sampul, TikTok dan YouTube.
+
+**Daftar periksa Ulik Malam** (tambahan untuk Tahap 1, 3, dan 4):
+
+- [ ] `proyek.yaml` memuat `akun: ulik-malam`, `seri: <slug-seri>`, dan `episode: <n>`; rencana serinya ada di `seri/<slug-seri>/` (bila belum, sebutkan ke Rafi; rencana seri dibuat di Tahap S skill ulik-malam-konsep).
+- [ ] Tanpa label lapisan di video maupun sampul; baris `Lapisan` di KONSEP.md tidak diisi (pengurai memberi peringatan bila ada).
+- [ ] Label seri tampil 3 dtk di adegan 1; episode 2 dan seterusnya punya "Sebelumnya: ..." di Teks layar adegan 1.
+- [ ] Kartu penutup sesuai posisi episode: Bersambung bila belum terakhir, Jejak dengan Sumber bila terakhir (pengurai memblokir bila salah).
+- [ ] Setiap adegan bunyi kunci ber-Narasi `-`, punya Teks layar dan SFX kunci, dan tidak butuh rekaman narasi.
+- [ ] Setiap kalimat di `### Dialog tokoh` punya rekaman `narasi/dialog/adegan-<nn>-<k>.mp3` dan sudah dirakit (2.7).
+- [ ] Satu merah per layar: kata kunci subtitle, kata kunci sampul, atau penanda kartu. Ilustrasi tidak memakai merah jenuh; sebutkan adegan yang menyimpang.
+- [ ] Sampul TikTok dan YouTube tanpa logo; benda pusat seri terlihat dan bagian bawah cukup gelap untuk judul.
+- [ ] Baris pertama caption menyatakan jenis cerita, dan "kisah nyata" hanya muncul bila jenisnya Kisah Nyata (pengurai memberi peringatan).
+
 ## Tahap 1: Validasi konsep
 
 Hasil tahap ini: laporan singkat bahwa KONSEP.md bisa diproduksi, atau daftar masalah.
 
-1. Pastikan `proyek/<slug>/KONSEP.md` ada di repo. Bila Rafi hanya punya dokumen Docs, ekspor ke markdown lalu simpan di sana. Bila folder proyek belum ada, buat `proyek/<slug>/proyek.yaml` dengan `judul`, `slug`, `format`, `lapisan`, `latar`, `seri`, `tahap: Naskah terverifikasi`, `platform`, dan `versi_konsep`, lalu jalankan `python3 scripts/buat-status.py`.
-2. Jalankan `npm run urai -- proyek/<slug>/KONSEP.md` (tab Verifikasi di katalog menampilkan hasil yang sama). Masalah kontrak memblokir; peringatan dan penyesuaian dilaporkan.
-3. Durasi: pengurai melaporkan perkiraan durasi pada 130 sampai 135 kata per menit, termasuk jeda (0,9 dtk per adegan, 1,5 dtk per adegan hening, ± 0,5 dtk per tag bunyi dan elipsis) dan 3,5 dtk kartu Ulikan. Bandingkan dengan durasi maksimum.
-4. **Kesiapan merek:**
+1. Pastikan `proyek/<slug>/KONSEP.md` ada di repo. Bila Rafi hanya punya dokumen Docs, ekspor ke markdown lalu simpan di sana. Bila folder proyek belum ada, buat `proyek/<slug>/proyek.yaml` dengan `judul`, `slug`, `format`, `lapisan`, `latar`, `seri`, `tahap: Naskah terverifikasi`, `platform`, dan `versi_konsep` (Ulik Malam: tambah `akun: ulik-malam`, `seri: <slug-seri>`, `episode: <n>`, dan `lapisan: []`), lalu jalankan `python3 scripts/buat-status.py` (Windows: `py -3`).
+2. Jalankan `npm run urai -- proyek/<slug>/KONSEP.md` (tab Verifikasi di katalog menampilkan hasil yang sama). Masalah kontrak memblokir; peringatan dan penyesuaian dilaporkan. Untuk Ulik Malam, pengurai juga memeriksa ekstensi kontrak skill ulik-malam-konsep (baris Seri, Episode, Jenis cerita, Kata kunci; kartu penutup; bunyi kunci; penampakan; dialog dan `### Dialog tokoh`; prompt sampul).
+3. Durasi: pengurai melaporkan perkiraan durasi pada 130 sampai 135 kata per menit, termasuk jeda (0,9 dtk per adegan, 1,5 dtk per adegan hening, ± 0,5 dtk per tag bunyi dan elipsis) dan 3,5 dtk kartu Ulikan. Ulik Malam memakai 125 sampai 130 kata per menit, menghitung kata dialog, 0,3 dtk per dialog, dan durasi adegan bunyi kunci, ditambah 3,5 dtk kartu penutup; durasinya harus 1:00 sampai 1:30. Bandingkan dengan durasi maksimum.
+4. **Kesiapan merek** (Ulik Malam: daftar periksa di bagian Akun proyek menggantikan butir lapisan dan kartu Ulikan):
    - `Lapisan` berisi satu atau dua dari Sejarah, Legenda, Mitos, Rekaan, tanpa duplikat. Bila salah satunya Rekaan, ingatkan bahwa caption juga harus menyebut bahwa kisahnya rekaan.
    - Kartu Ulikan ada, paling banyak ±15 kata; fakta wajib punya `Sumber`, pertanyaan boleh `-`.
    - Tag suara hanya di kolom Narasi dan `### Narasi lengkap (ElevenLabs)`; bila ada tag, `**Model:**` harus Eleven v3. Bila `### Narasi lengkap (ElevenLabs)` berbeda dari kolom Narasi, sebutkan adegannya; kolom Narasi yang dipakai.
@@ -126,7 +156,7 @@ Hasil tahap ini: folder aset proyek siap diisi, daftar aset yang harus dibuat Ra
 
 ### 2.1 Folder dan tahap
 
-- Buat `$ASET_DIR/proyek/<slug>/` dengan subfolder `ilustrasi/`, `narasi/`, `musik/`, `sfx/` (dan `peta/` bila ada adegan peta). Font dan logo disalin otomatis dari `merek/` saat data disiapkan.
+- Buat `$ASET_DIR/proyek/<slug>/` dengan subfolder `ilustrasi/`, `narasi/`, `musik/`, `sfx/` (dan `peta/` bila ada adegan peta; Ulik Malam dengan dialog: `narasi/dialog/`). Font dan logo disalin otomatis dari `merek/<akun>/` saat data disiapkan.
 - Ubah `tahap` di proyek.yaml menjadi `Aset` (lewat Papan di katalog atau tulis langsung, lalu `python3 scripts/buat-status.py`). Periksa batas kerja: paling banyak 2 proyek di tahap Aset dan Rakit & render. Bila penuh, beri tahu Rafi dan tanyakan proyek mana yang ditunda.
 
 ### 2.2 Pustaka
@@ -138,7 +168,8 @@ Cari di `pustaka/` (status `disetujui`) tokoh, musik, dan SFX yang cocok dengan 
 | Aset | Berkas di folder aset proyek |
 | --- | --- |
 | Ilustrasi adegan | `ilustrasi/adegan-NN.<png/jpg/webp>`, atau klip video `ilustrasi/adegan-NN.<mp4/webm/mov/m4v>` (didahulukan bila keduanya ada; diputar tanpa suara dengan Ken Burns yang sama, frame terakhirnya ditahan bila adegan lebih panjang dari klip, dan di adegan terakhir klip berlanjut di bawah kartu Ulikan; sampul memakai frame pertamanya). Momen kunci klip ditaruh di awal, karena hanya sepanjang adegan yang terlihat. Sampul khusus opsional `ilustrasi/sampul.*` (gambar saja) |
-| Narasi | `narasi/babak-N.<ext>` (satu rekaman per babak; bila babak dibagi dua: `babak-N-a`, `babak-N-b`), dipotong menjadi `narasi/potongan/adegan-NN.wav`; pengganti satu adegan `narasi/adegan-NN.<ext>` |
+| Narasi | `narasi/babak-N.<ext>` (satu rekaman per babak; bila babak dibagi dua: `babak-N-a`, `babak-N-b`), dipotong menjadi `narasi/potongan/adegan-NN.wav`; pengganti satu adegan `narasi/adegan-NN.<ext>`. Ulik Malam: adegan bunyi kunci dan adegan yang isinya hanya dialog tidak punya rekaman narator |
+| Dialog (Ulik Malam) | `narasi/dialog/adegan-NN-K.<ext>` (satu rekaman per kalimat dialog, K = urutan dialog di adegan itu, mulai 1; bawaan `.mp3`). Alat `dialog` menulis hasil rakitan ke `narasi/potongan/adegan-NN.wav`, cadangan potongan narator ke `narasi/dialog/narator/`, dan waktu ke `narasi/dialog/waktu.json` (2.7) |
 | Titik potong manual | `narasi/babak-N.waktu.json` (daftar detik) |
 | Musik | `musik/cue-N-<nama-cue-kebab>.<ext>` (nama cue dari tabel Musik di KONSEP.md) |
 | SFX | `sfx/sfx-NN-<bunyi-kebab>.<ext>` (bunyi yang sama di beberapa nomor memakai satu berkas, dinamai dari kemunculan pertama) |
@@ -162,20 +193,38 @@ Contoh: `{ "SETELAN_ADEGAN": { "6": { "kenBurns": { "skala": [1.14, 1.1], "geser
 
 ### 2.5 Bahan untuk Rafi
 
-Semua bahan dibaca langsung dari KONSEP.md di halaman konsep katalog, dengan tombol salin: prompt lembar karakter dan adegan (tab Lembar karakter dan Naskah), prompt batch Google Flow beserta nama aset Flow tiap tokoh (tab Naskah dan Lembar karakter; paling banyak 12 adegan per batch, dipotong di batas babak bila bisa; dibuat otomatis oleh `paket/urai-konsep/flow.mjs`, juga `npm run urai -- <KONSEP.md> --flow`, dan tidak disimpan sebagai berkas), teks ElevenLabs per babak dan arahan suara (tab Audio), Style of Music dan Exclude Styles per cue, daftar SFX dengan prompt, serta judul dan caption per platform. Tidak perlu membuat folder `bahan/`. Bila teks satu babak melebihi batas karakter ElevenLabs (± 3.000), sarankan membaginya di batas adegan menjadi `babak-N-a` dan `babak-N-b`.
+Semua bahan dibaca langsung dari KONSEP.md di halaman konsep katalog, dengan tombol salin: prompt lembar karakter dan adegan (tab Lembar karakter dan Naskah), prompt batch Google Flow beserta nama aset Flow tiap tokoh (tab Naskah dan Lembar karakter; paling banyak 12 adegan per batch, dipotong di batas babak bila bisa; dibuat otomatis oleh `paket/urai-konsep/flow.mjs`, juga `npm run urai -- <KONSEP.md> --flow`, dan tidak disimpan sebagai berkas), teks ElevenLabs per babak dan arahan suara (tab Audio), Style of Music dan Exclude Styles per cue, daftar SFX dengan prompt, serta judul dan caption per platform. Tidak perlu membuat folder `bahan/`. Bila teks satu babak melebihi batas karakter ElevenLabs (± 3.000), sarankan membaginya di batas adegan menjadi `babak-N-a` dan `babak-N-b`. Alat `potong` membagi babak di tengah daftar adegan bernarator: bagian a berisi separuh pertama (dibulatkan ke atas) adegan babak itu yang punya teks narator, bagian b sisanya. Di Ulik Malam, adegan bunyi kunci dan adegan dialog saja tidak dihitung, jadi rekaman a dan b harus mengikuti pembagian itu.
+
+Untuk Ulik Malam, teks ElevenLabs narator per babak hanya memuat kalimat narator: kalimat dialog dibuang, dan adegan bunyi kunci serta adegan dialog saja tidak ditulis (tanpa baris pengganti). Kalimat dialog dan voice tiap tokoh ada di `### Dialog tokoh` (tab Audio).
 
 Serahkan urutan produksi untuk Rafi:
 
 1. Narasi per babak di ElevenLabs (Eleven v3) dari tab Audio, simpan sebagai `narasi/babak-N.<ext>`.
-2. Lembar karakter (atau dari pustaka), lalu ilustrasi per adegan dari tab Naskah.
-3. Cue musik dan SFX (atau dari pustaka); berkas peta yang diminta bila ada.
-4. Taruh semua di folder aset sesuai 2.3, lalu minta pemeriksaan sebelum render.
+2. Ulik Malam: setiap kalimat dialog direkam terpisah dengan voice tokohnya (arahan suara dari `### Dialog tokoh`), simpan sebagai `narasi/dialog/adegan-NN-K.mp3`.
+3. Lembar karakter (atau dari pustaka), lalu ilustrasi per adegan dari tab Naskah. Ulik Malam: juga sampul dasar dari `**Sampul · Adegan dasar:**`, disimpan sebagai `ilustrasi/sampul.<ext>`.
+4. Cue musik dan SFX (atau dari pustaka); berkas peta yang diminta bila ada. Ulik Malam: SFX bunyi kunci menentukan durasi adegannya, jadi potong hening di awal dan akhir berkasnya.
+5. Taruh semua di folder aset sesuai 2.3, lalu minta pemeriksaan sebelum render.
 
 **Berhenti dan tunggu.**
 
 ### 2.6 Uji kesamaan (hanya bila `paket/video` diubah)
 
-Setiap perubahan di `paket/video` diuji dengan proyek acuan Kayan part 2 (`narasi-perpindahan-kayan-miau-baru-part-2`): `npx tsc --noEmit` di `paket/video` lolos, durasi dari `npx remotion compositions` tetap 5.306 frame, dan still di frame 20, 400, 1200, 2400, dan 4000 dibandingkan dengan render lama di `pov/.../out/` (beda piksel rata-rata wajarnya di bawah ± 4 dari 255 karena kompresi). Perubahan tampilan yang memang disengaja disebutkan dan tidak dianggap gagal.
+Setiap perubahan di `paket/video` diuji dengan proyek acuan Kayan part 2 (`narasi-perpindahan-kayan-miau-baru-part-2`): `npx tsc --noEmit` di `paket/video` lolos, durasi dari `npx remotion compositions` tetap 5.306 frame, dan still di frame 20, 400, 1200, 2400, dan 4000 dibandingkan dengan render lama di `pov/.../out/` (beda piksel rata-rata wajarnya di bawah ± 4 dari 255 karena kompresi). Perubahan tampilan yang memang disengaja disebutkan dan tidak dianggap gagal. Proyek Ulik Silam lain (misalnya `pov-kuyang-malam-persalinan`, `pov-buruh-minyak-sangasanga`) tidak boleh berubah karena perubahan untuk Ulik Malam. Bila perubahan menyentuh komponen Ulik Malam, lihat juga still proyek uji `malam-kos-putri-2-ketukan` (label seri, bunyi kunci, dialog, kartu Bersambung, sampul).
+
+### 2.7 Rakit dialog (Ulik Malam)
+
+Dialog tidak ada di rekaman narator, jadi setiap adegan berdialog disusun ulang setelah narasi dipotong:
+
+1. `npm run alat -- potong <slug>` memotong rekaman babak menjadi potongan narator per adegan (adegan bunyi kunci dan adegan dialog saja dilewati).
+2. `npm run alat -- dialog <slug>` (di katalog: halaman Alat, **Rakit dialog**; tombol Pratinjau menjalankan `--pratinjau` tanpa menulis apa pun) menyusun `narasi/potongan/adegan-NN.wav` untuk setiap adegan berdialog: dialog posisi awal, lalu potongan narator, lalu dialog posisi akhir, dengan jeda 0,3 dtk dan kenyaringan disamakan ke −24 LUFS. Adegan dialog saja hanya berisi rekamannya. Sumber narator adalah pengganti `narasi/adegan-NN.<ext>` bila ada, selain itu potongan dari `potong` (disimpan dulu di `narasi/dialog/narator/`). Waktu setiap bagian dicatat di `narasi/dialog/waktu.json` untuk subtitle.
+3. Bila ada rekaman yang kurang, alat mencetak `KURANG: narasi/dialog/adegan-NN-K.mp3 (Tokoh: "...")`, melewati adegan itu, dan keluar dengan kode 1.
+
+Aturan:
+
+- Adegan dialog saja tetap tercatat "kurang narasi" di `--cek` dan tab Aset sampai dialognya dirakit.
+- Alat aman dijalankan berulang: hasil rakitan dikenali dan dirakit ulang dari cadangan, jadi dialog tidak menumpuk. Bila `waktu.json` rusak, alat berhenti dengan `GAGAL`; berkas itu boleh dihapus lalu alat dijalankan lagi.
+- **Setiap kali `potong` dijalankan ulang, jalankan Rakit dialog lagi**, karena potongan baru menimpa hasil rakitan. siapkan (dan render) memperingatkan bila adegan berdialog belum dirakit, rekaman sumbernya berubah sesudah dirakit, atau dialognya tidak cocok lagi dengan naskah.
+- Urutan yang benar: Potong, lalu Rakit dialog, lalu Pratinjau atau render.
 
 ## Tahap 3: Pemeriksaan sebelum render
 
@@ -183,20 +232,21 @@ Dijalankan saat Rafi kembali dengan aset.
 
 - [ ] `npm run render -- <slug> --cek` (atau tab Aset): semua ilustrasi, narasi, musik, SFX wajib, dan merek ada; laporkan yang kurang atau salah nama, dan tawarkan mengganti nama bila jelas cocok.
 - [ ] `npm run alat -- potong <slug>` berhasil untuk setiap babak. Laporkan potongan yang ditandai menyimpang (lebih dari 40% dari perkiraan kata), dengarkan batas adegannya lewat Pratinjau, dan bila salah potong bantu Rafi mengisi `narasi/babak-N.waktu.json`, lalu potong ulang.
+- [ ] Ulik Malam dengan dialog: Rakit dialog (2.7) berhasil tanpa `KURANG`, dijalankan sesudah potong terakhir; tidak ada peringatan "belum dirakit" di `--cek`.
 - [ ] Durasi dari rekaman (tampil di Pratinjau dan di peringatan render) di bawah batas. Bila lewat, laporkan kelebihannya dan adegan yang bisa dipangkas; pemangkasan dikerjakan di skill genre (Tahap R) lalu masuk lewat Tahap 5.
 - [ ] Tanyakan apakah ada kata yang berbeda dari teks (ElevenLabs bisa melewatkan, mengulang, atau menambah kata). Subtitle diambil dari KONSEP.md, jadi teks dan suara harus sama. Bila berbeda dan Rafi tidak mau generate ulang, catat sebagai laporan untuk skill genre; jangan mengubah KONSEP.md di sini.
 - [ ] Ilustrasi vertikal, wajah dan detail kunci tidak di sepertiga bawah atau tepi kanan (Ken Burns hingga 114%), gaya sekeluarga; sebutkan yang menyimpang. Untuk gambar yang wajahnya tertutup subtitle, usulkan `kenBurns` di setelan.json.
-- [ ] Tonton Pratinjau di katalog di titik-titik penting: label lapisan di adegan 1, subtitle terpanjang, teks layar terpanjang, adegan hening, peralihan ke kartu Ulikan, dan kartu Ulikan dengan ilustrasi terakhir asli (logo, wordmark, dan tepi kotak jelas; bila gambar terlalu terang, naikkan peredup kartu di `paket/video/src/lib/merek.ts` hanya bila Rafi setuju, karena berlaku untuk semua video). Untuk cek frame persis, render potongan uji `--frames=a-b`.
+- [ ] Tonton Pratinjau di katalog di titik-titik penting: label lapisan di adegan 1, subtitle terpanjang, teks layar terpanjang, adegan hening, peralihan ke kartu Ulikan, dan kartu Ulikan dengan ilustrasi terakhir asli (logo, wordmark, dan tepi kotak jelas; bila gambar terlalu terang, naikkan peredup kartu di `paket/video/src/lib/merek.ts` hanya bila Rafi setuju, karena berlaku untuk semua video). Untuk cek frame persis, render potongan uji `--frames=a-b`. Ulik Malam: label seri (dan "Sebelumnya") di adegan 1, setiap adegan bunyi kunci (hening sebelum dan sesudah bunyi, teks bunyi tampil, musik turun), pergantian subtitle narator ke dialog tepat saat suara tokoh mulai, penampakan, dan kartu Bersambung atau Jejak; lalu jalankan daftar periksa Ulik Malam.
 - [ ] Peta animasi (bila ada): `npm run alat -- peta-dasar <slug>`, `npm run alat -- peta-warna <slug>` dengan ilustrasi asli, dan waktu kata (`npm run alat -- transkripsi <slug> <potongan.wav> <folder aset>/peta/adegan-NN.kata.json`) dengan setiap pemicu ditemukan, atau `waktu.json` diisi. Render `LembarIkon` dan lihat adegan sebelum, peta, dan sesudah di Pratinjau; pohon tetap hijau, air biru, rute amber, label tidak terpotong.
 
 Laporkan hasilnya, ubah `tahap` menjadi `Rakit & render`, dan akhiri dengan "Render final?". **Berhenti dan tunggu.**
 
 ## Tahap 4: Render final
 
-- Render video dan sampul dari tab Render di katalog (tombol Render video dan Render sampul; gambar dan judul sampul dipilih di blok Sampul dengan pratinjau langsung dan disimpan di proyek.yaml `sampul: {"adegan": n|"khusus", "judul": "..."}`, bawaannya adegan 1 atau `ilustrasi/sampul.*` dan judul dari KONSEP.md), atau `npm run render -- <slug>` dan `npm run render -- <slug> --sampul`. Hasil: `$ASET_DIR/proyek/<slug>/render/<slug>-<tanggal>-<versi>.mp4` (audio dinormalkan ke −16 LUFS, puncak −1,5 dBTP), rekaman sebelum normalisasi `...-mentah.mp4`, dan `...-sampul.png`.
+- Render video dan sampul dari tab Render di katalog (tombol Render video dan Render sampul; gambar dan judul sampul dipilih di blok Sampul dengan pratinjau langsung dan disimpan di proyek.yaml `sampul: {"adegan": n|"khusus", "judul": "..."}`, bawaannya adegan 1 atau `ilustrasi/sampul.*` dan judul dari KONSEP.md), atau `npm run render -- <slug>` dan `npm run render -- <slug> --sampul` (dua sampul; `--sampul=tiktok` atau `--sampul=youtube` untuk satu saja). Hasil: `$ASET_DIR/proyek/<slug>/render/<slug>-<tanggal>-<versi>.mp4` (audio dinormalkan ke −16 LUFS, puncak −1,5 dBTP), rekaman sebelum normalisasi `...-mentah.mp4`, dan `...-sampul-tiktok.png` serta `...-sampul-youtube.png`. Sampul Ulik Malam otomatis memakai label seri dan judul Oswald tanpa logo; jangan menambahkan logo atau label lapisan. Bawaannya `ilustrasi/sampul.*` (dari prompt sampul dasar) bila ada.
 - Laporkan durasi dan ukuran berkas, isi `render` dan `tanggal_render` di proyek.yaml.
-- Ingatkan Rafi menonton di ponsel dengan dan tanpa suara sebelum unggah (subtitle dan label tidak tertutup antarmuka TikTok dan Shorts), dan memakai judul serta caption dari tab Kartu Ulikan dan caption (termasuk penanda dari skill genre dan penegasan rekaan untuk lapisan Rekaan).
-- Setelah tayang: ubah `tahap` menjadi `Tayang`, lalu tawarkan memanen aset baru ke pustaka dengan `python3 scripts/panen-pustaka.py <slug> --tulis` (kartu draf, disetujui Rafi di halaman Pustaka) dan `python3 scripts/salin-pustaka.py --status disetujui --tulis`. Metrik masuk lewat `scripts/impor-metrik.py` setelah ekspor berikutnya.
+- Ingatkan Rafi menonton di ponsel dengan dan tanpa suara sebelum unggah (subtitle dan label tidak tertutup antarmuka TikTok dan Shorts), dan memakai judul serta caption dari tab Kartu Ulikan dan caption (termasuk penanda dari skill genre dan penegasan rekaan untuk lapisan Rekaan). Ulik Malam: judul dan caption dari tab Kartu penutup dan caption; baris pertama caption adalah pernyataan jenis cerita.
+- Setelah tayang: ubah `tahap` menjadi `Tayang`, lalu tawarkan memanen aset baru ke pustaka dengan `python3 scripts/panen-pustaka.py <slug> --tulis` (kartu draf, disetujui Rafi di halaman Pustaka) dan `python3 scripts/salin-pustaka.py --status disetujui --tulis`. Metrik masuk lewat `scripts/impor-metrik.py` setelah ekspor berikutnya, per akun: ekspor TikTok Studio dan YouTube Studio diambil dari akun itu, lalu `py -3 scripts/impor-metrik.py --akun ulik-malam --youtube <csv> --tiktok <csv> --tiktok-studio <tsv> --periode-yt <awal..akhir> --arsipkan --tulis` (tanpa `--akun` = `ulik-silam`). Ekspor disimpan di `data/metrik/<tanggal>/<akun>/` dan bisa diimpor ulang dengan `--tanggal <tanggal>`. Ulik Malam: perbarui juga status episode di `seri/<slug-seri>/`.
 - Commit (pesan singkat Bahasa Indonesia) dan push, sesuai CLAUDE.md repo.
 
 ## Tahap 5: Pembaruan konsep
@@ -204,9 +254,9 @@ Laporkan hasilnya, ubah `tahap` menjadi `Rakit & render`, dan akhiri dengan "Ren
 Dipakai saat Rafi membawa KONSEP.md versi baru untuk proyek yang sudah ada (biasanya hasil Tahap R skill genre). Hasil: proyek mengikuti konsep baru, aset yang namanya sudah disesuaikan, dan daftar aset yang harus dibuat ulang.
 
 1. **Validasi:** jalankan Tahap 1 pada konsep baru. `Slug` harus sama dan `Versi` lebih tinggi; bila tidak, tanyakan (satu pertanyaan).
-2. **Bandingkan** hasil urai lama dan baru dengan skrip (`paket/urai-konsep`), per bagian: adegan ditambah, dihapus, digabung, atau dipindah; narasi; teks layar; prompt adegan dan lembar karakter; cue dan rentang babak; SFX; adegan hening; lapisan; latar; kartu Ulikan; caption; peta animasi. Pemetaan nomor adegan dari `### Pemetaan nomor adegan`; bila tidak ada tetapi urutan berubah, susun usulan dari kemiripan narasi dan tandai sebagai usulan.
+2. **Bandingkan** hasil urai lama dan baru dengan skrip (`paket/urai-konsep`), per bagian: adegan ditambah, dihapus, digabung, atau dipindah; narasi; teks layar; prompt adegan dan lembar karakter; cue dan rentang babak; SFX; adegan hening; lapisan; latar; kartu Ulikan; caption; peta animasi (Ulik Malam: juga kartu penutup, dialog dan `### Dialog tokoh`, adegan bunyi kunci, kata kunci, prompt sampul). Pemetaan nomor adegan dari `### Pemetaan nomor adegan`; bila tidak ada tetapi urutan berubah, susun usulan dari kemiripan narasi dan tandai sebagai usulan.
 3. **Rencana** di chat, lalu **berhenti dan tunggu:** tabel ganti nama aset (lama → baru) per folder; aset yang harus dibuat ulang (rekaman babak yang narasi atau tagnya berubah, atau `narasi/adegan-NN.<ext>` bila hanya satu adegan; ilustrasi yang visual atau promptnya berubah; lembar karakter; cue); aset yang tidak terpakai; kunci `setelan.json` yang nomor adegannya ikut bergeser.
-4. **Kerjakan** setelah Rafi setuju: simpan KONSEP.md lama ke `proyek/<slug>/arsip/v<n lama>/KONSEP.md`; taruh konsep baru di `proyek/<slug>/KONSEP.md` dan perbarui `versi_konsep` di proyek.yaml; hapus potongan narasi babak yang berubah (dibuat ulang oleh `npm run alat -- potong`); ganti nama aset dengan skrip Node dua langkah (semua ke nama sementara dulu, lalu ke nama akhir); pindahkan aset yang tidak terpakai ke `$ASET_DIR/proyek/<slug>/arsip/v<n lama>/`, jangan dihapus; sesuaikan nomor di `setelan.json`.
+4. **Kerjakan** setelah Rafi setuju: simpan KONSEP.md lama ke `proyek/<slug>/arsip/v<n lama>/KONSEP.md`; taruh konsep baru di `proyek/<slug>/KONSEP.md` dan perbarui `versi_konsep` di proyek.yaml; hapus potongan narasi babak yang berubah (dibuat ulang oleh `npm run alat -- potong`; Ulik Malam: lalu jalankan Rakit dialog lagi, dan rekam ulang `narasi/dialog/adegan-NN-K` bila kalimat dialog berubah atau urutannya bergeser); ganti nama aset dengan skrip Node dua langkah (semua ke nama sementara dulu, lalu ke nama akhir); pindahkan aset yang tidak terpakai ke `$ASET_DIR/proyek/<slug>/arsip/v<n lama>/`, jangan dihapus; sesuaikan nomor di `setelan.json`.
 5. **Uji dan serahkan:** `npm run render -- <slug> --cek` lolos, lihat adegan yang berubah dan kartu Ulikan di Pratinjau, lalu serahkan ringkasan (versi lama → baru, perubahan, aset yang diganti nama, daftar aset yang harus dibuat ulang). Setelah aset siap, lanjut ke Tahap 3. **Berhenti dan tunggu.**
 
 ## Lampiran: Peta animasi (spesifikasi yang diterapkan `paket/video`)
@@ -262,7 +312,7 @@ Adegan bertanda `**Peta animasi**` yang datanya ada di `## Peta animasi` digamba
 
 ## Kontrak KONSEP.md v1.5
 
-Format ini dihasilkan skill genre (misalnya pov-sejarah) dan harus identik dengan kontrak di skill-skill itu. Konsep v1 tetap terbaca: bagian dan baris baru di v1.1 sampai v1.5 boleh tidak ada, dan label lama lembar karakter tetap diterima. Judul bagian `##` ditulis persis seperti di bawah dan berurutan. Bagian bertanda (opsional) boleh tidak ada.
+Format ini dihasilkan skill genre (misalnya pov-sejarah) dan harus identik dengan kontrak di skill-skill itu. KONSEP.md Ulik Malam memakai kontrak ini ditambah ekstensi Ulik Malam yang dijelaskan di bagian Kontrak skill ulik-malam-konsep (judul `# Konsep Ulik Malam: <Seri> - Episode <n>`, baris Akun, Seri, Episode, Jenis cerita, Kata kunci, tanpa Lapisan, `## Kartu penutup` menggantikan `## Kartu Ulikan`, penanda `**Bunyi kunci**` dan `**Penampakan** <tingkat>.`, dialog `Nama: "kalimat"`, `### Dialog tokoh`, prompt sampul). Konsep v1 tetap terbaca: bagian dan baris baru di v1.1 sampai v1.5 boleh tidak ada, dan label lama lembar karakter tetap diterima. Judul bagian `##` ditulis persis seperti di bawah dan berurutan. Bagian bertanda (opsional) boleh tidak ada.
 
 1. `# Konsep Video POV: <topik>`
 2. `## Ringkasan konsep` berisi tabel `| Keputusan | Isi |` dengan baris wajib: `Judul`, `Slug` (kebab-case huruf kecil, dipakai sebagai nama folder proyek, misalnya `pov-francois-tack`), `Durasi` (tulis batas dan target, misalnya `3:00 maksimum, target ±2:50`), `Rasio` (misalnya `9:16`), `Platform`, `Posisi "kamu"`, `Jumlah ilustrasi`. Baris opsional: `Versi` berformat `v<n> · <YYYY-MM-DD>` (tidak ada = `v1`); `Lapisan` berisi satu atau dua dari `Sejarah`, `Legenda`, `Mitos`, `Rekaan`, dipisah koma, lapisan utama lebih dulu (misalnya `Sejarah, Legenda`); `Latar` berisi tempat untuk sampul, tanpa tahun (misalnya `Yogyakarta`, atau dengan keterangan era seperti `Batavia, masa VOC`). Baris lain bebas.

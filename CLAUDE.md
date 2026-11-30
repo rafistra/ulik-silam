@@ -6,19 +6,21 @@ Komunikasi dengan Rafi dalam Bahasa Indonesia. Prompt untuk generator AI (Gemini
 
 1. Jalankan `git pull` dan beri tahu Rafi bila ada konflik.
 2. Baca `STATUS.md` untuk tahu proyek mana yang sedang dikerjakan.
-3. Bandingkan `merek/VERSION` dengan sistem desain Ulik Silam (`https://claude.ai/artifact/VAzJGVmAGbxEvFpyD7jt6W`) bila alat Artifact tersedia di sesi ini. Bila berbeda, beri peringatan dan tawarkan sinkronisasi; jangan diam-diam memakai salah satunya.
+3. Bila alat Artifact tersedia di sesi ini, bandingkan merek setiap akun dengan sistem desainnya: `merek/ulik-silam/VERSION` dengan sistem desain Ulik Silam (`https://claude.ai/artifact/VAzJGVmAGbxEvFpyD7jt6W`) dan `merek/ulik-malam/VERSION` dengan sistem desain Ulik Malam (`https://claude.ai/artifact/Wzc74inS8u33Kv3hJMNnJf`). Bila berbeda, beri peringatan dan tawarkan sinkronisasi; jangan diam-diam memakai salah satunya.
 
 ## Sumber kebenaran
 
 - **Isi** (narasi, fakta, prompt, caption): `proyek/<slug>/KONSEP.md` atau `CAROUSEL.md`. Tidak ditulis ulang saat produksi.
-- **Tampilan**: `merek/` (salinan beku sistem desain). Token, warna, huruf, dan logo hanya diambil dari sini; jangan hard-code nilai lain.
+- **Tampilan**: `merek/<akun>/` (`merek/ulik-silam/`, `merek/ulik-malam/`; salinan beku sistem desain tiap akun). Token, warna, huruf, dan logo hanya diambil dari sini; jangan hard-code nilai lain.
 - **Aset pakai ulang**: `pustaka/`. Sebelum menulis prompt atau riset busana baru, cek dulu apakah tokoh, busana, latar, musik, atau SFX-nya sudah ada di pustaka.
 - **Aturan genre dan produksi**: skill di `.claude/skills/`. Di repo ini selalu pakai versi project ini (misalnya `pov-sejarah`), bukan skill akun claude.ai yang bernama sama (misalnya `pov-sejarah:pov-sejarah`); versi akun hanya untuk Claude Chat dan bisa tertinggal. Skill diubah di sini lebih dulu, lalu diunggah ulang ke claude.ai.
 
 ## Batas kerja
 
-- Paling banyak 2 proyek sekaligus di tahap Aset dan Rakit & render (lihat `STATUS.md`).
-- Tahap setiap proyek disimpan di `proyek/<slug>/proyek.yaml`. `STATUS.md` dibuat ulang dari semua `proyek.yaml` dengan `python3 scripts/buat-status.py`; jangan diedit manual.
+- Paling banyak 2 proyek sekaligus di tahap Aset dan Rakit & render, dihitung gabungan kedua akun (lihat `STATUS.md`).
+- Tahap setiap proyek disimpan di `proyek/<slug>/proyek.yaml`. `STATUS.md` dibuat ulang dari semua `proyek.yaml` dengan `python3 scripts/buat-status.py` (Windows: `py -3` bila `python3` hanya alias Microsoft Store); jangan diedit manual.
+- Repo ini dipakai dua akun, Ulik Silam dan Ulik Malam. Kolom `akun` di `proyek.yaml` (`ulik-silam` atau `ulik-malam`; tidak ada = `ulik-silam`) menentukan merek `merek/<akun>/` yang dipakai render. Proyek Ulik Malam berslug `malam-...` dan mencatat `seri` dan `episode`; rencana serinya di `seri/<slug-seri>/` (`SERI.md`, `seri.yaml`).
+- Skill per akun: Ulik Silam memakai skill genre (`pov-sejarah`, `pov-mitos-legenda`, `pov-rekaan`, `narasi-sejarah`, `daftar-sejarah`, `carousel-ulik-silam`); Ulik Malam memakai `ulik-malam-konsep`. Produksi video kedua akun memakai `pov-produksi`.
 - Proyek Remotion lama (sebelum repo) tetap di folder `pov/` sebagai arsip. Path aslinya dicatat di `proyek.yaml` (`arsip_lama`).
 
 ## Aset berat
@@ -27,10 +29,22 @@ File berat ada di `$ASET_DIR` (lihat `.env`; bawaan folder `aset/` di repo ini, 
 
 ## Preferensi tetap
 
+Kedua akun:
+
 - Gaya ilustrasi: detailed vector art (Gemini), rasio 9:16.
 - Motif batik parang tidak dipakai di ilustrasi; batik lain boleh bila sesuai riset.
 - Pembuka nyala tidak dipakai lagi di video (sejak Oktober 2026).
+
+Ulik Silam:
+
 - Label lapisan Rekaan tidak boleh disembunyikan atau dikecilkan.
+
+Ulik Malam:
+
+- Ilustrasi tanpa merah jenuh; benda pusat ditonjolkan dengan cahaya, bukan warna merah.
+- Satu merah per layar (kata kunci subtitle, kata kunci judul sampul, atau penanda kartu penutup).
+- Sampul tanpa logo; logo hanya di kartu Bersambung dan Jejak dan sebagai foto profil.
+- Tanpa label lapisan di video maupun sampul; label seri dan kartu penutup menggantikannya.
 
 ## Setelah selesai
 

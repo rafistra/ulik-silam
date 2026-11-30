@@ -1,5 +1,5 @@
-// Lini waktu video: adegan (durasi dari rekaman narasi), kartu Ulikan.
-import { ADEGAN, KANVAS, KARTU_ULIKAN } from './merek';
+// Lini waktu video: adegan (durasi dari rekaman narasi), kartu akhir (Ulik Silam: kartu Ulikan; Ulik Malam: kartu penutup).
+import { ADEGAN, KANVAS, KARTU } from './merek';
 import { ADEGAN_TERPAKAI, type AdeganTerpakai } from './data';
 import { GELAP_SESUDAH, KEJUTAN, SISIP_JEDA } from '../data/setelan';
 
@@ -43,7 +43,10 @@ export interface AdeganLini extends AdeganTerpakai {
   mulai: number;
   durasi: number;
   akhir: number;
-  /** Frame narasi mulai dan panjangnya (null bila belum ada rekaman). */
+  /**
+   * Frame narasi mulai dan panjangnya (null bila belum ada rekaman). Adegan bunyi kunci: frame bunyi kunci mulai
+   * (setengah jedaHening sesudah awal adegan), narasiDurasi null.
+   */
   narasiMulai: number;
   narasiDurasi: number | null;
   /** Jeda sisipan (SISIP_JEDA) dalam frame, urut; kosong bila tidak ada atau belum ada rekaman. */
@@ -84,10 +87,13 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
     const gelapSesudah = f(GELAP_SESUDAH[a.nomor] ?? 0);
     const kejutan = KEJUTAN[a.nomor];
     // Adegan kejutan: narasi, celah gelap `jeda`, lalu ilustrasi tampil `tampil` detik (menggantikan jeda akhir biasa).
-    const narasiPenuh = n != null ? f(ADEGAN.jedaAwal + n) + tambah : null;
+    // Adegan bunyi kunci (Ulik Malam, tanpa narasi): panjang bunyi kunci plus jedaHening, dibagi dua di sekitar bunyinya
+    // (narasi berhenti ±1 dtk sebelum bunyi dan masuk lagi ±1 dtk sesudahnya bersama jedaAkhir/jedaAwal tetangganya).
+    const bunyi = a.bunyiKunci ? f((a.durasiBunyi ?? a.durasiCadangan) + ADEGAN.jedaHening) : null;
+    const narasiPenuh = n != null ? f(ADEGAN.jedaAwal + n) + tambah : bunyi;
     const durasi = kejutan
       ? (narasiPenuh ?? f(a.durasiCadangan)) + f(kejutan.jeda + kejutan.tampil) + gelapSesudah
-      : (n != null ? f(ADEGAN.jedaAwal + n + ADEGAN.jedaAkhir + (a.hening ? ADEGAN.jedaHening : 0)) + tambah : f(a.durasiCadangan)) +
+      : (bunyi ?? (n != null ? f(ADEGAN.jedaAwal + n + ADEGAN.jedaAkhir + (a.hening ? ADEGAN.jedaHening : 0)) + tambah : f(a.durasiCadangan))) +
         gelapSesudah;
     const muncul = kejutan ? t + (narasiPenuh ?? f(a.durasiCadangan)) + f(kejutan.jeda) : null;
     const x = {
@@ -96,7 +102,7 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
       mulai: t,
       durasi,
       akhir: t + durasi,
-      narasiMulai: t + f(ADEGAN.jedaAwal),
+      narasiMulai: t + (bunyi != null ? f(ADEGAN.jedaHening / 2) : f(ADEGAN.jedaAwal)),
       narasiDurasi: n != null ? f(n) : null,
       sisip,
       gelapSesudah,
@@ -111,7 +117,7 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
     return x;
   });
   const kartuMulai = t;
-  const total = t + KARTU_ULIKAN.durasi;
+  const total = t + KARTU.durasi;
   adegan.forEach((a, i) => {
     const sebelum = adegan[i - 1];
     const sesudah = adegan[i + 1];

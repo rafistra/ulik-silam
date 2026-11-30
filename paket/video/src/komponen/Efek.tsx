@@ -3,7 +3,7 @@
 // jadi tetap menempel di benda yang sama saat gambar bergerak; kabut, hujan, dan vinyet menempel ke layar.
 import React from 'react';
 import { AbsoluteFill, interpolate, random, useCurrentFrame } from 'remotion';
-import { KANVAS, WARNA } from '../lib/merek';
+import { BUTIRAN_PER_KUAT, KANVAS, WARNA } from '../lib/merek';
 
 export type NamaEfek = 'kedip-pelita' | 'debu-cahaya' | 'kabut' | 'hujan' | 'vinyet-hening' | 'denyut-gelap';
 
@@ -217,7 +217,7 @@ export const ButiranFilm: React.FC<{ kuat: number }> = ({ kuat }) => {
   const f = useCurrentFrame();
   const pola = Math.floor(f / 2) % 24;
   return (
-    <AbsoluteFill style={{ opacity: Math.min(1, 0.18 * kuat), mixBlendMode: 'overlay', pointerEvents: 'none' }}>
+    <AbsoluteFill style={{ opacity: Math.min(1, BUTIRAN_PER_KUAT * kuat), mixBlendMode: 'overlay', pointerEvents: 'none' }}>
       <svg width="100%" height="100%" viewBox={`0 0 ${KANVAS.lebar} ${KANVAS.tinggi}`} preserveAspectRatio="none">
         <filter id={`butiran-${pola}`} x="0" y="0" width="100%" height="100%">
           <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves={2} seed={pola + 1} stitchTiles="stitch" />
@@ -228,6 +228,16 @@ export const ButiranFilm: React.FC<{ kuat: number }> = ({ kuat }) => {
     </AbsoluteFill>
   );
 };
+
+/**
+ * Vinyet tepi gelap yang selalu menyala (setelan TEPI_GELAP; bawaan Ulik Malam 0,85 = token tepi-gelap): tepi layar
+ * menggelap ke `latar`, penonton hanya melihat bagian tengah. Bentuk elips sama dengan `.um-scene::after` di components/bundle.css
+ * sistem desain Ulik Malam. Tidak berdenyut, tidak ikut Ken Burns. KartuPenutup memasangnya lagi di atas ilustrasinya (di bawah
+ * peredup), karena kartu menutup lapisan adegan.
+ */
+export const TepiGelap: React.FC<{ kuat: number }> = ({ kuat }) => (
+  <AbsoluteFill style={{ pointerEvents: 'none', background: `radial-gradient(ellipse 75% 60% at 50% 45%, ${hex(WARNA.latar, 0)} 45%, ${hex(WARNA.latar, kuat)} 100%)` }} />
+);
 
 export const EFEK_MENEMPEL: NamaEfek[] = ['kedip-pelita', 'debu-cahaya'];
 

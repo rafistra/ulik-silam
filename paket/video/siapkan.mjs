@@ -1,11 +1,13 @@
 // Menyiapkan data satu proyek untuk komposisi VideoUlikSilam (props `data`).
 // Pengganti scripts/dari-konsep.mjs dan scripts/cek-aset.mjs di proyek Remotion lama: tidak menulis kode,
 // hanya mengembalikan objek data. Yang ditulis hanya simpanan jeda di $ASET_DIR/_cache/<slug>/.
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { uraiKonsep } from '../urai-konsep/index.mjs';
 import { ffmpeg } from './ffmpeg.mjs';
+import { dirMerek } from './merek.mjs';
 
 /** Posisi gambar sampul sah: x, y −50…50 (% kanvas), skala 1–1,5. Sama dengan jepitPosisi di src/lib/sampul.ts. */
 function jepitPosisi(p) {
@@ -98,7 +100,11 @@ function bagianMentah(md, judul, level) {
   return b.slice(i + 1, j).join('\n').trim();
 }
 
-export function dataKonsep(k, konsepMd, peringatan = []) {
+/**
+ * Data komposisi dari hasil uraiKonsep. `akun` = akun proyek (proyek.yaml `akun`, cadangan hasil urai, bawaan ulik-silam);
+ * menentukan merek (pasangMerek) di komposisi.
+ */
+export function dataKonsep(k, konsepMd, peringatan = [], akun = k.akun || 'ulik-silam') {
   const reUtuh = (s) => new RegExp(`(?<![\\p{L}\\p{N}])${lepas(s)}(?![\\p{L}\\p{N}])`, 'iu');
   const kataKunciKonsep = ((bagianMentah(konsepMd, 'Teks dan subtitle', 3).match(/Kata kunci[^:\n]*:\s*(.+?)\.?(?=\.\s|\n|$)/i) || [])[1] || '')
     .split(/,\s*(?![^()]*\))/)
@@ -130,14 +136,25 @@ export function dataKonsep(k, konsepMd, peringatan = []) {
     epilog: a.epilog,
     peta: !!a.petaAnimasi,
     kataKunci: kataKunciAdegan(a.narasi, a.nomor),
+    // Ulik Malam: adegan bunyi kunci (Narasi "-") tanpa rekaman narasi; durasinya dari SFX (durasiBunyi, diisi siapkan()).
+    ...(a.bunyiKunci ? { bunyiKunci: true } : {}),
+    // Ulik Malam: dialog tokoh adegan ini ({ tokoh, teks, posisi }); hanya adegan yang punya dialog.
+    ...(akun === 'ulik-malam' && a.dialog?.length ? { dialog: a.dialog.map(({ tokoh, teks, posisi }) => ({ tokoh, teks, posisi })) } : {}),
   }));
 
   const berkasBunyi = new Map();
   const sfx = k.sfx.map((s) => {
     if (!berkasBunyi.has(s.bunyi)) berkasBunyi.set(s.bunyi, `sfx-${dua(s.nomor)}-${kebab(s.bunyi.replace(/\(.*?\)/g, '').split(':')[0])}`);
     const suasana = SUASANA.test(s.bunyi + ' ' + s.kataKunci);
-    return { nomor: s.nomor, adegan: s.adegan, bunyi: s.bunyi, berkas: berkasBunyi.get(s.bunyi), detik: /penutup/i.test(s.bunyi) ? -2.5 : 0, volume: suasana ? 0.3 : 0.5, ulang: suasana, opsional: /opsional/i.test(s.bunyi) };
+    // SFX pertama adegan bunyi kunci = bunyi kuncinya: diputar sekali (tidak diulang walau terbaca sebagai suasana).
+    const kunci = adegan.find((a) => a.nomor === s.adegan)?.bunyiKunci && !k.sfx.some((y) => y.adegan === s.adegan && y.nomor < s.nomor);
+    return { nomor: s.nomor, adegan: s.adegan, bunyi: s.bunyi, berkas: berkasBunyi.get(s.bunyi), detik: /penutup/i.test(s.bunyi) ? -2.5 : 0, volume: suasana ? 0.3 : 0.5, ulang: suasana && !kunci, opsional: /opsional/i.test(s.bunyi) };
   });
+  // Adegan bunyi kunci: nomor SFX kuncinya (dipakai lini.ts dan Audio.tsx).
+  for (const a of adegan) if (a.bunyiKunci) {
+    const x = sfx.find((y) => y.adegan === a.nomor);
+    if (x) a.sfxKunci = x.nomor;
+  }
   const cue = k.cueMusik.map((c) => ({ nomor: c.nomor, nama: c.nama, berkas: `cue-${c.nomor}-${kebab(c.nama)}`, babakAwal: c.babakAwal, babakAkhir: c.babakAkhir }));
 
   const bagianSeri = [k.ringkasan.Seri, k.ringkasan.Format, k.judul].map((s) => (s || '').match(/\bPart\s*(\d+)/i)).find(Boolean);
@@ -145,6 +162,7 @@ export function dataKonsep(k, konsepMd, peringatan = []) {
     k.caption.map((c) => ((c.catatan || '').match(/\*\*Judul di layar sampul:\*\*\s*(.+)/) || [])[1]).find(Boolean)?.trim() ||
     (bagianSeri ? k.judul.replace(/\s*\(Part\s*\d+\)/i, '') : k.judul).replace(/\s*\(judul kerja\)/i, '').trim();
   const proyek = {
+    akun,
     judul: k.judul,
     judulSampul,
     slug: k.slug,
@@ -156,6 +174,10 @@ export function dataKonsep(k, konsepMd, peringatan = []) {
     latar: k.latar,
     bagianSeri: bagianSeri ? `Part ${bagianSeri[1]}` : '',
     ulikan: { teks: k.ulikan?.teks || '', sumber: k.ulikan?.sumber || '' },
+    seri: k.seri ?? null,
+    jenisCerita: k.jenisCerita ?? null,
+    kataKunci: k.kataKunci ?? null,
+    kartuPenutup: k.kartuPenutup ?? null,
     suara: { model: k.suara?.model || 'Eleven v3', voice: k.suara?.voice || '', stability: k.suara?.stability || '', arahanBabak: k.suara?.arahanBabak || {} },
   };
   const peta = Object.fromEntries(
@@ -165,6 +187,11 @@ export function dataKonsep(k, konsepMd, peringatan = []) {
 }
 
 // ---------- berkas aset (bagian pindai dari scripts/cek-aset.mjs) ----------
+/** Logo yang dipakai video per akun (nama berkas di merek/<akun>/logo dan di folder merek/ aset proyek, tanpa ekstensi). */
+const LOGO_AKUN = {
+  'ulik-silam': { tanda: 'mata-nyala', wordmark: 'wordmark-krem' },
+  'ulik-malam': { tanda: 'nyala-pucat-tulang', wordmark: 'wordmark-tulang' },
+};
 const daftar = (dir) => (fs.existsSync(dir) ? fs.readdirSync(dir) : []);
 function cari1(akar, dir, dasar, eks) {
   const re = new RegExp(`^${lepas(dasar)}\\.(${eks.join('|')})$`, 'i');
@@ -196,6 +223,8 @@ export function pindaiAset(akar, d) {
       if (detik) aset.klip[a.nomor] = detik;
       else kurang.ilustrasi.push(`${klip} (durasi klip tidak terbaca)`);
     }
+    // Adegan bunyi kunci (Narasi "-") tidak punya rekaman narasi: tidak dicari dan tidak dihitung kurang.
+    if (a.bunyiKunci) continue;
     const na = cari1(akar, 'narasi', `adegan-${n}`, EKST_AUDIO) || cari1(akar, 'narasi/potongan', `adegan-${n}`, ['wav']);
     if (na) aset.narasi[a.nomor] = na;
     else kurang.narasi.push(`adegan ${a.nomor}`);
@@ -216,10 +245,10 @@ export function pindaiAset(akar, d) {
       if (!kurang.sfx.includes(nama)) kurang.sfx.push(nama);
     }
   }
-  for (const m of [{ kunci: 'tanda', berkas: 'mata-nyala' }, { kunci: 'wordmark', berkas: 'wordmark-krem' }]) {
-    const f = cari1(akar, 'merek', m.berkas, ['svg', 'png']);
-    if (f) aset.merek[m.kunci] = f;
-    else kurang.merek.push(`merek/${m.berkas}.svg`);
+  for (const [kunci, berkas] of Object.entries(LOGO_AKUN[d.proyek.akun || 'ulik-silam'])) {
+    const f = cari1(akar, 'merek', berkas, ['svg', 'png']);
+    if (f) aset.merek[kunci] = f;
+    else kurang.merek.push(`merek/${berkas}.svg`);
   }
   for (const [nomor, p] of Object.entries(d.peta)) {
     const n = dua(nomor);
@@ -235,6 +264,112 @@ export function pindaiAset(akar, d) {
     aset.peta[nomor] = e;
   }
   return { aset, kurang };
+}
+
+/** Batas durasi adegan bunyi kunci (detik), sama dengan perkiraan durasi di urai-konsep. */
+export const BUNYI_KUNCI = { min: 1.5, maks: 4 };
+
+/**
+ * Durasi adegan bunyi kunci (detik, tanpa jedaHening): panjang berkas SFX kuncinya, dibatasi 1,5–4 detik;
+ * cadangan rentang kolom Waktu (dibatasi sama) bila SFX belum ada atau panjangnya tidak terbaca.
+ * Mengisi a.durasiBunyi; mengembalikan peringatan.
+ */
+export function pasangDurasiBunyi(akar, d) {
+  const peringatan = [];
+  const jepit = (x) => +Math.min(BUNYI_KUNCI.maks, Math.max(BUNYI_KUNCI.min, x)).toFixed(3);
+  for (const a of d.adegan.filter((x) => x.bunyiKunci)) {
+    const rel = a.sfxKunci != null ? d.aset.sfx[a.sfxKunci] : null;
+    const detik = rel ? durasiKlip(path.join(akar, rel)) : null;
+    if (detik) {
+      a.durasiBunyi = jepit(detik);
+      if (a.durasiBunyi !== +detik.toFixed(3)) peringatan.push(`adegan ${a.nomor}: SFX bunyi kunci ${detik.toFixed(2)} dtk, durasi adegan dibatasi ${a.durasiBunyi} dtk`);
+    } else {
+      a.durasiBunyi = jepit(a.durasiCadangan ?? 2);
+      peringatan.push(`adegan ${a.nomor}: ${a.sfxKunci == null ? 'adegan bunyi kunci tanpa SFX di tabel Efek suara' : rel ? 'panjang SFX bunyi kunci tidak terbaca' : 'SFX bunyi kunci belum ada'}; durasi dari kolom Waktu (${a.durasiBunyi} dtk)`);
+    }
+  }
+  return peringatan;
+}
+
+// ---------- dialog tokoh (Ulik Malam) ----------
+/**
+ * Berkas dialog satu adegan (path relatif terhadap folder aset proyek):
+ * - rekaman: narasi/dialog/adegan-NN-K.<ext> (K = urutan dialog di adegan, mulai 1), direkam dengan voice tokohnya
+ * - hasil: narasi/potongan/adegan-NN.wav (narator + dialog, dirakit `npm run alat -- dialog <slug>`)
+ * - cadangan: narasi/dialog/narator/adegan-NN.wav (potongan narator asli sebelum dirakit; alat merakit ulang dari sini)
+ * - waktu: narasi/dialog/waktu.json, per nomor adegan: sidik hasil, rentang narator dan setiap dialog (detik) di berkas hasil
+ */
+export const BERKAS_DIALOG = {
+  rekaman: (nomor, k) => `narasi/dialog/adegan-${dua(nomor)}-${k}`,
+  hasil: (nomor) => `narasi/potongan/adegan-${dua(nomor)}.wav`,
+  cadangan: (nomor) => `narasi/dialog/narator/adegan-${dua(nomor)}.wav`,
+  waktu: 'narasi/dialog/waktu.json',
+};
+export const EKST_REKAMAN = EKST_AUDIO;
+
+/** Rekaman dialog ke-k adegan (path relatif) atau null. */
+export function cariRekamanDialog(akar, nomor, k) {
+  const rel = BERKAS_DIALOG.rekaman(nomor, k);
+  return cari1(akar, path.dirname(rel), path.basename(rel), EKST_AUDIO);
+}
+
+/** Sidik isi berkas (sha1 heksadesimal); null bila berkas tidak ada. */
+export function sidikBerkas(file) {
+  if (!fs.existsSync(file)) return null;
+  return crypto.createHash('sha1').update(fs.readFileSync(file)).digest('hex');
+}
+
+export function bacaWaktuDialog(akar) {
+  const f = path.join(akar, BERKAS_DIALOG.waktu);
+  if (!fs.existsSync(f)) return {};
+  try {
+    return JSON.parse(fs.readFileSync(f, 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
+/**
+ * Adegan berdialog: rekaman yang belum ada masuk kurang.narasi dengan nama berkas yang diharapkan; hasil rakitan alat
+ * dialog dipakai sebagai narasi adegan bila masih cocok (berkas hasil tidak berubah, dialognya sama dengan naskah),
+ * dan waktunya dipasang di aset.dialog untuk subtitle. Adegan tanpa dialog dan proyek Ulik Silam tidak tersentuh.
+ * Mengembalikan peringatan.
+ */
+export function pasangDialog(akar, d, aset, kurang, slug) {
+  const peringatan = [];
+  const berdialog = d.adegan.filter((a) => a.dialog?.length);
+  if (!berdialog.length) return peringatan;
+  const waktu = bacaWaktuDialog(akar);
+  aset.dialog = {};
+  for (const a of berdialog) {
+    const rekaman = a.dialog.map((_, i) => cariRekamanDialog(akar, a.nomor, i + 1));
+    a.dialog.forEach((x, i) => {
+      if (!rekaman[i]) kurang.narasi.push(`${BERKAS_DIALOG.rekaman(a.nomor, i + 1)}.mp3 (${x.tokoh}: "${x.teks}")`);
+    });
+    const e = waktu[String(a.nomor)];
+    const hasil = BERKAS_DIALOG.hasil(a.nomor);
+    const cocokNaskah = e && e.dialog?.length === a.dialog.length && e.dialog.every((x, i) => x.tokoh === a.dialog[i].tokoh && x.teks === a.dialog[i].teks && x.posisi === a.dialog[i].posisi);
+    const utuh = cocokNaskah && e.sidik && sidikBerkas(path.join(akar, hasil)) === e.sidik;
+    if (utuh) {
+      aset.narasi[a.nomor] = hasil;
+      // Adegan dialog saja (tanpa narator) yang tadinya tercatat kurang narasi sekarang sudah punya rekaman.
+      const i = kurang.narasi.indexOf(`adegan ${a.nomor}`);
+      if (i >= 0) kurang.narasi.splice(i, 1);
+      aset.dialog[a.nomor] = {
+        narator: e.narator ? { mulai: e.narator.mulai, akhir: e.narator.akhir } : null,
+        dialog: e.dialog.map(({ tokoh, teks, mulai, akhir }) => ({ tokoh, teks, mulai, akhir })),
+      };
+      // Rekaman dialog atau narasi pengganti (narasi/adegan-NN.*) yang diganti sesudah dirakit: hasil lama masih dipakai, tetapi diingatkan.
+      const berubah = (x) => {
+        const s = x?.sumber && x.sidikSumber ? sidikBerkas(path.join(akar, x.sumber)) : null;
+        return !!s && s !== x.sidikSumber; // rekaman yang hilang sudah tercatat di kurang.narasi
+      };
+      if (e.dialog.some(berubah) || berubah(e.narator))
+        peringatan.push(`adegan ${a.nomor}: rekaman berubah sejak dialog dirakit; jalankan ulang npm run alat -- dialog ${slug}`);
+    } else if (rekaman.every(Boolean))
+      peringatan.push(`adegan ${a.nomor}: rekaman dialog ${e && !cocokNaskah ? 'tidak cocok lagi dengan naskah' : 'belum dirakit ke narasi adegan'}; jalankan npm run alat -- dialog ${slug}`);
+  }
+  return peringatan;
 }
 
 // ---------- jeda di rekaman narasi (ffmpeg silencedetect), disimpan menurut ukuran dan waktu ubah berkas ----------
@@ -268,8 +403,11 @@ export function hitungJeda(akar, narasi, cacheDir, simpananLama = {}) {
   return { jeda, tanpaFfmpeg: gagal };
 }
 
-/** Font dan logo untuk proyek baru di $ASET_DIR (proyek lama sudah punya di public/). Hanya menyalin yang belum ada. */
-function salinMerek(lokasi) {
+/**
+ * Font dan logo akun dari merek/<akun>/ untuk proyek baru di $ASET_DIR (proyek lama sudah punya di public/).
+ * Hanya menyalin yang belum ada.
+ */
+function salinMerek(lokasi, akun = 'ulik-silam') {
   if (lokasi.lama && !lokasi.aset.startsWith(asetDir())) return;
   const salin = (dari, ke) => {
     if (fs.existsSync(dari) && !fs.existsSync(ke)) {
@@ -277,9 +415,10 @@ function salinMerek(lokasi) {
       fs.copyFileSync(dari, ke);
     }
   };
-  const font = path.join(AKAR, 'merek', 'font');
+  const merek = dirMerek(akun);
+  const font = path.join(merek, 'font');
   for (const f of daftar(font).filter((f) => f.endsWith('.woff2'))) salin(path.join(font, f), path.join(lokasi.aset, 'font', f));
-  for (const f of ['mata-nyala.svg', 'wordmark-krem.svg']) salin(path.join(AKAR, 'merek', 'logo', f), path.join(lokasi.aset, 'merek', f));
+  for (const f of Object.values(LOGO_AKUN[akun]).map((b) => `${b}.svg`)) salin(path.join(merek, 'logo', f), path.join(lokasi.aset, 'merek', f));
 }
 
 const WARNA_BAWAAN = {
@@ -301,10 +440,17 @@ export function siapkan(slug, { basis = null, basisFont = null } = {}) {
   const konsepMd = fs.readFileSync(path.join(folder, 'KONSEP.md'), 'utf8').replace(/\r\n/g, '\n');
   const k = uraiKonsep(konsepMd);
   const peringatan = [];
-  const d = dataKonsep(k, konsepMd, peringatan);
   const lokasi = folderProyek(slug);
-  salinMerek(lokasi);
+  // Akun: proyek.yaml lebih dulu, cadangan baris Akun di KONSEP.md (hasil urai), bawaan ulik-silam.
+  const akun = lokasi.meta.akun || k.akun || 'ulik-silam';
+  dirMerek(akun); // galat bila akun tidak dikenal
+  if (!lokasi.meta.akun && k.akun === 'ulik-malam') peringatan.push('akun tidak ada di proyek.yaml; dipakai KONSEP.md (ulik-malam) — tambahkan `akun: ulik-malam`');
+  if (lokasi.meta.akun && k.akun && lokasi.meta.akun !== k.akun) peringatan.push(`akun di proyek.yaml (${lokasi.meta.akun}) berbeda dari KONSEP.md (${k.akun}); dipakai proyek.yaml`);
+  const d = dataKonsep(k, konsepMd, peringatan, akun);
+  salinMerek(lokasi, akun);
   const { aset, kurang } = pindaiAset(lokasi.aset, d);
+  peringatan.push(...pasangDurasiBunyi(lokasi.aset, { adegan: d.adegan, aset }));
+  peringatan.push(...pasangDialog(lokasi.aset, d, aset, kurang, slug));
 
   // Simpanan lama dari proyek Remotion sebelum repo (src/generated, src/data) dipakai bila ada.
   const bacaLama = (rel) => (lokasi.lama && fs.existsSync(path.join(lokasi.lama, rel)) ? JSON.parse(fs.readFileSync(path.join(lokasi.lama, rel), 'utf8')) : null);

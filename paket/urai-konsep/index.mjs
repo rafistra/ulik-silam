@@ -1,4 +1,4 @@
-// Pengurai KONSEP.md (Kontrak v1 sampai v1.5) menjadi objek konsep.
+// Pengurai KONSEP.md (Kontrak v1 sampai v1.5, plus ekstensi Ulik Malam) menjadi objek konsep.
 // Dipakai bersama oleh katalog, skill, dan render. Asal: scripts/urai-konsep.mjs proyek Kayan part 2.
 // Pemakaian modul: import { uraiKonsep } from 'urai-konsep'; const hasil = uraiKonsep(teks, { sumber: 'KONSEP.md' });
 
@@ -64,9 +64,78 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
   const peringatan = [];
   const penyesuaian = [];
 
+  // ---------- bantuan Ulik Malam ----------
+  const RE_BUNYI_KUNCI = /\*\*Bunyi kunci\.?\*\*[.;]?\s*/;
+  const RE_PENAMPAKAN = /\*\*Penampakan(?:\s*[:·(–-]?\s*(tanda|sekilas|jelas)\)?)?\.?\*\*(?:\s*(?:[:(·–-]\s*)?(tanda|sekilas|jelas)\)?)?[.;:]?\s*/i;
+  // Dialog: kalimat tersendiri `Nama: "kalimat"` (nama 1–3 kata berhuruf kapital), di awal kolom atau setelah akhir kalimat.
+  const adeganKutipanTengah = new Set(); // adegan dengan dialog/kutipan di tengah kalimat narator
+  const RE_DIALOG = /((?:\[[a-z][a-z ]*\]\s*)?)(\p{Lu}[\p{L}'’.-]*(?:\s+\p{Lu}[\p{L}'’.-]*){0,2}):\s*["“]([^"”]*)["”]/gu;
+  const adaIsi = (s) => bersihkanTag(s).replace(/[\s.…,;:!?-]+/g, '') !== '';
+  /** Pisahkan kolom Narasi menjadi teks narator dan dialog; posisi awal/akhir/penuh, dialog di tengah = masalah. */
+  function pisahDialog(kolom, no) {
+    const temuan = [];
+    for (const m of kolom.matchAll(RE_DIALOG)) {
+      const sebelum = kolom.slice(0, m.index).trim();
+      if (sebelum && !/[.!?…"”\]]$/.test(sebelum)) continue; // kutipan di tengah kalimat narator, bukan dialog
+      temuan.push(m);
+    }
+    const potongan = [];
+    let akhir = 0;
+    for (const m of temuan) {
+      potongan.push({ jenis: 'narator', teks: kolom.slice(akhir, m.index) });
+      if (m[1].trim()) masalah.push(`Adegan ${no}: tag suara ${m[1].trim()} di depan dialog ${m[2]}; arahan dialog ditulis di ### Dialog tokoh.`);
+      potongan.push({ jenis: 'dialog', tokoh: m[2].trim(), teks: m[3].trim() });
+      akhir = m.index + m[0].length;
+    }
+    potongan.push({ jenis: 'narator', teks: kolom.slice(akhir) });
+    const dialog = [];
+    potongan.forEach((p, i) => {
+      if (p.jenis !== 'dialog') return;
+      const adaSebelum = potongan.slice(0, i).some((q) => q.jenis === 'narator' && adaIsi(q.teks));
+      const adaSesudah = potongan.slice(i + 1).some((q) => q.jenis === 'narator' && adaIsi(q.teks));
+      if (adaSebelum && adaSesudah) masalah.push(`Adegan ${no}: dialog ${p.tokoh} di tengah narasi narator; dialog harus di awal atau akhir narasi adegan, atau menjadi adegan sendiri.`);
+      dialog.push({ tokoh: p.tokoh, teks: p.teks, posisi: adaSebelum ? 'akhir' : adaSesudah ? 'awal' : 'penuh' });
+    });
+    // Tanda kutip ganda di teks narator berarti dialog yang tidak berdiri sebagai kalimat sendiri
+    // (mis. `Dinda berbisik: "..."` atau `Lalu Dinda: "..." dari luar`). Ditolak, bukan dibacakan narator.
+    // Aturan: di Ulik Malam, tanda kutip ganda hanya untuk dialog; kutipan yang dibacakan narator ditulis tanpa tanda kutip.
+    for (const p of potongan) {
+      if (p.jenis !== 'narator') continue;
+      const km = p.teks.match(/[^.!?…"“”\]]*["“”][^"“”]*["“”]?/);
+      if (km) {
+        adeganKutipanTengah.add(+no);
+        masalah.push(
+          `Adegan ${no}: dialog atau kutipan di tengah kalimat narator ("${km[0].trim()}"); dialog ditulis sebagai kalimat tersendiri Nama: "kalimat" di awal atau akhir narasi adegan, kutipan yang dibacakan narator tanpa tanda kutip.`,
+        );
+        break;
+      }
+    }
+    const narator = potongan
+      .filter((p) => p.jenis === 'narator')
+      .map((p) => p.teks.trim())
+      .filter(adaIsi)
+      .join(' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    return { narator, dialog };
+  }
+
+  // ---------- akun ----------
+  // Ulik Malam dikenali dari judul "# Konsep Ulik Malam:" atau baris ringkasan Akun; selain itu Ulik Silam.
+  const barisAkun = baris.find((b) => /^\|\s*Akun\s*\|/.test(b));
+  const nilaiAkun = barisAkun ? selKolom(barisAkun)[1] || '' : '';
+  const judulMalam = baris.find((b) => b.startsWith('# Konsep Ulik Malam:'));
+  const malam = !!judulMalam || /^ulik[\s-]*malam$/i.test(nilaiAkun);
+  const akun = malam ? 'ulik-malam' : 'ulik-silam';
+  if (nilaiAkun && !/^ulik[\s-]*(silam|malam)$/i.test(nilaiAkun)) masalah.push(`Akun "${nilaiAkun}" tidak sah (Ulik Silam atau Ulik Malam).`);
+  if (judulMalam && /^ulik[\s-]*silam$/i.test(nilaiAkun)) masalah.push('Judul dokumen "# Konsep Ulik Malam:" tetapi baris Akun berisi Ulik Silam.');
+
   // ---------- judul & bagian wajib ----------
-  const judulDok = (baris.find((b) => b.startsWith('# Konsep Video POV:')) || '').replace('# Konsep Video POV:', '').trim();
-  if (!judulDok) masalah.push('Judul "# Konsep Video POV: <topik>" tidak ada.');
+  const judulDok = judulMalam
+    ? judulMalam.replace('# Konsep Ulik Malam:', '').trim()
+    : (baris.find((b) => b.startsWith('# Konsep Video POV:')) || '').replace('# Konsep Video POV:', '').trim();
+  if (!judulDok) masalah.push(malam ? 'Judul "# Konsep Ulik Malam: <Seri> - Episode <n>" tidak ada.' : 'Judul "# Konsep Video POV: <topik>" tidak ada.');
+  const KARTU = malam ? 'Kartu penutup' : 'Kartu Ulikan';
   const WAJIB = [
     'Ringkasan konsep',
     'Gaya visual dan konsistensi tokoh',
@@ -74,7 +143,7 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     'Naskah adegan',
     'Prompt ilustrasi untuk Gemini',
     'Panduan narasi dan audio',
-    'Kartu Ulikan',
+    KARTU,
     'Judul, caption, dan hashtag',
   ];
   const URUTAN = [...WAJIB.slice(0, 5), 'Peta animasi', ...WAJIB.slice(5, 7), 'Judul, caption, dan hashtag', 'Catatan genre', 'Alur produksi dan checklist', 'Sumber', 'Ide cadangan'];
@@ -106,15 +175,51 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
   if (!ringkasan.Versi) penyesuaian.push('Versi tidak ada; dianggap v1.');
   const LAPISAN_SAH = ['Sejarah', 'Legenda', 'Mitos', 'Rekaan'];
   let lapisan = (ringkasan.Lapisan || '').split(',').map((s) => s.trim()).filter(Boolean);
-  if (!lapisan.length) {
-    if (bagian('Catatan genre')) {
-      lapisan = ['Sejarah'];
-      penyesuaian.push('Lapisan tidak ada; dianggap Sejarah (ada Catatan genre).');
-    } else masalah.push('Lapisan tidak ada; perlu ditanyakan ke Rafi.');
+  if (malam) {
+    // Ulik Malam tidak memakai label lapisan: tidak wajib, tidak diisi otomatis.
+    if (lapisan.length) peringatan.push('Baris Lapisan tidak dipakai Ulik Malam; diabaikan.');
+    lapisan = [];
+  } else {
+    if (!lapisan.length) {
+      if (bagian('Catatan genre')) {
+        lapisan = ['Sejarah'];
+        penyesuaian.push('Lapisan tidak ada; dianggap Sejarah (ada Catatan genre).');
+      } else masalah.push('Lapisan tidak ada; perlu ditanyakan ke Rafi.');
+    }
+    if (lapisan.length > 2) masalah.push('Lapisan berisi lebih dari dua nilai.');
+    if (new Set(lapisan).size !== lapisan.length) masalah.push('Lapisan berisi duplikat.');
+    for (const l of lapisan) if (!LAPISAN_SAH.includes(l)) masalah.push(`Lapisan "${l}" tidak sah.`);
   }
-  if (lapisan.length > 2) masalah.push('Lapisan berisi lebih dari dua nilai.');
-  if (new Set(lapisan).size !== lapisan.length) masalah.push('Lapisan berisi duplikat.');
-  for (const l of lapisan) if (!LAPISAN_SAH.includes(l)) masalah.push(`Lapisan "${l}" tidak sah.`);
+
+  // ---------- ekstensi Ulik Malam: seri, episode, jenis, kata kunci ----------
+  const JENIS_CERITA = ['Legenda', 'Urban Legend', 'Kisah Nyata', 'Rekaan'];
+  let seri = null;
+  let jenisCerita = null;
+  let kataKunci = null;
+  const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  if (malam) {
+    for (const k of ['Seri', 'Episode', 'Jenis cerita', 'Kata kunci'])
+      if (!ringkasan[k]) masalah.push(`Baris ringkasan "${k}" kosong atau tidak ada.`);
+    if (!nilaiAkun) peringatan.push('Baris ringkasan "Akun" tidak ada; akun dikenali dari judul dokumen.');
+    jenisCerita = ringkasan['Jenis cerita'] || null;
+    if (jenisCerita && !JENIS_CERITA.includes(jenisCerita))
+      masalah.push(`Jenis cerita "${jenisCerita}" tidak sah (${JENIS_CERITA.join(', ')}).`);
+    const em = (ringkasan.Episode || '').match(/^(\d+)\s+dari\s+(\d+)$/);
+    if (ringkasan.Episode && !em) masalah.push(`Episode "${ringkasan.Episode}" tidak berformat "<n> dari <N>".`);
+    if (em && (+em[1] < 1 || +em[1] > +em[2])) masalah.push(`Episode ${em[1]} di luar rentang 1 sampai ${em[2]}.`);
+    if (ringkasan.Seri || em) seri = { nama: ringkasan.Seri || '', episode: em ? +em[1] : null, total: em ? +em[2] : null };
+    if (judulMalam) {
+      const tm = judulDok.match(/^(.+?)\s+[-–]\s+Episode\s+(\d+)$/);
+      if (!tm) peringatan.push('Judul dokumen tidak berformat "# Konsep Ulik Malam: <Seri> - Episode <n>".');
+      else {
+        if (em && +tm[2] !== +em[1]) masalah.push(`Judul dokumen menyebut Episode ${tm[2]}, baris Episode menyebut ${em[1]}.`);
+        if (ringkasan.Seri && tm[1].trim() !== ringkasan.Seri) peringatan.push(`Nama seri di judul dokumen ("${tm[1].trim()}") berbeda dari baris Seri ("${ringkasan.Seri}").`);
+      }
+    }
+    kataKunci = ringkasan['Kata kunci'] || null;
+    if (kataKunci && ringkasan.Judul && !new RegExp(`(^|[^\\p{L}\\p{N}])${escRe(kataKunci)}($|[^\\p{L}\\p{N}])`, 'iu').test(ringkasan.Judul))
+      masalah.push(`Kata kunci "${kataKunci}" tidak tertulis di Judul "${ringkasan.Judul}".`);
+  }
   const latar = ringkasan.Latar || '';
   const durasiM = (ringkasan.Durasi || '').match(/(\d+):(\d{2})\s*maksimum/);
   const targetM = (ringkasan.Durasi || '').match(/target\s*±?\s*(\d+):(\d{2})/);
@@ -176,8 +281,21 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
               teksLayarMentah = tm ? tm[1] : '-';
               suara = sm ? sm[1].trim() : '-';
             }
+            // Penanda Ulik Malam: **Bunyi kunci** dan **Penampakan** (tingkat tanda/sekilas/jelas).
+            let visualM = visualMentah;
+            let bunyiKunci = false;
+            let penampakan = null;
+            if (malam) {
+              bunyiKunci = RE_BUNYI_KUNCI.test(visualMentah);
+              const pm = visualMentah.match(RE_PENAMPAKAN);
+              if (pm) {
+                penampakan = (pm[1] || pm[2] || '').toLowerCase() || null;
+                if (!penampakan) masalah.push(`Adegan ${no}: penanda **Penampakan** tanpa tingkat (tanda, sekilas, atau jelas).`);
+              }
+              visualM = visualMentah.replace(new RegExp(RE_BUNYI_KUNCI.source, 'g'), '').replace(new RegExp(RE_PENAMPAKAN.source, 'gi'), '');
+            }
             // Penanda boleh ditaruh sebelum A./B. (kontrak tidak menetapkan posisinya).
-            const visualTanpaPenanda = visualMentah
+            const visualTanpaPenanda = visualM
               .replace(/\*\*(Momen hening|Epilog)\.?\*\*[.;]?\s*/g, '')
               .replace(/^([AB]\.)\s*\*\*Peta animasi\*\*[;.]?\s*/, '$1 ')
               .replace(/\*\*Peta animasi\*\*[;.]?\s*/g, '')
@@ -205,6 +323,27 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
               petaAnimasi: /\*\*Peta animasi\*\*/.test(visualMentah),
               kata: hitungKata(narasiSuara),
             });
+            if (malam) {
+              const a = adegan[adegan.length - 1];
+              const narasiKolom = narasiSuara;
+              const kosong = narasiKolom.trim() === '-';
+              const { narator, dialog } = kosong ? { narator: '', dialog: [] } : pisahDialog(narasiKolom, no);
+              if (bunyiKunci) {
+                if (!kosong) masalah.push(`Adegan ${no}: adegan **Bunyi kunci** harus ber-Narasi "-".`);
+                if (!teksLayar.length) masalah.push(`Adegan ${no}: adegan **Bunyi kunci** tanpa Teks layar (kata bunyinya).`);
+                if (!a.hening) peringatan.push(`Adegan ${no}: adegan **Bunyi kunci** tanpa penanda **Momen hening**.`);
+              } else if (kosong) masalah.push(`Adegan ${no}: Narasi "-" hanya untuk adegan **Bunyi kunci**.`);
+              // Kolom Narasi asli disimpan di narasiKolom; narasiSuara, narasi, dan kata hanya berisi narator.
+              Object.assign(a, {
+                narasiSuara: narator,
+                narasi: bersihkanTag(narator),
+                kata: hitungKata(narator),
+                narasiKolom,
+                bunyiKunci,
+                penampakan,
+                dialog,
+              });
+            }
           }
         }
       }
@@ -222,6 +361,7 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
   const lembarKarakter = [];
   const promptAdegan = {};
   const promptGerak = {};
+  let promptSampul = null;
   {
     const b = bagian('Prompt ilustrasi untuk Gemini');
     if (b) {
@@ -232,6 +372,12 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
           const k = blokKodeSetelah(b.isi, i);
           if (!k) masalah.push(`Lembar karakter ${m[1]} tanpa blok kode.`);
           else lembarKarakter.push({ nama: m[1].trim(), prompt: k.isi.trim() });
+          continue;
+        }
+        if (malam && /^\*\*Sampul · Adegan dasar:\*\*\s*$/.test(b.isi[i])) {
+          const k = blokKodeSetelah(b.isi, i);
+          if (!k) masalah.push('Prompt sampul (**Sampul · Adegan dasar:**) tanpa blok kode.');
+          else promptSampul = k.isi.trim();
           continue;
         }
         m = b.isi[i].match(/^\*\*Gerak klip · Adegan (\d+):\*\*\s*(.*)$/);
@@ -268,7 +414,10 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     };
     lembarKarakter.forEach((l) => cekPenutup(`lembar karakter ${l.nama}`, l.prompt));
     Object.entries(promptAdegan).forEach(([n, p]) => cekPenutup(`adegan ${n}`, p.prompt));
+    if (promptSampul) cekPenutup('sampul', promptSampul);
   }
+  if (malam && promptSampul == null && !masalah.some((x) => x.startsWith('Prompt sampul')))
+    masalah.push('Prompt sampul (**Sampul · Adegan dasar:** dengan blok kode) tidak ada.');
   for (const n of Object.keys(promptGerak))
     if (!promptAdegan[n]) masalah.push(`Gerak klip adegan ${n} tidak punya prompt adegan.`);
   for (const [n, g] of Object.entries(promptGerak))
@@ -276,7 +425,8 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
   if (Object.keys(promptGerak).length > 4) peringatan.push(`${Object.keys(promptGerak).length} adegan bertanda klip; disarankan paling banyak 4.`);
   for (const a of adegan) {
     const p = promptAdegan[a.nomor];
-    if (p && bersihkanTag(p.narasi) !== a.narasi) peringatan.push(`Adegan ${a.nomor}: narasi di baris prompt berbeda dari kolom Narasi (kolom Narasi yang dipakai).`);
+    // Ulik Malam: baris prompt boleh memuat kolom Narasi utuh (dengan dialog) atau hanya narator.
+    if (p && bersihkanTag(p.narasi) !== a.narasi && !(malam && bersihkanTag(p.narasi) === bersihkanTag(a.narasiKolom))) peringatan.push(`Adegan ${a.nomor}: narasi di baris prompt berbeda dari kolom Narasi (kolom Narasi yang dipakai).`);
   }
 
   // ---------- peta animasi (v1.4/v1.5) ----------
@@ -413,6 +563,8 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
   const sfx = [];
   let adeganHening = [];
   const narasiLengkap = {};
+  const dialogTokoh = [];
+  const voiceTokoh = {};
   {
     const b = bagian('Panduan narasi dan audio');
     if (b) {
@@ -439,6 +591,22 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
           if (m) {
             const k = blokKodeSetelah(nl.isi, i);
             if (k) narasiLengkap[+m[1]] = k.isi;
+          }
+        }
+      }
+      if (malam) {
+        const dt = bagian('Dialog tokoh', 3);
+        if (dt) {
+          const t = tabelSetelah(dt.isi, /^\|\s*Adegan\s*\|\s*Tokoh\s*\|\s*Kalimat\s*\|\s*Arahan suara\s*\|/);
+          if (!t) masalah.push('### Dialog tokoh tanpa tabel | Adegan | Tokoh | Kalimat | Arahan suara |.');
+          else
+            for (const [ad, tokoh, kalimat, arahan] of t.rows) {
+              if (!/^\d+$/.test(ad)) masalah.push(`Dialog tokoh: kolom Adegan "${ad}" bukan satu nomor.`);
+              dialogTokoh.push({ adegan: +ad, tokoh: (tokoh || '').trim(), kalimat: (kalimat || '').trim().replace(/^["“]|["”]$/g, '').trim(), arahan: (arahan || '').trim() });
+            }
+          for (const l of dt.isi) {
+            const m = l.match(/^\*\*Voice (.+?):\*\*\s*(.*)$/);
+            if (m) voiceTokoh[m[1].trim()] = m[2].trim();
           }
         }
       }
@@ -499,31 +667,107 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
   for (const a of adegan) (babakNarasi[a.babak] ||= []).push(a);
   const normNL = (s) => s.replace(/\s+/g, ' ').trim();
   const hapusElipsisAkhir = (s) => s.replace(/\.\.\.$/, '').trim();
+  // Ulik Malam: adegan tanpa narator (bunyi kunci, adegan dialog penuh) tidak punya paragraf di blok narator.
+  const adeganNarator = (n) => (malam ? babakNarasi[n].filter((a) => a.narasiSuara) : babakNarasi[n]);
   if (Object.keys(narasiLengkap).length) {
     for (const n of nomorBabak) {
       const blok = narasiLengkap[n];
+      if (malam && !adeganNarator(n).length) continue;
       if (blok == null) {
         peringatan.push(`Narasi lengkap: blok babak ${n} tidak ada.`);
         continue;
       }
-      const par = blok.split(/\n\s*\n/).map((p) => hapusElipsisAkhir(normNL(p)));
-      const harap = babakNarasi[n].map((a) => normNL(a.narasiSuara));
+      let par = blok.split(/\n\s*\n/).map((p) => hapusElipsisAkhir(normNL(p)));
+      if (malam) {
+        const kosong = par.filter((p) => !p).length;
+        if (kosong) {
+          penyesuaian.push(`Narasi lengkap babak ${n}: ${kosong} paragraf pengganti "..." diabaikan (adegan tanpa narator tidak ditulis di blok narator).`);
+          par = par.filter(Boolean);
+        }
+        if (par.some((p) => /(^|[.!?…]\s+)\p{Lu}[\p{L}'’.-]*(?:\s+\p{Lu}[\p{L}'’.-]*){0,2}:\s*["“]/u.test(p)))
+          peringatan.push(`Narasi lengkap babak ${n}: memuat dialog tokoh; dialog direkam terpisah (### Dialog tokoh).`);
+      }
+      const daftarA = adeganNarator(n);
+      const harap = daftarA.map((a) => normNL(a.narasiSuara));
       if (par.length !== harap.length) peringatan.push(`Narasi lengkap babak ${n}: ${par.length} paragraf, naskah ${harap.length} adegan.`);
       harap.forEach((h, i) => {
         const p = par[i] ?? '';
         // paragraf ditambah "..." kecuali sudah berakhir elipsis; "kalimat." + "..." = "...." dianggap sama
         const sama = p === h || p === hapusElipsisAkhir(h) || p + '...' === h || p.replace(/\.$/, '') === h.replace(/\.$/, '');
-        if (!sama) peringatan.push(`Narasi lengkap babak ${n}, adegan ${babakNarasi[n][i].nomor}: berbeda dari kolom Narasi.`);
+        if (!sama) peringatan.push(`Narasi lengkap babak ${n}, adegan ${daftarA[i].nomor}: berbeda dari kolom Narasi.`);
       });
     }
   }
   const adaTag = adegan.some((a) => /\[[a-z][a-z ]*\]/.test(a.narasiSuara));
   if (adaTag && !/eleven v3/i.test(suara.model || 'Eleven v3')) peringatan.push('Ada tag suara tetapi model bukan Eleven v3; tag hanya bekerja di Eleven v3.');
 
+  // ---------- Ulik Malam: dialog, bunyi kunci, penampakan ----------
+  if (malam) {
+    const normD = (s) => s.replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim();
+    const dialogNaskah = adegan.flatMap((a) => (a.dialog || []).map((d) => ({ adegan: a.nomor, ...d })));
+    if (dialogNaskah.length && !bagian('Dialog tokoh', 3)) masalah.push('Naskah memuat dialog tetapi ### Dialog tokoh tidak ada.');
+    const terpakai = new Set();
+    for (const d of dialogNaskah) {
+      const k = dialogTokoh.findIndex((r, i) => !terpakai.has(i) && r.adegan === d.adegan && r.tokoh === d.tokoh && normD(r.kalimat) === normD(d.teks));
+      if (k < 0) masalah.push(`Adegan ${d.adegan}: dialog ${d.tokoh}: "${d.teks}" tidak cocok dengan baris mana pun di ### Dialog tokoh.`);
+      else terpakai.add(k);
+    }
+    dialogTokoh.forEach((r, i) => {
+      if (terpakai.has(i)) return;
+      if (adeganKutipanTengah.has(r.adegan)) masalah.push(`Dialog tokoh: baris adegan ${r.adegan} (${r.tokoh}: "${r.kalimat}") tidak terbaca sebagai dialog karena berada di tengah kalimat narator.`);
+      else masalah.push(`Dialog tokoh: baris adegan ${r.adegan} (${r.tokoh}: "${r.kalimat}") tidak ada di kolom Narasi naskah.`);
+    });
+    if (bagian('Dialog tokoh', 3))
+      for (const t of new Set(dialogNaskah.map((d) => d.tokoh)))
+        if (!(t in voiceTokoh)) masalah.push(`Dialog tokoh: baris **Voice ${t}:** tidak ada.`);
+    for (const t of Object.keys(voiceTokoh))
+      if (!dialogNaskah.some((d) => d.tokoh === t)) peringatan.push(`Dialog tokoh: **Voice ${t}:** tanpa dialog di naskah.`);
+    if (dialogNaskah.length && (dialogNaskah.length < 2 || dialogNaskah.length > 4))
+      peringatan.push(`${dialogNaskah.length} kalimat dialog; skill menyarankan 2 sampai 4 per episode.`);
+    for (const a of adegan.filter((x) => x.bunyiKunci)) {
+      if (!adeganHening.includes(a.nomor)) peringatan.push(`Adegan ${a.nomor}: adegan bunyi kunci tidak ada di baris **Adegan hening:**.`);
+      if (!sfx.some((s) => s.adegan === a.nomor)) peringatan.push(`Adegan ${a.nomor}: adegan bunyi kunci tanpa baris di tabel Efek suara.`);
+    }
+    const tampak = adegan.filter((a) => a.penampakan);
+    if (tampak.length > 1) peringatan.push(`Penampakan di ${tampak.length} adegan (${tampak.map((a) => a.nomor).join(', ')}); paling banyak satu per episode.`);
+    if (seri && seri.episode > 1 && !(adegan[0]?.teksLayar || []).some((t) => /^Sebelumnya:/.test(t)))
+      peringatan.push('Episode 2 dan seterusnya: Teks layar adegan 1 tidak memuat "Sebelumnya: ...".');
+  }
+
+  // ---------- kartu penutup (Ulik Malam) ----------
+  let kartuPenutup = null;
+  if (malam) {
+    const b = bagian('Kartu penutup');
+    if (b) {
+      const ambil = (k) => {
+        const l = b.isi.find((x) => x.startsWith(`**${k}:**`));
+        return l == null ? null : l.replace(`**${k}:**`, '').trim();
+      };
+      const jenis = ambil('Jenis');
+      const teksK = ambil('Teks');
+      const sumberK = ambil('Sumber');
+      if (!jenis || !['Bersambung', 'Jejak'].includes(jenis)) masalah.push(`Kartu penutup: **Jenis:** harus Bersambung atau Jejak${jenis ? ` (tertulis "${jenis}")` : ''}.`);
+      if (!teksK) masalah.push('Kartu penutup: baris **Teks:** kosong atau tidak ada.');
+      kartuPenutup = { jenis: jenis || null, teks: teksK || '', sumber: sumberK == null ? '-' : sumberK || '-' };
+      const kata = hitungKata(kartuPenutup.teks);
+      if (kata > 17) masalah.push(`Teks kartu penutup ${kata} kata (maks. ±15).`);
+      else if (kata > 15) peringatan.push(`Teks kartu penutup ${kata} kata (sedikit di atas 15).`);
+      if (/\[[^\]]*\]/.test(kartuPenutup.teks)) masalah.push('Tag suara di kartu penutup.');
+      if (jenis === 'Jejak' && kartuPenutup.sumber === '-') masalah.push('Kartu penutup Jejak tanpa **Sumber:**.');
+      if (jenis === 'Bersambung' && kartuPenutup.sumber !== '-') peringatan.push('Kartu penutup Bersambung: Sumber diisi; biasanya "-".');
+      if (seri && seri.episode && seri.total) {
+        const terakhir = seri.episode === seri.total;
+        if (jenis === 'Bersambung' && terakhir) masalah.push(`Kartu penutup Bersambung di episode terakhir (${seri.episode} dari ${seri.total}); episode terakhir memakai Jejak.`);
+        if (jenis === 'Jejak' && !terakhir) masalah.push(`Kartu penutup Jejak di episode ${seri.episode} dari ${seri.total}; episode yang belum terakhir memakai Bersambung.`);
+      }
+    }
+  }
+
   // ---------- kartu ulikan ----------
   let ulikan = null;
+  if (malam && bagian('Kartu Ulikan')) masalah.push('Ulik Malam memakai ## Kartu penutup, bukan ## Kartu Ulikan.');
   {
-    const b = bagian('Kartu Ulikan');
+    const b = !malam && bagian('Kartu Ulikan');
     if (b) {
       const t = b.isi.find((x) => x.startsWith('**Teks:**'));
       const s = b.isi.find((x) => x.startsWith('**Sumber:**'));
@@ -570,6 +814,19 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     }
   }
   if (lapisan.includes('Rekaan')) peringatan.push('Lapisan Rekaan: caption wajib menyebut bahwa kisahnya rekaan.');
+  if (malam && jenisCerita) {
+    // Kejujuran di luar cerita: baris pertama caption menyatakan jenis; "kisah nyata" hanya untuk Kisah Nyata.
+    const reJenis = new RegExp(`^${escRe(jenisCerita)}\\b`, 'i');
+    for (const c of caption) {
+      const pertama = (c.caption.split('\n').find((x) => x.trim()) || '').trim();
+      if (!reJenis.test(pertama)) peringatan.push(`Platform ${c.platform}: baris pertama caption tidak menyatakan jenis cerita (${jenisCerita}).`);
+    }
+    if (jenisCerita !== 'Kisah Nyata') {
+      const tempat = [['Judul ringkasan', ringkasan.Judul || ''], ...caption.flatMap((c) => [[`judul ${c.platform}`, c.judul || ''], [`caption ${c.platform}`, c.caption]])];
+      for (const [nama, isi] of tempat)
+        if (/kisah\s+nyata/i.test(isi)) peringatan.push(`"kisah nyata" muncul di ${nama}, padahal jenis cerita ${jenisCerita}.`);
+    }
+  }
 
   // ---------- pemetaan ----------
   let pemetaan = null;
@@ -587,15 +844,34 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     (s, a) => s + (a.narasiSuara.match(/\[(sighs|laughs|gasps|exhales|inhales|clears throat|pause|chuckles)\]/g) || []).length + (a.narasi.match(/\.\.\.|…/g) || []).length,
     0,
   );
+  // Ulik Malam: kata dialog dan jeda sambung 0,3 dtk per dialog ikut dihitung; adegan bunyi kunci memakai rentang Waktu (1,5–4 dtk).
+  const dialogSemua = malam ? adegan.flatMap((a) => a.dialog) : [];
+  const kataDialog = dialogSemua.reduce((s, d) => s + hitungKata(d.teks), 0);
+  const durasiBunyiKunci = malam
+    ? +adegan.filter((a) => a.bunyiKunci).reduce((s, a) => s + Math.min(4, Math.max(1.5, a.durasiCadangan ?? 2)), 0).toFixed(1)
+    : 0;
   const perkiraan = (kpm) => {
+    if (malam) {
+      const narasi = ((totalKata + kataDialog) / kpm) * 60;
+      const jeda = adegan.length * 0.9 + heningNaskah.length * 1.5 + jedaBunyi * 0.5 + dialogSemua.length * 0.3 + durasiBunyiKunci;
+      // kartu penutup 3,5 dtk
+      return { narasi: +(narasi + jeda).toFixed(1), denganMerek: +(narasi + jeda + 3.5).toFixed(1) };
+    }
     const narasi = (totalKata / kpm) * 60;
     const jeda = adegan.length * 0.9 + heningNaskah.length * 1.5 + jedaBunyi * 0.5;
     // merek = kartu Ulikan 3,5 dtk (pembuka dihapus Oktober 2026)
     return { narasi: +(narasi + jeda).toFixed(1), denganMerek: +(narasi + jeda + 3.5).toFixed(1) };
   };
+  if (malam) {
+    const cepat = perkiraan(130).denganMerek, lambat = perkiraan(125).denganMerek;
+    if (lambat > 90 || cepat < 60) peringatan.push(`Perkiraan durasi ${mmss(cepat)}–${mmss(lambat)} di luar 1:00–1:30 (termasuk kartu penutup).`);
+    else if (durasiMaksDetik != null && lambat > durasiMaksDetik) peringatan.push(`Perkiraan durasi sampai ${mmss(lambat)} melebihi Durasi maksimum ${mmss(durasiMaksDetik)}.`);
+    if (durasiMaksDetik != null && (durasiMaksDetik < 60 || durasiMaksDetik > 90)) peringatan.push(`Durasi maksimum ${mmss(durasiMaksDetik)} di luar 1:00–1:30.`);
+  }
 
   const hasil = {
     sumber,
+    akun,
     diurai: new Date().toISOString(),
     judulDokumen: judulDok,
     judul: ringkasan.Judul || '',
@@ -632,7 +908,7 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
       totalKata,
       kataPerBabak: Object.fromEntries(nomorBabak.map((n) => [n, babakNarasi[n].reduce((s, a) => s + a.kata, 0)])),
       karakterPerBabak: Object.fromEntries(
-        nomorBabak.map((n) => [n, babakNarasi[n].map((a) => (/\.\.\.$/.test(a.narasiSuara) ? a.narasiSuara : a.narasiSuara + '...')).join('\n\n').length]),
+        nomorBabak.map((n) => [n, adeganNarator(n).map((a) => (/\.\.\.$/.test(a.narasiSuara) ? a.narasiSuara : a.narasiSuara + '...')).join('\n\n').length]),
       ),
       jedaBunyi,
       perkiraanDetik130: perkiraan(130),
@@ -640,6 +916,20 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     },
     validasi: { masalah, peringatan, penyesuaian },
   };
+  if (malam) {
+    // Ekstensi Ulik Malam; proyek Ulik Silam tidak mendapat kolom ini (keluaran lamanya tidak berubah).
+    Object.assign(hasil, { seri, jenisCerita, kataKunci, kartuPenutup, promptSampul, dialogTokoh, voiceTokoh });
+    const st = hasil.statistik;
+    delete st.perkiraanDetik135;
+    Object.assign(st, {
+      perkiraanDetik125: perkiraan(125),
+      perkiraanDetik130: perkiraan(130),
+      jumlahBunyiKunci: adegan.filter((a) => a.bunyiKunci).length,
+      durasiBunyiKunci,
+      jumlahDialog: dialogSemua.length,
+      kataDialog,
+    });
+  }
   return hasil;
 }
 
@@ -648,6 +938,19 @@ const mmss = (d) => `${Math.floor(d / 60)}:${String(Math.round(d % 60)).padStart
 /** Ringkasan satu baris per hal, untuk CLI dan log. */
 export function ringkas(hasil) {
   const { adegan, lembarKarakter, cueMusik, sfx, ulikan, statistik, validasi } = hasil;
+  const daftarValidasi = [['MASALAH', validasi.masalah], ['PERINGATAN', validasi.peringatan], ['PENYESUAIAN', validasi.penyesuaian]].flatMap(([j, d]) => [`${j}: ${d.length}`, ...d.map((x) => '  - ' + x)]);
+  if (hasil.akun === 'ulik-malam') {
+    const q1 = statistik.perkiraanDetik130, q2 = statistik.perkiraanDetik125;
+    const s = hasil.seri || {};
+    const kp = hasil.kartuPenutup;
+    return [
+      `Slug ${hasil.slug} · ${hasil.versi} · Ulik Malam · ${s.nama || '-'} episode ${s.episode ?? '?'} dari ${s.total ?? '?'} · ${hasil.jenisCerita || '-'} · kata kunci ${hasil.kataKunci || '-'}`,
+      `${adegan.length} adegan (${statistik.jumlahBunyiKunci} bunyi kunci), ${statistik.jumlahBabak} babak, ${statistik.totalKata} kata narator, ${statistik.jumlahDialog} dialog (${statistik.kataDialog} kata), ${lembarKarakter.length} lembar karakter, ${cueMusik.length} cue, ${sfx.length} SFX`,
+      `Perkiraan ${mmss(q1.narasi)}–${mmss(q2.narasi)}, dengan kartu penutup ${mmss(q1.denganMerek)}–${mmss(q2.denganMerek)} (maks. ${hasil.durasiMaksDetik == null ? '-' : mmss(hasil.durasiMaksDetik)}; kpm 130–125)`,
+      `Kartu penutup: ${kp ? `${kp.jenis || '-'}, ${(kp.teks.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) || []).length} kata` : '-'} · prompt sampul: ${hasil.promptSampul ? 'ada' : '-'}`,
+      ...daftarValidasi,
+    ];
+  }
   const p1 = statistik.perkiraanDetik135, p2 = statistik.perkiraanDetik130;
   return [
     `Slug ${hasil.slug} · ${hasil.versi} · lapisan ${hasil.lapisan.join(', ')}`,

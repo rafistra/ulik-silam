@@ -1,5 +1,5 @@
-// Warna dan keluarga huruf carousel diambil dari merek/tokens.json (tema Malam), bukan ditulis ulang di sini.
-import tokens from '../../../merek/tokens.json';
+// Warna dan keluarga huruf carousel diambil dari merek/ulik-silam/tokens.json (tema Malam), bukan ditulis ulang di sini.
+import tokens from '../../../merek/ulik-silam/tokens.json';
 
 const daftar = tokens.color.tokens;
 const nilai = (nama) => {

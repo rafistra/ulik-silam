@@ -1,11 +1,12 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { useData, Memuat, kirim, toast, dengarAlat } from '../komponen.jsx';
+import { useData, useAkun, Memuat, kirim, toast, dengarAlat } from '../komponen.jsx';
 
 // Halaman Alat: menjalankan skrip repo yang terdaftar di server/alat.mjs, dengan keluaran langsung.
 
 export default function Alat({ fokus, slugAwal }) {
   const { data, galat } = useData('/api/alat');
   const { data: proyek } = useData('/api/proyek');
+  const [akun] = useAkun();
   const [tugas, setTugas] = useState({});
   useEffect(() => {
     if (data) setTugas((t) => ({ ...data.tugas, ...Object.fromEntries(Object.entries(t).filter(([id, x]) => !data.tugas[id] || x.no >= data.tugas[id].no)) }));
@@ -47,7 +48,7 @@ export default function Alat({ fokus, slugAwal }) {
           <h2 className="serif">{k}</h2>
           <div className="kisi-alat">
             {daftar.map((a) => (
-              <KartuAlat key={a.id} alat={a} tugas={tugas[a.id]} catat={(t) => setTugas((x) => ({ ...x, [t.id]: { ...t, ...(x[t.id]?.no === t.no ? x[t.id] : {}) } }))} slugs={slugs} awal={a.id === fokus && slugAwal ? { slug: slugAwal } : {}} sorot={a.id === fokus} />
+              <KartuAlat key={a.id} alat={a} tugas={tugas[a.id]} catat={(t) => setTugas((x) => ({ ...x, [t.id]: { ...t, ...(x[t.id]?.no === t.no ? x[t.id] : {}) } }))} slugs={slugs} awal={{ ...(akun !== 'semua' ? { akun } : {}), ...(a.id === fokus && slugAwal ? { slug: slugAwal } : {}) }} sorot={a.id === fokus} />
             ))}
           </div>
         </section>
