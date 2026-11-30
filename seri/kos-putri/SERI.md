@@ -2,7 +2,7 @@
 
 Nov 30, 2026 · @Rafi
 
-Seri contoh untuk pengembangan katalog dan komposisi video Ulik Malam (diambil dari proyek uji `malam-kos-putri-2-ketukan`). Kos, pemilik, dan penghuni seluruhnya rekaan.
+Seri contoh untuk pengembangan katalog dan komposisi video Ulik Malam (diambil dari contoh uji `paket/urai-konsep/contoh/malam-kos-putri-2-ketukan.md`). Kos, pemilik, dan penghuni seluruhnya rekaan.
 
 ## Rencana seri
 

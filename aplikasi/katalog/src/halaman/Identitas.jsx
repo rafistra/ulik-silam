@@ -405,7 +405,7 @@ function ZonaAman({ aman, tampil }) {
 }
 
 // ---------- 7. elemen video ----------
-const SLUG_AWAL = { 'ulik-silam': 'narasi-perpindahan-kayan-miau-baru-part-2', 'ulik-malam': 'malam-kos-putri-2-ketukan' };
+const SLUG_AWAL = { 'ulik-silam': 'narasi-perpindahan-kayan-miau-baru-part-2', 'ulik-malam': null };
 
 function ElemenVideo({ tokens, akun }) {
   const { data: daftar } = useData('/api/proyek');

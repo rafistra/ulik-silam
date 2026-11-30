@@ -2,13 +2,13 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-11-30 · 81 proyek
+Diperbarui: 2026-11-30 · 80 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 0 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 31 | - |
+| Naskah terverifikasi | 30 | - |
 | Aset | 0 | 0 / 2 |
 | Rakit & render | 0 | 0 / 2 |
 | Tayang | 50 | - |
@@ -112,10 +112,4 @@ Diperbarui: 2026-11-30 · 81 proyek
 
 | Seri | Jenis | Template | Episode berproyek | Status |
 | --- | --- | --- | --- | --- |
-| Kos Putri (`seri/kos-putri`) | Urban Legend | A · Aturan | 2 dari 3 | berjalan |
-
-### Naskah terverifikasi
-
-| Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| malam-kos-putri-2-ketukan | Ketukan Lewat Tengah Malam | Narasi | Kos Putri · Ep 2/3 | - | - | - |
+| Kos Putri (`seri/kos-putri`) | Urban Legend | A · Aturan | belum ada dari 3 | berjalan |
