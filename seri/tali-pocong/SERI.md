@@ -60,7 +60,7 @@ Darman, a Javanese village man of about thirty, an ojek motorcycle-taxi driver i
 | --- | --- | --- | --- |
 | 1 | Yang Hilang dari Makam | `malam-tali-pocong-1-makam` | konsep v1 selesai (2026-11-30) |
 | 2 | Bungkusan Titipan | `malam-tali-pocong-2-bungkusan` | konsep v1 selesai (2026-11-30) |
-| 3 | Ketukan di Rumah Sendiri | - | belum |
+| 3 | Ketukan di Rumah Sendiri | `malam-tali-pocong-3-pintu` | brief |
 
 ## Sumber pakem (dicek sekilas)
 
