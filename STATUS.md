@@ -2,11 +2,11 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-11-30 · 80 proyek
+Diperbarui: 2026-11-30 · 81 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
-| Bank ide | 0 | - |
+| Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 29 | - |
 | Aset | 0 | 0 / 2 |
@@ -117,4 +117,10 @@ Diperbarui: 2026-11-30 · 80 proyek
 
 | Seri | Jenis | Template | Episode berproyek | Status |
 | --- | --- | --- | --- | --- |
-| Kos Putri (`seri/kos-putri`) | Urban Legend | A · Aturan | belum ada dari 3 | berjalan |
+| Kos Putri (`seri/kos-putri`) | Urban Legend | A · Aturan | 1 dari 3 | berjalan |
+
+### Bank ide
+
+| Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| malam-kos-putri-1-kamar | Kamar Nomor Tujuh | Narasi | Kos Putri · Ep 1/3 | - | - | - |
