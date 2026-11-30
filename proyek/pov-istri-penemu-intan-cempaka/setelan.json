@@ -1,0 +1,16 @@
+{
+  "EFEK_ADEGAN": {
+    "3": [{ "efek": "debu-cahaya", "x": 50, "y": 30, "lebar": 70, "tinggi": 45, "kuat": 0.5 }],
+    "8": [{ "efek": "hujan", "x": 10, "kuat": 0.6 }],
+    "9": [
+      { "efek": "kedip-pelita", "x": 56, "y": 56, "kuat": 0.8 },
+      { "efek": "vinyet-hening", "kuat": 0.5 }
+    ],
+    "10": [{ "efek": "kabut", "y": 45, "tinggi": 30, "kuat": 0.6 }],
+    "11": [{ "efek": "debu-cahaya", "x": 50, "y": 25, "lebar": 80, "tinggi": 40, "kuat": 0.4 }],
+    "12": [{ "efek": "vinyet-hening", "kuat": 0.5 }],
+    "16": [{ "efek": "kedip-pelita", "x": 2, "y": 45, "kuat": 0.6 }],
+    "17": [{ "efek": "vinyet-hening", "kuat": 0.4 }]
+  },
+  "BUTIRAN_FILM": 0.8
+}
