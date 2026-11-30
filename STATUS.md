@@ -8,8 +8,8 @@ Diperbarui: 2026-11-30 · 80 proyek
 | --- | --- | --- |
 | Bank ide | 0 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 30 | - |
-| Aset | 0 | 0 / 2 |
+| Naskah terverifikasi | 29 | - |
+| Aset | 1 | 1 / 2 |
 | Rakit & render | 0 | 0 / 2 |
 | Tayang | 50 | - |
 | Evaluasi | 0 | - |
@@ -27,7 +27,6 @@ Diperbarui: 2026-11-30 · 80 proyek
 | pov-awak-teripang-marege | POV: Kamu Awak Perahu Teripang di Marege' 1803 | POV | Sejarah | - | - | - |
 | pov-frederick-de-houtman-aceh | POV: Kamu Tawanan Sultan Aceh Tahun 1599 | POV | Sejarah | - | - | - |
 | pov-imam-bonjol-pineleng | POV: Kamu Tuanku Imam Bonjol di Pembuangan Minahasa | POV | Sejarah | - | - | - |
-| pov-istri-penemu-intan-cempaka | POV: Kamu Istri Penemu Intan Sebesar Telur Merpati | POV | Sejarah | - | - | - |
 | pov-karaeng-pattingalloang | POV: Kamu Karaeng Pattingalloang di Makassar 1644 | POV | Sejarah | - | - | - |
 | pov-mas-marco-digoel | POV: Kamu Mas Marco, Dibuang ke Boven Digoel | POV | Sejarah | - | - | - |
 | pov-monginsidi-makassar | POV: Kamu Wolter Monginsidi di Makassar 1947 | POV | Sejarah | - | - | - |
@@ -50,6 +49,12 @@ Diperbarui: 2026-11-30 · 80 proyek
 | pov-ratu-kalinyamat | POV: Kamu Ratu Kalinyamat di Jepara 1574 | POV | Sejarah | - | - | - |
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
+
+### Aset
+
+| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| pov-istri-penemu-intan-cempaka | POV: Kamu Istri Penemu Intan Sebesar Telur Merpati | POV | Sejarah | - | - | - |
 
 ### Tayang
 
