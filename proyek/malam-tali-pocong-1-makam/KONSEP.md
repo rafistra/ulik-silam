@@ -10,7 +10,7 @@ Di malam ketujuh, Bayu tertidur saat menjaga makam pamannya yang meninggal hari 
 | --- | --- |
 | Judul | Yang Hilang dari Makam |
 | Slug | malam-tali-pocong-1-makam |
-| Versi | - |
+| Versi | v1 · 2026-11-30 |
 | Durasi | 1:15 maksimum, target ±1:10 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -474,7 +474,7 @@ Kepekaan: pocong lahir dari kain kafan dan pemakaman Islam. Jenazah, isi makam, 
 - [x] Tahap 1: brief disetujui
 - [x] Tahap 2A: naskah dan peta kail
 - [x] Tahap 2B: visual, audio, kartu penutup, judul dan caption
-- [ ] Serah terima KONSEP.md ke pov-produksi
+- [x] Serah terima KONSEP.md ke pov-produksi
 
 ## Sumber
 

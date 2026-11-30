@@ -33,11 +33,26 @@ Tali Pocong. Tali kafan Pak Warno hilang di malam ketujuh. Sejak itu, setiap mal
 
 Hashtag: #UlikMalam #UlikMalamTaliPocong #kisahmistis #pocong
 
+## Deskripsi tokoh baku
+
+Dipakai sama persis di setiap KONSEP.md episode seri ini. Lastri dan Darman ditulis di episode tempat mereka pertama muncul. Bu Warsi (istri almarhum) dan Mbah Sastro (sesepuh) muncul di episode 1 sebagai figuran; bila Bu Warsi muncul lagi di episode 3, jadikan tokoh tetap lewat Tahap R.
+
+Bayu:
+
+```
+Bayu, a Javanese village young man of about nineteen in rural Central Java in the late 1990s. Lean wiry build, warm brown sun-darkened skin, narrow face with high cheekbones, tired deep-set dark eyes, thin straight brows, a small pale scar on the chin. Short messy straight black hair. Wears a faded dark-grey collarless cotton shirt with long sleeves rolled to the elbows, a plain dark-green sarung with no pattern tied at the waist over loose black trousers, and worn rubber sandals; a black peci is folded into his shirt pocket. Often holds an old dented metal flashlight with a cracked lens. Quiet, guilty posture, shoulders hunched, as if always about to apologize.
+```
+
+Pak Jono:
+
+```
+Pak Jono, a Javanese village man of about fifty in rural Central Java in the late 1990s. Stocky build with a slight belly, dark weathered skin, broad face with heavy-lidded eyes, a thick greying moustache and deep lines around the mouth. Short greying hair, bare-headed. Wears a plain faded brown short-sleeved shirt and a faded blue-and-white large-check sarung that is his most recognizable item, with old black rubber sandals. Stands apart from other people, hands clasped behind his back, eyes fixed on one thing, never meeting anyone's gaze.
+```
 ## Status episode
 
 | Episode | Judul kerja | Proyek | Status |
 | --- | --- | --- | --- |
-| 1 | Malam Ketujuh | `malam-tali-pocong-1-makam` | brief |
+| 1 | Yang Hilang dari Makam | `malam-tali-pocong-1-makam` | konsep v1 selesai (2026-11-30) |
 | 2 | Bungkusan Titipan | - | belum |
 | 3 | Ketukan di Rumah Sendiri | - | belum |
 
