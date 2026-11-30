@@ -54,7 +54,7 @@ Diperbarui: 2026-11-30 · 81 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| pov-istri-penemu-intan-cempaka | POV: Kamu Istri Penemu Intan Sebesar Telur Merpati | POV | Sejarah | - | - | - |
+| pov-istri-penemu-intan-cempaka | POV: Kamu Istri Penemu Intan Sebesar Telur Merpati | POV | Sejarah | 2026-11-30 | - | - |
 
 ### Tayang
 
