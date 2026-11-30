@@ -2,7 +2,7 @@
 
 Nov 30, 2026 · @Rafi
 
-Legenda Jawa Tengah tentang tali pocong yang dicuri dari makam. Desa, makam, dan semua tokoh rekaan. Status: rencana seri disetujui 30 Nov 2026.
+Legenda Jawa Tengah tentang tali pocong yang dicuri dari makam. Desa, makam, dan semua tokoh rekaan. Status: rencana seri disetujui 30 Nov 2026; konsep ketiga episode selesai (v1, 30 Nov 2026).
 
 ## Rencana seri
 
@@ -35,7 +35,7 @@ Hashtag: #UlikMalam #UlikMalamTaliPocong #kisahmistis #pocong
 
 ## Deskripsi tokoh baku
 
-Dipakai sama persis di setiap KONSEP.md episode seri ini. Lastri ditulis di episode tempat ia pertama muncul (episode 3). Mbah Sastro (sesepuh) muncul di episode 1 sebagai figuran. Bu Warsi menjadi tokoh tetap sejak episode 3 (Tahap R, 30 Nov 2026); deskripsi bakunya diturunkan dari prompt figurannya di episode 1 dan ditulis di episode 3.
+Dipakai sama persis di setiap KONSEP.md episode seri ini. Mbah Sastro (sesepuh) muncul di episode 1 sebagai figuran. Bu Warsi menjadi tokoh tetap sejak episode 3 (Tahap R, 30 Nov 2026); deskripsi bakunya diturunkan dari prompt figurannya di episode 1.
 
 Bayu:
 
@@ -54,13 +54,25 @@ Darman:
 Darman, a Javanese village man of about thirty, an ojek motorcycle-taxi driver in rural Central Java in the late 1990s. Medium build, dark tanned skin, square face with a short stubble shadow, alert narrow eyes, a slightly crooked front tooth. Short straight black hair pressed flat from wearing a helmet. Wears a faded olive-green canvas jacket over a plain white singlet, dark-blue work trousers and rubber sandals; an old black open-face helmet with a scratched visor hangs from his hand or the motorbike. Rides an old dark-blue underbone motorbike with no visible brand and a round left side mirror. Restless posture, always half-turned toward the road.
 ```
 
+Lastri:
+
+```
+Lastri, a Javanese village girl of about sixteen in rural Central Java in the late 1990s, daughter of the late Pak Warno. Slim build, light brown skin, oval face with large serious dark eyes, straight brows and a small mole above the right lip. Long straight black hair in a single low braid, covered outdoors by a plain dark-blue kerudung. Wears a faded pale-blue long-sleeved cotton blouse, a plain dark-grey long skirt and rubber sandals; a small black hair tie is looped around her left wrist. Quiet, steady posture with her chin slightly raised, more stubborn than afraid.
+```
+
+Bu Warsi:
+
+```
+Bu Warsi, a Javanese village woman in her mid-forties in rural Central Java in the late 1990s, widow of Pak Warno and mother of Lastri. Small, thin build, warm brown skin, round tired face with eyes puffy from crying and faint lines at the corners of the mouth. Wears a plain dark-grey kerudung, a dark long-sleeved blouse and a plain dark-brown kain with a small simple floral batik pattern, barefoot indoors. Holds her hands close to her chest, posture bent slightly forward, gentle and grieving.
+```
+
 ## Status episode
 
 | Episode | Judul kerja | Proyek | Status |
 | --- | --- | --- | --- |
 | 1 | Yang Hilang dari Makam | `malam-tali-pocong-1-makam` | konsep v1 selesai (2026-11-30) |
 | 2 | Bungkusan Titipan | `malam-tali-pocong-2-bungkusan` | konsep v1 selesai (2026-11-30) |
-| 3 | Ketukan di Rumah Sendiri | `malam-tali-pocong-3-pintu` | brief |
+| 3 | Pintu Rumah Sendiri | `malam-tali-pocong-3-pintu` | konsep v1 selesai (2026-11-30) |
 
 ## Sumber pakem (dicek sekilas)
 

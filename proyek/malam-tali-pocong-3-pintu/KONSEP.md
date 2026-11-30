@@ -10,7 +10,7 @@ Di malam ke-39, tali pocong Pak Warno kembali ke rumahnya sendiri. Tengah malam,
 | --- | --- |
 | Judul | Pintu Rumah Sendiri |
 | Slug | malam-tali-pocong-3-pintu |
-| Versi | - |
+| Versi | v1 · 2026-11-30 |
 | Durasi | 1:15 maksimum, target ±1:10 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -516,7 +516,7 @@ Narasi tidak memuat klaim fakta lain. Klaim kartu Jejak: penjagaan makam sampai 
 - [x] Tahap 1: brief disetujui
 - [x] Tahap 2A: naskah dan peta kail
 - [x] Tahap 2B: visual, audio, kartu penutup, judul dan caption
-- [ ] Serah terima KONSEP.md ke pov-produksi
+- [x] Serah terima KONSEP.md ke pov-produksi
 
 ## Sumber
 
