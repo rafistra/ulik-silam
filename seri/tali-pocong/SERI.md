@@ -13,7 +13,7 @@ Template: F · Benda berpindah | Jumlah episode: 3
 Sudut pandang: Narator
 Latar: desa rekaan di tepi hutan jati, Jawa Tengah, akhir 1990-an (senter, kentongan, ojek pangkalan; belum ada ponsel)
 Pakem makhluk: Jawa Tengah. Pocong = arwah jenazah berbalut kafan yang talinya belum terlepas; ia mencari talinya. Orang yang meninggal pada Selasa Kliwon dipercaya diincar talinya; keluarga menjaga makam tiap malam sampai hari ke-40, mulai ±23.00 sampai menjelang subuh. Di seri ini pocong berdiri diam atau melayang pelan, tidak melompat (gerak melompat lebih banyak dibentuk film).
-Tokoh tetap: Bayu (19, keponakan almarhum, ikut jaga makam), Lastri (16, anak almarhum), Pak Jono (±50, laki-laki desa yang mencuri tali), Darman (±30, pengojek pangkalan, kenalan Jono). Almarhum Pak Warno hanya hadir sebagai nama di nisan.
+Tokoh tetap: Bayu (19, keponakan almarhum, ikut jaga makam), Lastri (16, anak almarhum), Pak Jono (±50, laki-laki desa yang mencuri tali), Darman (±30, pengojek pangkalan, kenalan Jono), Bu Warsi (±45, istri almarhum, ibu Lastri; tokoh tetap sejak 30 Nov 2026). Almarhum Pak Warno hanya hadir sebagai nama di nisan.
 Aturan inti: sejak talinya diambil, setiap malam sesuatu berkeliling desa dan berhenti di rumah siapa pun yang sedang memegang tali itu; tali harus kembali ke makam sebelum malam ke-40.
 Warna suasana: biru kelabu cahaya bulan di atas kabut tanah | Benda pusat: seutas tali kain putih bersimpul | Motif bunyi: lolong anjing yang bersahutan dan berpindah dari rumah ke rumah
 Peta episode:
@@ -35,7 +35,7 @@ Hashtag: #UlikMalam #UlikMalamTaliPocong #kisahmistis #pocong
 
 ## Deskripsi tokoh baku
 
-Dipakai sama persis di setiap KONSEP.md episode seri ini. Lastri ditulis di episode tempat ia pertama muncul (episode 3). Bu Warsi (istri almarhum) dan Mbah Sastro (sesepuh) muncul di episode 1 sebagai figuran; bila Bu Warsi muncul lagi di episode 3, jadikan tokoh tetap lewat Tahap R.
+Dipakai sama persis di setiap KONSEP.md episode seri ini. Lastri ditulis di episode tempat ia pertama muncul (episode 3). Mbah Sastro (sesepuh) muncul di episode 1 sebagai figuran. Bu Warsi menjadi tokoh tetap sejak episode 3 (Tahap R, 30 Nov 2026); deskripsi bakunya diturunkan dari prompt figurannya di episode 1 dan ditulis di episode 3.
 
 Bayu:
 
