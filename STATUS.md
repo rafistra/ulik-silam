@@ -8,8 +8,8 @@ Diperbarui: 2026-11-30 · 84 proyek
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 32 | - |
-| Aset | 0 | 0 / 2 |
+| Naskah terverifikasi | 31 | - |
+| Aset | 1 | 1 / 2 |
 | Rakit & render | 1 | 1 / 2 |
 | Tayang | 50 | - |
 | Evaluasi | 0 | - |
@@ -130,6 +130,11 @@ Diperbarui: 2026-11-30 · 84 proyek
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| malam-tali-pocong-1-makam | Yang Hilang dari Makam | Narasi | Tali Pocong · Ep 1/3 | - | - | - |
 | malam-tali-pocong-2-bungkusan | Bungkusan Titipan | Narasi | Tali Pocong · Ep 2/3 | - | - | - |
 | malam-tali-pocong-3-pintu | Pintu Rumah Sendiri | Narasi | Tali Pocong · Ep 3/3 | - | - | - |
+
+### Aset
+
+| Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| malam-tali-pocong-1-makam | Yang Hilang dari Makam | Narasi | Tali Pocong · Ep 1/3 | - | - | - |
