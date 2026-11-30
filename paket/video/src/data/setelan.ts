@@ -113,6 +113,8 @@ export let SETELAN_AUDIO = {
   musik: 0.1,
   /** Volume musik di adegan hening (ducking): ± 8 dB di bawah musik biasa. */
   musikHening: 0.04,
+  /** Ulik Malam: volume musik selama kalimat dialog tokoh (± 3 dB di bawah musik biasa), agar kalimat pendek dan datar tidak tertutup. */
+  musikDialog: 0.07,
   /** Crossfade musik di pergantian babak, detik. */
   crossfadeMusik: 1.5,
   /** Pengali semua SFX adegan. */

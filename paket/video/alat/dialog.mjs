@@ -16,7 +16,37 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { p, dua, ffmpeg, bacaKonsep, EKST_AUDIO, cariBerkas } from './lib.mjs';
-import { BERKAS_DIALOG, cariRekamanDialog, sidikBerkas, bacaWaktuDialog } from '../siapkan.mjs';
+import { AKAR as AKAR_REPO, BERKAS_DIALOG, cariRekamanDialog, sidikBerkas, bacaWaktuDialog } from '../siapkan.mjs';
+
+// Preset ruang suara tokoh (EFEK_DIALOG di proyek/<slug>/setelan.json, kunci "<adegan>-<k>", misalnya "2-1": "luar").
+// Narator tetap kering dan dekat; tokoh diberi warna ruang tempat ia bicara agar terdengar "di dalam adegan".
+// Rekaman asli tidak diubah: efek dipasang saat merakit, sebelum kenyaringan disamakan. `ekor` = detik gema yang
+// dibiarkan berbunyi sesudah ucapan (tidak dihitung sebagai waktu dialog di subtitle); `turun` = dB di bawah target,
+// agar suara terasa sedikit lebih jauh dari narator. Ubah preset atau EFEK_DIALOG lalu jalankan alat ini lagi.
+export const EFEK_DIALOG = {
+  // Luar ruangan (pemakaman, jalan, halaman): pantulan jarang dan pendek, bawah ditipiskan.
+  luar: { saring: 'highpass=f=140,lowpass=f=9000,aecho=0.8:0.55:70|130:0.22|0.12', ekor: 0.25, turun: 1.5 },
+  // Ruangan kecil (kamar, ruang tamu kayu): pantulan rapat.
+  dalam: { saring: 'highpass=f=120,aecho=0.8:0.6:22|41:0.28|0.16', ekor: 0.15, turun: 1 },
+  // Dari balik pintu atau dinding: teredam, frekuensi tinggi dipotong.
+  'balik-pintu': { saring: 'highpass=f=160,lowpass=f=1100,aecho=0.8:0.45:14:0.25', ekor: 0.1, turun: 3 },
+  // Bisikan dekat: kering, hanya dengung bawah dibuang.
+  bisik: { saring: 'highpass=f=180', ekor: 0, turun: 0 },
+};
+
+/** EFEK_DIALOG dari setelan.json proyek: { "<adegan>-<k>": "<preset>" }. Preset tak dikenal dilaporkan dan diabaikan. */
+function bacaEfekDialog() {
+  const f = path.join(AKAR_REPO, 'proyek', process.env.ULIK_SLUG, 'setelan.json');
+  if (!fs.existsSync(f)) return {};
+  const s = JSON.parse(fs.readFileSync(f, 'utf8')).EFEK_DIALOG || {};
+  for (const [k, v] of Object.entries(s)) if (!EFEK_DIALOG[v]) console.warn(`PERINGATAN: EFEK_DIALOG "${k}": preset "${v}" tidak dikenal (pilihan: ${Object.keys(EFEK_DIALOG).join(', ')}); diabaikan.`);
+  return s;
+}
+const efekProyek = bacaEfekDialog();
+const efekUntuk = (nomor, k) => {
+  const nama = efekProyek[`${nomor}-${k}`];
+  return EFEK_DIALOG[nama] ? { nama, ...EFEK_DIALOG[nama] } : null;
+};
 
 const JEDA = 0.3;
 const PAD = 0.12;
@@ -53,7 +83,14 @@ function tulisAtomik(file, tulis) {
   const tmp = `${file}.${process.pid}.tmp`;
   try {
     tulis(tmp);
-    fs.renameSync(tmp, file);
+    try {
+      fs.renameSync(tmp, file);
+    } catch (e) {
+      // Windows menolak rename ke berkas yang sedang dibuka (katalog atau Remotion Studio sedang menyajikannya):
+      // isi berkas ditimpa di tempat; Node dan Vite membuka berkas dengan izin berbagi tulis, jadi ini tetap bisa.
+      if (e.code !== 'EPERM' && e.code !== 'EBUSY' && e.code !== 'EACCES') throw e;
+      fs.copyFileSync(tmp, file);
+    }
   } finally {
     fs.rmSync(tmp, { force: true });
   }
@@ -140,7 +177,7 @@ function rencana(a) {
   const dialog = a.dialog.map((d, i) => {
     const rel = cariRekamanDialog(AKAR, a.nomor, i + 1);
     if (!rel) kurang.push(`${BERKAS_DIALOG.rekaman(a.nomor, i + 1)}.mp3 (${d.tokoh}: "${d.teks}")`);
-    return { ...d, k: i + 1, rel };
+    return { ...d, k: i + 1, rel, efek: efekUntuk(a.nomor, i + 1) };
   });
   const adaNarator = a.dialog.some((d) => d.posisi !== 'penuh');
   let narator = null;
@@ -175,14 +212,25 @@ function rakit(r) {
   r.bagian.forEach((b, i) => {
     const sumber = abs(b.rel);
     const tepi = b.jenis === 'dialog' ? tepiUcapan(sumber) : null;
-    const pangkas = tepi ? `atrim=start=${tepi.a.toFixed(3)}:end=${tepi.z.toFixed(3)},asetpts=PTS-STARTPTS` : '';
+    const efek = b.jenis === 'dialog' ? b.efek : null;
+    // Preset ruang: ekor hening ditambahkan dulu agar gema tidak terpotong, lalu efek; kenyaringan diukur sesudah efek.
+    const pangkas = [
+      tepi ? `atrim=start=${tepi.a.toFixed(3)}:end=${tepi.z.toFixed(3)},asetpts=PTS-STARTPTS` : '',
+      efek?.ekor ? `apad=pad_dur=${efek.ekor}` : '',
+      efek ? efek.saring : '',
+    ]
+      .filter(Boolean)
+      .join(',');
     const keras = ukurKeras(sumber, pangkas);
-    const gain = Number.isFinite(keras.i) ? +Math.min(TARGET_LUFS - keras.i, PUNCAK_MAKS - keras.tp).toFixed(2) : 0;
+    const gain = Number.isFinite(keras.i) ? +(Math.min(TARGET_LUFS - keras.i, PUNCAK_MAKS - keras.tp) - (efek?.turun || 0)).toFixed(2) : 0;
     const keluar = path.join(SEMENTARA, `adegan-${r.n}-bagian-${i}.wav`);
     const saring = [pangkas, `volume=${gain}dB`, `aresample=${SR}`, 'aformat=sample_fmts=s16:channel_layouts=mono'].filter(Boolean).join(',');
     const x = ffmpeg(['-y', '-hide_banner', '-loglevel', 'error', '-i', sumber, '-af', saring, '-c:a', 'pcm_s16le', '-ar', String(SR), '-ac', '1', keluar]);
     if (x.kode !== 0) throw new Error(`ffmpeg gagal untuk ${b.rel}: ${x.stderr.slice(-400)}`);
-    bagian.push({ ...b, berkas: keluar, durasi: durasiWav(keluar), keras, gain, sidikSumber: sidikBerkas(sumber), padAwal: tepi?.padAwal ?? 0, padAkhir: tepi?.padAkhir ?? 0 });
+    const durasi = durasiWav(keluar);
+    // Ekor efek (apad dan tunda aecho) dihitung sebagai sisa hening di akhir, bukan waktu ucapan.
+    const ekor = efek && tepi ? Math.max(0, durasi - (tepi.z - tepi.a)) : 0;
+    bagian.push({ ...b, berkas: keluar, durasi, keras, gain, sidikSumber: sidikBerkas(sumber), padAwal: tepi?.padAwal ?? 0, padAkhir: (tepi?.padAkhir ?? 0) + ekor });
   });
   // Gabung: bagian berselang jeda hening JEDA detik.
   const masuk = bagian.flatMap((b) => ['-i', b.berkas]);
@@ -210,7 +258,7 @@ function rakit(r) {
     if (i > 0) t += JEDA;
     const rentang = { mulai: +(t + b.padAwal).toFixed(3), akhir: +(t + b.durasi - b.padAkhir).toFixed(3) };
     if (b.jenis === 'narator') entri.narator = { sumber: b.rel, sidikSumber: b.sidikSumber, ...rentang };
-    else entri.dialog.push({ k: b.k, tokoh: b.tokoh, teks: b.teks, posisi: b.posisi, sumber: b.rel, sidikSumber: b.sidikSumber, ...rentang });
+    else entri.dialog.push({ k: b.k, tokoh: b.tokoh, teks: b.teks, posisi: b.posisi, sumber: b.rel, sidikSumber: b.sidikSumber, ...(b.efek ? { efek: b.efek.nama } : {}), ...rentang });
     b.rentang = rentang;
     t += b.durasi;
   });
@@ -233,7 +281,7 @@ let gagal = 0;
 console.log(pratinjau ? 'Pratinjau (tidak ada berkas yang ditulis):' : 'Merakit dialog:');
 for (const a of berdialog) {
   const r = rencana(a);
-  const susunan = r.bagian.map((b) => (b.jenis === 'narator' ? `narator (${b.rel})` : `${b.tokoh}: "${b.teks}" (${b.rel ?? 'belum ada'})`)).join(`  + ${JEDA} dtk +  `);
+  const susunan = r.bagian.map((b) => (b.jenis === 'narator' ? `narator (${b.rel})` : `${b.tokoh}: "${b.teks}" (${b.rel ?? 'belum ada'}${b.efek ? `; ruang ${b.efek.nama}` : ''})`)).join(`  + ${JEDA} dtk +  `);
   console.log(`\nadegan-${r.n} → ${r.hasil}`);
   console.log(`  ${susunan}`);
   if (r.cadangkan) console.log(`  potongan narator yang ada ${pratinjau ? 'akan dicadangkan' : 'dicadangkan'} ke ${r.cadangan}`);

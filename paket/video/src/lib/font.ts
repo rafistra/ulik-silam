@@ -22,6 +22,7 @@ const FONT: Record<Akun, Font[]> = {
     { family: 'Oswald', berkas: 'oswald-latin-600-normal.woff2', weight: '600', style: 'normal' },
     { family: 'Archivo', berkas: 'archivo-latin-500-normal.woff2', weight: '500', style: 'normal' },
     { family: 'Archivo', berkas: 'archivo-latin-700-normal.woff2', weight: '700', style: 'normal' },
+    { family: 'Archivo', berkas: 'archivo-latin-700-italic.woff2', weight: '700', style: 'italic' },
     { family: 'Archivo', berkas: 'archivo-latin-800-normal.woff2', weight: '800', style: 'normal' },
   ],
 };

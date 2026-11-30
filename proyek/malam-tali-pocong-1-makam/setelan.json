@@ -1,5 +1,6 @@
 {
   "SETELAN_ADEGAN": {
     "1": { "kataKunci": ["makamnya"] }
-  }
+  },
+  "EFEK_DIALOG": { "2-1": "luar", "7-1": "luar", "7-2": "luar" }
 }

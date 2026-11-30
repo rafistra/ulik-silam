@@ -138,13 +138,17 @@
     {
       "aturan": "Jenis cerita tidak ditampilkan di video maupun sampul; wajib di baris pertama caption dan deskripsi playlist.",
       "sejak": "29 November 2026"
+    },
+    {
+      "aturan": "Dialog tokoh dibedakan dari narasi lewat bentuk: nama tokoh sebagai label kecil di atas (tinta-redup), kalimatnya Archivo 700 miring. Suara tokoh diberi warna ruang (luar, dalam, balik-pintu, bisik); narator tetap kering dan dekat; musik turun ±3 dB saat tokoh bicara.",
+      "sejak": "1 Desember 2026"
     }
   ],
   "bedaDenganSistemDesain": [],
   "sistemDesain": {
     "url": "https://claude.ai/artifact/Wzc74inS8u33Kv3hJMNnJf",
-    "versiTerakhirDicek": "1795965572-ad5b",
-    "dicek": "2026-11-30",
-    "catatan": "Salinan pertama, 30 November 2026. Nama berkas logo disingkat dari grup aset Logos (ulik-malam-mark-tulang.svg menjadi nyala-pucat-tulang.svg, dan seterusnya); isinya sama."
+    "versiTerakhirDicek": "1796081742-5e73",
+    "dicek": "2026-12-01",
+    "catatan": "Salinan pertama, 30 November 2026. Nama berkas logo disingkat dari grup aset Logos (ulik-malam-mark-tulang.svg menjadi nyala-pucat-tulang.svg, dan seterusnya); isinya sama. 1 Desember 2026: aturan dialog tokoh (subtitle dan warna ruang suara) dan font Archivo 700 italic."
   }
 }

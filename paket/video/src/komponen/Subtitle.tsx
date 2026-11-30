@@ -29,14 +29,19 @@ const sambungKataUlang = (teks: string) => teks.replace(/(?<=\p{L})-(?=\p{L})/gu
  */
 const RE_DIALOG = /^(\p{Lu}[\p{L}.'’-]*(?: \p{Lu}[\p{L}.'’-]*){0,2}):\s*(["“].*)$/u;
 
-/** Isi subtitle: Ulik Malam menampilkan nama tokoh dialog dalam tinta-redup, kalimatnya dalam tinta. */
+/**
+ * Isi subtitle. Ulik Malam membedakan dialog dari narasi lewat bentuk, bukan warna (CERITA.md sistem desain, Dialog
+ * antar tokoh): nama tokoh sebagai label kecil di atas (gaya `label`, tinta-redup), kalimatnya miring (Archivo 700
+ * italic) dengan tanda kutip; narator tetap tegak tanpa label.
+ */
 function isi(teks: string, kataKunci: string[]): React.ReactNode {
   if (AKUN !== 'ulik-malam') return warnai(teks, kataKunci);
   const m = teks.match(RE_DIALOG);
   if (!m) return warnai(teks, kataKunci, true);
   return (
     <>
-      <span style={{ color: WARNA.tintaRedup }}>{m[1]}:</span> {warnai(m[2], kataKunci, true)}
+      <span style={{ ...TIPE.label, display: 'block', color: WARNA.tintaRedup, marginBottom: 10 }}>{m[1]}</span>
+      <span style={{ fontStyle: 'italic' }}>{warnai(m[2], kataKunci, true)}</span>
     </>
   );
 }

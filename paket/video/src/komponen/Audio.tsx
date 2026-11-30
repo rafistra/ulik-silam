@@ -7,6 +7,8 @@ import type { Lini } from '../lib/lini';
 import { KANVAS } from '../lib/merek';
 
 const RAMPA_HENING = 15;
+/** Turun ke musikDialog 8 frame sebelum tokoh bicara; naik lagi dua kali lebih pelan sesudahnya. */
+const RAMPA_DIALOG = 8;
 const FADE_SUASANA = 15;
 /** Fade masuk dan keluar SFX di jeda sisipan, frame. */
 const FADE_JEDA = 6;
@@ -33,6 +35,20 @@ function levelMusik(lini: Lini, t: number): number {
         extrapolateRight: 'clamp',
       });
       faktor = Math.min(faktor, 1 - x * (1 - SETELAN_AUDIO.musikHening / SETELAN_AUDIO.musik));
+    }
+  }
+  // Ulik Malam: selama kalimat dialog tokoh (narasi/dialog/waktu.json) musik turun ke musikDialog, naik lagi pelan.
+  for (const a of lini.adegan) {
+    const w = a.narasiDurasi != null ? ASET.dialog(a.nomor) : null;
+    if (!w) continue;
+    for (const d of w.dialog) {
+      const m = a.narasiMulai + d.mulai * KANVAS.fps;
+      const z = a.narasiMulai + d.akhir * KANVAS.fps;
+      const x = interpolate(t, [m - RAMPA_DIALOG, m, z, z + RAMPA_DIALOG * 2], [0, 1, 1, 0], {
+        extrapolateLeft: 'clamp',
+        extrapolateRight: 'clamp',
+      });
+      faktor = Math.min(faktor, 1 - x * (1 - SETELAN_AUDIO.musikDialog / SETELAN_AUDIO.musik));
     }
   }
   // Celah gelap hening (GELAP_SESUDAH) di akhir adegan: musik diturunkan seperti adegan hening.

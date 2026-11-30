@@ -340,6 +340,8 @@ export function pasangDialog(akar, d, aset, kurang, slug) {
   const berdialog = d.adegan.filter((a) => a.dialog?.length);
   if (!berdialog.length) return peringatan;
   const waktu = bacaWaktuDialog(akar);
+  const fileSetelan = path.join(AKAR, 'proyek', slug, 'setelan.json');
+  const efek = (fs.existsSync(fileSetelan) && JSON.parse(fs.readFileSync(fileSetelan, 'utf8')).EFEK_DIALOG) || {};
   aset.dialog = {};
   for (const a of berdialog) {
     const rekaman = a.dialog.map((_, i) => cariRekamanDialog(akar, a.nomor, i + 1));
@@ -366,6 +368,9 @@ export function pasangDialog(akar, d, aset, kurang, slug) {
       };
       if (e.dialog.some(berubah) || berubah(e.narator))
         peringatan.push(`adegan ${a.nomor}: rekaman berubah sejak dialog dirakit; jalankan ulang npm run alat -- dialog ${slug}`);
+      // Preset ruang (EFEK_DIALOG di setelan.json) yang diubah sesudah dirakit.
+      else if (e.dialog.some((x) => (x.efek || null) !== (efek[`${a.nomor}-${x.k}`] || null)))
+        peringatan.push(`adegan ${a.nomor}: EFEK_DIALOG berubah sejak dialog dirakit; jalankan ulang npm run alat -- dialog ${slug}`);
     } else if (rekaman.every(Boolean))
       peringatan.push(`adegan ${a.nomor}: rekaman dialog ${e && !cocokNaskah ? 'tidak cocok lagi dengan naskah' : 'belum dirakit ke narasi adegan'}; jalankan npm run alat -- dialog ${slug}`);
   }
