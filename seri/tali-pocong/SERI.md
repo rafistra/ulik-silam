@@ -53,7 +53,7 @@ Pak Jono, a Javanese village man of about fifty in rural Central Java in the lat
 | Episode | Judul kerja | Proyek | Status |
 | --- | --- | --- | --- |
 | 1 | Yang Hilang dari Makam | `malam-tali-pocong-1-makam` | konsep v1 selesai (2026-11-30) |
-| 2 | Bungkusan Titipan | - | belum |
+| 2 | Bungkusan Titipan | `malam-tali-pocong-2-bungkusan` | brief |
 | 3 | Ketukan di Rumah Sendiri | - | belum |
 
 ## Sumber pakem (dicek sekilas)

@@ -2,12 +2,12 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-11-30 · 82 proyek
+Diperbarui: 2026-11-30 · 83 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 0 | - |
+| Brief | 1 | - |
 | Naskah terverifikasi | 30 | - |
 | Aset | 0 | 0 / 2 |
 | Rakit & render | 1 | 1 / 2 |
@@ -118,13 +118,19 @@ Diperbarui: 2026-11-30 · 82 proyek
 | Seri | Jenis | Template | Episode berproyek | Status |
 | --- | --- | --- | --- | --- |
 | Kos Putri (`seri/kos-putri`) | Urban Legend | A · Aturan | 1 dari 3 | berjalan |
-| Tali Pocong (`seri/tali-pocong`) | Legenda | F · Benda berpindah | 1 dari 3 | berjalan |
+| Tali Pocong (`seri/tali-pocong`) | Legenda | F · Benda berpindah | 1, 2 dari 3 | berjalan |
 
 ### Bank ide
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
 | malam-kos-putri-1-kamar | Kamar Nomor Tujuh | Narasi | Kos Putri · Ep 1/3 | - | - | - |
+
+### Brief
+
+| Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| malam-tali-pocong-2-bungkusan | Bungkusan Titipan | Narasi | Tali Pocong · Ep 2/3 | - | - | - |
 
 ### Naskah terverifikasi
 
