@@ -11,8 +11,8 @@ prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1 · 2026-11-30"
 merek: null
-render: ""
-tanggal_render: null
+render: "render/malam-tali-pocong-1-makam-2026-12-01-v1.mp4"
+tanggal_render: 2026-12-01
 tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 asal_ide: "seri/tali-pocong/SERI.md"
