@@ -1,0 +1,90 @@
+{
+  "EFEK_DIALOG": {
+    "2-1": "luar",
+    "3-1": "luar",
+    "6-1": "luar"
+  },
+  "EFEK_ADEGAN": {
+    "1": [
+      {
+        "efek": "kedip-pelita",
+        "x": 62,
+        "y": 16,
+        "kuat": 0.45
+      },
+      {
+        "efek": "kabut",
+        "y": 72,
+        "tinggi": 28,
+        "kuat": 0.7
+      }
+    ],
+    "2": [
+      {
+        "efek": "kedip-pelita",
+        "x": 56,
+        "y": 15,
+        "kuat": 0.35
+      }
+    ],
+    "3": [
+      {
+        "efek": "kedip-pelita",
+        "x": 54,
+        "y": 19,
+        "kuat": 0.4
+      },
+      {
+        "efek": "kabut",
+        "y": 45,
+        "tinggi": 25,
+        "kuat": 0.5
+      }
+    ],
+    "4": [
+      {
+        "efek": "kabut",
+        "y": 32,
+        "tinggi": 25,
+        "kuat": 0.6
+      }
+    ],
+    "5": [
+      {
+        "efek": "kabut",
+        "y": 70,
+        "tinggi": 28,
+        "kuat": 0.7
+      },
+      {
+        "efek": "vinyet-hening"
+      }
+    ],
+    "7": [
+      {
+        "efek": "kabut",
+        "y": 75,
+        "tinggi": 28,
+        "kuat": 0.7
+      },
+      {
+        "efek": "vinyet-hening"
+      }
+    ],
+    "8": [
+      {
+        "efek": "denyut-gelap",
+        "x": 60,
+        "kuat": 0.9
+      }
+    ],
+    "10": [
+      {
+        "efek": "kedip-pelita",
+        "x": 50,
+        "y": 4,
+        "kuat": 0.35
+      }
+    ]
+  }
+}
