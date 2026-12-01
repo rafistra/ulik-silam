@@ -1,6 +1,92 @@
 {
   "SETELAN_ADEGAN": {
-    "1": { "kataKunci": ["makamnya"] }
+    "1": {
+      "kataKunci": [
+        "makamnya"
+      ]
+    }
   },
-  "EFEK_DIALOG": { "2-1": "luar", "7-1": "luar", "7-2": "luar" }
+  "EFEK_DIALOG": {
+    "2-1": "luar",
+    "7-1": "luar",
+    "7-2": "luar"
+  },
+  "EFEK_ADEGAN": {
+    "1": [
+      {
+        "efek": "kabut",
+        "y": 52,
+        "tinggi": 30,
+        "kuat": 0.7
+      },
+      {
+        "efek": "debu-cahaya",
+        "x": 38,
+        "y": 66,
+        "lebar": 46,
+        "tinggi": 18,
+        "kuat": 0.5
+      }
+    ],
+    "3": [
+      {
+        "efek": "kedip-pelita",
+        "x": 60,
+        "y": 61,
+        "kuat": 0.7
+      },
+      {
+        "efek": "kabut",
+        "y": 42,
+        "tinggi": 25,
+        "kuat": 0.5
+      }
+    ],
+    "4": [
+      {
+        "efek": "kabut",
+        "y": 45,
+        "tinggi": 30,
+        "kuat": 0.8
+      },
+      {
+        "efek": "vinyet-hening"
+      }
+    ],
+    "8": [
+      {
+        "efek": "kedip-pelita",
+        "x": 52,
+        "y": 38,
+        "kuat": 0.5
+      },
+      {
+        "efek": "kabut",
+        "y": 58,
+        "tinggi": 25,
+        "kuat": 0.6
+      }
+    ],
+    "9": [
+      {
+        "efek": "kabut",
+        "y": 64,
+        "tinggi": 28,
+        "kuat": 0.8
+      },
+      {
+        "efek": "denyut-gelap",
+        "x": 60,
+        "kuat": 0.9
+      }
+    ],
+    "10": [
+      {
+        "efek": "kedip-pelita",
+        "x": 63,
+        "y": 32,
+        "kuat": 0.35
+      }
+    ]
+  }
 }
