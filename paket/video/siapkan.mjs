@@ -84,7 +84,8 @@ const judulSingkat = (v) => {
   const kal = v.replace(/\b(drg|dr|Dr|Jl|No|St)\./g, '$1․').split(/[.;:]/)[0].replace(/․/g, '.').trim().split(/\s+/);
   return kal.slice(0, 6).join(' ') + (kal.length > 6 ? '…' : '');
 };
-const SUASANA = /angin|gemericik|jangkrik|bisik|suasana|ambience|hujan|gerimis|ombak|keramaian|murmur|room tone|ticking|detak|sungai|aliran|serangga|tonggeret|hutan|ruang|nyala|berderak|dayung|riak/i;
+// \bhutan: "bersahutan" (lolong, genderang, kentongan bersahutan) bukan suara hutan.
+const SUASANA = /angin|gemericik|jangkrik|bisik|suasana|ambience|hujan|gerimis|ombak|keramaian|murmur|room tone|ticking|detak|sungai|aliran|serangga|tonggeret|\bhutan|ruang|nyala|berderak|dayung|riak/i;
 
 function bagianMentah(md, judul, level) {
   const b = md.split('\n');
