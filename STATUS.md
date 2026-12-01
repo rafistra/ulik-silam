@@ -9,8 +9,8 @@ Diperbarui: 2026-12-01 · 84 proyek
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 29 | - |
-| Aset | 1 | 1 / 2 |
-| Rakit & render | 2 | 2 / 2 |
+| Aset | 0 | 0 / 2 |
+| Rakit & render | 3 | 3 / 2 (melebihi batas) |
 | Tayang | 51 | - |
 | Evaluasi | 0 | - |
 
@@ -121,15 +121,10 @@ Diperbarui: 2026-12-01 · 84 proyek
 | --- | --- | --- | --- | --- | --- | --- |
 | malam-kos-putri-1-kamar | Kamar Nomor Tujuh | Narasi | Kos Putri · Ep 1/3 | - | - | - |
 
-### Aset
-
-| Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| malam-tali-pocong-3-pintu | Pintu Rumah Sendiri | Narasi | Tali Pocong · Ep 3/3 | - | - | - |
-
 ### Rakit & render
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
 | malam-tali-pocong-1-makam | Yang Hilang dari Makam | Narasi | Tali Pocong · Ep 1/3 | 2026-12-01 | - | - |
 | malam-tali-pocong-2-bungkusan | Bungkusan Titipan | Narasi | Tali Pocong · Ep 2/3 | - | - | - |
+| malam-tali-pocong-3-pintu | Pintu Rumah Sendiri | Narasi | Tali Pocong · Ep 3/3 | - | - | - |
