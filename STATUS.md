@@ -8,8 +8,8 @@ Diperbarui: 2026-12-01 · 84 proyek
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 30 | - |
-| Aset | 0 | 0 / 2 |
+| Naskah terverifikasi | 29 | - |
+| Aset | 1 | 1 / 2 |
 | Rakit & render | 2 | 2 / 2 |
 | Tayang | 51 | - |
 | Evaluasi | 0 | - |
@@ -121,7 +121,7 @@ Diperbarui: 2026-12-01 · 84 proyek
 | --- | --- | --- | --- | --- | --- | --- |
 | malam-kos-putri-1-kamar | Kamar Nomor Tujuh | Narasi | Kos Putri · Ep 1/3 | - | - | - |
 
-### Naskah terverifikasi
+### Aset
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
