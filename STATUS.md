@@ -8,10 +8,10 @@ Diperbarui: 2026-12-01 · 84 proyek
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 31 | - |
-| Aset | 0 | 0 / 2 |
-| Rakit & render | 2 | 2 / 2 |
-| Tayang | 50 | - |
+| Naskah terverifikasi | 30 | - |
+| Aset | 1 | 1 / 2 |
+| Rakit & render | 1 | 1 / 2 |
+| Tayang | 51 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
@@ -50,12 +50,6 @@ Diperbarui: 2026-12-01 · 84 proyek
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
 
-### Rakit & render
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| pov-istri-penemu-intan-cempaka | POV: Kamu Istri Penemu Intan Sebesar Telur Merpati | POV | Sejarah | 2026-11-30 | - | - |
-
 ### Tayang
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
@@ -65,6 +59,7 @@ Diperbarui: 2026-12-01 · 84 proyek
 | pov-sepaku-2-orang-balik-2019 | POV: Kamu Orang Balik di Sepaku, 1970-an sampai 2019 (prioritas 3) | POV | Sejarah | - | 910 | - |
 | pov-roehana-koeddoes | POV: Kamu Roehana Koeddoes di Koto Gadang, 1912 (prioritas 4) | POV | Sejarah | 2026-11-23 | 1.047 | 1.248 |
 | pov-buruh-minyak-sangasanga | POV: Kamu Buruh Minyak di Sangasanga 1947 (prioritas 5) | POV | Sejarah | 2026-11-29 | - | - |
+| pov-istri-penemu-intan-cempaka | POV: Kamu Istri Penemu Intan Sebesar Telur Merpati | POV | Sejarah | 2026-11-30 | - | - |
 | pov-kuyang-malam-persalinan | POV: Kamu Berjaga dari Kuyang di Malam Istrimu Melahirkan | POV | Legenda | 2026-11-28 | 145 | - |
 | pov-demang-lehman-batulicin | POV: Kamu Demang Lehman di Hari-Hari Terakhirmu, 1864 | POV | Sejarah | 2026-11-24 | 1.072 | 1.085 |
 | narasi-perpindahan-kayan-miau-baru-part-1 | Seberat Langit dan Bumi (Part 1) (judul kerja) | Narasi | Sejarah | 2026-11-21 | 23.350 | 1.641 |
@@ -130,8 +125,13 @@ Diperbarui: 2026-12-01 · 84 proyek
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| malam-tali-pocong-2-bungkusan | Bungkusan Titipan | Narasi | Tali Pocong · Ep 2/3 | - | - | - |
 | malam-tali-pocong-3-pintu | Pintu Rumah Sendiri | Narasi | Tali Pocong · Ep 3/3 | - | - | - |
+
+### Aset
+
+| Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| malam-tali-pocong-2-bungkusan | Bungkusan Titipan | Narasi | Tali Pocong · Ep 2/3 | - | - | - |
 
 ### Rakit & render
 
