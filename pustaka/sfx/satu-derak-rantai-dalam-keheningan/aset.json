@@ -1,0 +1,21 @@
+{
+  "id": "satu-derak-rantai-dalam-keheningan",
+  "jenis": "sfx",
+  "judul": "Satu derak rantai dalam keheningan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Deli, Sumatra Timur",
+  "file": [
+    "sfx-07-satu-derak-rantai-dalam-keheningan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-kuli-deli-rhemrev",
+      "berkas": "sfx/sfx-07-satu-derak-rantai-dalam-keheningan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-kuli-deli-rhemrev"
+  ]
+}

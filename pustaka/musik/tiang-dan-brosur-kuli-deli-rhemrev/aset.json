@@ -1,0 +1,22 @@
+{
+  "id": "tiang-dan-brosur-kuli-deli-rhemrev",
+  "jenis": "musik",
+  "judul": "Tiang dan brosur (Sunyi mencekam, turun hampir hening, lalu denyut tegang kabar dari Medan)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Deli, Sumatra Timur",
+  "file": [
+    "cue-2-tiang-dan-brosur.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-kuli-deli-rhemrev",
+      "berkas": "musik/cue-2-tiang-dan-brosur.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-kuli-deli-rhemrev"
+  ]
+}

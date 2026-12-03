@@ -1,0 +1,22 @@
+{
+  "id": "laporan-di-laci-kuli-deli-rhemrev",
+  "jenis": "musik",
+  "judul": "Laporan di laci (Tegang di beranda, lalu berkabung, dingin, dan reflektif)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Deli, Sumatra Timur",
+  "file": [
+    "cue-3-laporan-di-laci.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-kuli-deli-rhemrev",
+      "berkas": "musik/cue-3-laporan-di-laci.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-kuli-deli-rhemrev"
+  ]
+}

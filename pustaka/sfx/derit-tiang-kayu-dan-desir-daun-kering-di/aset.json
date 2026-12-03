@@ -1,0 +1,21 @@
+{
+  "id": "derit-tiang-kayu-dan-desir-daun-kering-di",
+  "jenis": "sfx",
+  "judul": "Derit tiang kayu dan desir daun kering di bangsal tinggi",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Deli, Sumatra Timur",
+  "file": [
+    "sfx-01-derit-tiang-kayu-dan-desir-daun-kering-di-bangsal-tinggi.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-kuli-deli-rhemrev",
+      "berkas": "sfx/sfx-01-derit-tiang-kayu-dan-desir-daun-kering-di-bangsal-tinggi.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-kuli-deli-rhemrev"
+  ]
+}

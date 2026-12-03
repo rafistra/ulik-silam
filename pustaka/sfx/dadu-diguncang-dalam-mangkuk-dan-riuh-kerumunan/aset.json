@@ -1,0 +1,21 @@
+{
+  "id": "dadu-diguncang-dalam-mangkuk-dan-riuh-kerumunan",
+  "jenis": "sfx",
+  "judul": "Dadu diguncang dalam mangkuk dan riuh kerumunan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Deli, Sumatra Timur",
+  "file": [
+    "sfx-04-dadu-diguncang-dalam-mangkuk-dan-riuh-kerumunan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-kuli-deli-rhemrev",
+      "berkas": "sfx/sfx-04-dadu-diguncang-dalam-mangkuk-dan-riuh-kerumunan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-kuli-deli-rhemrev"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rantai-besi-berderak-pelan",
+  "jenis": "sfx",
+  "judul": "Rantai besi berderak pelan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Deli, Sumatra Timur",
+  "file": [
+    "sfx-05-rantai-besi-berderak-pelan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-kuli-deli-rhemrev",
+      "berkas": "sfx/sfx-05-rantai-besi-berderak-pelan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-kuli-deli-rhemrev"
+  ]
+}

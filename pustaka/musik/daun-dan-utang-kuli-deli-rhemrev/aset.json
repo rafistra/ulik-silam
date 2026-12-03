@@ -1,0 +1,22 @@
+{
+  "id": "daun-dan-utang-kuli-deli-rhemrev",
+  "jenis": "musik",
+  "judul": "Daun dan utang (Ritme kerja yang pelan dan menekan, ruang judi yang pengap, berakhir menggantung)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Deli, Sumatra Timur",
+  "file": [
+    "cue-1-daun-dan-utang.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-kuli-deli-rhemrev",
+      "berkas": "musik/cue-1-daun-dan-utang.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-kuli-deli-rhemrev"
+  ]
+}

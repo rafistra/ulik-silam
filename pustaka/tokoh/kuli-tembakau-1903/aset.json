@@ -1,0 +1,63 @@
+{
+  "id": "kuli-tembakau-1903",
+  "jenis": "tokoh",
+  "judul": "Kuli Tembakau",
+  "versi": 1,
+  "status": "draf",
+  "era": "1903",
+  "wilayah": "Deli, Sumatra Timur",
+  "tokoh": [
+    "Kuli Tembakau"
+  ],
+  "file": [
+    "lembar-kuli-tembakau.jpg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Wajah dan tubuh",
+      "pilihan": "Lelaki Teochew ±23 tahun, kurus liat, kulit kuning-cokelat terbakar matahari",
+      "sumber": "Tokoh fiktif; asal Teochew/Swatow (Wibowo 2015; Stories from Deli)",
+      "status": "Rekaan"
+    },
+    {
+      "unsur": "Rambut",
+      "pilihan": "Dahi dicukur, kuncir panjang dikepang",
+      "sumber": "Wajib bagi lelaki Han di bawah Qing sampai 1911–1912 (Wikipedia \"Queue (hairstyle)\"); di Hindia Belanda, pakaian tradisional Tionghoa dan kuncir diwajibkan aturan 1872 (Stories from Deli \"The Chinese through Dutch eyes\")",
+      "status": "Terverifikasi"
+    },
+    {
+      "unsur": "Badan atas",
+      "pilihan": "Jaket kerja katun indigo pudar polos, kerah berdiri rendah, kancing simpul kain menyerong ke samping, lengan digulung",
+      "sumber": "Jaket katun biru, kerah berdiri, penutup menyerong dengan kancing simpul dan sengkelit, dipakai di atas celana (Western Australian Museum, Chinese Jacket H1986.126); katun dominan pada rakyat Qing (National Museums Scotland). Tidak ditemukan deskripsi tertulis pakaian kuli Deli 1903; foto Kleingrothe ada tetapi tidak bisa dilihat dalam riset ini",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Kain bawah dan alas kaki",
+      "pilihan": "Celana katun hitam longgar digulung, ikat kain; tanpa alas kaki",
+      "sumber": "Tafsir dari jaket di atas yang \"worn over trousers\" dan kerja ladang berlumpur",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Topi",
+      "pilihan": "Topi kerucut anyaman bambu tergantung di punggung",
+      "sumber": "Topi kerja buruh Tionghoa yang umum; tidak ada sumber khusus Deli yang dibuka",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Benda",
+      "pilihan": "Tjangkol (cangkul bergagang pendek), ikat daun tembakau",
+      "sumber": "\"field coolies arrive armed with the tjangkol\" (Stories from Deli \"Working in Tobacco plantation\")",
+      "status": "Terverifikasi"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-kuli-deli-rhemrev",
+      "berkas": "ilustrasi/lembar-kuli-tembakau.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-kuli-deli-rhemrev"
+  ]
+}

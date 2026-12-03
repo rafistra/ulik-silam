@@ -1,0 +1,21 @@
+{
+  "id": "laci-kayu-ditutup-dan-kunci-diputar",
+  "jenis": "sfx",
+  "judul": "Laci kayu ditutup dan kunci diputar",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Deli, Sumatra Timur",
+  "file": [
+    "sfx-10-laci-kayu-ditutup-dan-kunci-diputar.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-kuli-deli-rhemrev",
+      "berkas": "sfx/sfx-10-laci-kayu-ditutup-dan-kunci-diputar.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-kuli-deli-rhemrev"
+  ]
+}
