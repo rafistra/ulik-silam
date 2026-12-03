@@ -1,0 +1,127 @@
+{
+  "EFEK_ADEGAN": {
+    "1": [
+      {
+        "efek": "debu-cahaya",
+        "x": 35,
+        "y": 45,
+        "lebar": 60,
+        "tinggi": 45,
+        "kuat": 0.6
+      }
+    ],
+    "4": [
+      {
+        "efek": "kedip-pelita",
+        "x": 50,
+        "y": 14,
+        "kuat": 0.8
+      }
+    ],
+    "5": [
+      {
+        "efek": "kedip-pelita",
+        "x": 58,
+        "y": 22,
+        "kuat": 0.7
+      },
+      {
+        "efek": "kabut",
+        "y": 18,
+        "tinggi": 28,
+        "kuat": 0.5
+      }
+    ],
+    "6": [
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "7": [
+      {
+        "efek": "kedip-pelita",
+        "x": 79,
+        "y": 34,
+        "kuat": 0.6
+      }
+    ],
+    "8": [
+      {
+        "efek": "kedip-pelita",
+        "x": 62,
+        "y": 37,
+        "kuat": 0.9
+      },
+      {
+        "efek": "denyut-gelap",
+        "x": 60,
+        "kuat": 0.8
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.6
+      }
+    ],
+    "9": [
+      {
+        "efek": "kabut",
+        "y": 72,
+        "tinggi": 30,
+        "kuat": 0.5
+      }
+    ],
+    "11": [
+      {
+        "efek": "kedip-pelita",
+        "x": 50,
+        "y": 58,
+        "kuat": 0.9
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.5
+      }
+    ],
+    "12": [
+      {
+        "efek": "denyut-gelap",
+        "x": 72,
+        "kuat": 0.5
+      }
+    ],
+    "13": [
+      {
+        "efek": "kedip-pelita",
+        "x": 42,
+        "y": 51,
+        "kuat": 0.7
+      }
+    ],
+    "14": [
+      {
+        "efek": "kedip-pelita",
+        "x": 71,
+        "y": 9,
+        "kuat": 0.6
+      }
+    ],
+    "15": [
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "16": [
+      {
+        "efek": "debu-cahaya",
+        "x": 72,
+        "y": 40,
+        "lebar": 50,
+        "tinggi": 40,
+        "kuat": 0.4
+      }
+    ]
+  },
+  "BUTIRAN_FILM": 0.6
+}
