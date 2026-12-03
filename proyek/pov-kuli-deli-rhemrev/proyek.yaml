@@ -4,7 +4,7 @@ format: POV
 lapisan: ["Sejarah"]
 latar: "Deli, Sumatra Timur"
 seri: ""
-tahap: Rakit & render
+tahap: Tayang
 prioritas: 6
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1 · 2026-11-07"
@@ -12,10 +12,11 @@ merek: null
 adegan: 16
 lembar_karakter: ["Kuli Tembakau"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
-render: ""
-tanggal_render: null
-tanggal_tayang: null
+render: "render/pov-kuli-deli-rhemrev-2026-12-03-v1.mp4"
+tanggal_render: 2026-12-03
+tanggal_tayang: 2026-12-03
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "0-ide/pov-kuli-deli-rhemrev.md"
 catatan: "Narasi direkam per adegan (narasi/adegan-NN.mp3) lalu dipercepat 2% (atempo 1.02) agar durasi 2:59 di bawah batas 3:00; rekaman asli di narasi/asli/sebelum-dipercepat/."
+sampul: {"adegan":3,"tiktok":{"x":0,"y":-6.8,"skala":1.11}}
