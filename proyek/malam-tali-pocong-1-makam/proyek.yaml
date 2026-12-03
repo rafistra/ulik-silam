@@ -6,7 +6,7 @@ lapisan: []
 latar: "desa rekaan di tepi hutan jati, Jawa Tengah, akhir 1990-an"
 seri: tali-pocong
 episode: 1
-tahap: Rakit & render
+tahap: Tayang
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1 · 2026-11-30"
@@ -17,4 +17,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 asal_ide: "seri/tali-pocong/SERI.md"
 catatan: "Episode 1 dari 3 seri Tali Pocong. Isi: Bayu tertidur saat jaga makam Pak Warno di malam ketujuh; tali kafan diambil. Durasi dari rekaman 1:16 (batas KONSEP 1:15) diterima Rafi 1 Des 2026; ubah baris Durasi lewat Tahap R bila konsep direvisi."
-sampul: {"tiktok":{"x":-9.1,"y":-19.4,"skala":1.5}}
+sampul: {"adegan":6,"tiktok":{"x":4.9,"y":-27.5,"skala":1.28}}

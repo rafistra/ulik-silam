@@ -2,7 +2,7 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-01 · 84 proyek
+Diperbarui: 2026-12-02 · 84 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
@@ -10,8 +10,8 @@ Diperbarui: 2026-12-01 · 84 proyek
 | Brief | 0 | - |
 | Naskah terverifikasi | 29 | - |
 | Aset | 0 | 0 / 2 |
-| Rakit & render | 3 | 3 / 2 (melebihi batas) |
-| Tayang | 51 | - |
+| Rakit & render | 0 | 0 / 2 |
+| Tayang | 54 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
@@ -121,7 +121,7 @@ Diperbarui: 2026-12-01 · 84 proyek
 | --- | --- | --- | --- | --- | --- | --- |
 | malam-kos-putri-1-kamar | Kamar Nomor Tujuh | Narasi | Kos Putri · Ep 1/3 | - | - | - |
 
-### Rakit & render
+### Tayang
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
