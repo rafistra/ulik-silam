@@ -24,7 +24,7 @@ Seorang ibu muda dari Lamongan melewati satu jam, pukul dua sampai pukul tiga di
 | Benang merah | Hitung mundur 3600 → 0 detik. Waktu terasa tanpa ujung saat badan menggigil; doa yang tidak minta rumah dijawab oleh sehelai sarung dari orang asing. |
 | Dipilih karena | Alur B (satu jam dengan kilas balik) memberi variasi visual dan alasan emosional; akhir "secercah cahaya" membedakannya dari konsep doa Kramat Tunggak. |
 | Asumsi | Malam cerita: Desember 1978 (musim hujan), hujan baru reda. "Kamu" lahir ±1953, menikah 1975, Kasan berangkat 1977, kamu menyusul awal 1978 dalam keadaan hamil tua, bayi lahir di Surabaya. Nasib Kasan dibiarkan tak terjawab. |
-| Versi | v4 · 2026-12-04 |
+| Versi | v5 · 2026-12-05 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -88,12 +88,12 @@ Satu jam real-time di emper toko (02.00–03.00), dengan kilas balik 1975–1978
 
 | Babak | Rentang waktu | Adegan | Isi |
 | --- | --- | --- | --- |
-| 1 Emper toko | 0:00–0:30 | 1–3 | 02.00 · 3600 detik. Hook, "perempuan tua" berumur 25, sandal separuh dan anjing melolong |
-| 2 Lamongan | 0:30–0:51 | 4–5 | 02.15 · 2700 detik. Kilas balik hangat: pernikahan 1975, sawah yang gagal, janji Kasan |
-| 3 Kabar yang hilang | 0:51–1:21 | 6–8 | 02.30 · 1800 detik. Kasan berangkat, kabar menipis lalu hilang, pencarian di Tanjung Perak |
-| 4 Kamar sewaan | 1:21–1:50 | 9–11 | 02.45 · 900 detik. Anak lahir di kamar sewaan, keluar karena sewa, kembali ke masa kini: baju bayi di etalase |
-| 5 Tangis yang berhenti | 1:50–2:16 | 12–14 | 02.55 · 300 detik. Titik balik: bayi terlalu lama diam; momen hening (13); doa |
-| 6 Sehelai sarung | 2:16–2:44 | 15–17 | 03.00 · 0 detik. Penjual angsle, sarung, kalimat penutup |
+| 1 Emper toko | 0:00–0:30 | 1–3 | 02.00. Hook, "perempuan tua" berumur 25, sandal separuh dan anjing melolong |
+| 2 Lamongan | 0:30–0:51 | 4–5 | 02.15. Kilas balik hangat: pernikahan 1975, sawah yang gagal, janji Kasan |
+| 3 Kabar yang hilang | 0:51–1:21 | 6–8 | 02.30. Kasan berangkat, kabar menipis lalu hilang, pencarian di Tanjung Perak |
+| 4 Kamar sewaan | 1:21–1:50 | 9–11 | 02.45. Anak lahir di kamar sewaan, keluar karena sewa, kembali ke masa kini: baju bayi di etalase |
+| 5 Tangis yang berhenti | 1:50–2:16 | 12–14 | 02.55. Titik balik: bayi terlalu lama diam; momen hening (13); doa |
+| 6 Sehelai sarung | 2:16–2:44 | 15–17 | 03.00. Penjual angsle, sarung, kalimat penutup |
 
 Garis batas durasi: narasi selesai ±2:44, ditambah 3,5 detik kartu Ulikan, sekitar 2:48. Batas 3:00.
 
@@ -105,7 +105,7 @@ Garis batas durasi: narasi selesai ±2:44, ditambah 3,5 detik kartu Ulikan, seki
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0:00–0:10 | B. Malam selepas hujan, emper toko di Jalan Tunjungan. "Kamu" bersimpuh bersandar ke pintu lipat toko yang tertutup, mendekap bayi mendatar di lekuk lengan kiri; bayi terbungkus kain gendongan krem lusuh, wajahnya setengah tertutup kain. Lantai tegel basah memantulkan lampu jalan kuning. Langit gelap di atas deretan atap toko. | [whispers] Satu jam itu tiga ribu enam ratus detik. [sad] Malam ini, di emper toko yang basah, kamu akan merasakan setiap detiknya. | Jalan Tunjungan, Surabaya. Desember 1978. / 02.00 · 3600 detik | Tetes air dari talang, tangis bayi pelan. |
+| 1 | 0:00–0:10 | B. Malam selepas hujan, emper toko di Jalan Tunjungan. "Kamu" bersimpuh bersandar ke pintu lipat toko yang tertutup, mendekap bayi mendatar di lekuk lengan kiri; bayi terbungkus kain gendongan krem lusuh, wajahnya setengah tertutup kain. Lantai tegel basah memantulkan lampu jalan kuning. Langit gelap di atas deretan atap toko. | [whispers] Satu jam itu tiga ribu enam ratus detik. [sad] Malam ini, di emper toko yang basah, kamu akan merasakan setiap detiknya. | Jalan Tunjungan, Surabaya. Desember 1978. / 02.00 | Tetes air dari talang, tangis bayi pelan. |
 | 2 | 0:10–0:20 | B. "Kamu" bersimpuh di emper, punggung bersandar ke pintu toko yang tertutup, bayi di dada. Wajah cekung dan rambut kusut membuatnya tampak jauh lebih tua dari 25 tahun; kebaya satu-satunya robek, lengannya sobek di bawah siku dan kainnya melorot dari satu bahu, tetapi dada tetap tertutup. Dua lelaki pulang larut lewat di trotoar; satu melirik sekilas, lalu terus berjalan. | [calm] Umurmu dua puluh lima. [sad] Tapi setiap orang yang lewat melihat perempuan tua. [resigned] Ada yang memanggilmu "Mbok", lalu berlalu tanpa menoleh. | - | Langkah sepatu di trotoar basah, sisa percakapan orang lewat. |
 | 3 | 0:20–0:30 | B. Bidikan rendah dari permukaan lantai: di depan, kaki "kamu" bersandal jepit yang talinya putus, tinggal separuh; di belakangnya "kamu" bersimpuh, menyelipkan ujung kain gendongan ke tubuh bayi, ujung lengan kebaya yang sobek berkibar. Jauh di ujung jalan, seekor anjing kurus di bawah lampu. | [sad] Baju di badanmu satu-satunya. [sad] Sandalmu tinggal separuh. [tense] Di ujung jalan, seekor anjing melolong... [whispers] dan angin selepas hujan menembus kainmu. | - | Lolong anjing di kejauhan, angin. |
 
@@ -113,14 +113,14 @@ Garis batas durasi: narasi selesai ±2:44, ditambah 3,5 detik kartu Ulikan, seki
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 4 | 0:30–0:41 | B. **Kilas balik** Sore keemasan di desa Lamongan. Pernikahan sederhana di halaman rumah berdinding anyaman bambu: "kamu" 22 tahun berkebaya, Kasan muda tersenyum malu di sampingnya; beberapa tetangga duduk di tikar. | [calm] Pukul dua lewat seperempat, dingin membawamu pulang. [calm] Lamongan, tiga tahun lalu. [sad] Kamu menikah dengan Kasan, di halaman rumah berdinding bambu. | 02.15 · 2700 detik / Lamongan, 1975. | Gamelan samar dari radio, tawa tetangga. |
+| 4 | 0:30–0:41 | B. **Kilas balik** Sore keemasan di desa Lamongan. Pernikahan sederhana di halaman rumah berdinding anyaman bambu: "kamu" 22 tahun berkebaya, Kasan muda tersenyum malu di sampingnya; beberapa tetangga duduk di tikar. | [calm] Pukul dua lewat seperempat, dingin membawamu pulang. [calm] Lamongan, tiga tahun lalu. [sad] Kamu menikah dengan Kasan, di halaman rumah berdinding bambu. | 02.15 / Lamongan, 1975. | Gamelan samar dari radio, tawa tetangga. |
 | 5 | 0:41–0:51 | B. **Kilas balik** Pematang sawah yang tanahnya retak di musim kemarau. Kasan berjongkok memegang segenggam tanah kering, menatap ke arah kota; "kamu" berdiri di belakangnya. | [serious] Sawah di desamu kering saat kemarau, tenggelam saat hujan. [calm] Kasan bilang, di pelabuhan Surabaya ada pekerjaan. [whispers] Ia berjanji akan menjemputmu. | - | Angin kering, burung di kejauhan. |
 
 ### Babak 3: Kabar yang hilang
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 6 | 0:51–1:01 | B. **Kilas balik** Pagi berkabut di pinggir jalan desa. Kasan memanjat bak truk yang penuh orang dan karung, menoleh dan melambai. "Kamu" berdiri di tepi jalan, satu tangan di perut. | [sad] Pukul setengah tiga, bayimu merengek. [calm] Kamu ingat pagi Kasan menumpang truk ke kota. [whispers] Saat itu, di perutmu sudah ada anak kalian. | 02.30 · 1800 detik / 1977. | Mesin truk menyala, debu. |
+| 6 | 0:51–1:01 | B. **Kilas balik** Pagi berkabut di pinggir jalan desa. Kasan memanjat bak truk yang penuh orang dan karung, menoleh dan melambai. "Kamu" berdiri di tepi jalan, satu tangan di perut. | [sad] Pukul setengah tiga, bayimu merengek. [calm] Kamu ingat pagi Kasan menumpang truk ke kota. [whispers] Saat itu, di perutmu sudah ada anak kalian. | 02.30 / 1977. | Mesin truk menyala, debu. |
 | 7 | 1:01–1:10 | B. **Kilas balik** Malam di rumah bambu, cahaya pelita minyak. "Kamu" duduk di depan meja kayu membaca selembar surat pendek bertulisan tangan miring-miring; amplop lusuh di pangkuan, cincin kawin di tangan kanan. | [calm] Mula-mula ada kabar, dititipkan orang sekampung. [sad] Lalu datang satu surat pendek, tulisannya miring-miring. [resigned] Lalu tidak ada apa-apa lagi. | - | Jangkrik, nyala pelita. |
 | 8 | 1:10–1:21 | B. **Kilas balik** Siang terik di Pelabuhan Tanjung Perak. "Kamu" hamil tua, berkebaya lusuh, menyodorkan secarik kertas kepada kuli angkut yang memikul karung; kuli itu menggeleng tanpa berhenti berjalan. Kapal dan derek di latar. | [nervous] Kamu menyusul ke Surabaya dengan perut besar. [sad] Di pelabuhan, kamu bertanya pada setiap kuli. [sad] Tak seorang pun kenal nama Kasan. | Pelabuhan Tanjung Perak, awal 1978. | Riuh pelabuhan, peluit kapal. |
 
@@ -128,7 +128,7 @@ Garis batas durasi: narasi selesai ±2:44, ditambah 3,5 detik kartu Ulikan, seki
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 9 | 1:21–1:30 | B. **Kilas balik** Kamar sewaan sempit berdinding papan di sebuah kampung. "Kamu" duduk menggendong bayi merah; di sampingnya ember dan tumpukan cucian orang. | [calm] Pukul tiga kurang seperempat. [calm] Anakmu lahir di kamar sewaan, di sebuah kampung. [sad] Kamu mencuci baju orang untuk membayarnya. | 02.45 · 900 detik | Tangis bayi baru lahir, air diperas. |
+| 9 | 1:21–1:30 | B. **Kilas balik** Kamar sewaan sempit berdinding papan di sebuah kampung. "Kamu" duduk menggendong bayi merah; di sampingnya ember dan tumpukan cucian orang. | [calm] Pukul tiga kurang seperempat. [calm] Anakmu lahir di kamar sewaan, di sebuah kampung. [sad] Kamu mencuci baju orang untuk membayarnya. | 02.45 | Tangis bayi baru lahir, air diperas. |
 | 10 | 1:30–1:39 | B. **Kilas balik** Sore mendung. "Kamu" melangkah keluar dari pintu kamar sewaan, menggendong bayi dan satu buntelan kain. Di ambang pintu, pemilik kamar, perempuan paruh baya, menatap lantai dengan wajah serba salah. | [sad] Tapi cucian makin sepi, sewa makin menunggak. [resigned] Sebulan lalu, kamu keluar membawa satu buntelan... [sad] dan bayimu. | - | Pintu kayu ditutup pelan. |
 | 11 | 1:39–1:50 | B. Kembali ke emper. Bidikan dari balik bahu: "kamu" berdiri menempelkan telapak tangan di kaca etalase toko yang gelap, bayi di dada. Di baliknya, sebuah baju bayi merah jambu berenda tergantung sendiri di gantungan kayu; pantulan wajah lelah samar di kaca. | [calm] Kini kamu di emper ini. [sad] Di balik kaca, baju bayi merah jambu. [whispers] Kacanya setipis jari... [sad] tapi baju itu lebih jauh dari bulan. | - | Dengung lampu jalan, hujan sisa menetes. |
 
@@ -136,7 +136,7 @@ Garis batas durasi: narasi selesai ±2:44, ditambah 3,5 detik kartu Ulikan, seki
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 1:50–1:59 | B. Bidikan dekat: "kamu" bersimpuh di sudut emper yang gelap, menatap gendongan kain krem yang diam di lengan kiri; wajah bayi tertutup lipatan kain. Ujung jari tangan kanan yang gemetar menyelinap di tepi kain menuju pipinya; wajah "kamu" membeku ketakutan. | [tense] Lalu kamu sadar: tangis di dadamu sudah lama berhenti. [nervous] Kamu menepuk pipinya yang dingin. [nervous] Sekali. [crying] Dua kali. | 02.55 · 300 detik | Sunyi; detak jam dari dalam toko. |
+| 12 | 1:50–1:59 | B. Bidikan dekat: "kamu" bersimpuh di sudut emper yang gelap, menatap gendongan kain krem yang diam di lengan kiri; wajah bayi tertutup lipatan kain. Ujung jari tangan kanan yang gemetar menyelinap di tepi kain menuju pipinya; wajah "kamu" membeku ketakutan. | [tense] Lalu kamu sadar: tangis di dadamu sudah lama berhenti. [nervous] Kamu menepuk pipinya yang dingin. [nervous] Sekali. [crying] Dua kali. | 02.55 | Sunyi; detak jam dari dalam toko. |
 | 13 | 1:59–2:08 | B. **Momen hening** Bayi menggeliat dan menangis kecil. "Kamu" mendekapnya erat ke dada, menunduk, air mata jatuh; bahunya berguncang. | [whispers] Ia menggeliat... [crying] lalu menangis lagi. [sad] Belum pernah kamu sebahagia itu mendengar anakmu menangis. | - | Tangis bayi kecil; musik turun. |
 | 14 | 2:08–2:16 | B. "Kamu" menengadah ke langit gelap di atas atap toko, bibir bergerak berdoa, bayi didekap di dada. Lampu jalan menyala redup di belakangnya. | [sad] Kamu menengadah. [whispers] Gusti, aku tidak minta rumah. [whispers] Cukup jangan biarkan anak ini kedinginan... [sad] seperti ibunya. | - | Angin, sunyi. |
 
@@ -144,7 +144,7 @@ Garis batas durasi: narasi selesai ±2:44, ditambah 3,5 detik kartu Ulikan, seki
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 2:16–2:25 | B. Seorang lelaki tua kurus memikul pikulan berasap (panci di satu sisi, mangkuk di sisi lain) berhenti di depan emper, menurunkan pikulannya, menatap bayi di pelukan "kamu". | [calm] Lalu terdengar pikulan berderit, dan uap hangat dari panci. [curious] Lelaki tua penjual angsle, pulang larut, berhenti di depanmu. | 03.00 · 0 detik | Pikulan berderit, panci berdenting. |
+| 15 | 2:16–2:25 | B. Seorang lelaki tua kurus memikul pikulan berasap (panci di satu sisi, mangkuk di sisi lain) berhenti di depan emper, menurunkan pikulannya, menatap bayi di pelukan "kamu". | [calm] Lalu terdengar pikulan berderit, dan uap hangat dari panci. [curious] Lelaki tua penjual angsle, pulang larut, berhenti di depanmu. | 03.00 | Pikulan berderit, panci berdenting. |
 | 16 | 2:25–2:35 | B. "Kamu" bersimpuh memegang semangkuk angsle beruap dengan kedua tangan, menatap ke arah lelaki tua itu dengan mata basah. Di pangkuan, bayi kini terbungkus sarung kotak-kotak. Beberapa langkah di depan, lelaki tua itu sudah memanggul pikulannya lagi, berbalik pergi. | [calm] Tanpa bertanya, ia melepas sarungnya dan menyelimutkannya ke tubuh anakmu. [sad] Lalu semangkuk angsle hangat... [whispers] dan ia pergi. | - | Mangkuk diletakkan, langkah menjauh. |
 | 17 | 2:35–2:44 | B. Bidikan lebar dari seberang jalan: emper toko yang sepi di bawah lampu kuning, "kamu" bersimpuh mendekap bayi bersarung; uap tipis dari mangkuk. Di ujung jalan, siluet penjual angsle menjauh. | [calm] Tiga ribu enam ratus detik sudah lewat. [calm] Kamu memang tidak minta rumah. [whispers] Malam itu, doamu dijawab dengan sehelai sarung. | - | Langkah menjauh, sunyi. |
 
@@ -634,7 +634,7 @@ Bunyi yang paling sulit adalah lolong anjing yang terdengar jauh (adegan 3) dan 
 
 ### Teks dan subtitle
 
-Teks layar menghitung mundur: "02.00 · 3600 detik" (1), "02.15 · 2700 detik" (4), "02.30 · 1800 detik" (6), "02.45 · 900 detik" (9), "02.55 · 300 detik" (12), "03.00 · 0 detik" (15). Penanda tempat dan tahun: "Jalan Tunjungan, Surabaya. Desember 1978." (1), "Lamongan, 1975." (4), "1977." (6), "Pelabuhan Tanjung Perak, awal 1978." (8). Kata kunci subtitle yang bisa ditebalkan: tiga ribu enam ratus detik, perempuan tua, Kasan, baju bayi, Gusti, sehelai sarung.
+Teks layar menunjukkan jam saja (sejak v5, permintaan Rafi): "02.00" (1), "02.15" (4), "02.30" (6), "02.45" (9), "02.55" (12), "03.00" (15). Penanda tempat dan tahun: "Jalan Tunjungan, Surabaya. Desember 1978." (1), "Lamongan, 1975." (4), "1977." (6), "Pelabuhan Tanjung Perak, awal 1978." (8). Kata kunci subtitle yang bisa ditebalkan: tiga ribu enam ratus detik, perempuan tua, Kasan, baju bayi, Gusti, sehelai sarung.
 
 ## Kartu Ulikan
 
@@ -769,6 +769,7 @@ Belum ada foto arsip Jalan Tunjungan 1970-an atau busana desa Lamongan 1970-an y
 | v2 | 2026-12-04 | Verifikasi Tahap R: album dan tahun lagu Gombloh dihapus dari caption (tidak terverifikasi); usia bayi dalam angka dihapus dari semua prompt; visual dan prompt adegan 12 diubah agar wajah bayi tertutup kain; gerak klip dengan estimasi durasi untuk adegan 1, 3, 15, 17; kartu Ulikan dicek ulang ke PDF Avatara 2017. Narasi tidak berubah | Tidak ada; aset belum dibuat |
 | v3 | 2026-12-04 | Semua prompt ilustrasi ditulis ulang karena hasil Gemini banyak menyimpang: lembar baru `Sumirah Muda` untuk kilas balik (adegan 4–10); deskripsi dan tangan baku Sumirah disamakan dengan lembar yang sudah dibuat (kedua lengan sobek di bawah siku); bayi selalu didekap mendatar di lekuk lengan kiri dengan kain krem, wajah tertutup kain; Sumirah bersimpuh dengan sudut pandang duduk; palet dan latar per adegan (tidak lagi satu kalimat palet babak yang mencampur pagi, malam, dan pelabuhan); kalimat Avoid dipangkas ke unsur yang relevan; lembar Penjual Angsle dirinci; prompt gerak adegan 3 disesuaikan. Narasi tidak berubah | Lembar Kasan dan Penjual Angsle tetap dipakai; lembar Sumirah tetap dipakai dengan panel tangan diperbaiki; lembar Sumirah Muda baru; semua ilustrasi adegan dibuat ulang |
 | v4 | 2026-12-04 | Tanpa bidikan orang pertama (permintaan Rafi): adegan 1, 3, 7, 11, 12, 16 diubah dari bidikan A ke bidikan B, kolom visual dan prompt ditulis ulang, tangan baku dan panel tangan di lembar Sumirah dan Sumirah Muda dihapus, prompt gerak adegan 1 dan 3 disesuaikan. Narasi tidak berubah | Panel tangan lembar Sumirah tidak perlu diperbaiki lagi; ilustrasi adegan 1, 3, 7, 11, 12, 16 memakai prompt v4 |
+| v5 | 2026-12-05 | Teks layar hitungan mundur detik dihapus (permintaan Rafi): adegan 1, 4, 6, 9, 12, 15 kini hanya menampilkan jam (02.00 sampai 03.00); tabel babak ikut disesuaikan. Narasi dan prompt tidak berubah | Hanya teks layar; ilustrasi, klip, narasi tetap |
 
 ## Sumber
 
