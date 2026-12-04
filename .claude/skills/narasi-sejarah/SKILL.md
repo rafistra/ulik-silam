@@ -443,13 +443,14 @@ Gemini menolak prompt yang menggabungkan anak dengan paksaan, ancaman, atau soro
 - Jangan menggabungkan anak dengan kontak fisik yang memaksa (menarik, mendorong, menyeret, mencengkeram), orang dewasa yang mengancam atau mengawasi dengan marah, atau ketakutan dan tangis anak.
 - Jangan menggambarkan tubuh, mulut, atau ekspresi wajah anak secara rinci, dan jangan memakai sudut kamera dari atas ke arah anak.
 - Penolakan atau ejekan disampaikan lewat benda dan jarak, bukan sentuhan: benda yang dikembalikan, anak lain yang berbisik sambil menyeringai dari jauh, sosok dewasa yang menunggu di kejauhan.
+- **Bayi** (pelajaran pov-3600-detik, Desember 2026): tulis "a small baby" tanpa usia dalam angka; bayi didekap mendatar di lekuk lengan pengasuhnya dan ditopang dari bawah, tidak pernah diangkat tegak ke depan atau dipegang di kepala; wajahnya setengah atau seluruhnya tertutup kain atau menghadap dada pengasuhnya; kain bayi dibedakan warna dan coraknya dari kain pengasuh agar tidak menyatu di gambar. Masukkan "holding the baby by the head, the baby held upright or out at arm's length, an oversized toddler-like baby" ke kalimat "Avoid ...".
 - Bila adegannya memuat orang dewasa saja, tambahkan "Only these adults appear." dan "children" ke kalimat "Avoid ...".
 
 **Arah pandang, ekspresi, dan gerak**
 
 - Setiap tokoh diberi arah pandang ke sesuatu di dalam adegan; tidak ada yang menatap kamera kecuali disengaja dan tertulis di kolom visual. Bila tidak disengaja, tulis "characters looking at the camera" di kalimat "Avoid ...".
 - Ekspresi spesifik dari narasi dan tag emosi adegan: alis, mata, mulut, rahang, bahasa tubuh. Hindari kata umum tanpa rincian seperti "serious expression".
-- Gerak dinamis: kata kerja aksi pada satu momen, berat badan bertumpu pada satu sisi, kain, asap, atau api yang ikut bergerak. Variasikan sudut kamera antaradegan. Masukkan "stiff symmetrical poses, characters standing straight and facing forward" ke kalimat "Avoid ...".
+- Gerak dinamis: kata kerja aksi pada satu momen, berat badan bertumpu pada satu sisi, kain, asap, atau api yang ikut bergerak. Variasikan sudut kamera antaradegan. Masukkan "stiff symmetrical poses, characters standing straight and facing forward" ke kalimat "Avoid ...". Pastikan pose dan sudut kamera mungkin secara fisik dan saling cocok: tokoh yang bersimpuh tidak bisa sekaligus memperlihatkan telapak kaki di depannya, dan tokoh yang duduk bersandar tidak "berlutut".
 
 **Peta dan tulisan**
 
@@ -470,6 +471,7 @@ Palet mengikuti identitas Ulik Silam "Pelita & Bayang": dasar gelap, warna tanah
 ### 2B.2 Prompt ilustrasi
 
 - Lembar karakter berlabel `**Lembar karakter · <Nama tokoh>**`, nama persis sama di semua prompt yang merujuknya.
+- **Lembar terpisah untuk penampilan yang berubah besar.** Bila penampilan tokoh berubah jauh di tengah cerita (kilas balik bertahun-tahun, sebelum dan sesudah jatuh miskin, luka berat, penyamaran), buat lembar kedua bernama berbeda (misalnya `Sumirah` untuk masa kini dan `Sumirah Muda` untuk kilas balik), lalu unggah hanya lembar yang sesuai di setiap adegan. Menulis perubahan di prompt saja tidak cukup: Gemini mengikuti gambar acuan, sehingga sobekan, uban, atau gendongan terbawa ke masa lalu. Lembar kedua boleh dibuat dengan mengunggah lembar pertama sebagai acuan wajah ("Use the <Nama> reference image only for her face shape and body ...").
 - Isi prompt lembar karakter: "Character reference sheet of <Nama tokoh>.", deskripsi tokoh baku (persis), tampak depan, samping, dan belakang seluruh badan dalam sikap santai, satu potret wajah tiga perempat, satu panel detail motif kain dan perhiasan, latar polos terang, "Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading", "historically accurate ..." dengan rincian dari riset, kalimat referensi visual bila ada, kalimat "Avoid ..." (anakronisme, teks, label, watermark), satu baris kosong, lalu dua baris Aturan tetap 1.
 - Urutan isi setiap prompt adegan:
   1. "Same character as the <Nama tokoh> reference image." untuk setiap tokoh berlembar karakter yang tampil, dan "Same building as the <Nama> reference image." atau "Same object as the <Nama> reference image." untuk setiap bangunan atau benda berlembar rujukan; untuk tokoh yang tampil sekali, deskripsi tokoh bakunya.
@@ -480,9 +482,9 @@ Palet mengikuti identitas Ulik Silam "Pelita & Bayang": dasar gelap, warna tanah
   6. Detail sejarah dari `### Catatan akurasi visual`, ditulis dengan bentuk, bahan, dan warnanya, bukan hanya namanya.
   7. Cahaya: sumber, arah, dan warna, plus unsur yang bergerak.
   8. "Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading".
-  9. Palet babak.
+  9. Palet dan cahaya adegan itu, diturunkan dari palet babak: sebut hanya waktu, cuaca, dan sumber cahaya yang memang ada di adegan itu. Jangan menyalin kalimat palet babak yang memuat beberapa suasana (misalnya "kabut pagi, pelita, dan terik pelabuhan") ke setiap adegannya, karena Gemini akan menggabungkan semuanya; kalimat "historically accurate ..." juga hanya menyebut latar adegan itu.
   10. "historically accurate ..." dengan rincian era, tempat, pakaian, dan arsitektur dari riset.
-  11. Kalimat "Avoid ...": isi kolom Hindari, unsur berstatus Dihindari, dan yang relevan dari 2B.1, ditambah "extra or malformed hands and fingers, text, watermarks".
+  11. Kalimat "Avoid ...": isi kolom Hindari, unsur berstatus Dihindari, dan yang relevan dari 2B.1, ditambah "extra or malformed hands and fingers, text, watermarks". Kalimat ini hanya memuat unsur yang memang berisiko muncul di adegan itu: daftar anakronisme panjang yang sama di setiap prompt (ponsel, botol plastik, mal, lampu LED) justru bisa memancing generator menggambarnya, jadi tulis anakronisme yang relevan dengan latarnya saja.
   12. Satu baris kosong, lalu dua baris Aturan tetap 1.
 - Setiap unsur di kolom `Bidikan dan visual` adegan itu harus muncul di prompt. Panjang prompt adegan ± 120 sampai 220 kata di luar baris penutup; prompt yang jauh lebih pendek biasanya berarti ada unsur yang hilang.
 - Cara pakai untuk Rafi: buat lembar karakter dulu (simpan dengan nama tokohnya), lalu unggah lembar tokoh yang tampil di setiap adegan. Kerjakan satu babak per percakapan Gemini bila tokohnya banyak, dan minta ubah ke 9:16 bila hasilnya tidak vertikal.
@@ -655,6 +657,7 @@ Alternatif judul: ... / ...
 - [ ] Setiap tokoh di prompt punya gerak, ekspresi, dan arah pandang; tatapan ke kamera hanya di adegan yang menyengajanya.
 - [ ] Setiap prompt dengan figuran punya kalimat pembeda; tidak ada peta bertulisan dan tidak ada kalimat tata letak zona.
 - [ ] Prompt yang memuat anak mengikuti aturan **Anak di prompt** (tanpa usia dalam angka, tanpa paksaan atau ancaman, tanpa sorotan tubuh atau wajah anak, tanpa sudut dari atas).
+- [ ] Bayi di prompt didekap mendatar dan ditopang, wajahnya tertutup kain atau menghadap pengasuh; panel tangan lembar "kamu" sama dengan tangan baku; tokoh yang penampilannya berubah besar punya lembar terpisah; palet dan latar setiap prompt hanya menyebut suasana adegan itu; kalimat "Avoid ..." tidak memuat daftar anakronisme yang tidak relevan.
 - [ ] Jumlah cue sesuai durasi; setiap blok Style of Music memuat durasi target yang sama dengan tabel cue; batas cue di batas babak.
 - [ ] `### Narasi lengkap (ElevenLabs)` ada, satu blok per babak, identik dengan kolom Narasi (dicocokkan dengan skrip setelah `...` penutup paragraf diabaikan), jumlah karakter tercatat.
 - [ ] `### Suara narator` memuat Model, Voice, Stability, dan arahan per babak; tag suara tidak ada di teks layar, kartu Ulikan, judul, caption, atau baris narasi di bagian prompt.
