@@ -4,7 +4,7 @@ Des 4, 2026 · @Rafi
 
 ## Ringkasan konsep
 
-Satu video narasi tentang orang Punan Batu di karst Gunung Batu Benau, Kalimantan Utara. Ceritanya dibuka dengan lagu Latala yang dinyanyikan di ceruk batu, lalu bergerak ke cara hidup berpindah, temuan DNA tentang leluhur yang sangat tua, hutan yang menyusut, dan pengakuan negara yang belum tuntas. **Status: Konsep v1 disetujui 2026-12-04; siap diproduksi lewat pov-produksi.**
+Satu video narasi tentang orang Punan Batu di karst Gunung Batu Benau, Kalimantan Utara. Ceritanya dibuka dengan lagu Latala yang dinyanyikan di ceruk batu, lalu bergerak ke cara hidup berpindah, temuan DNA tentang leluhur yang sangat tua, hutan yang menyusut, dan pengakuan negara yang belum tuntas. **Status: Konsep v2 (2026-12-04): estimasi durasi gerak klip ditambahkan; sedang diproduksi lewat pov-produksi.**
 
 | Keputusan | Isi |
 | --- | --- |
@@ -15,7 +15,7 @@ Satu video narasi tentang orang Punan Batu di karst Gunung Batu Benau, Kalimanta
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
 | Jumlah ilustrasi | 15 ilustrasi adegan + 3 lembar (Nenek Penyanyi, Lelaki Pemburu, lembar rujukan Ceruk Batu Benau); 4 adegan opsional dijadikan klip gerak (1, 7, 12, 15) |
-| Versi | v1 · 2026-12-04 |
+| Versi | v2 · 2026-12-04 |
 | Lapisan | Sejarah |
 | Latar | Gunung Batu Benau, Kalimantan Utara |
 | Format | Narasi · pencerita |
@@ -193,10 +193,11 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 1:** hook; api, asap, dan bibir yang bergerak pelan menghidupkan pembuka tanpa mengubah wajah.
+**Gerak klip · Adegan 1:** hook; api, asap, dan bibir yang bergerak pelan menghidupkan pembuka tanpa mengubah wajah. Durasi: adegan ±9 dtk, klip 8 dtk; frame terakhir ditahan ±1 dtk.
 
 ```
 The hearth fire flickers and leans, thin smoke curls up toward the blackened rock ceiling; the old woman's lips move slowly as she sings and her shoulders rise with a breath. Very slow camera push-in toward the fire.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
@@ -279,10 +280,11 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 7:** gerak api obor, asap, dan lebah memberi rasa ketinggian tanpa memindahkan tubuh pemanjat.
+**Gerak klip · Adegan 7:** gerak api obor, asap, dan lebah memberi rasa ketinggian tanpa memindahkan tubuh pemanjat. Durasi: adegan ±14 dtk, klip 8 dtk; frame terakhir ditahan ±6 dtk, jadi geraknya dibuat pelan dan merata.
 
 ```
 The torch flame flickers and trails smoke upward, sparks drift, a few bees circle near the honeycomb; the climber shifts his grip slightly on the rattan line. Very slow upward tilt of the camera.
+An 8-second clip: slow, even motion that continues to the last frame without stopping abruptly, with the key movement in the first 2 to 3 seconds.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
@@ -351,10 +353,11 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 12:** momen hening; hanya api dan napas yang bergerak.
+**Gerak klip · Adegan 12:** momen hening; hanya api dan napas yang bergerak. Durasi: adegan ±12 dtk, klip 8 dtk; frame terakhir ditahan ±4 dtk.
 
 ```
 The embers pulse softly and a thin line of smoke rises; the two singers breathe slowly and the old woman's lips move faintly. Static camera.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
@@ -397,10 +400,11 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 15:** penutup; kabut dan bara yang meredup menutup video dengan tenang.
+**Gerak klip · Adegan 15:** penutup; kabut dan bara yang meredup menutup video dengan tenang. Durasi: adegan ±10 dtk ditambah 3,5 dtk di bawah kartu Ulikan (±13,5 dtk), klip 8 dtk; frame terakhir ditahan ±5,5 dtk, jadi geraknya dibuat pelan dan merata.
 
 ```
 Mist drifts slowly through the forest outside, the last embers glow and fade, a faint curl of smoke rises. Very slow camera pull-back.
+An 8-second clip: slow, even motion that continues to the last frame without stopping abruptly, with the key movement in the first 2 to 3 seconds.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
@@ -698,6 +702,12 @@ Ditemukan juga: klaim genetika (adegan 9–10) dan sebagian besar etnografi bers
 4. Suno: 3 cue; SFX dari pustaka sesuai tabel.
 5. Sebelum tayang: **cek situs Kemenhut apakah SK hutan adat Punan Batu Benau Sajau sudah terbit**. Bila sudah, adegan 14, teks layar, dan caption harus direvisi lewat Tahap R.
 6. Produksi lewat skill pov-produksi.
+
+### Riwayat revisi
+
+| Versi | Tanggal | Perubahan | Dampak ke produksi |
+| --- | --- | --- | --- |
+| v2 | 2026-12-04 | Estimasi durasi (durasi adegan, panjang klip, lama frame terakhir ditahan) di baris Gerak klip adegan 1, 7, 12, 15, dan kalimat waktu di prompt geraknya | Tidak ada; belum ada klip yang dibuat |
 
 ## Sumber
 

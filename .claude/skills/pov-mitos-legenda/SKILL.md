@@ -432,14 +432,19 @@ Aspect ratio: 9:16
 Sebagian adegan boleh dijadikan klip video pendek dari ilustrasinya sendiri (image-to-video: Google Flow, Frames to Video, ilustrasi adegan sebagai frame awal). Wajah, busana, dan latar sudah terkunci di frame awal, jadi konsistensi tetap terjaga; prompt hanya menambah gerak.
 
 - Pilih paling banyak 4 adegan per video, hanya bila gerak menambah sesuatu: adegan 1 (hook), puncak atau kejutan, dan satu momen suasana. Adegan dengan banyak tokoh, tokoh yang harus berjalan jauh atau menoleh penuh, gerak tangan rumit, teks di gambar, atau peta animasi tetap gambar.
-- Tulis tepat di bawah blok prompt adegan itu: baris `**Gerak klip · Adegan <n>:** <alasan singkat dalam Bahasa Indonesia>` diikuti satu blok kode prompt gerak.
+- Tulis tepat di bawah blok prompt adegan itu: baris `**Gerak klip · Adegan <n>:** <alasan singkat dalam Bahasa Indonesia>. Durasi: adegan ±<d> dtk, klip <k> dtk<; frame terakhir ditahan ±<h> dtk>.` diikuti satu blok kode prompt gerak. Cara menghitung durasinya ada di butir **Estimasi durasi klip** di bawah.
 - Prompt gerak dalam bahasa Inggris, 2 sampai 4 kalimat, dan hanya menjelaskan gerak, bukan isi gambar (menjelaskan ulang isi gambar membuat generator menggambar ulang dan detail bergeser). Urutannya:
   1. Gerak unsur kecil: api, asap, kabut, kain, rambut, air, daun, hujan, debu, kedip mata, napas, bibir yang bergerak pelan.
   2. Gerak tokoh yang kecil dan sesuai naskah (menunduk, mengangkat tangan sedikit, menoleh sedikit); bidikan A: tangan "kamu" bergerak pelan di tempatnya.
   3. Kamera: satu gerak pelan (very slow push-in, slight pan, static). Ken Burns di Remotion tetap berjalan di atas klip, jadi kamera di klip jangan cepat.
-  4. Momen kunci di 2 sampai 3 detik pertama, karena hanya sepanjang adegan yang terlihat.
+  4. Waktu: satu kalimat yang menyebut panjang klip dan iramanya sesuai **Estimasi durasi klip**, misalnya "An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds." Momen kunci tetap di 2 sampai 3 detik pertama, karena hanya sepanjang adegan yang terlihat.
   5. Kalimat penjaga, persis: "Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing."
 - Prompt gerak tidak memakai baris penutup Gemini (Aturan tetap 1 hanya untuk prompt ilustrasi).
+- **Estimasi durasi klip** (sejak 4 Desember 2026):
+  - Durasi adegan = rentang kolom Waktu adegan itu, yang sudah memuat jeda. Di adegan terakhir tambahkan 3,5 dtk, karena klip berlanjut di bawah kartu penutup. Angka ini perkiraan; durasi akhir mengikuti rekaman narasi.
+  - Panjang klip: Frames to Video di Flow menawarkan beberapa pilihan panjang (saat ditulis 4, 6, dan 8 dtk; cek di aplikasi karena bisa berbeda per model). Pilih yang terpendek tetapi tidak lebih pendek dari durasi adegan. Bila adegan lebih dari 8 dtk, pilih 8 dtk: pov-produksi menahan frame terakhir selama sisa adegan sementara Ken Burns tetap berjalan. Tulis lamanya frame ditahan (durasi adegan dikurangi panjang klip).
+  - Bila frame ditahan lebih dari ±4 dtk, buat gerak yang pelan dan merata sepanjang klip dan hindari gerak yang berhenti mendadak di akhir, supaya peralihan ke frame diam tidak terasa. Extend di Flow boleh dipakai bila tersedia di paket Rafi.
+  - Panjang klip yang sama ditulis di kalimat Waktu prompt dan di baris `Gerak klip`.
 - **Tanpa watermark.** Klip yang dipakai tidak boleh memuat watermark, logo, atau tulisan apa pun, termasuk tanda generator di pojok. Kalimat penjaga sudah melarangnya, tetapi watermark yang dipasang aplikasi (misalnya Veo di paket tertentu) tidak bisa dicegah lewat prompt: buat klip di paket atau alat yang tidak memasang watermark terlihat. Bila tetap ada, klip itu tidak dipakai dan adegannya tetap gambar (pov-produksi memeriksanya sebelum render).
 - Cara pakai untuk Rafi: buat ilustrasi adegan dulu sampai disetujui, unggah sebagai frame awal di Flow, tempel prompt gerak, lalu pilih hasil yang wajah dan busananya tidak berubah. Klip yang wajahnya bergeser ditolak walaupun geraknya bagus; adegan itu tetap gambar.
 
@@ -447,6 +452,7 @@ Contoh:
 
 ```
 The oil lamp flame flickers and leans in a faint draft, thin smoke curling upward; the old woman's lips move in a silent prayer and her sleeve stirs slightly. Very slow camera push-in toward her face.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
