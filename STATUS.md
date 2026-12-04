@@ -20,7 +20,7 @@ Diperbarui: 2026-12-04 · 85 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| narasi-punan-batu | Lagu Terakhir dari Ceruk Batu Benau (judul kerja) | Narasi | Sejarah | - | - | - |
+| narasi-punan-batu | Bahasa yang Hanya Dinyanyikan di Ceruk Batu Benau | Narasi | Sejarah | - | - | - |
 
 ### Naskah terverifikasi
 

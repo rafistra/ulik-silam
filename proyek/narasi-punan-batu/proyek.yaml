@@ -1,4 +1,4 @@
-judul: "Lagu Terakhir dari Ceruk Batu Benau (judul kerja)"
+judul: "Bahasa yang Hanya Dinyanyikan di Ceruk Batu Benau"
 slug: narasi-punan-batu
 format: Narasi
 lapisan: ["Sejarah"]
@@ -10,7 +10,7 @@ platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: ""
 merek: null
 adegan: 15
-lembar_karakter: []
+lembar_karakter: ["Nenek Penyanyi", "Lelaki Pemburu", "Ceruk Batu Benau"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
 render: ""
 tanggal_render: null
@@ -18,4 +18,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Tahap 2A (naskah dan verifikasi) selesai 2026-12-04, menunggu persetujuan Rafi. Cek status SK hutan adat di situs Kemenhut sebelum tayang."
+catatan: "Tahap 2B (visual, audio, kartu Ulikan, caption) selesai 2026-12-04, menunggu persetujuan Rafi. Cek status SK hutan adat di situs Kemenhut sebelum tayang."
