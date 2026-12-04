@@ -24,7 +24,7 @@ Seorang ibu muda dari Lamongan melewati satu jam, pukul dua sampai pukul tiga di
 | Benang merah | Hitung mundur 3600 → 0 detik. Waktu terasa tanpa ujung saat badan menggigil; doa yang tidak minta rumah dijawab oleh sehelai sarung dari orang asing. |
 | Dipilih karena | Alur B (satu jam dengan kilas balik) memberi variasi visual dan alasan emosional; akhir "secercah cahaya" membedakannya dari konsep doa Kramat Tunggak. |
 | Asumsi | Malam cerita: Desember 1978 (musim hujan), hujan baru reda. "Kamu" lahir ±1953, menikah 1975, Kasan berangkat 1977, kamu menyusul awal 1978 dalam keadaan hamil tua, bayi lahir di Surabaya. Nasib Kasan dibiarkan tak terjawab. |
-| Versi | v3 · 2026-12-04 |
+| Versi | v4 · 2026-12-04 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -39,7 +39,7 @@ Ilustrasi vektor detail. Masa kini (babak 1, adegan 11–17) berlangsung di empe
 | 5 Tangis yang berhenti | Tegang, lalu lega dan pasrah | Nila pekat, hitam, satu kuning kecil | Satu lampu jalan redup |
 | 6 Sehelai sarung | Hangat kecil di tengah dingin | Nila, kuning lampu, jingga tungku, uap putih | Lampu jalan dan bara tungku arang |
 
-**Bidikan.** Bidikan A (adegan 1, 3, 7, 11, 12, 16) memperlihatkan lengan "kamu" masuk dari tepi bawah bingkai, ditekuk dekat tubuh. Bayi selalu didekap mendatar di lekuk lengan kiri dan ditopang dari bawah, tidak pernah diangkat ke depan atau dipegang di kepala; wajahnya setengah atau seluruhnya tertutup kain. Di masa kini Sumirah selalu bersimpuh (timpuh, kaki dilipat ke samping) bersandar ke pintu lipat toko, jadi bidikan A di emper diambil dari sudut pandang duduk. Bidikan B memakai bidikan sedang atau sedang-lebar dengan wajah di sekitar tengah. Adegan berteks layar (1, 4, 6, 8, 9, 12, 15) punya ruang alami di atas: langit malam di atas atap toko, langit sore desa, kabut, langit di atas kapal, dinding papan.
+**Bidikan.** Khusus video ini tidak ada bidikan orang pertama (permintaan Rafi, v4): semua adegan memakai bidikan B, dan "kamu" tampil sebagai Sumirah yang dilihat dari luar; narasi tetap orang kedua. Bayi selalu didekap mendatar di lekuk lengan kiri dan ditopang dari bawah, tidak pernah diangkat ke depan atau dipegang di kepala; wajahnya setengah atau seluruhnya tertutup kain. Di masa kini Sumirah selalu bersimpuh (timpuh, kaki dilipat ke samping) bersandar ke pintu lipat toko, kecuali adegan 11 (berdiri di depan etalase). Bidikan memakai jarak sedang atau sedang-lebar dengan wajah di sekitar tengah, ditambah variasi: dari permukaan lantai (adegan 3), dari balik bahu (adegan 11), dan dekat (adegan 12). Adegan berteks layar (1, 4, 6, 8, 9, 12, 15) punya ruang alami di atas: langit malam di atas atap toko, langit sore desa, kabut, langit di atas kapal, dinding papan.
 
 **Tokoh berlembar karakter.** Sumirah ("kamu" di masa kini, Desember 1978; nama hanya untuk lembar dan prompt, tidak disebut di narasi) tampil di adegan 1–3 dan 11–17. Sumirah Muda (orang yang sama di kilas balik 1975–1978: kebaya utuh berlengan panjang, sanggul rapi, tanpa uban, cincin kawin) tampil di adegan 4–10; usia, kehamilan, dan kebaya yang mulai lusuh ditulis di prompt. Lembar dipisah karena satu lembar berkebaya robek membuat Gemini membawa sobekan, gendongan, dan wajah lelah ke kilas balik. Kasan tampil di adegan 4–6, dan Penjual Angsle di adegan 15–16 (di adegan 17 hanya siluet kecil). Bayi tidak diberi lembar; deskripsinya baku di setiap prompt.
 
@@ -67,18 +67,6 @@ Kasan, a 26-year-old Javanese farmer from a village in Lamongan, East Java, in t
 Penjual Angsle, an elderly Javanese street vendor in late-1970s Surabaya, in his late sixties. Thin and slightly stooped, deeply wrinkled dark-brown skin, grey stubble, a gentle face with drooping eyelids and a few missing teeth, short white hair under a faded black peci (a brimless velvet cap). He wears a loose white singlet under an open, worn grey short-sleeved shirt, a maroon-and-green checked woven sarong tied at the waist over knee-length black shorts, and dark rubber flip-flops. His wares hang from a bamboo shoulder pole (pikulan): at one end a steaming aluminium pot on a small clay charcoal stove, at the other a small wooden cabinet with stacked white enamel bowls and spoons. He moves slowly and quietly, with an unhurried, kindly patience.
 ```
 
-**Tangan baku · Sumirah** (adegan 1, 3, 11, 12, 16; kedua lengan kebaya sobek di bawah siku, sama seperti lembar Sumirah)
-
-```
-Hands and forearms of a 25-year-old Javanese village woman: thin wrists, sun-darkened light-brown skin, rough calloused palms and fingertips, short uneven broken nails, slightly swollen knuckles from washing clothes, no rings or jewelry, both forearms bare below the ragged, frayed ends of the torn faded indigo-blue kebaya sleeves, which end just below the elbows
-```
-
-**Tangan baku · Sumirah Muda** (adegan 7, tahun 1977, cincin kawin masih dipakai)
-
-```
-Hands and forearms of a 24-year-old Javanese village woman: thin wrists, sun-darkened light-brown skin, slightly rough palms from farm work, short clean nails, a thin plain gold wedding ring on the right ring finger, the neat cuffs of an indigo-blue cotton kebaya reaching the wrists
-```
-
 **Bayi baku:** "a small baby girl with a round face and wisps of black hair, wrapped snugly in the worn cream cotton selendang". Kain bayi sengaja dibedakan dari jarik cokelat Sumirah agar Gemini tidak menyatukan keduanya. Adegan 16–17: terbungkus sarung kotak-kotak merah marun dan hijau milik Penjual Angsle. Adegan 9: bayi baru lahir berbalut kain krem pudar. Usia bayi tidak ditulis dalam angka, dan wajah bayi tidak disorot (tertutup kain atau menghadap dada ibunya).
 
 **Figuran.** Dua lelaki pulang larut (adegan 2): paruh baya berperut buncit berkemeja kotak-kotak lengan pendek dan bercelana cutbray, serta pemuda kurus berkaus garis-garis. Tetangga di pernikahan (adegan 4): perempuan tua berkebaya polos dengan kerudung tipis yang disampirkan sehingga rambut dan leher masih terlihat, lelaki tua berpeci dan bersarung. Penumpang truk (adegan 6): lelaki desa bersinglet, bertopi, atau berikat kepala. Kuli pelabuhan (adegan 8): beragam usia dan perawakan, bersinglet atau bertelanjang dada, handuk di leher dan ikat kepala kain. Pemilik kamar (adegan 10): perempuan paruh baya gemuk berdaster bunga pudar, rambut disanggul. Figuran tidak memakai kebaya biru nila dan jarik Sendang milik Sumirah, kemeja putih dan sarung biru-cokelat milik Kasan, atau sarung marun-hijau dan peci milik Penjual Angsle.
@@ -92,7 +80,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Templat prompt adegan:** "Same character as the <Nama> reference image." (atau "The viewer is Sumirah ..." untuk bidikan A), bidikan dan suasana, tangan baku untuk bidikan A, gerak, ekspresi, dan arah pandang setiap tokoh, figuran beserta pembedanya, "Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading", palet babak, keterangan "historically accurate ...", kalimat "Avoid ...", lalu penutup prompt.
+**Templat prompt adegan:** "Same character as the <Nama> reference image." untuk setiap tokoh berlembar yang tampil, bidikan dan suasana, gerak, ekspresi, dan arah pandang setiap tokoh, figuran beserta pembedanya, "Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading", palet dan latar adegan itu, keterangan "historically accurate ...", kalimat "Avoid ...", lalu penutup prompt.
 
 ## Struktur alur
 
@@ -117,9 +105,9 @@ Garis batas durasi: narasi selesai ±2:44, ditambah 3,5 detik kartu Ulikan, seki
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0:00–0:10 | A. Malam selepas hujan, emper toko di Jalan Tunjungan. Lantai tegel basah memantulkan lampu jalan kuning; pintu-pintu toko tertutup rapat. Dari sudut pandang duduk, kedua lengan "kamu" mendekap bayi mendatar di pangkuan; bayi terbungkus kain gendongan krem lusuh, wajahnya setengah tertutup kain. Langit gelap di atas deretan atap toko. | [whispers] Satu jam itu tiga ribu enam ratus detik. [sad] Malam ini, di emper toko yang basah, kamu akan merasakan setiap detiknya. | Jalan Tunjungan, Surabaya. Desember 1978. / 02.00 · 3600 detik | Tetes air dari talang, tangis bayi pelan. |
+| 1 | 0:00–0:10 | B. Malam selepas hujan, emper toko di Jalan Tunjungan. "Kamu" bersimpuh bersandar ke pintu lipat toko yang tertutup, mendekap bayi mendatar di lekuk lengan kiri; bayi terbungkus kain gendongan krem lusuh, wajahnya setengah tertutup kain. Lantai tegel basah memantulkan lampu jalan kuning. Langit gelap di atas deretan atap toko. | [whispers] Satu jam itu tiga ribu enam ratus detik. [sad] Malam ini, di emper toko yang basah, kamu akan merasakan setiap detiknya. | Jalan Tunjungan, Surabaya. Desember 1978. / 02.00 · 3600 detik | Tetes air dari talang, tangis bayi pelan. |
 | 2 | 0:10–0:20 | B. "Kamu" bersimpuh di emper, punggung bersandar ke pintu toko yang tertutup, bayi di dada. Wajah cekung dan rambut kusut membuatnya tampak jauh lebih tua dari 25 tahun; kebaya satu-satunya robek, lengannya sobek di bawah siku dan kainnya melorot dari satu bahu, tetapi dada tetap tertutup. Dua lelaki pulang larut lewat di trotoar; satu melirik sekilas, lalu terus berjalan. | [calm] Umurmu dua puluh lima. [sad] Tapi setiap orang yang lewat melihat perempuan tua. [resigned] Ada yang memanggilmu "Mbok", lalu berlalu tanpa menoleh. | - | Langkah sepatu di trotoar basah, sisa percakapan orang lewat. |
-| 3 | 0:20–0:30 | A. Bidikan ke bawah: kaki "kamu" bersandal jepit yang talinya putus, tinggal separuh; lengan bawah telanjang karena lengan kebaya sudah sobek di bawah siku. Tangan menyelipkan ujung kain gendongan ke tubuh bayi yang terbungkus. Jauh di ujung jalan, seekor anjing kurus di bawah lampu. | [sad] Baju di badanmu satu-satunya. [sad] Sandalmu tinggal separuh. [tense] Di ujung jalan, seekor anjing melolong... [whispers] dan angin selepas hujan menembus kainmu. | - | Lolong anjing di kejauhan, angin. |
+| 3 | 0:20–0:30 | B. Bidikan rendah dari permukaan lantai: di depan, kaki "kamu" bersandal jepit yang talinya putus, tinggal separuh; di belakangnya "kamu" bersimpuh, menyelipkan ujung kain gendongan ke tubuh bayi, ujung lengan kebaya yang sobek berkibar. Jauh di ujung jalan, seekor anjing kurus di bawah lampu. | [sad] Baju di badanmu satu-satunya. [sad] Sandalmu tinggal separuh. [tense] Di ujung jalan, seekor anjing melolong... [whispers] dan angin selepas hujan menembus kainmu. | - | Lolong anjing di kejauhan, angin. |
 
 ### Babak 2: Lamongan
 
@@ -133,7 +121,7 @@ Garis batas durasi: narasi selesai ±2:44, ditambah 3,5 detik kartu Ulikan, seki
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 6 | 0:51–1:01 | B. **Kilas balik** Pagi berkabut di pinggir jalan desa. Kasan memanjat bak truk yang penuh orang dan karung, menoleh dan melambai. "Kamu" berdiri di tepi jalan, satu tangan di perut. | [sad] Pukul setengah tiga, bayimu merengek. [calm] Kamu ingat pagi Kasan menumpang truk ke kota. [whispers] Saat itu, di perutmu sudah ada anak kalian. | 02.30 · 1800 detik / 1977. | Mesin truk menyala, debu. |
-| 7 | 1:01–1:10 | A. **Kilas balik** Malam di rumah bambu, cahaya pelita minyak. Tangan "kamu" memegang selembar surat pendek bertulisan tangan miring-miring; amplop lusuh di pangkuan. | [calm] Mula-mula ada kabar, dititipkan orang sekampung. [sad] Lalu datang satu surat pendek, tulisannya miring-miring. [resigned] Lalu tidak ada apa-apa lagi. | - | Jangkrik, nyala pelita. |
+| 7 | 1:01–1:10 | B. **Kilas balik** Malam di rumah bambu, cahaya pelita minyak. "Kamu" duduk di depan meja kayu membaca selembar surat pendek bertulisan tangan miring-miring; amplop lusuh di pangkuan, cincin kawin di tangan kanan. | [calm] Mula-mula ada kabar, dititipkan orang sekampung. [sad] Lalu datang satu surat pendek, tulisannya miring-miring. [resigned] Lalu tidak ada apa-apa lagi. | - | Jangkrik, nyala pelita. |
 | 8 | 1:10–1:21 | B. **Kilas balik** Siang terik di Pelabuhan Tanjung Perak. "Kamu" hamil tua, berkebaya lusuh, menyodorkan secarik kertas kepada kuli angkut yang memikul karung; kuli itu menggeleng tanpa berhenti berjalan. Kapal dan derek di latar. | [nervous] Kamu menyusul ke Surabaya dengan perut besar. [sad] Di pelabuhan, kamu bertanya pada setiap kuli. [sad] Tak seorang pun kenal nama Kasan. | Pelabuhan Tanjung Perak, awal 1978. | Riuh pelabuhan, peluit kapal. |
 
 ### Babak 4: Kamar sewaan
@@ -142,13 +130,13 @@ Garis batas durasi: narasi selesai ±2:44, ditambah 3,5 detik kartu Ulikan, seki
 | --- | --- | --- | --- | --- | --- |
 | 9 | 1:21–1:30 | B. **Kilas balik** Kamar sewaan sempit berdinding papan di sebuah kampung. "Kamu" duduk menggendong bayi merah; di sampingnya ember dan tumpukan cucian orang. | [calm] Pukul tiga kurang seperempat. [calm] Anakmu lahir di kamar sewaan, di sebuah kampung. [sad] Kamu mencuci baju orang untuk membayarnya. | 02.45 · 900 detik | Tangis bayi baru lahir, air diperas. |
 | 10 | 1:30–1:39 | B. **Kilas balik** Sore mendung. "Kamu" melangkah keluar dari pintu kamar sewaan, menggendong bayi dan satu buntelan kain. Di ambang pintu, pemilik kamar, perempuan paruh baya, menatap lantai dengan wajah serba salah. | [sad] Tapi cucian makin sepi, sewa makin menunggak. [resigned] Sebulan lalu, kamu keluar membawa satu buntelan... [sad] dan bayimu. | - | Pintu kayu ditutup pelan. |
-| 11 | 1:39–1:50 | A. Kembali ke emper. Telapak tangan "kamu" menempel di kaca etalase toko yang gelap. Di baliknya, sebuah baju bayi merah jambu berenda tergantung sendiri di gantungan kayu; pantulan wajah lelah samar di kaca. | [calm] Kini kamu di emper ini. [sad] Di balik kaca, baju bayi merah jambu. [whispers] Kacanya setipis jari... [sad] tapi baju itu lebih jauh dari bulan. | - | Dengung lampu jalan, hujan sisa menetes. |
+| 11 | 1:39–1:50 | B. Kembali ke emper. Bidikan dari balik bahu: "kamu" berdiri menempelkan telapak tangan di kaca etalase toko yang gelap, bayi di dada. Di baliknya, sebuah baju bayi merah jambu berenda tergantung sendiri di gantungan kayu; pantulan wajah lelah samar di kaca. | [calm] Kini kamu di emper ini. [sad] Di balik kaca, baju bayi merah jambu. [whispers] Kacanya setipis jari... [sad] tapi baju itu lebih jauh dari bulan. | - | Dengung lampu jalan, hujan sisa menetes. |
 
 ### Babak 5: Tangis yang berhenti
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 1:50–1:59 | A. Gendongan kain krem yang diam di dada "kamu"; wajah bayi tertutup lipatan kain. Ujung jari "kamu" yang gemetar menyelinap di tepi kain menuju pipinya. | [tense] Lalu kamu sadar: tangis di dadamu sudah lama berhenti. [nervous] Kamu menepuk pipinya yang dingin. [nervous] Sekali. [crying] Dua kali. | 02.55 · 300 detik | Sunyi; detak jam dari dalam toko. |
+| 12 | 1:50–1:59 | B. Bidikan dekat: "kamu" bersimpuh di sudut emper yang gelap, menatap gendongan kain krem yang diam di lengan kiri; wajah bayi tertutup lipatan kain. Ujung jari tangan kanan yang gemetar menyelinap di tepi kain menuju pipinya; wajah "kamu" membeku ketakutan. | [tense] Lalu kamu sadar: tangis di dadamu sudah lama berhenti. [nervous] Kamu menepuk pipinya yang dingin. [nervous] Sekali. [crying] Dua kali. | 02.55 · 300 detik | Sunyi; detak jam dari dalam toko. |
 | 13 | 1:59–2:08 | B. **Momen hening** Bayi menggeliat dan menangis kecil. "Kamu" mendekapnya erat ke dada, menunduk, air mata jatuh; bahunya berguncang. | [whispers] Ia menggeliat... [crying] lalu menangis lagi. [sad] Belum pernah kamu sebahagia itu mendengar anakmu menangis. | - | Tangis bayi kecil; musik turun. |
 | 14 | 2:08–2:16 | B. "Kamu" menengadah ke langit gelap di atas atap toko, bibir bergerak berdoa, bayi didekap di dada. Lampu jalan menyala redup di belakangnya. | [sad] Kamu menengadah. [whispers] Gusti, aku tidak minta rumah. [whispers] Cukup jangan biarkan anak ini kedinginan... [sad] seperti ibunya. | - | Angin, sunyi. |
 
@@ -157,7 +145,7 @@ Garis batas durasi: narasi selesai ±2:44, ditambah 3,5 detik kartu Ulikan, seki
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 15 | 2:16–2:25 | B. Seorang lelaki tua kurus memikul pikulan berasap (panci di satu sisi, mangkuk di sisi lain) berhenti di depan emper, menurunkan pikulannya, menatap bayi di pelukan "kamu". | [calm] Lalu terdengar pikulan berderit, dan uap hangat dari panci. [curious] Lelaki tua penjual angsle, pulang larut, berhenti di depanmu. | 03.00 · 0 detik | Pikulan berderit, panci berdenting. |
-| 16 | 2:25–2:35 | A. Tangan "kamu" menerima semangkuk angsle beruap. Di pangkuan, bayi kini terbungkus sarung kotak-kotak. Di depan, lelaki tua itu sudah memanggul pikulannya lagi, berbalik pergi. | [calm] Tanpa bertanya, ia melepas sarungnya dan menyelimutkannya ke tubuh anakmu. [sad] Lalu semangkuk angsle hangat... [whispers] dan ia pergi. | - | Mangkuk diletakkan, langkah menjauh. |
+| 16 | 2:25–2:35 | B. "Kamu" bersimpuh memegang semangkuk angsle beruap dengan kedua tangan, menatap ke arah lelaki tua itu dengan mata basah. Di pangkuan, bayi kini terbungkus sarung kotak-kotak. Beberapa langkah di depan, lelaki tua itu sudah memanggul pikulannya lagi, berbalik pergi. | [calm] Tanpa bertanya, ia melepas sarungnya dan menyelimutkannya ke tubuh anakmu. [sad] Lalu semangkuk angsle hangat... [whispers] dan ia pergi. | - | Mangkuk diletakkan, langkah menjauh. |
 | 17 | 2:35–2:44 | B. Bidikan lebar dari seberang jalan: emper toko yang sepi di bawah lampu kuning, "kamu" bersimpuh mendekap bayi bersarung; uap tipis dari mangkuk. Di ujung jalan, siluet penjual angsle menjauh. | [calm] Tiga ribu enam ratus detik sudah lewat. [calm] Kamu memang tidak minta rumah. [whispers] Malam itu, doamu dijawab dengan sehelai sarung. | - | Langkah menjauh, sunyi. |
 
 ## Prompt ilustrasi untuk Gemini
@@ -171,7 +159,7 @@ Cara pakai: buat empat lembar karakter dulu dan simpan dengan namanya: `Sumirah`
 ```
 Character reference sheet of Sumirah.
 Sumirah, a 25-year-old Javanese village woman from Lamongan, East Java, homeless in Surabaya in December 1978, worn out and looking older than her age. Small and thin, sun-darkened light-brown skin, a narrow hollow-cheeked oval face with faint early lines around the eyes and mouth, tired dark-brown eyes with shadows beneath, thick straight eyebrows, a small flat nose, dry cracked lips. Black hair with a few loose strands falling across her face, pulled back into a messy low bun. She wears an old, faded, stained indigo-blue cotton kebaya kutubaru (a short front-opening blouse with a rectangular centre panel and small cloth-covered buttons): both sleeves are torn off raggedly just below the elbows, leaving both forearms bare; the left shoulder seam is split so the cloth slips off her left shoulder; a few long rips cross the back; the front stays buttoned and fully covers her chest. A faded brown batik jarik wrapped as an ankle-length skirt, patterned with cream birds, leaves and orchids over a dotted fill in the Lamongan Sendang coastal style. A long worn cream cotton selendang slung over her right shoulder and knotted at the chest as a baby sling. Worn dark rubber flip-flops, the left one with a broken strap. No jewelry. She carries herself with her shoulders hunched forward protectively and moves slowly, as if saving her strength.
-Full-body front view, side view and back view in a relaxed natural standing pose with the sling empty, one three-quarter face portrait, and one detail panel of the batik jarik pattern, the torn kebaya sleeve and the broken flip-flop, plus one first-person panel looking down at her own hands and forearms resting on her lap, as seen through her own eyes: Hands and forearms of a 25-year-old Javanese village woman: thin wrists, sun-darkened light-brown skin, rough calloused palms and fingertips, short uneven broken nails, slightly swollen knuckles from washing clothes, no rings or jewelry, both forearms bare below the ragged, frayed ends of the torn faded indigo-blue kebaya sleeves, which end just below the elbows.
+Full-body front view, side view and back view in a relaxed natural standing pose with the sling empty, one three-quarter face portrait, and one detail panel of the batik jarik pattern, the torn kebaya sleeve and the broken flip-flop.
 Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1970s East Java village clothing.
 Avoid modern hijab, sexualized framing, modern clothing, parang batik pattern, text, labels, watermarks.
 
@@ -185,7 +173,7 @@ Aspect ratio: 9:16
 Character reference sheet of Sumirah Muda.
 Use the Sumirah reference image only for her face shape and body; she is a few years younger and healthier, and her clothes are clean and intact.
 Sumirah Muda, a Javanese village woman from Lamongan, East Java, between 1975 and 1978, aged 22 to 25, before she became homeless. Small and slim, sun-darkened light-brown skin, a narrow oval face with fuller cheeks, bright dark-brown eyes, thick straight eyebrows, a small flat nose, soft lips, no grey hair. Black hair combed smoothly back into a neat low sanggul bun. She wears a clean, intact indigo-blue cotton kebaya kutubaru (a short front-opening blouse with a rectangular centre panel and small cloth-covered buttons) with long sleeves reaching the wrists with neat cuffs, a brown batik jarik wrapped as an ankle-length skirt, patterned with cream birds, leaves and orchids over a dotted fill in the Lamongan Sendang coastal style, and dark rubber flip-flops. A thin plain gold wedding ring on her right ring finger; no other jewelry, no sling. She carries herself quietly and modestly, often with her hands folded in front of her.
-Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter face portrait, and one detail panel of the batik jarik pattern and the kebaya cuff, plus one first-person panel looking down at her own hands and forearms resting on her lap, as seen through her own eyes: Hands and forearms of a 24-year-old Javanese village woman: thin wrists, sun-darkened light-brown skin, slightly rough palms from farm work, short clean nails, a thin plain gold wedding ring on the right ring finger, the neat cuffs of an indigo-blue cotton kebaya reaching the wrists.
+Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter face portrait, and one detail panel of the batik jarik pattern and the kebaya cuff.
 Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1970s East Java village clothing.
 Avoid torn clothing, a baby sling, grey hair, modern hijab, modern clothing, parang batik pattern, text, labels, watermarks.
 
@@ -224,12 +212,12 @@ Aspect ratio: 9:16
 **Adegan 1 · Narasi (0:00–0:10):** Satu jam itu tiga ribu enam ratus detik. Malam ini, di emper toko yang basah, kamu akan merasakan setiap detiknya.
 
 ```
-The viewer is Sumirah: the hands and forearms in the foreground match the first-person panel of the Sumirah reference image.
-Close-medium shot from a low sitting viewpoint on the wet tiled terrace (emper) of a closed shop on Jalan Tunjungan after midnight, just after the rain. The viewer sits on the floor with her back against a closed folding iron shutter and looks down at the baby in her lap; beyond the lap, the wet terrace tiles and the empty street at floor level, puddles reflecting a single sodium-yellow street lamp, a dark night sky above the shop rooftops.
-First-person point of view. Hands and forearms of a 25-year-old Javanese village woman: thin wrists, sun-darkened light-brown skin, rough calloused palms and fingertips, short uneven broken nails, slightly swollen knuckles from washing clothes, no rings or jewelry, both forearms bare below the ragged, frayed ends of the torn faded indigo-blue kebaya sleeves, which end just below the elbows. Both arms enter from the bottom edge of the frame, bent at the elbows and held close to the body. The baby lies almost horizontally across the lap and against the chest, cradled in the crook of the left arm, the left hand supporting her back from below; the right hand pulls the edge of the cloth up over her shoulders.
-The baby is a small baby girl with a round face and wisps of black hair, wrapped snugly in the worn cream cotton selendang, her face turned toward the mother's chest and half hidden by the cloth, eyes shut, brow slightly creased, mouth a little open in a soft whimper. Raindrops drip from the edge of the awning above.
+Same character as the Sumirah reference image.
+Medium-wide shot at eye level from the edge of the pavement, looking at the wet tiled terrace (emper) of a closed shop on Jalan Tunjungan after midnight, just after the rain; the dark night sky above the shop rooftops.
+Sumirah sits on the wet tiles with her legs folded to one side (the Javanese timpuh position), her back against a closed folding iron shutter. She cradles the baby almost horizontally in the crook of her left arm against her chest, her left hand supporting the baby's back from below, while her right hand pulls the edge of the cloth up over the baby's shoulders. Her head is bowed toward the baby, tired eyes half-closed, lips parted as if hushing her softly.
+The baby is a small baby girl with a round face and wisps of black hair, wrapped snugly in the worn cream cotton selendang, her face turned toward her mother's chest and half hidden by the cloth, mouth a little open in a soft whimper. Raindrops drip from the edge of the awning; puddles on the street reflect the lamp.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, cold wet palette of blue-grey and slate shadows lit by a single warm sodium-yellow street lamp, historically accurate late-1970s Surabaya: Jalan Tunjungan shopping street lined with two-storey colonial-era shop buildings with glass display windows, closed folding iron shutters, wet tiled shop terraces and sodium-yellow street lamps.
-Avoid holding the baby by the head, the baby held upright or out at arm's length, an oversized toddler-like baby, an adult-looking baby face, a wide-open screaming mouth, a standing viewpoint, people on the street, modern cars, motorbikes, parang batik pattern, extra or malformed hands and fingers, text, watermarks.
+Avoid holding the baby by the head, the baby held upright or out at arm's length, an oversized toddler-like baby, people on the street, modern cars, motorbikes, sexualized framing, parang batik pattern, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -238,7 +226,7 @@ Aspect ratio: 9:16
 **Gerak klip · Adegan 1:** Hook; tetes air, pantulan lampu, dan tangis bayi membuat malam basah terasa hidup sejak detik pertama. Durasi: adegan ±10 dtk, klip 8 dtk; frame terakhir ditahan ±2 dtk.
 
 ```
-Raindrops drip steadily from the edge of the awning and ripple the puddles; the yellow street-lamp reflection shimmers on the wet tiles. The baby's small mouth moves in a soft cry, and the hands rock gently and pull the cloth a little tighter. Static camera with a very slow push-in.
+Raindrops drip steadily from the edge of the awning and ripple the puddles; the yellow street-lamp reflection shimmers on the wet tiles. Sumirah rocks the baby gently and pulls the cloth a little tighter, bowing her head lower; loose strands of her hair stir in the wind. Static camera with a very slow push-in.
 An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
@@ -260,12 +248,12 @@ Aspect ratio: 9:16
 **Adegan 3 · Narasi (0:20–0:30):** Baju di badanmu satu-satunya. Sandalmu tinggal separuh. Di ujung jalan, seekor anjing melolong... dan angin selepas hujan menembus kainmu.
 
 ```
-The viewer is Sumirah: the hands and forearms in the foreground match the first-person panel of the Sumirah reference image.
-High-angle first-person view looking down at her own lap and feet while sitting on the wet terrace tiles with her legs folded to one side; the long empty street stretches away beyond.
-First-person point of view. Hands and forearms of a 25-year-old Javanese village woman: thin wrists, sun-darkened light-brown skin, rough calloused palms and fingertips, short uneven broken nails, slightly swollen knuckles from washing clothes, no rings or jewelry, both forearms bare below the ragged, frayed ends of the torn faded indigo-blue kebaya sleeves, which end just below the elbows. The baby lies in the lap as a small bundle wrapped in the worn cream cotton selendang, her face hidden inside the cloth. The right hand tucks the loose end of the cloth around the bundle; the left forearm rests across it. Beside the folded legs, her bare feet in worn dark rubber flip-flops: the left flip-flop has a snapped strap and hangs half off the foot.
+Same character as the Sumirah reference image.
+Low ground-level shot along the wet terrace tiles at night, the long empty street stretching away beyond.
+In the foreground, Sumirah's bare feet in worn dark rubber flip-flops rest beside her folded legs; the left flip-flop has a snapped strap and hangs half off the foot. Behind them, Sumirah sits in the timpuh position with the baby in her lap as a small bundle wrapped in the worn cream cotton selendang, the baby's face hidden inside the cloth; her right hand tucks the loose end of the cloth around the bundle, the frayed end of her torn sleeve fluttering in the wind. She hunches against the cold, shoulders drawn up, her face turned toward the far end of the street.
 Far down the street under a lone street lamp, a skinny stray dog stands with its head raised, howling; wind blows a scrap of paper along the gutter.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, cold wet palette of blue-grey and slate shadows lit by a single warm sodium-yellow street lamp, historically accurate late-1970s Surabaya: Jalan Tunjungan shopping street lined with two-storey colonial-era shop buildings with glass display windows, closed folding iron shutters, wet tiled shop terraces and sodium-yellow street lamps.
-Avoid showing the baby's face, people on the street, modern cars, motorbikes, parang batik pattern, extra or malformed hands, feet and fingers, text, watermarks.
+Avoid showing the baby's face, people on the street, modern cars, motorbikes, parang batik pattern, characters looking at the camera, stiff symmetrical poses, extra or malformed hands, feet and fingers, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -274,7 +262,7 @@ Aspect ratio: 9:16
 **Gerak klip · Adegan 3:** Momen suasana; anjing melolong di kejauhan dan angin yang menembus kain. Durasi: adegan ±10 dtk, klip 8 dtk; frame terakhir ditahan ±2 dtk.
 
 ```
-Far down the street, the stray dog raises its head a little higher as it howls, and a scrap of paper tumbles along the gutter in the wind. The right hand slowly finishes tucking the cream cloth around the bundle, and the loose threads of the torn sleeve stir. Static camera.
+Far down the street, the stray dog raises its head a little higher as it howls, and a scrap of paper tumbles along the gutter in the wind. Sumirah's right hand slowly finishes tucking the cream cloth around the bundle, and the frayed sleeve and loose strands of her hair stir in the wind. Static camera.
 An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
@@ -330,11 +318,11 @@ Aspect ratio: 9:16
 **Adegan 7 · Narasi (1:01–1:10):** Mula-mula ada kabar, dititipkan orang sekampung. Lalu datang satu surat pendek, tulisannya miring-miring. Lalu tidak ada apa-apa lagi.
 
 ```
-The viewer is Sumirah Muda: the hands and forearms in the foreground match the first-person panel of the Sumirah Muda reference image.
-Close-medium shot at sitting eye level inside a bamboo-walled village house at night, lit only by a small tin kerosene lamp (teplok) on a wooden table.
-First-person point of view. Hands and forearms of a 24-year-old Javanese village woman: thin wrists, sun-darkened light-brown skin, slightly rough palms from farm work, short clean nails, a thin plain gold wedding ring on the right ring finger, the neat cuffs of an indigo-blue cotton kebaya reaching the wrists. Both hands hold a single short handwritten letter on thin lined paper, the slanted handwriting too small to read; a creased, worn envelope rests on the lap. The lamp flame trembles and throws soft shadows on the woven bamboo wall.
+Same character as the Sumirah Muda reference image.
+Medium shot at sitting eye level from across a plain wooden table inside a bamboo-walled village house at night, lit only by a small tin kerosene lamp (teplok) on the table.
+Sumirah Muda sits at the table in her neat indigo kebaya, holding a single short handwritten letter on thin lined paper in both hands, the gold wedding ring visible on her right hand; a creased, worn envelope rests on her lap. She reads it with her head tilted forward, brows drawn together, lips pressed thin, her shoulders very still. The lamp flame trembles and throws soft shadows on the woven bamboo wall behind her.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dim memory palette of deep brown shadow and a single amber oil-lamp glow, slightly faded, historically accurate mid-1970s Lamongan village house interior: woven bamboo walls and a plain wooden table.
-Avoid legible text, torn sleeves, parang batik pattern, extra or malformed hands and fingers, text, watermarks.
+Avoid legible text, torn clothing, parang batik pattern, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -385,11 +373,11 @@ Aspect ratio: 9:16
 **Adegan 11 · Narasi (1:39–1:50):** Kini kamu di emper ini. Di balik kaca, baju bayi merah jambu. Kacanya setipis jari... tapi baju itu lebih jauh dari bulan.
 
 ```
-The viewer is Sumirah: the hands and forearms in the foreground match the first-person panel of the Sumirah reference image.
-Close shot at standing eye level in front of a dark shop display window on Jalan Tunjungan at night.
-First-person point of view. Hands and forearms of a 25-year-old Javanese village woman: thin wrists, sun-darkened light-brown skin, rough calloused palms and fingertips, short uneven broken nails, slightly swollen knuckles from washing clothes, no rings or jewelry, both forearms bare below the ragged, frayed ends of the torn faded indigo-blue kebaya sleeves, which end just below the elbows. The right palm and fingertips press flat against the cold glass; the left arm, partly visible at the bottom edge, holds the baby wrapped in the worn cream cotton selendang against the chest. Behind the glass, a small pink frilled baby dress hangs alone on a wooden hanger, lit faintly by the street lamp. A faint reflection of her own tired face shows on the glass.
+Same character as the Sumirah reference image.
+Over-the-shoulder medium shot from slightly behind and to the side of Sumirah as she stands in front of a dark shop display window on Jalan Tunjungan at night.
+Sumirah presses her right palm flat against the cold glass, her left arm holding the baby wrapped in the worn cream cotton selendang against her chest, the baby's face hidden in the cloth. Behind the glass, a small pink frilled baby dress hangs alone on a wooden hanger, lit faintly by the street lamp. On the glass, a faint reflection of her tired face looks at the dress, brows drawn up, lips slightly parted.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, cold night palette of blue-grey and deep shadow with a dim warm yellow street-lamp glow on the glass, historically accurate late-1970s Surabaya: Jalan Tunjungan shopping street lined with two-storey colonial-era shop buildings with glass display windows, closed folding iron shutters, wet tiled shop terraces and sodium-yellow street lamps.
-Avoid mannequins, other people, parang batik pattern, extra or malformed hands and fingers, text, watermarks.
+Avoid mannequins, other people, parang batik pattern, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -400,11 +388,11 @@ Aspect ratio: 9:16
 **Adegan 12 · Narasi (1:50–1:59):** Lalu kamu sadar: tangis di dadamu sudah lama berhenti. Kamu menepuk pipinya yang dingin. Sekali. Dua kali.
 
 ```
-The viewer is Sumirah: the hands and forearms in the foreground match the first-person panel of the Sumirah reference image.
-Close shot looking down at the baby in her arms while sitting in the dark corner of the shop terrace.
-First-person point of view. Hands and forearms of a 25-year-old Javanese village woman: thin wrists, sun-darkened light-brown skin, rough calloused palms and fingertips, short uneven broken nails, slightly swollen knuckles from washing clothes, no rings or jewelry, both forearms bare below the ragged, frayed ends of the torn faded indigo-blue kebaya sleeves, which end just below the elbows. Both arms enter from the bottom edge, held close to the body. The left arm cradles a small bundle wrapped in the worn cream cotton selendang against the chest, perfectly still; a fold of the cloth hides the baby's face completely, and only a few wisps of black hair show at its edge. The fingertips of the right hand, trembling, slip hesitantly under the edge of the cloth toward the hidden cheek, the fingers bent and uncertain.
+Same character as the Sumirah reference image.
+Close shot at eye level of Sumirah sitting in the dark corner of the shop terrace, her back against the shutter.
+Sumirah looks down at the small bundle in the crook of her left arm, wrapped in the worn cream cotton selendang and perfectly still; a fold of the cloth hides the baby's face completely, and only a few wisps of black hair show at its edge. The trembling fingertips of her right hand slip hesitantly under the edge of the cloth toward the hidden cheek. Her face is frozen with fear: eyes wide, brows pulled up, lips parted, breath held.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, near-dark palette of deep indigo and black shadow with one small warm sodium-yellow street lamp, historically accurate late-1970s Surabaya: Jalan Tunjungan shopping street lined with two-storey colonial-era shop buildings with glass display windows, closed folding iron shutters, wet tiled shop terraces and sodium-yellow street lamps.
-Avoid showing the baby's face, parang batik pattern, extra or malformed hands and fingers, text, watermarks.
+Avoid showing the baby's face, parang batik pattern, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -463,10 +451,10 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 **Adegan 16 · Narasi (2:25–2:35):** Tanpa bertanya, ia melepas sarungnya dan menyelimutkannya ke tubuh anakmu. Lalu semangkuk angsle hangat... dan ia pergi.
 
 ```
-The viewer is Sumirah: the hands and forearms in the foreground match the first-person panel of the Sumirah reference image.
+Same character as the Sumirah reference image.
 Same character as the Penjual Angsle reference image.
-Medium shot from a low sitting viewpoint on the shop terrace, the street in front.
-First-person point of view. Hands and forearms of a 25-year-old Javanese village woman: thin wrists, sun-darkened light-brown skin, rough calloused palms and fingertips, short uneven broken nails, slightly swollen knuckles from washing clothes, no rings or jewelry, both forearms bare below the ragged, frayed ends of the torn faded indigo-blue kebaya sleeves, which end just below the elbows. Both hands hold a white enamel bowl of steaming angsle (a warm sweet soup with bread cubes, black sticky rice, mung beans and pink-and-white petulo noodles) just above the lap. In the lap, the baby is now wrapped snugly in a maroon-and-green checked sarong, her face hidden in the cloth. A few steps away on the street, Penjual Angsle, now without his sarong and in knee-length black shorts, lifts the pole back onto his shoulder and turns away, his face in profile, looking down the street.
+Medium shot at eye level from the pavement in front of the shop terrace at night.
+Sumirah sits in the timpuh position on the terrace, holding a white enamel bowl of steaming angsle (a warm sweet soup with bread cubes, black sticky rice, mung beans and pink-and-white petulo noodles) in both hands just above her lap; the baby lies in her lap against her body, now wrapped snugly in a maroon-and-green checked sarong, face hidden in the cloth. She looks up after the old man with stunned, wet eyes, lips parted. A few steps away on the street, Penjual Angsle, now without his sarong and in knee-length black shorts, lifts the pole back onto his shoulder and turns away, his face in profile, looking down the street.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, night palette of indigo shadows warmed by the sodium-yellow street lamp and the orange glow of a small charcoal stove, historically accurate late-1970s Surabaya: Jalan Tunjungan shopping street lined with two-storey colonial-era shop buildings with glass display windows, closed folding iron shutters, wet tiled shop terraces and sodium-yellow street lamps.
 Avoid Penjual Angsle facing the viewer, parang batik pattern, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
 
@@ -780,6 +768,7 @@ Belum ada foto arsip Jalan Tunjungan 1970-an atau busana desa Lamongan 1970-an y
 | --- | --- | --- | --- |
 | v2 | 2026-12-04 | Verifikasi Tahap R: album dan tahun lagu Gombloh dihapus dari caption (tidak terverifikasi); usia bayi dalam angka dihapus dari semua prompt; visual dan prompt adegan 12 diubah agar wajah bayi tertutup kain; gerak klip dengan estimasi durasi untuk adegan 1, 3, 15, 17; kartu Ulikan dicek ulang ke PDF Avatara 2017. Narasi tidak berubah | Tidak ada; aset belum dibuat |
 | v3 | 2026-12-04 | Semua prompt ilustrasi ditulis ulang karena hasil Gemini banyak menyimpang: lembar baru `Sumirah Muda` untuk kilas balik (adegan 4–10); deskripsi dan tangan baku Sumirah disamakan dengan lembar yang sudah dibuat (kedua lengan sobek di bawah siku); bayi selalu didekap mendatar di lekuk lengan kiri dengan kain krem, wajah tertutup kain; Sumirah bersimpuh dengan sudut pandang duduk; palet dan latar per adegan (tidak lagi satu kalimat palet babak yang mencampur pagi, malam, dan pelabuhan); kalimat Avoid dipangkas ke unsur yang relevan; lembar Penjual Angsle dirinci; prompt gerak adegan 3 disesuaikan. Narasi tidak berubah | Lembar Kasan dan Penjual Angsle tetap dipakai; lembar Sumirah tetap dipakai dengan panel tangan diperbaiki; lembar Sumirah Muda baru; semua ilustrasi adegan dibuat ulang |
+| v4 | 2026-12-04 | Tanpa bidikan orang pertama (permintaan Rafi): adegan 1, 3, 7, 11, 12, 16 diubah dari bidikan A ke bidikan B, kolom visual dan prompt ditulis ulang, tangan baku dan panel tangan di lembar Sumirah dan Sumirah Muda dihapus, prompt gerak adegan 1 dan 3 disesuaikan. Narasi tidak berubah | Panel tangan lembar Sumirah tidak perlu diperbaiki lagi; ilustrasi adegan 1, 3, 7, 11, 12, 16 memakai prompt v4 |
 
 ## Sumber
 
