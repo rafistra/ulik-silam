@@ -24,7 +24,7 @@ Seorang ibu muda dari Lamongan melewati satu jam, pukul dua sampai pukul tiga di
 | Benang merah | Hitung mundur 3600 → 0 detik. Waktu terasa tanpa ujung saat badan menggigil; doa yang tidak minta rumah dijawab oleh sehelai sarung dari orang asing. |
 | Dipilih karena | Alur B (satu jam dengan kilas balik) memberi variasi visual dan alasan emosional; akhir "secercah cahaya" membedakannya dari konsep doa Kramat Tunggak. |
 | Asumsi | Malam cerita: Desember 1978 (musim hujan), hujan baru reda. "Kamu" lahir ±1953, menikah 1975, Kasan berangkat 1977, kamu menyusul awal 1978 dalam keadaan hamil tua, bayi lahir di Surabaya. Nasib Kasan dibiarkan tak terjawab. |
-| Versi | v5 · 2026-12-05 |
+| Versi | v6 · 2026-12-05 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -113,16 +113,16 @@ Garis batas durasi: narasi selesai ±2:44, ditambah 3,5 detik kartu Ulikan, seki
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 4 | 0:30–0:41 | B. **Kilas balik** Sore keemasan di desa Lamongan. Pernikahan sederhana di halaman rumah berdinding anyaman bambu: "kamu" 22 tahun berkebaya, Kasan muda tersenyum malu di sampingnya; beberapa tetangga duduk di tikar. | [calm] Pukul dua lewat seperempat, dingin membawamu pulang. [calm] Lamongan, tiga tahun lalu. [sad] Kamu menikah dengan Kasan, di halaman rumah berdinding bambu. | 02.15 / Lamongan, 1975. | Gamelan samar dari radio, tawa tetangga. |
+| 4 | 0:30–0:41 | B. **Kilas balik** Sore keemasan di desa Lamongan. Pernikahan sederhana di halaman rumah berdinding anyaman bambu: "kamu" 22 tahun berkebaya, Kasan muda tersenyum malu di sampingnya; beberapa tetangga duduk di tikar. | [calm] Pukul dua lewat seperempat, dingin membawamu pulang. [calm] Lamongan, tiga tahun lalu. [sad] Kamu menikah dengan Kasan, di halaman rumah berdinding bambu. | 02.15 / Lamongan, tahun 1975. | Gamelan samar dari radio, tawa tetangga. |
 | 5 | 0:41–0:51 | B. **Kilas balik** Pematang sawah yang tanahnya retak di musim kemarau. Kasan berjongkok memegang segenggam tanah kering, menatap ke arah kota; "kamu" berdiri di belakangnya. | [serious] Sawah di desamu kering saat kemarau, tenggelam saat hujan. [calm] Kasan bilang, di pelabuhan Surabaya ada pekerjaan. [whispers] Ia berjanji akan menjemputmu. | - | Angin kering, burung di kejauhan. |
 
 ### Babak 3: Kabar yang hilang
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 6 | 0:51–1:01 | B. **Kilas balik** Pagi berkabut di pinggir jalan desa. Kasan memanjat bak truk yang penuh orang dan karung, menoleh dan melambai. "Kamu" berdiri di tepi jalan, satu tangan di perut. | [sad] Pukul setengah tiga, bayimu merengek. [calm] Kamu ingat pagi Kasan menumpang truk ke kota. [whispers] Saat itu, di perutmu sudah ada anak kalian. | 02.30 / 1977. | Mesin truk menyala, debu. |
+| 6 | 0:51–1:01 | B. **Kilas balik** Pagi berkabut di pinggir jalan desa. Kasan memanjat bak truk yang penuh orang dan karung, menoleh dan melambai. "Kamu" berdiri di tepi jalan, satu tangan di perut. | [sad] Pukul setengah tiga, bayimu merengek. [calm] Kamu ingat pagi Kasan menumpang truk ke kota. [whispers] Saat itu, di perutmu sudah ada anak kalian. | 02.30 / Tahun 1977. | Mesin truk menyala, debu. |
 | 7 | 1:01–1:10 | B. **Kilas balik** Malam di rumah bambu, cahaya pelita minyak. "Kamu" duduk di depan meja kayu membaca selembar surat pendek bertulisan tangan miring-miring; amplop lusuh di pangkuan, cincin kawin di tangan kanan. | [calm] Mula-mula ada kabar, dititipkan orang sekampung. [sad] Lalu datang satu surat pendek, tulisannya miring-miring. [resigned] Lalu tidak ada apa-apa lagi. | - | Jangkrik, nyala pelita. |
-| 8 | 1:10–1:21 | B. **Kilas balik** Siang terik di Pelabuhan Tanjung Perak. "Kamu" hamil tua, berkebaya lusuh, menyodorkan secarik kertas kepada kuli angkut yang memikul karung; kuli itu menggeleng tanpa berhenti berjalan. Kapal dan derek di latar. | [nervous] Kamu menyusul ke Surabaya dengan perut besar. [sad] Di pelabuhan, kamu bertanya pada setiap kuli. [sad] Tak seorang pun kenal nama Kasan. | Pelabuhan Tanjung Perak, awal 1978. | Riuh pelabuhan, peluit kapal. |
+| 8 | 1:10–1:21 | B. **Kilas balik** Siang terik di Pelabuhan Tanjung Perak. "Kamu" hamil tua, berkebaya lusuh, menyodorkan secarik kertas kepada kuli angkut yang memikul karung; kuli itu menggeleng tanpa berhenti berjalan. Kapal dan derek di latar. | [nervous] Kamu menyusul ke Surabaya dengan perut besar. [sad] Di pelabuhan, kamu bertanya pada setiap kuli. [sad] Tak seorang pun kenal nama Kasan. | Pelabuhan Tanjung Perak, awal tahun 1978. | Riuh pelabuhan, peluit kapal. |
 
 ### Babak 4: Kamar sewaan
 
@@ -634,7 +634,7 @@ Bunyi yang paling sulit adalah lolong anjing yang terdengar jauh (adegan 3) dan 
 
 ### Teks dan subtitle
 
-Teks layar menunjukkan jam saja (sejak v5, permintaan Rafi): "02.00" (1), "02.15" (4), "02.30" (6), "02.45" (9), "02.55" (12), "03.00" (15). Penanda tempat dan tahun: "Jalan Tunjungan, Surabaya. Desember 1978." (1), "Lamongan, 1975." (4), "1977." (6), "Pelabuhan Tanjung Perak, awal 1978." (8). Kata kunci subtitle yang bisa ditebalkan: tiga ribu enam ratus detik, perempuan tua, Kasan, baju bayi, Gusti, sehelai sarung.
+Teks layar menunjukkan jam saja (sejak v5, permintaan Rafi): "02.00" (1), "02.15" (4), "02.30" (6), "02.45" (9), "02.55" (12), "03.00" (15). Penanda tempat dan tahun: "Jalan Tunjungan, Surabaya. Desember 1978." (1), "Lamongan, tahun 1975." (4), "Tahun 1977." (6), "Pelabuhan Tanjung Perak, awal tahun 1978." (8); teks yang menunjukkan tahun memakai kata "tahun" (sejak v6). Kata kunci subtitle yang bisa ditebalkan: tiga ribu enam ratus detik, perempuan tua, Kasan, baju bayi, Gusti, sehelai sarung.
 
 ## Kartu Ulikan
 
@@ -770,6 +770,7 @@ Belum ada foto arsip Jalan Tunjungan 1970-an atau busana desa Lamongan 1970-an y
 | v3 | 2026-12-04 | Semua prompt ilustrasi ditulis ulang karena hasil Gemini banyak menyimpang: lembar baru `Sumirah Muda` untuk kilas balik (adegan 4–10); deskripsi dan tangan baku Sumirah disamakan dengan lembar yang sudah dibuat (kedua lengan sobek di bawah siku); bayi selalu didekap mendatar di lekuk lengan kiri dengan kain krem, wajah tertutup kain; Sumirah bersimpuh dengan sudut pandang duduk; palet dan latar per adegan (tidak lagi satu kalimat palet babak yang mencampur pagi, malam, dan pelabuhan); kalimat Avoid dipangkas ke unsur yang relevan; lembar Penjual Angsle dirinci; prompt gerak adegan 3 disesuaikan. Narasi tidak berubah | Lembar Kasan dan Penjual Angsle tetap dipakai; lembar Sumirah tetap dipakai dengan panel tangan diperbaiki; lembar Sumirah Muda baru; semua ilustrasi adegan dibuat ulang |
 | v4 | 2026-12-04 | Tanpa bidikan orang pertama (permintaan Rafi): adegan 1, 3, 7, 11, 12, 16 diubah dari bidikan A ke bidikan B, kolom visual dan prompt ditulis ulang, tangan baku dan panel tangan di lembar Sumirah dan Sumirah Muda dihapus, prompt gerak adegan 1 dan 3 disesuaikan. Narasi tidak berubah | Panel tangan lembar Sumirah tidak perlu diperbaiki lagi; ilustrasi adegan 1, 3, 7, 11, 12, 16 memakai prompt v4 |
 | v5 | 2026-12-05 | Teks layar hitungan mundur detik dihapus (permintaan Rafi): adegan 1, 4, 6, 9, 12, 15 kini hanya menampilkan jam (02.00 sampai 03.00); tabel babak ikut disesuaikan. Narasi dan prompt tidak berubah | Hanya teks layar; ilustrasi, klip, narasi tetap |
+| v6 | 2026-12-05 | Teks layar bertahun memakai kata "tahun" (permintaan Rafi): adegan 4 "Lamongan, tahun 1975.", adegan 6 "Tahun 1977.", adegan 8 "Pelabuhan Tanjung Perak, awal tahun 1978." Adegan 1 tetap "Desember 1978." karena sudah berbulan | Hanya teks layar |
 
 ## Sumber
 
