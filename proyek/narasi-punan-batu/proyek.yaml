@@ -4,10 +4,10 @@ format: Narasi
 lapisan: ["Sejarah"]
 latar: "Gunung Batu Benau, Kalimantan Utara"
 seri: ""
-tahap: Brief
+tahap: Naskah terverifikasi
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
-versi_konsep: ""
+versi_konsep: "v1 · 2026-12-04"
 merek: null
 adegan: 15
 lembar_karakter: ["Nenek Penyanyi", "Lelaki Pemburu", "Ceruk Batu Benau"]
@@ -18,4 +18,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Tahap 2B (visual, audio, kartu Ulikan, caption) selesai 2026-12-04, menunggu persetujuan Rafi. Cek status SK hutan adat di situs Kemenhut sebelum tayang."
+catatan: "Konsep v1 disetujui 2026-12-04, siap produksi lewat pov-produksi. Cek status SK hutan adat di situs Kemenhut sebelum tayang; bila sudah terbit, revisi adegan 14 dan caption lewat Tahap R."

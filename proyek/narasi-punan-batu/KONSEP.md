@@ -4,7 +4,7 @@ Des 4, 2026 · @Rafi
 
 ## Ringkasan konsep
 
-Satu video narasi tentang orang Punan Batu di karst Gunung Batu Benau, Kalimantan Utara. Ceritanya dibuka dengan lagu Latala yang dinyanyikan di ceruk batu, lalu bergerak ke cara hidup berpindah, temuan DNA tentang leluhur yang sangat tua, hutan yang menyusut, dan pengakuan negara yang belum tuntas. **Status: Tahap 2B (visual, audio, kartu Ulikan, dan caption) selesai, menunggu persetujuan.**
+Satu video narasi tentang orang Punan Batu di karst Gunung Batu Benau, Kalimantan Utara. Ceritanya dibuka dengan lagu Latala yang dinyanyikan di ceruk batu, lalu bergerak ke cara hidup berpindah, temuan DNA tentang leluhur yang sangat tua, hutan yang menyusut, dan pengakuan negara yang belum tuntas. **Status: Konsep v1 disetujui 2026-12-04; siap diproduksi lewat pov-produksi.**
 
 | Keputusan | Isi |
 | --- | --- |
@@ -15,7 +15,7 @@ Satu video narasi tentang orang Punan Batu di karst Gunung Batu Benau, Kalimanta
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
 | Jumlah ilustrasi | 15 ilustrasi adegan + 3 lembar (Nenek Penyanyi, Lelaki Pemburu, lembar rujukan Ceruk Batu Benau); 4 adegan opsional dijadikan klip gerak (1, 7, 12, 15) |
-| Versi | - |
+| Versi | v1 · 2026-12-04 |
 | Lapisan | Sejarah |
 | Latar | Gunung Batu Benau, Kalimantan Utara |
 | Format | Narasi · pencerita |
