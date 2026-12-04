@@ -4,7 +4,7 @@ format: Narasi
 lapisan: ["Sejarah"]
 latar: "Gunung Batu Benau, Kalimantan Utara"
 seri: ""
-tahap: Rakit & render
+tahap: Tayang
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v2 · 2026-12-04"
@@ -12,10 +12,11 @@ merek: null
 adegan: 15
 lembar_karakter: ["Nenek Penyanyi", "Lelaki Pemburu", "Ceruk Batu Benau"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
-render: ""
-tanggal_render: null
-tanggal_tayang: null
+render: "render/narasi-punan-batu-2026-12-04-v2.mp4"
+tanggal_render: 2026-12-04
+tanggal_tayang: 2026-12-04
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep v2 (2026-12-04). Semua aset lengkap dan pratinjau lolos (durasi 2:51); siap render final. Klip 7, 12, 15 diregangkan dengan interpolasi gerak (ffmpeg minterpolate) ke durasi adegannya (13,47 / 11,8 / 13,37 dtk) supaya frame terakhir tidak ditahan; klip asli di ilustrasi/asli/. Bila rekaman narasi adegan itu berubah, regangkan ulang dari klip asli. Efek suasana per adegan dan butiran film 0,6 di setelan.json. SFX 2 dan 3 gabungan pustaka. Cek status SK hutan adat di situs Kemenhut sebelum tayang; bila sudah terbit, revisi adegan 14 dan caption lewat Tahap R."
+catatan: "Konsep v2 (2026-12-04). Dirender dan tayang 2026-12-04 (durasi 2:51). Klip 7, 12, 15 diregangkan dengan interpolasi gerak (ffmpeg minterpolate) ke durasi adegannya (13,47 / 11,8 / 13,37 dtk) supaya frame terakhir tidak ditahan; klip asli di ilustrasi/asli/. Bila rekaman narasi adegan itu berubah, regangkan ulang dari klip asli. Efek suasana per adegan dan butiran film 0,6 di setelan.json. SFX 2 dan 3 gabungan pustaka. Pantau SK hutan adat di situs Kemenhut; bila terbit, beri komentar tersemat atau buat video lanjutan (adegan 14 menyebutnya masih usulan)."
+sampul: {"adegan":2,"tiktok":{"x":3.5,"y":-0.8,"skala":1}}
