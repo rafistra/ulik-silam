@@ -18,4 +18,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep v2 (2026-12-04). Semua aset lengkap dan pratinjau lolos (durasi 2:51); siap render final. SFX 2 dan 3 gabungan pustaka. Cek status SK hutan adat di situs Kemenhut sebelum tayang; bila sudah terbit, revisi adegan 14 dan caption lewat Tahap R."
+catatan: "Konsep v2 (2026-12-04). Semua aset lengkap dan pratinjau lolos (durasi 2:51); siap render final. Klip 7, 12, 15 diregangkan dengan interpolasi gerak (ffmpeg minterpolate) ke durasi adegannya (13,47 / 11,8 / 13,37 dtk) supaya frame terakhir tidak ditahan; klip asli di ilustrasi/asli/. Bila rekaman narasi adegan itu berubah, regangkan ulang dari klip asli. SFX 2 dan 3 gabungan pustaka. Cek status SK hutan adat di situs Kemenhut sebelum tayang; bila sudah terbit, revisi adegan 14 dan caption lewat Tahap R."
