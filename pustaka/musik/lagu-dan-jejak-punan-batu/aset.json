@@ -1,0 +1,22 @@
+{
+  "id": "lagu-dan-jejak-punan-batu",
+  "jenis": "musik",
+  "judul": "Lagu dan jejak (Malam yang khusyuk di ceruk, lalu pagi yang lebar dan ritme hidup berpindah yang hangat)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Gunung Batu Benau, Kalimantan Utara",
+  "file": [
+    "cue-1-lagu-dan-jejak.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-punan-batu",
+      "berkas": "musik/cue-1-lagu-dan-jejak.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-punan-batu"
+  ]
+}

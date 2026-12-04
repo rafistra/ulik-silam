@@ -1,0 +1,24 @@
+{
+  "id": "lelaki-pemburu-gunung-batu-benau",
+  "jenis": "tokoh",
+  "judul": "Lelaki Pemburu",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Gunung Batu Benau, Kalimantan Utara",
+  "tokoh": [
+    "Lelaki Pemburu"
+  ],
+  "file": [
+    "lembar-lelaki-pemburu.jpg"
+  ],
+  "alat": "Gemini",
+  "asal": [
+    {
+      "proyek": "narasi-punan-batu",
+      "berkas": "ilustrasi/lembar-lelaki-pemburu.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-punan-batu"
+  ]
+}

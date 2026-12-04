@@ -1,0 +1,24 @@
+{
+  "id": "ceruk-batu-benau-gunung-batu-benau",
+  "jenis": "tokoh",
+  "judul": "Ceruk Batu Benau",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Gunung Batu Benau, Kalimantan Utara",
+  "tokoh": [
+    "Ceruk Batu Benau"
+  ],
+  "file": [
+    "lembar-ceruk-batu-benau.jpg"
+  ],
+  "alat": "Gemini",
+  "asal": [
+    {
+      "proyek": "narasi-punan-batu",
+      "berkas": "ilustrasi/lembar-ceruk-batu-benau.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-punan-batu"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "nenek-penyanyi-gunung-batu-benau",
+  "jenis": "tokoh",
+  "judul": "Nenek Penyanyi",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Gunung Batu Benau, Kalimantan Utara",
+  "tokoh": [
+    "Nenek Penyanyi"
+  ],
+  "file": [
+    "lembar-nenek-penyanyi.jpg"
+  ],
+  "alat": "Gemini",
+  "asal": [
+    {
+      "proyek": "narasi-punan-batu",
+      "berkas": "ilustrasi/lembar-nenek-penyanyi.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-punan-batu"
+  ]
+}

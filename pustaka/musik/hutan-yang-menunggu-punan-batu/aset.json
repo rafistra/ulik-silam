@@ -1,0 +1,22 @@
+{
+  "id": "hutan-yang-menunggu-punan-batu",
+  "jenis": "musik",
+  "judul": "Hutan yang menunggu (Getir dan hening, lalu menggantung dan reflektif)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Gunung Batu Benau, Kalimantan Utara",
+  "file": [
+    "cue-3-hutan-yang-menunggu.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-punan-batu",
+      "berkas": "musik/cue-3-hutan-yang-menunggu.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-punan-batu"
+  ]
+}

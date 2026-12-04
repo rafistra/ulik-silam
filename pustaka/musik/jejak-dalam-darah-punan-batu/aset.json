@@ -1,0 +1,22 @@
+{
+  "id": "jejak-dalam-darah-punan-batu",
+  "jenis": "musik",
+  "judul": "Jejak dalam darah (Bertanya, lalu takjub yang naik pelan)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Gunung Batu Benau, Kalimantan Utara",
+  "file": [
+    "cue-2-jejak-dalam-darah.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-punan-batu",
+      "berkas": "musik/cue-2-jejak-dalam-darah.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-punan-batu"
+  ]
+}

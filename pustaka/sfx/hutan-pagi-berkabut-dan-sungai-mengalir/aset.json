@@ -1,0 +1,21 @@
+{
+  "id": "hutan-pagi-berkabut-dan-sungai-mengalir",
+  "jenis": "sfx",
+  "judul": "Hutan pagi berkabut dan sungai mengalir",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Gunung Batu Benau, Kalimantan Utara",
+  "file": [
+    "sfx-02-hutan-pagi-berkabut-dan-sungai-mengalir.wav"
+  ],
+  "alat": "Gabungan pustaka dengan ffmpeg: hutan-basah (0 dB) + sungai-kecil-dan-percikan-air (-7 dB), diulang dan dipudarkan sampai 30 dtk",
+  "asal": [
+    {
+      "proyek": "narasi-punan-batu",
+      "berkas": "sfx/sfx-02-hutan-pagi-berkabut-dan-sungai-mengalir.wav"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-punan-batu"
+  ]
+}
