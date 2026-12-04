@@ -1,0 +1,28 @@
+{
+  "EFEK_ADEGAN": {
+    "2": [
+      { "efek": "kedip-pelita", "x": 14, "y": 82, "kuat": 0.8 },
+      { "efek": "debu-cahaya", "x": 25, "y": 68, "lebar": 40, "tinggi": 35, "kuat": 0.5 }
+    ],
+    "3": [{ "efek": "kabut", "y": 32, "tinggi": 28, "kuat": 0.6 }],
+    "4": [{ "efek": "debu-cahaya", "x": 65, "y": 30, "lebar": 50, "tinggi": 45, "kuat": 0.6 }],
+    "5": [
+      { "efek": "kedip-pelita", "x": 30, "y": 77, "kuat": 0.6 },
+      { "efek": "debu-cahaya", "x": 75, "y": 30, "lebar": 35, "tinggi": 35, "kuat": 0.4 }
+    ],
+    "6": [{ "efek": "debu-cahaya", "x": 60, "y": 30, "lebar": 60, "tinggi": 40, "kuat": 0.5 }],
+    "8": [{ "efek": "kabut", "y": 52, "tinggi": 25, "kuat": 0.6 }],
+    "10": [
+      { "efek": "kedip-pelita", "x": 82, "y": 65, "kuat": 0.6 },
+      { "efek": "debu-cahaya", "x": 50, "y": 45, "lebar": 70, "tinggi": 50, "kuat": 0.6 }
+    ],
+    "11": [{ "efek": "kabut", "y": 22, "tinggi": 20, "kuat": 0.4 }],
+    "12": [{ "efek": "vinyet-hening", "kuat": 0.6 }],
+    "14": [
+      { "efek": "debu-cahaya", "x": 40, "y": 30, "lebar": 60, "tinggi": 40, "kuat": 0.6 },
+      { "efek": "vinyet-hening", "kuat": 0.4 }
+    ],
+    "15": [{ "efek": "vinyet-hening", "kuat": 0.4 }]
+  },
+  "BUTIRAN_FILM": 0.6
+}
