@@ -10,8 +10,8 @@ Diperbarui: 2026-12-05 · 86 proyek
 | Brief | 0 | - |
 | Naskah terverifikasi | 28 | - |
 | Aset | 0 | 0 / 2 |
-| Rakit & render | 1 | 1 / 2 |
-| Tayang | 56 | - |
+| Rakit & render | 0 | 0 / 2 |
+| Tayang | 57 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
@@ -49,12 +49,6 @@ Diperbarui: 2026-12-05 · 86 proyek
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
 
-### Rakit & render
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| pov-3600-detik | POV: Kamu Ibu Muda di Emper Toko Surabaya, 1978 | POV | Rekaan | - | - | - |
-
 ### Tayang
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
@@ -65,6 +59,7 @@ Diperbarui: 2026-12-05 · 86 proyek
 | pov-roehana-koeddoes | POV: Kamu Roehana Koeddoes di Koto Gadang, 1912 (prioritas 4) | POV | Sejarah | 2026-11-23 | 1.047 | 1.248 |
 | pov-buruh-minyak-sangasanga | POV: Kamu Buruh Minyak di Sangasanga 1947 (prioritas 5) | POV | Sejarah | 2026-11-29 | - | - |
 | pov-kuli-deli-rhemrev | POV: Kamu Kuli Kontrak di Kebun Tembakau Deli (prioritas 6) | POV | Sejarah | 2026-12-03 | - | - |
+| pov-3600-detik | POV: Kamu Ibu Muda di Emper Toko Surabaya, 1978 | POV | Rekaan | 2026-12-05 | - | - |
 | narasi-punan-batu | Bahasa yang Hanya Dinyanyikan di Ceruk Batu Benau | Narasi | Sejarah | 2026-12-04 | - | - |
 | pov-istri-penemu-intan-cempaka | POV: Kamu Istri Penemu Intan Sebesar Telur Merpati | POV | Sejarah | 2026-11-30 | - | - |
 | pov-kuyang-malam-persalinan | POV: Kamu Berjaga dari Kuyang di Malam Istrimu Melahirkan | POV | Legenda | 2026-11-28 | 145 | - |
