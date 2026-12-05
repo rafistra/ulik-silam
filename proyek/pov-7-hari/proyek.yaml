@@ -7,14 +7,14 @@ seri: ""
 tahap: Brief
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
-versi_konsep: "v1 · draf 2A"
+versi_konsep: "v1 · draf 2B"
 merek: null
 adegan: 17
-lembar_karakter: []
+lembar_karakter: ["Sumirah", "Kasan 1979"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
 render: null
 tanggal_render: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "seri/sehelai-sarung/SERI.md"
-catatan: "Bagian 2 seri Sehelai Sarung (rencana di seri/sehelai-sarung/SERI.md; bagian 1: pov-3600-detik). Tahap 2A pov-rekaan: naskah 17 adegan, 293 kata, ±2:49; menunggu persetujuan Rafi sebelum Tahap 2B."
+catatan: "Bagian 2 seri Sehelai Sarung (rencana di seri/sehelai-sarung/SERI.md; bagian 1: pov-3600-detik). Tahap 2A disetujui (17 adegan, 293 kata, ±2:49). Tahap 2B selesai: lembar Sumirah dipakai ulang dari pustaka, lembar baru Kasan 1979, gerak klip adegan 1, 6, 17, cue 1 memakai ulang kenangan-3600-detik, cue 3 tema sehelai-sarung; menunggu persetujuan Rafi."
