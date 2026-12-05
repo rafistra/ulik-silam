@@ -1,0 +1,21 @@
+{
+  "id": "tawa-tetangga-gamelan-samar-dari-radio",
+  "jenis": "sfx",
+  "judul": "Tawa tetangga, gamelan samar dari radio",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jalan Tunjungan, Surabaya",
+  "file": [
+    "sfx-04-tawa-tetangga-gamelan-samar-dari-radio.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-3600-detik",
+      "berkas": "sfx/sfx-04-tawa-tetangga-gamelan-samar-dari-radio.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-3600-detik"
+  ]
+}

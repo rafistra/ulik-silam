@@ -1,0 +1,62 @@
+{
+  "id": "sumirah-1978",
+  "jenis": "tokoh",
+  "judul": "Sumirah",
+  "versi": 1,
+  "status": "draf",
+  "era": "1978",
+  "wilayah": "Jalan Tunjungan, Surabaya",
+  "tokoh": [
+    "Sumirah"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Penutup kepala",
+      "pilihan": "Tanpa penutup kepala di masa kini; kerudung tipis yang disampirkan di adegan 5",
+      "sumber": "Hingga 1970-an kebanyakan perempuan memakai kerudung tipis panjang yang disampirkan ke pundak, leher masih terlihat; jilbab yang menutup seluruh tubuh belum populer (UIN SGD (https://digilib.uinsgd.ac.id/86847/4/4_bab1.pdf))",
+      "status": "Terverifikasi"
+    },
+    {
+      "unsur": "Kebaya kutubaru katun biru nila, jarik, selendang gendongan",
+      "pilihan": "Busana sehari-hari perempuan desa Jawa 1970-an; robek tetapi tetap menutup",
+      "sumber": "Batik rakyat dipakai untuk jarik, sarung, dan selendang (Avatara 2015 (https://ejournal.unesa.ac.id/index.php/avatara/article/view/12759/11758)); bentuk kebaya tidak dicek ke foto",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Motif jarik",
+      "pilihan": "Batik Sendang: burung kecil, daun kluwih, anggrek, isen titik-titik",
+      "sumber": "Motif Byur Batik Sendang Duwur memuat daun kluwih, buah cerme, kipas, anggrek, burung, dan titik-titik (Avatara 2015 (https://ejournal.unesa.ac.id/index.php/avatara/article/view/12759/11758))",
+      "status": "Terverifikasi"
+    },
+    {
+      "unsur": "Warna jarik",
+      "pilihan": "Cokelat dan krem pudar",
+      "sumber": "Ciri warna dasar Batik Sendang putih, merah, dan hitam, dengan pewarna alami cokelat tua; pewarna naftol sejak 1984 (Avatara 2015 (https://ejournal.unesa.ac.id/index.php/avatara/article/view/12759/11758)). Merah dan hitam disederhanakan menjadi cokelat pudar karena kainnya tua",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Sandal jepit karet",
+      "pilihan": "Sandal kiri putus",
+      "sumber": "Tidak dicek",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Kebaya robek \"setengah nudis\" (masa kini)",
+      "pilihan": "Kedua lengan sobek di bawah siku, kain melorot dari bahu kiri, beberapa sobekan di punggung; bagian depan tetap terkancing dan menutup dada (disamakan dengan lembar yang sudah dibuat, v3)",
+      "sumber": "Diambil dari gambaran lagu sebagai inspirasi; kilas balik memakai kebaya utuh",
+      "status": "Rekaan"
+    },
+    {
+      "unsur": "Duduk bersimpuh (timpuh) di emper",
+      "pilihan": "Kaki dilipat ke samping, punggung bersandar ke pintu lipat",
+      "sumber": "Cara duduk lazim perempuan Jawa; tidak dicek ke foto",
+      "status": "Tafsir"
+    }
+  ],
+  "file": [],
+  "dipakai_di": [
+    "pov-3600-detik"
+  ],
+  "catatan": "Gambar lembar karakter belum disimpan; simpan sebagai ilustrasi/lembar-sumirah.png di folder aset proyek, atau buat ulang dari prompt.txt."
+}

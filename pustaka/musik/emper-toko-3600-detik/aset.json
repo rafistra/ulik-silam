@@ -1,0 +1,22 @@
+{
+  "id": "emper-toko-3600-detik",
+  "jenis": "musik",
+  "judul": "Emper toko (Dingin, sepi, getir)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jalan Tunjungan, Surabaya",
+  "file": [
+    "cue-1-emper-toko.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-3600-detik",
+      "berkas": "musik/cue-1-emper-toko.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-3600-detik"
+  ]
+}

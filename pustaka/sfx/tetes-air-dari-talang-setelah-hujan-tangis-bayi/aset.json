@@ -1,0 +1,21 @@
+{
+  "id": "tetes-air-dari-talang-setelah-hujan-tangis-bayi",
+  "jenis": "sfx",
+  "judul": "Tetes air dari talang setelah hujan, tangis bayi pelan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jalan Tunjungan, Surabaya",
+  "file": [
+    "sfx-01-tetes-air-dari-talang-setelah-hujan-tangis-bayi-pelan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-3600-detik",
+      "berkas": "sfx/sfx-01-tetes-air-dari-talang-setelah-hujan-tangis-bayi-pelan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-3600-detik"
+  ]
+}

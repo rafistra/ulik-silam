@@ -1,0 +1,25 @@
+{
+  "id": "penjual-angsle-jalan-tunjungan",
+  "jenis": "tokoh",
+  "judul": "Penjual Angsle",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jalan Tunjungan, Surabaya",
+  "tokoh": [
+    "Penjual Angsle"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Singlet, kemeja terbuka, sarung kotak, peci; pikulan bambu dengan tungku arang dan panci",
+      "pilihan": "Penjual minuman hangat keliling malam",
+      "sumber": "Penjual angsle dulu berkeliling kampung pada malam hari (Mojok (https://mojok.co/terminal/?p=38940)); alatnya tidak disebut",
+      "status": "Tafsir"
+    }
+  ],
+  "file": [],
+  "dipakai_di": [
+    "pov-3600-detik"
+  ],
+  "catatan": "Gambar lembar karakter belum disimpan; simpan sebagai ilustrasi/lembar-penjual-angsle.png di folder aset proyek, atau buat ulang dari prompt.txt."
+}

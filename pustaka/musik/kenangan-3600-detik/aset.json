@@ -1,0 +1,22 @@
+{
+  "id": "kenangan-3600-detik",
+  "jenis": "musik",
+  "judul": "Kenangan (Hangat lalu memudar, sedih)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jalan Tunjungan, Surabaya",
+  "file": [
+    "cue-2-kenangan.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-3600-detik",
+      "berkas": "musik/cue-2-kenangan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-3600-detik"
+  ]
+}

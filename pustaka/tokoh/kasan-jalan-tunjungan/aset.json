@@ -1,0 +1,25 @@
+{
+  "id": "kasan-jalan-tunjungan",
+  "jenis": "tokoh",
+  "judul": "Kasan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jalan Tunjungan, Surabaya",
+  "tokoh": [
+    "Kasan"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Kemeja putih, singlet, celana digulung, sarung kotak; peci dan sarung baru di pernikahan",
+      "pilihan": "Busana petani desa Jawa 1970-an",
+      "sumber": "Tidak ditemukan sumber khusus",
+      "status": "Tafsir"
+    }
+  ],
+  "file": [],
+  "dipakai_di": [
+    "pov-3600-detik"
+  ],
+  "catatan": "Gambar lembar karakter belum disimpan; simpan sebagai ilustrasi/lembar-kasan.png di folder aset proyek, atau buat ulang dari prompt.txt."
+}

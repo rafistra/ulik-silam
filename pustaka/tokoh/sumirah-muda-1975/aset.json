@@ -1,0 +1,26 @@
+{
+  "id": "sumirah-muda-1975",
+  "jenis": "tokoh",
+  "judul": "Sumirah Muda",
+  "versi": 1,
+  "status": "draf",
+  "era": "1975",
+  "wilayah": "Jalan Tunjungan, Surabaya",
+  "tokoh": [
+    "Sumirah Muda"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Kebaya utuh berlengan panjang, sanggul rapi, cincin kawin di jari manis kanan",
+      "pilihan": "Lembar terpisah untuk kilas balik",
+      "sumber": "Cincin di tangan kanan menurut kebiasaan Jawa; tidak dicek ke sumber",
+      "status": "Tafsir"
+    }
+  ],
+  "file": [],
+  "dipakai_di": [
+    "pov-3600-detik"
+  ],
+  "catatan": "Gambar lembar karakter belum disimpan; simpan sebagai ilustrasi/lembar-sumirah-muda.png di folder aset proyek, atau buat ulang dari prompt.txt."
+}

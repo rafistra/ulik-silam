@@ -1,0 +1,22 @@
+{
+  "id": "sehelai-sarung-3600-detik",
+  "jenis": "musik",
+  "judul": "Sehelai sarung (Tegang, hening, lalu hangat kecil)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jalan Tunjungan, Surabaya",
+  "file": [
+    "cue-3-sehelai-sarung.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-3600-detik",
+      "berkas": "musik/cue-3-sehelai-sarung.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-3600-detik"
+  ]
+}

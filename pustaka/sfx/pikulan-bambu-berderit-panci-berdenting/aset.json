@@ -1,0 +1,21 @@
+{
+  "id": "pikulan-bambu-berderit-panci-berdenting",
+  "jenis": "sfx",
+  "judul": "Pikulan bambu berderit, panci berdenting",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jalan Tunjungan, Surabaya",
+  "file": [
+    "sfx-12-pikulan-bambu-berderit-panci-berdenting.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-3600-detik",
+      "berkas": "sfx/sfx-12-pikulan-bambu-berderit-panci-berdenting.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-3600-detik"
+  ]
+}
