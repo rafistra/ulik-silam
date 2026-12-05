@@ -2,12 +2,12 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-05 · 86 proyek
+Diperbarui: 2026-12-05 · 87 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 0 | - |
+| Brief | 1 | - |
 | Naskah terverifikasi | 28 | - |
 | Aset | 0 | 0 / 2 |
 | Rakit & render | 0 | 0 / 2 |
@@ -15,6 +15,12 @@ Diperbarui: 2026-12-05 · 86 proyek
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
+
+### Brief
+
+| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| pov-7-hari | POV: Kamu Mencari Suamimu di Surabaya, 1979 | POV | Rekaan | - | - | - |
 
 ### Naskah terverifikasi
 
