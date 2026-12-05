@@ -1,9 +1,12 @@
 {
   "SETELAN_SFX": {
     "6": {
-      "volume": 0.15,
+      "volume": 0.1,
       "durasi": 7,
       "fadeKeluar": 2.5
+    },
+    "7": {
+      "volume": 0.25
     }
   }
 }
