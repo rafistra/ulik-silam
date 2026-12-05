@@ -1,0 +1,21 @@
+{
+  "id": "air-diperas-timba-sumur",
+  "jenis": "sfx",
+  "judul": "Air diperas, timba sumur",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-04-air-diperas-timba-sumur.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-7-hari",
+      "berkas": "sfx/sfx-04-air-diperas-timba-sumur.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-7-hari"
+  ]
+}

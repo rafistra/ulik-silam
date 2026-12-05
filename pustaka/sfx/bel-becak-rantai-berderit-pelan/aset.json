@@ -1,0 +1,21 @@
+{
+  "id": "bel-becak-rantai-berderit-pelan",
+  "jenis": "sfx",
+  "judul": "Bel becak, rantai berderit pelan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-08-bel-becak-rantai-berderit-pelan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-7-hari",
+      "berkas": "sfx/sfx-08-bel-becak-rantai-berderit-pelan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-7-hari"
+  ]
+}

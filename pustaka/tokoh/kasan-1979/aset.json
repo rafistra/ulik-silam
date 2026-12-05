@@ -1,0 +1,34 @@
+{
+  "id": "kasan-1979",
+  "jenis": "tokoh",
+  "judul": "Kasan 1979",
+  "versi": 1,
+  "status": "draf",
+  "era": "1979",
+  "wilayah": "Surabaya",
+  "tokoh": [
+    "Kasan"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Kemeja biru muda bersih, celana digulung, handuk di leher, jam tangan, cincin kawin",
+      "pilihan": "Penanda hidup yang membaik dan pernikahan baru sebagai menantu juragan becak",
+      "sumber": "Tidak ditemukan sumber khusus; cincin di tangan kanan mengikuti lembar Sumirah Muda",
+      "status": "Tafsir"
+    }
+  ],
+  "file": [
+    "lembar-karakter.jpg"
+  ],
+  "dipakai_di": [
+    "pov-7-hari"
+  ],
+  "asal": [
+    {
+      "proyek": "pov-7-hari",
+      "berkas": "ilustrasi/lembar/kasan-1979.jpg"
+    }
+  ],
+  "catatan": "Kasan empat tahun sesudah kasan-jalan-tunjungan (seri Sehelai Sarung bagian 2); lembar dibuat dengan lembar Kasan lama sebagai acuan wajah."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ayam-kampung-radio-samar",
+  "jenis": "sfx",
+  "judul": "Ayam kampung, radio samar",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-10-ayam-kampung-radio-samar.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-7-hari",
+      "berkas": "sfx/sfx-10-ayam-kampung-radio-samar.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-7-hari"
+  ]
+}
