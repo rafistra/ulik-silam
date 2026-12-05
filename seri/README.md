@@ -32,3 +32,7 @@ Satu kunci per baris; nilai daftar dan objek ditulis sebagai JSON dalam satu bar
 - Bagian `## Deskripsi playlist` memuat deskripsi playlist TikTok dan YouTube (baris pertama menyatakan jenis cerita) dan baris hashtag seri.
 
 Katalog (`#/seri/<slug-seri>`) membaca kedua berkas ini, menampilkan episode yang sudah ada, dan memeriksa konsistensi antarepisode. Tombol "Episode baru" di katalog membuat `proyek/<slug>/proyek.yaml` tahap Bank ide untuk episode berikutnya yang belum punya proyek.
+
+## Rencana seri Ulik Silam
+
+Seri Ulik Silam (misalnya `seri/sehelai-sarung/`) hanya berisi `SERI.md` sebagai rencana kerja, tanpa `seri.yaml`, karena katalog dan `scripts/buat-status.py` memperlakukan setiap `seri.yaml` sebagai seri Ulik Malam. Setiap bagiannya tetap proyek biasa di `proyek/<slug>/` dengan skill genre Ulik Silam.
