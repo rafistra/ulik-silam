@@ -1,0 +1,22 @@
+{
+  "id": "becak-bercat-baru-7-hari",
+  "jenis": "musik",
+  "judul": "Becak bercat baru (Cemas, tegang, lalu hampa)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "cue-2-becak-bercat-baru.wav"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-7-hari",
+      "berkas": "musik/cue-2-becak-bercat-baru.wav"
+    }
+  ],
+  "dipakai_di": [
+    "pov-7-hari"
+  ]
+}

@@ -199,8 +199,10 @@ def panen(slug_proyek):
 
     # tokoh
     akurasi = tabel(bagian(md, "### Catatan akurasi visual"), "Tokoh")
-    for m in re.finditer(r"^\*\*(?:Lembar karakter · |0[A-Z] · )(.+?)\*\*\s*```[a-z]*\n(.*?)```", md, re.M | re.S):
-        nama, prompt = m.group(1).strip(), m.group(2).strip()
+    # Catatan boleh ada di antara judul lembar dan blok prompt, mis. "Sudah ada di pustaka (`sumirah-1978`, ...)".
+    for m in re.finditer(r"^\*\*(?:Lembar karakter · |0[A-Z] · )([^*\n]+?)\*\*[ \t]*\n((?:(?!```|\*\*)[^\n]*\n)*?)```[a-z]*\n(.*?)```", md, re.M | re.S):
+        nama, catatan, prompt = m.group(1).strip(), m.group(2), m.group(3).strip()
+        ulang = re.search(r"(?i)sudah ada di pustaka \(`([^`]+)`", catatan)
         baris = prompt.split("\n")
         deskripsi = baris[1] if len(baris) > 1 and baris[0].lower().startswith("character reference sheet") else ""
         ak = []
@@ -224,7 +226,9 @@ def panen(slug_proyek):
             "file": [os.path.basename(gambar)] if gambar else [], "alat": "Gemini", "akurasi": ak,
             "_prompt": prompt, "_deskripsi": deskripsi,
         }
-        if gambar:
+        if ulang:
+            k["_pakai_ulang"] = ("tokoh", ulang.group(1))
+        elif gambar:
             k["_asal"] = gambar
         else:
             k["catatan"] = f"Gambar lembar karakter belum ditemukan; simpan sebagai ilustrasi/lembar/{slug(nama, 60)}.png di folder aset proyek, atau buat ulang dari prompt.txt."
@@ -234,7 +238,8 @@ def panen(slug_proyek):
 
     # musik
     mus = bagian(md, "### Musik")
-    for c in tabel(mus.split("**Cue")[0], "Cue"):
+    # Tabel cue dibaca dari seluruh bagian: catatan "**Cue N** memakai ulang `<id>`" bisa berada di atas tabel.
+    for c in tabel(mus, "Cue"):
         n = re.match(r"(\d+)", c[0]) if c else None
         if not n or len(c) < 4:
             continue
@@ -248,7 +253,9 @@ def panen(slug_proyek):
         berkas = cari_berkas(lama, "public/musik", rf"cue-0*{n}[-.]")
         if not berkas:
             continue
+        ulang = re.search(r"\*\*Cue " + n + r"\*\* memakai ulang `([^`]+)`", mus)
         kartu.append({
+            **({"_pakai_ulang": ("musik", ulang.group(1))} if ulang else {}),
             "jenis": "musik", "id": f"{slug(nama, 28)}-{singkat(slug_proyek)}",
             "judul": f"{nama} ({c[3]})", "era": "", "wilayah": wilayah, "file": [os.path.basename(berkas)],
             "alat": "Suno", "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
@@ -273,7 +280,7 @@ def panen(slug_proyek):
     for k in kartu:
         k["_proyek"] = slug_proyek
         if k["jenis"] in ("musik", "sfx") and k.get("_asal"):
-            k["_pakai_ulang"] = kartu_dari_berkas(lama, k["_asal"])
+            k["_pakai_ulang"] = k.get("_pakai_ulang") or kartu_dari_berkas(lama, k["_asal"])
     return kartu
 
 

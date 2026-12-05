@@ -1,0 +1,23 @@
+{
+  "id": "gincu-7-hari",
+  "jenis": "musik",
+  "judul": "Gincu (Dingin, kosong, sunyi)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "cue-3-gincu.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-7-hari",
+      "berkas": "musik/cue-3-gincu.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-7-hari"
+  ],
+  "catatan": "Tema seri Sehelai Sarung versi dingin: dibuat dengan fitur Cover di Suno dari sehelai-sarung-3600-detik."
+}
