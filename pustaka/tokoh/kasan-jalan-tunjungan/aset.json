@@ -17,9 +17,16 @@
       "status": "Tafsir"
     }
   ],
-  "file": [],
+  "file": [
+    "lembar-karakter.png"
+  ],
   "dipakai_di": [
     "pov-3600-detik"
   ],
-  "catatan": "Gambar lembar karakter belum disimpan; simpan sebagai ilustrasi/lembar-kasan.png di folder aset proyek, atau buat ulang dari prompt.txt."
+  "asal": [
+    {
+      "proyek": "pov-3600-detik",
+      "berkas": "ilustrasi/lembar/suami.png"
+    }
+  ]
 }
