@@ -24,7 +24,7 @@ Bagian 2 seri Sehelai Sarung. Tujuh bulan setelah malam di emper toko Jalan Tunj
 | Benang merah | Hitungan tujuh hari: harapan naik di hari pertama, runtuh di hari kelima dan keenam, lalu pilihan terakhir di hari ketujuh. Sarung pemberian penjual angsle menyelimuti anaknya sepanjang minggu dan dilipat di pangkuannya di adegan terakhir. |
 | Dipilih karena | Rafi memilih versi "Kasan menjadi menantu juragan becak" (jalan tengah): motif Kasan jelas dan manusiawi, cocok dengan kejatuhannya di bagian 4. Atas permintaan Rafi, akhir video menyatakan dengan jelas bahwa Sumirah mulai melacur, tanpa adegan seksual. |
 | Asumsi | Juli 1979, musim kemarau. Nama anak: Ningsih (pertama kali disebut di seri; di narasi disebut "anakmu"). Kasan ±30 tahun. Nama perempuan emper toko: Yu Darmi. Semua bidikan B, tanpa bidikan orang pertama, sama dengan bagian 1. |
-| Versi | v1 · 2026-12-05 |
+| Versi | v2 · 2026-12-05 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -90,25 +90,25 @@ Aspect ratio: 9:16
 | Babak | Waktu | Adegan | Isi |
 | --- | --- | --- | --- |
 | 1 Hari pertama | 0:00–0:29 | 1–3 | Hook pengingat bagian 1, petunjuk dari kuli tua, harapan |
-| 2 Mencari | 0:29–0:58 | 4–6 | Pangkalan becak, mencuci, uang menipis, sarung di malam hari |
-| 3 Demam | 0:58–1:17 | 7–8 | Anak demam, pulang bukan jalan |
-| 4 Becak bercat baru | 1:17–1:44 | 9–11 | Becak bercat baru, perempuan berkalung emas, Kasan berpaling (momen hening 11) |
-| 5 Pintu | 1:44–2:14 | 12–14 | Rumah tembok juragan, "tidak mengenalmu", uang tanpa pesan |
-| 6 Gincu | 2:14–2:45 | 15–17 | Obat, buntelan kosong, tawaran Yu Darmi, wisma di Kremil, gincu |
+| 2 Mencari | 0:29–1:00 | 4–6 | Pangkalan becak, mencuci, uang menipis, sarung di malam hari |
+| 3 Demam | 1:00–1:20 | 7–8 | Anak demam, pulang bukan jalan |
+| 4 Becak bercat baru | 1:20–1:47 | 9–11 | Becak bercat baru, perempuan berkalung emas, Kasan berpaling (momen hening 11) |
+| 5 Pintu | 1:47–2:17 | 12–14 | Rumah tembok juragan, "tidak mengenalmu", uang tanpa pesan |
+| 6 Gincu | 2:17–2:48 | 15–17 | Obat, buntelan kosong, tawaran Yu Darmi, wisma di Kremil, gincu |
 
-Garis batas durasi: perkiraan narasi ±2:45 (120 kata per menit, termasuk jeda 0,9 detik per adegan, 1,5 detik adegan hening, dan ±0,5 detik per elipsis), ditambah 3,5 detik kartu Ulikan, sekitar 2:49. Batas 3:00. Kecepatan 120 kpm dipakai karena narator bagian 1 hanya ±115 kpm.
+Garis batas durasi: perkiraan narasi ±2:48 (120 kata per menit, termasuk jeda 0,9 detik per adegan, 1,5 detik adegan hening, dan ±0,5 detik per elipsis), ditambah 3,5 detik kartu Ulikan, sekitar 2:52. Batas 3:00. Kecepatan 120 kpm dipakai karena narator bagian 1 hanya ±115 kpm.
 
 ## Naskah adegan
 
-293 kata narasi dalam 17 adegan dan 6 babak.
+299 kata narasi dalam 17 adegan dan 6 babak.
 
 ### Babak 1: Hari pertama
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 0:00–0:11 | B. Siang terik di dermaga Tanjung Perak. "Kamu" (Sumirah) berdiri di tepi dermaga, menggendong Ningsih di pinggang kiri dengan selendang; sarung kotak-kotak marun-hijau pemberian penjual angsle menudungi Ningsih dari terik. Tangan kanannya menggenggam surat lusuh yang terlipat. Kuli-kuli memikul karung di belakang, kapal tua di kejauhan. | [calm] Tujuh bulan lalu, sehelai sarung menyelamatkan anakmu dari dingin. [serious] Kini kemarau, dan uang di buntelanmu tinggal cukup untuk tujuh hari. | Surabaya, awal Juli 1979. / Hari pertama | Riuh pelabuhan, peluit kapal jauh. |
-| 2 | 0:11–0:19 | B. Seorang kuli tua berkulit legam duduk di atas tumpukan karung, memegang surat lusuh Sumirah dekat matanya, menyipit membaca. Sumirah membungkuk di depannya, menahan napas. | [curious] Seorang kuli tua membaca nama di surat lusuhmu. [calm] Kasan, dari Lamongan. [excited] Ia mengangguk. [whispers] Ia kenal. | - | Karung dijatuhkan, burung camar. |
-| 3 | 0:19–0:29 | B. Kuli tua menunjuk ke arah kota, ke pasar di kejauhan. Wajah Sumirah merekah, mata berkaca-kaca, satu tangan menutup mulut; Ningsih terlelap di gendongan. | [calm] Kasan sudah tidak memikul karung, katanya. [excited] Ia narik becak sendiri sekarang. [whispers] Mungkin ia sedang menabung... untuk menjemputmu. | - | Musik naik sedikit, harapan. |
+| 2 | 0:11–0:19 | B. Seorang kuli tua berkulit legam duduk di atas tumpukan karung, memegang surat lusuh Sumirah dekat matanya, menyipit membaca. Sumirah membungkuk di depannya, menahan napas. | [curious] Seorang kuli tua membaca nama di surat lusuhmu. [calm] Kasan, dari Lamongan. Ia mengangguk. Ia kenal. | - | Karung dijatuhkan, burung camar. |
+| 3 | 0:19–0:29 | B. Kuli tua menunjuk ke arah kota, ke pasar di kejauhan. Wajah Sumirah merekah, mata berkaca-kaca, satu tangan menutup mulut; Ningsih terlelap di gendongan. | [calm] Kasan sudah tidak memikul karung, katanya. Ia narik becak sendiri sekarang. [whispers] Mungkin ia sedang menabung... untuk menjemputmu. | - | Musik naik sedikit, harapan. |
 
 ### Babak 2: Mencari
 
@@ -116,38 +116,38 @@ Garis batas durasi: perkiraan narasi ±2:45 (120 kata per menit, termasuk jeda 0
 | --- | --- | --- | --- | --- | --- |
 | 4 | 0:29–0:38 | B. Pangkalan becak bercat biru di depan pasar lama, siang berdebu. Sumirah, menggendong Ningsih, bertanya kepada seorang tukang becak yang duduk di jok becaknya sendiri; tukang becak lain menggeleng di belakangnya. | [calm] Kamu menyusuri pangkalan becak di sekitar pasar. [sad] Setiap tukang becak kamu tanya. [resigned] Setiap tukang becak menggeleng. | Hari kedua | Bel becak, tawar-menawar pasar. |
 | 5 | 0:38–0:49 | B. Di sumur umum dekat pasar, Sumirah berjongkok memeras cucian orang di ember seng; Ningsih tidur di atas tikar di sampingnya, berselimut sarung. Beberapa keping receh di atas batu. | [calm] Siang hari kamu mencuci baju orang demi beberapa keping receh. [sad] Malamnya kamu menghitung lagi: uangmu habis lebih cepat dari harapanmu. | Hari ketiga | Air diperas, timba sumur. |
-| 6 | 0:49–0:58 | B. Malam di emper toko tutup di dekat pasar. Sumirah bersimpuh bersandar ke pintu lipat, Ningsih tidur di pangkuannya berselimut sarung kotak-kotak marun-hijau. Satu lampu jalan kuning di kejauhan; sebuah becak putih diparkir di bawahnya. | [calm] Di emper toko, anakmu tidur berselimut sarung itu. [whispers] Kamu tidak pernah tahu nama lelaki yang memberikannya. | - | Jangkrik, becak lewat jauh. |
+| 6 | 0:49–1:00 | B. Malam di emper toko tutup di dekat pasar. Sumirah bersimpuh bersandar ke pintu lipat, Ningsih tidur di pangkuannya berselimut sarung kotak-kotak marun-hijau. Satu lampu jalan kuning di kejauhan; sebuah becak putih diparkir di bawahnya. | [calm] Di emper toko, anakmu tidur berselimut sarung itu. [sad] Kamu tidak pernah tahu nama lelaki tua yang memberikan sarung itu kala itu. | - | Jangkrik, becak lewat jauh. |
 
 ### Babak 3: Demam
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 7 | 0:58–1:07 | B. Siang terik. Sumirah berteduh di bawah atap seng warung tutup, mendekap Ningsih yang terbungkus sarung erat ke dadanya; kening Sumirah berkerut cemas, telapak tangannya menempel di punggung kecil anaknya. | [nervous] Hari keempat, badan anakmu panas. [tense] Ia tidak mau menyusu. [sad] Kamu mencari bayang-bayang untuknya, ke mana pun. | Hari keempat | Tangis bayi lemah, panas siang. |
-| 8 | 1:07–1:17 | B. Sore, di tepi rel dekat stasiun, Sumirah memandangi kereta yang berangkat ke arah barat, ke Lamongan; ia menggenggam buntelan kain yang kempis, Ningsih di gendongan. | [resigned] Pulang ke Lamongan bukan jalan. [sad] Ongkosnya tak ada, dan sawah di sana sedang kering. [serious] Yang tersisa hanya Kasan. | - | Peluit dan deru kereta menjauh. |
+| 7 | 1:00–1:09 | B. Siang terik. Sumirah berteduh di bawah atap seng warung tutup, mendekap Ningsih yang terbungkus sarung erat ke dadanya; kening Sumirah berkerut cemas, telapak tangannya menempel di punggung kecil anaknya. | [nervous] Hari keempat, badan anakmu panas. [tense] Ia tidak mau menyusu. [sad] Kamu mencari bayang-bayang untuknya, ke mana pun. | Hari keempat | Tangis bayi lemah, panas siang. |
+| 8 | 1:09–1:20 | B. Sore, di tepi rel dekat stasiun, Sumirah memandangi kereta yang berangkat ke arah barat, ke Lamongan; ia menggenggam buntelan kain yang kempis, Ningsih di gendongan. | [resigned] Pulang ke Lamongan bukan jalan. [sad] Ongkosnya tak ada, dan sawah di sana sedang kering. [serious] Yang tersisa hanya Kasan harapanmu. | - | Peluit dan deru kereta menjauh. |
 
 ### Babak 4: Becak bercat baru
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 9 | 1:17–1:25 | B. Depan pasar lama, siang. Sebuah becak bercat biru yang masih mengilap melintas pelan; Sumirah, di tepi jalan menggendong Ningsih, tertegun menatap punggung lelaki yang mengayuhnya. | [calm] Hari kelima, di depan pasar, sebuah becak bercat baru lewat pelan. [tense] Kamu kenal punggung itu. | Hari kelima | Bel becak, langkah terhenti. |
-| 10 | 1:25–1:35 | B. Di jok becak duduk seorang perempuan muda berkebaya bersih dan berkalung emas tipis, memangku anak kecil; tangannya menepuk bahu Kasan yang mengayuh. Sumirah di tepi jalan, kecil di latar. | [nervous] Di joknya, perempuan berkalung emas memangku anak kecil. [sad] Tangannya menepuk bahu si penarik becak... seperti sudah biasa. | - | Riuh pasar mengecil. |
-| 11 | 1:35–1:44 | B. **Momen hening** Bidikan dekat: Kasan menoleh dari sadel becak; mata Kasan dan Sumirah bertemu. Wajah Kasan pucat, rahang mengeras, lalu ia membuang muka. Sumirah berdiri kaku, bibir bergetar. | [tense] Kasan menoleh. [whispers] Mata kalian bertemu... [crying] lalu ia membuang muka, dan mengayuh lebih cepat. | - | Sunyi; hanya derit becak menjauh. |
+| 9 | 1:20–1:28 | B. Depan pasar lama, siang. Sebuah becak bercat biru yang masih mengilap melintas pelan; Sumirah, di tepi jalan menggendong Ningsih, tertegun menatap punggung lelaki yang mengayuhnya. | [calm] Hari kelima, di depan pasar, sebuah becak bercat baru lewat pelan. [tense] Kamu kenal punggung itu. | Hari kelima | Bel becak, langkah terhenti. |
+| 10 | 1:28–1:38 | B. Di jok becak duduk seorang perempuan muda berkebaya bersih dan berkalung emas tipis, memangku anak kecil; tangannya menepuk bahu Kasan yang mengayuh. Sumirah di tepi jalan, kecil di latar. | [nervous] Di joknya, perempuan berkalung emas memangku anak kecil. [sad] Tangannya menepuk bahu si penarik becak... seperti sudah biasa. | - | Riuh pasar mengecil. |
+| 11 | 1:38–1:47 | B. **Momen hening** Bidikan dekat: Kasan menoleh dari sadel becak; mata Kasan dan Sumirah bertemu. Wajah Kasan pucat, rahang mengeras, lalu ia membuang muka. Sumirah berdiri kaku, bibir bergetar. | [tense] Kasan menoleh. [whispers] Mata kalian bertemu... [crying] lalu ia membuang muka, dan mengayuh lebih cepat. | - | Sunyi; hanya derit becak menjauh. |
 
 ### Babak 5: Pintu
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 1:44–1:55 | B. Gang kampung, sore. Sumirah berdiri di depan rumah tembok bercat putih; tiga becak, biru dan putih, berjajar di halamannya. Ia menggendong Ningsih, ragu di depan pagar. | [calm] Hari keenam, kamu bertanya dari kampung ke kampung. [sad] Sampai kamu menemukan rumahnya: rumah tembok, tiga becak berjajar di halaman. | Hari keenam | Ayam kampung, radio samar. |
-| 13 | 1:55–2:05 | B. Ambang pintu: perempuan berkalung emas membuka pintu, menatap curiga. Di belakangnya Kasan berdiri menunduk, dan seorang lelaki tua gemuk bersarung dan berkopiah, juragan becak, menatap tajam. Sumirah di depan pintu, dilihat dari samping. | [nervous] Perempuan itu yang membuka pintu. [tense] Di belakangnya ada Kasan, dan ayahnya, juragan becak. [resigned] Kasan bilang, ia tidak mengenalmu. | - | Pintu kayu, suara tertahan. |
-| 14 | 2:05–2:14 | B. Malam di emper toko. Seorang perempuan tetangga Kasan, setengah baya, menyodorkan lipatan uang kertas dan receh kepada Sumirah sambil menoleh ke belakang, gelisah. Sumirah menerimanya dengan tangan gemetar. | [calm] Malamnya, seorang tetangga Kasan datang membawa lipatan uang. [sad] Tanpa pesan, tanpa nama. [whispers] Kamu tahu dari siapa. | - | Jangkrik, langkah menjauh. |
+| 12 | 1:47–1:58 | B. Gang kampung, sore. Sumirah berdiri di depan rumah tembok bercat putih; tiga becak, biru dan putih, berjajar di halamannya. Ia menggendong Ningsih, ragu di depan pagar. | [calm] Hari keenam, kamu bertanya dari kampung ke kampung. [sad] Sampai kamu menemukan rumahnya: rumah tembok, tiga becak berjajar di halaman. | Hari keenam | Ayam kampung, radio samar. |
+| 13 | 1:58–2:08 | B. Ambang pintu: perempuan berkalung emas membuka pintu, menatap curiga. Di belakangnya Kasan berdiri menunduk, dan seorang lelaki tua gemuk bersarung dan berkopiah, juragan becak, menatap tajam. Sumirah di depan pintu, dilihat dari samping. | [nervous] Perempuan itu yang membuka pintu. [tense] Di belakangnya ada Kasan, dan ayahnya, juragan becak. [resigned] Kasan bilang, ia tidak mengenalmu. | - | Pintu kayu, suara tertahan. |
+| 14 | 2:08–2:17 | B. Malam di emper toko. Seorang perempuan tetangga Kasan, setengah baya, menyodorkan lipatan uang kertas dan receh kepada Sumirah sambil menoleh ke belakang, gelisah. Sumirah menerimanya dengan tangan gemetar. | [calm] Malamnya, seorang tetangga Kasan datang membawa lipatan uang. [sad] Tanpa pesan, tanpa nama. [whispers] Kamu tahu dari siapa. | - | Jangkrik, langkah menjauh. |
 
 ### Babak 6: Gincu
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 2:14–2:23 | B. Pagi, di beranda rumah seorang mantri kampung. Sumirah menyerahkan uang terakhirnya untuk sebungkus obat; Ningsih di gendongan, matanya terbuka, mulai tenang. | [sad] Uang itu habis untuk obat anakmu. [calm] Panasnya turun. [resigned] Buntelanmu kosong. [sad] Tak ada lagi yang bisa dijual. | Hari ketujuh | Kertas obat dibuka. |
-| 16 | 2:23–2:33 | B. Senja di emper toko. Yu Darmi, perempuan tiga puluhan berbedak tebal dan berkebaya ketat merah tua, duduk di samping Sumirah dan bicara pelan sambil memandang jalan. Sumirah menunduk, kedua tangannya meremas selendang gendongan yang kosong; Ningsih tidak tampak di gambar. | [serious] Yu Darmi, yang juga tidur di emper itu, menawarkan jalan. [whispers] Di Kremil, dekat pelabuhan, lelaki membayar perempuan untuk semalam. | - | Azan magrib jauh. |
-| 17 | 2:33–2:45 | B. Malam. Gang Kremil yang remang, lampu-lampu redup di depan deretan wisma sederhana. Sumirah duduk di bangku kayu di depan sebuah wisma, berkebaya pinjaman, bibir bergincu; ia memandang lurus ke gang, kedua tangan meremas sarung kotak-kotak yang terlipat di pangkuannya. Perempuan lain duduk di bangku sebelah. Tidak ada anak. | [sad] Anakmu kamu titipkan. [calm] Malam itu kamu duduk di depan sebuah wisma, menunggu lelaki yang mau membayar. [whispers] Untuk pertama kalinya... kamu memakai gincu. | - | Radio samar dari dalam wisma, langkah di gang. |
+| 15 | 2:17–2:26 | B. Pagi, di beranda rumah seorang mantri kampung. Sumirah menyerahkan uang terakhirnya untuk sebungkus obat; Ningsih di gendongan, matanya terbuka, mulai tenang. | [sad] Uang itu habis untuk obat anakmu. [calm] Panasnya turun. [resigned] Buntelanmu kosong. [sad] Tak ada lagi yang bisa dijual. | Hari ketujuh | Kertas obat dibuka. |
+| 16 | 2:26–2:36 | B. Senja di emper toko. Yu Darmi, perempuan tiga puluhan berbedak tebal dan berkebaya ketat merah tua, duduk di samping Sumirah dan bicara pelan sambil memandang jalan. Sumirah menunduk, kedua tangannya meremas selendang gendongan yang kosong; Ningsih tidak tampak di gambar. | [serious] Yu Darmi, yang juga tidur di emper itu, menawarkan jalan. [whispers] Di Kremil, dekat pelabuhan, lelaki membayar perempuan untuk semalam. | - | Azan magrib jauh. |
+| 17 | 2:36–2:48 | B. Malam. Gang Kremil yang remang, lampu-lampu redup di depan deretan wisma sederhana. Sumirah duduk di bangku kayu di depan sebuah wisma, berkebaya pinjaman, bibir bergincu; ia memandang lurus ke gang, kedua tangan meremas sarung kotak-kotak yang terlipat di pangkuannya. Perempuan lain duduk di bangku sebelah. Tidak ada anak. | [sad] Anakmu kamu titipkan. [calm] Malam itu kamu duduk di depan sebuah wisma, menunggu lelaki yang mau membayar. [whispers] Untuk pertama kalinya... kamu memakai gincu. | - | Radio samar dari dalam wisma, langkah di gang. |
 
 ## Prompt ilustrasi untuk Gemini
 
@@ -267,7 +267,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:49–0:58):** Di emper toko, anakmu tidur berselimut sarung itu. Kamu tidak pernah tahu nama lelaki yang memberikannya.
+**Adegan 6 · Narasi (0:49–1:00):** Di emper toko, anakmu tidur berselimut sarung itu. Kamu tidak pernah tahu nama lelaki tua yang memberikan sarung itu kala itu.
 
 ```
 Same character as the Sumirah reference image.
@@ -281,7 +281,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 6:** Momen suasana; satu-satunya malam yang tenang sebelum demam, dan sarung yang menjadi benang merah seri. Durasi: adegan ±9 dtk, klip 8 dtk; frame terakhir ditahan ±1 dtk.
+**Gerak klip · Adegan 6:** Momen suasana; satu-satunya malam yang tenang sebelum demam, dan sarung yang menjadi benang merah seri. Durasi: adegan ±11 dtk, klip 8 dtk; frame terakhir ditahan ±3 dtk.
 
 ```
 The distant yellow street lamp flickers faintly and a moth circles it; Sumirah's fingertips move slowly along the edge of the sarong, and her chest rises and falls with a slow breath. Static camera with a very slow push-in.
@@ -291,7 +291,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ### Babak 3
 
-**Adegan 7 · Narasi (0:58–1:07):** Hari keempat, badan anakmu panas. Ia tidak mau menyusu. Kamu mencari bayang-bayang untuknya, ke mana pun.
+**Adegan 7 · Narasi (1:00–1:09):** Hari keempat, badan anakmu panas. Ia tidak mau menyusu. Kamu mencari bayang-bayang untuknya, ke mana pun.
 
 ```
 Same character as the Sumirah reference image.
@@ -305,7 +305,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:07–1:17):** Pulang ke Lamongan bukan jalan. Ongkosnya tak ada, dan sawah di sana sedang kering. Yang tersisa hanya Kasan.
+**Adegan 8 · Narasi (1:09–1:20):** Pulang ke Lamongan bukan jalan. Ongkosnya tak ada, dan sawah di sana sedang kering. Yang tersisa hanya Kasan harapanmu.
 
 ```
 Same character as the Sumirah reference image.
@@ -320,7 +320,7 @@ Aspect ratio: 9:16
 
 ### Babak 4
 
-**Adegan 9 · Narasi (1:17–1:25):** Hari kelima, di depan pasar, sebuah becak bercat baru lewat pelan. Kamu kenal punggung itu.
+**Adegan 9 · Narasi (1:20–1:28):** Hari kelima, di depan pasar, sebuah becak bercat baru lewat pelan. Kamu kenal punggung itu.
 
 ```
 Same character as the Sumirah reference image.
@@ -335,7 +335,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:25–1:35):** Di joknya, perempuan berkalung emas memangku anak kecil. Tangannya menepuk bahu si penarik becak... seperti sudah biasa.
+**Adegan 10 · Narasi (1:28–1:38):** Di joknya, perempuan berkalung emas memangku anak kecil. Tangannya menepuk bahu si penarik becak... seperti sudah biasa.
 
 ```
 Same character as the Kasan 1979 reference image.
@@ -350,7 +350,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:35–1:44):** Kasan menoleh. Mata kalian bertemu... lalu ia membuang muka, dan mengayuh lebih cepat.
+**Adegan 11 · Narasi (1:38–1:47):** Kasan menoleh. Mata kalian bertemu... lalu ia membuang muka, dan mengayuh lebih cepat.
 
 ```
 Same character as the Kasan 1979 reference image.
@@ -367,7 +367,7 @@ Aspect ratio: 9:16
 
 ### Babak 5
 
-**Adegan 12 · Narasi (1:44–1:55):** Hari keenam, kamu bertanya dari kampung ke kampung. Sampai kamu menemukan rumahnya: rumah tembok, tiga becak berjajar di halaman.
+**Adegan 12 · Narasi (1:47–1:58):** Hari keenam, kamu bertanya dari kampung ke kampung. Sampai kamu menemukan rumahnya: rumah tembok, tiga becak berjajar di halaman.
 
 ```
 Same character as the Sumirah reference image.
@@ -380,7 +380,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:55–2:05):** Perempuan itu yang membuka pintu. Di belakangnya ada Kasan, dan ayahnya, juragan becak. Kasan bilang, ia tidak mengenalmu.
+**Adegan 13 · Narasi (1:58–2:08):** Perempuan itu yang membuka pintu. Di belakangnya ada Kasan, dan ayahnya, juragan becak. Kasan bilang, ia tidak mengenalmu.
 
 ```
 Same character as the Sumirah reference image.
@@ -395,7 +395,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:05–2:14):** Malamnya, seorang tetangga Kasan datang membawa lipatan uang. Tanpa pesan, tanpa nama. Kamu tahu dari siapa.
+**Adegan 14 · Narasi (2:08–2:17):** Malamnya, seorang tetangga Kasan datang membawa lipatan uang. Tanpa pesan, tanpa nama. Kamu tahu dari siapa.
 
 ```
 Same character as the Sumirah reference image.
@@ -411,7 +411,7 @@ Aspect ratio: 9:16
 
 ### Babak 6
 
-**Adegan 15 · Narasi (2:14–2:23):** Uang itu habis untuk obat anakmu. Panasnya turun. Buntelanmu kosong. Tak ada lagi yang bisa dijual.
+**Adegan 15 · Narasi (2:17–2:26):** Uang itu habis untuk obat anakmu. Panasnya turun. Buntelanmu kosong. Tak ada lagi yang bisa dijual.
 
 ```
 Same character as the Sumirah reference image.
@@ -425,7 +425,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:23–2:33):** Yu Darmi, yang juga tidur di emper itu, menawarkan jalan. Di Kremil, dekat pelabuhan, lelaki membayar perempuan untuk semalam.
+**Adegan 16 · Narasi (2:26–2:36):** Yu Darmi, yang juga tidur di emper itu, menawarkan jalan. Di Kremil, dekat pelabuhan, lelaki membayar perempuan untuk semalam.
 
 ```
 Same character as the Sumirah reference image.
@@ -439,7 +439,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:33–2:45):** Anakmu kamu titipkan. Malam itu kamu duduk di depan sebuah wisma, menunggu lelaki yang mau membayar. Untuk pertama kalinya... kamu memakai gincu.
+**Adegan 17 · Narasi (2:36–2:48):** Anakmu kamu titipkan. Malam itu kamu duduk di depan sebuah wisma, menunggu lelaki yang mau membayar. Untuk pertama kalinya... kamu memakai gincu.
 
 ```
 Use the Sumirah reference image only for her face, hair and body; in this scene she wears a borrowed kebaya instead of her own torn one.
@@ -487,12 +487,12 @@ Pakai voice yang sama dengan bagian 1 agar seri terdengar sebagai satu kisah. Pi
 ```
 [calm] Tujuh bulan lalu, sehelai sarung menyelamatkan anakmu dari dingin. [serious] Kini kemarau, dan uang di buntelanmu tinggal cukup untuk tujuh hari....
 
-[curious] Seorang kuli tua membaca nama di surat lusuhmu. [calm] Kasan, dari Lamongan. [excited] Ia mengangguk. [whispers] Ia kenal....
+[curious] Seorang kuli tua membaca nama di surat lusuhmu. [calm] Kasan, dari Lamongan. Ia mengangguk. Ia kenal....
 
-[calm] Kasan sudah tidak memikul karung, katanya. [excited] Ia narik becak sendiri sekarang. [whispers] Mungkin ia sedang menabung... untuk menjemputmu....
+[calm] Kasan sudah tidak memikul karung, katanya. Ia narik becak sendiri sekarang. [whispers] Mungkin ia sedang menabung... untuk menjemputmu....
 ```
 
-Karakter: 449
+Karakter: 418
 
 **Babak 2: Mencari**
 
@@ -501,20 +501,20 @@ Karakter: 449
 
 [calm] Siang hari kamu mencuci baju orang demi beberapa keping receh. [sad] Malamnya kamu menghitung lagi: uangmu habis lebih cepat dari harapanmu....
 
-[calm] Di emper toko, anakmu tidur berselimut sarung itu. [whispers] Kamu tidak pernah tahu nama lelaki yang memberikannya....
+[calm] Di emper toko, anakmu tidur berselimut sarung itu. [sad] Kamu tidak pernah tahu nama lelaki tua yang memberikan sarung itu kala itu....
 ```
 
-Karakter: 419
+Karakter: 435
 
 **Babak 3: Demam**
 
 ```
 [nervous] Hari keempat, badan anakmu panas. [tense] Ia tidak mau menyusu. [sad] Kamu mencari bayang-bayang untuknya, ke mana pun....
 
-[resigned] Pulang ke Lamongan bukan jalan. [sad] Ongkosnya tak ada, dan sawah di sana sedang kering. [serious] Yang tersisa hanya Kasan....
+[resigned] Pulang ke Lamongan bukan jalan. [sad] Ongkosnya tak ada, dan sawah di sana sedang kering. [serious] Yang tersisa hanya Kasan harapanmu....
 ```
 
-Karakter: 273
+Karakter: 283
 
 **Babak 4: Becak bercat baru**
 
@@ -740,6 +740,10 @@ Riset busana untuk bagian ini hanya menemukan satu kajian mode perempuan Surabay
 - [ ] Produksi (pov-produksi): lembar Kasan 1979, 17 ilustrasi, 3 klip, narasi, musik, SFX, render
 
 Perubahan kolom visual di Tahap 2B (narasi tidak berubah): adegan 1 Ningsih digendong di pinggang, bukan didekap mendatar, karena ia sudah tujuh bulan lebih besar; adegan 6 ditambah becak putih (becak malam); adegan 16 Ningsih tidak tampak, sesuai Batas tema.
+
+### Riwayat revisi
+
+- v2 · 2026-12-05: penyesuaian narasi dari Rafi sebelum rekaman. Adegan 2 dan 3 tanpa tag `[excited]` dan `[whispers]` (kalimat mengikuti tag sebelumnya); adegan 6 kalimat kedua menjadi "[sad] Kamu tidak pernah tahu nama lelaki tua yang memberikan sarung itu kala itu."; adegan 8 menjadi "Yang tersisa hanya Kasan harapanmu." Narasi 293 → 299 kata, perkiraan ±2:52 dengan kartu Ulikan. Waktu adegan, narasi lengkap, dan durasi gerak klip adegan 6 disesuaikan; nomor adegan, prompt, dan cue tidak berubah. Konsep v1 di `arsip/v1/KONSEP.md`.
 
 ## Sumber
 
