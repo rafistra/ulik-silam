@@ -32,13 +32,13 @@ Deskripsi baku dan lembar karakter diambil dari `pustaka/tokoh/` dan disalin per
 | --- | --- | --- | --- | --- | --- |
 | 1 | 3600 Detik | Des 1978, satu jam | Sumirah | Sudah tayang. Emper toko Jalan Tunjungan, bayi yang terlalu lama diam, penjual angsle memberi sarung | "Doamu dijawab dengan sehelai sarung." Harapan kecil |
 | 2 | 7 Hari | 1979 | Sumirah | Seminggu mencari Kasan dengan petunjuk dari kuli pelabuhan. Sumirah menemukannya di pasar atau kampung, menggandeng perempuan lain. Mata mereka bertemu, Kasan berpaling. Kasan tidak dibuat jahat datar: hidupnya sendiri sempit, dan rasa malunya terlihat. Anak jatuh sakit, uang habis | Pilihan terakhir disiratkan dalam satu kalimat, misalnya "Malam itu, untuk pertama kalinya, kamu memakai gincu." |
-| 3 | Satu Malam | 1979–80 | Penjual angsle | Malam berjualan di sekitar lokalisasi. Ia melihat perempuan yang dulu ia beri sarung, kini di depan sebuah wisma; Sumirah melihatnya lalu memalingkan muka karena malu. Kehidupan di lokalisasi hanya terlihat dari luar, lewat matanya | Ia meninggalkan semangkuk angsle dan satu kalimat yang membuat Sumirah memutuskan keluar demi anaknya |
-| 4 | Satu Musim | ±1983 | Sumirah | Keluar dari lokalisasi, jatuh lagi (penertiban), lalu bangkit: kerja apa saja, ikut memikul angsle bersama lelaki tua itu. Kasan muncul lagi, tua, sakit, ditinggal istri barunya, dan meminta maaf | Sumirah memilih memaafkan atau tidak; dibiarkan terbuka |
+| 3 | Satu Malam | 1979–80, 19.00 sampai 05.00 | Sumirah | Malam terakhirnya di lokalisasi; cerita tentang keputusan keluar, bukan tentang pekerjaannya. Menitipkan anak ke tetangga dengan alasan kerja di warung; gincu murah di depan cermin retak, sarung dilipat di dasar tas; menunggu di bangku depan wisma (utang ke "mami", hitungan uang susu, perempuan lain bercerita tentang kampungnya). Bunyi pikulan yang ia kenal: penjual angsle lewat, Sumirah memalingkan muka, ia pura-pura tidak melihat, lalu meninggalkan semangkuk angsle di bangku tanpa kata. Membasuh gincu di kamar mandi menjelang pagi | Subuh, menjemput anaknya: "Pagi itu, kamu tidak kembali ke gang itu." |
+| 4 | Satu Musim | ±1983 | Sumirah | Hidup baru yang rapuh setelah keluar: jatuh lagi karena penertiban, lalu bangkit dengan ikut memikul angsle bersama lelaki tua itu. Kasan muncul lagi, tua, sakit, ditinggal istri barunya, dan meminta maaf | Sumirah memilih memaafkan atau tidak; dibiarkan terbuka |
 | 5 | 20 Tahun | 1998 | Anak Sumirah | Krisis moneter; anaknya kini ±20 tahun dan baru tahu masa lalu ibunya. Malam hujan, ia melihat ibunya yang sudah tua memberikan sarung yang sama kepada ibu muda lain yang bersimpuh di emper toko | Kebaikan kembali ke tempat asalnya. Tamat. Memantulkan adegan 15–17 bagian 1 |
 
 ## Aturan seri
 
-- **Judul:** format `POV: Kamu <posisi> <latar>, <tahun>` (aturan judul `pov-rekaan`), misalnya "POV: Kamu Penjual Angsle di Gang Lokalisasi Surabaya, 1979". Nama seri dan nomor bagian ada di caption dan playlist, bukan di judul layar.
+- **Judul:** format `POV: Kamu <posisi> <latar>, <tahun>` (aturan judul `pov-rekaan`), misalnya "POV: Kamu Ibu Muda yang Menitipkan Anaknya Tiap Malam, Surabaya 1979" (kata seperti "lokalisasi" atau "PSK" tidak dipakai di judul). Nama seri dan nomor bagian ada di caption dan playlist, bukan di judul layar.
 - **Pengingat di pembuka:** adegan 1 setiap bagian membuka dengan satu kalimat yang mengikat ke bagian sebelumnya, misalnya "Setahun lalu, sehelai sarung menyelamatkan anakmu di emper toko…". Penonton baru tidak boleh tersesat.
 - **Penutup:** setiap bagian ditutup dengan keputusan atau pertanyaan, kecuali bagian 5.
 - **Benda tetap:** sarung pemberian penjual angsle (warna dan motifnya dikunci dari ilustrasi bagian 1, adegan 16–17) muncul di setiap bagian.
@@ -50,7 +50,8 @@ Deskripsi baku dan lembar karakter diambil dari `pustaka/tokoh/` dan disalin per
 
 - Pekerjaan seks hanya disiratkan, tidak pernah ditampilkan: gincu murah di depan cermin retak, lampu gang yang redup, uang di kain gendongan, anak yang dititipkan ke tetangga. Narasi berfokus pada keterpaksaan dan rasa malu.
 - Anak tidak pernah muncul di adegan yang bernuansa lokalisasi.
-- Bagian 3 memakai sudut pandang penjual angsle justru supaya lokalisasi hanya terlihat dari luar.
+- Bagian 3 memakai sudut pandang Sumirah ("kamu"), jadi penonton ikut menjalaninya. Karena itu cerita hanya mengikuti momen di sela-sela (sebelum, menunggu, sesudah); setiap kali pintu tertutup, adegan langsung berpindah. Tamu tidak tampil, atau hanya siluet jauh; Sumirah selalu berpakaian lengkap (kebaya atau daster); tidak ada kamar atau ranjang di gambar.
+- Narasi memakai kata yang wajar di masa itu ("tamu", "wisma", "mami") tanpa menjelaskan apa yang terjadi.
 - Prompt ilustrasi tanpa pakaian terbuka, pose menggoda, atau ranjang. Bila Gemini menolak, ganti dengan benda simbol, bukan dengan melunakkan kata.
 - Sebelum menulis bagian 2 dan 3, cek pedoman konten TikTok dan YouTube terbaru untuk tema prostitusi non-eksplisit; bila berisiko membatasi jangkauan, pindahkan penyiratan ke kalimat penutup saja.
 
@@ -59,7 +60,7 @@ Deskripsi baku dan lembar karakter diambil dari `pustaka/tokoh/` dan disalin per
 | Bagian | Yang dicek |
 | --- | --- |
 | 2 | Kampung kuli dan pasar di sekitar Tanjung Perak akhir 1970-an; ongkos hidup dan sewa kamar 1979 |
-| 3 | Lokalisasi Surabaya dan tahun berdirinya (Bangunrejo, Kremil, Dolly, Jarak); kehidupan di sekitarnya tanpa merujuk wisma atau orang nyata |
+| 3 | Lokalisasi Surabaya dan tahun berdirinya (Bangunrejo, Kremil, Dolly, Jarak); jerat utang ke pengelola wisma dan kebiasaan sehari-hari di sana, tanpa merujuk wisma atau orang nyata |
 | 4 | Penertiban gelandangan dan tuna susila di Surabaya awal 1980-an (lanjutan sensus 31 Oktober 1980 di kartu Ulikan bagian 1); pedagang pikulan dan dampak penertiban |
 | 5 | Krisis moneter 1998 di Surabaya: harga, PHK, tuna wisma; apakah angsle pikulan masih ada 1998 |
 
