@@ -24,7 +24,7 @@ Bagian 2 seri Sehelai Sarung. Tujuh bulan setelah malam di emper toko Jalan Tunj
 | Benang merah | Hitungan tujuh hari: harapan naik di hari pertama, runtuh di hari kelima dan keenam, lalu pilihan terakhir di hari ketujuh. Sarung pemberian penjual angsle menyelimuti anaknya sepanjang minggu dan dilipat di pangkuannya di adegan terakhir. |
 | Dipilih karena | Rafi memilih versi "Kasan menjadi menantu juragan becak" (jalan tengah): motif Kasan jelas dan manusiawi, cocok dengan kejatuhannya di bagian 4. Atas permintaan Rafi, akhir video menyatakan dengan jelas bahwa Sumirah mulai melacur, tanpa adegan seksual. |
 | Asumsi | Juli 1979, musim kemarau. Nama anak: Ningsih (pertama kali disebut di seri; di narasi disebut "anakmu"). Kasan ±30 tahun. Nama perempuan emper toko: Yu Darmi. Semua bidikan B, tanpa bidikan orang pertama, sama dengan bagian 1. |
-| Versi | v1 · draf 2B |
+| Versi | v1 · 2026-12-05 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -735,8 +735,9 @@ Riset busana untuk bagian ini hanya menemukan satu kajian mode perempuan Surabay
 
 - [x] Tahap 1: brief disetujui (pakai jalan tengah: Kasan menantu juragan becak)
 - [x] Tahap 2A: naskah, peta rekaan, dan verifikasi latar disetujui
-- [ ] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption menunggu persetujuan Rafi
-- [ ] Serah terima ke pov-produksi
+- [x] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption disetujui (2026-12-05)
+- [x] Serah terima ke pov-produksi
+- [ ] Produksi (pov-produksi): lembar Kasan 1979, 17 ilustrasi, 3 klip, narasi, musik, SFX, render
 
 Perubahan kolom visual di Tahap 2B (narasi tidak berubah): adegan 1 Ningsih digendong di pinggang, bukan didekap mendatar, karena ia sudah tujuh bulan lebih besar; adegan 6 ditambah becak putih (becak malam); adegan 16 Ningsih tidak tampak, sesuai Batas tema.
 
