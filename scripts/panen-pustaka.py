@@ -2,7 +2,7 @@
 """Panen aset pakai ulang dari KONSEP.md proyek ke pustaka/ sebagai kartu berstatus draf.
 
 Yang dipanen:
-- tokoh: setiap lembar karakter (prompt, deskripsi baku, catatan akurasi visual, dan gambar ilustrasi/lembar-<nama>.* bila ada);
+- tokoh: setiap lembar karakter (prompt, deskripsi baku, catatan akurasi visual, dan gambar ilustrasi/lembar-<nama>.* atau ilustrasi/lembar/<nama>.* bila ada; nama dicocokkan tanpa spasi, tanda hubung, dan huruf besar);
 - musik: setiap cue Suno (Style of Music, Exclude Styles, suasana) beserta berkas cue-nya bila ada;
 - sfx: setiap efek suara yang berkasnya ada (bunyi, kata kunci, prompt generator).
 
@@ -125,6 +125,29 @@ def cari_berkas(folder, sub, pola):
     return None
 
 
+def cari_lembar(folder, nama):
+    """Gambar lembar karakter: ilustrasi/lembar-<nama>.* (lama) atau ilustrasi/lembar/<nama>.*, dengan atau tanpa awalan
+    lembar-/lembar-karakter-. Nama dicocokkan rapat (tanpa spasi, tanda hubung, dan huruf besar): "SumirahMuda.jpg" cocok
+    dengan "Sumirah Muda". Mengembalikan (berkas, sisa): sisa = gambar di ilustrasi/lembar/ yang tidak cocok dengan nama ini."""
+    rapat = slug(nama, 60).replace("-", "")
+    gambar = cari_berkas(folder, "public/ilustrasi", rf"lembar-(karakter-)?{re.escape(slug(nama, 60))}\.(png|jpe?g|webp)$")
+    if gambar:
+        return gambar, []
+    sisa = []
+    for c in ("public/ilustrasi/lembar", "ilustrasi/lembar"):
+        d = os.path.join(folder or "", c)
+        if not folder or not os.path.isdir(d):
+            continue
+        for f in sorted(os.listdir(d)):
+            m = re.match(r"(?:lembar-(?:karakter-)?)?(.+)\.(png|jpe?g|webp)$", f, re.I)
+            if not m:
+                continue
+            if slug(m.group(1), 60).replace("-", "") == rapat:
+                return f"{c}/{f}", []
+            sisa.append(f"{c}/{f}")
+    return None, sisa
+
+
 SIDIK = None
 
 
@@ -194,7 +217,7 @@ def panen(slug_proyek):
             akhir = slug(wilayah.split(",")[0], 20)
             if akhir not in id_:
                 id_ += "-" + akhir
-        gambar = cari_berkas(lama, "public/ilustrasi", rf"lembar-(karakter-)?{re.escape(slug(nama, 60))}\.(png|jpe?g|webp)$")
+        gambar, sisa = cari_lembar(lama, nama)
         k = {
             "jenis": "tokoh", "id": id_,
             "judul": nama, "era": era, "wilayah": wilayah, "tokoh": [nama],
@@ -204,7 +227,9 @@ def panen(slug_proyek):
         if gambar:
             k["_asal"] = gambar
         else:
-            k["catatan"] = f"Gambar lembar karakter belum disimpan; simpan sebagai ilustrasi/lembar-{slug(nama, 60)}.png di folder aset proyek, atau buat ulang dari prompt.txt."
+            k["catatan"] = f"Gambar lembar karakter belum ditemukan; simpan sebagai ilustrasi/lembar/{slug(nama, 60)}.png di folder aset proyek, atau buat ulang dari prompt.txt."
+            if sisa:
+                k["catatan"] += " Gambar di folder lembar yang namanya tidak cocok dengan tokoh ini: " + ", ".join(sisa) + "."
         kartu.append(k)
 
     # musik

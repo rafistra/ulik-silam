@@ -202,7 +202,7 @@ Serahkan urutan produksi untuk Rafi:
 
 1. Narasi per babak di ElevenLabs (Eleven v3) dari tab Audio, simpan sebagai `narasi/babak-N.<ext>`.
 2. Ulik Malam: setiap kalimat dialog direkam terpisah dengan voice tokohnya (arahan suara dari `### Dialog tokoh`), simpan sebagai `narasi/dialog/adegan-NN-K.mp3`.
-3. Lembar karakter (atau dari pustaka), lalu ilustrasi per adegan dari tab Naskah. Ulik Malam: juga sampul dasar dari `**Sampul · Adegan dasar:**`, disimpan sebagai `ilustrasi/sampul.<ext>`.
+3. Lembar karakter (atau dari pustaka), disimpan sebagai `ilustrasi/lembar/<nama-tokoh>.png` dengan nama tokoh persis seperti di KONSEP (misalnya `sumirah-muda.png` untuk "Sumirah Muda"; spasi, tanda hubung, dan huruf besar bebas) agar `panen-pustaka.py` menemukannya; lalu ilustrasi per adegan dari tab Naskah. Ulik Malam: juga sampul dasar dari `**Sampul · Adegan dasar:**`, disimpan sebagai `ilustrasi/sampul.<ext>`.
 4. Cue musik dan SFX (atau dari pustaka); berkas peta yang diminta bila ada. Ulik Malam: SFX bunyi kunci menentukan durasi adegannya, jadi potong hening di awal dan akhir berkasnya.
 5. Taruh semua di folder aset sesuai 2.3, lalu minta pemeriksaan sebelum render.
 
