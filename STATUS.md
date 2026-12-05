@@ -2,15 +2,15 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-05 · 87 proyek
+Diperbarui: 2026-12-06 · 87 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 28 | - |
-| Aset | 1 | 1 / 2 |
-| Rakit & render | 0 | 0 / 2 |
+| Aset | 0 | 0 / 2 |
+| Rakit & render | 1 | 1 / 2 |
 | Tayang | 57 | - |
 | Evaluasi | 0 | - |
 
@@ -49,7 +49,7 @@ Diperbarui: 2026-12-05 · 87 proyek
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
 
-### Aset
+### Rakit & render
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
