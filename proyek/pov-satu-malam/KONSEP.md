@@ -24,7 +24,7 @@ Bagian 3 seri Sehelai Sarung. Tujuh bulan setelah malam pertamanya di Kremil, Su
 | Benang merah | Kata "Mak": dibuka sebagai luka (untuk Mbok Tun), dibisikkan sepanjang siang, lalu dijawab di subuh (untuk Sumirah). Siang di rumah Mbok Tun, malam di wisma, subuh kembali ke rumah Mbok Tun, kali ini untuk menjemput. Sarung pemberian penjual angsle terlipat di dasar tas sepanjang malam; mangkuk angsle yang dibungkus di atasnya menjadi benih bagian 4. |
 | Dipilih karena | Dari brainstorming: premis "Satu Malam" (rencana seri) digabung dengan pemicu "kata pertama"; bentuk alur siang sampai subuh, akhir "Mak" untuk Sumirah. Atas permintaan Rafi ditambah dua penguat (anak buah mami di mulut gang, judul bersudut kata pertama) dan satu momen tamu yang hanya disiratkan. Tiga benih untuk bagian 4: mangkuk yang belum dikembalikan, utang yang belum lunas, kabar juragan becak di kampung Kasan sedang susah. |
 | Asumsi | Februari 1980, musim hujan. Sumirah tinggal di kamar sempit di wisma (versi dipilih Rafi setelah draf pertama yang memakai bilik sewaan di kampung); Ningsih diasuh penuh oleh Mbok Tun, dan Sumirah membayarnya dari uangnya. Ningsih ±1,5 tahun, di narasi disebut "anakmu". Mbok Tun (tokoh baru), perempuan kampung dekat Kremil, pengasuh Ningsih siang dan malam. Yu Darmi dari bagian 2. Mami dan anak buahnya tokoh sekilas tanpa lembar. Semua bidikan B, tanpa bidikan orang pertama, sama dengan bagian 1–2. |
-| Versi | v4 · 2026-12-06 |
+| Versi | v5 · 2026-12-06 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -95,13 +95,13 @@ Aspect ratio: 9:16
 | 3 Bangku | 0:53–1:33 | 6–9 | Bangku di Kremil, kabar Kasan dari Yu Darmi, tamu (disiratkan), mami mencatat utang |
 | 4 Angsle | 1:33–2:01 | 10–12 | Penjual angsle lewat, saling memalingkan muka, semangkuk angsle di bangku (momen hening 12) |
 | 5 Mulut gang | 2:01–2:29 | 13–15 | Membasuh gincu, kamar ditinggalkan, melewati anak buah mami |
-| 6 Mak | 2:29–2:48 | 16–17 | Subuh, menjemput Ningsih, "Mak" untuk Sumirah |
+| 6 Mak | 2:29–2:50 | 16–17 | Subuh, menjemput Ningsih, "Mak" untuk Sumirah |
 
-Garis batas durasi: perkiraan narasi ±2:48 (kecepatan narator bagian 2, ±115 kata per menit, termasuk jeda 0,9 detik per adegan, 1,5 detik adegan hening, dan ±0,5 detik per elipsis), ditambah 3,5 detik kartu Ulikan, sekitar 2:52. Batas 3:00.
+Garis batas durasi: perkiraan narasi ±2:50 (kecepatan narator bagian 2, ±115 kata per menit, termasuk jeda 0,9 detik per adegan, 1,5 detik adegan hening, dan ±0,5 detik per elipsis), ditambah 3,5 detik kartu Ulikan, sekitar 2:54. Batas 3:00.
 
 ## Naskah adegan
 
-287 kata narasi dalam 17 adegan dan 6 babak.
+290 kata narasi dalam 17 adegan dan 6 babak.
 
 ### Babak 1: Kata pertama
 
@@ -148,7 +148,7 @@ Garis batas durasi: perkiraan narasi ±2:48 (kecepatan narator bagian 2, ±115 k
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 16 | 2:29–2:39 | B. Subuh biru pucat di kampung, genangan sisa hujan. Sumirah mengetuk pintu papan rumah Mbok Tun, tas anyaman di bahu; di langit, cahaya fajar pertama. | [calm] Azan subuh baru selesai saat kamu mengetuk pintu Mbok Tun. [sad] Semua yang kamu punya ada di tas itu. | - | Azan subuh selesai, ketukan pintu. |
-| 17 | 2:39–2:48 | B. Di ambang pintu, Mbok Tun yang masih mengantuk menggendong Ningsih (membelakangi kamera). Sumirah berlutut di depan mereka, kedua tangan terbuka; Ningsih mengulurkan kedua tangannya ke arah Sumirah. Cahaya fajar hangat jatuh di wajah Sumirah yang mulai menangis lega. | [sad] Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. [whispers] Lalu ia mengulurkan kedua tangannya kepadamu... [crying] "Mak." | - | Ayam berkokok jauh; tema sehelai-sarung masuk. |
+| 17 | 2:39–2:50 | B. Di ambang pintu, Mbok Tun yang masih mengantuk menggendong Ningsih (membelakangi kamera). Sumirah berlutut di depan mereka, kedua tangan terbuka; Ningsih mengulurkan kedua tangannya ke arah Sumirah. Cahaya fajar hangat jatuh di wajah Sumirah yang mulai menangis lega. | [sad] Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. [whispers] Lalu ia mengulurkan kedua tangannya kepadamu... [sad] "Mak"... akhirnya dia memanggilmu. | - | Ayam berkokok jauh; tema sehelai-sarung masuk. |
 
 ## Prompt ilustrasi untuk Gemini
 
@@ -480,7 +480,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:39–2:48):** Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. Lalu ia mengulurkan kedua tangannya kepadamu... "Mak."
+**Adegan 17 · Narasi (2:39–2:50):** Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. Lalu ia mengulurkan kedua tangannya kepadamu... "Mak"... akhirnya dia memanggilmu.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -496,7 +496,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 17:** Penutup; cahaya fajar dan tangan Ningsih yang terulur, berlanjut di bawah kartu Ulikan. Durasi: adegan ±12,7 dtk (9,2 dtk + 3,5 dtk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±5 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
+**Gerak klip · Adegan 17:** Penutup; cahaya fajar dan tangan Ningsih yang terulur, berlanjut di bawah kartu Ulikan. Durasi: adegan ±14,8 dtk (11,3 dtk + 3,5 dtk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±7 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
 
 ```
 The warm sunrise light slowly brightens across Sumirah's face and a tear runs down her cheek; the child's arms stretch a little further toward her and Mbok Tun eases her hold; tiny dust motes drift in the light. Very slow, steady camera push-in toward Sumirah.
@@ -590,10 +590,10 @@ Karakter: 402
 ```
 [calm] Azan subuh baru selesai saat kamu mengetuk pintu Mbok Tun. [sad] Semua yang kamu punya ada di tas itu....
 
-[sad] Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. [whispers] Lalu ia mengulurkan kedua tangannya kepadamu... [crying] "Mak."...
+[sad] Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. [whispers] Lalu ia mengulurkan kedua tangannya kepadamu... [sad] "Mak"... akhirnya dia memanggilmu....
 ```
 
-Karakter: 253
+Karakter: 278
 
 ### Musik (Suno)
 
@@ -606,7 +606,7 @@ Tiga cue mengikuti perubahan suasana; sambung di editor dengan crossfade 1–2 d
 | --- | --- | --- | --- |
 | 1 · Kata pertama | 1–2 | 1:00 | Lembut, perih, lalu sepi |
 | 2 · Bangku | 3–5 | 1:45 | Kebas, hening, lalu tegang tertahan |
-| 3 · Mak | 6 | 0:25 | Hangat dan lega |
+| 3 · Mak | 6 | 0:30 | Hangat dan lega |
 
 **Cue 1**
 
@@ -627,7 +627,7 @@ Exclude Styles: `vocals, choir, EDM, trailer drums, upbeat pop, dangdut beat`
 **Cue 3**
 
 ```
-Warm intimate cinematic folk, a solo piano carrying a simple tender motif with soft acoustic guitar and a quiet bamboo suling, like the first light of dawn, gentle and relieved, a small warm swell then fades at the end, about 25 seconds long (0:25), with a clear ending, 64 BPM, instrumental, no vocals
+Warm intimate cinematic folk, a solo piano carrying a simple tender motif with soft acoustic guitar and a quiet bamboo suling, like the first light of dawn, gentle and relieved, a small warm swell then fades at the end, about 30 seconds long (0:30), with a clear ending, 64 BPM, instrumental, no vocals
 ```
 
 Exclude Styles: `vocals, choir, EDM, drums, upbeat pop, dangdut beat`
@@ -799,6 +799,7 @@ Perubahan kolom visual di Tahap 2B (narasi tidak berubah): Sumirah memakai dua p
 | v2 | 2026-12-06 | Prompt lembar `Sumirah 1980` dan `Sumirah Malam` kini merujuk gambar acuan yang diunggah secara eksplisit (gambar pertama untuk wajah dan tubuh, gambar kedua untuk blus, rok, dan sanggul), beserta apa yang tidak boleh disalin; keterangan unggah menyebut berkas di `ilustrasi/lembar/acuan/` dan urutannya. Narasi, adegan, dan prompt adegan tidak berubah. Konsep v1 di `arsip/v1/KONSEP.md`. | Tidak ada; lembar belum dibuat |
 | v3 | 2026-12-06 | Setiap prompt adegan kini memuat, sesudah "Same character as the <Nama> reference image.", kalimat yang menyebut lembar yang diunggah dan bagian yang diambil darinya ("Use the uploaded <Nama> reference sheet for ..."); untuk Penjual Angsle, sarung kotak-kotak di lembarnya dikecualikan. Isi adegan tidak berubah. Konsep v2 di `arsip/v2/KONSEP.md`. | Tidak ada; ilustrasi belum dibuat |
 | v4 | 2026-12-06 | Penyesuaian narasi dari Rafi sebelum rekaman: adegan 5 "Sarung itu" menjadi "Sarung pemberian lelaki tua penjual angsle itu"; adegan 7 tag `[curious]` menjadi `[calm]`; adegan 12 kalimat kedua bertag `[resigned]` dan tanpa elipsis; adegan 14 tag pertama `[calm]` dan kalimat terakhir "Tapi, utangmu belum lunas." Narasi 281 → 287 kata, perkiraan ±2:49 → ±2:52 dengan kartu Ulikan. Waktu adegan 5–17, narasi lengkap babak 2, 3, 4, 5, struktur alur, dan durasi gerak klip adegan 12 disesuaikan; nomor adegan, prompt, dan cue tidak berubah. Konsep v3 di `arsip/v3/KONSEP.md`. | Tidak ada; narasi belum direkam |
+| v5 | 2026-12-06 | Penyesuaian narasi adegan 17 dari Rafi: kalimat terakhir menjadi `[sad] "Mak"... akhirnya dia memanggilmu.` (sebelumnya `[crying] "Mak."`); tanda baca dirapikan (elipsis tiga titik, "Mak" dalam tanda kutip seperti adegan 1). Narasi 287 → 290 kata, perkiraan ±2:52 → ±2:54 dengan kartu Ulikan. Waktu adegan 17, narasi lengkap babak 6, struktur alur, durasi gerak klip adegan 17, dan durasi target cue 3 (0:25 → 0:30, di tabel dan Style of Music) disesuaikan; nomor adegan dan prompt tidak berubah. Konsep v4 di `arsip/v4/KONSEP.md`. | Tidak ada; narasi dan cue belum dibuat |
 
 ## Sumber
 
