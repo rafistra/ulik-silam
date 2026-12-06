@@ -24,7 +24,7 @@ Bagian 3 seri Sehelai Sarung. Tujuh bulan setelah malam pertamanya di Kremil, Su
 | Benang merah | Kata "Mak": dibuka sebagai luka (untuk Mbok Tun), dibisikkan sepanjang siang, lalu dijawab di subuh (untuk Sumirah). Siang di rumah Mbok Tun, malam di wisma, subuh kembali ke rumah Mbok Tun, kali ini untuk menjemput. Sarung pemberian penjual angsle terlipat di dasar tas sepanjang malam; mangkuk angsle yang dibungkus di atasnya menjadi benih bagian 4. |
 | Dipilih karena | Dari brainstorming: premis "Satu Malam" (rencana seri) digabung dengan pemicu "kata pertama"; bentuk alur siang sampai subuh, akhir "Mak" untuk Sumirah. Atas permintaan Rafi ditambah dua penguat (anak buah mami di mulut gang, judul bersudut kata pertama) dan satu momen tamu yang hanya disiratkan. Tiga benih untuk bagian 4: mangkuk yang belum dikembalikan, utang yang belum lunas, kabar juragan becak di kampung Kasan sedang susah. |
 | Asumsi | Februari 1980, musim hujan. Sumirah tinggal di kamar sempit di wisma (versi dipilih Rafi setelah draf pertama yang memakai bilik sewaan di kampung); Ningsih diasuh penuh oleh Mbok Tun, dan Sumirah membayarnya dari uangnya. Ningsih ±1,5 tahun, di narasi disebut "anakmu". Mbok Tun (tokoh baru), perempuan kampung dekat Kremil, pengasuh Ningsih siang dan malam. Yu Darmi dari bagian 2. Mami dan anak buahnya tokoh sekilas tanpa lembar. Semua bidikan B, tanpa bidikan orang pertama, sama dengan bagian 1–2. |
-| Versi | v1 · 2026-12-06 |
+| Versi | v2 · 2026-12-06 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -152,17 +152,17 @@ Garis batas durasi: perkiraan narasi ±2:46 (kecepatan narator bagian 2, ±115 k
 
 ## Prompt ilustrasi untuk Gemini
 
-Cara pakai: buat tiga lembar baru dulu dan simpan dengan namanya: `Sumirah 1980` dan `Sumirah Malam` (unggah lembar `Sumirah` dari pustaka sebagai acuan wajah; untuk `Sumirah Malam` unggah juga gambar adegan 17 bagian 2 sebagai acuan blus dan rok), lalu `Mbok Tun`. Lembar `Penjual Angsle` diambil dari pustaka. Unggah hanya lembar tokoh yang disebut di prompt: `Sumirah 1980` di adegan 1–4 dan 14–17, `Sumirah Malam` di adegan 5–13, `Mbok Tun` di adegan 1, 2, 4, dan 17, `Penjual Angsle` di adegan 10–12. Jangan unggah lembar `Sumirah` lama di adegan mana pun, karena kebaya robeknya akan terbawa. Kerjakan dalam satu percakapan Gemini. Bila hasil menyimpang, minta perbaikan bagian itu saja (misalnya "keep everything else, turn the toddler's face toward Mbok Tun's shoulder"). Bila Gemini menolak adegan 8 atau 9, jangan melunakkan kata; ganti isi gambar dengan benda (kipas bambu yang tertinggal di bangku kosong untuk adegan 8; tangan mami yang menulis di buku kecil di samping beberapa lembar uang untuk adegan 9). Bila hasilnya tidak vertikal, minta ubah ke 9:16.
+Cara pakai: buat tiga lembar baru dulu dan simpan dengan namanya: `Sumirah 1980` dan `Sumirah Malam` (gambar acuannya ada di `ilustrasi/lembar/acuan/`; unggah dengan urutan yang disebut di atas setiap prompt, karena prompt merujuk gambar pertama dan kedua), lalu `Mbok Tun`. Lembar `Penjual Angsle` diambil dari pustaka. Unggah hanya lembar tokoh yang disebut di prompt: `Sumirah 1980` di adegan 1–4 dan 14–17, `Sumirah Malam` di adegan 5–13, `Mbok Tun` di adegan 1, 2, 4, dan 17, `Penjual Angsle` di adegan 10–12. Jangan unggah lembar `Sumirah` lama di adegan mana pun, karena kebaya robeknya akan terbawa. Kerjakan dalam satu percakapan Gemini. Bila hasil menyimpang, minta perbaikan bagian itu saja (misalnya "keep everything else, turn the toddler's face toward Mbok Tun's shoulder"). Bila Gemini menolak adegan 8 atau 9, jangan melunakkan kata; ganti isi gambar dengan benda (kipas bambu yang tertinggal di bangku kosong untuk adegan 8; tangan mami yang menulis di buku kecil di samping beberapa lembar uang untuk adegan 9). Bila hasilnya tidak vertikal, minta ubah ke 9:16.
 
 ### Lembar karakter
 
 **Lembar karakter · Sumirah 1980**
 
-Buat baru dengan mengunggah lembar `Sumirah` dari pustaka (`aset/pustaka/tokoh/sumirah-1978/lembar-karakter.png`) sebagai acuan wajah.
+Buat baru dengan mengunggah satu gambar acuan: lembar `Sumirah` dari pustaka (di folder proyek: `ilustrasi/lembar/acuan/sumirah-1978.png`).
 
 ```
 Character reference sheet of Sumirah 1980.
-Use the Sumirah reference image only for her face shape and body; two years later she is no longer homeless, slightly better fed, neatly groomed, and no longer wears the torn blue kebaya or carries a baby.
+Use the uploaded image, the character sheet of Sumirah two years earlier, as the reference for her face shape, facial features, skin tone and body, so she is clearly the same woman. Do not copy anything else from that image: not the torn indigo-blue kebaya, the baby sling, the broken flip-flop, the poses or the sheet layout. Two years later she is no longer homeless, slightly better fed and neatly groomed.
 Sumirah 1980, a 27-year-old Javanese woman from Lamongan, East Java, living in Surabaya in 1980 and visiting her small daughter by day. Small and slim, light-brown skin, a narrow oval face a little fuller than before but still tired, with faint lines around the eyes and mouth, dark-brown eyes with shadows beneath, thick straight eyebrows, a small flat nose, bare lips with no makeup. Black hair combed back into a neat low bun. She wears a plain, slightly faded olive-green cotton kebaya kutubaru (a short front-opening blouse with a rectangular centre panel and small cloth-covered buttons), long-sleeved and fully buttoned, over a faded brown batik jarik wrapped as an ankle-length skirt, patterned with cream birds, leaves and orchids over a dotted fill in the Lamongan Sendang coastal style. A long worn cream cotton selendang hangs over her shoulder and is drawn over her head against the rain. Plain dark rubber flip-flops. No jewelry. She carries a small woven pandan-leaf bag with two handles. She carries herself quietly and guardedly, quick to lower her eyes, softening only around her daughter.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter face portrait, and one detail panel of the olive-green kebaya buttons, the batik jarik pattern and the woven pandan-leaf bag.
 Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1980 East Java working-class women's clothing.
@@ -174,11 +174,11 @@ Aspect ratio: 9:16
 
 **Lembar karakter · Sumirah Malam**
 
-Buat baru dengan mengunggah lembar `Sumirah` dari pustaka sebagai acuan wajah dan gambar adegan 17 bagian 2 (`aset/proyek/pov-7-hari/ilustrasi/adegan-17.jpg`) sebagai acuan blus dan rok.
+Buat baru dengan mengunggah dua gambar acuan, berurutan: (1) lembar `Sumirah` dari pustaka (`ilustrasi/lembar/acuan/sumirah-1978.png`) dan (2) gambar adegan 17 bagian 2 (`ilustrasi/lembar/acuan/pov-7-hari-adegan-17.jpg`). Bila `Sumirah 1980` sudah jadi, lembar itu boleh dipakai sebagai gambar (1) agar wajah siang dan malam lebih serupa.
 
 ```
 Character reference sheet of Sumirah Malam.
-Use the Sumirah reference image only for her face shape and body, and the uploaded night scene only for the pink floral blouse, the maroon skirt and the neat bun; she no longer wears the torn blue kebaya.
+Two reference images are uploaded. Use the first image, the character sheet of Sumirah, as the reference for her face shape, facial features, skin tone and body, so she is clearly the same woman; do not copy her clothes, the baby sling, the poses or the sheet layout. Use the second image, a night scene of a woman sitting on a wooden bench, as the reference for her outfit and hair only: the pale-pink floral short-sleeved blouse with a rounded collar, the dark-maroon skirt and the neat low bun; do not copy its alley, the bench, the other woman, the checked sarong, the lighting or the composition.
 Sumirah Malam, the same 27-year-old Javanese woman from Lamongan, East Java, at night in Surabaya in 1980, dressed for the evening. Small and slim, light-brown skin, a narrow oval face lightly powdered, faint lines around the eyes and mouth, tired dark-brown eyes, thick straight eyebrows, a small flat nose, lips painted a dark plum red. Black hair combed back into a smooth, neat low bun. She wears a modest pale-pink cotton blouse with a small dusty-red floral print, short sleeves and a rounded collar, buttoned all the way up and fully covering her chest, over a plain dark-maroon cotton A-line skirt reaching mid-calf. Plain dark rubber flip-flops. No jewelry. She holds a woven bamboo hand fan. She sits and stands stiffly with her back rigid, her face held still and closed.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter face portrait, and one detail panel of the blouse's floral print and collar, the lipstick and the bamboo hand fan.
 Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1980 Surabaya women's clothing.
@@ -767,6 +767,12 @@ Riset busana untuk bagian ini tidak menemukan sumber baru tentang busana perempu
 - [ ] Produksi (pov-produksi): lembar Sumirah 1980, Sumirah Malam, dan Mbok Tun, 17 ilustrasi, 3 klip, narasi, musik, SFX, render
 
 Perubahan kolom visual di Tahap 2B (narasi tidak berubah): Sumirah memakai dua penampilan, baju siang (kebaya hijau zaitun) dan baju malam (blus bunga merah muda dan rok marun, menyambung gambar adegan 17 bagian 2 yang sudah tayang). Karena itu "kebaya pinjaman" di adegan 5 dan 14 diganti: di adegan 5 yang tergantung di paku adalah baju siangnya, dan di adegan 14 baju malamnya yang ditinggal. Adegan 13 dan 14 menyebut baju yang dipakai.
+
+### Riwayat revisi
+
+| Versi | Tanggal | Perubahan | Dampak ke produksi |
+| --- | --- | --- | --- |
+| v2 | 2026-12-06 | Prompt lembar `Sumirah 1980` dan `Sumirah Malam` kini merujuk gambar acuan yang diunggah secara eksplisit (gambar pertama untuk wajah dan tubuh, gambar kedua untuk blus, rok, dan sanggul), beserta apa yang tidak boleh disalin; keterangan unggah menyebut berkas di `ilustrasi/lembar/acuan/` dan urutannya. Narasi, adegan, dan prompt adegan tidak berubah. Konsep v1 di `arsip/v1/KONSEP.md`. | Tidak ada; lembar belum dibuat |
 
 ## Sumber
 
