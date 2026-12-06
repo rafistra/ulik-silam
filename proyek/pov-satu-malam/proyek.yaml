@@ -4,7 +4,7 @@ format: POV
 lapisan: ["Rekaan"]
 latar: "Surabaya"
 seri: ""
-tahap: Rakit & render
+tahap: Tayang
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v6 · 2026-12-06"
@@ -12,9 +12,10 @@ merek: null
 adegan: 17
 lembar_karakter: ["Sumirah 1980", "Sumirah Malam", "Mbok Tun", "Penjual Angsle"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
-render: null
-tanggal_render: null
+render: "render/pov-satu-malam-2026-12-06-v6.mp4"
+tanggal_render: 2026-12-06
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "seri/sehelai-sarung/SERI.md"
-catatan: "Bagian 3 seri Sehelai Sarung (rencana di seri/sehelai-sarung/SERI.md; bagian 1: pov-3600-detik, bagian 2: pov-7-hari). Naskah 2A disetujui (17 adegan, 290 kata, ±2:54, versi Sumirah tinggal di wisma). Tahap 2B pov-rekaan selesai: 3 lembar baru (Sumirah 1980, Sumirah Malam, Mbok Tun) + Penjual Angsle dari pustaka, 17 prompt, 3 gerak klip, 3 cue, 17 SFX. Konsep v1 disetujui 2026-12-06 dan diserahkan ke pov-produksi. Konsep v6 (2026-12-06). Tahap 3 pov-produksi selesai 2026-12-06: semua aset lengkap (klip adegan 1, narasi per adegan dari ElevenLabs), setelan.json berisi efek suasana per adegan, butiran film 0,5, dan radio adegan 5, 6, 8 dipelankan. Render uji penuh 2:48. Langkah berikutnya: render final."
+catatan: "Bagian 3 seri Sehelai Sarung (rencana di seri/sehelai-sarung/SERI.md; bagian 1: pov-3600-detik, bagian 2: pov-7-hari). Naskah 2A disetujui (17 adegan, 290 kata, ±2:54, versi Sumirah tinggal di wisma). Tahap 2B pov-rekaan selesai: 3 lembar baru (Sumirah 1980, Sumirah Malam, Mbok Tun) + Penjual Angsle dari pustaka, 17 prompt, 3 gerak klip, 3 cue, 17 SFX. Konsep v1 disetujui 2026-12-06 dan diserahkan ke pov-produksi. Konsep v6 (2026-12-06). Tahap 3 pov-produksi selesai 2026-12-06: semua aset lengkap (klip adegan 1, narasi per adegan dari ElevenLabs), setelan.json berisi efek suasana per adegan, butiran film 0,5, dan radio adegan 5, 6, 8 dipelankan. Render uji penuh 2:48. Klip adegan 1 direnggangkan sepanjang adegan; SFX dibatasi per adegan dengan fade; kokok kedua SFX 17 dibuang dan dipelankan. Render final v6 dan tayang 2026-12-06."
+sampul: {"adegan":4,"judul":"Satu Malam","tiktok":{"x":-2.7,"y":-1.7,"skala":1.2}}

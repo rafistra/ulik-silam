@@ -10,8 +10,8 @@ Diperbarui: 2026-12-06 · 88 proyek
 | Brief | 0 | - |
 | Naskah terverifikasi | 28 | - |
 | Aset | 0 | 0 / 2 |
-| Rakit & render | 1 | 1 / 2 |
-| Tayang | 58 | - |
+| Rakit & render | 0 | 0 / 2 |
+| Tayang | 59 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
@@ -49,12 +49,6 @@ Diperbarui: 2026-12-06 · 88 proyek
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
 
-### Rakit & render
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| pov-satu-malam | POV: Anakmu Memanggil “Mak” kepada Orang Lain, Surabaya 1980 | POV | Rekaan | - | - | - |
-
 ### Tayang
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
@@ -66,6 +60,7 @@ Diperbarui: 2026-12-06 · 88 proyek
 | pov-buruh-minyak-sangasanga | POV: Kamu Buruh Minyak di Sangasanga 1947 (prioritas 5) | POV | Sejarah | 2026-11-29 | - | - |
 | pov-kuli-deli-rhemrev | POV: Kamu Kuli Kontrak di Kebun Tembakau Deli (prioritas 6) | POV | Sejarah | 2026-12-03 | - | - |
 | pov-7-hari | POV: Kamu Mencari Suamimu di Surabaya, 1979 | POV | Rekaan | 2026-12-06 | - | - |
+| pov-satu-malam | POV: Anakmu Memanggil “Mak” kepada Orang Lain, Surabaya 1980 | POV | Rekaan | 2026-12-06 | - | - |
 | pov-3600-detik | POV: Kamu Ibu Muda di Emper Toko Surabaya, 1978 | POV | Rekaan | 2026-12-05 | - | - |
 | narasi-punan-batu | Bahasa yang Hanya Dinyanyikan di Ceruk Batu Benau | Narasi | Sejarah | 2026-12-04 | - | - |
 | pov-istri-penemu-intan-cempaka | POV: Kamu Istri Penemu Intan Sebesar Telur Merpati | POV | Sejarah | 2026-11-30 | - | - |
