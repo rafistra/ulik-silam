@@ -24,7 +24,7 @@ Bagian 3 seri Sehelai Sarung. Tujuh bulan setelah malam pertamanya di Kremil, Su
 | Benang merah | Kata "Mak": dibuka sebagai luka (untuk Mbok Tun), dibisikkan sepanjang siang, lalu dijawab di subuh (untuk Sumirah). Siang di rumah Mbok Tun, malam di wisma, subuh kembali ke rumah Mbok Tun, kali ini untuk menjemput. Sarung pemberian penjual angsle terlipat di dasar tas sepanjang malam; mangkuk angsle yang dibungkus di atasnya menjadi benih bagian 4. |
 | Dipilih karena | Dari brainstorming: premis "Satu Malam" (rencana seri) digabung dengan pemicu "kata pertama"; bentuk alur siang sampai subuh, akhir "Mak" untuk Sumirah. Atas permintaan Rafi ditambah dua penguat (anak buah mami di mulut gang, judul bersudut kata pertama) dan satu momen tamu yang hanya disiratkan. Tiga benih untuk bagian 4: mangkuk yang belum dikembalikan, utang yang belum lunas, kabar juragan becak di kampung Kasan sedang susah. |
 | Asumsi | Februari 1980, musim hujan. Sumirah tinggal di kamar sempit di wisma (versi dipilih Rafi setelah draf pertama yang memakai bilik sewaan di kampung); Ningsih diasuh penuh oleh Mbok Tun, dan Sumirah membayarnya dari uangnya. Ningsih ±1,5 tahun, di narasi disebut "anakmu". Mbok Tun (tokoh baru), perempuan kampung dekat Kremil, pengasuh Ningsih siang dan malam. Yu Darmi dari bagian 2. Mami dan anak buahnya tokoh sekilas tanpa lembar. Semua bidikan B, tanpa bidikan orang pertama, sama dengan bagian 1–2. |
-| Versi | v3 · 2026-12-06 |
+| Versi | v4 · 2026-12-06 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -91,17 +91,17 @@ Aspect ratio: 9:16
 | Babak | Waktu | Adegan | Isi |
 | --- | --- | --- | --- |
 | 1 Kata pertama | 0:00–0:31 | 1–3 | Hook: kata pertama Ningsih untuk Mbok Tun saat Sumirah datang menengok; pengingat bagian 2; membisikkan "Mak" |
-| 2 Gincu | 0:31–0:51 | 4–5 | Pamit tanpa tangis, berdandan di kamar wisma, sarung di dasar tas |
-| 3 Bangku | 0:51–1:30 | 6–9 | Bangku di Kremil, kabar Kasan dari Yu Darmi, tamu (disiratkan), mami mencatat utang |
-| 4 Angsle | 1:30–1:59 | 10–12 | Penjual angsle lewat, saling memalingkan muka, semangkuk angsle di bangku (momen hening 12) |
-| 5 Mulut gang | 1:59–2:26 | 13–15 | Membasuh gincu, kamar ditinggalkan, melewati anak buah mami |
-| 6 Mak | 2:26–2:46 | 16–17 | Subuh, menjemput Ningsih, "Mak" untuk Sumirah |
+| 2 Gincu | 0:31–0:53 | 4–5 | Pamit tanpa tangis, berdandan di kamar wisma, sarung di dasar tas |
+| 3 Bangku | 0:53–1:33 | 6–9 | Bangku di Kremil, kabar Kasan dari Yu Darmi, tamu (disiratkan), mami mencatat utang |
+| 4 Angsle | 1:33–2:01 | 10–12 | Penjual angsle lewat, saling memalingkan muka, semangkuk angsle di bangku (momen hening 12) |
+| 5 Mulut gang | 2:01–2:29 | 13–15 | Membasuh gincu, kamar ditinggalkan, melewati anak buah mami |
+| 6 Mak | 2:29–2:48 | 16–17 | Subuh, menjemput Ningsih, "Mak" untuk Sumirah |
 
-Garis batas durasi: perkiraan narasi ±2:46 (kecepatan narator bagian 2, ±115 kata per menit, termasuk jeda 0,9 detik per adegan, 1,5 detik adegan hening, dan ±0,5 detik per elipsis), ditambah 3,5 detik kartu Ulikan, sekitar 2:49. Batas 3:00.
+Garis batas durasi: perkiraan narasi ±2:48 (kecepatan narator bagian 2, ±115 kata per menit, termasuk jeda 0,9 detik per adegan, 1,5 detik adegan hening, dan ±0,5 detik per elipsis), ditambah 3,5 detik kartu Ulikan, sekitar 2:52. Batas 3:00.
 
 ## Naskah adegan
 
-281 kata narasi dalam 17 adegan dan 6 babak.
+287 kata narasi dalam 17 adegan dan 6 babak.
 
 ### Babak 1: Kata pertama
 
@@ -116,39 +116,39 @@ Garis batas durasi: perkiraan narasi ±2:46 (kecepatan narator bagian 2, ±115 k
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 4 | 0:31–0:41 | B. Senja di beranda Mbok Tun. Sumirah menyerahkan Ningsih kepada Mbok Tun; Ningsih langsung merangkul leher Mbok Tun tanpa menoleh. Sumirah melangkah pergi ke arah jalan, menoleh sekali dari balik bahu. | [sad] Sore itu, anakmu tidak menangis saat kamu pamit. [resigned] Ia merangkul leher Mbok Tun. [sad] Ia sudah terbiasa. | - | Azan magrib jauh. |
-| 5 | 0:41–0:51 | B. Kamar sempit di wisma, dinding papan berkapur, satu bohlam kuning. Sumirah duduk di bangku kecil di depan meja dengan cermin retak, memoles gincu merah tua dengan jari; baju siangnya (kebaya hijau zaitun dan jarik) tergantung di paku dinding; tas anyaman terbuka di lantai, sarung kotak-kotak marun-hijau terlipat di dasarnya. Hanya meja, cermin, dan gantungan baju yang tampak. | [calm] Di kamarmu di wisma, kamu memoles gincu di depan cermin retak. [whispers] Sarung itu tetap terlipat di dasar tasmu. | - | Radio samar dari kamar sebelah. |
+| 5 | 0:41–0:53 | B. Kamar sempit di wisma, dinding papan berkapur, satu bohlam kuning. Sumirah duduk di bangku kecil di depan meja dengan cermin retak, memoles gincu merah tua dengan jari; baju siangnya (kebaya hijau zaitun dan jarik) tergantung di paku dinding; tas anyaman terbuka di lantai, sarung kotak-kotak marun-hijau terlipat di dasarnya. Hanya meja, cermin, dan gantungan baju yang tampak. | [calm] Di kamarmu di wisma, kamu memoles gincu di depan cermin retak. [whispers] Sarung pemberian lelaki tua penjual angsle itu tetap terlipat di dasar tasmu. | - | Radio samar dari kamar sebelah. |
 
 ### Babak 3: Bangku
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 6 | 0:51–1:01 | B. Malam di gang Kremil, sehabis hujan: deretan rumah satu lantai berdinding plester dengan beranda kecil dan bohlam redup, tanah becek memantulkan cahaya, tambak gelap di ujung gang. Sumirah duduk di bangku kayu depan sebuah wisma, kipas bambu di tangan; Yu Darmi duduk di sebelahnya. Tidak ada anak. | [calm] Malam di Kremil selalu sama. [resigned] Bangku kayu, lampu redup, dan utang kepada mami yang tak pernah berkurang. | Kremil | Lagu dari radio wisma, langkah di gang becek. |
-| 7 | 1:01–1:11 | B. Bidikan sedang di bangku. Yu Darmi, berbedak tebal dan bergincu, bercerita sambil berkipas dan memandang jalan; Sumirah menatap lurus ke depan, rahangnya mengeras. | [calm] Yu Darmi bercerita tentang kampungnya. [curious] Katanya, juragan becak di kampung Kasan sedang susah. [sad] Kamu pura-pura tidak mendengar. | - | Obrolan pelan, kipas bambu. |
-| 8 | 1:11–1:20 | B. Seorang tamu, lelaki bersarung dan berkemeja, tampak dari belakang sebagai siluet, berhenti di depan bangku. Sumirah meletakkan kipas di bangku dan mulai berdiri, menunduk. Wajah lelaki tidak terlihat. Di beranda wisma di latar, mami mengangguk kecil. | [tense] Seorang tamu berhenti di depan bangkumu. [calm] Mami mengangguk dari beranda. [resigned] Kamu meletakkan kipas, lalu berdiri. | - | Langkah berhenti, radio mengecil. |
-| 9 | 1:20–1:30 | B. Kemudian. Sumirah kembali duduk di bangku, menghitung beberapa lembar uang kertas lusuh. Mami, perempuan lima puluhan bersanggul, berkebaya mewah dan bergelang emas, berdiri di sampingnya, mengambil sebagian uang sambil mencatat di buku kecil. | [sad] Tak lama kemudian, kamu kembali ke bangku dengan beberapa lembar uang. [resigned] Mami mengambil bagiannya, untuk kamar, makan, dan utangmu. | Pukul 23.00 | Kertas uang, pena di buku. |
+| 6 | 0:53–1:03 | B. Malam di gang Kremil, sehabis hujan: deretan rumah satu lantai berdinding plester dengan beranda kecil dan bohlam redup, tanah becek memantulkan cahaya, tambak gelap di ujung gang. Sumirah duduk di bangku kayu depan sebuah wisma, kipas bambu di tangan; Yu Darmi duduk di sebelahnya. Tidak ada anak. | [calm] Malam di Kremil selalu sama. [resigned] Bangku kayu, lampu redup, dan utang kepada mami yang tak pernah berkurang. | Kremil | Lagu dari radio wisma, langkah di gang becek. |
+| 7 | 1:03–1:13 | B. Bidikan sedang di bangku. Yu Darmi, berbedak tebal dan bergincu, bercerita sambil berkipas dan memandang jalan; Sumirah menatap lurus ke depan, rahangnya mengeras. | [calm] Yu Darmi bercerita tentang kampungnya. [calm] Katanya, juragan becak di kampung Kasan sedang susah. [sad] Kamu pura-pura tidak mendengar. | - | Obrolan pelan, kipas bambu. |
+| 8 | 1:13–1:22 | B. Seorang tamu, lelaki bersarung dan berkemeja, tampak dari belakang sebagai siluet, berhenti di depan bangku. Sumirah meletakkan kipas di bangku dan mulai berdiri, menunduk. Wajah lelaki tidak terlihat. Di beranda wisma di latar, mami mengangguk kecil. | [tense] Seorang tamu berhenti di depan bangkumu. [calm] Mami mengangguk dari beranda. [resigned] Kamu meletakkan kipas, lalu berdiri. | - | Langkah berhenti, radio mengecil. |
+| 9 | 1:22–1:33 | B. Kemudian. Sumirah kembali duduk di bangku, menghitung beberapa lembar uang kertas lusuh. Mami, perempuan lima puluhan bersanggul, berkebaya mewah dan bergelang emas, berdiri di sampingnya, mengambil sebagian uang sambil mencatat di buku kecil. | [sad] Tak lama kemudian, kamu kembali ke bangku dengan beberapa lembar uang. [resigned] Mami mengambil bagiannya, untuk kamar, makan, dan utangmu. | Pukul 23.00 | Kertas uang, pena di buku. |
 
 ### Babak 4: Angsle
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 1:30–1:39 | B. Gang sepi lewat tengah malam. Di ujung gang, penjual angsle tua memikul pikulan bambu; uap tipis naik dari pancinya, cahaya arang menyala merah redup. Sumirah di bangku menegakkan punggung, mendengar. | [nervous] Lewat tengah malam, kamu mendengar bunyi yang kamu kenal. [whispers] Denting mangkuk... dan derit pikulan. | - | Denting mangkuk, derit pikulan mendekat. |
-| 11 | 1:39–1:49 | B. Penjual angsle melintas di depan bangku. Sumirah mengangkat kipas menutupi separuh wajahnya dan memalingkan muka; penjual angsle menatap lurus ke depan, tak menoleh. | [tense] Penjual angsle itu, lelaki tua dari emper toko Tunjungan. [sad] Kamu memalingkan muka, malu. [whispers] Ia juga, seolah tidak mengenalmu. | - | Derit pikulan lewat. |
-| 12 | 1:49–1:59 | B. **Momen hening** Bangku kayu yang kosong di samping Sumirah: semangkuk angsle dalam mangkuk enamel putih bergaris biru masih mengepul. Di kejauhan, punggung penjual angsle menghilang di ujung gang. Sumirah menatap mangkuk itu, kipas terkulai di pangkuan. | [sad] Saat kamu menoleh lagi, ia sudah jauh. [whispers] Di bangkumu, semangkuk angsle masih mengepul... | - | Sunyi; derit pikulan menjauh. |
+| 10 | 1:33–1:42 | B. Gang sepi lewat tengah malam. Di ujung gang, penjual angsle tua memikul pikulan bambu; uap tipis naik dari pancinya, cahaya arang menyala merah redup. Sumirah di bangku menegakkan punggung, mendengar. | [nervous] Lewat tengah malam, kamu mendengar bunyi yang kamu kenal. [whispers] Denting mangkuk... dan derit pikulan. | - | Denting mangkuk, derit pikulan mendekat. |
+| 11 | 1:42–1:52 | B. Penjual angsle melintas di depan bangku. Sumirah mengangkat kipas menutupi separuh wajahnya dan memalingkan muka; penjual angsle menatap lurus ke depan, tak menoleh. | [tense] Penjual angsle itu, lelaki tua dari emper toko Tunjungan. [sad] Kamu memalingkan muka, malu. [whispers] Ia juga, seolah tidak mengenalmu. | - | Derit pikulan lewat. |
+| 12 | 1:52–2:01 | B. **Momen hening** Bangku kayu yang kosong di samping Sumirah: semangkuk angsle dalam mangkuk enamel putih bergaris biru masih mengepul. Di kejauhan, punggung penjual angsle menghilang di ujung gang. Sumirah menatap mangkuk itu, kipas terkulai di pangkuan. | [sad] Saat kamu menoleh lagi, ia sudah jauh. [resigned] Di bangkumu, semangkuk angsle masih mengepul. | - | Sunyi; derit pikulan menjauh. |
 
 ### Babak 5: Mulut gang
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 13 | 1:59–2:08 | B. Kamar mandi sempit wisma, cahaya bohlam kuning. Sumirah, masih berblus bunga merah muda, membungkuk di atas bak, membasuh bibirnya dengan air dan sabun batang sampai gincunya luntur; cermin kecil di dinding memantulkan matanya yang merah. | [calm] Menjelang subuh, kamu membasuh gincu sampai bibirmu perih. [serious] Kamu tahu, kamu tidak akan memakainya lagi. | Pukul 04.00 | Gayung, air dituang. |
-| 14 | 2:08–2:17 | B. Di kamar wisma yang ditinggalkan, Sumirah, sudah berbaju siang dan tanpa gincu, membungkus mangkuk enamel kosong dengan kain dan memasukkannya ke tas anyaman, di atas sarung kotak-kotak yang terlipat. Blus bunga merah muda dan rok marun, baju malamnya, ditinggal tergantung di paku. Hanya meja, cermin, dan gantungan baju yang tampak. | [whispers] Mangkuk kosong itu kamu bungkus kain, masuk ke tasmu bersama sarungnya. [serious] Kamarmu kamu tinggalkan. [tense] Utangmu belum lunas. | - | Kain dilipat, jangkrik. |
-| 15 | 2:17–2:26 | B. Mulut gang Kremil, langit masih gelap. Anak buah mami, lelaki tiga puluhan berbadan kekar berkaus singlet, bersandar di tiang lampu sambil merokok, matanya setengah terpejam. Sumirah berjalan melewatinya dengan kepala tertunduk, memeluk tasnya. | [tense] Di mulut gang, anak buah mami bersandar di tiang. [nervous] Kamu berjalan melewatinya... [whispers] tanpa menoleh. | - | Langkah tertahan, bara rokok. |
+| 13 | 2:01–2:10 | B. Kamar mandi sempit wisma, cahaya bohlam kuning. Sumirah, masih berblus bunga merah muda, membungkuk di atas bak, membasuh bibirnya dengan air dan sabun batang sampai gincunya luntur; cermin kecil di dinding memantulkan matanya yang merah. | [calm] Menjelang subuh, kamu membasuh gincu sampai bibirmu perih. [serious] Kamu tahu, kamu tidak akan memakainya lagi. | Pukul 04.00 | Gayung, air dituang. |
+| 14 | 2:10–2:20 | B. Di kamar wisma yang ditinggalkan, Sumirah, sudah berbaju siang dan tanpa gincu, membungkus mangkuk enamel kosong dengan kain dan memasukkannya ke tas anyaman, di atas sarung kotak-kotak yang terlipat. Blus bunga merah muda dan rok marun, baju malamnya, ditinggal tergantung di paku. Hanya meja, cermin, dan gantungan baju yang tampak. | [calm] Mangkuk kosong itu kamu bungkus kain, masuk ke tasmu bersama sarungnya. [serious] Kamarmu kamu tinggalkan. [tense] Tapi, utangmu belum lunas. | - | Kain dilipat, jangkrik. |
+| 15 | 2:20–2:29 | B. Mulut gang Kremil, langit masih gelap. Anak buah mami, lelaki tiga puluhan berbadan kekar berkaus singlet, bersandar di tiang lampu sambil merokok, matanya setengah terpejam. Sumirah berjalan melewatinya dengan kepala tertunduk, memeluk tasnya. | [tense] Di mulut gang, anak buah mami bersandar di tiang. [nervous] Kamu berjalan melewatinya... [whispers] tanpa menoleh. | - | Langkah tertahan, bara rokok. |
 
 ### Babak 6: Mak
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 2:26–2:36 | B. Subuh biru pucat di kampung, genangan sisa hujan. Sumirah mengetuk pintu papan rumah Mbok Tun, tas anyaman di bahu; di langit, cahaya fajar pertama. | [calm] Azan subuh baru selesai saat kamu mengetuk pintu Mbok Tun. [sad] Semua yang kamu punya ada di tas itu. | - | Azan subuh selesai, ketukan pintu. |
-| 17 | 2:36–2:46 | B. Di ambang pintu, Mbok Tun yang masih mengantuk menggendong Ningsih (membelakangi kamera). Sumirah berlutut di depan mereka, kedua tangan terbuka; Ningsih mengulurkan kedua tangannya ke arah Sumirah. Cahaya fajar hangat jatuh di wajah Sumirah yang mulai menangis lega. | [sad] Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. [whispers] Lalu ia mengulurkan kedua tangannya kepadamu... [crying] "Mak." | - | Ayam berkokok jauh; tema sehelai-sarung masuk. |
+| 16 | 2:29–2:39 | B. Subuh biru pucat di kampung, genangan sisa hujan. Sumirah mengetuk pintu papan rumah Mbok Tun, tas anyaman di bahu; di langit, cahaya fajar pertama. | [calm] Azan subuh baru selesai saat kamu mengetuk pintu Mbok Tun. [sad] Semua yang kamu punya ada di tas itu. | - | Azan subuh selesai, ketukan pintu. |
+| 17 | 2:39–2:48 | B. Di ambang pintu, Mbok Tun yang masih mengantuk menggendong Ningsih (membelakangi kamera). Sumirah berlutut di depan mereka, kedua tangan terbuka; Ningsih mengulurkan kedua tangannya ke arah Sumirah. Cahaya fajar hangat jatuh di wajah Sumirah yang mulai menangis lega. | [sad] Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. [whispers] Lalu ia mengulurkan kedua tangannya kepadamu... [crying] "Mak." | - | Ayam berkokok jauh; tema sehelai-sarung masuk. |
 
 ## Prompt ilustrasi untuk Gemini
 
@@ -290,7 +290,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:51):** Di kamarmu di wisma, kamu memoles gincu di depan cermin retak. Sarung itu tetap terlipat di dasar tasmu.
+**Adegan 5 · Narasi (0:41–0:53):** Di kamarmu di wisma, kamu memoles gincu di depan cermin retak. Sarung pemberian lelaki tua penjual angsle itu tetap terlipat di dasar tasmu.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -306,7 +306,7 @@ Aspect ratio: 9:16
 
 ### Babak 3
 
-**Adegan 6 · Narasi (0:51–1:01):** Malam di Kremil selalu sama. Bangku kayu, lampu redup, dan utang kepada mami yang tak pernah berkurang.
+**Adegan 6 · Narasi (0:53–1:03):** Malam di Kremil selalu sama. Bangku kayu, lampu redup, dan utang kepada mami yang tak pernah berkurang.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -320,7 +320,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:01–1:11):** Yu Darmi bercerita tentang kampungnya. Katanya, juragan becak di kampung Kasan sedang susah. Kamu pura-pura tidak mendengar.
+**Adegan 7 · Narasi (1:03–1:13):** Yu Darmi bercerita tentang kampungnya. Katanya, juragan becak di kampung Kasan sedang susah. Kamu pura-pura tidak mendengar.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -334,7 +334,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:20):** Seorang tamu berhenti di depan bangkumu. Mami mengangguk dari beranda. Kamu meletakkan kipas, lalu berdiri.
+**Adegan 8 · Narasi (1:13–1:22):** Seorang tamu berhenti di depan bangkumu. Mami mengangguk dari beranda. Kamu meletakkan kipas, lalu berdiri.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -348,7 +348,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:20–1:30):** Tak lama kemudian, kamu kembali ke bangku dengan beberapa lembar uang. Mami mengambil bagiannya, untuk kamar, makan, dan utangmu.
+**Adegan 9 · Narasi (1:22–1:33):** Tak lama kemudian, kamu kembali ke bangku dengan beberapa lembar uang. Mami mengambil bagiannya, untuk kamar, makan, dan utangmu.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -364,7 +364,7 @@ Aspect ratio: 9:16
 
 ### Babak 4
 
-**Adegan 10 · Narasi (1:30–1:39):** Lewat tengah malam, kamu mendengar bunyi yang kamu kenal. Denting mangkuk... dan derit pikulan.
+**Adegan 10 · Narasi (1:33–1:42):** Lewat tengah malam, kamu mendengar bunyi yang kamu kenal. Denting mangkuk... dan derit pikulan.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -380,7 +380,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:39–1:49):** Penjual angsle itu, lelaki tua dari emper toko Tunjungan. Kamu memalingkan muka, malu. Ia juga, seolah tidak mengenalmu.
+**Adegan 11 · Narasi (1:42–1:52):** Penjual angsle itu, lelaki tua dari emper toko Tunjungan. Kamu memalingkan muka, malu. Ia juga, seolah tidak mengenalmu.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -396,7 +396,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:49–1:59):** Saat kamu menoleh lagi, ia sudah jauh. Di bangkumu, semangkuk angsle masih mengepul...
+**Adegan 12 · Narasi (1:52–2:01):** Saat kamu menoleh lagi, ia sudah jauh. Di bangkumu, semangkuk angsle masih mengepul.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -412,7 +412,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 12:** Momen hening; uap angsle dan punggung penjual yang menjauh mengisi sunyi. Durasi: adegan ±9,7 dtk, klip 8 dtk; frame terakhir ditahan ±2 dtk.
+**Gerak klip · Adegan 12:** Momen hening; uap angsle dan punggung penjual yang menjauh mengisi sunyi. Durasi: adegan ±9,2 dtk, klip 8 dtk; frame terakhir ditahan ±1 dtk.
 
 ```
 Thin steam rises and curls slowly from the bowl of angsle; far down the alley the vendor's small figure keeps walking away into the dark; Sumirah's eyes glisten and she blinks once, her hand trembling slightly above the bowl. Static camera with a very slow push-in toward the bowl.
@@ -422,7 +422,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ### Babak 5
 
-**Adegan 13 · Narasi (1:59–2:08):** Menjelang subuh, kamu membasuh gincu sampai bibirmu perih. Kamu tahu, kamu tidak akan memakainya lagi.
+**Adegan 13 · Narasi (2:01–2:10):** Menjelang subuh, kamu membasuh gincu sampai bibirmu perih. Kamu tahu, kamu tidak akan memakainya lagi.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -436,7 +436,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:08–2:17):** Mangkuk kosong itu kamu bungkus kain, masuk ke tasmu bersama sarungnya. Kamarmu kamu tinggalkan. Utangmu belum lunas.
+**Adegan 14 · Narasi (2:10–2:20):** Mangkuk kosong itu kamu bungkus kain, masuk ke tasmu bersama sarungnya. Kamarmu kamu tinggalkan. Tapi, utangmu belum lunas.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -450,7 +450,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:17–2:26):** Di mulut gang, anak buah mami bersandar di tiang. Kamu berjalan melewatinya... tanpa menoleh.
+**Adegan 15 · Narasi (2:20–2:29):** Di mulut gang, anak buah mami bersandar di tiang. Kamu berjalan melewatinya... tanpa menoleh.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -466,7 +466,7 @@ Aspect ratio: 9:16
 
 ### Babak 6
 
-**Adegan 16 · Narasi (2:26–2:36):** Azan subuh baru selesai saat kamu mengetuk pintu Mbok Tun. Semua yang kamu punya ada di tas itu.
+**Adegan 16 · Narasi (2:29–2:39):** Azan subuh baru selesai saat kamu mengetuk pintu Mbok Tun. Semua yang kamu punya ada di tas itu.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -480,7 +480,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:36–2:46):** Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. Lalu ia mengulurkan kedua tangannya kepadamu... "Mak."
+**Adegan 17 · Narasi (2:39–2:48):** Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. Lalu ia mengulurkan kedua tangannya kepadamu... "Mak."
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -542,24 +542,24 @@ Karakter: 441
 ```
 [sad] Sore itu, anakmu tidak menangis saat kamu pamit. [resigned] Ia merangkul leher Mbok Tun. [sad] Ia sudah terbiasa....
 
-[calm] Di kamarmu di wisma, kamu memoles gincu di depan cermin retak. [whispers] Sarung itu tetap terlipat di dasar tasmu....
+[calm] Di kamarmu di wisma, kamu memoles gincu di depan cermin retak. [whispers] Sarung pemberian lelaki tua penjual angsle itu tetap terlipat di dasar tasmu....
 ```
 
-Karakter: 249
+Karakter: 285
 
 **Babak 3: Bangku**
 
 ```
 [calm] Malam di Kremil selalu sama. [resigned] Bangku kayu, lampu redup, dan utang kepada mami yang tak pernah berkurang....
 
-[calm] Yu Darmi bercerita tentang kampungnya. [curious] Katanya, juragan becak di kampung Kasan sedang susah. [sad] Kamu pura-pura tidak mendengar....
+[calm] Yu Darmi bercerita tentang kampungnya. [calm] Katanya, juragan becak di kampung Kasan sedang susah. [sad] Kamu pura-pura tidak mendengar....
 
 [tense] Seorang tamu berhenti di depan bangkumu. [calm] Mami mengangguk dari beranda. [resigned] Kamu meletakkan kipas, lalu berdiri....
 
 [sad] Tak lama kemudian, kamu kembali ke bangku dengan beberapa lembar uang. [resigned] Mami mengambil bagiannya, untuk kamar, makan, dan utangmu....
 ```
 
-Karakter: 565
+Karakter: 562
 
 **Babak 4: Angsle**
 
@@ -568,22 +568,22 @@ Karakter: 565
 
 [tense] Penjual angsle itu, lelaki tua dari emper toko Tunjungan. [sad] Kamu memalingkan muka, malu. [whispers] Ia juga, seolah tidak mengenalmu....
 
-[sad] Saat kamu menoleh lagi, ia sudah jauh. [whispers] Di bangkumu, semangkuk angsle masih mengepul...
+[sad] Saat kamu menoleh lagi, ia sudah jauh. [resigned] Di bangkumu, semangkuk angsle masih mengepul....
 ```
 
-Karakter: 374
+Karakter: 375
 
 **Babak 5: Mulut gang**
 
 ```
 [calm] Menjelang subuh, kamu membasuh gincu sampai bibirmu perih. [serious] Kamu tahu, kamu tidak akan memakainya lagi....
 
-[whispers] Mangkuk kosong itu kamu bungkus kain, masuk ke tasmu bersama sarungnya. [serious] Kamarmu kamu tinggalkan. [tense] Utangmu belum lunas....
+[calm] Mangkuk kosong itu kamu bungkus kain, masuk ke tasmu bersama sarungnya. [serious] Kamarmu kamu tinggalkan. [tense] Tapi, utangmu belum lunas....
 
 [tense] Di mulut gang, anak buah mami bersandar di tiang. [nervous] Kamu berjalan melewatinya... [whispers] tanpa menoleh....
 ```
 
-Karakter: 400
+Karakter: 402
 
 **Babak 6: Mak**
 
@@ -798,6 +798,7 @@ Perubahan kolom visual di Tahap 2B (narasi tidak berubah): Sumirah memakai dua p
 | --- | --- | --- | --- |
 | v2 | 2026-12-06 | Prompt lembar `Sumirah 1980` dan `Sumirah Malam` kini merujuk gambar acuan yang diunggah secara eksplisit (gambar pertama untuk wajah dan tubuh, gambar kedua untuk blus, rok, dan sanggul), beserta apa yang tidak boleh disalin; keterangan unggah menyebut berkas di `ilustrasi/lembar/acuan/` dan urutannya. Narasi, adegan, dan prompt adegan tidak berubah. Konsep v1 di `arsip/v1/KONSEP.md`. | Tidak ada; lembar belum dibuat |
 | v3 | 2026-12-06 | Setiap prompt adegan kini memuat, sesudah "Same character as the <Nama> reference image.", kalimat yang menyebut lembar yang diunggah dan bagian yang diambil darinya ("Use the uploaded <Nama> reference sheet for ..."); untuk Penjual Angsle, sarung kotak-kotak di lembarnya dikecualikan. Isi adegan tidak berubah. Konsep v2 di `arsip/v2/KONSEP.md`. | Tidak ada; ilustrasi belum dibuat |
+| v4 | 2026-12-06 | Penyesuaian narasi dari Rafi sebelum rekaman: adegan 5 "Sarung itu" menjadi "Sarung pemberian lelaki tua penjual angsle itu"; adegan 7 tag `[curious]` menjadi `[calm]`; adegan 12 kalimat kedua bertag `[resigned]` dan tanpa elipsis; adegan 14 tag pertama `[calm]` dan kalimat terakhir "Tapi, utangmu belum lunas." Narasi 281 → 287 kata, perkiraan ±2:49 → ±2:52 dengan kartu Ulikan. Waktu adegan 5–17, narasi lengkap babak 2, 3, 4, 5, struktur alur, dan durasi gerak klip adegan 12 disesuaikan; nomor adegan, prompt, dan cue tidak berubah. Konsep v3 di `arsip/v3/KONSEP.md`. | Tidak ada; narasi belum direkam |
 
 ## Sumber
 
