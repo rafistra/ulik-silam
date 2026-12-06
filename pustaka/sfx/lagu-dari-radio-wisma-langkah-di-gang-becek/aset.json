@@ -1,0 +1,21 @@
+{
+  "id": "lagu-dari-radio-wisma-langkah-di-gang-becek",
+  "jenis": "sfx",
+  "judul": "Lagu dari radio wisma, langkah di gang becek",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-06-lagu-dari-radio-wisma-langkah-di-gang-becek.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "sfx/sfx-06-lagu-dari-radio-wisma-langkah-di-gang-becek.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

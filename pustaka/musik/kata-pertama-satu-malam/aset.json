@@ -1,0 +1,22 @@
+{
+  "id": "kata-pertama-satu-malam",
+  "jenis": "musik",
+  "judul": "Kata pertama (Lembut, perih, lalu sepi)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "cue-1-kata-pertama.m4a"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "musik/cue-1-kata-pertama.m4a"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

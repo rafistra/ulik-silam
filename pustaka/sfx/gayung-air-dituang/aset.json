@@ -1,0 +1,21 @@
+{
+  "id": "gayung-air-dituang",
+  "jenis": "sfx",
+  "judul": "Gayung, air dituang",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-13-gayung-air-dituang.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "sfx/sfx-13-gayung-air-dituang.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

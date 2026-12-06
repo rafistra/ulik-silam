@@ -1,0 +1,33 @@
+{
+  "id": "sumirah-malam-1980",
+  "jenis": "tokoh",
+  "judul": "Sumirah Malam",
+  "versi": 1,
+  "status": "draf",
+  "era": "1980",
+  "wilayah": "Surabaya",
+  "tokoh": [
+    "Sumirah Malam"
+  ],
+  "file": [
+    "sumirah malam.jpg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Blus katun merah muda bermotif bunga, kerah bulat, lengan pendek; rok A marun; bibir merah tua",
+      "pilihan": "Menyambung gambar adegan 17 bagian 2 yang sudah tayang (yang ternyata blus, bukan kebaya lilac seperti di prompt bagian 2)",
+      "sumber": "Sumber khusus blus dan rok perempuan kelas bawah Surabaya 1980 tidak ditemukan; pilihan ini menjaga kesinambungan gambar yang sudah tayang. Gincu kelas bawah juga tidak ditemukan",
+      "status": "Tafsir"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "ilustrasi/lembar/sumirah malam.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

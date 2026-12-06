@@ -1,0 +1,21 @@
+{
+  "id": "kain-dilipat-tas-anyaman-jangkrik",
+  "jenis": "sfx",
+  "judul": "Kain dilipat, tas anyaman, jangkrik",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-14-kain-dilipat-tas-anyaman-jangkrik.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "sfx/sfx-14-kain-dilipat-tas-anyaman-jangkrik.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

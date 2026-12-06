@@ -1,0 +1,21 @@
+{
+  "id": "hujan-pelan-dari-dalam-rumah-gedek-napas-balita",
+  "jenis": "sfx",
+  "judul": "Hujan pelan dari dalam rumah gedek, napas balita tidur",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-03-hujan-pelan-dari-dalam-rumah-gedek-napas-balita-tidur.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "sfx/sfx-03-hujan-pelan-dari-dalam-rumah-gedek-napas-balita-tidur.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

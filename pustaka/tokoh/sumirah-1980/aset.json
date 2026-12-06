@@ -1,0 +1,33 @@
+{
+  "id": "sumirah-1980",
+  "jenis": "tokoh",
+  "judul": "Sumirah 1980",
+  "versi": 1,
+  "status": "draf",
+  "era": "1980",
+  "wilayah": "Surabaya",
+  "tokoh": [
+    "Sumirah 1980"
+  ],
+  "file": [
+    "sumirah 1980.jpg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Kebaya kutubaru hijau zaitun polos, jarik Sendang yang sama, selendang krem, tanpa riasan",
+      "pilihan": "Pakaian siang yang sederhana dan sopan; jarik dan selendang menyambung bagian 1–2",
+      "sumber": "Kebaya dan jarik masih busana perempuan Surabaya 1980-an (Umma, Unair 2016 (https://repository.unair.ac.id/56389/12/KKB_KK-2_FS_SEJ_29_16_Umm_m.pdf)); warna dan potongan tafsir",
+      "status": "Tafsir"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "ilustrasi/lembar/sumirah 1980.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

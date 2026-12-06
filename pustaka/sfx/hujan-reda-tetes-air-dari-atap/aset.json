@@ -1,0 +1,21 @@
+{
+  "id": "hujan-reda-tetes-air-dari-atap",
+  "jenis": "sfx",
+  "judul": "Hujan reda, tetes air dari atap",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-02-hujan-reda-tetes-air-dari-atap.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "sfx/sfx-02-hujan-reda-tetes-air-dari-atap.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

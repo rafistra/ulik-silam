@@ -1,0 +1,33 @@
+{
+  "id": "mbok-tun-1980",
+  "jenis": "tokoh",
+  "judul": "Mbok Tun",
+  "versi": 1,
+  "status": "draf",
+  "era": "1980",
+  "wilayah": "Surabaya",
+  "tokoh": [
+    "Mbok Tun"
+  ],
+  "file": [
+    "mbok tun.jpg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Kebaya katun cokelat bunga lengan pendek, jarik nila berbunga kecil, selendang hijau tua, tanpa alas kaki di rumah",
+      "pilihan": "Perempuan kampung berusia lima puluhan",
+      "sumber": "Kebaya dan jarik untuk perempuan Jawa yang lebih tua (Umma, Unair 2016 (https://repository.unair.ac.id/56389/12/KKB_KK-2_FS_SEJ_29_16_Umm_m.pdf)); tafsir",
+      "status": "Tafsir"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "ilustrasi/lembar/mbok tun.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

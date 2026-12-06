@@ -1,0 +1,21 @@
+{
+  "id": "kipas-bambu-gumam-pelan",
+  "jenis": "sfx",
+  "judul": "Kipas bambu, gumam pelan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-07-kipas-bambu-gumam-pelan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "sfx/sfx-07-kipas-bambu-gumam-pelan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

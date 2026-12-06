@@ -1,0 +1,21 @@
+{
+  "id": "langkah-berhenti-radio-mengecil",
+  "jenis": "sfx",
+  "judul": "Langkah berhenti, radio mengecil",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-08-langkah-berhenti-radio-mengecil.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "sfx/sfx-08-langkah-berhenti-radio-mengecil.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

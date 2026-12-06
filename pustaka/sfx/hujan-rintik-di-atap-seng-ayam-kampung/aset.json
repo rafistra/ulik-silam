@@ -1,0 +1,21 @@
+{
+  "id": "hujan-rintik-di-atap-seng-ayam-kampung",
+  "jenis": "sfx",
+  "judul": "Hujan rintik di atap seng, ayam kampung",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-01-hujan-rintik-di-atap-seng-ayam-kampung.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "sfx/sfx-01-hujan-rintik-di-atap-seng-ayam-kampung.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

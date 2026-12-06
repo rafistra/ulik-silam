@@ -1,0 +1,22 @@
+{
+  "id": "bangku-satu-malam",
+  "jenis": "musik",
+  "judul": "Bangku (Kebas, hening, lalu tegang tertahan)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "cue-2-bangku.m4a"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "musik/cue-2-bangku.m4a"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

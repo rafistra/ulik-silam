@@ -1,0 +1,21 @@
+{
+  "id": "kertas-uang-dihitung-pena-di-buku",
+  "jenis": "sfx",
+  "judul": "Kertas uang dihitung, pena di buku",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-09-kertas-uang-dihitung-pena-di-buku.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "sfx/sfx-09-kertas-uang-dihitung-pena-di-buku.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

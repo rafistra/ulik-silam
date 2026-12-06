@@ -1,0 +1,21 @@
+{
+  "id": "langkah-tertahan-bara-rokok",
+  "jenis": "sfx",
+  "judul": "Langkah tertahan, bara rokok",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-15-langkah-tertahan-bara-rokok.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "sfx/sfx-15-langkah-tertahan-bara-rokok.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}

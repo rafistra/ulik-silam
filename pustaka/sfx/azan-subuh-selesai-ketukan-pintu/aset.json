@@ -1,0 +1,21 @@
+{
+  "id": "azan-subuh-selesai-ketukan-pintu",
+  "jenis": "sfx",
+  "judul": "Azan subuh selesai, ketukan pintu",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-16-azan-subuh-selesai-ketukan-pintu.wav"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-malam",
+      "berkas": "sfx/sfx-16-azan-subuh-selesai-ketukan-pintu.wav"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-malam"
+  ]
+}
