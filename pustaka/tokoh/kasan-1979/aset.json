@@ -3,7 +3,7 @@
   "jenis": "tokoh",
   "judul": "Kasan 1979",
   "versi": 1,
-  "status": "draf",
+  "status": "disetujui",
   "era": "1979",
   "wilayah": "Surabaya",
   "tokoh": [
@@ -19,7 +19,7 @@
     }
   ],
   "file": [
-    "lembar-karakter.jpg"
+    "kasan-1979.jpg"
   ],
   "dipakai_di": [
     "pov-7-hari"
