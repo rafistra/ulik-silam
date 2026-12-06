@@ -8,8 +8,8 @@ Diperbarui: 2026-12-06 · 88 proyek
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 29 | - |
-| Aset | 0 | 0 / 2 |
+| Naskah terverifikasi | 28 | - |
+| Aset | 1 | 1 / 2 |
 | Rakit & render | 0 | 0 / 2 |
 | Tayang | 58 | - |
 | Evaluasi | 0 | - |
@@ -46,9 +46,14 @@ Diperbarui: 2026-12-06 · 88 proyek
 | pov-prajurit-portugis-gamlamo | POV: Kamu Prajurit Portugis di Benteng Ternate | POV | Sejarah | - | - | - |
 | pov-prajurit-sabu-penfui | POV: Kamu Prajurit Sabu di Pertempuran Penfui 1749 | POV | Sejarah | - | - | - |
 | pov-ratu-kalinyamat | POV: Kamu Ratu Kalinyamat di Jepara 1574 | POV | Sejarah | - | - | - |
-| pov-satu-malam | POV: Anakmu Memanggil “Mak” kepada Orang Lain, Surabaya 1980 | POV | Rekaan | - | - | - |
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
+
+### Aset
+
+| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| pov-satu-malam | POV: Anakmu Memanggil “Mak” kepada Orang Lain, Surabaya 1980 | POV | Rekaan | - | - | - |
 
 ### Tayang
 
