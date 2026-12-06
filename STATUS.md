@@ -2,12 +2,12 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-06 · 87 proyek
+Diperbarui: 2026-12-06 · 88 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 0 | - |
+| Brief | 1 | - |
 | Naskah terverifikasi | 28 | - |
 | Aset | 0 | 0 / 2 |
 | Rakit & render | 0 | 0 / 2 |
@@ -15,6 +15,12 @@ Diperbarui: 2026-12-06 · 87 proyek
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
+
+### Brief
+
+| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| pov-satu-malam | POV: Anakmu Memanggil “Mak” kepada Orang Lain, Surabaya 1980 | POV | Rekaan | - | - | - |
 
 ### Naskah terverifikasi
 
