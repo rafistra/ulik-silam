@@ -12,7 +12,7 @@
     "13": { "durasi": 8.4, "fadeKeluar": 1.5 },
     "15": { "durasi": 8.1, "fadeKeluar": 1.5 },
     "16": { "durasi": 7, "fadeKeluar": 0.8 },
-    "17": { "durasi": 11.7, "fadeKeluar": 2 }
+    "17": { "volume": 0.25, "durasi": 11.7, "fadeKeluar": 2 }
   },
   "EFEK_ADEGAN": {
     "1": [
