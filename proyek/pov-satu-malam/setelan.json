@@ -1,9 +1,18 @@
 {
   "BUTIRAN_FILM": 0.5,
   "SETELAN_SFX": {
-    "5": { "volume": 0.3 },
-    "6": { "volume": 0.3 },
-    "8": { "volume": 0.4 }
+    "4": { "durasi": 8.9, "fadeKeluar": 1.5 },
+    "5": { "volume": 0.3, "durasi": 10.5, "fadeKeluar": 1.5 },
+    "6": { "volume": 0.3, "durasi": 9.2, "fadeKeluar": 1.5 },
+    "8": { "volume": 0.4, "durasi": 8.9, "fadeKeluar": 1.5 },
+    "9": { "durasi": 10.7, "fadeKeluar": 1.5 },
+    "10": { "durasi": 6, "fadeKeluar": 1 },
+    "11": { "durasi": 6, "fadeKeluar": 1 },
+    "12": { "durasi": 9.6, "fadeKeluar": 1.5 },
+    "13": { "durasi": 8.4, "fadeKeluar": 1.5 },
+    "15": { "durasi": 8.1, "fadeKeluar": 1.5 },
+    "16": { "durasi": 7, "fadeKeluar": 0.8 },
+    "17": { "durasi": 11.7, "fadeKeluar": 2 }
   },
   "EFEK_ADEGAN": {
     "1": [
