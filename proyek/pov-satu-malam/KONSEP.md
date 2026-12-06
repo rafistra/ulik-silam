@@ -24,7 +24,7 @@ Bagian 3 seri Sehelai Sarung. Tujuh bulan setelah malam pertamanya di Kremil, Su
 | Benang merah | Kata "Mak": dibuka sebagai luka (untuk Mbok Tun), dibisikkan sepanjang siang, lalu dijawab di subuh (untuk Sumirah). Siang di rumah Mbok Tun, malam di wisma, subuh kembali ke rumah Mbok Tun, kali ini untuk menjemput. Sarung pemberian penjual angsle terlipat di dasar tas sepanjang malam; mangkuk angsle yang dibungkus di atasnya menjadi benih bagian 4. |
 | Dipilih karena | Dari brainstorming: premis "Satu Malam" (rencana seri) digabung dengan pemicu "kata pertama"; bentuk alur siang sampai subuh, akhir "Mak" untuk Sumirah. Atas permintaan Rafi ditambah dua penguat (anak buah mami di mulut gang, judul bersudut kata pertama) dan satu momen tamu yang hanya disiratkan. Tiga benih untuk bagian 4: mangkuk yang belum dikembalikan, utang yang belum lunas, kabar juragan becak di kampung Kasan sedang susah. |
 | Asumsi | Februari 1980, musim hujan. Sumirah tinggal di kamar sempit di wisma (versi dipilih Rafi setelah draf pertama yang memakai bilik sewaan di kampung); Ningsih diasuh penuh oleh Mbok Tun, dan Sumirah membayarnya dari uangnya. Ningsih ±1,5 tahun, di narasi disebut "anakmu". Mbok Tun (tokoh baru), perempuan kampung dekat Kremil, pengasuh Ningsih siang dan malam. Yu Darmi dari bagian 2. Mami dan anak buahnya tokoh sekilas tanpa lembar. Semua bidikan B, tanpa bidikan orang pertama, sama dengan bagian 1–2. |
-| Versi | v2 · 2026-12-06 |
+| Versi | v3 · 2026-12-06 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -84,7 +84,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Templat prompt adegan:** "Same character as the <Nama> reference image." untuk setiap tokoh berlembar yang tampil, bidikan dan suasana, gerak, ekspresi, dan arah pandang setiap tokoh, frasa baku Ningsih bila ia tampil, figuran beserta pembedanya, "Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading", palet dan latar adegan itu, keterangan "historically accurate ...", kalimat "Avoid ...", lalu penutup prompt.
+**Templat prompt adegan:** "Same character as the <Nama> reference image." untuk setiap tokoh berlembar yang tampil, masing-masing diikuti kalimat "Use the uploaded <Nama> reference sheet for ..., not for its poses, plain background or sheet layout." (sejak v3), bidikan dan suasana, gerak, ekspresi, dan arah pandang setiap tokoh, frasa baku Ningsih bila ia tampil, figuran beserta pembedanya, "Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading", palet dan latar adegan itu, keterangan "historically accurate ...", kalimat "Avoid ...", lalu penutup prompt.
 
 ## Struktur alur
 
@@ -222,7 +222,9 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah 1980 reference image.
+Use the uploaded Sumirah 1980 reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Same character as the Mbok Tun reference image.
+Use the uploaded Mbok Tun reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium-wide shot at eye level across a small muddy yard in a crowded kampung of semi-permanent houses at midday, light rain falling from a grey sky above rusty corrugated-tin roofs.
 On the plank porch of her house, Mbok Tun sits on a low wooden bench with a small toddler girl with short black hair, in a faded yellow cotton dress, on her lap; the child is seen from behind, one small hand reaching up to touch Mbok Tun's cheek. Mbok Tun's round face crinkles into a startled, delighted laugh, her eyes on the child. In the yard, Sumirah has just arrived, the cream selendang drawn over her head against the drizzle and a small paper-wrapped parcel in one hand; she has stopped mid-step with her weight on her back foot, lips parted, eyes fixed on the two of them, her free hand tightening on the edge of the selendang.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, soft grey rainy daylight, palette of wet green, weathered brown planks, rusty tin and muddy ochre, historically accurate 1980 Surabaya kampung: semi-permanent houses with half-height brick walls, plank and woven-bamboo upper walls, corrugated-tin roofs, a muddy yard with puddles.
@@ -244,7 +246,9 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ```
 Same character as the Sumirah 1980 reference image.
+Use the uploaded Sumirah 1980 reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Same character as the Mbok Tun reference image.
+Use the uploaded Mbok Tun reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium shot at eye level under the dripping eaves of the plank porch, the rain easing off behind them.
 Mbok Tun has just passed the child into Sumirah's arms and laughs awkwardly, one hand half raised in apology, her eyes sliding away. Sumirah holds the child on her left hip with her left arm, the wet selendang slipped down to her shoulders; her lips are pulled into a smile but her eyes glisten, brows tilted up, looking at her daughter. The child is a small toddler girl with short black hair, in a faded yellow cotton dress, seen from behind as she twists back toward Mbok Tun, one arm still reaching out to her.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, pale grey light after rain, palette of wet brown planks, faded green and grey sky, historically accurate 1980 Surabaya kampung: a plank porch with a corrugated-tin roof and woven-bamboo walls.
@@ -258,6 +262,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah 1980 reference image.
+Use the uploaded Sumirah 1980 reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Low side shot at mat level inside a small kampung house with woven-bamboo (gedek) walls, on a quiet rainy afternoon.
 Sumirah lies on her side on a worn pandan-leaf mat, her head propped on one bent arm, her lips close to her daughter's hair as she whispers; her eyes are soft and wet, brows drawn together, a faint tired smile. The child is a small toddler girl with short black hair, in a faded yellow cotton dress, asleep in the crook of Sumirah's arm, her face hidden against her mother's chest. Pale daylight slants in thin stripes through gaps in the bamboo wall across the two of them. Only these two appear.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dim pale daylight through gaps in the walls, palette of woven-bamboo tan, faded olive and soft grey, historically accurate 1980 Surabaya kampung house interior: woven-bamboo walls, a packed-earth floor, a pandan-leaf mat.
@@ -273,7 +278,9 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah 1980 reference image.
+Use the uploaded Sumirah 1980 reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Same character as the Mbok Tun reference image.
+Use the uploaded Mbok Tun reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium-wide shot at eye level from the porch of Mbok Tun's house at dusk, looking toward the wet kampung lane under an orange-violet sky, the small silhouette of a kampung mosque far away.
 Mbok Tun stands on the porch holding the child, who clings around her neck with her face buried in Mbok Tun's shoulder, seen from behind; Mbok Tun pats the child's back and watches Sumirah with a sympathetic, slightly guilty half smile. The child is a small toddler girl with short black hair, in a faded yellow cotton dress. Sumirah walks away down the lane with the woven pandan-leaf bag on her arm, glancing back once over her shoulder, mouth pressed tight, eyes on the child.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, fading dusk light, palette of orange-violet sky, wet brown lane and dark tin roofs, historically accurate 1980 Surabaya kampung: semi-permanent houses with corrugated-tin roofs and a narrow muddy lane.
@@ -287,6 +294,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah Malam reference image.
+Use the uploaded Sumirah Malam reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium shot at eye level inside a narrow lodging-house room at night, whitewashed plank walls lit by a single bare yellow bulb.
 Sumirah sits on a small stool at a little wooden table with a cracked mirror propped against the wall, dabbing dark plum-red lipstick onto her lips with one fingertip; she looks at her reflection with a flat, closed expression, her other hand resting on the table. On a nail in the wall hang her day clothes: a faded olive-green kebaya and a brown batik jarik. On the floor beside the stool stands an open woven pandan-leaf bag with a maroon-and-green checked woven sarong folded at its bottom. Only the table, mirror, stool, nail and bag are visible in the room. Only this woman appears.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, a single warm yellow bulb with deep shadows, palette of whitewashed plank, dark brown wood and dark plum red, historically accurate 1980 Surabaya: a plain small room with plank walls and a bare hanging bulb.
@@ -302,6 +310,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah Malam reference image.
+Use the uploaded Sumirah Malam reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Wide shot from across a narrow alley at night after rain: a row of simple one-storey lodging houses (wisma) with plastered walls, clay-tiled roofs and small porches, a weak bare bulb above each doorway, the dark night sky above the roofs, the muddy ground glistening with puddles that reflect the bulbs, and a dark fishpond at the far end of the alley.
 Sumirah sits on a wooden bench in front of one house, her back rigid, a woven bamboo hand fan resting in her hand, her eyes on the alley. Beside her on the bench sits Yu Darmi, a woman in her thirties with a heavily powdered face, thin pencilled eyebrows, dark-red lipstick, hair in a tight bun with a plastic flower clip, a fitted long-sleeved dark-red kebaya, a dark batik jarik and a cheap gold-coloured bangle, fanning herself and glancing down the alley. Further away, a few women sitting on benches far down the alley, small and indistinct. Yu Darmi and the other women are different people from Sumirah. No children appear.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dim night palette of muted brown, faded green and deep shadow with yellow reflections on wet ground, lit only by weak bulbs over the doorways, historically accurate 1980 north Surabaya: a narrow muddy alley of simple plastered one-storey houses with clay-tiled roofs, small porches and wooden benches.
@@ -315,6 +324,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah Malam reference image.
+Use the uploaded Sumirah Malam reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium shot at eye level of the wooden bench in front of the lodging house at night, a weak bulb glowing on the porch above them.
 Yu Darmi, a woman in her thirties with a heavily powdered face, thin pencilled eyebrows, dark-red lipstick, hair in a tight bun with a plastic flower clip, a fitted long-sleeved dark-red kebaya, a dark batik jarik and a cheap gold-coloured bangle, talks while fanning herself, her head tilted in a gossiping way, eyebrows raised, eyes on the street. Sumirah stares straight ahead, jaw tight, lips pressed together, the bamboo fan motionless in her lap and her fingers pressing into its edge. Yu Darmi is a different person from Sumirah. Only these two women appear.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, one weak yellow bulb with deep shadows, palette of muted brown, dark red and pale pink, historically accurate 1980 north Surabaya: a plastered lodging-house porch with a wooden bench.
@@ -328,6 +338,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah Malam reference image.
+Use the uploaded Sumirah Malam reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium-wide shot from behind a man's shoulder in the alley at night, looking toward the bench in front of the lodging house.
 In the foreground stands a man seen only from behind as a dark silhouette, in a plain dark sarong and a pale long-sleeved shirt, his face never visible, standing a few steps from the bench. Sumirah lays the bamboo fan down on the bench and begins to rise, head bowed, eyes on the wet ground, shoulders drawn in. In the background, on the lit porch of the lodging house, the mami, a plump Javanese woman in her fifties with a high, smooth lacquered bun, a powdered face and thin pencilled eyebrows, a fitted long-sleeved dark-purple velvet kebaya with a gold brooch, a fine dark-brown batik jarik with a small floral pattern, and several thick gold bangles on her wrist, gives a small nod, watching coolly. The man and the mami are different people from Sumirah. No one touches anyone.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dim night light from weak bulbs, the man a dark shape against the glow, palette of deep brown, black and pale pink, historically accurate 1980 north Surabaya: a narrow alley of plastered one-storey lodging houses with small porches.
@@ -341,6 +352,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah Malam reference image.
+Use the uploaded Sumirah Malam reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium shot at eye level of the bench in front of the lodging house late at night, the dark edge of the porch roof and a weak bulb above.
 Sumirah sits on the bench again, counting a few worn, crumpled banknotes in her lap, eyes lowered, shoulders sunk, her face empty. Standing beside her, the mami, a plump Javanese woman in her fifties with a high, smooth lacquered bun, a powdered face and thin pencilled eyebrows, a fitted long-sleeved dark-purple velvet kebaya with a gold brooch, a fine dark-brown batik jarik with a small floral pattern, and several thick gold bangles on her wrist, holds some of the notes between two fingers and writes in a small notebook with a pen, glancing down at Sumirah with a businesslike look. The mami is a different person from Sumirah. Only these two women appear.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, one weak yellow bulb with deep shadows, palette of muted brown, dark purple, glints of gold and pale pink, historically accurate 1980 north Surabaya: a plastered lodging-house porch with a wooden bench, worn Indonesian rupiah banknotes.
@@ -356,7 +368,9 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah Malam reference image.
+Use the uploaded Sumirah Malam reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Same character as the Penjual Angsle reference image, but he no longer wears the checked sarong: a plain faded brown cotton sarong is tied at his waist over his black shorts.
+Use the uploaded Penjual Angsle reference sheet only for his face, body, peci, shirt, flip-flops and shoulder pole with its pot, stove and bowl cabinet; do not copy its checked sarong, poses or sheet layout.
 Wide shot down the empty alley past midnight, most of the porch bulbs now off, the dark sky above the tiled roofs.
 At the far end of the alley, the old Penjual Angsle walks slowly toward the lodging houses with the bamboo shoulder pole across his shoulder, thin steam rising from the pot and the charcoal in the small clay stove glowing a dim red, his eyes on the ground ahead. In the foreground, Sumirah sits alone on the wooden bench and straightens her back, her head turning toward the sound, the bamboo fan stopped mid-motion, eyes widening. The vendor is a different person from Sumirah.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, deep night darkness with one remaining weak bulb and the small red glow of charcoal, palette of blue-black, dim red and white steam, historically accurate 1980 north Surabaya: a narrow muddy alley of plastered one-storey houses with clay-tiled roofs.
@@ -370,7 +384,9 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah Malam reference image.
+Use the uploaded Sumirah Malam reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Same character as the Penjual Angsle reference image, but he no longer wears the checked sarong: a plain faded brown cotton sarong is tied at his waist over his black shorts.
+Use the uploaded Penjual Angsle reference sheet only for his face, body, peci, shirt, flip-flops and shoulder pole with its pot, stove and bowl cabinet; do not copy its checked sarong, poses or sheet layout.
 Medium shot at eye level in front of the bench at night.
 The old Penjual Angsle passes in front of the bench, walking slowly under the bamboo shoulder pole, his eyes fixed straight ahead and his face held carefully calm, his lips pressed together; steam curls from the pot and the charcoal glows under it. On the bench, Sumirah raises the bamboo fan to cover the lower half of her face and turns her head away from him, eyes lowered and shut tight with shame, shoulders hunched. The vendor is a different person from Sumirah. Only these two appear.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, deep night with the dim red glow of the charcoal stove lighting both faces from below, palette of blue-black, dim red and white steam, historically accurate 1980 north Surabaya: a plastered lodging-house porch with a wooden bench, a bamboo shoulder pole with an aluminium pot on a clay charcoal stove and a small wooden cabinet of white enamel bowls.
@@ -384,7 +400,9 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah Malam reference image.
+Use the uploaded Sumirah Malam reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Same character as the Penjual Angsle reference image, but he no longer wears the checked sarong: a plain faded brown cotton sarong is tied at his waist over his black shorts.
+Use the uploaded Penjual Angsle reference sheet only for his face, body, peci, shirt, flip-flops and shoulder pole with its pot, stove and bowl cabinet; do not copy its checked sarong, poses or sheet layout.
 Close medium shot at bench level at night: on the empty part of the wooden bench beside Sumirah sits a white enamel bowl with a blue rim, full of steaming angsle (a warm coconut-milk dessert with sticky rice, mung beans and small pieces of bread), a spoon resting in it.
 Sumirah sits still, the bamboo fan slack in her lap, staring down at the bowl, her lips trembling and her eyes wet, one hand hovering near it without touching. Far down the dark alley in the background, the small back of the Penjual Angsle with his shoulder pole disappears into the night. Only these two appear.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, deep night darkness with soft white steam catching the last weak bulb, palette of blue-black, white enamel, a thin blue rim and pale pink, historically accurate 1980 north Surabaya: a wooden bench in front of a plastered lodging house.
@@ -408,6 +426,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ```
 Same character as the Sumirah Malam reference image.
+Use the uploaded Sumirah Malam reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium shot at eye level inside a cramped bathroom of the lodging house before dawn, a bare yellow bulb on the bare cement wall above.
 Sumirah bends over a square cement water tub, scrubbing her lips hard with wet fingers and a bar of soap until the dark lipstick smears and fades, a tin water dipper in her other hand; water drips from her chin. A small mirror on the wall reflects her red-rimmed eyes, brows knotted, jaw set with resolve. Only this woman appears.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, harsh single yellow bulb with deep shadows, palette of grey cement, dull yellow and fading plum red, historically accurate 1980 Surabaya: a small bathroom with a cement water tub (bak mandi) and a tin dipper.
@@ -421,6 +440,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah 1980 reference image.
+Use the uploaded Sumirah 1980 reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium shot at eye level in the same narrow lodging-house room before dawn, whitewashed plank walls lit by a single bare yellow bulb, the little table with the cracked mirror against the wall.
 Sumirah, now in her own day clothes with bare lips, kneels beside the open woven pandan-leaf bag, wrapping the empty white enamel bowl with a blue rim in a plain cloth and lowering it into the bag on top of the maroon-and-green checked woven sarong folded at the bottom; she glances toward the door, quick and quiet, lips pressed shut. On the nail in the wall hang, left behind, a pale-pink floral short-sleeved blouse and a dark-maroon skirt. Only the table, mirror, nail and bag are visible in the room. Only this woman appears.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, a single warm yellow bulb with deep shadows, palette of whitewashed plank, olive green, white enamel and pale pink, historically accurate 1980 Surabaya: a plain small room with plank walls and a bare hanging bulb.
@@ -434,6 +454,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah 1980 reference image.
+Use the uploaded Sumirah 1980 reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium-wide shot at eye level at the mouth of the alley before dawn, the sky still dark above the clay-tiled roofs, one bare bulb on a wooden lamp post.
 Leaning against the lamp post is a burly man in his thirties with a crew cut, a white singlet, dark trousers and rubber sandals, a cigarette between his fingers, its ember glowing, his eyes half closed and drowsy, his head tipped back against the post. Sumirah walks past him with her head bowed, hugging the woven pandan-leaf bag to her chest, her steps careful and quick, her eyes fixed on the ground ahead, shoulders tense. The man is a different person from Sumirah. Only these two adults appear.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, pre-dawn darkness with one weak bulb and the small orange ember of a cigarette, palette of blue-black, dull yellow and olive green, historically accurate 1980 north Surabaya: the entrance of a narrow kampung alley with a wooden lamp post and plastered one-storey houses.
@@ -449,6 +470,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah 1980 reference image.
+Use the uploaded Sumirah 1980 reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium shot at eye level in the kampung at dawn, pale blue light, puddles left by the rain reflecting the brightening sky, the first light of sunrise low on the horizon.
 Sumirah stands at the closed plank door of Mbok Tun's house, knocking with the knuckles of one hand, her other hand gripping the strap of the woven pandan-leaf bag on her shoulder; her head is bowed close to the door, breath held, eyes shining, lips parted in a tense, hopeful wait. Only this woman appears.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, pale blue dawn light with a first faint glow of gold on the horizon, palette of pale blue, wet brown planks and soft gold, historically accurate 1980 Surabaya kampung: semi-permanent houses with plank doors, woven-bamboo walls and corrugated-tin roofs.
@@ -462,7 +484,9 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Sumirah 1980 reference image.
+Use the uploaded Sumirah 1980 reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Same character as the Mbok Tun reference image.
+Use the uploaded Mbok Tun reference sheet for her face, hair, body and clothing, not for its poses, plain background or sheet layout.
 Medium shot at eye level in the open doorway of Mbok Tun's house at sunrise.
 Mbok Tun, still sleepy with loose strands of hair, stands in the doorway holding the child against her shoulder, her face softening into a moved smile, her eyes on Sumirah as she loosens her hold. The child is a small toddler girl with short black hair, in a faded yellow cotton dress, seen from behind, leaning out of Mbok Tun's arms and stretching both arms toward Sumirah. Sumirah kneels on the threshold in front of them with both arms open, the woven pandan-leaf bag slipped off her shoulder beside her; warm first light falls across her face as she begins to cry with relief, brows lifted, eyes brimming, a trembling smile.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm golden sunrise light from one side with soft shadows, palette of warm gold, wet brown planks, olive green and faded yellow, historically accurate 1980 Surabaya kampung house: a plank doorway with a woven-bamboo wall and a corrugated-tin roof.
@@ -773,6 +797,7 @@ Perubahan kolom visual di Tahap 2B (narasi tidak berubah): Sumirah memakai dua p
 | Versi | Tanggal | Perubahan | Dampak ke produksi |
 | --- | --- | --- | --- |
 | v2 | 2026-12-06 | Prompt lembar `Sumirah 1980` dan `Sumirah Malam` kini merujuk gambar acuan yang diunggah secara eksplisit (gambar pertama untuk wajah dan tubuh, gambar kedua untuk blus, rok, dan sanggul), beserta apa yang tidak boleh disalin; keterangan unggah menyebut berkas di `ilustrasi/lembar/acuan/` dan urutannya. Narasi, adegan, dan prompt adegan tidak berubah. Konsep v1 di `arsip/v1/KONSEP.md`. | Tidak ada; lembar belum dibuat |
+| v3 | 2026-12-06 | Setiap prompt adegan kini memuat, sesudah "Same character as the <Nama> reference image.", kalimat yang menyebut lembar yang diunggah dan bagian yang diambil darinya ("Use the uploaded <Nama> reference sheet for ..."); untuk Penjual Angsle, sarung kotak-kotak di lembarnya dikecualikan. Isi adegan tidak berubah. Konsep v2 di `arsip/v2/KONSEP.md`. | Tidak ada; ilustrasi belum dibuat |
 
 ## Sumber
 
