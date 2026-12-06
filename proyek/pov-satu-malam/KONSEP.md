@@ -24,7 +24,7 @@ Bagian 3 seri Sehelai Sarung. Tujuh bulan setelah malam pertamanya di Kremil, Su
 | Benang merah | Kata "Mak": dibuka sebagai luka (untuk Mbok Tun), dibisikkan sepanjang siang, lalu dijawab di subuh (untuk Sumirah). Siang di rumah Mbok Tun, malam di wisma, subuh kembali ke rumah Mbok Tun, kali ini untuk menjemput. Sarung pemberian penjual angsle terlipat di dasar tas sepanjang malam; mangkuk angsle yang dibungkus di atasnya menjadi benih bagian 4. |
 | Dipilih karena | Dari brainstorming: premis "Satu Malam" (rencana seri) digabung dengan pemicu "kata pertama"; bentuk alur siang sampai subuh, akhir "Mak" untuk Sumirah. Atas permintaan Rafi ditambah dua penguat (anak buah mami di mulut gang, judul bersudut kata pertama) dan satu momen tamu yang hanya disiratkan. Tiga benih untuk bagian 4: mangkuk yang belum dikembalikan, utang yang belum lunas, kabar juragan becak di kampung Kasan sedang susah. |
 | Asumsi | Februari 1980, musim hujan. Sumirah tinggal di kamar sempit di wisma (versi dipilih Rafi setelah draf pertama yang memakai bilik sewaan di kampung); Ningsih diasuh penuh oleh Mbok Tun, dan Sumirah membayarnya dari uangnya. Ningsih ±1,5 tahun, di narasi disebut "anakmu". Mbok Tun (tokoh baru), perempuan kampung dekat Kremil, pengasuh Ningsih siang dan malam. Yu Darmi dari bagian 2. Mami dan anak buahnya tokoh sekilas tanpa lembar. Semua bidikan B, tanpa bidikan orang pertama, sama dengan bagian 1–2. |
-| Versi | v1 · draf 2B |
+| Versi | v1 · 2026-12-06 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -762,8 +762,8 @@ Riset busana untuk bagian ini tidak menemukan sumber baru tentang busana perempu
 
 - [x] Tahap 1: brief disetujui (alur siang sampai subuh, akhir "Mak" untuk Sumirah, penguat dan benih bagian 4)
 - [x] Tahap 2A: naskah, peta rekaan, dan verifikasi latar disetujui (versi Sumirah tinggal di wisma)
-- [ ] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption menunggu persetujuan Rafi
-- [ ] Serah terima ke pov-produksi
+- [x] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption disetujui (2026-12-06)
+- [x] Serah terima ke pov-produksi
 - [ ] Produksi (pov-produksi): lembar Sumirah 1980, Sumirah Malam, dan Mbok Tun, 17 ilustrasi, 3 klip, narasi, musik, SFX, render
 
 Perubahan kolom visual di Tahap 2B (narasi tidak berubah): Sumirah memakai dua penampilan, baju siang (kebaya hijau zaitun) dan baju malam (blus bunga merah muda dan rok marun, menyambung gambar adegan 17 bagian 2 yang sudah tayang). Karena itu "kebaya pinjaman" di adegan 5 dan 14 diganti: di adegan 5 yang tergantung di paku adalah baju siangnya, dan di adegan 14 baju malamnya yang ditinggal. Adegan 13 dan 14 menyebut baju yang dipakai.
