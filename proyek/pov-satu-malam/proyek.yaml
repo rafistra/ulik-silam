@@ -4,7 +4,7 @@ format: POV
 lapisan: ["Rekaan"]
 latar: "Surabaya"
 seri: ""
-tahap: Aset
+tahap: Rakit & render
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v6 · 2026-12-06"
@@ -17,4 +17,4 @@ tanggal_render: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "seri/sehelai-sarung/SERI.md"
-catatan: "Bagian 3 seri Sehelai Sarung (rencana di seri/sehelai-sarung/SERI.md; bagian 1: pov-3600-detik, bagian 2: pov-7-hari). Naskah 2A disetujui (17 adegan, 290 kata, ±2:54, versi Sumirah tinggal di wisma). Tahap 2B pov-rekaan selesai: 3 lembar baru (Sumirah 1980, Sumirah Malam, Mbok Tun) + Penjual Angsle dari pustaka, 17 prompt, 3 gerak klip, 3 cue, 17 SFX. Konsep v1 disetujui 2026-12-06 dan diserahkan ke pov-produksi."
+catatan: "Bagian 3 seri Sehelai Sarung (rencana di seri/sehelai-sarung/SERI.md; bagian 1: pov-3600-detik, bagian 2: pov-7-hari). Naskah 2A disetujui (17 adegan, 290 kata, ±2:54, versi Sumirah tinggal di wisma). Tahap 2B pov-rekaan selesai: 3 lembar baru (Sumirah 1980, Sumirah Malam, Mbok Tun) + Penjual Angsle dari pustaka, 17 prompt, 3 gerak klip, 3 cue, 17 SFX. Konsep v1 disetujui 2026-12-06 dan diserahkan ke pov-produksi. Konsep v6 (2026-12-06). Tahap 3 pov-produksi selesai 2026-12-06: semua aset lengkap (klip adegan 1, narasi per adegan dari ElevenLabs), setelan.json berisi efek suasana per adegan, butiran film 0,5, dan radio adegan 5, 6, 8 dipelankan. Render uji penuh 2:48. Langkah berikutnya: render final."
