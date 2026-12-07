@@ -1,0 +1,21 @@
+{
+  "id": "burung-pagi-langkah-menjauh",
+  "jenis": "sfx",
+  "judul": "Burung pagi, langkah menjauh",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-12-burung-pagi-langkah-menjauh.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-musim",
+      "berkas": "sfx/sfx-12-burung-pagi-langkah-menjauh.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-musim"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "air-kali-ayam-anglo-dikipas",
+  "jenis": "sfx",
+  "judul": "Air kali, ayam, anglo dikipas",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-01-air-kali-ayam-anglo-dikipas.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-musim",
+      "berkas": "sfx/sfx-01-air-kali-ayam-anglo-dikipas.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-musim"
+  ]
+}

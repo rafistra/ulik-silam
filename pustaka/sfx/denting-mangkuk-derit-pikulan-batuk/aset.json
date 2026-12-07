@@ -1,0 +1,21 @@
+{
+  "id": "denting-mangkuk-derit-pikulan-batuk",
+  "jenis": "sfx",
+  "judul": "Denting mangkuk, derit pikulan, batuk",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-07-denting-mangkuk-derit-pikulan-batuk.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-musim",
+      "berkas": "sfx/sfx-07-denting-mangkuk-derit-pikulan-batuk.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-musim"
+  ]
+}

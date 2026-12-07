@@ -1,0 +1,21 @@
+{
+  "id": "sendok-di-mangkuk-pintu-kayu-ditutup",
+  "jenis": "sfx",
+  "judul": "Sendok di mangkuk, pintu kayu ditutup",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-11-sendok-di-mangkuk-pintu-kayu-ditutup.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-musim",
+      "berkas": "sfx/sfx-11-sendok-di-mangkuk-pintu-kayu-ditutup.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-musim"
+  ]
+}

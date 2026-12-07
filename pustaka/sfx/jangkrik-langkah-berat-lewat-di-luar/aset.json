@@ -1,0 +1,21 @@
+{
+  "id": "jangkrik-langkah-berat-lewat-di-luar",
+  "jenis": "sfx",
+  "judul": "Jangkrik, langkah berat lewat di luar",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-03-jangkrik-langkah-berat-lewat-di-luar.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-musim",
+      "berkas": "sfx/sfx-03-jangkrik-langkah-berat-lewat-di-luar.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-musim"
+  ]
+}

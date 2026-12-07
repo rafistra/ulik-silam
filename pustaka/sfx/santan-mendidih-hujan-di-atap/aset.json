@@ -1,0 +1,21 @@
+{
+  "id": "santan-mendidih-hujan-di-atap",
+  "jenis": "sfx",
+  "judul": "Santan mendidih, hujan di atap",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-10-santan-mendidih-hujan-di-atap.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-musim",
+      "berkas": "sfx/sfx-10-santan-mendidih-hujan-di-atap.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-musim"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "batuk-bohlam-berdengung",
+  "jenis": "sfx",
+  "judul": "Batuk, bohlam berdengung",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-14-batuk-bohlam-berdengung.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-musim",
+      "berkas": "sfx/sfx-14-batuk-bohlam-berdengung.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-musim"
+  ]
+}

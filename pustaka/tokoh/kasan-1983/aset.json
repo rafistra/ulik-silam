@@ -1,0 +1,39 @@
+{
+  "id": "kasan-1983",
+  "jenis": "tokoh",
+  "judul": "Kasan 1983",
+  "versi": 1,
+  "status": "draf",
+  "era": "1983",
+  "wilayah": "Surabaya",
+  "tokoh": [
+    "Kasan 1983"
+  ],
+  "file": [
+    "kasan-1983.jpg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Kaus cokelat pudar dan sobek di kerah, singlet kusam, celana abu-abu bertambal digulung, sandal karet aus, handuk kumal; tanpa jam dan cincin; pipi cekung, uban di pelipis",
+      "pilihan": "Tukang becak sewaan yang jatuh miskin dan sakit; jam dan cincin bagian 2 sudah tidak ada",
+      "sumber": "Mayoritas tukang becak Surabaya menyewa becak (Indari 2016 (https://ejournal.unesa.ac.id/index.php/avatara/article/view/13971/12752), hlm. 82–83); busananya tidak ditemukan sumbernya",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Kemeja biru muda bersih, jam tangan, cincin, rambut berminyak",
+      "pilihan": "Masuk kalimat \"Avoid\" lembar",
+      "sumber": "Penanda hidup membaik di bagian 2 yang sudah hilang",
+      "status": "Dihindari"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-satu-musim",
+      "berkas": "ilustrasi/lembar/kasan-1983.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-musim"
+  ]
+}

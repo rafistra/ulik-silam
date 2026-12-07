@@ -1,0 +1,21 @@
+{
+  "id": "seng-ditarik-kayu-patah-suara-riuh",
+  "jenis": "sfx",
+  "judul": "Seng ditarik, kayu patah, suara riuh",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-04-seng-ditarik-kayu-patah-suara-riuh.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-satu-musim",
+      "berkas": "sfx/sfx-04-seng-ditarik-kayu-patah-suara-riuh.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-musim"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "tepi-kali-satu-musim",
+  "jenis": "musik",
+  "judul": "Tepi kali (Sederhana dan waspada, lalu berat dan sedih)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "cue-1-tepi-kali.m4a"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-satu-musim",
+      "berkas": "musik/cue-1-tepi-kali.m4a"
+    }
+  ],
+  "dipakai_di": [
+    "pov-satu-musim"
+  ]
+}
