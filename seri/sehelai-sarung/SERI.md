@@ -1,6 +1,6 @@
 # Rencana seri Ulik Silam: Sehelai Sarung
 
-Dec 5, 2026 · @Rafi · status: berjalan (bagian 1–2 sudah tayang)
+Dec 5, 2026 · @Rafi · status: berjalan (bagian 1–3 sudah tayang)
 
 Lanjutan dari `proyek/pov-3600-detik` ("POV: Kamu Ibu Muda di Emper Toko Surabaya, 1978"), yang tayang 2026-12-05. Ini seri **Ulik Silam**, bukan Ulik Malam. Karena itu folder ini sengaja tidak punya `seri.yaml`: katalog dan `scripts/buat-status.py` hanya membaca seri Ulik Malam. Setiap bagian tetap proyek POV rekaan biasa (skill `pov-rekaan`, produksi `pov-produksi`).
 
@@ -33,7 +33,7 @@ Deskripsi baku dan lembar karakter diambil dari `pustaka/tokoh/` dan disalin per
 | 1 | 3600 Detik | Des 1978, satu jam | Sumirah | Sudah tayang. Emper toko Jalan Tunjungan, bayi yang terlalu lama diam, penjual angsle memberi sarung | "Doamu dijawab dengan sehelai sarung." Harapan kecil |
 | 2 | 7 Hari | Awal Juli 1979 | Sumirah | Sudah tayang (2026-12-06). Proyek `pov-7-hari`. Seminggu mencari Kasan dengan petunjuk kuli tua di Tanjung Perak. Kasan kini menantu juragan becak (becak biru milik sendiri, rumah tembok). Di hari kelima mata mereka bertemu dan Kasan berpaling; di hari keenam ia bilang tidak mengenal Sumirah, lalu diam-diam mengirim uang. Uang habis untuk obat anak yang demam | Yu Darmi menawarkan "jalan" di Kremil; Sumirah menitipkan anaknya, duduk di depan wisma menunggu lelaki yang mau membayar, dan untuk pertama kalinya memakai gincu (dinyatakan jelas atas permintaan Rafi, tanpa adegan seksual) |
 | 3 | Satu Malam | Februari 1980, siang sampai subuh | Sumirah | Proyek `pov-satu-malam`. Sumirah kini tinggal di wisma di Kremil; Ningsih diasuh penuh oleh Mbok Tun di kampung, dan Sumirah hanya menengok di siang hari. Siang itu Ningsih mengucapkan kata pertamanya, "Mak", untuk Mbok Tun. Malamnya di bangku depan wisma: kabar juragan becak di kampung Kasan sedang susah (dari Yu Darmi), seorang tamu (hanya disiratkan), mami mencatat utang. Penjual angsle lewat; keduanya saling memalingkan muka, dan ia meninggalkan semangkuk angsle di bangku. Menjelang subuh Sumirah membasuh gincu, membawa mangkuk itu, meninggalkan kamarnya, dan melewati anak buah mami di mulut gang dengan utang yang belum lunas | Subuh, menjemput anaknya; untuk pertama kalinya Ningsih memanggilnya "Mak". Benih bagian 4: mangkuk yang belum dikembalikan, utang, kabar Kasan |
-| 4 | Satu Musim | ±1983 | Sumirah | Hidup baru yang rapuh setelah keluar: jatuh lagi karena penertiban, lalu bangkit dengan ikut memikul angsle bersama lelaki tua itu. Kasan muncul lagi, tua, sakit, ditinggal istri barunya, dan meminta maaf | Sumirah memilih memaafkan atau tidak; dibiarkan terbuka |
+| 4 | Satu Musim | 1983 | Sumirah | Proyek `pov-satu-musim`. Hidup baru yang rapuh setelah keluar: jatuh lagi karena penertiban, lalu bangkit dengan ikut memikul angsle bersama lelaki tua itu. Kasan muncul lagi, tua, sakit, ditinggal istri barunya, dan meminta maaf | Sumirah memilih memaafkan atau tidak; dibiarkan terbuka |
 | 5 | 20 Tahun | 1998 | Anak Sumirah | Krisis moneter; anaknya kini ±20 tahun dan baru tahu masa lalu ibunya. Malam hujan, ia melihat ibunya yang sudah tua memberikan sarung yang sama kepada ibu muda lain yang bersimpuh di emper toko | Kebaikan kembali ke tempat asalnya. Tamat. Memantulkan adegan 15–17 bagian 1 |
 
 ## Aturan seri
