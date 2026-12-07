@@ -20,7 +20,7 @@ Diperbarui: 2026-12-08 · 90 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| pov-20-tahun | POV: Kamu Anak yang Baru Tahu Masa Lalu Ibumu, Surabaya 1998 | POV | Rekaan | - | - | - |
+| pov-20-tahun | POV: Kamu Baru Tahu Masa Lalu Ibumu, Surabaya 1998 | POV | Rekaan | - | - | - |
 
 ### Naskah terverifikasi
 
