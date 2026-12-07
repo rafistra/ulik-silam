@@ -4,10 +4,10 @@ format: POV
 lapisan: ["Rekaan"]
 latar: "Surabaya"
 seri: ""
-tahap: Brief
+tahap: Naskah terverifikasi
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
-versi_konsep: "v1 · draf 2B"
+versi_konsep: "v1 · 2026-12-07"
 merek: null
 adegan: 17
 lembar_karakter: ["Sumirah 1980", "Penjual Angsle", "Kasan 1983"]
@@ -17,4 +17,4 @@ tanggal_render: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "seri/sehelai-sarung/SERI.md"
-catatan: "Bagian 4 seri Sehelai Sarung (rencana di seri/sehelai-sarung/SERI.md; bagian 1: pov-3600-detik, bagian 2: pov-7-hari, bagian 3: pov-satu-malam). Tahap 2A disetujui (17 adegan, 285 kata, ±2:50). Tahap 2B: lembar baru Kasan 1983 (Sumirah 1980 dan Penjual Angsle dari pustaka), 17 prompt, klip adegan 1, 8, 17, 3 cue (cue 3 cover tema seri), kartu Operasi Tri Tuna; menunggu persetujuan Rafi sebelum serah terima."
+catatan: "Bagian 4 seri Sehelai Sarung (rencana di seri/sehelai-sarung/SERI.md; bagian 1: pov-3600-detik, bagian 2: pov-7-hari, bagian 3: pov-satu-malam). Tahap 2A disetujui (17 adegan, 285 kata, ±2:50). Tahap 2B: lembar baru Kasan 1983 (Sumirah 1980 dan Penjual Angsle dari pustaka), 17 prompt, klip adegan 1, 8, 17, 3 cue (cue 3 cover tema seri), kartu Operasi Tri Tuna. Konsep v1 disetujui 2026-12-07 dan diserahkan ke pov-produksi."

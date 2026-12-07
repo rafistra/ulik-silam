@@ -24,7 +24,7 @@ Bagian 4 seri Sehelai Sarung. Tiga tahun setelah meninggalkan Kremil, Sumirah hi
 | Benang merah | Mangkuk enamel yang dibawa dari Kremil akhirnya dikembalikan, lalu berganti menjadi pikulan yang diwariskan. Sarung tetap menyelimuti Ningsih dari gubuk sampai emper toko. Kasan, yang di bagian 2 memalingkan muka, kini yang menunggu jawaban. |
 | Dipilih karena | Brief Tahap 1 disetujui Rafi 2026-12-07, mengikuti peta bagian 4 di SERI.md: jatuh lagi karena penertiban, bangkit dengan memikul angsle bersama lelaki tua itu, Kasan kembali tua dan sakit lalu meminta maaf, akhir terbuka. |
 | Asumsi | Tahun 1983, satu musim hujan. Bagian 4 tetap terpisah dari bagian 5 (metrik bagian 3 belum ada saat konsep ini ditulis). Utang kepada mami ditutup dengan satu kalimat (anak buah mami tak pernah menemukan Sumirah). Penertiban ditulis umum tanpa nama tempat, dinas, atau tanggal. Lelaki tua penjual angsle tetap tanpa nama dan pulang ke desanya di akhir musim. Kasan ±34 tahun, kini tukang becak sewaan. Ningsih ±5 tahun, di narasi disebut "anakmu". Semua bidikan B, sama dengan bagian 1–3. |
-| Versi | v1 · draf 2B |
+| Versi | v1 · 2026-12-07 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -769,8 +769,8 @@ Seperti bagian 2–3, sumber khusus busana orang miskin kota, tukang becak, atau
 
 - [x] Tahap 1: brief disetujui (jatuh karena penertiban, bangkit memikul angsle, Kasan kembali dan meminta maaf, akhir terbuka)
 - [x] Tahap 2A: naskah, peta rekaan, dan verifikasi latar disetujui
-- [ ] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption menunggu persetujuan Rafi
-- [ ] Serah terima ke pov-produksi
+- [x] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption disetujui (2026-12-07)
+- [x] Serah terima ke pov-produksi
 - [ ] Produksi (pov-produksi): lembar Kasan 1983, 17 ilustrasi, 3 klip, narasi, musik, SFX, render
 
 Perubahan kolom visual di Tahap 2B (narasi tidak berubah): di adegan 13 wajah Kasan gelap karena bohlam ada di belakangnya, bukan karena caping, supaya ia tidak perlu memakai caping di malam hari.
