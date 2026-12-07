@@ -1,0 +1,86 @@
+{
+  "BUTIRAN_FILM": 0.5,
+  "SETELAN_SFX": {
+    "1": { "volume": 0.15, "durasi": 10.5, "fadeKeluar": 1.5 },
+    "2": { "durasi": 6, "fadeKeluar": 1 },
+    "4": { "durasi": 8.8, "fadeKeluar": 1.5 },
+    "5": { "durasi": 11.2, "fadeKeluar": 1.5 },
+    "6": { "volume": 0.15 },
+    "7": { "volume": 0.4, "durasi": 8.8, "fadeKeluar": 1.2 },
+    "9": { "durasi": 6, "fadeKeluar": 1 },
+    "11": { "volume": 0.35, "durasi": 9.5, "fadeKeluar": 1.5 },
+    "12": { "durasi": 7.7, "fadeKeluar": 1.5 },
+    "13": { "durasi": 8, "fadeKeluar": 1 },
+    "14": { "volume": 0.35, "durasi": 10.7, "fadeKeluar": 1.5 },
+    "17": { "durasi": 13, "fadeKeluar": 2 }
+  },
+  "EFEK_ADEGAN": {
+    "1": [
+      { "efek": "kedip-pelita", "x": 18, "y": 72, "kuat": 0.35 }
+    ],
+    "2": [
+      { "efek": "kabut", "y": 30, "tinggi": 20, "kuat": 0.25 }
+    ],
+    "3": [
+      { "efek": "kedip-pelita", "x": 56, "y": 20, "kuat": 0.7 }
+    ],
+    "4": [
+      { "efek": "kabut", "y": 30, "tinggi": 40, "kuat": 0.4 },
+      { "efek": "debu-cahaya", "x": 50, "y": 45, "lebar": 80, "tinggi": 50, "kuat": 0.35 }
+    ],
+    "5": [
+      { "efek": "kabut", "y": 20, "tinggi": 30, "kuat": 0.3 }
+    ],
+    "6": [
+      { "efek": "kedip-pelita", "x": 20, "y": 22, "kuat": 0.5 },
+      { "efek": "hujan", "kuat": 0.6 }
+    ],
+    "7": [
+      { "efek": "kedip-pelita", "x": 31, "y": 16, "kuat": 0.5 },
+      { "efek": "kedip-pelita", "x": 13, "y": 69, "kuat": 0.6 },
+      { "efek": "hujan", "kuat": 0.35 }
+    ],
+    "8": [
+      { "efek": "kedip-pelita", "x": 78, "y": 7, "kuat": 0.5 },
+      { "efek": "kedip-pelita", "x": 45, "y": 87, "kuat": 0.6 },
+      { "efek": "kedip-pelita", "x": 15, "y": 90, "kuat": 0.5 },
+      { "efek": "hujan", "kuat": 0.15 },
+      { "efek": "vinyet-hening" }
+    ],
+    "9": [
+      { "efek": "kedip-pelita", "x": 50, "y": 29, "kuat": 0.7 },
+      { "efek": "kedip-pelita", "x": 12, "y": 66, "kuat": 0.5 }
+    ],
+    "10": [
+      { "efek": "kedip-pelita", "x": 29, "y": 69, "kuat": 0.5 },
+      { "efek": "kabut", "y": 35, "tinggi": 20, "kuat": 0.25 }
+    ],
+    "11": [
+      { "efek": "kedip-pelita", "x": 17, "y": 25, "kuat": 0.4 },
+      { "efek": "kedip-pelita", "x": 40, "y": 89, "kuat": 0.5 }
+    ],
+    "12": [
+      { "efek": "debu-cahaya", "x": 50, "y": 15, "lebar": 60, "tinggi": 30, "kuat": 0.4 }
+    ],
+    "13": [
+      { "efek": "kedip-pelita", "x": 61, "y": 12, "kuat": 0.7 },
+      { "efek": "kedip-pelita", "x": 45, "y": 68, "kuat": 0.5 }
+    ],
+    "14": [
+      { "efek": "kedip-pelita", "x": 44, "y": 16, "kuat": 0.7 },
+      { "efek": "kedip-pelita", "x": 54, "y": 68, "kuat": 0.5 },
+      { "efek": "denyut-gelap", "x": 66, "kuat": 0.5 }
+    ],
+    "15": [
+      { "efek": "kedip-pelita", "x": 51, "y": 11, "kuat": 0.7 },
+      { "efek": "kedip-pelita", "x": 54, "y": 82, "kuat": 0.5 }
+    ],
+    "16": [
+      { "efek": "kedip-pelita", "x": 46, "y": 17, "kuat": 0.6 },
+      { "efek": "kedip-pelita", "x": 45, "y": 59, "kuat": 0.5 }
+    ],
+    "17": [
+      { "efek": "kedip-pelita", "x": 40, "y": 17, "kuat": 0.6 }
+    ]
+  }
+}

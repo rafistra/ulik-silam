@@ -2,16 +2,16 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-07 · 89 proyek
+Diperbarui: 2026-12-08 · 89 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 28 | - |
-| Aset | 1 | 1 / 2 |
+| Aset | 0 | 0 / 2 |
 | Rakit & render | 0 | 0 / 2 |
-| Tayang | 59 | - |
+| Tayang | 60 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
@@ -49,12 +49,6 @@ Diperbarui: 2026-12-07 · 89 proyek
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
 
-### Aset
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| pov-satu-musim | POV: Suami yang Menyangkalmu Datang Meminta Maaf, Surabaya 1983 | POV | Rekaan | - | - | - |
-
 ### Tayang
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
@@ -65,6 +59,7 @@ Diperbarui: 2026-12-07 · 89 proyek
 | pov-roehana-koeddoes | POV: Kamu Roehana Koeddoes di Koto Gadang, 1912 (prioritas 4) | POV | Sejarah | 2026-11-23 | 1.047 | 1.248 |
 | pov-buruh-minyak-sangasanga | POV: Kamu Buruh Minyak di Sangasanga 1947 (prioritas 5) | POV | Sejarah | 2026-11-29 | - | - |
 | pov-kuli-deli-rhemrev | POV: Kamu Kuli Kontrak di Kebun Tembakau Deli (prioritas 6) | POV | Sejarah | 2026-12-03 | - | - |
+| pov-satu-musim | POV: Suami yang Menyangkalmu Datang Meminta Maaf, Surabaya 1983 | POV | Rekaan | 2026-12-07 | - | - |
 | pov-7-hari | POV: Kamu Mencari Suamimu di Surabaya, 1979 | POV | Rekaan | 2026-12-06 | - | - |
 | pov-satu-malam | POV: Anakmu Memanggil “Mak” kepada Orang Lain, Surabaya 1980 | POV | Rekaan | 2026-12-06 | - | - |
 | pov-3600-detik | POV: Kamu Ibu Muda di Emper Toko Surabaya, 1978 | POV | Rekaan | 2026-12-05 | - | - |

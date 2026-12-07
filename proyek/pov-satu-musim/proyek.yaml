@@ -4,7 +4,7 @@ format: POV
 lapisan: ["Rekaan"]
 latar: "Surabaya"
 seri: ""
-tahap: Aset
+tahap: Tayang
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1 · 2026-12-07"
@@ -12,9 +12,10 @@ merek: null
 adegan: 17
 lembar_karakter: ["Sumirah 1980", "Penjual Angsle", "Kasan 1983"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
-render: null
-tanggal_render: null
+render: "render/pov-satu-musim-2026-12-07-v1.mp4"
+tanggal_render: 2026-12-07
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "seri/sehelai-sarung/SERI.md"
-catatan: "Bagian 4 seri Sehelai Sarung (rencana di seri/sehelai-sarung/SERI.md; bagian 1: pov-3600-detik, bagian 2: pov-7-hari, bagian 3: pov-satu-malam). Tahap 2A disetujui (17 adegan, 285 kata, ±2:50). Tahap 2B: lembar baru Kasan 1983 (Sumirah 1980 dan Penjual Angsle dari pustaka), 17 prompt, klip adegan 1, 8, 17, 3 cue (cue 3 cover tema seri), kartu Operasi Tri Tuna. Konsep v1 disetujui 2026-12-07 dan diserahkan ke pov-produksi."
+catatan: "Bagian 4 seri Sehelai Sarung (rencana di seri/sehelai-sarung/SERI.md; bagian 1: pov-3600-detik, bagian 2: pov-7-hari, bagian 3: pov-satu-malam). Tahap 2A disetujui (17 adegan, 285 kata, ±2:50). Tahap 2B: lembar baru Kasan 1983 (Sumirah 1980 dan Penjual Angsle dari pustaka), 17 prompt, klip adegan 1, 8, 17, 3 cue (cue 3 cover tema seri), kartu Operasi Tri Tuna. Konsep v1 disetujui 2026-12-07 dan diserahkan ke pov-produksi. Produksi: klip adegan 1 dan 17 diregangkan sesuai durasi adegan, SFX 7 dipotong agar batuk masuk adegan 7, setelan SFX dan efek di setelan.json. Render v1 2026-12-07 (2:47), tayang."
+sampul: {"adegan":10,"judul":"Satu Musim","tiktok":{"x":-8.7,"y":0.1,"skala":1.17}}
