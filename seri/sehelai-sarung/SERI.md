@@ -52,6 +52,7 @@ Deskripsi baku dan lembar karakter diambil dari `pustaka/tokoh/` dan disalin per
 - Anak tidak pernah muncul di adegan yang bernuansa lokalisasi.
 - Bagian 3 memakai sudut pandang Sumirah ("kamu"), jadi penonton ikut menjalaninya. Karena itu cerita hanya mengikuti momen di sela-sela (sebelum, menunggu, sesudah); setiap kali pintu tertutup, adegan langsung berpindah. Tamu tidak tampil, atau hanya siluet jauh; Sumirah selalu berpakaian lengkap (kebaya atau daster); tidak ada kamar atau ranjang di gambar.
 - Narasi memakai kata yang wajar di masa itu ("tamu", "wisma", "mami") tanpa menjelaskan apa yang terjadi.
+- Pengecualian bagian 5 (disetujui Rafi 2026-12-08): kata "pelacur" boleh muncul sekali sebagai hinaan dari tokoh (tetangga di warung: "Itu anaknya pelacur di Kremil."), tidak pernah dari narator, dan tidak di judul, caption, maupun hashtag.
 - Prompt ilustrasi tanpa pakaian terbuka, pose menggoda, atau ranjang. Bila Gemini menolak, ganti dengan benda simbol, bukan dengan melunakkan kata.
 - Sebelum menulis bagian 2 dan 3, cek pedoman konten TikTok dan YouTube terbaru untuk tema prostitusi non-eksplisit; bila berisiko membatasi jangkauan, pindahkan penyiratan ke kalimat penutup saja.
 
