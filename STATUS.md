@@ -20,7 +20,7 @@ Diperbarui: 2026-12-07 · 89 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| pov-satu-musim | POV: Kamu Memikul Angsle Lelaki Tua Itu, Surabaya 1983 | POV | Rekaan | - | - | - |
+| pov-satu-musim | POV: Suami yang Menyangkalmu Datang Meminta Maaf, Surabaya 1983 | POV | Rekaan | - | - | - |
 
 ### Naskah terverifikasi
 
