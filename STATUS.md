@@ -7,8 +7,8 @@ Diperbarui: 2026-12-08 · 90 proyek
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 1 | - |
-| Naskah terverifikasi | 28 | - |
+| Brief | 0 | - |
+| Naskah terverifikasi | 29 | - |
 | Aset | 0 | 0 / 2 |
 | Rakit & render | 0 | 0 / 2 |
 | Tayang | 60 | - |
@@ -16,16 +16,11 @@ Diperbarui: 2026-12-08 · 90 proyek
 
 ## Ulik Silam
 
-### Brief
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| pov-20-tahun | POV: Kamu Baru Tahu Masa Lalu Ibumu, Surabaya 1998 | POV | Rekaan | - | - | - |
-
 ### Naskah terverifikasi
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| pov-20-tahun | POV: Kamu Baru Tahu Masa Lalu Ibumu, Surabaya 1998 | POV | Rekaan | - | - | - |
 | pov-awak-benares-tambora | POV: Kamu Awak Kapal Inggris saat Tambora Meletus 1815 | POV | Sejarah | - | - | - |
 | pov-awak-jung-pati-unus | POV: Kamu Awak Jung Pati Unus di Malaka 1513 | POV | Sejarah | - | - | - |
 | pov-awak-macan-tutul-laut-aru | POV: Kamu Awak Kapal Macan Tutul di Laut Aru | POV | Sejarah | - | - | - |

@@ -24,7 +24,7 @@ Bagian 5, bagian penutup seri Sehelai Sarung. Januari 1998, krisis moneter: Ning
 | Benang merah | Sarung yang dulu menyelimuti bayi Ningsih di emper toko kini diberikan Sumirah kepada bayi lain di emper yang sama. Pikulan yang dulu diambil Sumirah dari bahu lelaki tua kini diambil Ningsih dari bahu ibunya. "Hari ini giliranmu" (PHK, adegan 2) menjadi "giliran kalian" (adegan 17). |
 | Dipilih karena | Brief Tahap 1 disetujui Rafi 2026-12-08 setelah dua ronde: akhir dibuat bahagia tetapi dibayar di tengah (Ningsih berkata kejam dan pergi, titik terendah di babak 4); konflik yang membawa Ningsih ke emper toko; ibu muda ikut pulang; Sumirah hanya menyewa bilik, tidak memiliki rumah. |
 | Asumsi | Januari 1998, musim hujan. Sumirah memaafkan Kasan tetapi tidak kembali padanya; Kasan tiap malam membeli angsle dan selalu membayar lebih, lalu meninggal ketika Ningsih kelas lima (±1989). Sumirah dan Ningsih meneruskan sewa bilik lelaki tua penjual angsle sejak 1983. Lelaki tua itu tidak disebut nasibnya. Sumirah tetap memikul angsle. Ningsih bekerja di pabrik sejak remaja. Yang menyebut "Kremil" seorang perempuan di warung (figuran), tanpa nama. Semua bidikan B, sama dengan bagian 1–4. |
-| Versi | v1 · draf 2B |
+| Versi | v1 · 2026-12-08 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -777,8 +777,8 @@ Busana buruh perempuan Rungkut bersandar pada kajian komuniti Rungkut Lor ([Pusp
 
 - [x] Tahap 1: brief disetujui (Januari 1998, Ningsih "kamu", akhir bahagia yang dibayar di tengah, ibu muda ikut pulang, bilik sewaan)
 - [x] Tahap 2A: naskah, peta rekaan, dan verifikasi latar disetujui 2026-12-08 (hinaan di adegan 4 diubah menjadi "Itu anaknya pelacur di Kremil.")
-- [ ] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption menunggu persetujuan Rafi
-- [ ] Serah terima ke pov-produksi
+- [x] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption disetujui (2026-12-08)
+- [x] Serah terima ke pov-produksi
 - [ ] Produksi (pov-produksi): 3 lembar karakter, 17 ilustrasi, 3 klip, narasi, musik, SFX, render
 
 ## Sumber
