@@ -7,9 +7,8 @@ import { CAHAYA_FILTER, KARTU as K, TIPE, WARNA, ZONA } from '../lib/merek';
 import { TepiGelap } from './Efek';
 import { GradasiBawah } from './GradasiBawah';
 import { Ilustrasi } from './Ilustrasi';
+import { TeksSumber } from './TeksSumber';
 import { Tanda } from './Tanda';
-
-const tanpaTautan = (s: string) => s.replace(/\[([^\]]+)\]\((?:<[^>]*>|[^)]*)\)/g, '$1');
 
 /**
  * Kartu penutup Ulik Malam (3,5 dtk, README KartuBersambung/KartuJejak sistem desain): ilustrasi adegan terakhir terus
@@ -71,7 +70,7 @@ export const KartuPenutup: React.FC<{
         <div style={{ width: K.lebarGaris, height: K.tebalGaris, background: WARNA.bara, marginBottom: K.jarakGaris }} />
         <div style={{ ...TIPE.label, color: WARNA.aksenTeks }}>{penanda}</div>
         {kartu?.teks ? <div style={{ ...TIPE.isi, color: WARNA.tinta, textWrap: 'pretty' }}>{kartu.teks}</div> : null}
-        {adaSumber ? <div style={{ ...TIPE.keterangan, color: WARNA.tintaRedup }}>Sumber: {tanpaTautan(sumber)}</div> : null}
+        {adaSumber ? <div style={{ ...TIPE.keterangan, color: WARNA.tintaRedup }}>Sumber: <TeksSumber teks={sumber} /></div> : null}
         {SERI?.nama ? <div style={{ ...TIPE.label, color: WARNA.tintaRedup }}>{SERI.nama}</div> : null}
       </div>
       <div style={{ position: 'absolute', left: 0, right: 0, bottom: K.logoDariBawah, display: 'flex', justifyContent: 'center', opacity: masuk }}>

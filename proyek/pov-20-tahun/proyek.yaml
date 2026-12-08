@@ -12,7 +12,7 @@ merek: null
 adegan: 17
 lembar_karakter: ["Sumirah 1998", "Ningsih 1998", "Ibu Muda 1998"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
-render: "render/pov-20-tahun-2026-12-08-v1b.mp4"
+render: "render/pov-20-tahun-2026-12-08-v1c.mp4"
 tanggal_render: 2026-12-08
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}

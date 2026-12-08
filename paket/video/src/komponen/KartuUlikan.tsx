@@ -4,12 +4,11 @@ import type { Gerak } from '../data/adegan';
 import { KARTU as K, TIPE, WARNA, ZONA } from '../lib/merek';
 import { GradasiBawah } from './GradasiBawah';
 import { Ilustrasi } from './Ilustrasi';
+import { TeksSumber } from './TeksSumber';
 import { Tanda, Wordmark } from './Tanda';
 
 /** Rentang angka (1.013–1.251) tidak dipotong di tanda pisah: tampilan saja. */
 const sambungRentang = (s: string) => s.replace(/(\d)[–-](\d)/g, (m, a, b) => a + '⁠' + m.slice(1, -1) + '⁠' + b);
-/** Tautan markdown di Sumber (`[Kontan](https://...)`) tampil sebagai teksnya saja; URL tidak muat di kartu. */
-const tanpaTautan = (s: string) => s.replace(/\[([^\]]+)\]\((?:<[^>]*>|[^)]*)\)/g, '$1');
 
 /**
  * Kartu Ulikan (105 frame) di atas ilustrasi adegan terakhir yang Ken Burns-nya berlanjut,
@@ -66,7 +65,7 @@ export const KartuUlikan: React.FC<{
       >
         <div style={{ ...TIPE.label, color: WARNA.pelita }}>Ulikan</div>
         <div style={{ ...TIPE.isi, color: WARNA.tinta, textWrap: 'pretty' }}>{sambungRentang(teks)}</div>
-        {adaSumber ? <div style={{ ...TIPE.keterangan, color: WARNA.tintaRedup }}>Sumber: {tanpaTautan(sumber)}</div> : null}
+        {adaSumber ? <div style={{ ...TIPE.keterangan, color: WARNA.tintaRedup }}>Sumber: <TeksSumber teks={sumber} /></div> : null}
       </div>
       <div
         style={{
