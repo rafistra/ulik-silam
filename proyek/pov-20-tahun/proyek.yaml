@@ -4,7 +4,7 @@ format: POV
 lapisan: ["Rekaan"]
 latar: "Surabaya"
 seri: ""
-tahap: Aset
+tahap: Rakit & render
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1 · 2026-12-08"
@@ -12,9 +12,10 @@ merek: null
 adegan: 17
 lembar_karakter: ["Sumirah 1998", "Ningsih 1998", "Ibu Muda 1998"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
-render: null
-tanggal_render: null
+render: "render/pov-20-tahun-2026-12-08-v1b.mp4"
+tanggal_render: 2026-12-08
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "seri/sehelai-sarung/SERI.md"
 catatan: "Bagian 5 (penutup) seri Sehelai Sarung (rencana di seri/sehelai-sarung/SERI.md; bagian 1: pov-3600-detik, bagian 2: pov-7-hari, bagian 3: pov-satu-malam, bagian 4: pov-satu-musim). Tahap 2A disetujui 2026-12-08 (17 adegan, 294 kata, ±2:54); Tahap 2B: lembar baru Sumirah 1998 (acuan wajah Sumirah 1980), Ningsih 1998, Ibu Muda 1998; 17 prompt, klip adegan 1, 8, 17; 3 cue (cue 3 cover tema seri, berakhir tuntas); kartu PHK Rungkut. Konsep v1 disetujui 2026-12-08 dan diserahkan ke pov-produksi."
+sampul: {"adegan":13,"judul":"Dua Puluh Tahun","tiktok":{"x":8.8,"y":-8.9,"skala":1.17}}
