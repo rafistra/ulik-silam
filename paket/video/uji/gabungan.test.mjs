@@ -87,6 +87,17 @@ test('perluNormalUlang', () => {
   assert.equal(perluNormalUlang({ input_i: '-16', input_tp: '-1.2' }), true);
 });
 
+test('perluNormalUlang: ukuran tak terbaca (-inf) berarti normalisasi ulang', () => {
+  assert.equal(perluNormalUlang({ input_i: '-inf', input_tp: '-inf' }), true);
+});
+
+test('periksaGabungan: akun kosong dianggap ulik-silam', () => {
+  const urai = { bab: [{ nomor: 1 }, { nomor: 2 }] };
+  const dua = (akun) => [{ slug: 'a', ada: true, akun }, { slug: 'b', ada: true, akun }];
+  assert.deepEqual(periksaGabungan({}, dua('ulik-silam'), urai), []);
+  assert.deepEqual(periksaGabungan({}, dua(undefined), urai), []);
+});
+
 test('versiBerikut', () => {
   assert.equal(versiBerikut([], 'g'), 'v1');
   assert.equal(versiBerikut(['g-2026-12-10-v1.mp4', 'g-2026-12-11-v3-mentah.mp4', 'lain-v9.mp4'], 'g'), 'v4');

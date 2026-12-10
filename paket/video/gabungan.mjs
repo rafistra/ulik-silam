@@ -55,9 +55,10 @@ export function periksaGabungan(meta, bagianList, urai) {
   const masalah = [];
   if (bagianList.length < 2) masalah.push('Gabungan butuh minimal 2 bagian.');
   for (const b of bagianList) if (!b.ada) masalah.push(`Proyek bagian tidak ada: ${b.slug}`);
-  const akun = new Set(bagianList.map((b) => b.akun));
-  if (akun.size > 1 || (bagianList.length && !akun.has(meta.akun))) {
-    masalah.push(`Semua bagian harus satu akun yang sama dengan gabungan (${meta.akun}).`);
+  const akunGab = meta.akun ?? 'ulik-silam';
+  const akun = new Set(bagianList.map((b) => b.akun ?? 'ulik-silam'));
+  if (akun.size > 1 || (bagianList.length && !akun.has(akunGab))) {
+    masalah.push(`Semua bagian harus satu akun yang sama dengan gabungan (${akunGab}).`);
   }
   const bab = urai.bab;
   if (bab.length !== bagianList.length || bab.some((b, k) => b.nomor !== k + 1)) {
@@ -73,7 +74,9 @@ export function segmenMutakhir(mtimeSegmen, mtimeSumber) {
 
 /** Perlu normalisasi ulang bila loudness meleset dari -16 LUFS lebih dari 1 atau true peak di atas -1,5 dB. */
 export function perluNormalUlang({ input_i, input_tp }) {
-  return Math.abs(Number(input_i) + 16) > 1 || Number(input_tp) > -1.5;
+  const i = Number(input_i);
+  const tp = Number(input_tp);
+  return !Number.isFinite(i) || !Number.isFinite(tp) || Math.abs(i + 16) > 1 || tp > -1.5;
 }
 
 /** Versi berikutnya (`v1`, `v2`, ...) dari nama berkas berpola `<slug>-...-v<N>.` atau `-v<N>-`. */
