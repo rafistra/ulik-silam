@@ -379,7 +379,11 @@ export function daftarProyek() {
     const k = konsep(slug)?.hasil;
     const c = adalahCarousel(slug, meta) ? carousel(slug)?.hasil : null;
     const sumber = sumberBerkas(slug, meta);
-    const gambar = c
+    const gabungan = meta.format === 'Gabungan';
+    // Gabungan: sampul render gabungan bila ada, selain itu kartu bagian pertama (aturan sama dengan proyek biasa).
+    const gambar = gabungan
+      ? sampulRender(sumber) || gambarBagianPertama(meta)
+      : c
       ? cariDi(sumber, 'ilustrasi', /^slide-01\.(png|jpe?g|webp)$/i)
       : cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i) || cariDi(sumber, 'ilustrasi', /^adegan-01\.(png|jpe?g|webp)$/i);
     const akun = akunProyek(meta, k);
@@ -418,6 +422,19 @@ export function tingkatPenampakan(k) {
   return TINGKAT_PENAMPAKAN[t] || '-';
 }
 
+/** Gambar kartu proyek biasa: sampul.* lalu adegan-01.* di folder ilustrasi. */
+function gambarKartu(slug, meta) {
+  const sumber = sumberBerkas(slug, meta);
+  return cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i) || cariDi(sumber, 'ilustrasi', /^adegan-01\.(png|jpe?g|webp)$/i);
+}
+
+function gambarBagianPertama(meta) {
+  const bagian = Array.isArray(meta.bagian) ? meta.bagian[0] : null;
+  if (!bagian || !slugProyek().includes(bagian)) return null;
+  const m = bacaYaml(path.join(AKAR, 'proyek', bagian, 'proyek.yaml'));
+  return gambarKartu(bagian, m);
+}
+
 /** Sampul render terakhir di folder render proyek: TikTok didahulukan (potongan 3:4 grid profil), lalu YouTube. */
 function sampulRender(sumber) {
   for (const pl of ['tiktok', 'youtube']) {
@@ -454,6 +471,10 @@ function ringkasMalam(slug, meta, k, sumber) {
 export function detailProyek(slug) {
   if (!slugProyek().includes(slug)) return null;
   const meta = bacaYaml(path.join(AKAR, 'proyek', slug, 'proyek.yaml'));
+  if (meta.format === 'Gabungan') {
+    const md = path.join(AKAR, 'proyek', slug, 'GABUNGAN.md');
+    return { slug, akun: akunProyek(meta), meta, jenis: 'gabungan', konsep: null, gabunganMd: fs.existsSync(md) ? fs.readFileSync(md, 'utf8') : '' };
+  }
   if (adalahCarousel(slug, meta)) {
     const cc = carousel(slug);
     const c = cc?.hasil || null;

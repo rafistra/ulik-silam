@@ -42,7 +42,49 @@ export default function Konsep({ slug, tab }) {
   const { data, galat, muatUlang } = useData(`/api/proyek/${slug}`);
   if (!data || !info) return <Memuat galat={galat} />;
   if (data.jenis === 'carousel') return <KonsepCarousel slug={slug} tab={tab} data={data} info={info} muatUlang={muatUlang} />;
+  if (data.jenis === 'gabungan') return <KonsepGabungan data={data} info={info} muatUlang={muatUlang} />;
   return <KonsepVideo slug={slug} tab={tab} data={data} info={info} muatUlang={muatUlang} />;
+}
+
+/** Proyek gabungan seri: bagian yang digabung, isi GABUNGAN.md, dan perintah render. */
+function KonsepGabungan({ data, info, muatUlang }) {
+  const { data: semua } = useData('/api/proyek');
+  const m = data.meta;
+  const bagian = Array.isArray(m.bagian) ? m.bagian : [];
+  const perintah = `npm run gabung -- ${data.slug}`;
+  const judulDari = (s) => (semua || []).find((p) => p.slug === s)?.judul;
+  return (
+    <div className="halaman-konsep" style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+      <JudulProyek slug={data.slug} meta={m} konsep={null} />
+      <div className="blok">
+        <h2 className="label">Bagian yang digabung ({bagian.length})</h2>
+        {bagian.length ? (
+          <ol style={{ margin: 0, paddingLeft: 22, display: 'flex', flexDirection: 'column', gap: 4 }}>
+            {bagian.map((s) => (
+              <li key={s}>
+                <a href={`#/konsep/${s}`}>{judulDari(s) || s}</a> <span className="redup kecil">{s}</span>
+              </li>
+            ))}
+          </ol>
+        ) : (
+          <p className="redup">Belum ada bagian di proyek.yaml.</p>
+        )}
+      </div>
+      <div className="blok">
+        <h2 className="label">Render</h2>
+        <p className="kecil redup">Jalankan di terminal untuk menyiapkan paket dan merender video gabungan.</p>
+        <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
+          <code>{perintah}</code>
+          <Salin teks={perintah} label="Salin perintah" />
+        </div>
+      </div>
+      <div className="blok">
+        <h2 className="label">GABUNGAN.md</h2>
+        {data.gabunganMd ? <div className="md" dangerouslySetInnerHTML={{ __html: marked.parse(data.gabunganMd) }} /> : <p className="redup">GABUNGAN.md belum ada.</p>}
+      </div>
+      <Produksi data={data} info={info} muatUlang={muatUlang} />
+    </div>
+  );
 }
 
 function KonsepVideo({ slug, tab, data, info, muatUlang }) {

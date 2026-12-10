@@ -27,6 +27,16 @@ def akun(p):
     return p.get("akun") or "ulik-silam"
 
 
+def gabungan(p):
+    """Proyek gabungan seri (format Gabungan): merakit video bagian yang sudah ada."""
+    return p.get("format") == "Gabungan"
+
+
+def label_gabungan(p):
+    n = len(p.get("bagian") or [])
+    return f"Gabungan · {n} " + ("episode" if akun(p) == "ulik-malam" else "bagian")
+
+
 def baca(path):
     data = {}
     for baris in open(path, encoding="utf-8"):
@@ -93,9 +103,11 @@ def main():
         "| --- | --- | --- |",
     ]
     for t in TAHAP:
-        n = sum(1 for p in proyek if p.get("tahap") == t)
+        jumlah = sum(1 for p in proyek if p.get("tahap") == t)
+        # Proyek gabungan hanya merakit video yang sudah ada: tidak dihitung ke batas kerja.
+        n = sum(1 for p in proyek if p.get("tahap") == t and not gabungan(p))
         batas = f"{n} / {BATAS[t]}" + (" (melebihi batas)" if n > BATAS[t] else "") if t in BATAS else "-"
-        out.append(f"| {t} | {n} | {batas} |")
+        out.append(f"| {t} | {jumlah} | {batas} |")
     akun_ada = AKUN + sorted({akun(p) for p in proyek} - set(AKUN))
     for a in akun_ada:
         milik = [p for p in proyek if akun(p) == a]
@@ -120,7 +132,7 @@ def main():
                 isi.sort(key=lambda p: (label_seri(p, seri).split(" · ")[0], p.get("episode") if isinstance(p.get("episode"), int) else 99))
             out += ["", f"### {t}", "", f"| Proyek | Judul | Format | {kolom} | Render | Views TikTok | Views Shorts |", "| --- | --- | --- | --- | --- | --- | --- |"]
             for p in isi:
-                lap = label_seri(p, seri) if a == "ulik-malam" else ", ".join(p.get("lapisan") or [])
+                lap = label_gabungan(p) if gabungan(p) else label_seri(p, seri) if a == "ulik-malam" else ", ".join(p.get("lapisan") or [])
                 vt = (p.get("metrik_tiktok") or {}).get("views") if isinstance(p.get("metrik_tiktok"), dict) else None
                 vs = (p.get("metrik_shorts") or {}).get("views") if isinstance(p.get("metrik_shorts"), dict) else None
                 f = lambda v: f"{v:,}".replace(",", ".") if isinstance(v, int) else "-"

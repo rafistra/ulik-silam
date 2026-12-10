@@ -61,7 +61,8 @@ export default function Papan() {
           const isi = tampil.filter((p) => p.tahap === t).sort((a, b) => (a.prioritas ?? 99) - (b.prioritas ?? 99) || (b.tanggalRender || '').localeCompare(a.tanggalRender || ''));
           const batas = info.batas[t];
           // Batas kerja dihitung gabungan kedua akun, apa pun saringannya.
-          const gabungan = data.filter((p) => p.tahap === t).length;
+          // Proyek gabungan seri hanya merakit video yang sudah ada, jadi tidak dihitung.
+          const gabungan = data.filter((p) => p.tahap === t && p.format !== 'Gabungan').length;
           const lebih = batas && gabungan > batas;
           return (
             <section
