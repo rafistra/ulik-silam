@@ -252,6 +252,38 @@ Laporkan hasilnya, ubah `tahap` menjadi `Rakit & render`, dan akhiri dengan "Ren
 - Setelah tayang: ubah `tahap` menjadi `Tayang`, lalu tawarkan memanen aset baru ke pustaka dengan `python3 scripts/panen-pustaka.py <slug> --tulis` (kartu draf, disetujui Rafi di halaman Pustaka) dan `python3 scripts/salin-pustaka.py --status disetujui --tulis`. Metrik masuk lewat `scripts/impor-metrik.py` setelah ekspor berikutnya, per akun: ekspor TikTok Studio dan YouTube Studio diambil dari akun itu, lalu `py -3 scripts/impor-metrik.py --akun ulik-malam --youtube <csv> --tiktok <csv> --tiktok-studio <tsv> --periode-yt <awal..akhir> --arsipkan --tulis` (tanpa `--akun` = `ulik-silam`). Ekspor disimpan di `data/metrik/<tanggal>/<akun>/` dan bisa diimpor ulang dengan `--tanggal <tanggal>`. Ulik Malam: perbarui juga status episode di `seri/<slug-seri>/`.
 - Commit (pesan singkat Bahasa Indonesia) dan push, sesuai CLAUDE.md repo.
 
+## Gabungan seri (TikTok)
+
+Setelah seri tamat, Rafi mengunggah **satu video gabungan hanya di TikTok** (playlist dan penonton baru yang ingin menonton dari awal sampai tamat). YouTube tetap per bagian; tidak ada versi gabungan di sana. Gabungan tidak membuat aset kreatif baru, hanya merender ulang bagian yang sudah tayang dalam mode gabungan lalu menyambungnya; karena itu tidak dihitung dalam batas 2 proyek di Aset dan Rakit & render. Isi tidak diubah: narasi, teks layar, dan kartu Ulikan tetap dari KONSEP.md tiap bagian.
+
+**Berkas.** `proyek/gabungan-<slug-seri>/proyek.yaml` dan `GABUNGAN.md`, ditulis bersama Rafi dari `SERI.md` atau judul tiap bagian, bukan dikarang saat produksi:
+
+- `proyek.yaml`: `format: Gabungan`, `akun` (sama dengan semua bagian), `judul`, `slug`, `tahap`, `platform: ["TikTok"]`, `bagian: ["slug-1", "slug-2", ...]` (JSON, berurutan, minimal 2; sumber kebenaran keanggotaan dan urutan), `render`, `tanggal_render`, `tautan`. Sampul opsional: `sampul: {"bagian": "<slug>", "adegan": n|"khusus", "tiktok": {...posisi}}` (bawaan bagian 1 dengan adegan dan posisi sampulnya).
+- `GABUNGAN.md`: tabel `## Ringkasan` (kolom Kunci | Nilai) dengan baris `Judul sampul`, `Latar sampul`, `Kata kunci sampul` (Ulik Malam; `-` bila tidak ada), lalu tabel `## Kartu bab` (Nomor | Judul | Keterangan) dengan satu baris per bagian bernomor 1..M (baris bagian 1 tidak ditampilkan sebagai kartu tetapi tetap ada untuk daftar bab di caption). Judul TikTok, caption (daftar bab; lapisan Rekaan wajib menyebut kisahnya rekaan), dan hashtag ditulis sebagai bagian lain di berkas yang sama untuk bahan unggah.
+
+**Perintah.** `npm run gabung -- <slug-gabungan>`:
+
+| Opsi | Fungsi |
+| --- | --- |
+| (tanpa opsi) | Render semua bagian dalam mode gabungan, kartu bab, sambung, normalisasi, lalu cetak durasi dan waktu mulai tiap bab untuk caption |
+| `--cek` | Hanya melapor: bagian ada, akun sama, aset lengkap, posisi dan label tiap bagian, kartu bab |
+| `--lanjut` | Lewati segmen yang masih mutakhir (lebih baru dari KONSEP.md, setelan, aset, kode, dan GABUNGAN.md), supaya render yang terputus tidak diulang dari nol |
+| `--bagian=N` | Render ulang hanya bagian N (juga bila `--lanjut`), pakai segmen lain apa adanya, lalu sambung ulang |
+| `--sampul` | Sampul TikTok "seri lengkap" (`SERI LENGKAP · M BAGIAN` atau `EPISODE`, judul nama seri dari GABUNGAN.md) |
+| `--json`, `--browser=<path>` | Seperti `render` |
+
+Segmen bagian disimpan sebagai PCM `.mkv` di `$ASET_DIR/proyek/<slug-gabungan>/render/bagian/` (`NN-<slug>.mkv`, kartu bab `bab-NN.mkv`); hasil akhir `render/<slug-gabungan>-<tanggal>-<versi>.mp4` plus `-mentah.mp4`. Tiap segmen dinormalkan sendiri ke −16 LUFS, penyambungan adalah satu-satunya encode AAC, lalu hasil diukur (sasaran −16 ± 1 LUFS, puncak maks −1,5 dBTP; bila meleset, satu lintasan normalisasi lagi, dan bila masih meleset tercetak baris `PERINGATAN`). Render ±10 menit per bagian.
+
+**Mode gabungan** (hanya aktif lewat `gabung`; render biasa identik): label lapisan (Ulik Silam) atau label seri (Ulik Malam) hanya di awal, kecuali lapisan sebuah bagian berbeda dari bagian sebelumnya (label tampil lagi, jadi label Rekaan tidak hilang); Kartu Ulikan atau kartu penutup hanya di akhir bagian terakhir (Jejak di episode terakhir; Bersambung tidak pernah tampil); bagian lain pudar 1 dtk ke latar; Ulik Malam menyembunyikan "Sebelumnya: ..." dari episode 2; bagian 2 dan seterusnya masuk dari latar 0,4 dtk. Kartu bab (`KartuBab`, 2 dtk, tanpa suara, gaya merek akun) hanya disisipkan sebelum bagian 2 dan seterusnya; bagian 1 langsung mulai.
+
+**Pemeriksaan sebelum tayang.**
+
+- [ ] `gabung -- <slug> --cek` lolos; bagian lama dirender ulang dengan kode terbaru, jadi cek tiap bagian di titik pentingnya.
+- [ ] Label hanya di awal; setiap sambungan (pudar, kartu bab, bagian berikut) tanpa kedip atau letupan audio; kartu Ulikan atau Jejak hanya di akhir; kenyaringan rata antarbagian dan tidak ada `PERINGATAN` kenyaringan.
+- [ ] Ditonton di ponsel sebelum unggah. Sesudah tayang, catat slug gabungan di `SERI.md` atau `seri.yaml`.
+
+Papan katalog dan STATUS.md menampilkan gabungan seperti proyek lain (`Gabungan · M bagian`); halaman Konsep menampilkan bagian, isi GABUNGAN.md, dan perintah yang bisa disalin. Ingatkan Rafi mengunggah ulang skill ini ke claude.ai bila diubah.
+
 ## Tahap 5: Pembaruan konsep
 
 Dipakai saat Rafi membawa KONSEP.md versi baru untuk proyek yang sudah ada (biasanya hasil Tahap R skill genre). Hasil: proyek mengikuti konsep baru, aset yang namanya sudah disesuaikan, dan daftar aset yang harus dibuat ulang.

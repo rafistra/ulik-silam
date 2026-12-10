@@ -61,6 +61,7 @@ Semua video dirender dari satu komposisi, `paket/video` (VideoUlikSilam, Sampul,
 | `npm run render -- <slug> --sampul` | Render sampul PNG TikTok dan YouTube (`--sampul=tiktok` atau `--sampul=youtube` untuk satu saja); sampul Ulik Malam tanpa logo |
 | `npm run render -- <slug> --studio` | Buka Remotion Studio dengan data proyek itu |
 | `npm run render -- <slug> --cek` | Cek kelengkapan aset |
+| `npm run gabung -- <slug-gabungan> [--cek] [--lanjut] [--bagian=N] [--sampul]` | Video gabungan seri untuk TikTok dari proyek-proyek bagian (kartu bab di antaranya, audio −16 LUFS); lihat pov-produksi, "Gabungan seri" |
 | `npm run alat -- potong <slug>` | Potong rekaman babak ElevenLabs menjadi narasi per adegan |
 | `npm run alat -- dialog <slug> [--pratinjau]` | Ulik Malam: rakit rekaman dialog `narasi/dialog/adegan-NN-K.*` dengan potongan narator adegannya (jalankan lagi setiap kali `potong` diulang) |
 | `npm run alat -- peta-dasar <slug>` / `peta-warna <slug>` | Data dan palet peta animasi |
