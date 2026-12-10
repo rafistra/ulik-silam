@@ -1,7 +1,7 @@
 import React, { useMemo } from 'react';
 import { AbsoluteFill, Easing, interpolate, random, Sequence, useCurrentFrame } from 'remotion';
 import { pasangData, type DataVideo } from './data/pasang';
-import { KATA_KUNCI, LAPISAN, SERI, ULIKAN } from './data/proyek';
+import { GABUNGAN, KATA_KUNCI, LAPISAN, SERI, ULIKAN } from './data/proyek';
 import { LapisanAudio } from './komponen/Audio';
 import { GradasiAtas, GradasiBawah } from './komponen/GradasiBawah';
 import { Ilustrasi, kenBurns } from './komponen/Ilustrasi';
@@ -15,6 +15,7 @@ import { LabelSeri } from './komponen/LabelSeri';
 import { Subtitle } from './komponen/Subtitle';
 import { TeksLayar } from './komponen/TeksLayar';
 import { ASET, JEDA_NARASI } from './lib/data';
+import { sembunyikanSebelumnya, tampilLabel } from './lib/gabungan';
 import { muatFont } from './lib/font';
 import { hitungLini, jedaTerakhir, keWaktuNarasi, type AdeganLini } from './lib/lini';
 import { ADEGAN, AKUN, KANVAS, KARTU, LABEL_LAPISAN, WARNA } from './lib/merek';
@@ -30,7 +31,7 @@ const LapisanIlustrasi: React.FC<{ a: AdeganLini }> = ({ a }) => {
   const panjang = a.vAkhir - a.vMulai;
   const masuk = a.masuk === 'crossfade' ? ADEGAN.crossfade : ADEGAN.pudarBabak;
   let opacity = a.masuk === 'langsung' ? 1 : interpolate(f, [0, masuk], [0, 1], jepit);
-  if (a.keluar === 'latar') opacity *= interpolate(f, [panjang - ADEGAN.pudarBabak, panjang], [1, 0], jepit);
+  if (a.keluar === 'latar') opacity *= interpolate(f, [panjang - (a.pudarKeluar ?? ADEGAN.pudarBabak), panjang], [1, 0], jepit);
   // GELAP_SESUDAH: gambar memudar ke latar sebelum celah hening berlayar gelap di akhir adegan (pudar sedikit lebih pelan).
   if (a.gelapSesudah > 0) {
     const g = panjang - (a.vAkhir - a.akhir) - a.gelapSesudah;
@@ -130,7 +131,8 @@ const TeksAdegan: React.FC<{ a: AdeganLini; kunciProyek?: string | null }> = ({ 
     AKUN === 'ulik-malam' && a.indeks === 0 && (SERI?.episode ?? 0) >= 2 && /^Sebelumnya\b/i.test(a.teksLayar[0] ?? '');
   // Adegan sangat pendek (< 3 frame) tidak muat pudar masuk-keluar: kalimatnya dilewati. Pudar diperpendek agar rentang
   // interpolate selalu naik tegas (0 < pudar < lama − pudar < lama).
-  const lamaSebelumnya = adaSebelumnya && a.durasi >= 3 ? Math.min(a.durasi, LABEL_LAPISAN.durasi) : 0;
+  // Video gabungan (bagian tengah/akhir): kalimat tetap dikenali dan dibuang dari sisa teks, tetapi tidak ditampilkan.
+  const lamaSebelumnya = adaSebelumnya && !sembunyikanSebelumnya(GABUNGAN) && a.durasi >= 3 ? Math.min(a.durasi, LABEL_LAPISAN.durasi) : 0;
   const sebelumnya = lamaSebelumnya > 0 ? a.teksLayar[0] : null;
   const pudarSebelumnya = Math.min(SEBELUMNYA.fade, Math.floor((lamaSebelumnya - 1) / 2));
   const opSebelumnya = sebelumnya
@@ -240,7 +242,7 @@ export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
         </Sequence>
       ))}
       {TEPI_GELAP > 0 ? <TepiGelap kuat={TEPI_GELAP} /> : null}
-      <Sequence from={0} durationInFrames={lini.kartuMulai} name="Gradasi">
+      <Sequence from={0} durationInFrames={lini.adaKartu ? lini.kartuMulai : lini.total} name="Gradasi">
         <Gradasi />
       </Sequence>
       {lini.adegan
@@ -255,16 +257,20 @@ export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
           <TeksAdegan a={a} kunciProyek={a.nomor === adeganKunci ? kunci : null} />
         </Sequence>
       ))}
-      <Sequence from={lini.adegan[0].mulai} durationInFrames={LABEL_LAPISAN.durasi} name={malam ? 'Label seri' : 'Label lapisan'}>
-        <Label seri={malam} />
-      </Sequence>
-      <Sequence from={lini.kartuMulai} durationInFrames={KARTU.durasi} name={malam ? 'Kartu penutup' : 'Kartu Ulikan'}>
-        {malam ? (
-          <KartuPenutup mulai={lini.kartuMulai} ilustrasi={ilustrasiKartu} />
-        ) : (
-          <KartuUlikan teks={ULIKAN.teks} sumber={ULIKAN.sumber} mulai={lini.kartuMulai} ilustrasi={ilustrasiKartu} />
-        )}
-      </Sequence>
+      {tampilLabel(GABUNGAN) ? (
+        <Sequence from={lini.adegan[0].mulai} durationInFrames={LABEL_LAPISAN.durasi} name={malam ? 'Label seri' : 'Label lapisan'}>
+          <Label seri={malam} />
+        </Sequence>
+      ) : null}
+      {lini.adaKartu ? (
+        <Sequence from={lini.kartuMulai} durationInFrames={KARTU.durasi} name={malam ? 'Kartu penutup' : 'Kartu Ulikan'}>
+          {malam ? (
+            <KartuPenutup mulai={lini.kartuMulai} ilustrasi={ilustrasiKartu} />
+          ) : (
+            <KartuUlikan teks={ULIKAN.teks} sumber={ULIKAN.sumber} mulai={lini.kartuMulai} ilustrasi={ilustrasiKartu} />
+          )}
+        </Sequence>
+      ) : null}
       {BUTIRAN_FILM > 0 ? <ButiranFilm kuat={BUTIRAN_FILM} /> : null}
       <LapisanAudio lini={lini} />
     </AbsoluteFill>
