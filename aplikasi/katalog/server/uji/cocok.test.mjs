@@ -76,6 +76,20 @@ describe('cocokkan', () => {
     assert.equal(u.keyakinan, 'yakin');
     assert.equal(u.sumber, 'aturan');
   });
+  it('angka di nama: hanya kata kunci atau nama polos yang yakin', () => {
+    const tgl = satu(b('ilustrasi', 'ChatGPT Image Dec 11, 2026, 10_30_15 AM.png'));
+    assert.equal(tgl.keyakinan, 'cek');
+    assert.equal(tgl.slot, null);
+    const u = satu(b('ilustrasi', 'untitled 3.png'));
+    assert.equal(u.keyakinan, 'tebakan');
+    assert.equal(u.slot, 'adegan-03');
+    assert.match(u.alasan, /3/);
+    const p = satu(b('ilustrasi', '07.png'));
+    assert.equal(p.slot, 'adegan-07');
+    assert.equal(p.keyakinan, 'yakin');
+    assert.equal(satu(b('ilustrasi', 'scene 7.png')).keyakinan, 'yakin');
+    assert.equal(satu(b('ilustrasi', 'Screenshot 2026-12-11.png')).keyakinan, 'cek');
+  });
   it('awalan vo_NN hanya tebakan', () => {
     const u = satu(b('narasi', 'vo_07_calm_hari_keempat.mp3'));
     assert.equal(u.slot, 'narasi-07');

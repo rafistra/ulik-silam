@@ -158,8 +158,16 @@ function petunjukIlustrasi(b, slot) {
     if (tokoh.length === 1 || tokoh[0].t.length > tokoh[1].t.length) return { slot: tokoh[0].s.id, keyakinan: 'yakin', alasan: `nama tokoh ${tokoh[0].t.join(' ')} di nama` };
     return { slot: tokoh[0].s.id, keyakinan: 'cek', alasan: 'lebih dari satu nama tokoh cocok' };
   }
-  const bare = /(?:^|[^a-z0-9])0*(\d{1,2})(?:[^a-z0-9]|$)/.exec(nama);
-  if (bare) return hasil(Number(bare[1]), 'angka');
+  const polos = /^\s*0*(\d{1,2})\s*$/.exec(nama);
+  if (polos) return hasil(Number(polos[1]), 'nama hanya angka');
+  const angka = [...new Set([...nama.matchAll(/(?<![a-z0-9])0*(\d{1,2})(?![a-z0-9])/g)].map((m) => Number(m[1])))];
+  if (angka.length > 1) return { slot: null, keyakinan: 'cek', alasan: `beberapa angka di nama (${angka.join(', ')}), mungkin tanggal atau penghitung` };
+  if (angka.length === 1) {
+    const n = angka[0];
+    return adaAdegan(n)
+      ? { slot: `adegan-${dua(n)}`, keyakinan: 'tebakan', alasan: `angka ${n} di nama (tanpa kata adegan/scene)` }
+      : { slot: null, keyakinan: 'cek', alasan: `angka ${n} di nama, tetapi konsep tidak punya adegan ${n}` };
+  }
   return null;
 }
 
