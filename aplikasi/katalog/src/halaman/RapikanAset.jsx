@@ -166,17 +166,19 @@ export default function RapikanAset({ slug, muatUlang, data }) {
         jumlah += rencana.abaikan.length;
       }
       toast(`Rapikan disimpan: ${jumlah} perubahan.`);
+      setTurunan(tur && (tur.narasi || tur.dialog) ? tur : null);
+    } catch (e) {
+      toast(e.message);
+    } finally {
+      // Sebagian langkah bisa sudah tertulis walau ada yang gagal: selalu muat ulang dan buang pilihan lama.
       setUbah({});
       setPilih({});
       setCentangGrup({});
       setClaudeUsulan({});
-      setTurunan(tur && (tur.narasi || tur.dialog) ? tur : null);
       await muatR();
       muatUlang?.();
-    } catch (e) {
-      toast(e.message);
+      setSibuk(false);
     }
-    setSibuk(false);
   };
 
   const urungkan = async () => {
@@ -207,14 +209,14 @@ export default function RapikanAset({ slug, muatUlang, data }) {
     setAlatJalan(null);
   };
 
-  // Claude memeriksa gambar ilustrasi saja: yang tercentang bila ada, selain itu yang bertanda cek.
+  // Claude memeriksa gambar ilustrasi saja: bawaan yang bertanda cek dan belum dari Claude; atau semua gambar ilustrasi.
   const gambarIlustrasi = rinci.filter((x) => x.b.folder === 'ilustrasi' && GAMBAR.test(x.b.nama));
-  const tercentang = gambarIlustrasi.filter((x) => x.centang);
-  const kandidatClaude = (tercentang.length ? tercentang : gambarIlustrasi.filter((x) => x.u.keyakinan === 'cek' && x.u.sumber !== 'claude')).map((x) => x.k);
+  const kandidatClaude = gambarIlustrasi.filter((x) => x.u.keyakinan === 'cek' && x.u.sumber !== 'claude').map((x) => x.k);
+  const semuaClaude = gambarIlustrasi.map((x) => x.k);
   const claudeJalan = claude?.status === 'jalan';
-  const mintaClaude = async () => {
+  const mintaClaude = async (daftar) => {
     try {
-      await kirim(`/api/proyek/${slug}/rapikan/claude`, { berkas: kandidatClaude }, 'POST');
+      await kirim(`/api/proyek/${slug}/rapikan/claude`, { berkas: daftar }, 'POST');
       setClaude({ status: 'jalan', kelompok: 0, totalKelompok: 0, pesan: 'Memulai pemeriksaan…' });
     } catch (e) {
       toast(e.message);
@@ -249,7 +251,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
           {(r.terisi[s.id] || []).length ? ' · sudah terisi' : ''}
         </option>
       ))}
-      <option value={BIARKAN}>Biarkan (jangan tampilkan lagi)</option>
+      <option value={BIARKAN} disabled={claudeJalan}>Biarkan (jangan tampilkan lagi)</option>
       <option value={ASLI}>Pindahkan ke asli/</option>
     </select>
   );
@@ -383,7 +385,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
           {alasanNonaktif && <p className="kecil status-kurang">{alasanNonaktif}{!r.tulis ? '.' : '; Simpan dinonaktifkan. Perbaiki KONSEP.md lebih dulu.'}</p>}
         </div>
         <div className="rp-aksi">
-          <button type="button" className="utama" disabled={!bisaTulis || sibuk || !jumlahAksi} onClick={simpan} title={alasanNonaktif || undefined}>
+          <button type="button" className="utama" disabled={!bisaTulis || sibuk || claudeJalan || !jumlahAksi} onClick={simpan} title={alasanNonaktif || (claudeJalan ? 'Tunggu pemeriksaan Claude selesai' : undefined)}>
             Simpan {jumlahAksi ? `${jumlahAksi} ` : ''}yang tercentang
           </button>
           <button type="button" onClick={pindai} disabled={sibuk}>
@@ -391,18 +393,22 @@ export default function RapikanAset({ slug, muatUlang, data }) {
           </button>
           <button
             type="button"
-            onClick={mintaClaude}
+            onClick={() => mintaClaude(kandidatClaude)}
             disabled={!bisaTulis || claudeJalan || !kandidatClaude.length}
-            title={!kandidatClaude.length ? 'Claude saat ini hanya memeriksa gambar di folder ilustrasi' : `${kandidatClaude.length} gambar ilustrasi akan diperiksa`}
+            title={!kandidatClaude.length ? 'Tidak ada gambar ilustrasi bertanda cek' : `${kandidatClaude.length} gambar bertanda cek akan diperiksa`}
           >
-            Minta Claude memeriksa{kandidatClaude.length ? ` (${kandidatClaude.length})` : ''}
+            Minta Claude memeriksa{kandidatClaude.length ? ` ${kandidatClaude.length} gambar` : ''}
           </button>
-          <button type="button" onClick={urungkan} disabled={!r.bisaUrungkan || sibuk} title={!r.bisaUrungkan ? 'Belum ada rapikan yang bisa diurungkan' : undefined}>
+          <button type="button" onClick={() => mintaClaude(semuaClaude)} disabled={!bisaTulis || claudeJalan || !semuaClaude.length} title="Kirim semua gambar ilustrasi di daftar">
+            Periksa semua ilustrasi
+          </button>
+          <button type="button" onClick={urungkan} disabled={!r.bisaUrungkan || sibuk || claudeJalan} title={!r.bisaUrungkan ? 'Belum ada rapikan yang bisa diurungkan' : undefined}>
             Urungkan rapikan terakhir
           </button>
         </div>
       </div>
-      {!kandidatClaude.length && r.berkas.length > 0 && <p className="kecil redup">Claude saat ini hanya memeriksa gambar di folder ilustrasi.</p>}
+      {!kandidatClaude.length && r.berkas.length > 0 && <p className="kecil redup">Tidak ada gambar ilustrasi bertanda cek. Claude saat ini hanya memeriksa gambar di folder ilustrasi.</p>}
+      {claudeJalan && <p className="kecil redup">Simpan, Urungkan, dan Biarkan dinonaktifkan selama Claude memeriksa.</p>}
       {claude && (
         <p className={`kecil ${claude.status === 'gagal' ? 'status-kurang' : 'redup'}`} role="status">
           {claudeJalan ? (
