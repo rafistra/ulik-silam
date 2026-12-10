@@ -5,7 +5,8 @@
   "description": "Komposisi Remotion bersama Ulik Silam (VideoUlikSilam, Sampul, LembarIkon), digerakkan data",
   "type": "module",
   "scripts": {
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "uji": "node --test uji/*.test.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.535",

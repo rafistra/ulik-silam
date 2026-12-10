@@ -1,0 +1,86 @@
+// Inti video gabungan seri: pengurai GABUNGAN.md dan aturan murni (tanpa fs, tanpa Remotion).
+// Dipakai CLI gabungan; semua fungsi di sini bisa diuji tanpa berkas.
+
+/** Baris tabel markdown -> sel (pisah `|`, trim); baris pemisah `---` dilewati. */
+function barisTabel(teks) {
+  return teks
+    .split('\n')
+    .filter((b) => b.trim().startsWith('|'))
+    .map((b) => b.trim().replace(/^\||\|$/g, '').split('|').map((s) => s.trim()))
+    .filter((sel) => !sel.every((s) => /^:?-{3,}:?$/.test(s)));
+}
+
+/** Isi bagian di bawah heading `## <judul>` sampai heading berikutnya. */
+function bagian(md, judul) {
+  const potong = md.split(/^##\s+/m).find((s) => s.split('\n')[0].trim() === judul);
+  return potong ? potong.split('\n').slice(1).join('\n') : '';
+}
+
+/** `-` atau kosong = tidak ada. */
+const nilai = (s) => (s && s !== '-' ? s : null);
+
+/** Urai GABUNGAN.md: ringkasan sampul dan kartu bab. */
+export function uraiGabungan(md) {
+  const teks = md.replace(/\r\n?/g, '\n');
+  const ring = new Map(barisTabel(bagian(teks, 'Ringkasan')).slice(1).map(([k, v]) => [k.toLowerCase(), v]));
+  const bab = barisTabel(bagian(teks, 'Kartu bab'))
+    .slice(1)
+    .map(([nomor, judul, keterangan]) => ({ nomor: Number(nomor), judul: judul ?? '', keterangan: keterangan ?? '' }));
+  return {
+    judulSampul: nilai(ring.get('judul sampul')) ?? '',
+    latarSampul: nilai(ring.get('latar sampul')) ?? '',
+    kataKunciSampul: nilai(ring.get('kata kunci sampul')),
+    bab,
+  };
+}
+
+/** Posisi tiap bagian dan apakah label lapisan ditampilkan (hanya bila lapisan beda dari bagian sebelumnya). */
+export function rencanaBagian(bagianList) {
+  const n = bagianList.length;
+  return bagianList.map((b, i) => ({
+    slug: b.slug,
+    posisi: i === 0 ? 'awal' : i === n - 1 ? 'akhir' : 'tengah',
+    label: i === 0 || b.lapisan.length !== bagianList[i - 1].lapisan.length || b.lapisan.some((l, k) => l !== bagianList[i - 1].lapisan[k]),
+  }));
+}
+
+/** Teks penanda kartu bab (`i` dari `n`) atau sampul (jumlah `n`). */
+export function teksPenanda(akun, jenis, i, n) {
+  const satuan = akun === 'ulik-malam' ? 'episode' : 'bagian';
+  return jenis === 'sampul' ? `Seri lengkap · ${n} ${satuan}` : `${akun === 'ulik-malam' ? 'Episode' : 'Bagian'} ${i} dari ${n}`;
+}
+
+/** Daftar masalah gabungan; kosong = lolos. `bagian`: {slug, ada, akun}. */
+export function periksaGabungan(meta, bagianList, urai) {
+  const masalah = [];
+  if (bagianList.length < 2) masalah.push('Gabungan butuh minimal 2 bagian.');
+  for (const b of bagianList) if (!b.ada) masalah.push(`Proyek bagian tidak ada: ${b.slug}`);
+  const akun = new Set(bagianList.map((b) => b.akun));
+  if (akun.size > 1 || (bagianList.length && !akun.has(meta.akun))) {
+    masalah.push(`Semua bagian harus satu akun yang sama dengan gabungan (${meta.akun}).`);
+  }
+  const bab = urai.bab;
+  if (bab.length !== bagianList.length || bab.some((b, k) => b.nomor !== k + 1)) {
+    masalah.push(`Kartu bab harus ${bagianList.length} baris bernomor 1..${bagianList.length}.`);
+  }
+  return masalah;
+}
+
+/** Segmen simpanan masih mutakhir bila ada dan tidak lebih tua dari semua sumbernya. */
+export function segmenMutakhir(mtimeSegmen, mtimeSumber) {
+  return mtimeSegmen != null && mtimeSumber.every((m) => m <= mtimeSegmen);
+}
+
+/** Perlu normalisasi ulang bila loudness meleset dari -16 LUFS lebih dari 1 atau true peak di atas -1,5 dB. */
+export function perluNormalUlang({ input_i, input_tp }) {
+  return Math.abs(Number(input_i) + 16) > 1 || Number(input_tp) > -1.5;
+}
+
+/** Versi berikutnya (`v1`, `v2`, ...) dari nama berkas berpola `<slug>-...-v<N>.` atau `-v<N>-`. */
+export function versiBerikut(namaBerkas, slug) {
+  const maks = namaBerkas
+    .filter((n) => n.startsWith(`${slug}-`))
+    .map((n) => Number(n.match(/-v(\d+)[.-]/)?.[1] ?? 0))
+    .reduce((a, b) => Math.max(a, b), 0);
+  return `v${maks + 1}`;
+}
