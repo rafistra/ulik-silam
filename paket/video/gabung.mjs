@@ -12,7 +12,7 @@ import { siapkan, bacaYaml, jepitPosisi, asetDir, AKAR } from './siapkan.mjs';
 import { jalankanRemotion } from './remotion.mjs';
 import { normalkan, ukurKenyaringan } from './kenyaringan.mjs';
 import { ffmpeg } from './ffmpeg.mjs';
-import { uraiGabungan, rencanaBagian, teksPenanda, periksaGabungan, segmenMutakhir, perluNormalUlang, versiBerikut } from './gabungan.mjs';
+import { lapisanSampul, uraiGabungan, rencanaBagian, teksPenanda, periksaGabungan, segmenMutakhir, perluNormalUlang, versiBerikut } from './gabungan.mjs';
 
 const arg = process.argv.slice(2);
 const slug = arg.find((a) => !a.startsWith('--'));
@@ -67,17 +67,9 @@ if (masalah.length) {
 const n = siap.length;
 const rencana = rencanaBagian(siap.map((s) => ({ slug: s.slug, lapisan: s.data.proyek.lapisan })));
 const nn = (i) => String(i + 1).padStart(2, '0');
-if (opsi.cek) {
-  lapor('lengkap', { pesan: `Gabungan ${slug} (${akun}) lengkap: ${n} bagian.` });
-  rencana.forEach((r, i) => lapor('bagian', { pesan: `  ${nn(i)} ${r.slug}: posisi ${r.posisi}, label ${r.label ? 'tampil' : 'sembunyi'}${i ? `, kartu bab "${urai.bab[i].judul}" (${teksPenanda(akun, 'bab', i + 1, n)})` : ''}` }));
-  process.exit(0);
-}
-
 const kerja = path.join(asetDir(), 'proyek', slug, 'render', 'bagian');
 const cache = path.join(asetDir(), '_cache', slug);
 const hasilDir = path.join(asetDir(), 'proyek', slug, 'render');
-fs.mkdirSync(kerja, { recursive: true });
-fs.mkdirSync(cache, { recursive: true });
 const browser = opsi.browser || process.env.REMOTION_BROWSER;
 const jalankan = (args) => jalankanRemotion(args, { json, lapor, browser });
 const mtime = (f) => (fs.existsSync(f) ? fs.statSync(f).mtimeMs : 0);
@@ -94,15 +86,45 @@ const durasi = (f) => {
   return m ? +m[1] * 3600 + +m[2] * 60 + +m[3] : NaN;
 };
 const mdt = (d) => `${Math.floor(d / 60)}:${String(Math.floor(d % 60)).padStart(2, '0')}`;
-const sumberGab = [mtime(fileMd), mtime(fileYaml)];
+const sumberBab = [mtime(fileMd)];
+const segmen = rencana.map((r, i) => path.join(kerja, `${nn(i)}-${r.slug}.mkv`));
+const sidecar = (i) => segmen[i].replace(/\.mkv$/, '.json');
+const rencanaI = (i) => ({ slug: rencana[i].slug, posisi: rencana[i].posisi, label: rencana[i].label });
+/** Segmen mutakhir: sidecar {slug,posisi,label} cocok dengan rencana DAN tidak lebih tua dari sumbernya (bagian: KONSEP/setelan/proyek.yaml, src, aset). */
+const segmenMasihMutakhir = (i) => {
+  let sc = null;
+  try { sc = JSON.parse(fs.readFileSync(sidecar(i), 'utf8')); } catch { /* tanpa sidecar = basi */ }
+  if (!sc || JSON.stringify(sc) !== JSON.stringify(rencanaI(i))) return false;
+  const dirP = path.join(AKAR, 'proyek', rencana[i].slug);
+  const sumber = [
+    mtime(path.join(dirP, 'KONSEP.md')), mtime(path.join(dirP, 'setelan.json')), mtime(path.join(dirP, 'proyek.yaml')),
+    srcMtime,
+    ...['ilustrasi', 'narasi', 'musik', 'sfx'].map((d) => terbaru(path.join(siap[i].lokasi.aset, d))),
+  ];
+  return segmenMutakhir(fs.existsSync(segmen[i]) ? mtime(segmen[i]) : null, sumber);
+};
+
+if (opsi.bagian === true) gagal('--bagian butuh nomor: --bagian=N.');
+const pilihan = opsi.bagian ? Number(opsi.bagian) : null;
+if (pilihan != null && !(Number.isInteger(pilihan) && pilihan >= 1 && pilihan <= n)) gagal(`--bagian harus bilangan 1..${n}.`);
+const sy = meta.sampul || {};
+if (sy.bagian && !daftarSlug.includes(sy.bagian)) gagal(`sampul.bagian (${sy.bagian}) harus salah satu bagian gabungan: ${daftarSlug.join(', ')}.`);
+
+if (opsi.cek) {
+  lapor('lengkap', { pesan: `Gabungan ${slug} (${akun}) lengkap: ${n} bagian.` });
+  rencana.forEach((r, i) => lapor('bagian', { pesan: `  ${nn(i)} ${r.slug}: posisi ${r.posisi}, label ${r.label ? 'tampil' : 'sembunyi'}${i ? `, kartu bab "${urai.bab[i].judul}" (${teksPenanda(akun, 'bab', i + 1, n)})` : ''}` }));
+  if (opsi.lanjut) rencana.forEach((r, i) => lapor('bagian', { pesan: `  ${nn(i)} ${r.slug}: --lanjut ${segmenMasihMutakhir(i) ? 'akan dilewati' : 'akan dirender'}` }));
+  process.exit(0);
+}
+
+fs.mkdirSync(kerja, { recursive: true });
+fs.mkdirSync(cache, { recursive: true });
 
 // ---------- Langkah 6: --sampul ----------
 if (opsi.sampul) {
-  const sy = meta.sampul || {};
-  const asal = sy.bagian && ada(sy.bagian) ? sy.bagian : daftarSlug[0];
-  if (sy.bagian && !ada(sy.bagian)) gagal(`sampul.bagian bukan proyek yang ada: ${sy.bagian}`);
+  const asal = sy.bagian ?? daftarSlug[0];
   const { data, lokasi } = siapkan(asal);
-  const lapisan = [...new Set(siap.flatMap((s) => s.data.proyek.lapisan))].slice(0, 2);
+  const lapisan = lapisanSampul(siap.map((s) => s.data.proyek.lapisan));
   Object.assign(data.proyek, { judulSampul: urai.judulSampul, latar: urai.latarSampul, kataKunci: urai.kataKunciSampul, lapisan });
   if (akun === 'ulik-malam') data.proyek.seri = { nama: teksPenanda(akun, 'sampul', 0, n), episode: null, total: n };
   else data.proyek.bagianSeri = teksPenanda(akun, 'sampul', 0, n);
@@ -129,20 +151,10 @@ if (opsi.sampul) {
 }
 
 // ---------- Langkah 2: segmen bagian ----------
-const pilihan = opsi.bagian && opsi.bagian !== true ? Number(opsi.bagian) : null;
-if (pilihan != null && !(pilihan >= 1 && pilihan <= n)) gagal(`--bagian harus 1..${n}.`);
-const segmen = rencana.map((r, i) => path.join(kerja, `${nn(i)}-${r.slug}.mkv`));
 for (let i = 0; i < n; i++) {
   if (pilihan != null && pilihan !== i + 1) continue; // --bagian=N: hanya bagian N dirender ulang; lainnya dipakai apa adanya
   const r = rencana[i];
-  const dirP = path.join(AKAR, 'proyek', r.slug);
-  const sumber = [
-    ...sumberGab,
-    mtime(path.join(dirP, 'KONSEP.md')), mtime(path.join(dirP, 'setelan.json')), mtime(path.join(dirP, 'proyek.yaml')),
-    srcMtime,
-    ...['ilustrasi', 'narasi', 'musik', 'sfx'].map((d) => terbaru(path.join(siap[i].lokasi.aset, d))),
-  ];
-  if (pilihan == null && opsi.lanjut && segmenMutakhir(fs.existsSync(segmen[i]) ? mtime(segmen[i]) : null, sumber)) {
+  if (pilihan == null && opsi.lanjut && segmenMasihMutakhir(i)) {
     lapor('info', { pesan: `Bagian ${nn(i)} ${r.slug}: dilewati (masih mutakhir).` });
     continue;
   }
@@ -155,6 +167,7 @@ for (let i = 0; i < n; i++) {
   if (kode !== 0) gagal(`Render bagian ${r.slug} gagal (kode ${kode}).`, kode || 1);
   const nr = normalkan(mentah, segmen[i], { tp: -2.0, audio: 'pcm' });
   if (nr.kode !== 0) gagal(`Normalisasi bagian ${r.slug} gagal:\n${nr.stderr.slice(-800)}`);
+  fs.writeFileSync(sidecar(i), JSON.stringify(rencanaI(i)));
 }
 
 // ---------- Langkah 3: kartu bab ----------
@@ -162,7 +175,7 @@ const kartu = [];
 for (let i = 1; i < n; i++) {
   const akhirBab = path.join(kerja, `bab-${nn(i)}.mkv`);
   kartu[i] = akhirBab;
-  if (opsi.lanjut && segmenMutakhir(fs.existsSync(akhirBab) ? mtime(akhirBab) : null, [...sumberGab, srcMtime])) {
+  if (opsi.lanjut && segmenMutakhir(fs.existsSync(akhirBab) ? mtime(akhirBab) : null, [...sumberBab, srcMtime])) {
     lapor('info', { pesan: `Kartu bab ${nn(i)}: dilewati (masih mutakhir).` });
     continue;
   }

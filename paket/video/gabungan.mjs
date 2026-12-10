@@ -87,3 +87,9 @@ export function versiBerikut(namaBerkas, slug) {
     .reduce((a, b) => Math.max(a, b), 0);
   return `v${maks + 1}`;
 }
+
+/** Lapisan di sampul gabungan: gabungan unik semua bagian (urutan kemunculan), maks. 2; Rekaan tidak pernah terbuang dan ditaruh pertama (urutan KONSEP.md). */
+export function lapisanSampul(daftar) {
+  const u = [...new Set(daftar.flat())];
+  return u.includes('Rekaan') ? ['Rekaan', ...u.filter((l) => l !== 'Rekaan').slice(0, 1)] : u.slice(0, 2);
+}

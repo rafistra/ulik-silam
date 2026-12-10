@@ -267,7 +267,7 @@ Setelah seri tamat, Rafi mengunggah **satu video gabungan hanya di TikTok** (pla
 | --- | --- |
 | (tanpa opsi) | Render semua bagian dalam mode gabungan, kartu bab, sambung, normalisasi, lalu cetak durasi dan waktu mulai tiap bab untuk caption |
 | `--cek` | Hanya melapor: bagian ada, akun sama, aset lengkap, posisi dan label tiap bagian, kartu bab |
-| `--lanjut` | Lewati segmen yang masih mutakhir (lebih baru dari KONSEP.md, setelan, aset, kode, dan GABUNGAN.md), supaya render yang terputus tidak diulang dari nol |
+| `--lanjut` | Lewati segmen bagian yang masih mutakhir: berkas `NN-<slug>.json` di samping segmen cocok dengan rencana (slug, posisi, label) dan segmen lebih baru dari KONSEP.md, setelan.json, proyek.yaml bagian, kode, dan aset bagian. Mengubah GABUNGAN.md atau proyek.yaml gabungan tidak merender ulang bagian (kartu bab ikut GABUNGAN.md). Dengan `--cek`, dilaporkan bagian mana yang akan dilewati. Segmen tanpa sidecar dianggap basi |
 | `--bagian=N` | Render ulang hanya bagian N (juga bila `--lanjut`), pakai segmen lain apa adanya, lalu sambung ulang |
 | `--sampul` | Sampul TikTok "seri lengkap" (`SERI LENGKAP · M BAGIAN` atau `EPISODE`, judul nama seri dari GABUNGAN.md) |
 | `--json`, `--browser=<path>` | Seperti `render` |

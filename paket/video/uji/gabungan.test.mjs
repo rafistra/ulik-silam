@@ -8,6 +8,7 @@ import {
   segmenMutakhir,
   perluNormalUlang,
   versiBerikut,
+  lapisanSampul,
 } from '../gabungan.mjs';
 
 const CONTOH = `# Gabungan: Sehelai Sarung
@@ -101,4 +102,11 @@ test('periksaGabungan: akun kosong dianggap ulik-silam', () => {
 test('versiBerikut', () => {
   assert.equal(versiBerikut([], 'g'), 'v1');
   assert.equal(versiBerikut(['g-2026-12-10-v1.mp4', 'g-2026-12-11-v3-mentah.mp4', 'lain-v9.mp4'], 'g'), 'v4');
+});
+
+test('lapisanSampul: gabungan unik maks. 2, Rekaan selalu ikut dan pertama', () => {
+  assert.deepEqual(lapisanSampul([['Rekaan'], ['Rekaan']]), ['Rekaan']);
+  assert.deepEqual(lapisanSampul([['Sejarah'], ['Rekaan', 'Sejarah']]), ['Rekaan', 'Sejarah']);
+  assert.deepEqual(lapisanSampul([['Sejarah'], ['Legenda'], ['Rekaan']]), ['Rekaan', 'Sejarah']);
+  assert.deepEqual(lapisanSampul([['Sejarah'], ['Legenda'], ['Mitos']]), ['Sejarah', 'Legenda']);
 });
