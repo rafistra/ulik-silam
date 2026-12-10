@@ -131,9 +131,9 @@ if (opsi.sampul) {
 // ---------- Langkah 2: segmen bagian ----------
 const pilihan = opsi.bagian && opsi.bagian !== true ? Number(opsi.bagian) : null;
 if (pilihan != null && !(pilihan >= 1 && pilihan <= n)) gagal(`--bagian harus 1..${n}.`);
-const segmen = rencana.map((r, i) => path.join(kerja, `${nn(i)}-${r.slug}.mp4`));
+const segmen = rencana.map((r, i) => path.join(kerja, `${nn(i)}-${r.slug}.mkv`));
 for (let i = 0; i < n; i++) {
-  if (pilihan != null && pilihan !== i + 1) continue;
+  if (pilihan != null && pilihan !== i + 1) continue; // --bagian=N: hanya bagian N dirender ulang; lainnya dipakai apa adanya
   const r = rencana[i];
   const dirP = path.join(AKAR, 'proyek', r.slug);
   const sumber = [
@@ -142,7 +142,7 @@ for (let i = 0; i < n; i++) {
     srcMtime,
     ...['ilustrasi', 'narasi', 'musik', 'sfx'].map((d) => terbaru(path.join(siap[i].lokasi.aset, d))),
   ];
-  if (opsi.lanjut && segmenMutakhir(fs.existsSync(segmen[i]) ? mtime(segmen[i]) : null, sumber)) {
+  if (pilihan == null && opsi.lanjut && segmenMutakhir(fs.existsSync(segmen[i]) ? mtime(segmen[i]) : null, sumber)) {
     lapor('info', { pesan: `Bagian ${nn(i)} ${r.slug}: dilewati (masih mutakhir).` });
     continue;
   }
@@ -153,18 +153,14 @@ for (let i = 0; i < n; i++) {
   lapor('mulai', { keluar: mentah, pesan: `Render bagian ${nn(i)}/${n} ${r.slug} (${r.posisi}, label ${r.label ? 'tampil' : 'sembunyi'})` });
   const kode = await jalankan(['render', 'src/index.ts', 'VideoUlikSilam', mentah, `--props=${fileProps}`, `--public-dir=${lokasi.aset}`, '--codec=h264', '--crf=18']);
   if (kode !== 0) gagal(`Render bagian ${r.slug} gagal (kode ${kode}).`, kode || 1);
-  const nr = normalkan(mentah, segmen[i]);
+  const nr = normalkan(mentah, segmen[i], { tp: -2.0, audio: 'pcm' });
   if (nr.kode !== 0) gagal(`Normalisasi bagian ${r.slug} gagal:\n${nr.stderr.slice(-800)}`);
-}
-if (pilihan != null) {
-  lapor('selesai', { keluar: segmen[pilihan - 1], pesan: `Selesai: ${segmen[pilihan - 1]}` });
-  process.exit(0);
 }
 
 // ---------- Langkah 3: kartu bab ----------
 const kartu = [];
 for (let i = 1; i < n; i++) {
-  const akhirBab = path.join(kerja, `bab-${nn(i)}.mp4`);
+  const akhirBab = path.join(kerja, `bab-${nn(i)}.mkv`);
   kartu[i] = akhirBab;
   if (opsi.lanjut && segmenMutakhir(fs.existsSync(akhirBab) ? mtime(akhirBab) : null, [...sumberGab, srcMtime])) {
     lapor('info', { pesan: `Kartu bab ${nn(i)}: dilewati (masih mutakhir).` });
@@ -178,7 +174,7 @@ for (let i = 1; i < n; i++) {
   lapor('mulai', { keluar: bisu, pesan: `Render kartu bab ${nn(i)}: ${props.penanda}` });
   const kode = await jalankan(['render', 'src/index.ts', 'KartuBab', bisu, `--props=${fileProps}`, `--public-dir=${siap[0].lokasi.aset}`, '--codec=h264', '--crf=18']);
   if (kode !== 0) gagal(`Render kartu bab ${nn(i)} gagal (kode ${kode}).`, kode || 1);
-  const r = ffmpeg(['-hide_banner', '-y', '-i', bisu, '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-shortest', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', akhirBab]);
+  const r = ffmpeg(['-hide_banner', '-y', '-i', bisu, '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-shortest', '-c:v', 'copy', '-c:a', 'pcm_s16le', '-ar', '48000', akhirBab]);
   if (r.kode !== 0) gagal(`Menambah audio hening ke kartu bab ${nn(i)} gagal:\n${r.stderr.slice(-800)}`);
 }
 
@@ -201,10 +197,12 @@ if (sam.kode !== 0) gagal(`Menyambung gagal:\n${sam.stderr.slice(-800)}`);
 let ukur = ukurKenyaringan(mentah);
 if (perluNormalUlang(ukur)) {
   lapor('info', { pesan: `Kenyaringan hasil sambung ${ukur.input_i} LUFS / ${ukur.input_tp} dBTP: menormalkan ulang.` });
-  const nr = normalkan(mentah, akhir);
+  const nr = normalkan(mentah, akhir, { tp: -2.0 });
   if (nr.kode !== 0) gagal(`Normalisasi akhir gagal:\n${nr.stderr.slice(-800)}`);
   ukur = ukurKenyaringan(akhir);
 } else fs.copyFileSync(mentah, akhir);
+const luarSasaran = perluNormalUlang(ukur);
+if (luarSasaran) lapor('peringatan', { pesan: `PERINGATAN: kenyaringan akhir ${ukur.input_i} LUFS / ${ukur.input_tp} dBTP di luar sasaran (-16 ± 1 LUFS, puncak maks -1,5 dBTP); periksa sebelum unggah.` });
 
 // ---------- Langkah 5: ringkasan ----------
 const total = durasi(akhir);
@@ -218,5 +216,5 @@ for (let i = 0; i < n; i++) {
 lapor('selesai', {
   keluar: akhir,
   durasi: total,
-  pesan: [`Selesai: ${akhir}`, `Durasi ${mdt(total)} (${total.toFixed(2)} s), ${(fs.statSync(akhir).size / 1048576).toFixed(1)} MB, kenyaringan ${ukur.input_i} LUFS, puncak ${ukur.input_tp} dBTP`, 'Waktu mulai bab (untuk caption):', ...baris].join('\n'),
+  pesan: [`Selesai: ${akhir}`, `Durasi ${mdt(total)} (${total.toFixed(2)} s), ${(fs.statSync(akhir).size / 1048576).toFixed(1)} MB, kenyaringan ${ukur.input_i} LUFS, puncak ${ukur.input_tp} dBTP${luarSasaran ? " (PERINGATAN: di luar sasaran)" : ""}`, 'Waktu mulai bab (untuk caption):', ...baris].join('\n'),
 });
