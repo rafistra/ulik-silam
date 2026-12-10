@@ -11,7 +11,8 @@
     "urai": "node paket/urai-konsep/cli.mjs",
     "render": "node paket/video/render.mjs",
     "carousel": "node paket/carousel/render.mjs",
-    "alat": "node paket/video/alat.mjs"
+    "alat": "node paket/video/alat.mjs",
+    "gabung": "node paket/video/gabung.mjs"
   },
   "engines": {
     "node": ">=20"

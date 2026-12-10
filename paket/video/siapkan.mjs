@@ -10,7 +10,7 @@ import { ffmpeg } from './ffmpeg.mjs';
 import { dirMerek } from './merek.mjs';
 
 /** Posisi gambar sampul sah: x, y −50…50 (% kanvas), skala 1–1,5. Sama dengan jepitPosisi di src/lib/sampul.ts. */
-function jepitPosisi(p) {
+export function jepitPosisi(p) {
   const o = p && typeof p === 'object' ? p : {};
   const j = (v, min, maks, b) => Math.min(maks, Math.max(min, typeof v === 'number' && Number.isFinite(v) ? v : b));
   return { x: Math.round(j(o.x, -50, 50, 0) * 10) / 10, y: Math.round(j(o.y, -50, 50, 0) * 10) / 10, skala: Math.round(j(o.skala, 1, 1.5, 1) * 100) / 100 };
@@ -45,7 +45,7 @@ export function asetDir() {
   const a = bacaEnv().ASET_DIR || 'aset';
   return path.isAbsolute(a) ? a : path.join(AKAR, a);
 }
-function bacaYaml(file) {
+export function bacaYaml(file) {
   const d = {};
   if (!fs.existsSync(file)) return d;
   for (const b of fs.readFileSync(file, 'utf8').split(/\r?\n/)) {
