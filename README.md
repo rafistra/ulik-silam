@@ -49,6 +49,8 @@ npm run katalog    # membuka http://127.0.0.1:4174
 
 Papan produksi, katalog konsep, halaman konsep (naskah, lembar karakter, audio, Ulikan dan caption, verifikasi, aset, render), pustaka, alat, dan identitas merek. Katalog membaca KONSEP.md lewat `paket/urai-konsep` dan CAROUSEL.md lewat `paket/urai-carousel` (proyek `format: Carousel` mendapat halaman sendiri: pratinjau slide 9:16 dan 4:5, slide, prompt ilustrasi dan batch Flow, Ulikan dan caption, verifikasi, aset per slide), mengambil berkas dari `$ASET_DIR` dan folder proyek lama (`arsip_lama`), dan memuat ulang sendiri saat berkas berubah. Yang ditulis katalog sendiri hanya `tahap`, `prioritas`, `catatan`, dan `sampul` di `proyek.yaml` (lalu `STATUS.md` dibuat ulang bila Python tersedia) serta `status` kartu pustaka. Halaman **Alat** menjalankan skrip repo yang terdaftar di `aplikasi/katalog/server/alat.mjs` (periksa aset, potong narasi, peta, panen dan salin pustaka, impor metrik, impor ide, validasi konsep, STATUS.md); skrip yang menulis berkas punya tombol Pratinjau terpisah. Commit tetap manual.
 
+Tab Aset menampilkan kotak **Rapikan folder aset** bila folder aset proyek video punya berkas bernama tidak baku; saran nama muncul otomatis dan baru disimpan setelah Rafi memeriksanya.
+
 `npm run urai -- --semua` memeriksa semua KONSEP.md dengan pengurai yang sama.
 
 ## Video (komposisi Remotion bersama)
