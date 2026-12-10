@@ -281,20 +281,22 @@ export function terapkan(akar, langkah, { pindah = fs.renameSync } = {}) {
 
 const POLA_LOG = /^\d{4}-\d{2}-\d{2}T[\d-]+Z\.json$/;
 
-export function urungkan(akar, { pindah = fs.renameSync } = {}) {
-  let nama = null;
-  let log = null;
+/** Catatan terbaru yang belum diurungkan, atau null. */
+function logTerakhir(akar) {
   try {
     const semua = fs.readdirSync(catatan(akar)).filter((n) => POLA_LOG.test(n)).sort().reverse();
     for (const n of semua) {
       const l = bacaJson(path.join(catatan(akar), n), null);
-      if (l && l.diurungkan === false) {
-        nama = n;
-        log = l;
-        break;
-      }
+      if (l && l.diurungkan === false) return { nama: n, log: l };
     }
   } catch {}
+  return null;
+}
+
+export const adaUrungkan = (akar) => logTerakhir(akar) !== null;
+
+export function urungkan(akar, { pindah = fs.renameSync } = {}) {
+  const { nama, log } = logTerakhir(akar) || {};
   if (!log) return { jumlah: 0 };
   // Validasi sebelum memindah, dalam urutan pembalikan: tujuan yang dikosongkan langkah berikutnya dianggap kosong.
   const kosong = new Set();

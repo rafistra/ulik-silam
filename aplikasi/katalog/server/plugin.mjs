@@ -218,6 +218,24 @@ export default function katalogPlugin() {
               return kirimJson(res, 400, { galat: e.message });
             }
           }
+          const mr = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/rapikan(\/urungkan|\/abaikan)?$/);
+          if (mr) {
+            if (req.method === 'GET' && !mr[2]) {
+              const d = data.pindaiRapikan(mr[1]);
+              return d ? kirimJson(res, 200, d) : kirimJson(res, 404, { galat: 'Proyek tidak ditemukan' });
+            }
+            if (req.method === 'POST') {
+              if (!data.rapikanProyek(mr[1])) return kirimJson(res, 404, { galat: 'Proyek tidak ditemukan' });
+              try {
+                const body = await bacaBody(req);
+                if (mr[2] === '/urungkan') return kirimJson(res, 200, data.urungkanRapikan(mr[1]));
+                if (mr[2] === '/abaikan') return kirimJson(res, 200, data.abaikanRapikan(mr[1], body.berkas));
+                return kirimJson(res, 200, data.simpanRapikan(mr[1], body.keputusan));
+              } catch (e) {
+                return kirimJson(res, 400, { galat: e.message });
+              }
+            }
+          }
           let m = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/(video|render|studio)$/);
           if (m && m[2] === 'video' && req.method === 'GET') {
             const r = siapkan(m[1], { basisFont: '/media/merek/font' });

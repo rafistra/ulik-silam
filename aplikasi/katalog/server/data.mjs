@@ -8,6 +8,8 @@ import { uraiKonsep } from '../../../paket/urai-konsep/index.mjs';
 import { uraiCarousel } from '../../../paket/urai-carousel/index.mjs';
 import { siapkanCarousel } from '../../../paket/carousel/siapkan.mjs';
 import { dirMerek, AKUN_SAH } from '../../../paket/video/merek.mjs';
+import { daftarSlot, cocokkan } from './cocok.mjs';
+import { pindaiFolder, rencanakan, terapkan, urungkan, abaikan, adaUrungkan } from './rapikan.mjs';
 
 export const AKAR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 export const TAHAP = ['Bank ide', 'Brief', 'Naskah terverifikasi', 'Aset', 'Rakit & render', 'Tayang', 'Evaluasi'];
@@ -32,7 +34,7 @@ export function asetDir() {
   const a = env().ASET_DIR || 'aset';
   return path.isAbsolute(a) ? a : path.join(AKAR, a);
 }
-function arsipDir(meta) {
+export function arsipDir(meta) {
   if (!meta.arsip_lama) return null;
   const kandidat = [path.join(path.dirname(AKAR), meta.arsip_lama)];
   if (env().ARSIP_DIR) kandidat.push(path.join(env().ARSIP_DIR, path.basename(meta.arsip_lama)));
@@ -88,7 +90,7 @@ export function perbaruiStatus() {
 
 // ---------- KONSEP.md (disimpan sementara per mtime) ----------
 const simpanKonsep = new Map();
-function konsep(slug) {
+export function konsep(slug) {
   const file = path.join(AKAR, 'proyek', slug, 'KONSEP.md');
   if (!fs.existsSync(file)) return null;
   const mtime = fs.statSync(file).mtimeMs;
@@ -125,7 +127,7 @@ function carousel(slug) {
   simpanCarousel.set(slug, nilai);
   return nilai;
 }
-const adalahCarousel = (slug, meta) => meta.format === 'Carousel' || fs.existsSync(path.join(AKAR, 'proyek', slug, 'CAROUSEL.md'));
+export const adalahCarousel = (slug, meta) => meta.format === 'Carousel' || fs.existsSync(path.join(AKAR, 'proyek', slug, 'CAROUSEL.md'));
 
 /** Ambil isi mentah satu bagian `## <judul>` dari KONSEP.md. */
 function bagianMentah(teks, judul) {
@@ -139,7 +141,7 @@ function bagianMentah(teks, judul) {
 
 // ---------- berkas aset ----------
 // Sumber berkas sebuah proyek, berurutan: $ASET_DIR/proyek/<slug>/ lalu folder proyek lama (public/ dan out/).
-function sumberBerkas(slug, meta) {
+export function sumberBerkas(slug, meta) {
   const s = [];
   const a = path.join(asetDir(), 'proyek', slug);
   if (fs.existsSync(a)) s.push({ akar: a, url: `/media/aset/proyek/${enc(slug)}`, render: 'render' });
@@ -824,4 +826,88 @@ export function pathMedia(urlPath) {
 /** Folder yang dipantau untuk pembaruan langsung. */
 export function folderPantau() {
   return [path.join(AKAR, 'proyek'), path.join(AKAR, 'pustaka'), path.join(AKAR, 'merek'), path.join(AKAR, 'seri'), asetDir()].filter((d) => fs.existsSync(d));
+}
+
+// ---------- rapikan aset ----------
+const PESAN_TIDAK_DIDUKUNG = 'Rapikan belum mendukung jenis proyek ini';
+const GALAT_BACA_SAJA = 'Folder aset proyek ini hanya bisa dibaca; rapikan hanya untuk folder di $ASET_DIR.';
+const GALAT_KONSEP = 'Konsep belum terbaca; perbaiki KONSEP.md dulu.';
+
+/** Akar aset yang dirapikan. `tulis` hanya bila folder di $ASET_DIR ada; arsip pov/ dipindai baca-saja. Null bila slug tidak dikenal. */
+export function rapikanProyek(slug) {
+  const file = path.join(AKAR, 'proyek', slug, 'proyek.yaml');
+  if (!/^[a-z0-9-]+$/.test(slug) || !fs.existsSync(file)) return null;
+  const meta = bacaYaml(file);
+  const kn = konsep(slug);
+  const k = kn?.hasil || null;
+  const akun = akunProyek(meta, k);
+  const dasar = { akarAset: null, tulis: false, didukung: true, k, akun, slug, meta };
+  if (adalahCarousel(slug, meta) || meta.format === 'Gabungan') return { ...dasar, didukung: false };
+  const a = path.join(asetDir(), 'proyek', slug);
+  if (fs.existsSync(a)) return { ...dasar, akarAset: a, tulis: true };
+  const lama = arsipDir(meta);
+  if (lama && fs.existsSync(path.join(lama, 'public'))) return { ...dasar, akarAset: path.join(lama, 'public') };
+  return dasar;
+}
+
+const konsepTerbaca = (k) => !!k && !k.galat && Array.isArray(k.adegan) && k.adegan.length > 0;
+
+/** Gabungan respons GET rapikan; null bila slug tidak dikenal. */
+export function pindaiRapikan(slug) {
+  const r = rapikanProyek(slug);
+  if (!r) return null;
+  const kosong = { didukung: true, tulis: false, konsepTerbaca: false, slot: [], berkas: [], terisi: {}, usulan: [], bisaUrungkan: false };
+  if (!r.didukung) return { ...kosong, didukung: false, pesan: PESAN_TIDAK_DIDUKUNG };
+  if (!r.akarAset) return kosong;
+  const terbaca = konsepTerbaca(r.k);
+  const slot = terbaca ? daftarSlot(r.k) : [];
+  // Folder arsip hanya dibaca: jangan menulis cache durasi ke sana.
+  const p = pindaiFolder(r.akarAset, slot, r.tulis ? undefined : { bacaDurasi: () => null });
+  const dasarUrl = r.tulis ? `/media/aset/proyek/${enc(slug)}` : `/media/arsip/${enc(slug)}/public`;
+  const berkas = p.berkas.map((b) => ({ ...b, url: `${dasarUrl}/${enc(`${b.folder}/${b.nama}`)}` }));
+  const usulan = terbaca
+    ? cocokkan(p.berkas, slot, p.terisi)
+    : p.berkas.map((b) => ({ folder: b.folder, nama: b.nama, slot: null, keyakinan: 'cek', alasan: 'Konsep belum terbaca', sumber: 'aturan' }));
+  return { didukung: true, tulis: r.tulis, konsepTerbaca: terbaca, slot, berkas, terisi: p.terisi, usulan, bisaUrungkan: r.tulis && adaUrungkan(r.akarAset) };
+}
+
+function akarTulis(slug) {
+  const r = rapikanProyek(slug);
+  if (!r) throw new Error('Proyek tidak ditemukan.');
+  if (!r.didukung) throw new Error(PESAN_TIDAK_DIDUKUNG);
+  if (!r.akarAset) throw new Error('Folder aset proyek ini tidak ditemukan.');
+  if (!r.tulis) throw new Error(GALAT_BACA_SAJA);
+  return r;
+}
+
+const dalam = (rel, dir) => rel === dir || rel.startsWith(`${dir}/`);
+
+/** Pindai ulang di server, rencanakan dari keputusan klien, lalu terapkan. Langkah tidak pernah datang dari klien. */
+export function simpanRapikan(slug, keputusan) {
+  const r = akarTulis(slug);
+  if (!Array.isArray(keputusan)) throw new Error('Keputusan tidak valid.');
+  if (!konsepTerbaca(r.k)) throw new Error(GALAT_KONSEP);
+  const slot = daftarSlot(r.k);
+  const p = pindaiFolder(r.akarAset, slot);
+  const langkah = rencanakan(r.akarAset, slot, keputusan, p.terisi);
+  if (langkah.length) terapkan(r.akarAset, langkah);
+  bersihkanSimpanan();
+  const ganti = (l) => ['turunan', 'lama'].includes(l.alasan);
+  const dialog = langkah.some((l) => ganti(l) && dalam(l.dari, 'narasi/dialog'));
+  const narasi = langkah.some((l) => ganti(l) && dalam(l.dari, 'narasi') && !dalam(l.dari, 'narasi/dialog'));
+  return { ok: true, jumlah: langkah.length, turunan: { narasi, dialog } };
+}
+
+export function urungkanRapikan(slug) {
+  const r = akarTulis(slug);
+  const hasil = urungkan(r.akarAset);
+  bersihkanSimpanan();
+  return { ok: true, jumlah: hasil.jumlah };
+}
+
+export function abaikanRapikan(slug, berkas) {
+  const r = akarTulis(slug);
+  if (!Array.isArray(berkas) || berkas.some((b) => typeof b !== 'string')) throw new Error('Daftar berkas tidak valid.');
+  abaikan(r.akarAset, berkas);
+  return { ok: true };
 }
