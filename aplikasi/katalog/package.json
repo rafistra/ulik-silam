@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "uji": "node --test server/uji/*.test.mjs"
   },
   "dependencies": {
     "@remotion/fonts": "4.0.535",
