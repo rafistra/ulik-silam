@@ -191,7 +191,19 @@ const mentah = path.join(hasilDir, `${slug}-${tanggal}-${v}-mentah.mp4`);
 const akhir = path.join(hasilDir, `${slug}-${tanggal}-${v}.mp4`);
 lapor('info', { pesan: `Menyambung ${urutan.length} segmen → ${mentah}` });
 const masuk = urutan.flatMap((f) => ['-i', f]);
-const filter = `${urutan.map((_, k) => `[${k}:v][${k}:a]`).join('')}concat=n=${urutan.length}:v=1:a=1[v][a]`;
+// Audio ujung bagian: bagian yang bukan terakhir dipudarkan keluar 1 dtk (= PUDAR_GABUNGAN 30 frame) agar SFX/bunyi yang masih jalan
+// tidak terpotong di kartu bab; bagian 2.. dipudarkan masuk 0,4 dtk (= MASUK_GABUNGAN 12 frame). Bagian 1 tidak disentuh di awalnya.
+const PUDAR_KELUAR = 1.0;
+const PUDAR_MASUK = 0.4;
+const rantai = urutan.map((f, k) => {
+  const i = segmen.indexOf(f); // -1 = kartu bab (bisu)
+  if (i < 0) return `[${k}:a]anull[a${k}]`;
+  const fx = [];
+  if (i > 0) fx.push(`afade=t=in:st=0:d=${PUDAR_MASUK}`);
+  if (i < n - 1) fx.push(`afade=t=out:st=${Math.max(0, durasi(f) - PUDAR_KELUAR).toFixed(3)}:d=${PUDAR_KELUAR}`);
+  return `[${k}:a]${fx.length ? fx.join(',') : 'anull'}[a${k}]`;
+});
+const filter = `${rantai.join(';')};${urutan.map((_, k) => `[${k}:v][a${k}]`).join('')}concat=n=${urutan.length}:v=1:a=1[v][a]`;
 const sam = ffmpeg(['-hide_banner', '-y', ...masuk, '-filter_complex', filter, '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-movflags', '+faststart', mentah]);
 if (sam.kode !== 0) gagal(`Menyambung gagal:\n${sam.stderr.slice(-800)}`);
 let ukur = ukurKenyaringan(mentah);
