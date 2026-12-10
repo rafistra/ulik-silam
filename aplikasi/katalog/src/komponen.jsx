@@ -4,12 +4,19 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 const pendengar = new Set();
 const pendengarRender = new Set();
 const pendengarAlat = new Set();
+const pendengarRapikanClaude = new Set();
 
 /** Dengarkan kabar keluaran alat dari server; kembalikan fungsi untuk berhenti. */
 export function dengarAlat(f) {
   pantau();
   pendengarAlat.add(f);
   return () => pendengarAlat.delete(f);
+}
+/** Dengarkan kabar pemeriksaan Claude untuk rapikan aset; kembalikan fungsi untuk berhenti. */
+export function dengarRapikanClaude(f) {
+  pantau();
+  pendengarRapikanClaude.add(f);
+  return () => pendengarRapikanClaude.delete(f);
 }
 let sumber = null;
 function pantau() {
@@ -22,6 +29,10 @@ function pantau() {
   sumber.addEventListener('alat', (e) => {
     const d = JSON.parse(e.data);
     pendengarAlat.forEach((f) => f(d));
+  });
+  sumber.addEventListener('rapikan-claude', (e) => {
+    const d = JSON.parse(e.data);
+    pendengarRapikanClaude.forEach((f) => f(d));
   });
   sumber.addEventListener('render', (e) => {
     const d = JSON.parse(e.data);

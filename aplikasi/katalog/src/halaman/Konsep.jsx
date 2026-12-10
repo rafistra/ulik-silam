@@ -4,6 +4,7 @@ import { useData, useRender, kirim, toast, Memuat, Salin, JenisCerita, JudulKata
 import { Player } from '@remotion/player';
 import Pemutar from '../Pemutar.jsx';
 import KonsepCarousel from './Carousel.jsx';
+import RapikanAset from './RapikanAset.jsx';
 import { JudulProyek, Produksi } from './bersama.jsx';
 import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, BATAS_SKALA } from '../../../../paket/video/src/pemutar';
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
@@ -190,7 +191,7 @@ function KonsepVideo({ slug, tab, data, info, muatUlang }) {
             {k && tab === 'audio' && <Audio data={data} />}
             {k && tab === 'ulikan' && (adalahMalam(data) ? <KartuPenutup data={data} /> : <Ulikan k={k} />)}
             {k && tab === 'verifikasi' && <Verifikasi data={data} />}
-            {k && tab === 'aset' && <Aset data={data} lompat={lompat} />}
+            {k && tab === 'aset' && <Aset data={data} lompat={lompat} muatUlang={muatUlang} />}
             {tab === 'render' && <Render data={data} dataVideo={dataVideo?.data} />}
           </div>
         </section>
@@ -899,7 +900,7 @@ function PakemJenis({ k }) {
 }
 
 // ---------- Aset ----------
-function Aset({ data, lompat }) {
+function Aset({ data, lompat, muatUlang }) {
   const a = data.aset;
   const k = data.konsep;
   const batang = (nama, { ada, total }) => (
@@ -914,6 +915,7 @@ function Aset({ data, lompat }) {
   );
   return (
     <>
+      <RapikanAset slug={data.slug} data={data} muatUlang={muatUlang} />
       {!a.adaFolder && <p className="kosong">Folder aset proyek ini belum ada di ASET_DIR maupun folder proyek lama.</p>}
       <div className="angka">
         {batang('Ilustrasi', a.kelengkapan.ilustrasi)}
