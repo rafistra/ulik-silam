@@ -86,3 +86,7 @@ Sehelai Sarung. Malam itu, seorang penjual angsle menyelimuti anakmu dengan saru
 ```
 
 Hashtag: #UlikSilam #SehelaiSarung #povsejarah #surabaya #kisahrekaan
+
+## Video gabungan
+
+Gabungan seri lengkap untuk TikTok: proyek `gabungan-sehelai-sarung` (`proyek/gabungan-sehelai-sarung/`), lima bagian dalam satu video.

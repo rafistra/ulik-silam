@@ -2,7 +2,7 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-10 · 90 proyek
+Diperbarui: 2026-12-11 · 91 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
@@ -10,7 +10,7 @@ Diperbarui: 2026-12-10 · 90 proyek
 | Brief | 0 | - |
 | Naskah terverifikasi | 28 | - |
 | Aset | 0 | 0 / 2 |
-| Rakit & render | 0 | 0 / 2 |
+| Rakit & render | 1 | 0 / 2 |
 | Tayang | 61 | - |
 | Evaluasi | 0 | - |
 
@@ -48,6 +48,12 @@ Diperbarui: 2026-12-10 · 90 proyek
 | pov-ratu-kalinyamat | POV: Kamu Ratu Kalinyamat di Jepara 1574 | POV | Sejarah | - | - | - |
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
+
+### Rakit & render
+
+| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan · 5 bagian | 2026-12-10 | - | - |
 
 ### Tayang
 
