@@ -205,3 +205,91 @@ describe('terapkan dan urungkan', () => {
     assert.deepEqual(foto(), sebelum);
   });
 });
+
+describe('perbaikan ronde 1', () => {
+  it('ganti dengan ekstensi sama (png ke png) bisa diurungkan', () => {
+    tulis('ilustrasi/adegan-01.png', 'lama');
+    tulis('ilustrasi/Baru.png', 'baru');
+    const sebelum = foto();
+    const { terisi } = pindaiFolder(akar, slot, tanpaDurasi);
+    terapkan(akar, rencanakan(akar, slot, [{ folder: 'ilustrasi', nama: 'Baru.png', slot: 'adegan-01', tindakan: 'pakai' }], terisi));
+    assert.equal(foto()['ilustrasi/adegan-01.png'], 'baru');
+    assert.equal(urungkan(akar).jumlah, 2);
+    const sesudah = foto();
+    for (const k of Object.keys(sesudah)) if (k.startsWith('_rapikan/')) delete sesudah[k];
+    assert.deepEqual(sesudah, sebelum);
+  });
+
+  it('ganti narasi babak mp3 ke mp3 dengan turunan bisa diurungkan', () => {
+    const n = babak.id.replace('babak-', '');
+    const nn = String(babak.adeganBabak[0]).padStart(2, '0');
+    tulis(`narasi/babak-${n}.mp3`, 'lama');
+    tulis(`narasi/babak-${n}.waktu.json`, '{}');
+    tulis(`narasi/potongan/adegan-${nn}.wav`, 'w');
+    tulis('narasi/baru.mp3', 'baru');
+    const sebelum = foto();
+    const { terisi } = pindaiFolder(akar, slot, tanpaDurasi);
+    terapkan(akar, rencanakan(akar, slot, [{ folder: 'narasi', nama: 'baru.mp3', slot: babak.id, tindakan: 'pakai' }], terisi));
+    assert.equal(foto()[`narasi/babak-${n}.mp3`], 'baru');
+    urungkan(akar);
+    const sesudah = foto();
+    for (const k of Object.keys(sesudah)) if (k.startsWith('_rapikan/')) delete sesudah[k];
+    assert.deepEqual(sesudah, sebelum);
+  });
+
+  it('urungkan yang gagal di tengah dibalik dan galat menyebut path; bisa diulang', () => {
+    tulis('ilustrasi/adegan-01.jpg', 'lama');
+    tulis('ilustrasi/Baru.png', 'baru');
+    const { terisi } = pindaiFolder(akar, slot, tanpaDurasi);
+    terapkan(akar, rencanakan(akar, slot, [{ folder: 'ilustrasi', nama: 'Baru.png', slot: 'adegan-01', tindakan: 'pakai' }], terisi));
+    const sesudahTerapkan = foto();
+    let n = 0;
+    const pindah = (a, b) => {
+      if (++n === 2) throw new Error('EPERM');
+      fs.renameSync(a, b);
+    };
+    assert.throws(() => urungkan(akar, { pindah }), (e) => e.message.includes('adegan-01') && e.message.includes('EPERM'));
+    assert.deepEqual(foto(), sesudahTerapkan);
+    assert.equal(urungkan(akar).jumlah, 2);
+  });
+
+  it('terapkan: bila menulis catatan gagal, pemindahan dibalik', () => {
+    tulis('ilustrasi/A.png', 'a');
+    tulis('_rapikan', 'bukan folder');
+    const sebelum = foto();
+    assert.throws(() => terapkan(akar, [{ dari: 'ilustrasi/A.png', ke: 'ilustrasi/asli/A.png', alasan: 'varian' }]), /catatan/);
+    assert.deepEqual(foto(), sebelum);
+  });
+
+  it('terapkan: galat pemulihan ikut dilaporkan', () => {
+    tulis('ilustrasi/A.png', 'a');
+    tulis('ilustrasi/B.png', 'b');
+    tulis('ilustrasi/C.png', 'c');
+    let n = 0;
+    const pindah = (a, b) => {
+      n++;
+      if (n >= 2) throw new Error(n === 2 ? 'gagal dua' : 'gagal pulih');
+      fs.renameSync(a, b);
+    };
+    assert.throws(
+      () => terapkan(akar, [
+        { dari: 'ilustrasi/A.png', ke: 'ilustrasi/asli/A.png', alasan: 'varian' },
+        { dari: 'ilustrasi/B.png', ke: 'ilustrasi/asli/B.png', alasan: 'varian' },
+      ], { pindah }),
+      (e) => e.message.includes('gagal dua') && e.message.includes('pemulihan gagal') && e.message.includes('gagal pulih'),
+    );
+  });
+
+  it('menolak path di luar folder aset', () => {
+    tulis('ilustrasi/A.png', 'a');
+    assert.throws(() => rencanakan(akar, slot, [{ folder: 'ilustrasi', nama: '../x.png', slot: 'adegan-01', tindakan: 'pakai' }], {}), /tidak valid/);
+    assert.throws(() => rencanakan(akar, slot, [{ folder: '..', nama: 'A.png', slot: null, tindakan: 'asli' }], {}), /tidak valid/);
+    assert.throws(() => rencanakan(akar, slot, [{ folder: 'ilustrasi', nama: 'a\\b.png', slot: null, tindakan: 'asli' }], {}), /tidak valid/);
+    const luar = path.join(path.dirname(akar), `luar-${path.basename(akar)}.png`);
+    const sebelum = foto();
+    assert.throws(() => terapkan(akar, [{ dari: 'ilustrasi/A.png', ke: `../${path.basename(luar)}`, alasan: 'varian' }]), /luar folder aset/);
+    assert.throws(() => terapkan(akar, [{ dari: '../etc.txt', ke: 'ilustrasi/asli/A.png', alasan: 'varian' }]), /luar folder aset/);
+    assert.equal(fs.existsSync(luar), false);
+    assert.deepEqual(foto(), sebelum);
+  });
+});

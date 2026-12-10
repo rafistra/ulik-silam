@@ -8,7 +8,13 @@ const FOLDER = ['ilustrasi', 'narasi', 'narasi/dialog', 'musik', 'sfx'];
 const MEDIA = (n) => JENIS_GAMBAR.test(n) || JENIS_KLIP.test(n) || JENIS_AUDIO.test(n);
 const DIR_CATATAN = '_rapikan';
 const dua = (n) => String(n).padStart(2, '0');
-const abs = (akar, rel) => path.join(akar, ...rel.split('/'));
+/** Path absolut di dalam akar; melempar galat bila keluar dari akar. */
+const abs = (akar, rel) => {
+  const dasar = path.resolve(akar);
+  const r = path.resolve(dasar, ...String(rel).split('/'));
+  if (r !== dasar && !r.startsWith(dasar + path.sep)) throw new Error(`Path di luar folder aset: ${rel}`);
+  return r;
+};
 const catatan = (akar) => path.join(akar, DIR_CATATAN);
 const kunci = (rel) => rel.toLowerCase();
 const GALAT_BERUBAH = 'Folder berubah sejak dipindai; pindai ulang.';
@@ -154,6 +160,9 @@ export function rencanakan(akar, slot, keputusan, terisi = {}) {
     return calon;
   };
 
+  for (const k of keputusan) {
+    if (!FOLDER.includes(k.folder) || typeof k.nama !== 'string' || !k.nama || /[\\/]/.test(k.nama) || k.nama === '..' || k.nama === '.') throw new Error(`Berkas tidak valid: ${k.folder}/${k.nama}`);
+  }
   const pakai = keputusan.filter((k) => k.tindakan === 'pakai');
   const perSlot = new Map();
   for (const k of pakai) {
@@ -226,29 +235,53 @@ const bersihkanKosong = (akar, rels) => {
   }
 };
 
+const gagalPulih = (akar, jadi, pindah) => {
+  const gagal = [];
+  for (const j of [...jadi].reverse()) {
+    try {
+      pindah(abs(akar, j.ke), abs(akar, j.dari));
+    } catch (e) {
+      gagal.push(`${j.ke} -> ${j.dari}: ${e.message}`);
+    }
+  }
+  return gagal.length ? `; pemulihan gagal: ${gagal.join('; ')}` : '';
+};
+
 export function terapkan(akar, langkah, { pindah = fs.renameSync } = {}) {
+  for (const l of langkah) {
+    abs(akar, l.dari);
+    abs(akar, l.ke);
+  }
   const jadi = [];
   for (const l of langkah) {
     try {
       fs.mkdirSync(path.dirname(abs(akar, l.ke)), { recursive: true });
       if (fs.existsSync(abs(akar, l.ke))) throw new Error('tujuan sudah ada');
       pindah(abs(akar, l.dari), abs(akar, l.ke));
-      jadi.push({ ...l, mtimeMs: fs.statSync(abs(akar, l.ke)).mtimeMs });
+      const j = { ...l, mtimeMs: null };
+      jadi.push(j);
+      j.mtimeMs = fs.statSync(abs(akar, l.ke)).mtimeMs;
     } catch (e) {
-      for (const j of [...jadi].reverse()) fs.renameSync(abs(akar, j.ke), abs(akar, j.dari));
+      const pulih = gagalPulih(akar, jadi, pindah);
       bersihkanKosong(akar, [...jadi.map((j) => j.ke), l.ke]);
-      throw new Error(`Gagal memindah ${l.dari} ke ${l.ke}: ${e.message}`);
+      throw new Error(`Gagal memindah ${l.dari} ke ${l.ke}: ${e.message}${pulih}`);
     }
   }
   const waktu = new Date().toISOString();
   const nama = `${waktu.replace(/[:.]/g, '-')}.json`;
-  tulisJson(path.join(catatan(akar), nama), { waktu, langkah: jadi, diurungkan: false });
+  try {
+    tulisJson(path.join(catatan(akar), nama), { waktu, langkah: jadi, diurungkan: false });
+  } catch (e) {
+    const pulih = gagalPulih(akar, jadi, pindah);
+    bersihkanKosong(akar, jadi.map((j) => j.ke));
+    throw new Error(`Gagal menulis catatan rapikan: ${e.message}${pulih}`);
+  }
   return { log: nama };
 }
 
 const POLA_LOG = /^\d{4}-\d{2}-\d{2}T[\d-]+Z\.json$/;
 
-export function urungkan(akar) {
+export function urungkan(akar, { pindah = fs.renameSync } = {}) {
   let nama = null;
   let log = null;
   try {
@@ -263,19 +296,37 @@ export function urungkan(akar) {
     }
   } catch {}
   if (!log) return { jumlah: 0 };
-  for (const l of log.langkah) {
-    let st;
-    try {
-      st = fs.statSync(abs(akar, l.ke));
-    } catch {
-      throw new Error(`Tidak bisa diurungkan: ${l.ke} sudah tidak ada.`);
-    }
-    if (l.mtimeMs !== undefined && st.mtimeMs !== l.mtimeMs) throw new Error(`Tidak bisa diurungkan: ${l.ke} sudah berubah.`);
-    if (fs.existsSync(abs(akar, l.dari))) throw new Error(`Tidak bisa diurungkan: ${l.dari} sudah terisi lagi.`);
-  }
+  // Validasi sebelum memindah, dalam urutan pembalikan: tujuan yang dikosongkan langkah berikutnya dianggap kosong.
+  const kosong = new Set();
+  const terisiLagi = new Set();
   for (const l of [...log.langkah].reverse()) {
-    fs.mkdirSync(path.dirname(abs(akar, l.dari)), { recursive: true });
-    fs.renameSync(abs(akar, l.ke), abs(akar, l.dari));
+    const ke = abs(akar, l.ke);
+    const dari = abs(akar, l.dari);
+    if (!terisiLagi.has(kunci(ke))) {
+      let st;
+      try {
+        st = fs.statSync(ke);
+      } catch {
+        throw new Error(`Tidak bisa diurungkan: ${l.ke} sudah tidak ada.`);
+      }
+      if (l.mtimeMs != null && st.mtimeMs !== l.mtimeMs) throw new Error(`Tidak bisa diurungkan: ${l.ke} sudah berubah.`);
+    }
+    if (terisiLagi.has(kunci(dari)) || (fs.existsSync(dari) && !kosong.has(kunci(dari)))) throw new Error(`Tidak bisa diurungkan: ${l.dari} sudah terisi lagi.`);
+    kosong.add(kunci(ke));
+    terisiLagi.delete(kunci(ke));
+    terisiLagi.add(kunci(dari));
+    kosong.delete(kunci(dari));
+  }
+  const jadi = [];
+  for (const l of [...log.langkah].reverse()) {
+    try {
+      fs.mkdirSync(path.dirname(abs(akar, l.dari)), { recursive: true });
+      pindah(abs(akar, l.ke), abs(akar, l.dari));
+      jadi.push({ dari: l.ke, ke: l.dari });
+    } catch (e) {
+      const pulih = gagalPulih(akar, jadi, pindah);
+      throw new Error(`Gagal mengurungkan ${l.ke} ke ${l.dari}: ${e.message}${pulih}`);
+    }
   }
   bersihkanKosong(akar, log.langkah.map((l) => l.ke));
   tulisJson(path.join(catatan(akar), nama), { ...log, diurungkan: true });
