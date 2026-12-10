@@ -23,3 +23,7 @@ export const tampilLabel = (g: Gabungan | null): boolean => !g || g.label;
 export const sembunyikanSebelumnya = (g: Gabungan | null): boolean => g?.posisi === 'tengah' || g?.posisi === 'akhir';
 
 export const masukPelan = (g: Gabungan | null): boolean => sembunyikanSebelumnya(g);
+
+/** Kartu bab antarbagian: 2 detik (frame) dan frame pudar masuk/keluar. */
+export const DURASI_BAB = 60;
+export const PUDAR_BAB = 9;

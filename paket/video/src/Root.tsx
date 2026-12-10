@@ -4,6 +4,8 @@ import { pasangData, type DataVideo } from './data/pasang';
 import { hitungDurasiNarasi } from './lib/durasi';
 import { hitungLini } from './lib/lini';
 import { KANVAS } from './lib/merek';
+import { KartuBab, type PropsBab } from './KartuBab';
+import { DURASI_BAB } from './lib/gabungan';
 import { Sampul } from './Sampul';
 import { POSISI_BAWAAN } from './lib/sampul';
 import { LembarIkon } from './peta/LembarIkon';
@@ -14,6 +16,8 @@ const mmss = (d: number) => `${Math.floor(d / 60)}:${(d % 60).toFixed(1).padStar
 
 // Props bawaan kosong; data proyek selalu dikirim lewat --props (lihat paket/video/render.mjs) atau Player katalog.
 const KOSONG = { data: null as unknown as DataVideo, durasiNarasi: [] } as PropsVideo;
+
+const BAB_BAWAAN: PropsBab = { akun: 'ulik-silam', penanda: 'Bagian 2 dari 5', judul: 'Judul Bab', keterangan: 'Keterangan', basisFont: null };
 
 const metadataVideo: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
   if (!props.data) throw new Error('Data proyek belum dikirim. Jalankan lewat: node paket/video/render.mjs <slug> (atau --studio).');
@@ -35,6 +39,7 @@ const metadataStill: CalculateMetadataFunction<{ data: DataVideo }> = async ({ p
 export const Root: React.FC = () => (
   <>
     <Composition id="VideoUlikSilam" component={Video} width={KANVAS.lebar} height={KANVAS.tinggi} fps={KANVAS.fps} durationInFrames={1} defaultProps={KOSONG} calculateMetadata={metadataVideo} />
+    <Composition id="KartuBab" component={KartuBab} width={KANVAS.lebar} height={KANVAS.tinggi} fps={KANVAS.fps} durationInFrames={DURASI_BAB} defaultProps={BAB_BAWAAN} />
     <Still id="Sampul" component={Sampul} width={KANVAS.lebar} height={KANVAS.tinggi} defaultProps={{ data: KOSONG.data, platform: 'youtube' as const, posisi: POSISI_BAWAAN }} calculateMetadata={metadataStill} />
     <Still id="LembarIkon" component={LembarIkon} width={KANVAS.lebar} height={KANVAS.tinggi} defaultProps={{ data: KOSONG.data }} calculateMetadata={metadataStill} />
   </>
