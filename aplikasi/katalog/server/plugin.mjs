@@ -4,6 +4,7 @@ import path from 'node:path';
 import { spawn, spawnSync } from 'node:child_process';
 import * as data from './data.mjs';
 import { buatPenjalan, skemaAlat } from './alat.mjs';
+import { buatPemeriksa, perintahClaude } from './claude.mjs';
 import { siapkan } from '../../../paket/video/siapkan.mjs';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
@@ -136,6 +137,11 @@ export default function katalogPlugin() {
     });
     return t;
   };
+  const periksa = buatPemeriksa({
+    siarkan,
+    cwd: data.AKAR,
+    perintah: () => perintahClaude({ akarAset: data.asetDir(), akarRepo: data.AKAR }),
+  });
   const alat = buatPenjalan({ akar: data.AKAR, siarkan, slugProyek: data.slugProyek, sesudah: () => data.bersihkanSimpanan() });
   let tunda = null;
   const kabari = (berkas) => {
@@ -216,6 +222,41 @@ export default function katalogPlugin() {
               return kirimJson(res, 200, t);
             } catch (e) {
               return kirimJson(res, 400, { galat: e.message });
+            }
+          }
+          const mc = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/rapikan\/claude(\/batal)?$/);
+          if (mc && req.method === 'POST') {
+            const d = data.pindaiRapikan(mc[1]);
+            if (!d) return kirimJson(res, 404, { galat: 'Proyek tidak ditemukan' });
+            if (mc[2]) return kirimJson(res, 200, { ok: periksa.batal(mc[1]) });
+            try {
+              const body = await bacaBody(req);
+              const r = data.rapikanProyek(mc[1]);
+              if (!d.didukung || !r?.akarAset) return kirimJson(res, 400, { galat: 'Proyek ini tidak punya folder aset yang bisa diperiksa.' });
+              if (!d.konsepTerbaca) return kirimJson(res, 400, { galat: 'Konsep proyek belum terbaca.' });
+              if (!Array.isArray(body.berkas) || !body.berkas.length || body.berkas.some((b) => typeof b !== 'string')) return kirimJson(res, 400, { galat: 'Daftar berkas tidak valid.' });
+              const ada = new Map(d.berkas.map((b) => [`${b.folder}/${b.nama}`, b]));
+              const berkasSah = new Map();
+              for (const rel of body.berkas) {
+                const b = ada.get(rel);
+                if (!b || b.folder !== 'ilustrasi' || !/\.(png|jpe?g|webp)$/i.test(b.nama)) return kirimJson(res, 400, { galat: `Hanya gambar di folder ilustrasi yang bisa diperiksa: ${rel}` });
+                berkasSah.set(path.join(r.akarAset, b.folder, b.nama), { folder: b.folder, nama: b.nama });
+              }
+              const diperiksa = new Set(body.berkas);
+              const pembanding = d.berkas
+                .filter((b) => b.folder === 'ilustrasi' && /\.(png|jpe?g|webp)$/i.test(b.nama) && !diperiksa.has(`${b.folder}/${b.nama}`) && /^(lembar-|adegan-\d{2}\.)/i.test(b.nama))
+                .map((b) => path.join(r.akarAset, b.folder, b.nama));
+              periksa.mulai({
+                slug: mc[1],
+                akarAset: r.akarAset,
+                konsepPath: path.join(data.AKAR, 'proyek', mc[1], 'KONSEP.md'),
+                slot: d.slot,
+                berkasSah,
+                pembanding,
+              });
+              return kirimJson(res, 200, { ok: true });
+            } catch (e) {
+              return kirimJson(res, e.status || 400, { galat: e.message });
             }
           }
           const mr = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/rapikan(\/urungkan|\/abaikan)?$/);
