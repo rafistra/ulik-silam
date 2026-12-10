@@ -147,7 +147,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
     setPilih({});
     setCentangGrup({});
     setClaudeUsulan({});
-    setClaude(null);
+    setClaude((c) => (c?.status === 'jalan' ? c : null));
     muatR();
   };
 
@@ -160,13 +160,13 @@ export default function RapikanAset({ slug, muatUlang, data }) {
         const h = await kirim(`/api/proyek/${slug}/rapikan`, { keputusan: rencana.keputusan }, 'POST');
         jumlah += h.jumlah;
         tur = h.turunan;
+        setTurunan(tur && (tur.narasi || tur.dialog) ? tur : null);
       }
       if (rencana.abaikan.length) {
         await kirim(`/api/proyek/${slug}/rapikan/abaikan`, { berkas: rencana.abaikan }, 'POST');
         jumlah += rencana.abaikan.length;
       }
       toast(`Rapikan disimpan: ${jumlah} perubahan.`);
-      setTurunan(tur && (tur.narasi || tur.dialog) ? tur : null);
     } catch (e) {
       toast(e.message);
     } finally {
@@ -175,9 +175,12 @@ export default function RapikanAset({ slug, muatUlang, data }) {
       setPilih({});
       setCentangGrup({});
       setClaudeUsulan({});
-      await muatR();
-      muatUlang?.();
-      setSibuk(false);
+      try {
+        await muatR();
+        muatUlang?.();
+      } finally {
+        setSibuk(false);
+      }
     }
   };
 
@@ -388,7 +391,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
           <button type="button" className="utama" disabled={!bisaTulis || sibuk || claudeJalan || !jumlahAksi} onClick={simpan} title={alasanNonaktif || (claudeJalan ? 'Tunggu pemeriksaan Claude selesai' : undefined)}>
             Simpan {jumlahAksi ? `${jumlahAksi} ` : ''}yang tercentang
           </button>
-          <button type="button" onClick={pindai} disabled={sibuk}>
+          <button type="button" onClick={pindai} disabled={sibuk || claudeJalan}>
             Pindai ulang
           </button>
           <button
