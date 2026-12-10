@@ -1,0 +1,33 @@
+{
+  "id": "ibu-muda-1998",
+  "jenis": "tokoh",
+  "judul": "Ibu Muda 1998",
+  "versi": 1,
+  "status": "draf",
+  "era": "1998",
+  "wilayah": "Surabaya",
+  "tokoh": [
+    "Ibu Muda 1998"
+  ],
+  "file": [
+    "ibu-muda-1998.jpg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Kaus blus merah muda pudar, rok hijau tua selutut, sandal plastik putih, kain gendongan batik cokelat-krem bermotif sulur, buntalan kain dan tas plastik anyaman bergaris",
+      "pilihan": "Istri buruh yang baru diusir dari kontrakan",
+      "sumber": "Busana sama dengan perempuan muda Rungkut (Puspitaningrum & Riawanti 2005 (https://www.neliti.com/publications/523/ojo-njawil-ojo-nyaduk-hubungan-sosial-buruh-dalam-komuniti-rungkut-lor-surabaya)); gendongan dan tas tafsir",
+      "status": "Tafsir"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-20-tahun",
+      "berkas": "ilustrasi/lembar/ibu-muda-1998.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-20-tahun"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ningsih-1998",
+  "jenis": "tokoh",
+  "judul": "Ningsih 1998",
+  "versi": 1,
+  "status": "draf",
+  "era": "1998",
+  "wilayah": "Surabaya",
+  "tokoh": [
+    "Ningsih 1998"
+  ],
+  "file": [
+    "ningsih-1998.jpg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Kemeja kerja biru muda lengan pendek berkantong dua, rok A-line biru tua selutut, sandal jepit hitam, tas denim pudar, jam plastik murah, rambut kuncir rendah, tanpa riasan",
+      "pilihan": "Buruh pabrik muda; seragam polos tanpa logo",
+      "sumber": "Perempuan muda Rungkut bergaun selutut dengan blus (Puspitaningrum & Riawanti 2005 (https://www.neliti.com/publications/523/ojo-njawil-ojo-nyaduk-hubungan-sosial-buruh-dalam-komuniti-rungkut-lor-surabaya), hlm. 72–73); warna dan potongan seragam tafsir",
+      "status": "Tafsir"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-20-tahun",
+      "berkas": "ilustrasi/lembar/ningsih-1998.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-20-tahun"
+  ]
+}

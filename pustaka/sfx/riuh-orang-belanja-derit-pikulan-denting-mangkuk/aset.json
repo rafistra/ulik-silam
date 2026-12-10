@@ -1,0 +1,21 @@
+{
+  "id": "riuh-orang-belanja-derit-pikulan-denting-mangkuk",
+  "jenis": "sfx",
+  "judul": "Riuh orang belanja, derit pikulan, denting mangkuk",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-03-riuh-orang-belanja-derit-pikulan-denting-mangkuk.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-20-tahun",
+      "berkas": "sfx/asli/sfx-03-riuh-orang-belanja-derit-pikulan-denting-mangkuk.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-20-tahun"
+  ]
+}

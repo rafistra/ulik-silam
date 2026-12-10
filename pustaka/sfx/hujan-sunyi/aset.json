@@ -1,0 +1,21 @@
+{
+  "id": "hujan-sunyi",
+  "jenis": "sfx",
+  "judul": "Hujan, sunyi",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-08-hujan-sunyi.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-20-tahun",
+      "berkas": "sfx/asli/sfx-08-hujan-sunyi.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-20-tahun"
+  ]
+}

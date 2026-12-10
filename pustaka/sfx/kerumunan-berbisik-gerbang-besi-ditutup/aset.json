@@ -1,0 +1,21 @@
+{
+  "id": "kerumunan-berbisik-gerbang-besi-ditutup",
+  "jenis": "sfx",
+  "judul": "Kerumunan berbisik, gerbang besi ditutup",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-02-kerumunan-berbisik-gerbang-besi-ditutup.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-20-tahun",
+      "berkas": "sfx/asli/sfx-02-kerumunan-berbisik-gerbang-besi-ditutup.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-20-tahun"
+  ]
+}

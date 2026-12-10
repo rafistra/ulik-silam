@@ -1,0 +1,33 @@
+{
+  "id": "sumirah-1998",
+  "jenis": "tokoh",
+  "judul": "Sumirah 1998",
+  "versi": 1,
+  "status": "draf",
+  "era": "1998",
+  "wilayah": "Surabaya",
+  "tokoh": [
+    "Sumirah 1998"
+  ],
+  "file": [
+    "sumirah-1998.jpg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Lembar baru dari acuan wajah `Sumirah 1980`; beruban, sedikit bungkuk di bahu kanan; kebaya kutubaru hijau zaitun pudar, jarik batik cokelat gaya Sendang Lamongan, selendang krem sebagai alas pikulan",
+      "pilihan": "Delapan belas tahun kemudian, busana yang sama dengan bagian 1–4 tetapi lebih tua",
+      "sumber": "Kebaya dan jarik busana perempuan Surabaya hingga 1980-an (Umma, Unair 2016 (https://repository.unair.ac.id/56389/12/KKB_KK-2_FS_SEJ_29_16_Umm_m.pdf)); kesinambungan seri",
+      "status": "Tafsir"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-20-tahun",
+      "berkas": "ilustrasi/lembar/sumirah-1998.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-20-tahun"
+  ]
+}

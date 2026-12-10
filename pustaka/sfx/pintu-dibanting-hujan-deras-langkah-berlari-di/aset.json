@@ -1,0 +1,21 @@
+{
+  "id": "pintu-dibanting-hujan-deras-langkah-berlari-di",
+  "jenis": "sfx",
+  "judul": "Pintu dibanting, hujan deras, langkah berlari di genangan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-12-pintu-dibanting-hujan-deras-langkah-berlari-di-genangan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-20-tahun",
+      "berkas": "sfx/asli/sfx-12-pintu-dibanting-hujan-deras-langkah-berlari-di-genangan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-20-tahun"
+  ]
+}

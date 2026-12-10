@@ -1,0 +1,21 @@
+{
+  "id": "langkah-pelan-radio-jauh-anak-anak-bermain",
+  "jenis": "sfx",
+  "judul": "Langkah pelan, radio jauh, anak-anak bermain",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya",
+  "file": [
+    "sfx-05-langkah-pelan-radio-jauh-anak-anak-bermain.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-20-tahun",
+      "berkas": "sfx/asli/sfx-05-langkah-pelan-radio-jauh-anak-anak-bermain.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-20-tahun"
+  ]
+}
