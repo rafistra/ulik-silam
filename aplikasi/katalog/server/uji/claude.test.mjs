@@ -68,6 +68,8 @@ describe('perintahClaude', () => {
   it('bukan win32: claude tanpa shell; --add-dir hanya bila aset di luar repo', () => {
     const di = perintahClaude({ akarAset: path.join(akarRepo, 'aset', 'proyek', 'x'), akarRepo, platform: 'linux' });
     assert.deepEqual(di, { prog: 'claude', args: dasar, shell: false });
+    const proyekLuar = perintahClaude({ akarAset: path.resolve('/lain/proyek-x'), akarRepo, platform: 'linux' });
+    assert.deepEqual(proyekLuar.args.slice(-2), ['--add-dir', path.resolve('/lain/proyek-x')]);
     const luar = perintahClaude({ akarAset: path.resolve('/data/aset'), akarRepo, platform: 'linux' });
     assert.deepEqual(luar.args, [...dasar, '--add-dir', path.resolve('/data/aset')]);
   });
@@ -124,7 +126,7 @@ describe('pemeriksa tugas', () => {
     const peristiwa = [];
     const pem = buatPemeriksa({
       siarkan: (n, i) => peristiwa.push([n, i]),
-      perintah: (slotId = 'adegan-01') => ({ prog: process.execPath, args: [PALSU, slotId, '5000'], shell: false }),
+      perintah: () => ({ prog: process.execPath, args: [PALSU, 'adegan-01', '5000'], shell: false }),
       cwd: process.cwd(),
       ...opsi,
     });
@@ -177,6 +179,22 @@ describe('pemeriksa tugas', () => {
     const akhir = await selesai();
     assert.equal(akhir.status, 'gagal');
     assert.equal(akhir.pesan, 'Claude Code tidak ditemukan. Pasang dan masuk dengan `claude` di terminal.');
+  });
+
+  it('jalankan melempar sinkron: gagal dengan pesan aslinya', async () => {
+    const { pem, selesai } = buat({ jalankan: () => { throw new Error('spawn rusak'); } });
+    mulai(pem, bahan(1));
+    const akhir = await selesai();
+    assert.equal(akhir.status, 'gagal');
+    assert.match(akhir.pesan, /spawn rusak/);
+  });
+
+  it('perintah menerima akarAset proyek', async () => {
+    const dapat = [];
+    const { pem, selesai } = buat({ perintah: (a) => { dapat.push(a); return { prog: process.execPath, args: [PALSU], shell: false }; } });
+    mulai(pem, bahan(1));
+    await selesai();
+    assert.deepEqual(dapat, ['C:/aset']);
   });
 
   it('tugas kedua untuk proyek yang sama ditolak; batal menghentikan', async () => {

@@ -140,7 +140,7 @@ export default function katalogPlugin() {
   const periksa = buatPemeriksa({
     siarkan,
     cwd: data.AKAR,
-    perintah: () => perintahClaude({ akarAset: data.asetDir(), akarRepo: data.AKAR }),
+    perintah: (akarAset) => perintahClaude({ akarAset, akarRepo: data.AKAR }),
   });
   const alat = buatPenjalan({ akar: data.AKAR, siarkan, slugProyek: data.slugProyek, sesudah: () => data.bersihkanSimpanan() });
   let tunda = null;

@@ -150,16 +150,17 @@ export function buatPemeriksa({ siarkan, perintah, cwd, jalankan = spawn, batasM
       let err = '';
       let waktuHabis = false;
       let sudah = false;
+      let timer = null;
       const akhir = (h) => { if (!sudah) { sudah = true; clearTimeout(timer); t.anak = null; selesai(h); } };
-      const p = perintah();
+      const p = perintah(t.akarAset);
       let anak;
       try {
         anak = jalankan(p.prog, p.args, { cwd, env: env(), shell: !!p.shell, windowsHide: true, stdio: ['pipe', 'pipe', 'pipe'] });
       } catch (e) {
-        return akhir({ galat: e.code === 'ENOENT' ? PESAN_TIDAK_ADA : e.message, tidakAda: e.code === 'ENOENT' });
+        return akhir({ galat: e.message });
       }
       t.anak = anak;
-      const timer = setTimeout(() => { waktuHabis = true; matikan(anak); }, batasMs);
+      timer = setTimeout(() => { waktuHabis = true; matikan(anak); }, batasMs);
       anak.stdout?.on('data', (d) => { out += d; });
       anak.stderr?.on('data', (d) => { err += d; });
       anak.stdin?.on('error', () => {});
@@ -211,7 +212,7 @@ export function buatPemeriksa({ siarkan, perintah, cwd, jalankan = spawn, batasM
     tugas,
     mulai(konfig) {
       if (tugas.has(konfig.slug)) throw Object.assign(new Error(PESAN_MASIH_JALAN), { status: 409 });
-      const t = { slug: konfig.slug, kelompok: 0, total: 0, usulan: [], batal: false, anak: null };
+      const t = { slug: konfig.slug, akarAset: konfig.akarAset, kelompok: 0, total: 0, usulan: [], batal: false, anak: null };
       tugas.set(konfig.slug, t);
       jalankanSemua(t, konfig).catch((e) => { tugas.delete(t.slug); kirim(t, 'gagal', e.message); });
     },
