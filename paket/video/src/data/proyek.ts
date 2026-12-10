@@ -1,6 +1,7 @@
 // Data proyek yang sedang dirender. Diisi saat render lewat pasangData() (src/data/pasang.ts) dari props;
 // isinya disiapkan paket/video/siapkan.mjs dari KONSEP.md, setelan.json, dan berkas aset.
 import type { Akun, NamaLapisan } from '../lib/merek';
+import type { Gabungan } from '../lib/gabungan';
 
 export type JenisCerita = 'Legenda' | 'Urban Legend' | 'Kisah Nyata' | 'Rekaan';
 
@@ -31,6 +32,8 @@ export interface DataProyek {
   /** Ulik Malam: kartu penutup Bersambung atau Jejak; null di Ulik Silam (memakai `ulikan`). */
   kartuPenutup: { jenis: 'Bersambung' | 'Jejak'; teks: string; sumber: string } | null;
   suara: { model: string; voice: string; stability: string; arahanBabak: Record<string, string> };
+  /** Mode gabungan seri (bagian dirender untuk disambung); null/tidak ada = render normal. */
+  gabungan?: Gabungan | null;
 }
 
 export let JUDUL = '';
@@ -48,6 +51,7 @@ export let SERI: DataProyek['seri'] = null;
 export let JENIS_CERITA: DataProyek['jenisCerita'] = null;
 export let KATA_KUNCI: DataProyek['kataKunci'] = null;
 export let KARTU_PENUTUP: DataProyek['kartuPenutup'] = null;
+export let GABUNGAN: Gabungan | null = null;
 export let SUARA: DataProyek['suara'] = { model: 'Eleven v3', voice: '', stability: '', arahanBabak: {} };
 
 export function pasangProyek(d: DataProyek) {
@@ -67,4 +71,5 @@ export function pasangProyek(d: DataProyek) {
   KATA_KUNCI = d.kataKunci ?? null;
   KARTU_PENUTUP = d.kartuPenutup ?? null;
   SUARA = d.suara;
+  GABUNGAN = d.gabungan ?? null;
 }

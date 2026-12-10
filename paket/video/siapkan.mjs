@@ -439,9 +439,9 @@ const WARNA_BAWAAN = {
 /**
  * Siapkan props `data` untuk satu proyek.
  * @param {string} slug
- * @param {{ basis?: string|null, basisFont?: string|null }} opsi  basis = awalan URL aset (katalog); kosong = staticFile.
+ * @param {{ basis?: string|null, basisFont?: string|null, gabungan?: {posisi: 'awal'|'tengah'|'akhir', label: boolean}|null }} opsi  basis = awalan URL aset (katalog); kosong = staticFile. gabungan = mode video gabungan seri.
  */
-export function siapkan(slug, { basis = null, basisFont = null } = {}) {
+export function siapkan(slug, { basis = null, basisFont = null, gabungan = null } = {}) {
   const folder = path.join(AKAR, 'proyek', slug);
   const konsepMd = fs.readFileSync(path.join(folder, 'KONSEP.md'), 'utf8').replace(/\r\n/g, '\n');
   const k = uraiKonsep(konsepMd);
@@ -485,6 +485,7 @@ export function siapkan(slug, { basis = null, basisFont = null } = {}) {
     aset.sampul = {};
   }
   d.proyek.judulSampul = judulSampul;
+  d.proyek.gabungan = gabungan;
   // Posisi gambar per platform (`sampul.tiktok`, `sampul.youtube`: {x, y, skala}); tidak ada = bawaan. Dijepit sama dengan src/lib/sampul.ts.
   const posisi = Object.fromEntries(['tiktok', 'youtube'].map((pl) => [pl, jepitPosisi(pilih[pl])]));
   const sampul = { adegan: adeganSampul, judul: judulSampul, bawaan, adaKhusus: bawaan.adegan === 'khusus', posisi };

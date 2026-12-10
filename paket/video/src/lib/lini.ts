@@ -1,6 +1,8 @@
 // Lini waktu video: adegan (durasi dari rekaman narasi), kartu akhir (Ulik Silam: kartu Ulikan; Ulik Malam: kartu penutup).
 import { ADEGAN, KANVAS, KARTU } from './merek';
 import { ADEGAN_TERPAKAI, type AdeganTerpakai } from './data';
+import { GABUNGAN } from '../data/proyek';
+import { masukPelan, PUDAR_GABUNGAN, ujungGabungan } from './gabungan';
 import { GELAP_SESUDAH, KEJUTAN, SISIP_JEDA } from '../data/setelan';
 
 /** Jeda sisipan dalam frame: `pada` dihitung dari awal rekaman narasi adegan (tanpa geseran jeda sebelumnya). */
@@ -63,12 +65,16 @@ export interface AdeganLini extends AdeganTerpakai {
   /** `langsung` = adegan pertama: tampil penuh sejak frame 0 (tanpa pembuka, sejak Oktober 2026). */
   masuk: 'langsung' | 'crossfade' | 'latar';
   keluar: 'crossfade' | 'latar' | 'kartu';
+  /** Mode gabungan tanpa kartu: frame pudar keluar ke latar pada adegan terakhir. */
+  pudarKeluar?: number;
 }
 
 export interface Lini {
   adegan: AdeganLini[];
   kartuMulai: number;
   total: number;
+  /** false di mode gabungan awal/tengah: tidak ada kartu akhir. */
+  adaKartu: boolean;
 }
 
 const f = (detik: number) => Math.round(detik * KANVAS.fps);
@@ -117,15 +123,20 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
     return x;
   });
   const kartuMulai = t;
-  const total = t + KARTU.durasi;
+  const { total, adaKartu } = ujungGabungan(t, KARTU.durasi, GABUNGAN);
   adegan.forEach((a, i) => {
     const sebelum = adegan[i - 1];
     const sesudah = adegan[i + 1];
-    if (!sebelum) a.masuk = 'langsung';
+    if (!sebelum) a.masuk = masukPelan(GABUNGAN) ? 'latar' : 'langsung';
     else if (sebelum.babak === a.babak) a.masuk = 'crossfade';
     if (!sesudah) {
-      a.keluar = 'kartu';
       a.kbAkhir = total;
+      if (adaKartu) a.keluar = 'kartu';
+      else {
+        a.keluar = 'latar';
+        a.vAkhir = total;
+        a.pudarKeluar = PUDAR_GABUNGAN;
+      }
     } else if (sesudah.babak === a.babak) {
       a.keluar = 'crossfade';
       // ilustrasi ditahan di bawah adegan berikutnya selama crossfade
@@ -146,5 +157,5 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
     a.vMulai = a.muncul;
     a.masuk = 'langsung';
   });
-  return { adegan, kartuMulai, total };
+  return { adegan, kartuMulai, total, adaKartu };
 }
