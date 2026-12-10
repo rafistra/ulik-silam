@@ -194,11 +194,11 @@ Proyek gabungan: `proyek/<slug>/proyek.yaml` dengan `format: Gabungan`, `akun`, 
 **Files:**
 - Modify: `scripts/buat-status.py` (batas Aset/Rakit & render tidak menghitung `format: Gabungan`; kolom seri menampilkan `Gabungan · n bagian`/`n episode` untuk proyek gabungan)
 - Modify: `aplikasi/katalog/src/halaman/Papan.jsx:64` (hitungan batas `gabungan` menyaring `p.format !== 'Gabungan'`)
-- Modify: `aplikasi/katalog/server/data.mjs` (`detailProyek` mengembalikan `{slug, akun, meta, jenis: 'gabungan', konsep: null, gabunganMd: <isi GABUNGAN.md>}` untuk `meta.format === 'Gabungan'`)
+- Modify: `aplikasi/katalog/server/data.mjs` (`daftarProyek`: untuk `meta.format === 'Gabungan'`, `gambar` = `sampulRender(sumberBerkas(slug, meta))` bila ada, selain itu gambar kartu bagian pertama (`meta.bagian[0]`, aturan yang sama dengan proyek biasa); `detailProyek` mengembalikan `{slug, akun, meta, jenis: 'gabungan', konsep: null, gabunganMd: <isi GABUNGAN.md>}` untuk `meta.format === 'Gabungan'`)
 - Modify: `aplikasi/katalog/src/halaman/Konsep.jsx` (cabang `data.jenis === 'gabungan'`: daftar `meta.bagian` bertaut ke halaman proyeknya, isi `GABUNGAN.md` sebagai teks, dan perintah `npm run gabung -- <slug>` siap salin)
 
 - [ ] **Langkah 1:** Ubah ketiga berkas.
-- [ ] **Langkah 2:** Dengan proyek uji sementara dari Task 6 (tahap `Rakit & render`): `py -3 scripts/buat-status.py`, cek baris batas tidak bertambah dan proyek tampil dengan label gabungan; `npm run katalog`, buka Papan dan halaman proyek gabungan di browser pane: tidak ada galat konsol, tampilan cabang gabungan muncul. Hapus proyek uji dan jalankan ulang `buat-status.py`.
+- [ ] **Langkah 2:** Dengan proyek uji sementara dari Task 6 (tahap `Rakit & render`): `py -3 scripts/buat-status.py`, cek baris batas tidak bertambah dan proyek tampil dengan label gabungan; `npm run katalog`, buka Papan dan halaman proyek gabungan di browser pane: tidak ada galat konsol, tampilan cabang gabungan muncul, dan kartu Papan proyek gabungan bergambar (ilustrasi bagian pertama selama belum ada sampul gabungan). Hapus proyek uji dan jalankan ulang `buat-status.py`.
 - [ ] **Langkah 3:** Commit `feat: proyek gabungan di STATUS dan katalog`.
 
 ### Task 8: Dokumentasi dan uji kesamaan
