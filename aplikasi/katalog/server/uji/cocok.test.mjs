@@ -90,6 +90,17 @@ describe('cocokkan', () => {
     assert.equal(satu(b('ilustrasi', 'scene 7.png')).keyakinan, 'yakin');
     assert.equal(satu(b('ilustrasi', 'Screenshot 2026-12-11.png')).keyakinan, 'cek');
   });
+  it('shot di dalam kata screenshot bukan kata kunci', () => {
+    const u = satu(b('ilustrasi', 'Screenshot 3.png'));
+    assert.equal(u.keyakinan, 'tebakan');
+    assert.equal(u.slot, 'adegan-03');
+  });
+  it('angka tebakan ke slot terisi menjadi cek', () => {
+    const u = satu(b('ilustrasi', 'untitled 3.png'), { 'adegan-03': ['adegan-03.png'] });
+    assert.equal(u.slot, 'adegan-03');
+    assert.equal(u.keyakinan, 'cek');
+    assert.match(u.alasan, /slot sudah terisi/);
+  });
   it('awalan vo_NN hanya tebakan', () => {
     const u = satu(b('narasi', 'vo_07_calm_hari_keempat.mp3'));
     assert.equal(u.slot, 'narasi-07');

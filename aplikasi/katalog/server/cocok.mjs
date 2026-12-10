@@ -146,7 +146,7 @@ function petunjukIlustrasi(b, slot) {
     adaAdegan(n)
       ? { slot: `adegan-${dua(n)}`, keyakinan: 'yakin', alasan: `nomor adegan ${n} di nama (${dari})` }
       : { slot: null, keyakinan: 'cek', alasan: `nomor ${n} di nama, tetapi konsep tidak punya adegan ${n}` };
-  const kw = /(?:adegan|scene|slide|frame|shot)[\s-]*0*(\d{1,2})(?!\d)/.exec(nama);
+  const kw = /(?<![a-z])(?:adegan|scene|slide|frame|shot)[\s-]*0*(\d{1,2})(?!\d)/.exec(nama);
   if (kw) return hasil(Number(kw[1]), 'kata kunci');
   const tk = himpunan(nama);
   const tokoh = slot
