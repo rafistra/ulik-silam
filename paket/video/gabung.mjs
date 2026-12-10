@@ -104,9 +104,8 @@ const segmenMasihMutakhir = (i) => {
   return segmenMutakhir(fs.existsSync(segmen[i]) ? mtime(segmen[i]) : null, sumber);
 };
 
-if (opsi.bagian === true) gagal('--bagian butuh nomor: --bagian=N.');
-const pilihan = opsi.bagian ? Number(opsi.bagian) : null;
-if (pilihan != null && !(Number.isInteger(pilihan) && pilihan >= 1 && pilihan <= n)) gagal(`--bagian harus bilangan 1..${n}.`);
+const pilihan = opsi.bagian === undefined ? null : opsi.bagian === true || opsi.bagian === '' ? NaN : Number(opsi.bagian);
+if (pilihan !== null && !(Number.isInteger(pilihan) && pilihan >= 1 && pilihan <= n)) gagal(`--bagian butuh nomor bulat 1..${n}: --bagian=N.`);
 const sy = meta.sampul || {};
 if (sy.bagian && !daftarSlug.includes(sy.bagian)) gagal(`sampul.bagian (${sy.bagian}) harus salah satu bagian gabungan: ${daftarSlug.join(', ')}.`);
 
@@ -158,6 +157,7 @@ for (let i = 0; i < n; i++) {
     lapor('info', { pesan: `Bagian ${nn(i)} ${r.slug}: dilewati (masih mutakhir).` });
     continue;
   }
+  fs.rmSync(sidecar(i), { force: true }); // segmen sedang dirender ulang: sidecar lama tak boleh menemani .mkv setengah jadi
   const { data, lokasi } = siapkan(r.slug, { gabungan: { posisi: r.posisi, label: r.label } });
   const fileProps = path.join(cache, `props-${nn(i)}.json`);
   fs.writeFileSync(fileProps, JSON.stringify({ data, durasiNarasi: [] }));
