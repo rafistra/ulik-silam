@@ -18,6 +18,8 @@ export default function Kepala({ halaman }) {
   const { kanalTema, daftar, aktif, pilihAktif } = useKanal();
   const menu = menuAktif(halaman);
   const [panel, setPanel] = useState(null); // 'git' | 'tugas' | null: hanya satu yang terbuka
+  // Halaman detail memakai tema kanal objeknya; bila berbeda dari saringan kanal, sebutkan agar tidak membingungkan.
+  const beda = aktif !== 'semua' && kanalTema && kanalTema.id !== aktif;
   return (
     <header className="kepala">
       <Tautan className="merek" href="/" aria-label={`${kanalTema?.nama || 'Katalog'}, Beranda`}>
@@ -42,10 +44,17 @@ export default function Kepala({ halaman }) {
               </option>
             ))}
           </select>
+          {beda && (
+            <span className="catatan-kanal" title={`Saringan daftar: ${daftar.find((k) => k.id === aktif)?.nama || aktif}. Halaman ini milik ${kanalTema.nama}.`}>
+              halaman ini {kanalTema.nama}
+            </span>
+          )}
         </label>
         <Cari />
-        <PilTugas buka={panel === 'tugas'} setBuka={(b) => setPanel(b ? 'tugas' : null)} />
-        <PilGit buka={panel === 'git'} setBuka={(b) => setPanel(b ? 'git' : null)} />
+        <div className="status-kepala">
+          <PilTugas buka={panel === 'tugas'} setBuka={(b) => setPanel(b ? 'tugas' : null)} />
+          <PilGit buka={panel === 'git'} setBuka={(b) => setPanel(b ? 'git' : null)} />
+        </div>
         <Tautan href="/pengaturan" className="tombol-ikon" aria-label="Pengaturan" aria-current={menu === 'pengaturan' ? 'page' : undefined}>
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <circle cx="12" cy="12" r="3" />
@@ -235,9 +244,9 @@ function PilTugas({ buka, setBuka }) {
   };
   return (
     <Popover.Root open={buka} onOpenChange={setBuka}>
-      <Popover.Trigger className="pil-kepala">
+      <Popover.Trigger className="pil-kepala" aria-label={`${jalan.length} tugas berjalan`}>
         <i className="titik" aria-hidden="true" />
-        {jalan.length} tugas berjalan
+        {jalan.length} <span className="teks-pil">tugas berjalan</span>
       </Popover.Trigger>
       <Popover.Portal>
         <Popover.Positioner sideOffset={8} align="end">
@@ -292,11 +301,11 @@ function PilGit({ buka, setBuka }) {
   const perintah = [`git add ${tambahkan.map(kutip).join(' ')}`, 'git commit -m ""', 'git push'].join('\n');
   return (
     <Popover.Root open={buka} onOpenChange={setBuka}>
-      <Popover.Trigger className="pil-kepala">
+      <Popover.Trigger className={`pil-kepala${berkas.length ? '' : ' bersih'}`} aria-label={berkas.length ? `${berkas.length} berkas belum di-commit` : 'Tersimpan di git'}>
         {berkas.length ? (
           <>
             <i className="titik" aria-hidden="true" />
-            {berkas.length} belum di-commit
+            {berkas.length} <span className="teks-pil">belum di-commit</span>
           </>
         ) : (
           'Tersimpan di git'

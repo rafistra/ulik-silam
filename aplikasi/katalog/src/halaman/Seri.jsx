@@ -4,7 +4,7 @@ import { marked } from 'marked';
 import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
 import { useKanal, useTemaObjek, cocokKanal } from '../kanal.jsx';
 import { Tautan, pergi, useLokasi } from '../rute.jsx';
-import { idTahap, DialogKonfirmasi, KotakGalat, Kosong, Kerangka } from '../ui.jsx';
+import { idTahap, DialogKonfirmasi, KotakGalat, Kosong, Kerangka, Pegangan } from '../ui.jsx';
 import SeriRencana from './SeriRencana.jsx';
 import PanelAgen from './Agen.jsx';
 
@@ -449,9 +449,7 @@ function DetailSeri({ slug, agen }) {
                     else setUrutan(null);
                   }}
                 >
-                  <span className="pegangan" aria-hidden="true">
-                    {tayang(b) ? '·' : '≡'}
-                  </span>
+                  <Pegangan aktif={!tayang(b)} />
                   <span className="nomor">{i + 1}</span>
                   <div className="isi-antrean">
                     <span className="kecil redup">

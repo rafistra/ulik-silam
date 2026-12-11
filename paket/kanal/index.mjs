@@ -36,6 +36,7 @@ export function periksaKanal(k, idFolder, tokens) {
   if (tema) {
     if (!tema.mode?.gelap || !tema.mode?.terang) m.push('tema.mode wajib punya gelap dan terang');
     if (!tema.warna || typeof tema.warna !== 'object') m.push('tema.warna wajib objek');
+    if (tema.spasiKata != null && !/^-?\d*\.?\d+(em|px)$/.test(String(tema.spasiKata))) m.push('tema.spasiKata harus ukuran em atau px, misalnya "0.07em"');
     else for (const w of TOKEN_WAJIB) if (tema.warna[w] == null) m.push(`tema.warna.${w} wajib ada`);
     if (tokens && tema.mode) {
       const ada = (tokens.color?.themes || []).map((x) => x.id);
@@ -170,7 +171,7 @@ function lengkapi(k, tokens, akar) {
       gelap: k.logo?.gelap ? `/media/merek/${k.id}/logo/${k.logo.gelap}` : null,
       terang: k.logo?.terang ? `/media/merek/${k.id}/logo/${k.logo.terang}` : null,
     },
-    turunan: { warna, huruf, radius, cahaya, berkasHuruf: hurufMerek(akar, k.id, tokens), versiMerek: bacaVersi(akar, k.id) },
+    turunan: { warna, huruf, radius, cahaya, spasiKata: k.tema.spasiKata || null, berkasHuruf: hurufMerek(akar, k.id, tokens), versiMerek: bacaVersi(akar, k.id) },
   };
 }
 
@@ -204,6 +205,7 @@ export function cssTema(daftar) {
       `--font-karakter: ${k.turunan.huruf.karakter || k.turunan.huruf.display || 'Georgia, serif'};`,
       `--radius-sm: ${k.turunan.radius.sm}; --radius-md: ${k.turunan.radius.md}; --radius-lg: ${k.turunan.radius.lg};`,
       `--cahaya: ${k.turunan.cahaya || 'none'};`,
+      `--spasi-kata: ${k.turunan.spasiKata || 'normal'};`,
     ];
     baris.push(`[data-kanal='${k.id}'] { ${umum.join(' ')} }`);
     for (const mode of ['gelap', 'terang']) {

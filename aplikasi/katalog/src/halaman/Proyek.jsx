@@ -252,11 +252,11 @@ function Tabel({ hasil, q, aktif, cari, taksonomi, namaSeri, pindah }) {
                 <td>
                   <DaftarTaksonomi kanal={k} nilai={p.taksonomi} />
                 </td>
-                <td className="kecil">{p.format || '—'}</td>
+                <td className={`kecil${p.format ? '' : ' sel-kosong'}`}>{p.format || '—'}</td>
                 <td>
                   <span className="pil-tahap">{p.tahap}</span>
                 </td>
-                <td className="kecil">
+                <td className={`kecil${p.seri ? '' : ' sel-kosong'}`}>
                   {p.seri ? (
                     <Tautan href={`/seri/${p.seri}`} onClick={(e) => e.stopPropagation()}>
                       {namaSeri(p.seri)}
@@ -266,13 +266,17 @@ function Tabel({ hasil, q, aktif, cari, taksonomi, namaSeri, pindah }) {
                     '—'
                   )}
                 </td>
-                <td className="kecil angka-sel">{p.prioritas ?? '—'}</td>
-                <td className="kecil" title={tanggalLengkap(p.diubah)}>
+                <td className={`kecil angka-sel${p.prioritas == null ? ' sel-kosong' : ''}`} data-label="Prioritas">
+                  {p.prioritas ?? '—'}
+                </td>
+                <td className="kecil sel-diubah" title={tanggalLengkap(p.diubah)}>
                   {waktuRelatif(p.diubah)}
                 </td>
-                <td className="kecil angka-sel">{ribuan(p.views)}</td>
-                <td onClick={(e) => e.stopPropagation()}>
-                  <MenuPindahTahap proyek={p} onPilih={(t) => pindah(p, t)} />
+                <td className={`kecil angka-sel${p.views == null ? ' sel-kosong' : ''}`} data-label="Views">
+                  {ribuan(p.views)}
+                </td>
+                <td className="sel-aksi" onClick={(e) => e.stopPropagation()}>
+                  <MenuPindahTahap proyek={p} onPilih={(t) => pindah(p, t)} ikon />
                 </td>
               </tr>
             );

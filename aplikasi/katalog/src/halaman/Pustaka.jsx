@@ -80,9 +80,9 @@ export default function Pustaka() {
           })}
         </nav>
         <div className="bilah-saringan">
-          <div className="pilih-banyak" role="radiogroup" aria-label="Status">
+          <div className="pengalih" role="radiogroup" aria-label="Status">
             {STATUS.map(([id, label]) => (
-              <button key={id} type="button" role="radio" aria-checked={status === id} onClick={() => ubahKueri({ status: id, kartu: null })}>
+              <button key={id} type="button" role="radio" aria-checked={status === id} className={status === id ? 'aktif' : ''} onClick={() => ubahKueri({ status: id, kartu: null })}>
                 {label}
               </button>
             ))}
@@ -101,8 +101,16 @@ export default function Pustaka() {
               const g = gambar(a);
               const kanal = kanalKartu(a);
               return (
-                <button key={a.id} type="button" className={`kartu-pustaka${terpilih?.id === a.id ? ' aktif' : ''}`} aria-pressed={terpilih?.id === a.id} onClick={() => ubahKueri({ kartu: terpilih?.id === a.id ? null : a.id }, { ganti: false })}>
-                  <span className={`sampul-pustaka${g || !["musik", "sfx"].includes(a.jenis) ? "" : " audio"}`}>{g ? <img src={g.url} alt="" loading="lazy" /> : <span aria-hidden="true">{IKON[a.jenis] || '•'}</span>}</span>
+                <button key={a.id} type="button" className={`kartu-pustaka${g ? '' : ' tanpa-gambar'}${terpilih?.id === a.id ? ' aktif' : ''}`} aria-pressed={terpilih?.id === a.id} onClick={() => ubahKueri({ kartu: terpilih?.id === a.id ? null : a.id }, { ganti: false })}>
+                  {g ? (
+                    <span className="sampul-pustaka">
+                      <img src={g.url} alt="" loading="lazy" />
+                    </span>
+                  ) : (
+                    <span className="ikon-pustaka" aria-hidden="true">
+                      {IKON[a.jenis] || '•'}
+                    </span>
+                  )}
                   <span className="badan-pustaka">
                     <b>{a.judul || a.id}</b>
                     <span className="baris-label">

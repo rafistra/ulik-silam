@@ -164,10 +164,23 @@ export function usePindahTahap() {
 }
 
 /** Menu "Pindah tahap": tujuh tahap, tahap sekarang ditandai dan disabled. */
-export function MenuPindahTahap({ proyek, onPilih, label = 'Pindah tahap', kecil = true }) {
+export function MenuPindahTahap({ proyek, onPilih, label = 'Pindah tahap', kecil = true, ikon = false }) {
+  const pemicu = ikon ? (
+    <button type="button" className="tombol-ikon kecil" aria-label={`${label}: ${proyek.judul || proyek.slug}`} title={label} onClick={(e) => e.stopPropagation()} />
+  ) : (
+    <button type="button" className={kecil ? 'kecil' : ''} onClick={(e) => e.stopPropagation()} />
+  );
   return (
     <Menu.Root>
-      <Menu.Trigger render={<button type="button" className={kecil ? 'kecil' : ''} onClick={(e) => e.stopPropagation()} />}>{label}</Menu.Trigger>
+      <Menu.Trigger render={pemicu}>
+        {ikon ? (
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7" />
+          </svg>
+        ) : (
+          label
+        )}
+      </Menu.Trigger>
       <Menu.Portal>
         <Menu.Positioner sideOffset={6} align="end">
           <Menu.Popup className="menu-melayang">
@@ -180,6 +193,17 @@ export function MenuPindahTahap({ proyek, onPilih, label = 'Pindah tahap', kecil
         </Menu.Positioner>
       </Menu.Portal>
     </Menu.Root>
+  );
+}
+
+/** Pegangan seret (enam titik). Tanpa `aktif` hanya mengisi tempat agar baris tetap sejajar. */
+export function Pegangan({ aktif = true }) {
+  return (
+    <span className={`pegangan${aktif ? '' : ' mati'}`} aria-hidden="true">
+      <svg viewBox="0 0 12 18">
+        {[3, 9].flatMap((x) => [3, 9, 15].map((y) => <circle key={`${x}-${y}`} cx={x} cy={y} r="1.6" />))}
+      </svg>
+    </span>
   );
 }
 

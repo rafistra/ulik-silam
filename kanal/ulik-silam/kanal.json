@@ -16,6 +16,7 @@
       "display": "serif",
       "sans": "sans"
     },
+    "spasiKata": "0.07em",
     "warna": {
       "primary": "pelita",
       "primary-hover": {

@@ -3,7 +3,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
 import { useKanal, cocokKanal, DaftarTaksonomi } from '../kanal.jsx';
 import { Tautan, pergi } from '../rute.jsx';
-import { TAHAP, BATAS_SLOT, idTahap, diSlot, waktuRelatif, tanggalLengkap, hariSejak, ribuan, usePindahTahap, KotakGalat, Kosong, Kerangka } from '../ui.jsx';
+import { TAHAP, BATAS_SLOT, idTahap, diSlot, waktuRelatif, tanggalLengkap, hariSejak, ribuan, usePindahTahap, KotakGalat, Kosong, Kerangka, Pegangan } from '../ui.jsx';
 
 const JEDA_METRIK = 7;
 const JEDA_SERI = 14;
@@ -184,9 +184,7 @@ function Antrean({ proyek, milik, aktif, cari }) {
                   else setUrutan(null);
                 }}
               >
-                <span className="pegangan" aria-hidden="true">
-                  ≡
-                </span>
+                <Pegangan />
                 <span className="nomor">{i + 1}</span>
                 <div className="isi-antrean">
                   <Tautan href={`/proyek/${p.slug}`} className="judul-antrean">

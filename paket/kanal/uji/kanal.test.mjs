@@ -30,6 +30,12 @@ test('CSS tema memuat data-kanal, data-mode, huruf, dan token lapisan', () => {
   assert.match(css, /font-family: 'Contoh Judul'; font-weight: 600/);
 });
 
+test('spasiKata: bawaan normal, nilai salah dilaporkan', () => {
+  assert.match(cssTema(muatRegistri({ akar: CONTOH }).kanal), /--spasi-kata: normal;/);
+  const m = periksaKanal({ id: 'x', tema: { mode: { gelap: 'a', terang: 'b' }, warna: {}, spasiKata: 'lebar' } }, 'x', null);
+  assert.ok(m.some((x) => x.startsWith('tema.spasiKata')));
+});
+
 test('aturan kanal contoh terbaca (labelTaksonomi, aksenTunggal, logoDiSampul)', () => {
   const [k] = muatRegistri({ akar: CONTOH }).kanal;
   assert.deepEqual(k.aturan, { labelTaksonomi: 'wajib', aksenTunggal: true, logoDiSampul: false });
