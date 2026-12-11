@@ -852,11 +852,24 @@ export function rapikanProyek(slug) {
 
 const konsepTerbaca = (k) => !!k && !k.galat && Array.isArray(k.adegan) && k.adegan.length > 0;
 
+/** Lembar lama di ilustrasi/lembar/ (hanya dibaca, tidak pernah ditulis): [{nama, url}]. */
+export function lembarLama(akarAset, dasarUrl) {
+  try {
+    return fs
+      .readdirSync(path.join(akarAset, 'ilustrasi', 'lembar'), { withFileTypes: true })
+      .filter((e) => e.isFile() && /\.(png|jpe?g|webp)$/i.test(e.name))
+      .sort((a, b) => a.name.localeCompare(b.name))
+      .map((e) => ({ nama: e.name.replace(/\.[^.]+$/, ''), url: `${dasarUrl}/${enc(`ilustrasi/lembar/${e.name}`)}` }));
+  } catch {
+    return [];
+  }
+}
+
 /** Gabungan respons GET rapikan; null bila slug tidak dikenal. */
 export function pindaiRapikan(slug) {
   const r = rapikanProyek(slug);
   if (!r) return null;
-  const kosong = { didukung: true, tulis: false, konsepTerbaca: false, slot: [], berkas: [], terisi: {}, usulan: [], bisaUrungkan: false };
+  const kosong = { didukung: true, tulis: false, konsepTerbaca: false, slot: [], berkas: [], terisi: {}, usulan: [], lembarLama: [], bisaUrungkan: false };
   if (!r.didukung) return { ...kosong, didukung: false, pesan: PESAN_TIDAK_DIDUKUNG };
   if (!r.akarAset) return kosong;
   const terbaca = konsepTerbaca(r.k);
@@ -868,7 +881,7 @@ export function pindaiRapikan(slug) {
   const usulan = terbaca
     ? cocokkan(p.berkas, slot, p.terisi)
     : p.berkas.map((b) => ({ folder: b.folder, nama: b.nama, slot: null, keyakinan: 'cek', alasan: 'Konsep belum terbaca', sumber: 'aturan' }));
-  return { didukung: true, tulis: r.tulis, konsepTerbaca: terbaca, slot, berkas, terisi: p.terisi, usulan, bisaUrungkan: r.tulis && adaUrungkan(r.akarAset) };
+  return { didukung: true, tulis: r.tulis, konsepTerbaca: terbaca, slot, berkas, terisi: p.terisi, usulan, lembarLama: lembarLama(r.akarAset, dasarUrl), bisaUrungkan: r.tulis && adaUrungkan(r.akarAset) };
 }
 
 function akarTulis(slug) {
@@ -893,8 +906,9 @@ export function simpanRapikan(slug, keputusan) {
   if (langkah.length) terapkan(r.akarAset, langkah);
   bersihkanSimpanan();
   const ganti = (l) => ['turunan', 'lama'].includes(l.alasan);
-  const dialog = langkah.some((l) => ganti(l) && dalam(l.dari, 'narasi/dialog'));
-  const narasi = langkah.some((l) => ganti(l) && dalam(l.dari, 'narasi') && !dalam(l.dari, 'narasi/dialog'));
+  // Berkas narasi atau dialog yang baru terisi (alasan 'baku') juga perlu diproses alatnya.
+  const dialog = langkah.some((l) => (ganti(l) && dalam(l.dari, 'narasi/dialog')) || (l.alasan === 'baku' && dalam(l.ke, 'narasi/dialog')));
+  const narasi = langkah.some((l) => (ganti(l) && dalam(l.dari, 'narasi') && !dalam(l.dari, 'narasi/dialog')) || (l.alasan === 'baku' && dalam(l.ke, 'narasi') && !dalam(l.ke, 'narasi/dialog')));
   return { ok: true, jumlah: langkah.length, turunan: { narasi, dialog } };
 }
 

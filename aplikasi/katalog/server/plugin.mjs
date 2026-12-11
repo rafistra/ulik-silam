@@ -4,7 +4,7 @@ import path from 'node:path';
 import { spawn, spawnSync } from 'node:child_process';
 import * as data from './data.mjs';
 import { buatPenjalan, skemaAlat } from './alat.mjs';
-import { buatPemeriksa, perintahClaude } from './claude.mjs';
+import { buatPemeriksa, perintahClaude, pembandingClaude } from './claude.mjs';
 import { siapkan } from '../../../paket/video/siapkan.mjs';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
@@ -242,10 +242,7 @@ export default function katalogPlugin() {
                 if (!b || b.folder !== 'ilustrasi' || !/\.(png|jpe?g|webp)$/i.test(b.nama)) return kirimJson(res, 400, { galat: `Hanya gambar di folder ilustrasi yang bisa diperiksa: ${rel}` });
                 berkasSah.set(path.join(r.akarAset, b.folder, b.nama), { folder: b.folder, nama: b.nama });
               }
-              const diperiksa = new Set(body.berkas);
-              const pembanding = d.berkas
-                .filter((b) => b.folder === 'ilustrasi' && /\.(png|jpe?g|webp)$/i.test(b.nama) && !diperiksa.has(`${b.folder}/${b.nama}`) && /^(lembar-|adegan-\d{2}\.)/i.test(b.nama))
-                .map((b) => path.join(r.akarAset, b.folder, b.nama));
+              const pembanding = pembandingClaude(r.akarAset, d.terisi);
               periksa.mulai({
                 slug: mc[1],
                 akarAset: r.akarAset,

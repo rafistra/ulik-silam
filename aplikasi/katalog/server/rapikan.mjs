@@ -176,6 +176,7 @@ export function rencanakan(akar, slot, keputusan, terisi = {}) {
   for (const k of pakai) {
     const s = slot.find((x) => x.id === k.slot);
     if (!s) throw new Error(`Slot ${k.slot} tidak dikenal.`);
+    if (s.folder !== k.folder) throw new Error(`Slot ${s.id} bukan untuk folder ${k.folder}.`);
     const sumber = `${k.folder}/${k.nama}`;
     const jenis = jenisBerkas(k.nama);
     // 1. Berkas baku lama di slot itu ke asli/ (ilustrasi: hanya sejenis).

@@ -83,6 +83,22 @@ describe('alur tulis di folder sementara', () => {
     assert.ok(fs.existsSync(path.join(dir, 'ilustrasi', 'liar.png')));
     assert.equal(data.pindaiRapikan(slug).bisaUrungkan, false);
   });
+  it('lembarLama mendaftar gambar ilustrasi/lembar/ tanpa menulis apa pun', () => {
+    fs.mkdirSync(path.join(dir, 'ilustrasi', 'lembar'), { recursive: true });
+    fs.writeFileSync(path.join(dir, 'ilustrasi', 'lembar', 'Sumirah Lama.png'), 'x');
+    fs.writeFileSync(path.join(dir, 'ilustrasi', 'lembar', 'bukan.txt'), 'x');
+    const p = data.pindaiRapikan(slug);
+    assert.deepEqual(p.lembarLama, [{ nama: 'Sumirah Lama', url: `/media/aset/proyek/${slug}/ilustrasi/lembar/Sumirah%20Lama.png` }]);
+    assert.deepEqual(fs.readdirSync(path.join(dir, 'ilustrasi', 'lembar')).sort(), ['Sumirah Lama.png', 'bukan.txt']);
+  });
+  it('narasi atau dialog yang baru terisi memunculkan pengingat alat', () => {
+    const babak = data.pindaiRapikan(slug).slot.find((s) => s.jenis === 'babak');
+    fs.writeFileSync(path.join(dir, 'narasi', 'vo-baru.mp3'), 'x');
+    const r = data.simpanRapikan(slug, [{ folder: 'narasi', nama: 'vo-baru.mp3', tindakan: 'pakai', slot: babak.id }]);
+    assert.deepEqual(r.turunan, { narasi: true, dialog: false });
+    data.urungkanRapikan(slug);
+    fs.rmSync(path.join(dir, 'narasi', 'vo-baru.mp3'));
+  });
   it('abaikan menyembunyikan berkas', () => {
     data.abaikanRapikan(slug, ['ilustrasi/liar.png']);
     assert.equal(data.pindaiRapikan(slug).berkas.length, 0);

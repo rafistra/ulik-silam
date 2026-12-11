@@ -99,6 +99,14 @@ describe('rencanakan', () => {
     ]);
   });
 
+  it('pakai ke slot dari folder lain ditolak', () => {
+    tulis('ilustrasi/x.png');
+    const narasi = slot.find((s) => s.folder === 'narasi' && s.jenis === 'narasiAdegan');
+    assert.ok(narasi);
+    assert.throws(() => rencanakan(akar, slot, [{ folder: 'ilustrasi', nama: 'x.png', slot: narasi.id, tindakan: 'pakai' }], {}), new RegExp(`Slot ${narasi.id} bukan untuk folder ilustrasi\\.`));
+    assert.deepEqual(foto().hasOwnProperty('ilustrasi/x.png'), true);
+  });
+
   it('varian asli ke asli/, bentrok diberi akhiran (2)', () => {
     tulis('ilustrasi/X.png');
     tulis('ilustrasi/asli/X.png');

@@ -136,9 +136,14 @@ describe('cocokkan', () => {
     const r = cocokkan([b('musik', 'Becak Bercat Baru.mp3'), b('musik', 'Becak Bercat Baru (1).mp3')], slot, {});
     for (const x of r) {
       assert.equal(x.slot, 'cue-2');
-      assert.equal(x.keyakinan, 'yakin');
-      assert.match(x.alasan, /judul lagu/);
+      assert.equal(x.keyakinan, 'cek');
+      assert.equal(x.alasan, 'beberapa berkas cocok; pilih satu');
     }
+  });
+  it('satu berkas ke slot kosong tetap yakin; varian ke slot terisi sudah cek karena terisi', () => {
+    assert.equal(satu(b('musik', 'Becak Bercat Baru.mp3')).keyakinan, 'yakin');
+    const r = cocokkan([b('musik', 'Becak Bercat Baru.mp3'), b('musik', 'Becak Bercat Baru (1).mp3')], slot, { 'cue-2': ['musik/cue-2-becak-bercat-baru.mp3'] });
+    for (const x of r) assert.match(x.alasan, /slot sudah terisi/);
   });
   it('teks prompt SFX', () => {
     const u = satu(b('sfx', 'A baby crying weakly and briefly in hot midday heat.mp3'));

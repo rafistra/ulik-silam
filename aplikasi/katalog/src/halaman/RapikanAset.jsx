@@ -105,8 +105,10 @@ export default function RapikanAset({ slug, muatUlang, data }) {
     for (const [s, anggota] of g) {
       const sekarang = (r.terisi[s] || []).filter((rel) => slotPeta.get(s).folder !== 'ilustrasi' || GAMBAR.test(rel) === GAMBAR.test(anggota[0].b.nama));
       if (anggota.length + (sekarang.length ? 1 : 0) < 2) continue;
-      const bawaPilih = sekarang.length ? SEKARANG : anggota[0].k;
-      hasil.set(s, { slot: slotPeta.get(s), anggota, sekarang, pilih: pilih[s] && (pilih[s] === SEKARANG ? sekarang.length > 0 : anggota.some((a) => a.k === pilih[s])) ? pilih[s] : bawaPilih, centang: centangGrup[s] ?? anggota.some((a) => a.u.keyakinan !== 'cek') });
+      // Dua berkas baru atau lebih tanpa berkas "sekarang": tidak ada yang menang sendiri sampai Rafi memilih satu.
+      const bawaPilih = sekarang.length ? SEKARANG : null;
+      const dipilih = pilih[s] && (pilih[s] === SEKARANG ? sekarang.length > 0 : anggota.some((a) => a.k === pilih[s])) ? pilih[s] : bawaPilih;
+      hasil.set(s, { slot: slotPeta.get(s), anggota, sekarang, pilih: dipilih, centang: dipilih ? centangGrup[s] ?? anggota.some((a) => a.u.keyakinan !== 'cek') : false });
     }
     return hasil;
   }, [rinci, r, slotPeta, pilih, centangGrup]);
@@ -119,7 +121,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
     for (const x of rinci) {
       const g = grupDariBerkas(x.k);
       if (g) {
-        if (!g.centang) continue;
+        if (!g.centang || !g.pilih) continue;
         if (g.pilih === x.k) keputusan.push({ folder: x.b.folder, nama: x.b.nama, slot: g.slot.id, tindakan: 'pakai' });
         else if ((x.aksiLain ?? (g.pilih === SEKARANG ? 'biarkan' : 'asli')) === 'asli') keputusan.push({ folder: x.b.folder, nama: x.b.nama, slot: null, tindakan: 'asli' });
         continue;
@@ -140,6 +142,11 @@ export default function RapikanAset({ slug, muatUlang, data }) {
 
   const bisaTulis = r.tulis && r.konsepTerbaca;
   const alasanNonaktif = !r.tulis ? 'Folder arsip lama hanya dibaca' : !r.konsepTerbaca ? 'Konsep proyek belum terbaca' : null;
+  // Memilih satu varian sekaligus mencentang kelompoknya.
+  const pilihVarian = (slotId, nilai) => {
+    setPilih((p) => ({ ...p, [slotId]: nilai }));
+    setCentangGrup((c) => ({ ...c, [slotId]: true }));
+  };
   const ubahBerkas = (k, p) => setUbah((u) => ({ ...u, [k]: { ...u[k], ...p } }));
 
   const pindai = () => {
@@ -294,8 +301,9 @@ export default function RapikanAset({ slug, muatUlang, data }) {
         <div className="rp-grup-kepala">
           <p className="rp-lencana rp-tebakan">{g.anggota.length + (g.sekarang.length ? 1 : 0)} VARIAN · pilih satu</p>
           <b className="kecil">{g.slot.label}</b>
+          {!g.pilih && <span className="kecil status-kurang">Pilih satu varian</span>}
           <label className="rp-centang kecil">
-            <input type="checkbox" checked={g.centang} disabled={!bisaTulis} onChange={(e) => setCentangGrup((c) => ({ ...c, [g.slot.id]: e.target.checked }))} />
+            <input type="checkbox" checked={g.centang} disabled={!bisaTulis || !g.pilih} onChange={(e) => setCentangGrup((c) => ({ ...c, [g.slot.id]: e.target.checked }))} />
             Terapkan
           </label>
         </div>
@@ -306,7 +314,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
               <p className="kecil redup rp-nama">{gambarSekarang(g).split('/').pop()}</p>
               <span className="pil">sekarang</span>
               <label className="rp-centang kecil">
-                <input type="radio" name={`varian-${g.slot.id}`} checked={g.pilih === SEKARANG} disabled={!bisaTulis} onChange={() => setPilih((p) => ({ ...p, [g.slot.id]: SEKARANG }))} />
+                <input type="radio" name={`varian-${g.slot.id}`} checked={g.pilih === SEKARANG} disabled={!bisaTulis} onChange={() => pilihVarian(g.slot.id, SEKARANG)} />
                 Pakai yang ini
               </label>
             </div>
@@ -318,7 +326,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
               {selectSlot(a)}
               {lencana(a)}
               <label className="rp-centang kecil">
-                <input type="radio" name={`varian-${g.slot.id}`} checked={g.pilih === a.k} disabled={!bisaTulis} onChange={() => setPilih((p) => ({ ...p, [g.slot.id]: a.k }))} />
+                <input type="radio" name={`varian-${g.slot.id}`} checked={g.pilih === a.k} disabled={!bisaTulis} onChange={() => pilihVarian(g.slot.id, a.k)} />
                 Pakai yang ini
               </label>
               {g.pilih !== a.k && (
@@ -351,7 +359,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
         <td>
           <div className="rp-sel">
             {g ? (
-              <input type="radio" aria-label={`Pakai ${x.b.nama}`} name={`varian-${g.slot.id}`} checked={g.pilih === x.k} disabled={!bisaTulis} onChange={() => setPilih((p) => ({ ...p, [g.slot.id]: x.k }))} />
+              <input type="radio" aria-label={`Pakai ${x.b.nama}`} name={`varian-${g.slot.id}`} checked={g.pilih === x.k} disabled={!bisaTulis} onChange={() => pilihVarian(g.slot.id, x.k)} />
             ) : (
               <input type="checkbox" aria-label={`Terapkan ${x.b.nama}`} checked={x.centang} disabled={!bisaTulis} onChange={(e) => ubahBerkas(x.k, { centang: e.target.checked })} />
             )}
@@ -500,7 +508,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
                       <td />
                       <td>
                         <div className="rp-sel">
-                          <input type="radio" aria-label={`Pakai ${rel}`} name={`varian-${g.slot.id}`} checked={g.pilih === SEKARANG} disabled={!bisaTulis} onChange={() => setPilih((p) => ({ ...p, [g.slot.id]: SEKARANG }))} />
+                          <input type="radio" aria-label={`Pakai ${rel}`} name={`varian-${g.slot.id}`} checked={g.pilih === SEKARANG} disabled={!bisaTulis} onChange={() => pilihVarian(g.slot.id, SEKARANG)} />
                           <span className="kecil">{g.slot.label}</span>
                         </div>
                       </td>
@@ -516,13 +524,13 @@ export default function RapikanAset({ slug, muatUlang, data }) {
         </div>
       )}
 
-      {banding && <Pembanding x={banding} data={data} slotPeta={slotPeta} onTutup={() => setBanding(null)} />}
+      {banding && <Pembanding x={banding} data={data} lembarLama={r.lembarLama || []} slotPeta={slotPeta} onTutup={() => setBanding(null)} />}
     </section>
   );
 }
 
 /** Gambar berdampingan dengan lembar karakter tokoh di adegan itu serta adegan sebelum dan sesudahnya. */
-function Pembanding({ x, data, slotPeta, onTutup }) {
+function Pembanding({ x, data, lembarLama = [], slotPeta, onTutup }) {
   useEffect(() => {
     const f = (e) => e.key === 'Escape' && onTutup();
     window.addEventListener('keydown', f);
@@ -535,6 +543,8 @@ function Pembanding({ x, data, slotPeta, onTutup }) {
   const semuaLembar = (data?.lembar || []).filter((l) => l.gambar || l.kartu?.gambar);
   const cocok = nomor != null ? semuaLembar.filter((l) => teks.includes(String(l.nama).split(/\s+/)[0].toLowerCase())) : [];
   const lembar = nomor != null ? (cocok.length ? cocok : semuaLembar) : [];
+  // Lembar lama di ilustrasi/lembar/: cocok bila kata pertama namanya muncul di teks adegan.
+  const lamaCocok = nomor != null ? lembarLama.filter((l) => teks.includes(String(l.nama).split(/\s+/)[0].toLowerCase())) : [];
   const ilustrasiAdegan = (n) => data?.aset?.adegan?.[n]?.ilustrasi || null;
   const sebelum = nomor != null ? ilustrasiAdegan(nomor - 1) : null;
   const sesudah = nomor != null ? ilustrasiAdegan(nomor + 1) : null;
@@ -559,9 +569,10 @@ function Pembanding({ x, data, slotPeta, onTutup }) {
           {sel('Berkas ini', x.b.url, 'ini')}
           {nomor != null && sel(`Adegan ${nomor + 1} (sesudah)`, sesudah, 'sesudah')}
           {lembar.map((l) => sel(`Lembar ${l.nama}`, l.gambar || l.kartu.gambar, `lembar-${l.nama}`))}
+          {lamaCocok.map((l) => sel(`Lembar lama ${l.nama}`, l.url, `lama-${l.nama}`))}
         </div>
         {nomor == null && <p className="kecil redup">Pilih slot adegan untuk melihat lembar karakter serta adegan sebelum dan sesudahnya.</p>}
-        {nomor != null && !semuaLembar.length && <p className="kecil redup">Proyek ini belum punya gambar lembar karakter.</p>}
+        {nomor != null && !semuaLembar.length && !lembarLama.length && <p className="kecil redup">Proyek ini belum punya gambar lembar karakter.</p>}
       </div>
     </div>
   );

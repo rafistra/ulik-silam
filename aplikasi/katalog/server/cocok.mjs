@@ -277,5 +277,11 @@ export function cocokkan(berkas, slot, terisi = {}) {
   hasil.forEach((h) => {
     if (h.slot && terisi[h.slot]?.length && h.keyakinan !== 'cek') Object.assign(h, { keyakinan: 'cek', alasan: `slot sudah terisi (${terisi[h.slot].join(', ')}); penggantian harus disetujui` });
   });
+  // Beberapa berkas baru menuju slot kosong yang sama: tidak ada yang otomatis menang; pilihan ada di tangan Rafi.
+  const perSlot = new Map();
+  hasil.forEach((h) => { if (h.slot) perSlot.set(h.slot, (perSlot.get(h.slot) || 0) + 1); });
+  hasil.forEach((h) => {
+    if (h.slot && perSlot.get(h.slot) > 1 && !terisi[h.slot]?.length && h.keyakinan !== 'cek') Object.assign(h, { keyakinan: 'cek', alasan: 'beberapa berkas cocok; pilih satu' });
+  });
   return hasil.map(({ _petunjuk, ...u }) => u);
 }
