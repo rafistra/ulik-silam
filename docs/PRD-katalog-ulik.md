@@ -5,7 +5,7 @@
 | **Versi** | 1.0 |
 | **Tanggal** | 11 Desember 2026 |
 | **Penyusun** | Rafi, disusun bersama Claude Code |
-| **Status** | Draft |
+| **Status** | Approved |
 | **Pemilik Produk** | Rafi, pengelola kanal Ulik Silam dan Ulik Malam |
 
 ---
