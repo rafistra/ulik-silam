@@ -187,6 +187,7 @@ function KonsepVideo({ slug, tab, data, info, muatUlang }) {
 // ---------- Ringkasan ----------
 /** Angka, seri, tabel ringkasan konsep, gaya visual per babak, dan pustaka (bagian Ringkasan di Detail). */
 export function RingkasanKonsep({ data }) {
+  const kanal = useKanalProyek(data);
   const k = data.konsep;
   const m = data.meta;
   const st = k.statistik;
