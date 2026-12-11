@@ -207,3 +207,19 @@ test('rencana SFX: suasana jadi loop 10 detik, nama berkas sama dengan pipeline 
   assert.deepEqual([b.args.loop, b.args.duration_seconds], [false, 3]);
   assert.equal(rencana(k, {}, 'sfx', 4).keluaran[0].rel, 'sfx/sfx-01-serangga-siang');
 });
+
+test('koneksi gagal sesaat: panggilan aman diulang, pembuatan tidak', async () => {
+  const sv = serverPalsu({ jawab: () => ({ ok: 1 }) });
+  let gagal = 0;
+  const putus = () => Object.assign(new TypeError('fetch failed'), { cause: Object.assign(new Error('read ECONNRESET'), { code: 'ECONNRESET' }) });
+  const ambil = async (url, o) => {
+    if (gagal-- > 0) throw putus();
+    return sv.ambil(url, o);
+  };
+  const k = buatKlien({ kunci: 'jj', ambil, tidur: async () => {} });
+  gagal = 2;
+  assert.deepEqual(await k.panggil('list_voices', {}), { ok: 1 });
+  gagal = 1;
+  await assert.rejects(k.panggil('generate_sound_effect', { prompt: 'x' }), (e) => e.status === 502 && /fetch failed: ECONNRESET/.test(e.message));
+  assert.equal(sv.log.filter((x) => x.params?.name === 'generate_sound_effect').length, 0);
+});

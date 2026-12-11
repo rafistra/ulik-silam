@@ -46,7 +46,15 @@ export function uraiRespons(teks, jenis, id) {
   throw new Error('Respons jjcore tidak berisi pesan JSON-RPC.');
 }
 
-export function buatKlien({ url = URL_BAWAAN, kunci, ambil = fetch, batasMs = 180000 }) {
+/** Alat yang tidak membuat apa pun (tidak memakai kredit): boleh diulang bila koneksi gagal. */
+const ALAT_AMAN = new Set(['list_voices', 'get_job']);
+const sebabGalat = (e) => {
+  const c = e?.cause;
+  const kode = c?.code || c?.errors?.[0]?.code;
+  return [e?.name === 'TimeoutError' ? 'batas waktu habis' : e?.message, kode || (c?.message && c.message !== e?.message ? c.message : null)].filter(Boolean).join(': ');
+};
+
+export function buatKlien({ url = URL_BAWAAN, kunci, ambil = fetch, batasMs = 180000, tidur = (ms) => new Promise((r) => setTimeout(r, ms)) }) {
   let sesi = null;
   let siap = null;
   let nomor = 0;
@@ -63,9 +71,20 @@ export function buatKlien({ url = URL_BAWAAN, kunci, ambil = fetch, batasMs = 18
     if (sesi) headers['Mcp-Session-Id'] = sesi;
     let r;
     try {
-      r = await ambil(url, { method: 'POST', headers, body: JSON.stringify(badan), signal: AbortSignal.timeout(batasMs) });
+      // Gangguan koneksi sesaat: panggilan yang tidak membuat apa pun dicoba lagi (2 kali). Pembuatan tidak diulang
+      // otomatis karena permintaan bisa saja sudah sampai dan ditagih.
+      const aman = method !== 'tools/call' || ALAT_AMAN.has(params?.name);
+      for (let coba = 0; ; coba++) {
+        try {
+          r = await ambil(url, { method: 'POST', headers, body: JSON.stringify(badan), signal: AbortSignal.timeout(batasMs) });
+          break;
+        } catch (e) {
+          if (!aman || coba >= 2 || e?.name === 'TimeoutError') throw e;
+          await tidur(800 * (coba + 1));
+        }
+      }
     } catch (e) {
-      throw galat(`jjcore tidak bisa dihubungi: ${e.message}`, 502);
+      throw galat(`jjcore tidak bisa dihubungi (${sebabGalat(e)}). Periksa koneksi internet lalu coba lagi.`, 502);
     }
     const sid = r.headers.get('mcp-session-id');
     if (sid) sesi = sid;
