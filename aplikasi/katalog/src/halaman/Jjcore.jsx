@@ -78,8 +78,10 @@ function PilihSuara({ data, onTutup }) {
               <select value={model} onChange={(e) => setModel(e.target.value)}>
                 <option value="">Dari konsep ({data.konsep?.suara?.model || 'bawaan jjcore'})</option>
                 {hasil.model.map((x) => (
-                  <option key={x} value={x}>
-                    {x}
+                  <option key={x.id} value={x.id}>
+                    {x.label}
+                    {x.tarif != null ? ` · ${String(x.tarif).replace('.', ',')} kredit/karakter` : ''}
+                    {x.id === hasil.modelBawaan ? ' · bawaan jjcore' : ''}
                   </option>
                 ))}
               </select>
@@ -93,7 +95,8 @@ function PilihSuara({ data, onTutup }) {
               <li key={s.id} className={s.id === data.meta.jjcore_voice_id ? 'aktif' : ''}>
                 <div>
                   <b>{s.nama}</b>
-                  {s.keterangan && <p className="kecil redup">{s.keterangan}</p>}
+                  <p className="kecil redup">{[s.grup, s.keterangan].filter(Boolean).join(' · ')}</p>
+                  {s.deskripsi && <p className="kecil">{s.deskripsi}</p>}
                   {s.contoh && <audio controls preload="none" src={s.contoh} />}
                 </div>
                 <button type="button" className="kecil" disabled={sibuk} onClick={() => simpan(s)}>
@@ -158,12 +161,13 @@ export function TombolJjcore({ data, status, jenis, nomor, label = 'Buat dengan 
             <div className="form-tegak kecil">
               <p>
                 <b>Perkiraan biaya:</b>{' '}
-                {p.biaya.tersedia ? (p.biaya.kredit != null ? `${p.biaya.kredit.toLocaleString('id-ID')} kredit` : 'lihat rincian di bawah') : 'jjcore tidak memberi perkiraan untuk alat ini; kredit dihitung saat dibuat.'}
+                {p.biaya.tersedia ? (p.biaya.kredit != null ? `${p.biaya.sumber === 'tarif' ? '±' : ''}${p.biaya.kredit.toLocaleString('id-ID')} kredit` : 'lihat rincian di bawah') : 'jjcore tidak memberi perkiraan untuk alat ini; kredit dihitung saat dibuat.'}
               </p>
+              {p.biaya.sumber === 'tarif' && <p className="redup">Dihitung dari tarif jjcore: {p.biaya.dasar}. Tagihan akhir mengikuti panjang audio yang dibuat.</p>}
               {p.biaya.tersedia && p.biaya.kredit == null && p.biaya.rincian && <pre className="prompt">{p.biaya.rincian}</pre>}
-              <p className="redup">
+              <p className="redup" hidden={p.biaya.sumber === 'tarif' && !p.model}>
                 {p.karakter ? `${p.karakter.toLocaleString('id-ID')} karakter narasi` : null}
-                {p.detik ? `${p.detik} detik musik` : null}
+                {p.detik ? `${p.detik} detik${p.loop ? ' (loop)' : ''}` : null}
                 {p.model ? ` · model ${p.model}` : null}
               </p>
               <ul className="daftar-ringkas">

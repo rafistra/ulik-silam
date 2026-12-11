@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { buatJjcore, buatKlien, uraiRespons, sesuaikanArgumen, rencana, kumpulkanBerkas, kreditDari, uraiSuara, modelDariKonsep, infoJob } from '../jjcore.mjs';
+import { kreditLokal, buatJjcore, buatKlien, uraiRespons, sesuaikanArgumen, rencana, kumpulkanBerkas, kreditDari, uraiSuara, modelDariKonsep, infoJob } from '../jjcore.mjs';
 
 const konsep = {
   adegan: [
@@ -83,9 +83,11 @@ test('pembaca hasil: berkas, job, kredit, voice, model', () => {
   assert.equal(b[0].kata, 'https://x/a.json');
   assert.deepEqual(infoJob({ job_id: 'j1', status: 'processing' }).jalan, true);
   assert.equal(kreditDari({ estimate: { credits: 120 } }), 120);
-  const s = uraiSuara({ voices: [{ voice_id: 'a', name: 'Budi', gender: 'male' }], models: ['eleven_v4_turbo'] });
-  assert.deepEqual(s.suara[0], { id: 'a', nama: 'Budi', keterangan: 'male', contoh: null });
-  assert.deepEqual(s.model, ['eleven_v4_turbo']);
+  const s = uraiSuara({ favorites: [{ id: 'a', name: 'Budi', gender: 'male', use_case: 'narrative_story' }], my_clones: [], library: [{ id: 'b', name: 'Sari', description: ' hangat ' }], default_model: 'eleven_v4_turbo', models: [{ id: 'eleven_v3', label: 'Eleven v3', credits_per_char: 1 }] });
+  assert.deepEqual(s.suara[0], { id: 'a', nama: 'Budi', grup: 'Favorit', keterangan: 'male · narrative story', deskripsi: '', contoh: null });
+  assert.deepEqual([s.suara[1].grup, s.suara[1].deskripsi], ['Pustaka', 'hangat']);
+  assert.deepEqual(s.model, [{ id: 'eleven_v3', label: 'Eleven v3', tarif: 1 }]);
+  assert.equal(s.modelBawaan, 'eleven_v4_turbo');
   assert.equal(modelDariKonsep('Eleven Multilingual v2'), 'eleven_multilingual_v2');
   assert.equal(modelDariKonsep('-'), null);
 });
@@ -142,9 +144,10 @@ test('perkiraan memakai dry_run dan menandai berkas yang akan diganti', async ()
   const p = await jj.perkiraan('p', { jenis: 'sfx', nomor: 2 });
   assert.equal(p.biaya.kredit, 40);
   assert.deepEqual(p.berkas, [{ label: 'SFX 2 · Ayam kampung', rel: 'sfx/sfx-02-ayam-kampung', ada: true }]);
-  // Musik: skema tanpa dry_run → tidak dipanggil, biaya tidak tersedia.
+  // Musik: skema tanpa dry_run → dihitung dari tarif (60 detik × 38 kredit), jjcore tidak dipanggil.
   const m = await jj.perkiraan('p', { jenis: 'musik', nomor: 1 });
-  assert.equal(m.biaya.tersedia, false);
+  assert.equal(m.biaya.sumber, 'tarif');
+  assert.equal(m.biaya.kredit, 2280);
   assert.equal(sv.log.filter((x) => x.method === 'tools/call').length, 1);
 });
 
@@ -184,4 +187,20 @@ test('buat gagal bila jumlah berkas kurang; tidak ada berkas yang ditulis', asyn
   assert.equal(l.tugas[0].status, 'gagal');
   assert.match(l.tugas[0].pesan, /1 berkas.*2/);
   assert.equal(fs.existsSync(path.join(l.asetDir, 'proyek', 'p', 'narasi')), false);
+});
+
+test('kreditLokal memakai tarif jjcore', () => {
+  assert.equal(kreditLokal('generate_speech', { model: 'eleven_v4_turbo' }, 1001).kredit, 501);
+  assert.equal(kreditLokal('generate_speech', { model: 'eleven_v3' }, 1000).kredit, 1000);
+  assert.equal(kreditLokal('generate_sound_effect', { duration_seconds: 10, loop: true, count: 1 }).kredit, 100);
+  assert.equal(kreditLokal('generate_music', { kind: 'backsound' }).kredit, 2280);
+});
+
+test('rencana SFX: suasana jadi loop 10 detik, nama berkas sama dengan pipeline video', () => {
+  const k = { adegan: [], sfx: [{ nomor: 1, bunyi: 'Serangga siang (opsional)', kataKunci: 'insects', prompt: 'insects' }, { nomor: 3, bunyi: 'Pintu dibanting', prompt: 'door slam' }, { nomor: 4, bunyi: 'Serangga siang (opsional)', prompt: 'insects' }] };
+  const a = rencana(k, {}, 'sfx', 1);
+  assert.deepEqual([a.args.loop, a.args.duration_seconds, a.keluaran[0].rel], [true, 10, 'sfx/sfx-01-serangga-siang']);
+  const b = rencana(k, {}, 'sfx', 3);
+  assert.deepEqual([b.args.loop, b.args.duration_seconds], [false, 3]);
+  assert.equal(rencana(k, {}, 'sfx', 4).keluaran[0].rel, 'sfx/sfx-01-serangga-siang');
 });

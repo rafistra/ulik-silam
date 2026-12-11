@@ -3,6 +3,7 @@
 // Skema argumen alat dibaca dari tools/list saat berjalan; katalog hanya mengirim argumen yang ada di skema.
 import fs from 'node:fs';
 import path from 'node:path';
+import { kebab, namaBerkasSfx, SUASANA } from '../../../paket/video/siapkan.mjs';
 
 export const URL_BAWAAN = 'https://jjcore.id/mcp';
 const VERSI_PROTOKOL = '2025-06-18';
@@ -15,14 +16,10 @@ export const PESAN_TANPA_KUNCI = 'Kunci jjcore belum diatur. Buat kunci di jjcor
 
 const galat = (pesan, status = 400) => Object.assign(new Error(pesan), { status });
 const dua = (n) => String(n).padStart(2, '0');
-const kebab = (s) =>
-  String(s || '')
-    .toLowerCase()
-    .normalize('NFKD')
-    .replace(/[̀-ͯ]/g, '')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
-    .slice(0, 48) || 'tanpa-nama';
+// Tarif dari deskripsi alat dan list_voices jjcore (Desember 2026): v4 Turbo dan Flash v2.5 ½ kredit per karakter, model lain 1.
+export const TARIF = { karakterTurbo: 0.5, karakterLain: 1, musikPerDetik: 38, sfxPerDetik: 10 };
+const MODEL_MURAH = /^eleven_(v4_turbo|flash_v2_5)$/;
+const DURASI_SFX = { suasana: 10, sekali: 3 };
 
 // ---------- klien MCP ----------
 
@@ -227,30 +224,58 @@ export function rencana(k, meta, jenis, nomor) {
     const c = (k.cueMusik || []).find((x) => String(x.nomor) === String(nomor));
     if (!c) throw galat(`Cue ${nomor} tidak ada di KONSEP.md.`);
     const instrumental = /instrumental|no vocals/i.test(c.style || '');
+    const kind = instrumental ? 'backsound' : 'music';
+    const lama = Math.min(300, Math.max(10, detik(c.durasiTarget) || (kind === 'backsound' ? 60 : 30)));
     return {
       alat: 'generate_music',
       judul: `Musik cue ${c.nomor}`,
       args: {
-        prompt: [c.style, c.exclude && c.exclude !== '-' ? `Avoid: ${c.exclude}` : null].filter(Boolean).join('. '),
-        kind: instrumental ? 'backsound' : 'music',
-        length_seconds: detik(c.durasiTarget) || undefined,
+        prompt: [c.style, c.exclude && c.exclude !== '-' ? `Avoid: ${c.exclude}` : null].filter(Boolean).join('. ').slice(0, 1000),
+        kind,
+        length_seconds: lama,
+        count: 1,
+        prefix: `cue-${c.nomor}`,
       },
       keluaran: [{ rel: `musik/cue-${c.nomor}-${kebab(c.nama)}`, label: `Cue ${c.nomor} · ${c.nama}` }],
-      detik: detik(c.durasiTarget),
+      detik: lama,
     };
   }
   if (jenis === 'sfx') {
     const x = (k.sfx || []).find((s) => String(s.nomor) === String(nomor));
     if (!x) throw galat(`SFX ${nomor} tidak ada di KONSEP.md.`);
     if (!x.prompt?.trim()) throw galat(`SFX ${nomor} belum punya prompt.`);
+    // Suasana diputar berulang di video (paket/video/siapkan.mjs): dibuat sebagai loop yang lebih panjang.
+    const suasana = SUASANA.test(`${x.bunyi} ${x.kataKunci || ''}`);
+    const lama = suasana ? DURASI_SFX.suasana : DURASI_SFX.sekali;
+    const pertama = (k.sfx || []).find((s) => s.bunyi === x.bunyi) || x;
     return {
       alat: 'generate_sound_effect',
       judul: `SFX ${x.nomor}`,
-      args: { prompt: x.prompt.trim(), count: 1 },
-      keluaran: [{ rel: `sfx/sfx-${dua(x.nomor)}-${kebab(x.bunyi)}`, label: `SFX ${x.nomor} · ${x.bunyi}` }],
+      args: { prompt: x.prompt.trim().slice(0, 1000), duration_seconds: lama, loop: suasana, count: 1, prefix: `sfx-${dua(x.nomor)}` },
+      keluaran: [{ rel: `sfx/${namaBerkasSfx(pertama)}`, label: `SFX ${x.nomor} · ${x.bunyi}` }],
+      detik: lama,
+      loop: suasana,
     };
   }
   throw galat(`Jenis ${jenis} tidak dikenal.`);
+}
+
+/** Perkiraan kredit dari tarif jjcore, untuk alat tanpa dry_run. */
+export function kreditLokal(alat, args, karakter = 0) {
+  if (alat === 'generate_speech') {
+    const model = args.model || 'eleven_v4_turbo';
+    const tarif = MODEL_MURAH.test(model) ? TARIF.karakterTurbo : TARIF.karakterLain;
+    return { kredit: Math.ceil(karakter * tarif), dasar: `${karakter.toLocaleString('id-ID')} karakter × ${String(tarif).replace('.', ',')} kredit (${model})` };
+  }
+  if (alat === 'generate_music') {
+    const d = args.length_seconds || (args.kind === 'backsound' ? 60 : 30);
+    return { kredit: Math.ceil(d * TARIF.musikPerDetik * (args.count || 1)), dasar: `${d} detik × ${TARIF.musikPerDetik} kredit` };
+  }
+  if (alat === 'generate_sound_effect') {
+    const d = args.duration_seconds || 3;
+    return { kredit: Math.ceil(d * TARIF.sfxPerDetik * (args.count || 1)), dasar: `${d} detik${args.loop ? ' (loop)' : ''} × ${TARIF.sfxPerDetik} kredit` };
+  }
+  return { kredit: null, dasar: null };
 }
 
 // ---------- membaca hasil ----------
@@ -286,31 +311,29 @@ export function kreditDari(o) {
   return null;
 }
 
-/** Daftar voice dan model dari hasil list_voices. */
+/** Daftar voice (favorit, klon, pustaka) dan model beserta tarifnya dari hasil list_voices. */
 export function uraiSuara(o) {
+  const GRUP = { favorites: 'Favorit', my_clones: 'Klon', library: 'Pustaka', voices: null };
   const suara = [];
-  const model = new Set();
-  const jalan = (x, kunciInduk = '') => {
-    if (Array.isArray(x)) return x.forEach((y) => jalan(y, kunciInduk));
-    if (!x || typeof x !== 'object') {
-      if (typeof x === 'string' && /model/i.test(kunciInduk) && /^eleven_/.test(x)) model.add(x);
-      return;
-    }
-    if (typeof x.voice_id === 'string') {
-      suara.push({
-        id: x.voice_id,
-        nama: x.name || x.voice_name || x.voice_id,
-        keterangan: [x.category, x.gender, x.age, x.accent, x.language, x.description].filter((v) => typeof v === 'string' && v).join(' · ').slice(0, 200),
-        contoh: x.preview_url || null,
-      });
-      return;
-    }
-    if (/model/i.test(kunciInduk) && typeof (x.model_id || x.id) === 'string' && /^eleven_/.test(x.model_id || x.id)) model.add(x.model_id || x.id);
-    for (const [k, v] of Object.entries(x)) jalan(v, k);
+  const satu = (x, grup) => {
+    const id = x?.voice_id || x?.id;
+    if (typeof id !== 'string') return;
+    suara.push({
+      id,
+      nama: x.name || x.voice_name || id,
+      grup,
+      keterangan: [x.gender, x.age, x.accent, x.use_case?.replace(/_/g, ' ')].filter((v) => typeof v === 'string' && v).join(' · '),
+      deskripsi: typeof x.description === 'string' ? x.description.trim().slice(0, 240) : '',
+      contoh: x.preview_url || null,
+    });
   };
-  jalan(o);
-  const unik = [...new Map(suara.map((s) => [s.id, s])).values()];
-  return { suara: unik, model: [...model] };
+  for (const [k, grup] of Object.entries(GRUP)) if (Array.isArray(o?.[k])) o[k].forEach((x) => satu(x, grup));
+  const model = (o?.models || [])
+    .map((m) => (typeof m === 'string' ? { id: m, label: m, tarif: null } : { id: m.id || m.model_id, label: m.label || m.name || m.id, tarif: typeof m.credits_per_char === 'number' ? m.credits_per_char : null }))
+    .filter((m) => typeof m.id === 'string');
+  const unik = new Map();
+  for (const x of suara) if (!unik.has(x.id)) unik.set(x.id, x);
+  return { suara: [...unik.values()], model, modelBawaan: o?.default_model || null };
 }
 
 // ---------- layanan ----------
@@ -397,12 +420,12 @@ export function buatJjcore({ bacaEnv, data, registri, folderAset = null, ambil =
       const args = sesuaikanArgumen(sk, r.args, r.alat);
       const ada = (rel) => fs.existsSync(path.join(akar, path.dirname(rel))) && fs.readdirSync(path.join(akar, path.dirname(rel))).some((f) => f.startsWith(path.basename(rel) + '.') && !f.endsWith('.json'));
       const berkas = r.keluaran.map((o) => ({ label: o.label, rel: o.rel, ada: ada(o.rel) }));
-      let biaya = { tersedia: false, kredit: null };
+      let biaya;
       if (sk.properties?.dry_run) {
         const d = await c.panggil(r.alat, { ...args, dry_run: true });
-        biaya = { tersedia: true, kredit: kreditDari(d), rincian: typeof d?.teks === 'string' ? d.teks.slice(0, 600) : JSON.stringify(d).slice(0, 600) };
-      }
-      return { judul: r.judul, alat: r.alat, berkas, karakter: r.karakter || null, detik: r.detik || null, model: args.model || null, biaya };
+        biaya = { tersedia: true, sumber: 'jjcore', kredit: kreditDari(d), rincian: typeof d?.teks === 'string' ? d.teks.slice(0, 600) : JSON.stringify(d).slice(0, 600) };
+      } else biaya = { tersedia: true, sumber: 'tarif', ...kreditLokal(r.alat, args, r.karakter || 0) };
+      return { judul: r.judul, alat: r.alat, berkas, karakter: r.karakter || null, detik: r.detik || null, loop: !!r.loop, model: args.model || (r.alat === 'generate_speech' ? 'eleven_v4_turbo' : null), biaya };
     },
 
     /** Jalankan pembuatan sebagai tugas latar; berkas diunduh ke folder aset proyek. */

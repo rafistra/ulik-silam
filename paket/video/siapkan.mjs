@@ -22,7 +22,7 @@ const EKST_GAMBAR = ['png', 'jpg', 'jpeg', 'webp'];
 /** Klip video pengganti ilustrasi adegan (tanpa suara; frame terakhir ditahan bila adegan lebih panjang dari klip). */
 const EKST_VIDEO = ['mp4', 'webm', 'mov', 'm4v'];
 const dua = (n) => String(n).padStart(2, '0');
-const kebab = (s) =>
+export const kebab = (s) =>
   s
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
@@ -85,7 +85,9 @@ const judulSingkat = (v) => {
   return kal.slice(0, 6).join(' ') + (kal.length > 6 ? '…' : '');
 };
 // \bhutan: "bersahutan" (lolong, genderang, kentongan bersahutan) bukan suara hutan.
-const SUASANA = /angin|gemericik|jangkrik|bisik|suasana|ambience|hujan|gerimis|ombak|keramaian|murmur|room tone|ticking|detak|sungai|aliran|serangga|tonggeret|\bhutan|ruang|nyala|berderak|dayung|riak/i;
+/** Nama dasar berkas SFX (tanpa ekstensi); baris dengan bunyi sama memakai nomor baris pertamanya. */
+export const namaBerkasSfx = (s) => `sfx-${dua(s.nomor)}-${kebab(s.bunyi.replace(/\(.*?\)/g, '').split(':')[0])}`;
+export const SUASANA = /angin|gemericik|jangkrik|bisik|suasana|ambience|hujan|gerimis|ombak|keramaian|murmur|room tone|ticking|detak|sungai|aliran|serangga|tonggeret|\bhutan|ruang|nyala|berderak|dayung|riak/i;
 
 function bagianMentah(md, judul, level) {
   const b = md.split('\n');
@@ -146,7 +148,7 @@ export function dataKonsep(k, konsepMd, peringatan = [], akun = k.akun || AKUN_B
 
   const berkasBunyi = new Map();
   const sfx = k.sfx.map((s) => {
-    if (!berkasBunyi.has(s.bunyi)) berkasBunyi.set(s.bunyi, `sfx-${dua(s.nomor)}-${kebab(s.bunyi.replace(/\(.*?\)/g, '').split(':')[0])}`);
+    if (!berkasBunyi.has(s.bunyi)) berkasBunyi.set(s.bunyi, namaBerkasSfx(s));
     const suasana = SUASANA.test(s.bunyi + ' ' + s.kataKunci);
     // SFX pertama adegan bunyi kunci = bunyi kuncinya: diputar sekali (tidak diulang walau terbaca sebagai suasana).
     const kunci = adegan.find((a) => a.nomor === s.adegan)?.bunyiKunci && !k.sfx.some((y) => y.adegan === s.adegan && y.nomor < s.nomor);
