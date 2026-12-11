@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { diffBaris, lindungiKunci, tugasUntuk, argumenAgen, uraiBaris, promptKonteks } from '../agen.mjs';
+import { EventEmitter } from 'node:events';
+import { diffBaris, lindungiKunci, tugasUntuk, argumenAgen, uraiBaris, promptKonteks, buatAgen } from '../agen.mjs';
 
 test('diff baris menghitung tambah dan hapus dengan konteks', () => {
   const lama = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'].join('\n');
@@ -57,4 +58,48 @@ test('prompt konteks memuat batas cakupan', () => {
   const p = promptKonteks({ jenis: 'proyek', slug: 'x', judul: 'X', akar: '/r', kanal: { nama: 'K', aturan: { a: 1 } }, tahap: 'Brief', skill: 's', berkasUtama: '/r/proyek/x/KONSEP.md', folderAset: '/a/proyek/x' }, { izin: 'baca' });
   assert.match(p, /Hanya baca dan ubah berkas di proyek\/x\/\. Jangan menjalankan git\./);
   assert.match(p, /Aturan kanal: a: 1/);
+});
+
+const GALAT_API = { type: 'assistant', isApiErrorMessage: true, apiError: 'stream_idle_timeout', message: { model: '<synthetic>', content: [{ type: 'text', text: 'API Error: The response stopped arriving.' }] } };
+const TEKS = (t) => ({ type: 'assistant', message: { content: [{ type: 'text', text: t }] } });
+
+test('urai stream-json: pesan galat API buatan Claude Code ditandai sementara, bukan teks agen', () => {
+  assert.deepEqual(uraiBaris(JSON.stringify(GALAT_API), '/r'), [{ galatSementara: 'API Error: The response stopped arriving.' }]);
+});
+
+/** Agen dengan proses claude palsu yang mengeluarkan baris stream-json lalu selesai dengan kode 0. */
+function jalankanPalsu(baris) {
+  const agen = buatAgen({
+    akar: '/r',
+    aset: '/r/aset',
+    konteks: (jenis, slug) => ({ jenis, slug, judul: 'X', kanal: null, kanalId: 'k', tahap: 'Brief', masalah: [], skill: null, akar: '/r', pola: {} }),
+    fileTugas: '/tidak-ada.json',
+    siarkan: () => {},
+    program: () => ({ prog: 'claude', shell: false }),
+    jalankan: () => {
+      const anak = new EventEmitter();
+      anak.stdout = new EventEmitter();
+      anak.stderr = new EventEmitter();
+      anak.stdin = {
+        on() {},
+        end() {
+          setImmediate(() => {
+            anak.stdout.emit('data', baris.map((b) => JSON.stringify(b)).join('\n') + '\n');
+            anak.emit('close', 0);
+          });
+        },
+      };
+      anak.kill = () => {};
+      return anak;
+    },
+  });
+  agen.kirim('proyek', 'x', { perintah: 'cek' });
+  return new Promise((selesai) => setImmediate(() => setImmediate(() => selesai(agen.keadaan('proyek', 'x')))));
+}
+
+test('galat API yang pulih disembunyikan; yang tidak pulih tetap tampil', async () => {
+  const pulih = await jalankanPalsu([GALAT_API, TEKS('Laporan lengkap'), { type: 'result', is_error: false, result: 'ok' }]);
+  assert.deepEqual(pulih.pesan.map((m) => m.peran), ['pgl', 'agen']);
+  const putus = await jalankanPalsu([TEKS('Laporan sebagian'), GALAT_API, { type: 'result', is_error: false, result: 'ok' }]);
+  assert.deepEqual(putus.pesan.map((m) => [m.peran, m.teks]).slice(1), [['agen', 'Laporan sebagian'], ['galat', 'API Error: The response stopped arriving.']]);
 });

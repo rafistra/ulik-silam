@@ -122,7 +122,10 @@ export function namaLangkah(alat, input = {}, akar = '') {
   }
 }
 
-/** Urai satu baris stream-json menjadi kejadian { sesi } / { langkah } / { teks } / { hasil, galat }. */
+/** Pesan galat API buatan Claude Code sendiri (bukan jawaban model), misalnya "API Error: The response stopped arriving". */
+const pesanGalatApi = (o) => o.type === 'assistant' && !!(o.isApiErrorMessage || o.apiError || o.error || o.message?.model === '<synthetic>');
+
+/** Urai satu baris stream-json menjadi kejadian { sesi } / { langkah } / { teks } / { galatSementara } / { hasil, galat }. */
 export function uraiBaris(baris, akar) {
   let o;
   try {
@@ -134,7 +137,7 @@ export function uraiBaris(baris, akar) {
   if (o.session_id) keluar.push({ sesi: o.session_id });
   if (o.type === 'assistant' && Array.isArray(o.message?.content)) {
     for (const b of o.message.content) {
-      if (b.type === 'text' && b.text?.trim()) keluar.push({ teks: b.text });
+      if (b.type === 'text' && b.text?.trim()) keluar.push(pesanGalatApi(o) ? { galatSementara: b.text.trim() } : { teks: b.text });
       if (b.type === 'tool_use') keluar.push({ langkah: namaLangkah(b.name, b.input, akar) });
     }
   }
@@ -373,19 +376,24 @@ export function buatAgen({ akar, aset, konteks, fileTugas, siarkan, registri, ja
       waktuHabis = true;
       matikan(anak);
     }, batasMs);
+    // Galat API sementara ditahan: dibuang bila agen lanjut bekerja sesudahnya, ditampilkan bila tidak pulih.
+    let tertunda = [];
+    const olah = (k) => {
+      let ada = false;
+      if (k.sesi) st.sesi[izin] = k.sesi;
+      if (k.galatSementara) tertunda.push(k.galatSementara);
+      if ((k.langkah || k.teks) && tertunda.length) tertunda = [];
+      if (k.langkah) catat(st, 'langkah', k.langkah), (ada = true), h?.perbarui({ pesan: k.langkah });
+      if (k.teks) catat(st, 'agen', k.teks), (ada = true);
+      if (k.hasil && k.galat) galatHasil = k.galat;
+      return ada;
+    };
     anak.stdout?.on('data', (d) => {
       sisa += d;
       const baris = sisa.split('\n');
       sisa = baris.pop();
       let ada = false;
-      for (const b of baris) {
-        for (const k of uraiBaris(b, ruang || akar)) {
-          if (k.sesi) st.sesi[izin] = k.sesi;
-          if (k.langkah) catat(st, 'langkah', k.langkah), (ada = true), h?.perbarui({ pesan: k.langkah });
-          if (k.teks) catat(st, 'agen', k.teks), (ada = true);
-          if (k.hasil && k.galat) galatHasil = k.galat;
-        }
-      }
+      for (const b of baris) for (const k of uraiBaris(b, ruang || akar)) ada = olah(k) || ada;
       if (ada) kabar(st);
     });
     anak.stderr?.on('data', (d) => {
@@ -407,7 +415,8 @@ export function buatAgen({ akar, aset, konteks, fileTugas, siarkan, registri, ja
     };
     anak.on('error', (e) => akhir('gagal', e.code === 'ENOENT' ? PESAN_TIDAK_ADA : e.message));
     anak.on('close', (kode) => {
-      if (sisa.trim()) for (const k of uraiBaris(sisa, ruang || akar)) if (k.teks) catat(st, 'agen', k.teks);
+      if (sisa.trim()) for (const k of uraiBaris(sisa, ruang || akar)) olah(k);
+      if (tertunda.length && !galatHasil && !st.dihentikan) catat(st, 'galat', tertunda.join('\n'));
       if (st.dihentikan) return akhir('batal', 'Dihentikan');
       if (waktuHabis) return akhir('gagal', 'Tugas dihentikan setelah 10 menit');
       if (galatHasil) return akhir('gagal', tampakBelumMasuk(galatHasil) ? PESAN_TIDAK_ADA : galatHasil);
