@@ -10,7 +10,8 @@ import { muatUlangKanal, ringkasRegistri, cssKanal } from './kanal.mjs';
 import { bacaPengaturan, ubahPengaturan } from './pengaturan.mjs';
 import { statusGit } from './git.mjs';
 import { buatRegistriTugas } from './tugas.mjs';
-import { pindahTahap, aturAntrean, periksaTautan } from './tahap.mjs';
+import { pindahTahap, aturAntrean, periksaTautan, faktaProyek } from './tahap.mjs';
+import * as seri from './seri.mjs';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
 const RENDER_CAROUSEL = path.join(data.AKAR, 'paket', 'carousel', 'render.mjs');
@@ -123,11 +124,24 @@ export default function katalogPlugin() {
     for (const res of pendengar) res.write(`event: ${peristiwa}\ndata: ${JSON.stringify(isi)}\n\n`);
   };
   const registri = buatRegistriTugas({ siarkan });
-  const NAMA_RENDER = { video: 'Render video', sampul: 'Render sampul', 'sampul-tiktok': 'Render sampul TikTok', 'sampul-youtube': 'Render sampul YouTube', carousel: 'Render carousel', 'carousel-draf': 'Render draf carousel' };
+  const NAMA_RENDER = { video: 'Render final', draf: 'Render draf', sampul: 'Render sampul', 'sampul-tiktok': 'Render sampul TikTok', 'sampul-youtube': 'Render sampul YouTube', carousel: 'Render carousel', 'carousel-draf': 'Render draf carousel' };
+  // Satu render sekaligus di seluruh katalog (FR-PRO-004); render lain menunggu di antrean ini.
+  const antreanRender = [];
+  let renderJalan = null;
+  const lanjutRender = () => {
+    if (renderJalan || !antreanRender.length) return;
+    renderJalan = antreanRender.shift();
+    renderJalan();
+  };
   const mulaiRender = (slug, jenis) => {
     const ada = tugas.get(slug);
-    if (ada && ada.status === 'jalan') throw new Error('Render proyek ini masih berjalan.');
-    const t = { slug, jenis, status: 'jalan', selesai: 0, total: 0, pesan: 'Menyiapkan...', keluar: null, log: [], mulai: Date.now() };
+    if (ada && ['jalan', 'tunggu'].includes(ada.status)) throw new Error('Render proyek ini masih berjalan atau menunggu.');
+    if (jenis === 'video') {
+      const f = faktaProyek(slug);
+      if (f && f.asetKurang > 0) throw Object.assign(new Error(`Render final butuh semua berkas wajib. Kurang ${f.asetKurang} berkas.`), { status: 409 });
+    }
+    const menunggu = !!renderJalan;
+    const t = { slug, jenis, status: menunggu ? 'tunggu' : 'jalan', selesai: 0, total: 0, pesan: menunggu ? 'Menunggu render lain selesai...' : 'Menyiapkan...', keluar: null, log: [], mulai: Date.now() };
     tugas.set(slug, t);
     let p;
     let dibatalkan = false;
@@ -137,48 +151,79 @@ export default function katalogPlugin() {
       slug,
       kunci: `render:${slug}`,
       tautan: `/proyek/${slug}/render`,
+      menunggu,
       batal: () => {
         dibatalkan = true;
-        p?.kill();
+        if (p) return p.kill();
+        // Masih menunggu: keluarkan dari antrean.
+        const i = antreanRender.indexOf(jalankan);
+        if (i >= 0) antreanRender.splice(i, 1);
+        t.status = 'gagal';
+        t.pesan = 'Render dibatalkan.';
+        h.akhiri('dibatalkan', t.pesan);
+        siarkan('render', t);
       },
     });
+    const tanggal = new Date().toISOString().slice(0, 10);
     const args = jenis.startsWith('carousel')
       ? [RENDER_CAROUSEL, slug, '--json', ...(jenis === 'carousel-draf' ? ['--draf'] : [])]
-      : [RENDER, slug, '--json', ...(jenis === 'sampul' ? ['--sampul'] : jenis.startsWith('sampul-') ? [`--sampul=${jenis.slice(7)}`] : [])];
-    p = spawn(process.execPath, args, { cwd: data.AKAR });
-    let sisa = '';
-    p.stdout.on('data', (b) => {
-      sisa += b.toString();
-      const baris = sisa.split(/\r?\n/);
-      sisa = baris.pop();
-      for (const l of baris) {
-        let x;
-        try {
-          x = JSON.parse(l);
-        } catch {
-          continue;
-        }
-        if (x.jenis === 'progres') Object.assign(t, { selesai: x.selesai, total: x.total, pesan: `Render ${x.selesai}/${x.total} ${jenis.startsWith('carousel') ? 'gambar' : 'frame'}` });
-        else if (x.pesan) {
-          t.pesan = x.pesan;
-          t.log.push(x.pesan);
-        }
-        if (x.keluar) t.keluar = x.keluar;
-        h.perbarui({ pesan: t.pesan, selesai: t.selesai, total: t.total, ...(x.pesan ? { log: x.pesan } : {}) });
-        siarkan('render', t);
-      }
-    });
-    p.stderr.on('data', (b) => {
-      t.log.push(b.toString().slice(0, 500));
-      h.perbarui({ log: b.toString().slice(0, 500) });
-    });
-    p.on('close', (kode) => {
-      t.status = kode === 0 ? 'selesai' : 'gagal';
-      if (dibatalkan) t.pesan = 'Render dibatalkan.';
-      else if (kode !== 0 && !/gagal/i.test(t.pesan)) t.pesan = `Render gagal (kode ${kode}). ${t.log.slice(-2).join(' ')}`;
-      h.akhiri(dibatalkan ? 'dibatalkan' : t.status, t.pesan);
+      : jenis === 'draf'
+        ? [RENDER, slug, '--json', `--keluar=${path.join(data.asetDir(), 'proyek', slug, 'render', `${slug}-${tanggal}-draf.mp4`)}`]
+        : [RENDER, slug, '--json', ...(jenis === 'sampul' ? ['--sampul'] : jenis.startsWith('sampul-') ? [`--sampul=${jenis.slice(7)}`] : [])];
+    function jalankan() {
+      t.status = 'jalan';
+      t.pesan = 'Menyiapkan...';
+      h.mulaikan();
       siarkan('render', t);
-    });
+      if (jenis === 'draf') fs.mkdirSync(path.join(data.asetDir(), 'proyek', slug, 'render'), { recursive: true });
+      p = spawn(process.execPath, args, { cwd: data.AKAR });
+      let sisa = '';
+      p.stdout.on('data', (b) => {
+        sisa += b.toString();
+        const baris = sisa.split(/\r?\n/);
+        sisa = baris.pop();
+        for (const l of baris) {
+          let x;
+          try {
+            x = JSON.parse(l);
+          } catch {
+            continue;
+          }
+          if (x.jenis === 'progres') Object.assign(t, { selesai: x.selesai, total: x.total, pesan: `Render ${x.selesai}/${x.total} ${jenis.startsWith('carousel') ? 'gambar' : 'frame'}` });
+          else if (x.pesan) {
+            t.pesan = x.pesan;
+            t.log.push(x.pesan);
+          }
+          if (x.keluar) t.keluar = x.keluar;
+          h.perbarui({ pesan: t.pesan, selesai: t.selesai, total: t.total, ...(x.pesan ? { log: x.pesan } : {}) });
+          siarkan('render', t);
+        }
+      });
+      p.stderr.on('data', (b) => {
+        t.log.push(b.toString().slice(0, 500));
+        h.perbarui({ log: b.toString().slice(0, 500) });
+      });
+      p.on('close', (kode) => {
+        t.status = kode === 0 ? 'selesai' : 'gagal';
+        if (dibatalkan) t.pesan = 'Render dibatalkan.';
+        else if (kode !== 0 && !/gagal/i.test(t.pesan)) t.pesan = `Render gagal (kode ${kode}). ${t.log.slice(-2).join(' ')}`;
+        // Render final selesai: catat berkas dan tanggalnya di proyek.yaml (Data katalog §1.4).
+        if (kode === 0 && !dibatalkan && jenis === 'video' && t.keluar) {
+          try {
+            const rel = path.relative(path.join(data.asetDir(), 'proyek', slug), t.keluar).split(path.sep).join('/');
+            data.tulisKunciBerkas(path.join(data.AKAR, 'proyek', slug, 'proyek.yaml'), { render: rel, tanggal_render: tanggal });
+          } catch (e) {
+            t.log.push(`proyek.yaml tidak diperbarui: ${e.message}`);
+          }
+        }
+        h.akhiri(dibatalkan ? 'dibatalkan' : t.status, t.pesan);
+        siarkan('render', t);
+        renderJalan = null;
+        lanjutRender();
+      });
+    }
+    antreanRender.push(jalankan);
+    lanjutRender();
     return t;
   };
   const tugasClaude = new Map(); // slug -> pengendali registri
@@ -201,7 +246,7 @@ export default function katalogPlugin() {
   const antre = new Map();
   const kabari = (berkas) => {
     // Berkas simpanan dan render yang sedang ditulis tidak perlu memuat ulang halaman; kabar render dikirim terpisah.
-    if (/_cache/.test(berkas) || (/[\\/]render[\\/]/.test(berkas) && [...tugas.values()].some((t) => t.status === 'jalan'))) return;
+    if (/_cache/.test(berkas) || (/[\\/]render[\\/]/.test(berkas) && [...tugas.values()].some((t) => ['jalan', 'tunggu'].includes(t.status)))) return;
     data.bersihkanSimpanan();
     const jp = jenisPeristiwa(berkas);
     if (jp.jenis === 'kanal') muatUlangKanal();
@@ -287,19 +332,30 @@ export default function katalogPlugin() {
             }
           }
 
-          // Seri Ulik Malam: daftar, rincian, dan episode baru (menulis proyek/<slug>/proyek.yaml tahap Bank ide).
-          if (p === '/api/seri' && req.method === 'GET') return kirimJson(res, 200, data.daftarSeri());
-          const ms = p.match(/^\/api\/seri\/([a-z0-9-]+)(\/episode)?$/);
+          // Seri semua kanal (server/seri.mjs).
+          if (p === '/api/seri' && req.method === 'GET') return kirimJson(res, 200, seri.daftarSeri());
+          if (p === '/api/seri' && req.method === 'POST') {
+            const body = await bacaBody(req);
+            if (body.pratinjau) {
+              const r = seri.rencanakanSeri(body);
+              return kirimJson(res, 200, { galat: r.galat, bagian: r.bagian, berkas: r.berkas });
+            }
+            try {
+              return kirimJson(res, 200, seri.buatSeri(body));
+            } catch (e) {
+              return kirimJson(res, e.status || 500, { galat: e.message, rincian: e.rincian || null });
+            }
+          }
+          if (p === '/api/seri/kandidat' && req.method === 'GET') return kirimJson(res, 200, seri.kandidatSeri());
+          const ms = p.match(/^\/api\/seri\/([a-z0-9-]+)(?:\/(urutan|bagian|lepas|gabungan|rencana-gabungan))?$/);
           if (ms && !ms[2] && req.method === 'GET') {
-            const d = data.detailSeri(ms[1]);
+            const d = seri.detailSeri(ms[1]);
             return d ? kirimJson(res, 200, d) : kirimJson(res, 404, { galat: 'Seri tidak ditemukan' });
           }
           if (ms && ms[2] && req.method === 'POST') {
-            try {
-              return kirimJson(res, 200, data.episodeBaru(ms[1]));
-            } catch (e) {
-              return kirimJson(res, 400, { galat: e.message });
-            }
+            const body = await bacaBody(req);
+            const f = { urutan: () => seri.aturUrutan(ms[1], body.urutan), bagian: () => seri.tambahBagian(ms[1], body), lepas: () => seri.lepasBagian(ms[1], body.slug), gabungan: () => seri.buatGabungan(ms[1]), 'rencana-gabungan': () => seri.rencanakanGabungan(ms[1]) }[ms[2]];
+            return kirimJson(res, 200, f());
           }
 
           if (p === '/api/render' && req.method === 'GET') return kirimJson(res, 200, [...tugas.values()]);
@@ -377,7 +433,7 @@ export default function katalogPlugin() {
           }
           if (m && m[2] === 'render' && req.method === 'POST') {
             const body = await bacaBody(req);
-            const jenis = ['sampul', 'sampul-tiktok', 'sampul-youtube', 'carousel', 'carousel-draf'].includes(body.jenis) ? body.jenis : 'video';
+            const jenis = ['draf', 'sampul', 'sampul-tiktok', 'sampul-youtube', 'carousel', 'carousel-draf'].includes(body.jenis) ? body.jenis : 'video';
             return kirimJson(res, 200, mulaiRender(m[1], jenis));
           }
           if (m && m[2] === 'studio' && req.method === 'POST') {

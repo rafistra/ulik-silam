@@ -68,3 +68,19 @@ test('tulisKunciBerkas: atomik, baris lain utuh, konflik versi ditolak', () => {
   tulisKunciBerkas(f, { catatan: '42' });
   assert.equal(bacaYaml(f).catatan, '42');
 });
+
+test('tugas menunggu lalu berjalan, bisa dibatalkan saat menunggu', async () => {
+  const { buatRegistriTugas } = await import('../tugas.mjs');
+  const kabar = [];
+  const r = buatRegistriTugas({ siarkan: (_, t) => kabar.push(t.status) });
+  let batal = false;
+  const h = r.daftarkan({ jenis: 'render', nama: 'Render', kunci: 'render:x', menunggu: true, batal: () => (batal = true) });
+  assert.equal(h.t.status, 'menunggu');
+  assert.ok(r.berjalan('render:x'));
+  h.mulaikan();
+  assert.equal(h.t.status, 'berjalan');
+  assert.equal(r.batalkan(h.t.id), true);
+  assert.equal(batal, true);
+  h.akhiri('dibatalkan');
+  assert.deepEqual(kabar, ['menunggu', 'berjalan', 'dibatalkan']);
+});

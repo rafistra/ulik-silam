@@ -234,7 +234,7 @@ export function asetProyek(slug, meta, k) {
     const url = s.renderUrl || `${s.url}/render`;
     for (const f of daftar(dir, new RegExp(`${VIDEO.source}|${GAMBAR.source}`, 'i'))) {
       const st = fs.statSync(path.join(dir, f));
-      render.push({ nama: f, url: `${url}/${encodeURIComponent(f)}`, jenis: VIDEO.test(f) ? 'video' : 'gambar', ukuran: st.size, tanggal: new Date(st.mtimeMs).toISOString(), mentah: /mentah/i.test(f) });
+      render.push({ nama: f, url: `${url}/${encodeURIComponent(f)}`, jenis: VIDEO.test(f) ? 'video' : 'gambar', ukuran: st.size, tanggal: new Date(st.mtimeMs).toISOString(), mentah: /mentah/i.test(f), draf: /-(draf|uji-[\d-]+)\.\w+$/i.test(f) });
     }
   }
   render.sort((a, b) => (a.mentah - b.mentah) || (b.jenis === 'video') - (a.jenis === 'video') || b.tanggal.localeCompare(a.tanggal));
@@ -677,7 +677,7 @@ export function detailSeri(slug) {
   const fileMd = path.join(DIR_SERI(), slug, 'SERI.md');
   const md = fs.existsSync(fileMd) ? fs.readFileSync(fileMd, 'utf8') : '';
   const seriMd = uraiSeriMd(md);
-  const proyek = daftarProyek().filter((p) => p.akun === 'ulik-malam' && p.seri === slug);
+  const proyek = daftarProyek().filter((p) => p.seri === slug && p.format !== 'Gabungan');
   const episode = proyek
     .map((p) => {
       const kk = konsep(p.slug);
@@ -687,7 +687,7 @@ export function detailSeri(slug) {
       const perkiraan = st ? (st.perkiraanDetik125 || st.perkiraanDetik130)?.denganMerek : null;
       return {
         slug: p.slug,
-        nomor: p.episode,
+        nomor: p.part ?? p.episode,
         judul: p.judul,
         kataKunci: p.kataKunci,
         tahap: p.tahap,

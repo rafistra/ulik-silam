@@ -5,6 +5,8 @@ import { Player } from '@remotion/player';
 import Pemutar from '../Pemutar.jsx';
 import KonsepCarousel from './Carousel.jsx';
 import RapikanAset from './RapikanAset.jsx';
+import AlatProyek from './AlatProyek.jsx';
+import { TombolSalin } from '../ui.jsx';
 import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, BATAS_SKALA } from '../../../../paket/video/src/pemutar';
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
 
@@ -103,7 +105,7 @@ function KonsepVideo({ slug, tab, data, info, muatUlang }) {
       {tab === 'audio' && <Audio data={data} />}
       {tab === 'penutup' && (adalahMalam(data) ? <KartuPenutup data={data} /> : <Ulikan k={k} />)}
       {tab === 'verifikasi' && <Verifikasi data={data} />}
-      {tab === 'aset' && <Aset data={data} lompat={lompat} muatUlang={muatUlang} />}
+      {tab === 'aset' && <Aset data={data} info={info} lompat={lompat} muatUlang={muatUlang} />}
       {tab === 'render' && <Render data={data} dataVideo={dataVideo?.data} />}
     </>
   );
@@ -811,62 +813,91 @@ function PakemJenis({ k }) {
 }
 
 // ---------- Aset ----------
-function Aset({ data, lompat, muatUlang }) {
+const nn = (n) => String(n).padStart(2, '0');
+/** Path berkas di disk dari URL /media/aset/... (untuk tombol Salin path). */
+const pathDari = (url, asetDir) => (url && asetDir && url.startsWith('/media/aset/') ? asetDir + decodeURIComponent(url.split('?')[0].slice('/media/aset'.length)) : url || '');
+
+function Aset({ data, info, lompat, muatUlang }) {
   const a = data.aset;
   const k = data.konsep;
+  const [pilih, setPilih] = useState(null);
+  const folder = `${info?.asetDir || '$ASET_DIR'}/proyek/${data.slug}`;
+  const lembarAda = data.lembar.filter((l) => l.gambar).length;
   const batang = (nama, { ada, total }) => (
-    <div key={nama} style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+    <div key={nama} className="batang-aset">
       <p className="kecil">
-        <b>{nama}</b> <span className={ada === total ? 'status-ada' : 'status-kurang'}>{ada} / {total}</span>
+        <b>{nama}</b> <span className={ada === total ? 'teks-sukses' : 'redup'}>{ada}/{total}</span>
       </p>
       <div className="batang">
         <i style={{ width: `${total ? (100 * ada) / total : 100}%` }} />
       </div>
     </div>
   );
+  const terpilih = pilih != null ? k.adegan.find((x) => x.nomor === pilih) : null;
+  const sp = terpilih ? a.adegan[terpilih.nomor] || {} : null;
   return (
     <>
-      <RapikanAset slug={data.slug} data={data} muatUlang={muatUlang} />
-      {!a.adaFolder && <p className="kosong">Folder aset proyek ini belum ada di ASET_DIR maupun folder proyek lama.</p>}
-      <div className="angka">
+      <div className="kisi-batang">
         {batang('Ilustrasi', a.kelengkapan.ilustrasi)}
         {batang('Narasi', a.kelengkapan.narasi)}
         {batang('Musik', a.kelengkapan.musik)}
         {batang('SFX', a.kelengkapan.sfx)}
+        {data.lembar.length > 0 && batang('Lembar karakter', { ada: lembarAda, total: data.lembar.length })}
+        {batang('Sampul', { ada: a.sampul ? 1 : 0, total: 1 })}
         {a.kelengkapan.dialog && batang('Dialog', a.kelengkapan.dialog)}
       </div>
+      <AlatProyek data={data} />
+      {!a.adaFolder ? (
+        <div className="kosong-baku">
+          <p className="h3">Folder aset belum dibuat</p>
+          <code className="kecil">{folder}</code>
+          <TombolSalin teks={folder} label="Salin path" />
+        </div>
+      ) : (
+        <RapikanAset slug={data.slug} data={data} muatUlang={muatUlang} />
+      )}
       <div className="blok">
         <h2 className="label">Per adegan</h2>
-        <table className="tabel">
-          <thead>
-            <tr>
-              <th>Adegan</th>
-              <th>Ilustrasi</th>
-              <th>Narasi</th>
-              <th>SFX</th>
-              {a.kelengkapan.dialog && <th>Dialog</th>}
-            </tr>
-          </thead>
-          <tbody>
-            {k.adegan.map((x) => {
-              const s = a.adegan[x.nomor] || {};
-              const sfx = k.sfx.filter((f) => f.adegan === x.nomor);
-              const narasi = s.narasi || a.babak[x.babak];
-              return (
-                <tr key={x.nomor} style={{ cursor: 'pointer' }} onClick={() => lompat(x)}>
-                  <td>
-                    {x.nomor} <span className="redup kecil">babak {x.babak}</span>
-                  </td>
-                  <td className={s.ilustrasi ? 'status-ada' : 'status-kurang'}>{s.ilustrasi ? 'ada' : 'kurang'}</td>
-                  <td className={narasi ? 'status-ada' : 'status-kurang'}>{s.narasi ? 'potongan' : narasi ? 'rekaman babak' : 'kurang'}</td>
-                  <td className="kecil">{sfx.length ? sfx.map((f) => `${f.nomor} ${a.sfx[f.nomor] ? '✓' : '✗'}`).join(', ') : '-'}</td>
-                  {a.kelengkapan.dialog && <td className="kecil">{x.dialog?.length ? x.dialog.map((_, i) => `${x.nomor}-${i + 1} ${a.dialog[`${x.nomor}-${i + 1}`] ? '✓' : '✗'}`).join(', ') : '-'}</td>}
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-        <p className="redup kecil">Ilustrasi dicari sebagai ilustrasi/adegan-NN, narasi sebagai narasi/adegan-NN, narasi/potongan/adegan-NN, atau narasi/babak-N; musik cue-N-*; SFX sfx-NN-*{a.kelengkapan.dialog ? '; dialog narasi/dialog/adegan-NN-K (K = urutan dialog di adegan), waktu.json dari alat Rakit dialog' : ''}.</p>
+        <div className="kisi-adegan">
+          {k.adegan.map((x) => {
+            const s = a.adegan[x.nomor] || {};
+            const narasi = s.narasi || a.babak[x.babak];
+            return (
+              <button
+                key={x.nomor}
+                type="button"
+                className={`kotak-adegan${pilih === x.nomor ? ' aktif' : ''}`}
+                aria-pressed={pilih === x.nomor}
+                onClick={() => {
+                  setPilih(pilih === x.nomor ? null : x.nomor);
+                  lompat(x);
+                }}
+              >
+                <span className="gbr">{s.ilustrasi ? <MediaIlustrasi src={s.ilustrasi} alt="" /> : <span>Adegan {nn(x.nomor)}</span>}</span>
+                <span className="kecil">
+                  {nn(x.nomor)} <span className={narasi ? 'teks-sukses' : 'teks-bahaya'} title={narasi ? 'Narasi ada' : 'Narasi kurang'}>{narasi ? '♪ ada' : '♪ kurang'}</span>
+                </span>
+              </button>
+            );
+          })}
+        </div>
+        {terpilih && (
+          <div className="pratinjau-adegan">
+            <div className="gbr-besar">{sp.ilustrasi ? <MediaIlustrasi src={sp.ilustrasi} alt={`Ilustrasi adegan ${terpilih.nomor}`} lazy={false} /> : <span className="redup">Belum ada ilustrasi</span>}</div>
+            <div className="form-tegak">
+              <p>
+                <b>Adegan {nn(terpilih.nomor)}</b> <span className="redup kecil">babak {terpilih.babak}</span>
+              </p>
+              <p className="kecil">Ilustrasi: <code>{sp.ilustrasi ? pathDari(sp.ilustrasi, info?.asetDir) : `${folder}/ilustrasi/adegan-${nn(terpilih.nomor)}.png`}</code></p>
+              <TombolSalin className="kecil" teks={sp.ilustrasi ? pathDari(sp.ilustrasi, info?.asetDir) : `${folder}/ilustrasi/adegan-${nn(terpilih.nomor)}.png`} label="Salin path" />
+              <p className="kecil">
+                Narasi: <code>{sp.narasi ? pathDari(sp.narasi, info?.asetDir) : a.babak[terpilih.babak] ? `babak-${terpilih.babak} (rekaman babak; jalankan Potong narasi)` : `${folder}/narasi/adegan-${nn(terpilih.nomor)}.mp3`}</code>
+              </p>
+              {(sp.narasi || a.babak[terpilih.babak]) && <audio controls preload="none" src={sp.narasi || a.babak[terpilih.babak]} />}
+            </div>
+          </div>
+        )}
+        <p className="redup kecil">Ilustrasi dicari sebagai ilustrasi/adegan-NN, narasi sebagai narasi/adegan-NN, narasi/potongan/adegan-NN, atau narasi/babak-N; musik cue-N-*; SFX sfx-NN-*{a.kelengkapan.dialog ? '; dialog narasi/dialog/adegan-NN-K' : ''}.</p>
       </div>
       {k.promptSampul && (
         <div className="blok">
@@ -1087,16 +1118,28 @@ function PilihSampul({ data, dv, sibuk, onRender }) {
   );
 }
 
+const KARTU_RENDER = [
+  ['draf', 'Draf', 'Render draf', 'Boleh dijalankan meski aset belum lengkap.'],
+  ['video', 'Final', 'Render final', 'Butuh semua berkas wajib.'],
+  ['sampul', 'Sampul', 'Render sampul', 'PNG TikTok dan YouTube dari posisi sampul di bawah.'],
+];
 function Render({ data, dataVideo }) {
   const t = useRender(data.slug);
   const r = data.aset.render;
-  const jalan = t?.status === 'jalan';
+  const jalan = t && ['jalan', 'tunggu'].includes(t.status);
+  const kl = data.aset.kelengkapan;
+  const kurang = kl.ilustrasi.total - kl.ilustrasi.ada + kl.narasi.total - kl.narasi.ada;
+  const terakhir = {
+    draf: r.find((x) => x.jenis === 'video' && x.draf),
+    video: r.find((x) => x.jenis === 'video' && !x.draf && !x.mentah),
+    sampul: r.find((x) => x.jenis === 'gambar' && /sampul/i.test(x.nama)),
+  };
   const mulai = async (jenis) => {
     try {
       await kirim(`/api/proyek/${data.slug}/render`, { jenis }, 'POST');
-      toast(`Render ${jenis} dimulai`);
+      toast(`${KARTU_RENDER.find((k) => k[0] === jenis)?.[2] || 'Render'} dimulai`);
     } catch (e) {
-      toast(`Gagal: ${e.message}`);
+      toast(`Gagal: ${e.message}`, { galat: true });
     }
   };
   const studio = async () => {
@@ -1104,43 +1147,60 @@ function Render({ data, dataVideo }) {
       const h = await kirim(`/api/proyek/${data.slug}/studio`, {}, 'POST');
       toast(h.pesan);
     } catch (e) {
-      toast(`Gagal: ${e.message}`);
+      toast(`Gagal membuka Studio: ${e.message}`, { galat: true });
     }
   };
+  const tontonan = terakhir.video || terakhir.draf;
   return (
     <>
-      <div className="blok">
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
-          <button type="button" className="utama" disabled={jalan} onClick={() => mulai('video')}>
-            Render video
-          </button>
-          <button type="button" onClick={studio}>
-            Buka di Remotion Studio
-          </button>
-        </div>
-        <p className="redup kecil">Hasil disimpan di aset/proyek/{data.slug}/render/ dengan tanggal dan versi konsep. Render pertama mengunduh Chrome Headless Shell (butuh internet).</p>
-        <p className="kecil">
-          Alat proyek ini: <a href={`/alat?alat=cek-aset&proyek=${data.slug}`}>Periksa aset</a> · <a href={`/alat?alat=potong&proyek=${data.slug}`}>Potong narasi</a> ·{' '}
-          {adalahMalam(data) && (
-            <>
-              <a href={`/alat?alat=dialog&proyek=${data.slug}`}>Rakit dialog</a> ·{' '}
-            </>
-          )}
-          <a href={`/alat?alat=panen&proyek=${data.slug}`}>Panen ke pustaka</a>
-        </p>
-        {t && (
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-            <p className={`kecil ${t.status === 'gagal' ? 'status-kurang' : t.status === 'selesai' ? 'status-ada' : ''}`}>
-              {t.jenis.startsWith('sampul') ? 'Sampul' : 'Video'}: {t.pesan}
-            </p>
-            {t.total > 0 && (
-              <div className="batang">
-                <i style={{ width: `${(100 * t.selesai) / t.total}%` }} />
-              </div>
-            )}
-          </div>
-        )}
+      <div className="baris-judul-proyek">
+        <p className="kecil redup">Hasil disimpan di aset/proyek/{data.slug}/render/. Hanya satu render berjalan sekaligus; render lain menunggu.</p>
+        <button type="button" onClick={studio}>
+          Buka Remotion Studio
+        </button>
       </div>
+      <div className="kisi-render">
+        {KARTU_RENDER.map(([jenis, nama, tombol, ket]) => {
+          const x = terakhir[jenis];
+          const tugasIni = t && (t.jenis === jenis || (jenis === 'sampul' && t.jenis.startsWith('sampul'))) ? t : null;
+          const tolak = jenis === 'video' && kurang > 0;
+          return (
+            <section key={jenis} className="blok kartu-render" aria-label={nama}>
+              <h2 className="label">{nama}</h2>
+              <p className="kecil">{x ? `${tanggal(x.tanggal)} · ${ukuran(x.ukuran)}` : 'Belum ada'}</p>
+              {x && <p className="kecil redup nama-berkas">{x.nama}</p>}
+              {tugasIni && (
+                <div className="form-tegak">
+                  <p className={`kecil ${tugasIni.status === 'gagal' ? 'teks-bahaya' : tugasIni.status === 'selesai' ? 'teks-sukses' : ''}`}>{tugasIni.status === 'tunggu' ? 'Menunggu' : tugasIni.pesan}</p>
+                  {tugasIni.total > 0 && tugasIni.status === 'jalan' && (
+                    <div className="batang" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round((100 * tugasIni.selesai) / tugasIni.total)}>
+                      <i style={{ width: `${(100 * tugasIni.selesai) / tugasIni.total}%` }} />
+                    </div>
+                  )}
+                </div>
+              )}
+              {tolak ? (
+                <p className="kecil teks-bahaya">
+                  Render final butuh semua berkas wajib. Kurang {kurang} berkas. <a href={`/proyek/${data.slug}/aset`}>Buka aset</a>
+                </p>
+              ) : (
+                <p className="kecil redup">{ket}</p>
+              )}
+              <div>
+                <button type="button" className={jenis === 'video' ? 'utama' : ''} disabled={jalan || tolak} onClick={() => mulai(jenis)}>
+                  {tombol}
+                </button>
+              </div>
+            </section>
+          );
+        })}
+      </div>
+      {tontonan && (
+        <div className="blok">
+          <h2 className="label">Hasil {tontonan === terakhir.video ? 'final' : 'draf'} terakhir</h2>
+          <video className="video-hasil" src={tontonan.url} controls preload="metadata" />
+        </div>
+      )}
       {dataVideo && data.konsep && <PilihSampul data={data} dv={dataVideo} sibuk={jalan} onRender={mulai} />}
       {!r.length ? (
         <p className="kosong">Belum ada hasil render.</p>
@@ -1148,7 +1208,7 @@ function Render({ data, dataVideo }) {
         <div className="kisi" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))' }}>
           {r.map((x) => (
             <div key={x.url} className="kartu-kat" style={{ cursor: 'default' }}>
-              <div className="gbr" style={{ aspectRatio: '9 / 16', background: '#000' }}>
+              <div className="gbr" style={{ aspectRatio: '9 / 16', background: 'var(--color-bg)' }}>
                 {x.jenis === 'video' ? <video src={x.url} controls preload="metadata" style={{ width: '100%', height: '100%' }} /> : <img src={x.url} alt={x.nama} />}
               </div>
               <div className="badan">

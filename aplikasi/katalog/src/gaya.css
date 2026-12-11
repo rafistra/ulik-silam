@@ -552,3 +552,29 @@ div.rp-gbr { cursor: default; }
 .daftar-metrik { display: grid; grid-template-columns: auto 1fr; gap: var(--space-1) var(--space-4); margin: 0; }
 .daftar-metrik dt { color: var(--color-text-muted); font: var(--text-small); }
 .daftar-metrik dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; }
+
+/* ---------- tahap 3: aset dan render ---------- */
+.kisi-batang { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--space-3); }
+.batang-aset { display: flex; flex-direction: column; gap: var(--space-1); padding: var(--space-3); border-radius: var(--radius-md); border: 1px solid var(--color-border); background: var(--color-surface); }
+.kisi-adegan { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-2); }
+@media (max-width: 767px) { .kisi-adegan { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.kotak-adegan { display: flex; flex-direction: column; gap: var(--space-1); padding: var(--space-1); min-height: 0; height: auto; border-radius: var(--radius-md); text-align: left; }
+.kotak-adegan.aktif { border-color: var(--color-primary); }
+.kotak-adegan .gbr { aspect-ratio: 9 / 16; display: flex; align-items: center; justify-content: center; border-radius: var(--radius-sm); overflow: hidden; background: var(--color-bg); color: var(--color-text-muted); font: var(--text-caption); }
+.kotak-adegan .gbr img, .kotak-adegan .gbr video { width: 100%; height: 100%; object-fit: cover; }
+.pratinjau-adegan { display: grid; grid-template-columns: minmax(180px, 260px) 1fr; gap: var(--space-4); padding-top: var(--space-3); border-top: 1px solid var(--color-border); }
+@media (max-width: 767px) { .pratinjau-adegan { grid-template-columns: 1fr; } }
+.gbr-besar { aspect-ratio: 9 / 16; display: flex; align-items: center; justify-content: center; border-radius: var(--radius-md); overflow: hidden; background: var(--color-bg); }
+.gbr-besar img, .gbr-besar video { width: 100%; height: 100%; object-fit: cover; }
+.pratinjau-adegan code { overflow-wrap: anywhere; }
+.kisi-render { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); }
+@media (max-width: 1023px) { .kisi-render { grid-template-columns: 1fr; } }
+.nama-berkas { overflow-wrap: anywhere; }
+.video-hasil { width: min(360px, 100%); aspect-ratio: 9 / 16; background: var(--color-bg); border-radius: var(--radius-md); }
+
+/* ---------- tahap 3: seri ---------- */
+.kartu-seri-baru { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-5); border-radius: var(--radius-lg); border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text); text-decoration: none; }
+.kartu-seri-baru:hover { border-color: var(--color-primary); color: var(--color-text); }
+.bilah-bagian i.rencana { background: transparent; border: 1px dashed var(--color-border); }
+.baris-centang { flex-direction: row !important; align-items: center; gap: var(--space-2) !important; }
+.baris-centang > span { font: var(--text-small) !important; color: var(--color-text) !important; }

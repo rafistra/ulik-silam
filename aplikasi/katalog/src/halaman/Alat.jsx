@@ -3,10 +3,9 @@ import { useData, useAkun, Memuat, kirim, toast, dengarAlat } from '../komponen.
 
 // Halaman Alat: menjalankan skrip repo yang terdaftar di server/alat.mjs, dengan keluaran langsung.
 
-export default function Alat({ fokus, slugAwal }) {
+/** Daftar alat dan status tugas terakhir per alat, diperbarui lewat kabar server. */
+export function useAlat() {
   const { data, galat } = useData('/api/alat');
-  const { data: proyek } = useData('/api/proyek');
-  const [akun] = useAkun();
   const [tugas, setTugas] = useState({});
   useEffect(() => {
     if (data) setTugas((t) => ({ ...data.tugas, ...Object.fromEntries(Object.entries(t).filter(([id, x]) => !data.tugas[id] || x.no >= data.tugas[id].no)) }));
@@ -22,6 +21,14 @@ export default function Alat({ fokus, slugAwal }) {
       ),
     [],
   );
+  const catat = (t) => setTugas((x) => ({ ...x, [t.id]: { ...t, ...(x[t.id]?.no === t.no ? x[t.id] : {}) } }));
+  return { data, galat, tugas, catat };
+}
+
+export default function Alat({ fokus, slugAwal }) {
+  const { data, galat, tugas, catat } = useAlat();
+  const { data: proyek } = useData('/api/proyek');
+  const [akun] = useAkun();
   useEffect(() => {
     if (fokus && data) setTimeout(() => document.getElementById(`alat-${fokus}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
   }, [fokus, !!data]);
@@ -48,7 +55,7 @@ export default function Alat({ fokus, slugAwal }) {
           <h2 className="serif">{k}</h2>
           <div className="kisi-alat">
             {daftar.map((a) => (
-              <KartuAlat key={a.id} alat={a} tugas={tugas[a.id]} catat={(t) => setTugas((x) => ({ ...x, [t.id]: { ...t, ...(x[t.id]?.no === t.no ? x[t.id] : {}) } }))} slugs={slugs} awal={{ ...(akun !== 'semua' ? { akun } : {}), ...(a.id === fokus && slugAwal ? { slug: slugAwal } : {}) }} sorot={a.id === fokus} />
+              <KartuAlat key={a.id} alat={a} tugas={tugas[a.id]} catat={catat} slugs={slugs} awal={{ ...(akun !== 'semua' ? { akun } : {}), ...(a.id === fokus && slugAwal ? { slug: slugAwal } : {}) }} sorot={a.id === fokus} />
             ))}
           </div>
         </section>
@@ -57,10 +64,10 @@ export default function Alat({ fokus, slugAwal }) {
   );
 }
 
-function KartuAlat({ alat, tugas, slugs, awal, sorot, catat }) {
+export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = null }) {
   const [nilai, setNilai] = useState(() => {
     const v = {};
-    for (const i of alat.isian) v[i.nama] = awal[i.nama] ?? (i.jenis === 'pilihan' ? i.pilihan[0][0] : '');
+    for (const i of alat.isian) v[i.nama] = (i.jenis === 'proyek' && slugTetap) || (awal[i.nama] ?? (i.jenis === 'pilihan' ? i.pilihan[0][0] : ''));
     return v;
   });
   const keluar = useRef(null);
@@ -91,7 +98,7 @@ function KartuAlat({ alat, tugas, slugs, awal, sorot, catat }) {
           mulai(false);
         }}
       >
-        {alat.isian.map((i) => (
+        {alat.isian.filter((i) => !(slugTetap && i.jenis === 'proyek')).map((i) => (
           <div key={i.nama} style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
             <label htmlFor={idIsian(i.nama)} className="kecil" style={{ fontWeight: 700 }}>
               {i.label}

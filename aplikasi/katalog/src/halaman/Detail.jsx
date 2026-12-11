@@ -40,7 +40,7 @@ function ringkasData(d) {
     const k = d.aset.kelengkapan;
     asetAda = k.ilustrasi.ada + k.narasi.ada;
     asetWajib = k.ilustrasi.total + k.narasi.total;
-    renderFinal = d.aset.render.some((r) => r.jenis === 'video' && !r.mentah);
+    renderFinal = d.aset.render.some((r) => r.jenis === 'video' && !r.mentah && !r.draf);
   } else if (d.jenis === 'carousel') {
     const k = d.aset.kelengkapan;
     asetAda = k.ilustrasi.ada + k.foto.ada;

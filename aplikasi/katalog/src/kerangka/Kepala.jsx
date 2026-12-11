@@ -191,7 +191,7 @@ function Cari() {
 }
 
 // ---------- tugas (FR-KRG-007) ----------
-const NAMA_STATUS = { berjalan: 'Berjalan', selesai: 'Selesai', gagal: 'Gagal', dibatalkan: 'Dibatalkan' };
+const NAMA_STATUS = { menunggu: 'Menunggu', berjalan: 'Berjalan', selesai: 'Selesai', gagal: 'Gagal', dibatalkan: 'Dibatalkan' };
 const jam = (t) => (t ? new Date(t).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }) : '');
 
 export function useTugas() {
@@ -204,7 +204,7 @@ export function useTugas() {
     return dengar('tugas', (t) => {
       setDaftar((d) => {
         const lama = d.find((x) => x.id === t.id);
-        if (lama?.status === 'berjalan' && t.status !== 'berjalan') {
+        if (['berjalan', 'menunggu'].includes(lama?.status) && !['berjalan', 'menunggu'].includes(t.status)) {
           if (t.status === 'selesai') toast(`${t.nama} selesai`, { tautan: t.tautan ? { href: t.tautan, label: 'Lihat hasil' } : null });
           if (t.status === 'gagal') toast(`${t.nama} gagal`, { galat: true, tautan: { href: `#log-${t.id}`, label: 'Lihat log', log: t.id } });
         }
@@ -218,7 +218,7 @@ export function useTugas() {
 function PilTugas({ buka, setBuka }) {
   const daftar = useTugas();
   const [log, setLog] = useState(null);
-  const jalan = daftar.filter((t) => t.status === 'berjalan');
+  const jalan = daftar.filter((t) => ['berjalan', 'menunggu'].includes(t.status));
   if (!jalan.length && !buka) return null;
   const lihatLog = async (id) => {
     try {
@@ -253,7 +253,7 @@ function PilTugas({ buka, setBuka }) {
                     <button type="button" className="kecil" onClick={() => lihatLog(t.id)}>
                       Lihat log
                     </button>
-                    {t.status === 'berjalan' && (
+                    {['berjalan', 'menunggu'].includes(t.status) && (
                       <button type="button" className="kecil" onClick={() => kirim(`/api/tugas/${t.id}/batal`, {}, 'POST').catch(toastGalat)}>
                         Batalkan
                       </button>

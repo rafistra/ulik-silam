@@ -58,7 +58,7 @@ export function faktaProyek(slug) {
   if (d.jenis === 'video' && d.konsep) {
     const k = d.aset.kelengkapan;
     asetKurang = k.ilustrasi.total - k.ilustrasi.ada + k.narasi.total - k.narasi.ada;
-    renderFinal = d.aset.render.some((r) => r.jenis === 'video' && !r.mentah);
+    renderFinal = d.aset.render.some((r) => r.jenis === 'video' && !r.mentah && !r.draf);
   } else if (d.jenis === 'carousel') {
     asetKurang = d.aset.kelengkapan.ilustrasi.total - d.aset.kelengkapan.ilustrasi.ada;
     renderFinal = d.aset.kelengkapan.tiktok.ada > 0 && d.aset.kelengkapan.tiktok.ada === d.aset.kelengkapan.tiktok.total;
