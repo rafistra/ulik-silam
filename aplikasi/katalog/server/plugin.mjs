@@ -6,7 +6,7 @@ import * as data from './data.mjs';
 import { buatPenjalan, skemaAlat } from './alat.mjs';
 import { buatPemeriksa, perintahClaude, pembandingClaude } from './claude.mjs';
 import { siapkan } from '../../../paket/video/siapkan.mjs';
-import { muatUlangKanal, ringkasRegistri, cssKanal, kanalProyek, cariKanal } from './kanal.mjs';
+import { muatUlangKanal, ringkasRegistri, cssKanal, kanalProyek, cariKanal, semuaKanal } from './kanal.mjs';
 import { bacaPengaturan, ubahPengaturan } from './pengaturan.mjs';
 import { statusGit } from './git.mjs';
 import { buatRegistriTugas } from './tugas.mjs';
@@ -264,7 +264,7 @@ export default function katalogPlugin() {
     cwd: data.AKAR,
     perintah: (akarAset) => perintahClaude({ akarAset, akarRepo: data.AKAR }),
   });
-  const alat = buatPenjalan({ akar: data.AKAR, siarkan, registri, slugProyek: data.slugProyek, sesudah: () => data.bersihkanSimpanan() });
+  const alat = buatPenjalan({ akar: data.AKAR, siarkan, registri, slugProyek: data.slugProyek, kanalSah: () => semuaKanal().map((k) => k.id), sesudah: () => data.bersihkanSimpanan() });
   let tunda = null;
   const antre = new Map();
   const kabari = (berkas) => {
@@ -539,13 +539,13 @@ export default function katalogPlugin() {
             // Banyak kartu sekaligus: { kartu: [{jenis, id}], status }
             const body = await bacaBody(req);
             for (const k of body.kartu || []) data.ubahStatusPustaka(k.jenis, k.id, body.status);
-            return kirimJson(res, 200, { ok: true, jumlah: (body.kartu || []).length });
+            return kirimJson(res, 200, { ok: true, jumlah: (body.kartu || []).length, berkas: (body.kartu || []).map((k) => `pustaka/${k.jenis}/${k.id}/aset.json`) });
           }
           m = p.match(/^\/api\/pustaka\/([a-z0-9-]+)\/([a-z0-9-]+)$/);
           if (m && req.method === 'PATCH') {
             const body = await bacaBody(req);
             data.ubahStatusPustaka(m[1], m[2], body.status);
-            return kirimJson(res, 200, { ok: true });
+            return kirimJson(res, 200, { ok: true, berkas: [`pustaka/${m[1]}/${m[2]}/aset.json`] });
           }
           return kirimJson(res, 404, { galat: 'Rute tidak dikenal' });
         } catch (e) {

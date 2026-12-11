@@ -14,6 +14,7 @@ import { spawn, spawnSync } from 'node:child_process';
 export const DAFTAR_ALAT = [
   {
     id: 'cek-aset',
+    cakupan: 'proyek',
     kelompok: 'Produksi',
     judul: 'Periksa aset proyek',
     keterangan: 'Daftar ilustrasi, narasi, musik, SFX, dan berkas peta yang belum ada, dengan nama berkas yang diharapkan.',
@@ -22,6 +23,7 @@ export const DAFTAR_ALAT = [
   },
   {
     id: 'potong',
+    cakupan: 'proyek',
     kelompok: 'Produksi',
     judul: 'Potong narasi',
     keterangan:
@@ -34,6 +36,7 @@ export const DAFTAR_ALAT = [
   },
   {
     id: 'dialog',
+    cakupan: 'proyek',
     kelompok: 'Produksi',
     judul: 'Rakit dialog',
     keterangan:
@@ -44,6 +47,7 @@ export const DAFTAR_ALAT = [
   },
   {
     id: 'peta-dasar',
+    cakupan: 'proyek',
     kelompok: 'Produksi',
     judul: 'Data peta dasar',
     keterangan: 'Menyiapkan data Natural Earth untuk adegan peta animasi.',
@@ -52,6 +56,7 @@ export const DAFTAR_ALAT = [
   },
   {
     id: 'peta-warna',
+    cakupan: 'proyek',
     kelompok: 'Produksi',
     judul: 'Warna peta',
     keterangan: 'Menghitung palet peta dari ilustrasi adegan di sekitarnya. Jalankan setelah ilustrasi asli ada.',
@@ -60,6 +65,7 @@ export const DAFTAR_ALAT = [
   },
   {
     id: 'panen',
+    cakupan: 'proyek',
     kelompok: 'Pustaka',
     judul: 'Panen ke pustaka',
     keterangan:
@@ -84,8 +90,8 @@ export const DAFTAR_ALAT = [
     keterangan: 'Mencocokkan ekspor TikTok Studio dan YouTube Studio dengan proyek, lalu mengisi tayang, tautan, dan metrik di proyek.yaml.',
     tulis: true,
     isian: [
-      // Ekspor diambil per akun; hanya proyek akun itu yang dipetakan (scripts/impor-metrik.py --akun).
-      { nama: 'akun', label: 'Akun', jenis: 'pilihan', pilihan: [['ulik-silam', 'Ulik Silam'], ['ulik-malam', 'Ulik Malam']] },
+      // Ekspor diambil per kanal; hanya proyek kanal itu yang dipetakan (scripts/impor-metrik.py --akun).
+      { nama: 'kanal', label: 'Kanal', jenis: 'kanal' },
       { nama: 'youtube', label: 'YouTube: Table data.csv', jenis: 'berkas', opsional: true },
       { nama: 'tiktok', label: 'TikTok: Content.csv', jenis: 'berkas', opsional: true },
       { nama: 'tiktokStudio', label: 'TikTok Studio: daftar.tsv', jenis: 'berkas', opsional: true },
@@ -95,13 +101,14 @@ export const DAFTAR_ALAT = [
       'python',
       'scripts/impor-metrik.py',
       '--akun',
-      v.akun || 'ulik-silam',
+      v.kanal,
       ...(v.youtube ? ['--youtube', v.youtube] : []),
       ...(v.tiktok ? ['--tiktok', v.tiktok] : []),
       ...(v.tiktokStudio ? ['--tiktok-studio', v.tiktokStudio] : []),
       ...(v.periode ? ['--periode-yt', v.periode] : []),
       ...(v.tulis ? ['--tulis'] : []),
     ],
+    minimalSatu: ['youtube', 'tiktok', 'tiktokStudio'],
     syarat: (v) => (v.youtube || v.tiktok || v.tiktokStudio ? null : 'Isi minimal satu berkas ekspor.'),
   },
   {
@@ -145,7 +152,7 @@ function cariPython() {
 }
 
 /** Periksa isian dan susun argumen. Melempar galat berbahasa Indonesia bila ada yang tidak sah. */
-export function susunPerintah(alat, masukan, { slugProyek }) {
+export function susunPerintah(alat, masukan, { slugProyek, kanalSah = () => [] }) {
   const v = { tulis: !!(alat.tulis && masukan.tulis) };
   for (const i of alat.isian) {
     if (i.jenis === 'pilihan') {
@@ -162,7 +169,8 @@ export function susunPerintah(alat, masukan, { slugProyek }) {
     }
     if (/[\r\n\0]/.test(x)) throw new Error(`${i.label} tidak boleh berisi baris baru.`);
     if (i.jenis === 'proyek' && !slugProyek().includes(x)) throw new Error(`Proyek ${x} tidak ditemukan.`);
-    if (i.jenis === 'teks' && i.pola && !new RegExp(i.pola).test(x)) throw new Error(`Format ${i.label} tidak sesuai${i.contoh ? ` (contoh: ${i.contoh})` : ''}.`);
+    if (i.jenis === 'kanal' && !kanalSah().includes(x)) throw new Error(`Kanal ${x} tidak dikenal.`);
+    if (i.jenis === 'teks' && i.pola && !new RegExp(i.pola).test(x)) throw new Error(`${i.label}: Format tidak sesuai${i.contoh ? `, contoh: ${i.contoh}` : ''}`);
     if (i.jenis === 'berkas' || i.jenis === 'folder') {
       x = x.replace(/^"(.*)"$/, '$1');
       if (!fs.existsSync(x)) throw new Error(`${i.label}: ${x} tidak ditemukan.`);
@@ -178,7 +186,7 @@ export function susunPerintah(alat, masukan, { slugProyek }) {
 }
 
 /** Penjalan tugas alat: satu tugas berjalan per alat, keluaran disiarkan baris per baris. */
-export function buatPenjalan({ akar, siarkan, slugProyek, sesudah, registri = null }) {
+export function buatPenjalan({ akar, siarkan, slugProyek, kanalSah, sesudah, registri = null }) {
   const tugas = new Map(); // id alat -> tugas terakhir
   let nomor = 0;
   const jalankan = (id, masukan) => {
@@ -186,7 +194,7 @@ export function buatPenjalan({ akar, siarkan, slugProyek, sesudah, registri = nu
     if (!alat) throw new Error('Alat tidak dikenal.');
     const ada = tugas.get(id);
     if (ada && ada.status === 'jalan') throw new Error('Alat ini masih berjalan.');
-    const { prog, args, tulis, nilai } = susunPerintah(alat, masukan || {}, { slugProyek });
+    const { prog, args, tulis, nilai } = susunPerintah(alat, masukan || {}, { slugProyek, kanalSah });
     const t = {
       no: ++nomor,
       id,

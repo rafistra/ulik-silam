@@ -1,236 +1,248 @@
-import React, { useMemo, useState } from 'react';
-import { useData, kirim, toast, Memuat, Salin } from '../komponen.jsx';
+// Pustaka (PRD §11): kartu aset pakai ulang per jenis, saringan status dan cari, panel detail, status kartu.
+// Sumber: pustaka/<jenis>/<id>/aset.json (+ prompt.txt, deskripsi.txt); berkas di $ASET_DIR/pustaka/.
+import React, { useEffect, useMemo, useState } from 'react';
+import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
+import { useKanal, cocokKanal } from '../kanal.jsx';
+import { Tautan, useLokasi, ubahKueri } from '../rute.jsx';
+import { TombolSalin, DialogKonfirmasi, KotakGalat, Kosong, Kerangka } from '../ui.jsx';
 
 const JENIS = [
   ['tokoh', 'Tokoh'],
-  ['musik', 'Musik'],
-  ['sfx', 'SFX'],
   ['busana', 'Busana'],
   ['latar', 'Latar'],
+  ['musik', 'Musik'],
+  ['sfx', 'SFX'],
   ['arsip', 'Arsip'],
 ];
-const norm = (s) => (s || '').toString().toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
-const WARNA_STATUS = { draf: 'var(--redup)', disetujui: 'var(--legenda)', usang: 'var(--mitos)' };
+const IKON = { musik: '♪', sfx: '∿', arsip: '▤', latar: '⛰', busana: '◇', tokoh: '☺' };
+const STATUS = [
+  ['', 'Semua'],
+  ['disetujui', 'Disetujui'],
+  ['draf', 'Draf'],
+];
+const norm = (s) =>
+  String(s || '')
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '');
+const gambar = (a) => a.berkas.find((b) => b.ada && /\.(png|jpe?g|webp)$/i.test(b.nama));
+const audio = (a) => a.berkas.find((b) => b.ada && /\.(mp3|wav|ogg|m4a)$/i.test(b.nama));
 
-export default function Pustaka({ cari, jenisAwal }) {
-  const { data, galat, muatUlang } = useData('/api/pustaka');
-  const { data: proyek } = useData('/api/proyek');
-  const [jenis, setJenis] = useState(jenisAwal || 'tokoh');
-  const [status, setStatus] = useState('');
-  // Saringan "dipakai di akun", bawaan Semua. Aset yang belum dipakai proyek mana pun selalu tampil,
-  // supaya aset baru tidak terlewat saat mengecek pustaka sebelum menulis prompt.
-  const [akun, setAkun] = useState('');
-  const [buka, setBuka] = useState(null);
+export default function Pustaka() {
+  const { kueri } = useLokasi();
+  const { data, galat, muatUlang } = useData('/api/pustaka', { jenis: ['pustaka'] });
+  const { data: proyek } = useData('/api/proyek', { jenis: ['proyek'] });
+  const { data: info } = useData('/api/info');
+  const { aktif, cari: cariKanal } = useKanal();
+  const jenisQ = kueri.get('jenis');
+  const jenis = JENIS.some(([j]) => j === jenisQ) ? jenisQ : 'tokoh';
+  const status = kueri.get('status') || '';
+  const kartuId = kueri.get('kartu');
+  const [cari, setCari] = useState(kueri.get('cari') || '');
+  useEffect(() => {
+    const t = setTimeout(() => ubahKueri({ cari }), 150);
+    return () => clearTimeout(t);
+  }, [cari]);
 
-  const judulProyek = useMemo(() => Object.fromEntries((proyek || []).map((p) => [p.slug, p.judul])), [proyek]);
-  const akunProyek = useMemo(() => Object.fromEntries((proyek || []).map((p) => [p.slug, p.akun || 'ulik-silam'])), [proyek]);
-  /** Akun yang memakai kartu ini, dihitung dari proyek di dipakai_di. */
-  const akunKartu = (a) => new Set((a.dipakai_di || []).map((s) => akunProyek[s]).filter(Boolean));
+  const peta = useMemo(() => Object.fromEntries((proyek || []).map((p) => [p.slug, p])), [proyek]);
+  const kanalKartu = (a) => [...new Set((a.dipakai_di || []).map((s) => peta[s]?.kanal).filter(Boolean))];
+  const sesuaiKanal = (a) => aktif === 'semua' || !(a.dipakai_di || []).length || kanalKartu(a).includes(aktif);
+  const dalamKanal = useMemo(() => (data || []).filter(sesuaiKanal), [data, aktif, peta]); // eslint-disable-line react-hooks/exhaustive-deps
   const hasil = useMemo(() => {
-    if (!data) return [];
-    const q = norm(cari);
-    return data.filter(
-      (a) =>
-        a.jenis === jenis &&
-        (!status || a.status === status) &&
-        (!akun || !(a.dipakai_di || []).length || akunKartu(a).has(akun)) &&
-        (!q || norm([a.id, a.judul, a.era, a.wilayah, a.deskripsi, a.prompt, ...(a.dipakai_di || []).map((s) => judulProyek[s] || s)].join(' ')).includes(q)),
-    );
-  }, [data, jenis, status, cari, judulProyek, akun, akunProyek]);
+    const q = norm(kueri.get('cari'));
+    return dalamKanal.filter((a) => a.jenis === jenis && (!status || a.status === status) && (!q || norm([a.id, a.judul, a.era, a.wilayah, a.deskripsi, ...(a.kata_kunci || [])].join(' ')).includes(q)));
+  }, [dalamKanal, jenis, status, kueri]);
 
-  if (!data) return <Memuat galat={galat} />;
-  const hitung = (j) => data.filter((a) => a.jenis === j).length;
+  if (!data) return galat ? <KotakGalat pesan={`Gagal memuat pustaka: ${galat}`} onCoba={muatUlang} /> : <Kerangka baris={4} />;
+  const terpilih = kartuId ? data.find((a) => a.jenis === jenis && a.id === kartuId) : null;
+  const namaJenis = JENIS.find(([j]) => j === jenis)[1];
 
-  const ubah = async (kartu, st) => {
+  return (
+    <div className={terpilih ? 'pustaka dengan-panel' : 'pustaka'}>
+      <div>
+        <div className="judul-halaman">
+          <h1>Pustaka</h1>
+        </div>
+        <nav className="nav-bagian" aria-label="Jenis pustaka">
+          {JENIS.filter(([j]) => j !== 'arsip' || data.some((a) => a.jenis === 'arsip')).map(([j, nama]) => {
+            const isi = dalamKanal.filter((a) => a.jenis === j);
+            const draf = isi.filter((a) => a.status === 'draf').length;
+            return (
+              <Tautan key={j} href={`/pustaka?jenis=${j}`} aria-current={jenis === j ? 'page' : undefined}>
+                {nama} <span className="redup">{isi.length}</span>
+                {draf > 0 && (
+                  <span className="lencana" title={`${draf} draf`}>
+                    {draf}
+                  </span>
+                )}
+              </Tautan>
+            );
+          })}
+        </nav>
+        <div className="bilah-saringan">
+          <div className="pilih-banyak" role="radiogroup" aria-label="Status">
+            {STATUS.map(([id, label]) => (
+              <button key={id} type="button" role="radio" aria-checked={status === id} onClick={() => ubahKueri({ status: id, kartu: null })}>
+                {label}
+              </button>
+            ))}
+          </div>
+          <label className="sr-only" htmlFor="cari-pustaka">
+            Cari pustaka
+          </label>
+          <input id="cari-pustaka" type="search" placeholder="Cari nama, id, kata kunci…" value={cari} onChange={(e) => setCari(e.target.value)} />
+          <span className="kecil redup">{hasil.length} kartu</span>
+        </div>
+        {!hasil.length ? (
+          <Kosong judul={kueri.get('cari') || status ? 'Tidak ada kartu yang cocok' : `Belum ada kartu ${namaJenis.toLowerCase()}`} />
+        ) : (
+          <div className="kisi-kartu kisi-pustaka-baru">
+            {hasil.map((a) => {
+              const g = gambar(a);
+              const kanal = kanalKartu(a);
+              return (
+                <button key={a.id} type="button" className={`kartu-pustaka${terpilih?.id === a.id ? ' aktif' : ''}`} aria-pressed={terpilih?.id === a.id} onClick={() => ubahKueri({ kartu: terpilih?.id === a.id ? null : a.id }, { ganti: false })}>
+                  <span className={`sampul-pustaka${g || !["musik", "sfx"].includes(a.jenis) ? "" : " audio"}`}>{g ? <img src={g.url} alt="" loading="lazy" /> : <span aria-hidden="true">{IKON[a.jenis] || '•'}</span>}</span>
+                  <span className="badan-pustaka">
+                    <b>{a.judul || a.id}</b>
+                    <span className="baris-label">
+                      <span className={`pil-status ${a.status}`}>{a.status}</span>
+                      <span className="kecil redup">{(a.dipakai_di || []).length} proyek</span>
+                    </span>
+                    {kanal.length > 0 && (
+                      <span className="baris-label">
+                        {kanal.map((k) => (
+                          <span key={k} className="lencana-kanal">
+                            {cariKanal(k)?.nama || k}
+                          </span>
+                        ))}
+                      </span>
+                    )}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        )}
+      </div>
+      {terpilih && <PanelKartu a={terpilih} peta={peta} asetDir={info?.asetDir} onTutup={() => ubahKueri({ kartu: null }, { ganti: false })} muatUlang={muatUlang} />}
+    </div>
+  );
+}
+
+function PanelKartu({ a, peta, asetDir, onTutup, muatUlang }) {
+  const [status, setStatus] = useState(a.status);
+  const [tanya, setTanya] = useState(false);
+  const [gagal, setGagal] = useState(null);
+  useEffect(() => setStatus(a.status), [a.status, a.id]);
+  useEffect(() => {
+    const f = (e) => e.key === 'Escape' && !tanya && onTutup();
+    addEventListener('keydown', f);
+    return () => removeEventListener('keydown', f);
+  }, [onTutup, tanya]);
+  const ubah = async (ke) => {
+    const lama = status;
+    setStatus(ke);
+    setGagal(null);
     try {
-      if (Array.isArray(kartu)) {
-        const r = await kirim('/api/pustaka', { kartu: kartu.map(({ jenis, id }) => ({ jenis, id })), status: st });
-        toast(`${r.jumlah} kartu menjadi ${st}`);
-      } else {
-        await kirim(`/api/pustaka/${kartu.jenis}/${kartu.id}`, { status: st });
-        toast(`${kartu.judul || kartu.id} menjadi ${st}`);
-      }
+      const r = await kirim(`/api/pustaka/${a.jenis}/${a.id}`, { status: ke });
+      toastTulis(ke === 'disetujui' ? `${a.judul || a.id} disetujui` : `${a.judul || a.id} dikembalikan ke draf`, r);
       muatUlang();
     } catch (e) {
-      toast(`Gagal: ${e.message}`);
+      setStatus(lama);
+      setGagal(e.message);
+      toastGalat(e);
     }
   };
-  const draf = hasil.filter((a) => a.status === 'draf');
-
+  const g = gambar(a);
+  const au = audio(a);
+  const hilang = a.berkas.filter((b) => !b.ada);
+  const pathAset = (b) => `${asetDir || '$ASET_DIR'}/pustaka/${a.jenis}/${a.id}/${b.nama}`;
   return (
-    <>
-      <div className="judul-hal">
-        <div>
-          <h1>Pustaka aset</h1>
-          <p className="redup">Tokoh, musik, dan SFX yang bisa dipakai ulang lintas proyek. Hanya aset berstatus disetujui yang dipakai di proyek baru.</p>
-        </div>
+    <aside className="panel-pustaka" aria-label={`Detail ${a.judul || a.id}`}>
+      <div className="baris-judul-proyek">
+        <h2 className="h3">{a.judul || a.id}</h2>
+        <button type="button" className="tombol-ikon" aria-label="Tutup detail kartu" onClick={onTutup}>
+          ✕
+        </button>
       </div>
-      <nav className="tab" aria-label="Jenis aset">
-        {JENIS.filter(([j]) => hitung(j) || j === jenis).map(([j, nama]) => (
-          <a
-            key={j}
-            href={`#/pustaka/${j}`}
-            aria-current={jenis === j ? 'page' : undefined}
-            onClick={() => {
-              setJenis(j);
-              setBuka(null);
-            }}
-          >
-            {nama} <span className="redup">{hitung(j)}</span>
-          </a>
-        ))}
-      </nav>
-      <form className="saring" aria-label="Saring pustaka" onSubmit={(e) => e.preventDefault()}>
-        <div>
-          <label htmlFor="p-status" className="label">
-            Status
-          </label>
-          <select id="p-status" value={status} onChange={(e) => setStatus(e.target.value)}>
-            <option value="">Semua</option>
-            <option value="draf">Draf</option>
-            <option value="disetujui">Disetujui</option>
-            <option value="usang">Usang</option>
-          </select>
+      {gagal && <KotakGalat pesan={`Status tidak tersimpan: ${gagal}`} />}
+      {g && <img className="gbr-pustaka" src={g.url} alt={a.judul || a.id} />}
+      {au && <audio controls preload="none" src={au.url} style={{ width: '100%' }} />}
+      {hilang.map((b) => (
+        <div key={b.nama} className="kotak-peringatan">
+          <p className="kecil">Berkas belum ada di {pathAset(b)}</p>
+          <TombolSalin teks={pathAset(b)} label="Salin path" />
         </div>
-        <div>
-          <label htmlFor="p-akun" className="label">
-            Dipakai di akun
-          </label>
-          <select id="p-akun" value={akun} onChange={(e) => setAkun(e.target.value)}>
-            <option value="">Semua</option>
-            <option value="ulik-silam">Ulik Silam (+ belum dipakai)</option>
-            <option value="ulik-malam">Ulik Malam (+ belum dipakai)</option>
-          </select>
-        </div>
-        <div style={{ flex: '1 1 24px' }} />
-        <p className="redup kecil" style={{ paddingBottom: 12 }}>
-          {hasil.length} kartu{akun ? ` · termasuk ${hasil.filter((a) => !(a.dipakai_di || []).length).length} yang belum dipakai` : ''}{cari ? ` · cari "${cari}"` : ''}
-        </p>
-        {draf.length > 0 && (
-          <button type="button" className="utama" onClick={() => ubah(draf, 'disetujui')}>
-            Setujui {draf.length} draf yang tampil
+      ))}
+      <p className="kecil redup">
+        <code>{a.id}</code> · <span className={`pil-status ${status}`}>{status}</span>
+        {[a.era, a.wilayah].filter(Boolean).map((x) => ` · ${x}`)}
+      </p>
+      <div className="baris-chip">
+        {status === 'draf' && (
+          <button type="button" className="utama" onClick={() => ubah('disetujui')}>
+            Setujui
           </button>
         )}
-      </form>
-
-      {jenis === 'tokoh' ? (
-        <div className="kisi-pustaka">
-          {hasil.map((a) => {
-            const g = a.berkas.find((b) => b.ada && /\.(png|jpe?g|webp)$/i.test(b.nama));
-            return (
-              <article key={a.id} className="kartu-pus">
-                <button type="button" className="gbr" style={{ border: 0, borderRadius: 0, padding: 0, minHeight: 0 }} onClick={() => setBuka(buka === a.id ? null : a.id)} aria-expanded={buka === a.id} aria-label={`Rincian ${a.judul}`}>
-                  {g ? <img src={g.url} alt="" loading="lazy" /> : <span>Belum ada gambar</span>}
-                </button>
-                <div className="badan">
-                  <span className="jdl">{a.judul}</span>
-                  <span className="redup kecil">{[a.era, a.wilayah].filter(Boolean).join(' · ')}</span>
-                  <StatusDanAksi a={a} ubah={ubah} />
-                  <Dipakai a={a} judulProyek={judulProyek} />
-                  {buka === a.id && <Rincian a={a} />}
-                </div>
-              </article>
-            );
-          })}
-        </div>
-      ) : (
-        <div className="daftar-pus">
-          {hasil.map((a) => {
-            const audio = a.berkas.find((b) => b.ada);
-            return (
-              <article key={a.id} className="baris-pus">
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 4, minWidth: 0 }}>
-                  <button type="button" onClick={() => setBuka(buka === a.id ? null : a.id)} aria-expanded={buka === a.id} style={{ all: 'unset', cursor: 'pointer', fontWeight: 700 }}>
-                    {a.judul}
-                  </button>
-                  <span className="redup kecil">
-                    {a.id}
-                    {a.deskripsi ? ` · ${a.deskripsi}` : ''}
-                  </span>
-                  <Dipakai a={a} judulProyek={judulProyek} />
-                  {buka === a.id && <Rincian a={a} />}
-                </div>
-                {audio ? <audio controls preload="none" src={audio.url} /> : <span className="status-kurang kecil">Berkas belum disalin</span>}
-                <StatusDanAksi a={a} ubah={ubah} />
-              </article>
-            );
-          })}
-        </div>
-      )}
-      {hasil.length === 0 && <p className="kosong">Tidak ada kartu yang cocok.</p>}
-    </>
-  );
-}
-
-function StatusDanAksi({ a, ubah }) {
-  return (
-    <div className="baris-chip" style={{ alignItems: 'center' }}>
-      <span className="pil" style={{ color: WARNA_STATUS[a.status], borderColor: WARNA_STATUS[a.status] }}>
-        {a.status}
-      </span>
-      {a.status !== 'disetujui' && (
-        <button type="button" onClick={() => ubah(a, 'disetujui')} style={{ minHeight: 30, padding: '0 10px' }}>
-          Setujui
-        </button>
-      )}
-      {a.status !== 'usang' && (
-        <button type="button" onClick={() => ubah(a, 'usang')} style={{ minHeight: 30, padding: '0 10px' }}>
-          Usang
-        </button>
-      )}
-    </div>
-  );
-}
-
-function Dipakai({ a, judulProyek }) {
-  if (!(a.dipakai_di || []).length) return <span className="kecil redup">Belum dipakai proyek mana pun</span>;
-  return (
-    <span className="kecil">
-      {(a.dipakai_di || []).map((s, i) => (
-        <React.Fragment key={s}>
-          {i > 0 && ', '}
-          <a href={`#/konsep/${s}`}>{judulProyek[s] || s}</a>
-        </React.Fragment>
-      ))}
-    </span>
-  );
-}
-
-function Rincian({ a }) {
-  return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 8, marginTop: 6 }}>
+        {status === 'disetujui' && (
+          <button type="button" onClick={() => setTanya(true)}>
+            Kembalikan ke draf
+          </button>
+        )}
+      </div>
+      {a.deskripsi && <p className="kecil">{a.deskripsi}</p>}
       {a.prompt && (
-        <>
+        <section className="form-tegak">
+          <h3 className="label">Prompt</h3>
           <pre className="prompt">{a.prompt}</pre>
           <div>
-            <Salin teks={a.prompt} label="Salin prompt" />
+            <TombolSalin teks={a.prompt} label="Salin prompt" />
           </div>
-        </>
+        </section>
       )}
       {a.akurasi?.length > 0 && (
-        <table className="tabel">
-          <thead>
-            <tr>
-              <th>Unsur</th>
-              <th>Pilihan</th>
-              <th>Status</th>
-            </tr>
-          </thead>
-          <tbody>
+        <section>
+          <h3 className="label">Riset</h3>
+          <ul className="daftar-ringkas kecil">
             {a.akurasi.map((x, i) => (
-              <tr key={i}>
-                <td>{x.unsur}</td>
-                <td className="kecil">
-                  {x.pilihan}
-                  {x.sumber && <div className="redup">{x.sumber}</div>}
-                </td>
-                <td>{x.status}</td>
-              </tr>
+              <li key={i}>
+                <span>
+                  <b>{x.unsur}</b>: {x.pilihan} {x.status && <span className="redup">({x.status})</span>}
+                  {x.sumber && <span className="redup"> · {x.sumber}</span>}
+                </span>
+              </li>
             ))}
-          </tbody>
-        </table>
+          </ul>
+        </section>
       )}
-      {a.catatan && <p className="redup kecil">{a.catatan}</p>}
-    </div>
+      {(a.lisensi || a.alat) && <p className="kecil redup">{[a.alat, a.lisensi].filter(Boolean).join(' · ')}</p>}
+      {a.catatan && <p className="kecil redup">{a.catatan}</p>}
+      <section>
+        <h3 className="label">Dipakai di</h3>
+        {(a.dipakai_di || []).length ? (
+          <ul className="daftar-ringkas kecil">
+            {a.dipakai_di.map((s) => (
+              <li key={s}>
+                <Tautan href={`/proyek/${s}`}>{peta[s]?.judul || s}</Tautan>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="kecil redup">Belum dipakai proyek mana pun</p>
+        )}
+      </section>
+      <DialogKonfirmasi
+        buka={tanya}
+        judul={`Kembalikan ${a.judul || a.id} ke draf?`}
+        isi={<p>Kartu draf tidak dipakai untuk proyek baru sampai disetujui lagi.</p>}
+        aksi="Kembalikan ke draf"
+        onTutup={() => setTanya(false)}
+        onAksi={() => {
+          setTanya(false);
+          ubah('draf');
+        }}
+      />
+    </aside>
   );
 }

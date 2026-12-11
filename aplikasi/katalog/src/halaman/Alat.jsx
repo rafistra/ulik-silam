@@ -1,7 +1,9 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { useData, useAkun, Memuat, kirim, toast, dengarAlat } from '../komponen.jsx';
+import { useData, kirim, toast, toastGalat, dengar, dengarAlat } from '../data.jsx';
+import { useKanal } from '../kanal.jsx';
+import { KotakGalat, Kerangka, waktuRelatif } from '../ui.jsx';
 
-// Halaman Alat: menjalankan skrip repo yang terdaftar di server/alat.mjs, dengan keluaran langsung.
+// Halaman Alat (PRD §12): alat umum dari server/alat.mjs; alat per proyek tampil di bagian Aset proyek.
 
 /** Daftar alat dan status tugas terakhir per alat, diperbarui lewat kabar server. */
 export function useAlat() {
@@ -25,53 +27,95 @@ export function useAlat() {
   return { data, galat, tugas, catat };
 }
 
-export default function Alat({ fokus, slugAwal }) {
+export default function Alat({ fokus }) {
   const { data, galat, tugas, catat } = useAlat();
-  const { data: proyek } = useData('/api/proyek');
-  const [akun] = useAkun();
+  const { aktif } = useKanal();
+  const { data: semuaTugas, muatUlang: muatTugas } = useData('/api/tugas');
+  const [buka, setBuka] = useState(null);
+  const [log, setLog] = useState(null);
+  useEffect(() => dengar('tugas', () => muatTugas()), [muatTugas]);
   useEffect(() => {
     if (fokus && data) setTimeout(() => document.getElementById(`alat-${fokus}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
   }, [fokus, !!data]);
-  const kelompok = useMemo(() => {
-    const g = {};
-    (data?.daftar || []).forEach((a) => (g[a.kelompok] ||= []).push(a));
-    return g;
-  }, [data]);
-  if (!data) return <Memuat galat={galat} />;
-  const slugs = (proyek || []).map((p) => ({ slug: p.slug, judul: p.judul, tahap: p.tahap })).sort((a, b) => a.slug.localeCompare(b.slug));
+  if (!data) return galat ? <KotakGalat pesan={`Gagal memuat alat: ${galat}`} /> : <Kerangka baris={3} />;
+  const umum = data.daftar.filter((a) => a.cakupan !== 'proyek');
+  const riwayat = (semuaTugas || []).filter((t) => t.jenis === 'alat');
+  const lihatLog = async (id) => {
+    try {
+      setLog(await (await fetch(`/api/tugas/${id}`)).json());
+    } catch (e) {
+      toastGalat(e);
+    }
+  };
   return (
     <>
-      <div className="judul-hal">
-        <div>
-          <span className="label">Alat</span>
-          <h1>Skrip repo</h1>
-          <p className="redup">
-            Menjalankan skrip di repo dari sini. Alat yang menulis berkas punya tombol Pratinjau (tanpa menulis apa pun) dan Jalankan. Perubahan yang ditulis tetap perlu di-commit.
-          </p>
-        </div>
+      <div className="judul-halaman">
+        <h1>Alat</h1>
       </div>
-      {Object.entries(kelompok).map(([k, daftar]) => (
-        <section key={k} style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-          <h2 className="serif">{k}</h2>
-          <div className="kisi-alat">
-            {daftar.map((a) => (
-              <KartuAlat key={a.id} alat={a} tugas={tugas[a.id]} catat={catat} slugs={slugs} awal={{ ...(akun !== 'semua' ? { akun } : {}), ...(a.id === fokus && slugAwal ? { slug: slugAwal } : {}) }} sorot={a.id === fokus} />
-            ))}
-          </div>
-        </section>
-      ))}
+      <div className="ringkasan-proyek">
+        <div className="kisi-alat">
+          {umum.map((a) => (
+            <KartuAlat key={a.id} alat={a} tugas={tugas[a.id]} catat={catat} slugs={[]} awal={aktif !== 'semua' ? { kanal: aktif } : {}} sorot={a.id === fokus} terbuka={buka === a.id || a.id === fokus} onBuka={() => setBuka(a.id)} />
+          ))}
+        </div>
+        <aside className="blok" aria-labelledby="j-tugas-alat">
+          <h2 id="j-tugas-alat" className="label">
+            Tugas
+          </h2>
+          {!riwayat.length ? (
+            <p className="kecil redup">Belum ada alat yang dijalankan sejak server berjalan.</p>
+          ) : (
+            <ul className="daftar-ringkas">
+              {riwayat.map((t) => (
+                <li key={t.id}>
+                  <span className="kecil">
+                    <b>{t.nama}</b> · {{ berjalan: 'Berjalan', menunggu: 'Menunggu', selesai: 'Selesai', gagal: 'Gagal', batal: 'Dibatalkan' }[t.status] || t.status} · {waktuRelatif(t.mulai)}
+                  </span>
+                  <span className="baris-chip">
+                    <button type="button" className="kecil" onClick={() => lihatLog(t.id)}>
+                      Lihat log
+                    </button>
+                    {t.status === 'berjalan' && (
+                      <button type="button" className="kecil" onClick={() => kirim(`/api/tugas/${t.id}/batal`, {}, 'POST').catch(toastGalat)}>
+                        Batalkan
+                      </button>
+                    )}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
+          {log && (
+            <div className="form-tegak">
+              <div className="baris-judul-proyek">
+                <span className="kecil">
+                  <b>{log.nama}</b>
+                </span>
+                <button type="button" className="kecil" onClick={() => setLog(null)}>
+                  Tutup log
+                </button>
+              </div>
+              <pre className="prompt keluaran-alat">{(log.log || []).join('\n') || '(tanpa keluaran)'}</pre>
+            </div>
+          )}
+        </aside>
+      </div>
     </>
   );
 }
 
-export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = null }) {
+export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = null, terbuka = true, onBuka = null }) {
+  const { daftar: daftarKanal } = useKanal();
   const [nilai, setNilai] = useState(() => {
     const v = {};
-    for (const i of alat.isian) v[i.nama] = (i.jenis === 'proyek' && slugTetap) || (awal[i.nama] ?? (i.jenis === 'pilihan' ? i.pilihan[0][0] : ''));
+    for (const i of alat.isian) v[i.nama] = (i.jenis === 'proyek' && slugTetap) || (awal[i.nama] ?? (i.jenis === 'pilihan' ? i.pilihan[0][0] : i.jenis === 'kanal' ? daftarKanal[0]?.id || '' : ''));
     return v;
   });
   const keluar = useRef(null);
   const jalan = tugas?.status === 'jalan';
+  const salahPola = alat.isian.find((i) => i.jenis === 'teks' && i.pola && nilai[i.nama] && !new RegExp(i.pola).test(nilai[i.nama].trim()));
+  const kurangBerkas = alat.minimalSatu && !alat.minimalSatu.some((n) => String(nilai[n] || '').trim());
+  const tahan = jalan || !!salahPola || kurangBerkas;
   useEffect(() => {
     const el = keluar.current;
     if (el) el.scrollTop = el.scrollHeight;
@@ -91,7 +135,14 @@ export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = 
         {tugas && <span className={`pil ${tugas.status === 'gagal' ? 'bahaya' : tugas.status === 'jalan' ? 'pelita' : ''}`}>{{ jalan: 'Berjalan', selesai: 'Selesai', gagal: 'Gagal' }[tugas.status]}</span>}
       </div>
       <p className="kecil redup">{alat.keterangan}</p>
-      <form
+      {!terbuka && (
+        <div>
+          <button type="button" className="utama" onClick={onBuka}>
+            Jalankan
+          </button>
+        </div>
+      )}
+      {terbuka && <form
         className="isian-alat"
         onSubmit={(e) => {
           e.preventDefault();
@@ -104,7 +155,15 @@ export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = 
               {i.label}
               {i.opsional ? <span className="redup"> (opsional)</span> : null}
             </label>
-            {i.jenis === 'proyek' ? (
+            {i.jenis === 'kanal' ? (
+              <select id={idIsian(i.nama)} value={nilai[i.nama]} onChange={(e) => setNilai({ ...nilai, [i.nama]: e.target.value })} required>
+                {daftarKanal.map((k) => (
+                  <option key={k.id} value={k.id}>
+                    {k.nama}
+                  </option>
+                ))}
+              </select>
+            ) : i.jenis === 'proyek' ? (
               <select id={idIsian(i.nama)} value={nilai[i.nama]} onChange={(e) => setNilai({ ...nilai, [i.nama]: e.target.value })}>
                 <option value="">Pilih proyek</option>
                 {slugs.map((p) => (
@@ -136,20 +195,22 @@ export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
           {alat.tulis ? (
             <>
-              <button type="submit" disabled={jalan}>
+              <button type="submit" disabled={tahan}>
                 Pratinjau
               </button>
-              <button type="button" className="utama" disabled={jalan} onClick={() => mulai(true)}>
-                Jalankan dan tulis
+              <button type="button" className="utama" disabled={tahan} onClick={() => mulai(true)}>
+                {alat.id === 'impor-metrik' ? 'Impor' : 'Jalankan dan tulis'}
               </button>
             </>
           ) : (
-            <button type="submit" className="utama" disabled={jalan}>
+            <button type="submit" className="utama" disabled={tahan}>
               Jalankan
             </button>
           )}
         </div>
-      </form>
+        {salahPola && <p className="kecil teks-bahaya">Format tidak sesuai{salahPola.contoh ? `, contoh: ${salahPola.contoh}` : ''}</p>}
+        {kurangBerkas && <p className="kecil redup">Isi minimal satu berkas ekspor.</p>}
+      </form>}
       {tugas && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
           {tugas.perintah && (
