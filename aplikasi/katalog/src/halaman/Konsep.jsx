@@ -11,6 +11,7 @@ import { useKanal } from '../kanal.jsx';
 import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, BATAS_SKALA } from '../../../../paket/video/src/pemutar';
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
 import { PanelJjcore, TombolJjcore, useJjcore } from './Jjcore.jsx';
+import { NarasiBabak } from './NarasiSuara.jsx';
 
 /** Ilustrasi adegan bisa gambar diam atau klip video (adegan-NN.mp4 dan sejenisnya). */
 const KLIP = /\.(mp4|webm|mov|m4v)(\?|$)/i;
@@ -593,21 +594,7 @@ function Audio({ data }) {
           <div>
             <TombolJjcore data={data} status={jj} jenis="narasi" nomor={n} label={`Buat narasi babak ${n} dengan jjcore`} perluSuara />
           </div>
-          {(() => {
-            // Satu paragraf per adegan, diakhiri "..." agar jeda antar-adegan bisa dideteksi saat memotong.
-            const teks = k.narasiLengkap?.[n] || k.adegan.filter((a) => String(a.babak) === String(n)).map((a) => (/(\.\.\.|…)$/.test(a.narasiSuara) ? a.narasiSuara : a.narasiSuara.replace(/\.$/, '') + '...')).join('\n\n');
-            return (
-              <details>
-                <summary>
-                  Teks ElevenLabs · {teks.length.toLocaleString('id-ID')} karakter{teks.length > 3000 ? ' · lebih dari 3.000, bagi dua di batas adegan (babak-' + n + '-a dan -b)' : ''}
-                </summary>
-                <pre className="prompt">{teks}</pre>
-                <div style={{ marginTop: 8 }}>
-                  <Salin teks={teks} label="Salin teks babak" />
-                </div>
-              </details>
-            );
-          })()}
+          <NarasiBabak data={data} babak={n} />
         </div>
       ))}
       <div className="blok">

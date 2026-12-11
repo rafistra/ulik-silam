@@ -70,6 +70,9 @@ test('rencana narasi per babak melewati adegan bunyi kunci dan memakai voice pro
   assert.equal(r.args.model, 'eleven_v3');
   assert.deepEqual(r.args.voice_settings, { stability: 0.5 });
   assert.deepEqual(r.keluaran.map((o) => o.rel), ['narasi/adegan-01', 'narasi/adegan-02']);
+  const g = rencana(konsep, { jjcore_voice_id: 'v1' }, 'narasi', 1, { 2: '[sad] Kamu menulis surat itu.' });
+  assert.deepEqual(g.args.lines, ['[tense] Demam menggigilkanmu.', '[sad] Kamu menulis surat itu.']);
+  assert.equal(g.karakter, '[tense] Demam menggigilkanmu.'.length + '[sad] Kamu menulis surat itu.'.length);
   const m = rencana(konsep, {}, 'musik', 1);
   assert.equal(m.args.kind, 'backsound');
   assert.equal(m.args.length_seconds, 60);

@@ -109,6 +109,41 @@ export function perbaruiStatus() {
   return { ok: false, pesan: 'Python tidak ditemukan; jalankan python3 scripts/buat-status.py secara manual.' };
 }
 
+// ---------- Teks narasi suara yang diubah di tab Audio ----------
+// proyek/<slug>/narasi-suara.json: { "<nomor adegan>": "<teks dengan tag>" }. KONSEP.md tidak diubah;
+// berkas ini hanya menggantikan narasiSuara untuk rekaman (jjcore dan teks salin ElevenLabs).
+export const fileNarasiSuara = (slug) => path.join(AKAR, 'proyek', slug, 'narasi-suara.json');
+export function narasiSuara(slug) {
+  try {
+    const o = JSON.parse(fs.readFileSync(fileNarasiSuara(slug), 'utf8'));
+    return o && typeof o === 'object' && !Array.isArray(o) ? Object.fromEntries(Object.entries(o).filter(([, v]) => typeof v === 'string' && v.trim())) : {};
+  } catch {
+    return {};
+  }
+}
+/** Simpan (teks) atau hapus (teks null/kosong) teks pengganti satu adegan. */
+export function simpanNarasiSuara(slug, nomor, teks, { versi } = {}) {
+  const k = konsep(slug)?.hasil;
+  const a = k?.adegan?.find((x) => String(x.nomor) === String(nomor));
+  if (!a) throw Object.assign(new Error(`Adegan ${nomor} tidak ada di KONSEP.md.`), { status: 400 });
+  const t = typeof teks === 'string' ? teks.replace(/\r\n?/g, '\n').trim() : '';
+  if (t.length > 5000) throw Object.assign(new Error('Teks narasi satu adegan paling panjang 5.000 karakter.'), { status: 400 });
+  const file = fileNarasiSuara(slug);
+  if (versi != null && versiBerkas(file) !== (versi === '' ? null : String(versi))) throw galatKonflik();
+  const isi = narasiSuara(slug);
+  if (!t || t === a.narasiSuara?.trim()) delete isi[a.nomor];
+  else isi[a.nomor] = t;
+  const urut = Object.fromEntries(Object.entries(isi).sort(([x], [y]) => Number(x) - Number(y)));
+  if (!Object.keys(urut).length) {
+    if (fs.existsSync(file)) fs.unlinkSync(file);
+  } else {
+    const sementara = `${file}.${process.pid}.tmp`;
+    fs.writeFileSync(sementara, JSON.stringify(urut, null, 2) + '\n');
+    fs.renameSync(sementara, file);
+  }
+  return { ok: true, berkas: [`proyek/${slug}/narasi-suara.json`], narasiSuara: urut, versiNarasi: versiBerkas(file) };
+}
+
 // ---------- KONSEP.md (disimpan sementara per mtime) ----------
 const simpanKonsep = new Map();
 export function konsep(slug) {
@@ -581,6 +616,8 @@ export function detailProyek(slug) {
   return {
     slug,
     akun: akunProyek(meta, k),
+    narasiSuara: narasiSuara(slug),
+    versiNarasi: versiBerkas(fileNarasiSuara(slug)) ?? '',
     meta,
     versi: versiBerkas(path.join(AKAR, 'proyek', slug, 'proyek.yaml')),
     jenis: 'video',

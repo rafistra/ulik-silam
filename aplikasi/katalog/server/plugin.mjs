@@ -460,6 +460,11 @@ export default function katalogPlugin() {
           // jjcore: narasi, musik, dan SFX di tab Audio (server/jjcore.mjs).
           if (p === '/api/jjcore' && req.method === 'GET') return kirimJson(res, 200, jjcore.status());
           if (p === '/api/jjcore/suara' && req.method === 'GET') return kirimJson(res, 200, await jjcore.suara({ cari: url.searchParams.get('cari') || '' }));
+          const mn = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/narasi-suara$/);
+          if (mn && req.method === 'POST') {
+            const body = await bacaBody(req);
+            return kirimJson(res, 200, data.simpanNarasiSuara(mn[1], body.nomor, body.teks, { versi: body.versi }));
+          }
           const mj = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/jjcore\/(suara|perkiraan|buat)$/);
           if (mj && req.method === 'POST') {
             const body = await bacaBody(req);

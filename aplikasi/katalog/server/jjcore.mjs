@@ -191,12 +191,14 @@ const detik = (s) => {
 
 /** Adegan ber-narator di satu babak (adegan bunyi kunci dan Narasi "-" dilewati). */
 export const adeganNarasi = (k, babak) => (k.adegan || []).filter((a) => String(a.babak) === String(babak) && !a.bunyiKunci && a.narasiSuara?.trim() && a.narasiSuara.trim() !== '-');
+/** Teks rekaman satu adegan: teks yang diubah di tab Audio (narasi-suara.json) atau narasiSuara KONSEP.md. */
+const teksSuara = (a, ganti = {}) => (ganti[a.nomor] || a.narasiSuara).trim();
 
 /**
  * Rencana satu pembuatan: alat, argumen (sebelum disesuaikan skema), dan berkas keluaran relatif ke folder aset proyek.
  * jenis: narasi (nomor = babak), musik (nomor = cue), sfx (nomor = baris SFX).
  */
-export function rencana(k, meta, jenis, nomor) {
+export function rencana(k, meta, jenis, nomor, ganti = {}) {
   if (!k?.adegan) throw galat('KONSEP.md belum ada atau tidak terbaca.');
   if (jenis === 'narasi') {
     const adegan = adeganNarasi(k, nomor);
@@ -208,7 +210,7 @@ export function rencana(k, meta, jenis, nomor) {
       alat: 'generate_speech',
       judul: `Narasi babak ${nomor}`,
       args: {
-        lines: adegan.map((a) => a.narasiSuara.trim()),
+        lines: adegan.map((a) => teksSuara(a, ganti)),
         voice_id: voice,
         voice_name: meta.jjcore_voice || undefined,
         model: meta.jjcore_model || modelDariKonsep(k.suara?.model) || undefined,
@@ -217,7 +219,7 @@ export function rencana(k, meta, jenis, nomor) {
         prefix: `babak-${nomor}`,
       },
       keluaran: adegan.map((a) => ({ rel: `narasi/adegan-${dua(a.nomor)}`, kata: `narasi/kata/adegan-${dua(a.nomor)}.words.json`, label: `Adegan ${a.nomor}` })),
-      karakter: adegan.reduce((n, a) => n + a.narasiSuara.trim().length, 0),
+      karakter: adegan.reduce((n, a) => n + teksSuara(a, ganti).length, 0),
     };
   }
   if (jenis === 'musik') {
@@ -382,7 +384,7 @@ export function buatJjcore({ bacaEnv, data, registri, folderAset = null, ambil =
   function proyek(slug) {
     const meta = data.bacaYaml(path.join(data.AKAR, 'proyek', slug, 'proyek.yaml'));
     const k = data.konsep(slug)?.hasil;
-    return { meta, k, akar: folderAset ? folderAset(slug) : path.join(data.asetDir(), 'proyek', slug) };
+    return { meta, k, ganti: data.narasiSuara?.(slug) || {}, akar: folderAset ? folderAset(slug) : path.join(data.asetDir(), 'proyek', slug) };
   }
 
   async function argumen(r) {
@@ -413,8 +415,8 @@ export function buatJjcore({ bacaEnv, data, registri, folderAset = null, ambil =
 
     /** Perkiraan sebelum membuat: berkas yang ditulis (dan yang akan ditimpa) serta kredit dari dry_run bila alatnya mendukung. */
     async perkiraan(slug, { jenis, nomor }) {
-      const { meta, k, akar } = proyek(slug);
-      const r = rencana(k, meta, jenis, nomor);
+      const { meta, k, akar, ganti } = proyek(slug);
+      const r = rencana(k, meta, jenis, nomor, ganti);
       const c = ambilKlien();
       const sk = await c.skema(r.alat);
       const args = sesuaikanArgumen(sk, r.args, r.alat);
@@ -430,8 +432,8 @@ export function buatJjcore({ bacaEnv, data, registri, folderAset = null, ambil =
 
     /** Jalankan pembuatan sebagai tugas latar; berkas diunduh ke folder aset proyek. */
     buat(slug, { jenis, nomor }) {
-      const { meta, k, akar } = proyek(slug);
-      const r = rencana(k, meta, jenis, nomor);
+      const { meta, k, akar, ganti } = proyek(slug);
+      const r = rencana(k, meta, jenis, nomor, ganti);
       const kunci = `jjcore:${slug}:${jenis}:${nomor}`;
       if (registri.berjalan(kunci)) throw galat(`${r.judul} masih dibuat.`, 409);
       const h = registri.daftarkan({ jenis: 'jjcore', nama: `jjcore: ${r.judul}`, slug, kunci, tautan: `/proyek/${slug}/audio` });

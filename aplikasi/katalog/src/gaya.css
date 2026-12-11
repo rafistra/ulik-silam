@@ -731,3 +731,13 @@ div.rp-gbr { cursor: default; }
 .daftar-suara li > div { display: flex; flex-direction: column; gap: var(--space-1); min-width: 0; }
 .daftar-suara li.aktif { border-color: var(--color-primary); }
 .daftar-suara audio { max-width: 100%; height: 32px; }
+
+/* Penyunting narasi suara (tab Audio) */
+.editor-narasi { display: flex; flex-direction: column; gap: var(--space-3); margin-top: var(--space-2); }
+.bilah-tag { display: flex; flex-wrap: wrap; gap: var(--space-1); align-items: center; position: sticky; top: 0; z-index: 1; padding: var(--space-2) 0; background: var(--color-surface); }
+.bilah-tag > span { margin-right: var(--space-1); }
+.chip-tag { min-height: 28px; padding: 2px 10px; border-radius: 999px; font: var(--text-caption); text-transform: none; letter-spacing: 0; font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; }
+.adegan-narasi { display: flex; flex-direction: column; gap: var(--space-1); padding-left: var(--space-3); border-left: 2px solid var(--color-border); }
+.adegan-narasi.diubah { border-left-color: var(--color-primary); }
+.teks-narasi { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: 13px; line-height: 1.6; min-height: 0; }
+.pil-diubah { margin-left: var(--space-2); padding: 1px 8px; border-radius: 999px; border: 1px solid var(--color-primary); color: var(--color-primary); font: var(--text-caption); font-size: 10.5px; }

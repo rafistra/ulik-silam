@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Versi** | 1.2 |
+| **Versi** | 1.3 |
 | **Tanggal** | 11 Desember 2026 |
 | **Penyusun** | Rafi, disusun bersama Claude Code |
 | **Status** | Approved |
@@ -579,6 +579,7 @@ Halaman satu proyek. Kepala halaman sama di semua bagian; isi halaman dibagi men
 | **US-DTL-007** | Sebagai **Pengelola**, saya ingin mengisi tautan dan tanggal tayang serta melihat metrik proyek agar hasilnya tercatat di proyek itu sendiri. | FR-DTL-010 |
 | **US-DTL-008** | Sebagai **Pengelola**, saya ingin melihat masalah kontrak `KONSEP.md` beserta lokasi dan cara memperbaikinya agar proyek bisa segera masuk produksi. | FR-DTL-003, FR-DTL-011 |
 | **US-DTL-009** | Sebagai **Pengelola**, saya ingin membuat narasi, musik, dan SFX dari tab Audio lewat jjcore setelah melihat perkiraan kreditnya agar tidak perlu menyalin prompt ke generator satu per satu. | FR-DTL-012 |
+| **US-DTL-010** | Sebagai **Pengelola**, saya ingin mengubah teks dan tag narasi per adegan di tab Audio agar arahan suara bisa disetel tanpa mengubah naskah `KONSEP.md`. | FR-DTL-013 |
 
 ## 7.2 Functional Requirements
 
@@ -596,6 +597,7 @@ Halaman satu proyek. Kepala halaman sama di semua bagian; isi halaman dibagi men
 | **FR-DTL-010** | **Metrik** | Tautan, tanggal tayang, dan metrik proyek. | • Isian "Tautan TikTok", "Tautan YouTube Shorts", "Tanggal tayang"; simpan → `tautan` dan `tanggal_tayang` (level **Data katalog** §1.4)<br>• Kotak metrik per platform: views, rata-rata ditonton (detik), persen ditonton, simpan, bagikan, tanggal diperbarui; nilai kosong ditulis "—"<br>• Metrik hanya diisi lewat impor (ALT); halaman ini tidak punya isian angka<br>• Belum tayang → state kosong "Metrik muncul setelah video tayang dan metrik diimpor" | BR-011 | Sedang |
 | **FR-DTL-011** | **Keterangan masalah kontrak** | Setiap masalah kontrak dijelaskan cukup rinci untuk diperbaiki, dan bisa diserahkan ke agen. | • `paket/urai-konsep` mengembalikan setiap masalah sebagai objek berisi `kode`, `pesan`, `baris` (nomor baris di `KONSEP.md`, bila bisa ditentukan), `bagian` (judul bagian), dan `saran`<br>• Setiap kode masalah punya teks `saran` tetap yang menyebut bentuk yang benar, misalnya untuk kolom naskah: "Judul kolom tabel babak harus persis: Adegan, Waktu, Visual, Narasi, Teks layar, Suara."<br>• Tampilan per masalah: ikon `--color-danger`, pesan, "Baris {n} · {bagian}", saran, dan tombol "Salin" yang menyalin pesan, lokasi, dan saran sekaligus<br>• Daftar ditutup ringkasan "{n} masalah menahan proyek ini masuk Aset. Perbaiki lewat skill {skill kanal} atau dengan agen."<br>• Tombol "Perbaiki dengan agen" → `/proyek/{slug}/agen` dengan tugas "Perbaiki masalah kontrak" terpilih (FR-AGN-002)<br>• Di bawah kotak kontrak, bila kanal punya skill untuk proyek ini: teks "Pemeriksa ini hanya mengecek format. Kesesuaian isi dengan aturan skill {skill} dinilai Claude." dan tombol "Cek dengan skill" → `/proyek/{slug}/agen?tugas=cek-skill&jalan=1`; panel Agen langsung menjalankan tugas itu satu kali (hanya untuk tugas baca-saja), lalu `jalan` dihapus dari alamat agar muat ulang tidak menjalankannya lagi<br>• Tombol "Salin perintah skill" menyalin perintah `claude` untuk merevisi `KONSEP.md` dengan skill kanal, berisi daftar masalah<br>• Setelah `KONSEP.md` disimpan dan masalah = 0 → kotak berganti "0 masalah", tombol "Mulai produksi" aktif tanpa muat ulang (FR-KRG-005)<br>• Peringatan tampil dengan ikon `--color-warning` dan keterangan "Tidak menahan produksi" | BR-004 | Tinggi |
 | **FR-DTL-012** | **Pembuatan audio lewat jjcore** | Tombol di tab Audio memanggil server MCP jjcore (`https://jjcore.id/mcp`, alat `generate_speech`, `generate_music`, `generate_sound_effect`, `list_voices`, `get_job`) dari server katalog, lalu mengunduh hasilnya ke folder aset proyek. | • Kunci dibaca dari `JJCORE_API_KEY` di `.env` dan tidak pernah dikirim ke browser; tanpa kunci → kotak "jjcore" berisi petunjuk membuat kunci di jjcore.id/mcp-server, tombol pembuatan tidak tampil<br>• "Pilih voice" / "Ganti voice": dialog cari voice (`list_voices`, bahasa `id`) dan pilihan model; "Pakai" menulis `jjcore_voice_id`, `jjcore_voice`, dan `jjcore_model` (bila dipilih) ke `proyek.yaml`<br>• "Buat narasi babak {n} dengan jjcore": satu klip per adegan ber-narator di babak itu (adegan bunyi kunci dilewati), disimpan `narasi/adegan-NN.<ext>` dan kata berwaktu `narasi/kata/adegan-NN.words.json`; disabled dengan title "Pilih voice jjcore dulu" selama voice belum dipilih<br>• "Buat dengan jjcore" per cue → `musik/cue-{n}-{nama}.<ext>` (instrumental bila style memuat "instrumental" atau "no vocals"); "Buat" per SFX → nama berkas sama dengan `paket/video/siapkan.mjs`; SFX suasana (pola `SUASANA`) dibuat loop 10 detik, lainnya 3 detik<br>• Sebelum membuat selalu tampil dialog "{judul} dengan jjcore?" berisi perkiraan biaya: dari `dry_run` bila alatnya mendukung, selain itu "±{n} kredit" dihitung dari tarif jjcore (narasi ½ kredit per karakter untuk `eleven_v4_turbo` dan `eleven_flash_v2_5`, 1 untuk model lain; musik 38 kredit per detik; SFX 10 kredit per detik) disertai rinciannya, daftar berkas tujuan, dan peringatan berkas yang akan diganti; pembuatan hanya berjalan setelah "Buat sekarang"<br>• Pembuatan berjalan sebagai tugas latar (FR-KRG-007) berkunci `jjcore:{slug}:{jenis}:{nomor}`; job ditunggu lewat `get_job` paling lama 15 menit<br>• Semua berkas diunduh dulu; jumlah berkas kurang dari yang dibutuhkan → tugas "Gagal" dan tidak ada berkas yang ditulis<br>• Berkas lama bernama sama dipindah ke `_lama/` di foldernya sebelum ditimpa<br>• Argumen disesuaikan dengan `inputSchema` dari `tools/list`; argumen wajib yang tidak dikenal katalog → galat yang menyebut namanya | — | Sedang |
+| **FR-DTL-013** | **Penyunting teks narasi suara** | Teks ElevenLabs per babak bisa diubah per adegan, dengan tombol tag. Perubahan disimpan di `proyek/<slug>/narasi-suara.json`; `KONSEP.md` tidak diubah. | • Bagian "Teks ElevenLabs · {n} karakter" berisi satu kotak teks per adegan ber-narator (adegan bunyi kunci dilewati), maks. 5.000 karakter<br>• Bilah "Sisipkan tag di posisi kursor:" berisi tag yang dipakai di konsep (paling sering dulu) lalu tag umum Eleven v3; klik → `[tag] ` disisipkan di posisi kursor kotak yang terakhir difokus<br>• Ada perubahan → tombol "Simpan" (juga Ctrl+S) dan "Batalkan"; adegan yang sudah diubah diberi label "diubah" dan tombol "Kembalikan ke naskah"<br>• Teks yang sama dengan naskah atau dikembalikan → entrinya dihapus; berkas kosong dihapus<br>• Kata-kata (tanpa tag) berbeda dari naskah → peringatan "Kata-katanya berbeda dari naskah. Subtitle tetap memakai naskah KONSEP.md, jadi suara dan subtitle bisa tidak cocok."<br>• Teks yang diubah dipakai "Salin teks babak" dan pembuatan narasi jjcore (FR-DTL-012)<br>• Berkas berubah di luar katalog → konflik NFR-003 | — | Sedang |
 
 ## 7.3 Wireframe
 
@@ -1017,6 +1019,7 @@ Pengaturan katalog lokal dan halaman identitas setiap kanal.
 | Metrik (FR-DTL-010) | ✓ | — |
 | Keterangan masalah kontrak (FR-DTL-011) | ✓ | R |
 | Pembuatan audio lewat jjcore (FR-DTL-012) | ✓ | — |
+| Penyunting teks narasi suara (FR-DTL-013) | ✓ | — |
 | Bagian Aset (FR-PRO-001) | ✓ | — |
 | Rapikan aset (FR-PRO-002) | ✓ | ✓ |
 | Alat proyek (FR-PRO-003) | ✓ | — |
@@ -1085,6 +1088,7 @@ Keterangan: ✓ = punya akses · — = tidak punya akses · R = hanya baca. CLD 
 | 1.0 | 11-12-2026 | Versi awal | Rafi, bersama Claude Code |
 | 1.1 | 11-12-2026 | Kunci `kontrak` dan `video` di `kanal.json`, titik sambung `video`, pengecualian uji grep, uji kanal baru; nama paket Base UI `@base-ui/react` | Rafi, bersama Claude Code |
 | 1.2 | 11-12-2026 | Pembuatan narasi, musik, dan SFX lewat jjcore di tab Audio (US-DTL-009, FR-DTL-012, Lampiran C) | Rafi, bersama Claude Code |
+| 1.3 | 11-12-2026 | Penyunting teks dan tag narasi per adegan di tab Audio (US-DTL-010, FR-DTL-013) | Rafi, bersama Claude Code |
 
 ## E. Daftar Periksa Sebelum Dokumen Disetujui
 
