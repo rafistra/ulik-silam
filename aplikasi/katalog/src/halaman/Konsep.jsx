@@ -10,6 +10,7 @@ import { TombolSalin } from '../ui.jsx';
 import { useKanal } from '../kanal.jsx';
 import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, BATAS_SKALA } from '../../../../paket/video/src/pemutar';
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
+import { PanelJjcore, TombolJjcore, useJjcore } from './Jjcore.jsx';
 
 /** Ilustrasi adegan bisa gambar diam atau klip video (adegan-NN.mp4 dan sejenisnya). */
 const KLIP = /\.(mp4|webm|mov|m4v)(\?|$)/i;
@@ -570,8 +571,10 @@ function Audio({ data }) {
   const kanal = useKanalProyek(data);
   const k = data.konsep;
   const s = k.suara || {};
+  const jj = useJjcore();
   return (
     <>
+      <PanelJjcore data={data} status={jj} />
       <div className="blok">
         <h2 className="label">Suara narator</h2>
         <p className="kecil">
@@ -587,6 +590,9 @@ function Audio({ data }) {
           </h2>
           {s.arahanBabak?.[n] && <p className="redup kecil">Arahan: {s.arahanBabak[n]}</p>}
           {data.aset.babak[n] ? <audio controls preload="none" src={data.aset.babak[n]} /> : <p className="status-kurang kecil">Rekaman babak belum ada</p>}
+          <div>
+            <TombolJjcore data={data} status={jj} jenis="narasi" nomor={n} label={`Buat narasi babak ${n} dengan jjcore`} perluSuara />
+          </div>
           {(() => {
             // Satu paragraf per adegan, diakhiri "..." agar jeda antar-adegan bisa dideteksi saat memotong.
             const teks = k.narasiLengkap?.[n] || k.adegan.filter((a) => String(a.babak) === String(n)).map((a) => (/(\.\.\.|…)$/.test(a.narasiSuara) ? a.narasiSuara : a.narasiSuara.replace(/\.$/, '') + '...')).join('\n\n');
@@ -620,8 +626,9 @@ function Audio({ data }) {
             {data.aset.musik[c.nomor] ? <audio controls preload="none" src={data.aset.musik[c.nomor]} /> : <p className="status-kurang kecil">Berkas cue belum ada</p>}
             <pre className="prompt">{c.style}</pre>
             <p className="kecil">Exclude Styles: {c.exclude || '-'}</p>
-            <div>
+            <div className="baris-tombol">
               <Salin teks={c.style} label="Salin Style of Music" />
+              <TombolJjcore data={data} status={jj} jenis="musik" nomor={c.nomor} />
             </div>
           </div>
         ))}
@@ -655,7 +662,12 @@ function Audio({ data }) {
                   <div className="redup kecil">{x.kataKunci}</div>
                 </td>
                 <td className="kecil">{x.prompt}</td>
-                <td>{data.aset.sfx[x.nomor] ? <audio controls preload="none" src={data.aset.sfx[x.nomor]} /> : <span className="status-kurang kecil">belum ada</span>}</td>
+                <td>
+                  {data.aset.sfx[x.nomor] ? <audio controls preload="none" src={data.aset.sfx[x.nomor]} /> : <span className="status-kurang kecil">belum ada</span>}
+                  <div>
+                    <TombolJjcore data={data} status={jj} jenis="sfx" nomor={x.nomor} label="Buat" />
+                  </div>
+                </td>
               </tr>
             ))}
           </tbody>

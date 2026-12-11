@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Versi** | 1.1 |
+| **Versi** | 1.2 |
 | **Tanggal** | 11 Desember 2026 |
 | **Penyusun** | Rafi, disusun bersama Claude Code |
 | **Status** | Approved |
@@ -140,7 +140,7 @@ Hal-hal berikut **tidak** dikerjakan pada versi ini:
 - Editor `KONSEP.md`, `CAROUSEL.md`, dan `SERI.md` di katalog. Isi tetap ditulis lewat skill di Claude; satu-satunya jalur tulis dari katalog adalah usulan agen yang disetujui (BR-004, AGN).
 - Menjalankan `git commit` atau `git push` dari katalog. Katalog hanya menampilkan status git (BR-005).
 - Mengunggah video ke TikTok atau YouTube, dan menarik metrik langsung lewat API platform. Metrik tetap diimpor dari berkas ekspor.
-- Membuat gambar, narasi, atau musik dari dalam katalog (Gemini, ElevenLabs, Suno tetap di luar).
+- Membuat gambar dari dalam katalog (Gemini tetap di luar). Narasi, musik, dan SFX boleh dibuat lewat jjcore (FR-DTL-012); ElevenLabs dan Suno langsung tetap di luar.
 - Memindahkan proyek dari satu kanal ke kanal lain.
 - Mengubah komposisi Remotion di `paket/video`, kecuali titik sambung kartu penutup per kanal (PRO).
 - Mengedit token merek dari katalog. Token tetap diperbarui dengan menyinkronkan sistem desain ke `merek/<kanal>/`.
@@ -289,6 +289,7 @@ Ulik Malam tidak memakai `--color-primary` berwarna: tombol primer berisi `--col
 | `--text-body` | 15px / 22px / 500 | Teks isi |
 | `--text-small` | 13px / 20px / 500 | Metadata, isi tabel |
 | `--text-caption` | 12px / 16px / 800, huruf kapital, spasi huruf 0,1em | Label (tahap, kanal, lapisan) |
+| `--spasi-kata` | Dari `tema.spasiKata` di `kanal.json` (Ulik Silam: 0.07em; tidak diisi → `normal`) | Spasi antarkata seluruh antarmuka |
 
 **Spacing, Radius, Shadow, Layout**
 
@@ -577,6 +578,7 @@ Halaman satu proyek. Kepala halaman sama di semua bagian; isi halaman dibagi men
 | **US-DTL-006** | Sebagai **Pengelola**, saya ingin menyalin judul, caption, dan tagar per platform agar unggahan cepat dan tidak salah. | FR-DTL-009 |
 | **US-DTL-007** | Sebagai **Pengelola**, saya ingin mengisi tautan dan tanggal tayang serta melihat metrik proyek agar hasilnya tercatat di proyek itu sendiri. | FR-DTL-010 |
 | **US-DTL-008** | Sebagai **Pengelola**, saya ingin melihat masalah kontrak `KONSEP.md` beserta lokasi dan cara memperbaikinya agar proyek bisa segera masuk produksi. | FR-DTL-003, FR-DTL-011 |
+| **US-DTL-009** | Sebagai **Pengelola**, saya ingin membuat narasi, musik, dan SFX dari tab Audio lewat jjcore setelah melihat perkiraan kreditnya agar tidak perlu menyalin prompt ke generator satu per satu. | FR-DTL-012 |
 
 ## 7.2 Functional Requirements
 
@@ -593,6 +595,7 @@ Halaman satu proyek. Kepala halaman sama di semua bagian; isi halaman dibagi men
 | **FR-DTL-009** | **Caption** | Judul, alternatif, caption, dan tagar per platform. | • Dua kolom berdampingan: "YouTube Shorts" dan "TikTok"; satu kolom di bawah `--bp-desktop`<br>• Setiap kolom: judul, judul alternatif, caption dengan jumlah karakter, tagar<br>• Batas karakter: Shorts judul 100, TikTok caption 2.200; lewat batas → jumlah berwarna `--color-danger`<br>• Tombol "Salin judul", "Salin caption", "Salin tagar", dan "Salin semua"<br>• Platform tanpa baris Judul → judul diambil dari ringkasan dengan catatan "Judul diambil dari ringkasan" | BR-004 | Tinggi |
 | **FR-DTL-010** | **Metrik** | Tautan, tanggal tayang, dan metrik proyek. | • Isian "Tautan TikTok", "Tautan YouTube Shorts", "Tanggal tayang"; simpan → `tautan` dan `tanggal_tayang` (level **Data katalog** §1.4)<br>• Kotak metrik per platform: views, rata-rata ditonton (detik), persen ditonton, simpan, bagikan, tanggal diperbarui; nilai kosong ditulis "—"<br>• Metrik hanya diisi lewat impor (ALT); halaman ini tidak punya isian angka<br>• Belum tayang → state kosong "Metrik muncul setelah video tayang dan metrik diimpor" | BR-011 | Sedang |
 | **FR-DTL-011** | **Keterangan masalah kontrak** | Setiap masalah kontrak dijelaskan cukup rinci untuk diperbaiki, dan bisa diserahkan ke agen. | • `paket/urai-konsep` mengembalikan setiap masalah sebagai objek berisi `kode`, `pesan`, `baris` (nomor baris di `KONSEP.md`, bila bisa ditentukan), `bagian` (judul bagian), dan `saran`<br>• Setiap kode masalah punya teks `saran` tetap yang menyebut bentuk yang benar, misalnya untuk kolom naskah: "Judul kolom tabel babak harus persis: Adegan, Waktu, Visual, Narasi, Teks layar, Suara."<br>• Tampilan per masalah: ikon `--color-danger`, pesan, "Baris {n} · {bagian}", saran, dan tombol "Salin" yang menyalin pesan, lokasi, dan saran sekaligus<br>• Daftar ditutup ringkasan "{n} masalah menahan proyek ini masuk Aset. Perbaiki lewat skill {skill kanal} atau dengan agen."<br>• Tombol "Perbaiki dengan agen" → `/proyek/{slug}/agen` dengan tugas "Perbaiki masalah kontrak" terpilih (FR-AGN-002)<br>• Di bawah kotak kontrak, bila kanal punya skill untuk proyek ini: teks "Pemeriksa ini hanya mengecek format. Kesesuaian isi dengan aturan skill {skill} dinilai Claude." dan tombol "Cek dengan skill" → `/proyek/{slug}/agen?tugas=cek-skill&jalan=1`; panel Agen langsung menjalankan tugas itu satu kali (hanya untuk tugas baca-saja), lalu `jalan` dihapus dari alamat agar muat ulang tidak menjalankannya lagi<br>• Tombol "Salin perintah skill" menyalin perintah `claude` untuk merevisi `KONSEP.md` dengan skill kanal, berisi daftar masalah<br>• Setelah `KONSEP.md` disimpan dan masalah = 0 → kotak berganti "0 masalah", tombol "Mulai produksi" aktif tanpa muat ulang (FR-KRG-005)<br>• Peringatan tampil dengan ikon `--color-warning` dan keterangan "Tidak menahan produksi" | BR-004 | Tinggi |
+| **FR-DTL-012** | **Pembuatan audio lewat jjcore** | Tombol di tab Audio memanggil server MCP jjcore (`https://jjcore.id/mcp`, alat `generate_speech`, `generate_music`, `generate_sound_effect`, `list_voices`, `get_job`) dari server katalog, lalu mengunduh hasilnya ke folder aset proyek. | • Kunci dibaca dari `JJCORE_API_KEY` di `.env` dan tidak pernah dikirim ke browser; tanpa kunci → kotak "jjcore" berisi petunjuk membuat kunci di jjcore.id/mcp-server, tombol pembuatan tidak tampil<br>• "Pilih voice" / "Ganti voice": dialog cari voice (`list_voices`, bahasa `id`) dan pilihan model; "Pakai" menulis `jjcore_voice_id`, `jjcore_voice`, dan `jjcore_model` (bila dipilih) ke `proyek.yaml`<br>• "Buat narasi babak {n} dengan jjcore": satu klip per adegan ber-narator di babak itu (adegan bunyi kunci dilewati), disimpan `narasi/adegan-NN.<ext>` dan kata berwaktu `narasi/kata/adegan-NN.words.json`; disabled dengan title "Pilih voice jjcore dulu" selama voice belum dipilih<br>• "Buat dengan jjcore" per cue → `musik/cue-{n}-{nama}.<ext>` (instrumental bila style memuat "instrumental" atau "no vocals"); "Buat" per SFX → `sfx/sfx-NN-{bunyi}.<ext>`<br>• Sebelum membuat selalu tampil dialog "{judul} dengan jjcore?" berisi perkiraan biaya dari `dry_run` ("{n} kredit"; alat tanpa `dry_run` → "jjcore tidak memberi perkiraan untuk alat ini; kredit dihitung saat dibuat."), daftar berkas tujuan, dan peringatan berkas yang akan diganti; pembuatan hanya berjalan setelah "Buat sekarang"<br>• Pembuatan berjalan sebagai tugas latar (FR-KRG-007) berkunci `jjcore:{slug}:{jenis}:{nomor}`; job ditunggu lewat `get_job` paling lama 15 menit<br>• Semua berkas diunduh dulu; jumlah berkas kurang dari yang dibutuhkan → tugas "Gagal" dan tidak ada berkas yang ditulis<br>• Berkas lama bernama sama dipindah ke `_lama/` di foldernya sebelum ditimpa<br>• Argumen disesuaikan dengan `inputSchema` dari `tools/list`; argumen wajib yang tidak dikenal katalog → galat yang menyebut namanya | — | Sedang |
 
 ## 7.3 Wireframe
 
@@ -1013,6 +1016,7 @@ Pengaturan katalog lokal dan halaman identitas setiap kanal.
 | Caption (FR-DTL-009) | ✓ | — |
 | Metrik (FR-DTL-010) | ✓ | — |
 | Keterangan masalah kontrak (FR-DTL-011) | ✓ | R |
+| Pembuatan audio lewat jjcore (FR-DTL-012) | ✓ | — |
 | Bagian Aset (FR-PRO-001) | ✓ | — |
 | Rapikan aset (FR-PRO-002) | ✓ | ✓ |
 | Alat proyek (FR-PRO-003) | ✓ | — |
@@ -1071,7 +1075,8 @@ Keterangan: ✓ = punya akses · — = tidak punya akses · R = hanya baca. CLD 
 | Remotion (`paket/video`) | Proses anak `node paket/video/render.mjs` dan Remotion Studio | Slug, jenis render (masuk); berkas video dan sampul, log persentase (keluar) | Gagal → tugas "Gagal" dengan log dan toast `--color-danger` (FR-KRG-007) |
 | Skrip Python (`scripts/`) | Proses anak `python3` (Windows: `py -3`) | `buat-status.py`, `panen-pustaka.py`, impor metrik | Python tidak ada → toast dengan pesan; STATUS.md tidak diperbarui (FR-KRG-008) |
 | Ekspor TikTok Studio dan YouTube Studio | Berkas CSV atau TSV yang diunggah PGL | Views, waktu tonton, simpan, bagikan per video | Kolom tidak dikenal → pesan menyebut berkas dan kolom; video tak cocok dilaporkan (FR-ALT-002) |
-| Gemini, ElevenLabs, Suno | Tidak ada integrasi; PGL menyalin prompt dari katalog | Prompt teks (keluar lewat clipboard) | — |
+| Gemini, ElevenLabs, Suno | Tidak ada integrasi langsung; PGL menyalin prompt dari katalog | Prompt teks (keluar lewat clipboard) | — |
+| jjcore (`https://jjcore.id/mcp`) | MCP lewat HTTP (JSON-RPC, jawaban JSON atau SSE) dari server katalog, kunci Bearer `JJCORE_API_KEY` | Teks narasi, voice, prompt musik dan SFX (keluar); perkiraan kredit, berkas audio dan kata berwaktu lewat URL 24 jam (masuk) | Kunci kosong → petunjuk di tab Audio; kunci ditolak → "Kunci jjcore ditolak. Periksa JJCORE_API_KEY di .env."; jaringan atau job gagal → tugas "Gagal" dengan pesan, tidak ada berkas yang ditulis |
 
 ## D. Riwayat Revisi
 
@@ -1079,6 +1084,7 @@ Keterangan: ✓ = punya akses · — = tidak punya akses · R = hanya baca. CLD 
 |---|---|---|---|
 | 1.0 | 11-12-2026 | Versi awal | Rafi, bersama Claude Code |
 | 1.1 | 11-12-2026 | Kunci `kontrak` dan `video` di `kanal.json`, titik sambung `video`, pengecualian uji grep, uji kanal baru; nama paket Base UI `@base-ui/react` | Rafi, bersama Claude Code |
+| 1.2 | 11-12-2026 | Pembuatan narasi, musik, dan SFX lewat jjcore di tab Audio (US-DTL-009, FR-DTL-012, Lampiran C) | Rafi, bersama Claude Code |
 
 ## E. Daftar Periksa Sebelum Dokumen Disetujui
 

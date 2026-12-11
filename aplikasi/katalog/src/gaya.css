@@ -723,3 +723,11 @@ div.rp-gbr { cursor: default; }
   .cari input { width: 170px; }
   .kepala { gap: var(--space-3) var(--space-4); }
 }
+
+/* jjcore di tab Audio */
+.baris-tombol { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+.daftar-suara { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); max-height: 50vh; overflow-y: auto; }
+.daftar-suara li { display: flex; gap: var(--space-3); align-items: flex-start; justify-content: space-between; padding: var(--space-2) var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+.daftar-suara li > div { display: flex; flex-direction: column; gap: var(--space-1); min-width: 0; }
+.daftar-suara li.aktif { border-color: var(--color-primary); }
+.daftar-suara audio { max-width: 100%; height: 32px; }

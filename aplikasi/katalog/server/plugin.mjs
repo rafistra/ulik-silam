@@ -5,7 +5,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import * as data from './data.mjs';
 import { buatPenjalan, skemaAlat } from './alat.mjs';
 import { buatPemeriksa, perintahClaude, pembandingClaude, programClaude } from './claude.mjs';
-import { siapkan } from '../../../paket/video/siapkan.mjs';
+import { siapkan, folderProyek } from '../../../paket/video/siapkan.mjs';
 import { muatUlangKanal, ringkasRegistri, cssKanal, kanalProyek, cariKanal, semuaKanal } from './kanal.mjs';
 import { bacaPengaturan, ubahPengaturan } from './pengaturan.mjs';
 import { statusGit } from './git.mjs';
@@ -13,6 +13,7 @@ import { buatRegistriTugas } from './tugas.mjs';
 import { pindahTahap, aturAntrean, periksaTautan, faktaProyek } from './tahap.mjs';
 import * as seri from './seri.mjs';
 import { buatAgen, daftarMasalah } from './agen.mjs';
+import { buatJjcore } from './jjcore.mjs';
 import { skillProyek } from '../src/skill.js';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
@@ -146,6 +147,7 @@ export default function katalogPlugin() {
     const skillP = skillProyek(kanal, d);
     return { jenis, slug, judul: f.proyek.judul, kanal, kanalId: kanal?.id, tahap: f.proyek.tahap, masalah, skill: skillP, berkasUtama, folderAset, akar: data.AKAR, pola: { skill: skillP || 'kanal', konsep: berkasUtama, aset: folderAset, masalah: daftarMasalah(masalah), sebutan: String(kanal?.sebutanBagian || 'Part').toLowerCase() } };
   };
+  const jjcore = buatJjcore({ bacaEnv: data.nilaiEnv, data, registri, folderAset: (slug) => folderProyek(slug).aset });
   const agen = buatAgen({ akar: data.AKAR, aset: data.asetDir(), konteks: konteksAgen, fileTugas: path.join(data.AKAR, 'aplikasi', 'katalog', 'tugas-agen.json'), siarkan, registri });
   const NAMA_RENDER = { video: 'Render final', draf: 'Render draf', sampul: 'Render sampul', 'sampul-tiktok': 'Render sampul TikTok', 'sampul-youtube': 'Render sampul YouTube', carousel: 'Render carousel', 'carousel-draf': 'Render draf carousel' };
   // Satu render sekaligus di seluruh katalog (FR-PRO-004); render lain menunggu di antrean ini.
@@ -454,6 +456,17 @@ export default function katalogPlugin() {
             } catch (e) {
               return kirimJson(res, e.status || 400, { galat: e.message });
             }
+          }
+          // jjcore: narasi, musik, dan SFX di tab Audio (server/jjcore.mjs).
+          if (p === '/api/jjcore' && req.method === 'GET') return kirimJson(res, 200, jjcore.status());
+          if (p === '/api/jjcore/suara' && req.method === 'GET') return kirimJson(res, 200, await jjcore.suara({ cari: url.searchParams.get('cari') || '' }));
+          const mj = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/jjcore\/(suara|perkiraan|buat)$/);
+          if (mj && req.method === 'POST') {
+            const body = await bacaBody(req);
+            const [, slug, aksi] = mj;
+            if (aksi === 'suara') return kirimJson(res, 200, jjcore.simpanSuara(slug, body));
+            if (aksi === 'perkiraan') return kirimJson(res, 200, await jjcore.perkiraan(slug, body));
+            return kirimJson(res, 200, jjcore.buat(slug, body));
           }
           const mr = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/rapikan(\/urungkan|\/abaikan)?$/);
           if (mr) {

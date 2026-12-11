@@ -31,6 +31,8 @@ function bacaEnv() {
   return hasil;
 }
 const env = () => ({ ...bacaEnv(), ...process.env });
+/** Nilai .env digabung process.env (process.env menang). */
+export const nilaiEnv = env;
 export function asetDir() {
   const a = env().ASET_DIR || 'aset';
   return path.isAbsolute(a) ? a : path.join(AKAR, a);
