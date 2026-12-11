@@ -133,9 +133,9 @@ function KepalaProyek({ data, kanal, seri, r, bagian, daftarBagian, judulRef, ag
     metrik: 'Metrik',
   };
   const kelompok = [
-    ['KONSEP', ['ringkasan', 'naskah', 'slide', 'lembar', 'verifikasi', 'audio', 'prompt']],
-    ['PRODUKSI', ['aset', 'render']],
-    ['PUBLIKASI', ['penutup', 'caption', 'metrik']],
+    ['Konsep', ['ringkasan', 'naskah', 'slide', 'lembar', 'verifikasi', 'audio', 'prompt']],
+    ['Produksi', ['aset', 'render']],
+    ['Publikasi', ['penutup', 'caption', 'metrik']],
   ];
   return (
     <header className="kepala-proyek">
@@ -148,8 +148,7 @@ function KepalaProyek({ data, kanal, seri, r, bagian, daftarBagian, judulRef, ag
           {p.judul}
         </h1>
         <div className="aksi-kepala">
-          <span className="pil-tahap besar">{p.tahap}</span>
-          <MenuPindahTahap proyek={p} onPilih={(t) => pindah(p, t)} kecil={false} />
+          <MenuPindahTahap proyek={p} onPilih={(t) => pindah(p, t)} sebagaiTahap />
           <Tautan href={`/proyek/${data.slug}/agen`} className="tombol" aria-current={agen ? 'page' : undefined}>
             Agen
           </Tautan>
@@ -172,8 +171,7 @@ function KepalaProyek({ data, kanal, seri, r, bagian, daftarBagian, judulRef, ag
           const ada = isi.filter((id) => daftarBagian.includes(id) && !(id === 'lembar' && data.jenis !== 'video'));
           if (!ada.length) return null;
           return (
-            <div key={nama} className="kelompok-bagian">
-              <span className="label-kelompok">{nama}</span>
+            <div key={nama} className="kelompok-bagian" role="group" aria-label={nama} title={nama}>
               {ada.map((id) => (
                 <Tautan key={id} href={id === 'ringkasan' ? `/proyek/${data.slug}` : `/proyek/${data.slug}/${id}`} aria-current={!agen && bagian === id ? 'page' : undefined}>
                   {label[id]}

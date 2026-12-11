@@ -164,7 +164,30 @@ export function usePindahTahap() {
 }
 
 /** Menu "Pindah tahap": tujuh tahap, tahap sekarang ditandai dan disabled. */
-export function MenuPindahTahap({ proyek, onPilih, label = 'Pindah tahap', kecil = true, ikon = false }) {
+export function MenuPindahTahap({ proyek, onPilih, label = 'Pindah tahap', kecil = true, ikon = false, sebagaiTahap = false }) {
+  // sebagaiTahap: pemicu berupa pil tahap sekarang (dengan panah), jadi status dan cara mengubahnya satu kontrol.
+  if (sebagaiTahap)
+    return (
+      <Menu.Root>
+        <Menu.Trigger render={<button type="button" className="pil-tahap besar pemicu-tahap" aria-label={`Tahap: ${proyek.tahap}. ${label}`} title={label} />}>
+          {proyek.tahap}
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </Menu.Trigger>
+        <Menu.Portal>
+          <Menu.Positioner sideOffset={6} align="end">
+            <Menu.Popup className="menu-melayang">
+              {TAHAP.map((t) => (
+                <Menu.Item key={t} disabled={t === proyek.tahap} className="item-menu" onClick={() => onPilih(t)}>
+                  {t === proyek.tahap ? `✓ ${t}` : t}
+                </Menu.Item>
+              ))}
+            </Menu.Popup>
+          </Menu.Positioner>
+        </Menu.Portal>
+      </Menu.Root>
+    );
   const pemicu = ikon ? (
     <button type="button" className="tombol-ikon kecil" aria-label={`${label}: ${proyek.judul || proyek.slug}`} title={label} onClick={(e) => e.stopPropagation()} />
   ) : (

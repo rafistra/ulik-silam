@@ -521,7 +521,7 @@ function PetaKail({ kail, adegan, lompat }) {
 /** Satu kalimat dialog tokoh: `Nama: "kalimat"`, nama dalam warna redup seperti subtitle. */
 function BarisDialog({ d }) {
   return (
-    <p className="narasi dialog">
+    <p className="narasi baris-dialog">
       <span className="redup">{d.tokoh}:</span> “{d.teks}”
     </p>
   );
