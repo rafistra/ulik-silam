@@ -578,3 +578,38 @@ div.rp-gbr { cursor: default; }
 .bilah-bagian i.rencana { background: transparent; border: 1px dashed var(--color-border); }
 .baris-centang { flex-direction: row !important; align-items: center; gap: var(--space-2) !important; }
 .baris-centang > span { font: var(--text-small) !important; color: var(--color-text) !important; }
+
+/* ---------- tahap 4: panel agen ---------- */
+.latar-panel { position: fixed; inset: 0; z-index: 60; background: color-mix(in srgb, var(--color-bg) 55%, transparent); }
+.panel-agen { position: fixed; z-index: 61; top: 0; right: 0; bottom: 0; width: min(480px, 100vw); display: flex; flex-direction: column; background: var(--color-surface); color: var(--color-text); border-left: 1px solid var(--color-border); box-shadow: var(--shadow-md); }
+.kepala-agen { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-4) var(--space-5); border-bottom: 1px solid var(--color-border); }
+.judul-agen { font: var(--text-h2); font-family: var(--font-display); display: flex; align-items: center; gap: var(--space-2); }
+.judul-agen span { color: var(--color-primary); font-size: 0.8em; }
+.pilih-izin { display: flex; flex-wrap: wrap; gap: var(--space-2); border: 0; padding: 0; margin: 0; }
+.pilih-izin label { display: inline-flex; align-items: center; gap: var(--space-1); padding: var(--space-1) var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-md); font: var(--text-small); cursor: pointer; }
+.pilih-izin label.aktif { border-color: var(--color-primary); color: var(--color-text); }
+.pilih-izin:disabled label { opacity: 0.6; cursor: not-allowed; }
+.isi-agen { flex: 1; overflow-y: auto; padding: var(--space-4) var(--space-5); display: flex; flex-direction: column; gap: var(--space-3); }
+.tugas-agen { display: flex; flex-direction: column; gap: var(--space-2); align-items: stretch; }
+.tugas-agen > button.kecil { align-self: flex-start; }
+.kartu-tugas { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; padding: var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg); color: var(--color-text); font: var(--text-small); }
+.kartu-tugas:hover:not(:disabled) { border-color: var(--color-primary); }
+.kartu-tugas.disorot { border-color: var(--color-primary); box-shadow: inset 3px 0 0 var(--color-primary); }
+.pesan-pgl { align-self: flex-end; max-width: 85%; padding: var(--space-2) var(--space-3); border-radius: var(--radius-md); background: color-mix(in srgb, var(--color-primary) 18%, var(--color-surface)); white-space: pre-wrap; font: var(--text-small); }
+.pesan-agen { font: var(--text-small); }
+.pesan-agen > :first-child { margin-top: 0; }
+.langkah-agen { font: var(--text-caption); color: var(--color-text-muted); padding-left: var(--space-3); border-left: 2px solid var(--color-border); }
+.langkah-agen.sistem { border-left-color: var(--color-success); }
+.langkah-agen.berjalan { border-left-color: var(--color-primary); }
+.pesan-galat { font: var(--text-small); color: var(--color-danger); padding: var(--space-2) var(--space-3); border: 1px solid var(--color-danger); border-radius: var(--radius-md); }
+.usulan-agen { display: flex; flex-direction: column; gap: var(--space-3); }
+.kartu-diff { border: 1px solid var(--color-border); border-radius: var(--radius-md); overflow: hidden; }
+.kartu-diff > .baris-judul-proyek { padding: var(--space-2) var(--space-3); gap: var(--space-2); font: var(--text-small); }
+.kartu-diff code { word-break: break-all; }
+.diff { margin: 0; max-height: 320px; overflow: auto; padding: var(--space-2) 0; background: var(--color-bg); font: var(--text-caption); font-family: ui-monospace, monospace; white-space: pre-wrap; word-break: break-word; }
+.diff span { display: block; padding: 0 var(--space-3); }
+.diff .tambah { color: var(--color-success); background: color-mix(in srgb, var(--color-success) 12%, transparent); }
+.diff .hapus { color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, transparent); }
+.diff .lompat { color: var(--color-text-muted); }
+.kaki-agen { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-3) var(--space-5) var(--space-4); border-top: 1px solid var(--color-border); }
+.kaki-agen textarea { width: 100%; resize: vertical; }

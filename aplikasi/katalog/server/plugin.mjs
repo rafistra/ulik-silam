@@ -6,12 +6,14 @@ import * as data from './data.mjs';
 import { buatPenjalan, skemaAlat } from './alat.mjs';
 import { buatPemeriksa, perintahClaude, pembandingClaude } from './claude.mjs';
 import { siapkan } from '../../../paket/video/siapkan.mjs';
-import { muatUlangKanal, ringkasRegistri, cssKanal } from './kanal.mjs';
+import { muatUlangKanal, ringkasRegistri, cssKanal, kanalProyek, cariKanal } from './kanal.mjs';
 import { bacaPengaturan, ubahPengaturan } from './pengaturan.mjs';
 import { statusGit } from './git.mjs';
 import { buatRegistriTugas } from './tugas.mjs';
 import { pindahTahap, aturAntrean, periksaTautan, faktaProyek } from './tahap.mjs';
 import * as seri from './seri.mjs';
+import { buatAgen, daftarMasalah } from './agen.mjs';
+import { skillProyek } from '../src/skill.js';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
 const RENDER_CAROUSEL = path.join(data.AKAR, 'paket', 'carousel', 'render.mjs');
@@ -124,6 +126,27 @@ export default function katalogPlugin() {
     for (const res of pendengar) res.write(`event: ${peristiwa}\ndata: ${JSON.stringify(isi)}\n\n`);
   };
   const registri = buatRegistriTugas({ siarkan });
+  // Konteks panel Agen untuk proyek atau seri.
+  const konteksAgen = (jenis, slug) => {
+    if (jenis === 'seri') {
+      const d = seri.detailSeri(slug);
+      if (!d) return null;
+      const kanal = cariKanal(d.kanal);
+      const skillS = d.skill || kanal?.skill?.seri || null;
+      const berkasUtama = path.join(data.AKAR, 'seri', slug, 'SERI.md');
+      return { jenis, slug, judul: d.nama, kanal, kanalId: d.kanal, tahap: null, masalah: [], skill: skillS, berkasUtama, akar: data.AKAR, pola: { skill: skillS || 'kanal', konsep: berkasUtama, sebutan: String(d.sebutanBagian).toLowerCase(), masalah: '' } };
+    }
+    const f = faktaProyek(slug);
+    if (!f) return null;
+    const d = f.d;
+    const kanal = kanalProyek(d.meta);
+    const masalah = d.konsep?.validasi?.rincian?.masalah || d.carousel?.validasi?.rincian?.masalah || [];
+    const berkasUtama = path.join(data.AKAR, 'proyek', slug, d.jenis === 'carousel' ? 'CAROUSEL.md' : 'KONSEP.md');
+    const folderAset = path.join(data.asetDir(), 'proyek', slug);
+    const skillP = skillProyek(kanal, d);
+    return { jenis, slug, judul: f.proyek.judul, kanal, kanalId: kanal?.id, tahap: f.proyek.tahap, masalah, skill: skillP, berkasUtama, folderAset, akar: data.AKAR, pola: { skill: skillP || 'kanal', konsep: berkasUtama, aset: folderAset, masalah: daftarMasalah(masalah), sebutan: String(kanal?.sebutanBagian || 'Part').toLowerCase() } };
+  };
+  const agen = buatAgen({ akar: data.AKAR, aset: data.asetDir(), konteks: konteksAgen, fileTugas: path.join(data.AKAR, 'aplikasi', 'katalog', 'tugas-agen.json'), siarkan, registri });
   const NAMA_RENDER = { video: 'Render final', draf: 'Render draf', sampul: 'Render sampul', 'sampul-tiktok': 'Render sampul TikTok', 'sampul-youtube': 'Render sampul YouTube', carousel: 'Render carousel', 'carousel-draf': 'Render draf carousel' };
   // Satu render sekaligus di seluruh katalog (FR-PRO-004); render lain menunggu di antrean ini.
   const antreanRender = [];
@@ -356,6 +379,27 @@ export default function katalogPlugin() {
             const body = await bacaBody(req);
             const f = { urutan: () => seri.aturUrutan(ms[1], body.urutan), bagian: () => seri.tambahBagian(ms[1], body), lepas: () => seri.lepasBagian(ms[1], body.slug), gabungan: () => seri.buatGabungan(ms[1]), 'rencana-gabungan': () => seri.rencanakanGabungan(ms[1]) }[ms[2]];
             return kirimJson(res, 200, f());
+          }
+
+          // Panel Agen (server/agen.mjs).
+          const mg = p.match(/^\/api\/agen\/(proyek|seri)\/([a-z0-9-]+)(?:\/(kirim|hentikan|terapkan|tolak|urungkan|tutup|terminal))?$/);
+          if (mg && !mg[3] && req.method === 'GET') {
+            const k = agen.keadaan(mg[1], mg[2]);
+            return k ? kirimJson(res, 200, k) : kirimJson(res, 404, { galat: 'Tidak ditemukan' });
+          }
+          if (mg && mg[3] && req.method === 'POST') {
+            const body = await bacaBody(req);
+            const [, jenis, slug, aksi] = mg;
+            const hasil = {
+              kirim: () => agen.kirim(jenis, slug, body),
+              hentikan: () => ({ ok: agen.hentikan(jenis, slug) }),
+              terapkan: () => agen.terapkan(jenis, slug, body.path),
+              tolak: () => agen.tolak(jenis, slug, body.path),
+              urungkan: () => agen.urungkan(jenis, slug, body.path),
+              tutup: () => agen.tutup(jenis, slug),
+              terminal: () => ({ perintah: agen.perintahTerminal(jenis, slug, body) }),
+            }[aksi]();
+            return kirimJson(res, 200, hasil);
           }
 
           if (p === '/api/render' && req.method === 'GET') return kirimJson(res, 200, [...tugas.values()]);

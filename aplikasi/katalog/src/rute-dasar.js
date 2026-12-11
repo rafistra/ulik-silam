@@ -17,7 +17,7 @@ export function cocokRute(pathname) {
   }
   if (p === '/seri') return { halaman: 'seri', param: {} };
   if (p === '/seri/baru') return { halaman: 'seri-baru', param: {} };
-  if ((m = new RegExp(`^/seri/(${SLUG})$`).exec(p))) return { halaman: 'seri-detail', param: { slug: m[1] } };
+  if ((m = new RegExp(`^/seri/(${SLUG})(/agen)?$`).exec(p)) && m[1] !== 'baru') return { halaman: 'seri-detail', param: { slug: m[1], agen: !!m[2] } };
   if (p === '/pustaka') return { halaman: 'pustaka', param: {} };
   if (p === '/alat') return { halaman: 'alat', param: {} };
   if (p === '/pengaturan') return { halaman: 'pengaturan', param: {} };

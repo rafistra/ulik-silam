@@ -132,15 +132,20 @@ export function perintahClaude({ akarAset, akarRepo, platform = process.platform
   ];
   const rel = path.relative(path.resolve(akarRepo), path.resolve(akarAset));
   if (rel.startsWith('..') || path.isAbsolute(rel)) args.push('--add-dir', akarAset);
-  if (platform !== 'win32') return { prog: 'claude', args, shell: false };
+  return { ...programClaude({ platform, cari }), args };
+}
+
+/** Program claude untuk platform ini: { prog, shell }. Di Windows dicari claude.exe agar tanpa shell. */
+export function programClaude({ platform = process.platform, cari = cariDiPath } = {}) {
+  if (platform !== 'win32') return { prog: 'claude', shell: false };
   const exe = cari('claude.exe');
-  if (exe) return { prog: exe, args, shell: false };
+  if (exe) return { prog: exe, shell: false };
   const cmd = cari('claude.cmd');
   if (cmd) {
     const dalamPaket = path.join(path.dirname(cmd), 'node_modules', '@anthropic-ai', 'claude-code', 'bin', 'claude.exe');
-    if (fs.existsSync(dalamPaket)) return { prog: dalamPaket, args, shell: false };
+    if (fs.existsSync(dalamPaket)) return { prog: dalamPaket, shell: false };
   }
-  return { prog: 'claude.cmd', args, shell: true };
+  return { prog: 'claude.cmd', shell: true };
 }
 
 function matikan(anak) {

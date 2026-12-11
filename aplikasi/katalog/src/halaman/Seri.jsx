@@ -6,6 +6,7 @@ import { useKanal, useTemaObjek, cocokKanal } from '../kanal.jsx';
 import { Tautan, pergi, useLokasi } from '../rute.jsx';
 import { idTahap, DialogKonfirmasi, KotakGalat, Kosong, Kerangka } from '../ui.jsx';
 import SeriRencana from './SeriRencana.jsx';
+import PanelAgen from './Agen.jsx';
 
 const URUT_STATUS = { berjalan: 0, selesai: 1, rencana: 2 };
 const keSlug = (s) =>
@@ -16,9 +17,9 @@ const keSlug = (s) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 
-export default function Seri({ slug, baru = false }) {
+export default function Seri({ slug, baru = false, agen = false }) {
   if (baru) return <BuatSeri />;
-  return slug ? <DetailSeri key={slug} slug={slug} /> : <DaftarSeri />;
+  return slug ? <DetailSeri key={slug} slug={slug} agen={agen} /> : <DaftarSeri />;
 }
 
 /** Bilah bagian: satu kotak per bagian berwarna tahap; slot rencana tanpa proyek bergaris putus-putus. */
@@ -304,7 +305,7 @@ function BuatSeri() {
 }
 
 // ---------- detail ----------
-function DetailSeri({ slug }) {
+function DetailSeri({ slug, agen }) {
   const { data: s, galat, muatUlang } = useData(`/api/seri/${slug}`, { jenis: ['seri', 'proyek', 'aset'] });
   const { data: proyek } = useData('/api/proyek', { jenis: ['proyek'] });
   const { cari } = useKanal();
@@ -371,7 +372,7 @@ function DetailSeri({ slug }) {
                 {bukaMd ? 'Tutup SERI.md' : 'Buka SERI.md'}
               </button>
             )}
-            <Tautan href={`/seri/${slug}?agen=1`} className="tombol">
+            <Tautan href={`/seri/${slug}/agen`} className="tombol" aria-current={agen ? 'page' : undefined}>
               Agen
             </Tautan>
           </div>
@@ -549,6 +550,7 @@ function DetailSeri({ slug }) {
           )}
         </aside>
       </div>
+      {agen && <PanelAgen jenis="seri" slug={slug} onTutup={() => pergi(`/seri/${slug}`)} />}
       {lepas && (
         <DialogKonfirmasi
           buka

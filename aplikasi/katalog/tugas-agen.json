@@ -1,0 +1,112 @@
+{
+  "_keterangan": "Tugas siap pakai panel Agen (PRD FR-AGN-002). tahap: tahap proyek yang menampilkan tugas; cakupan: proyek atau seri; izin: baca atau usul; panjang: dijalankan di terminal; syarat: masalah (hanya tampil bila ada masalah kontrak). Kanal boleh menambah tugas lewat kanal.json kunci tugasAgen. {skill}, {konsep}, {aset}, {masalah}, {sebutan} diganti saat dikirim.",
+  "tugas": [
+    {
+      "id": "perbaiki-kontrak",
+      "judul": "Perbaiki masalah kontrak",
+      "keterangan": "Agen mengusulkan perbaikan konsep untuk setiap masalah; kamu meninjau diff-nya.",
+      "cakupan": "proyek",
+      "tahap": ["Bank ide", "Brief", "Naskah terverifikasi"],
+      "syarat": "masalah",
+      "izin": "usul",
+      "prompt": "Perbaiki masalah kontrak berikut di {konsep} tanpa mengubah isi cerita, fakta, atau gaya narasi. Ubah sesedikit mungkin dan ikuti saran di tiap butir.\n\n{masalah}\n\nSetelah selesai, sebutkan singkat apa yang kamu ubah untuk tiap butir."
+    },
+    {
+      "id": "lanjutkan-konsep",
+      "judul": "Lanjutkan konsep",
+      "keterangan": "Kerjakan tahap konsep berikutnya dengan {skill}. Berjalan di terminal.",
+      "cakupan": "proyek",
+      "tahap": ["Bank ide", "Brief"],
+      "panjang": true,
+      "prompt": "Lanjutkan konsep proyek ini dengan skill {skill}, mulai dari tahap yang belum selesai di {konsep}."
+    },
+    {
+      "id": "ide-serupa",
+      "judul": "Cari ide serupa di proyek lain",
+      "keterangan": "Bandingkan dengan proyek lain agar tidak mengulang tokoh, latar, atau peristiwa.",
+      "cakupan": "proyek",
+      "tahap": ["Bank ide", "Brief"],
+      "izin": "baca",
+      "prompt": "Baca {konsep} (atau proyek.yaml bila konsep belum ada), lalu cari proyek lain di folder proyek/ yang tokoh, latar, atau peristiwanya mirip. Sebutkan slug, letak kemiripan, dan sudut yang membuat proyek ini tetap berbeda."
+    },
+    {
+      "id": "periksa-caption",
+      "judul": "Periksa caption terhadap aturan kanal",
+      "keterangan": "Batas karakter, tagar, kata kunci, dan aturan kanal.",
+      "cakupan": "proyek",
+      "tahap": ["Naskah terverifikasi"],
+      "izin": "baca",
+      "prompt": "Periksa judul, caption, dan tagar di {konsep} terhadap aturan kanal dan skill {skill}. Laporkan setiap pelanggaran beserta usulan perbaikannya. Jangan mengubah berkas."
+    },
+    {
+      "id": "pilih-voice",
+      "judul": "Pilih voice narator",
+      "keterangan": "Usulan voice dan pengaturan berdasarkan nada naskah.",
+      "cakupan": "proyek",
+      "tahap": ["Naskah terverifikasi"],
+      "izin": "baca",
+      "prompt": "Baca naskah dan bagian audio di {konsep}, lalu cek pustaka/ untuk voice narator yang sudah pernah dipakai. Usulkan voice yang paling cocok beserta alasannya dan pengaturannya."
+    },
+    {
+      "id": "cek-pustaka",
+      "judul": "Cek pustaka untuk tokoh dan SFX",
+      "keterangan": "Tokoh, busana, latar, musik, dan SFX yang sudah ada di pustaka/.",
+      "cakupan": "proyek",
+      "tahap": ["Naskah terverifikasi"],
+      "izin": "baca",
+      "prompt": "Bandingkan tokoh, busana, latar, musik, dan SFX di {konsep} dengan isi pustaka/. Sebutkan mana yang bisa dipakai ulang (dengan path pustaka) dan mana yang perlu dibuat baru."
+    },
+    {
+      "id": "revisi-konsep",
+      "judul": "Revisi konsep dengan {skill}",
+      "keterangan": "Revisi besar konsep. Berjalan di terminal.",
+      "cakupan": "proyek",
+      "tahap": ["Naskah terverifikasi"],
+      "panjang": true,
+      "prompt": "Revisi {konsep} dengan skill {skill}. Tanyakan dulu bagian mana yang ingin direvisi."
+    },
+    {
+      "id": "periksa-aset",
+      "judul": "Periksa aset",
+      "keterangan": "Berkas yang kurang, salah nama, atau tidak sesuai konsep.",
+      "cakupan": "proyek",
+      "tahap": ["Aset", "Rakit & render"],
+      "izin": "baca",
+      "prompt": "Bandingkan isi folder aset {aset} dengan kebutuhan di {konsep}. Laporkan berkas yang kurang, salah nama, atau isinya tampak tidak sesuai adegan."
+    },
+    {
+      "id": "aset-pustaka",
+      "judul": "Cari aset pustaka yang bisa dipakai ulang",
+      "keterangan": "Ilustrasi, musik, dan SFX di pustaka/ untuk berkas yang masih kurang.",
+      "cakupan": "proyek",
+      "tahap": ["Aset", "Rakit & render"],
+      "izin": "baca",
+      "prompt": "Untuk aset yang belum ada di {aset}, cari di pustaka/ berkas yang bisa dipakai ulang. Sebutkan path pustaka dan slot tujuannya."
+    },
+    {
+      "id": "ringkasan-evaluasi",
+      "judul": "Tulis ringkasan evaluasi dari metrik",
+      "keterangan": "Apa yang berhasil dan apa yang dicoba di video berikutnya.",
+      "cakupan": "proyek",
+      "tahap": ["Tayang", "Evaluasi"],
+      "izin": "baca",
+      "prompt": "Baca metrik di proyek.yaml dan bandingkan dengan proyek lain di kanal yang sama. Tulis ringkasan evaluasi singkat: apa yang berhasil, apa yang lemah, dan satu hal yang dicoba di video berikutnya."
+    },
+    {
+      "id": "konsistensi-seri",
+      "judul": "Periksa konsistensi antar{sebutan}",
+      "keterangan": "Tokoh, latar, warna, dan alur antarbagian seri.",
+      "cakupan": "seri",
+      "izin": "baca",
+      "prompt": "Baca SERI.md dan konsep setiap {sebutan} seri ini, lalu periksa konsistensi tokoh, nama, latar, waktu, dan alur antarbagian. Laporkan setiap ketidakcocokan beserta letaknya."
+    },
+    {
+      "id": "rencana-seri",
+      "judul": "Lengkapi rencana seri",
+      "keterangan": "Isi SERI.md dengan {skill}. Berjalan di terminal.",
+      "cakupan": "seri",
+      "panjang": true,
+      "prompt": "Lengkapi rencana seri di SERI.md dengan skill {skill}."
+    }
+  ]
+}

@@ -71,7 +71,7 @@ function Isi({ rute, kueri }) {
   if (halaman === 'detail') return <Detail key={param.slug} slug={param.slug} bagian={param.bagian} agen={param.agen} />;
   if (halaman === 'seri') return <Seri />;
   if (halaman === 'seri-baru') return <Seri baru />;
-  if (halaman === 'seri-detail') return <Seri slug={param.slug} />;
+  if (halaman === 'seri-detail') return <Seri slug={param.slug} agen={param.agen} />;
   if (halaman === 'pustaka') return <Pustaka cari={kueri.get('cari') || ''} jenisAwal={kueri.get('jenis') || undefined} />;
   if (halaman === 'alat') return <Alat fokus={kueri.get('alat') || undefined} />;
   if (halaman === 'kanal') return <Identitas />;

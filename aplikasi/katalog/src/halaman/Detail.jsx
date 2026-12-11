@@ -1,6 +1,7 @@
 // Detail Proyek (PRD §7): kepala bersama, navigasi bagian berkelompok, Langkah berikutnya, Ringkasan dengan kotak kontrak,
 // Caption, dan Metrik. Bagian lain memakai isi lama dari Konsep.jsx dan Carousel.jsx.
 import React, { useEffect, useRef, useState } from 'react';
+import { skillProyek } from '../skill.js';
 import { AlertDialog } from '@base-ui/react/alert-dialog';
 import { useData, kirim, toast, toastTulis, toastGalat } from '../data.jsx';
 import { useKanal, useTemaObjek, DaftarTaksonomi } from '../kanal.jsx';
@@ -8,6 +9,7 @@ import { Tautan, pergi } from '../rute.jsx';
 import { BAGIAN_VIDEO, BAGIAN_CAROUSEL } from '../rute-dasar.js';
 import Pemutar from '../Pemutar.jsx';
 import IsiBagian, { RingkasanKonsep } from './Konsep.jsx';
+import PanelAgen from './Agen.jsx';
 import { RingkasanCarousel } from './Carousel.jsx';
 import { hariSejak, ribuan, usePindahTahap, MenuPindahTahap, TombolSalin, KotakGalat, Kosong, Kerangka, perintahSkill } from '../ui.jsx';
 
@@ -20,16 +22,7 @@ const kunciTautan = (d) => Object.keys(d.meta.tautan && typeof d.meta.tautan ===
 const tautanTerisi = (m) => Object.entries(m.tautan && typeof m.tautan === 'object' ? m.tautan : {}).filter(([, u]) => typeof u === 'string' && /^https?:/.test(u));
 
 /** Skill kanal yang paling cocok untuk proyek: cocokkan format lalu taksonomi dengan nama skill. */
-export function skillProyek(kanal, d) {
-  if (!kanal?.skill) return null;
-  if (d.jenis === 'carousel' && kanal.skill.carousel) return kanal.skill.carousel;
-  const genre = kanal.skill.genre || [];
-  if (genre.length <= 1) return genre[0] || null;
-  const fmt = (d.meta.format || '').toLowerCase();
-  const tax = (d.meta.lapisan || d.konsep?.lapisan || []).map((x) => String(x).toLowerCase());
-  const skor = (s) => (fmt && s.includes(fmt) ? 2 : 0) + (tax.some((t) => s.includes(t)) ? 1 : 0) + (tax[0] && s.includes(tax[0]) ? 1 : 0);
-  return [...genre].sort((a, b) => skor(b) - skor(a))[0];
-}
+export { skillProyek };
 
 function ringkasData(d) {
   const masalah = d.konsep?.validasi?.rincian?.masalah || d.carousel?.validasi?.rincian?.masalah || [];
@@ -50,6 +43,9 @@ function ringkasData(d) {
   return { masalah, peringatan, penyesuaian, asetAda, asetWajib, renderFinal };
 }
 
+// Bagian terakhir yang dibuka per proyek: isi di belakang panel Agen dan tujuan saat panel ditutup.
+const bagianTerakhir = new Map();
+
 export default function Detail({ slug, bagian, agen }) {
   const { data: info } = useData('/api/info');
   const { data, galat, muatUlang } = useData(`/api/proyek/${slug}`, { jenis: ['proyek', 'aset', 'kanal'] });
@@ -58,7 +54,8 @@ export default function Detail({ slug, bagian, agen }) {
   useTemaObjek(data?.akun);
   const jenis = data?.jenis;
   const daftarBagian = jenis === 'carousel' ? BAGIAN_CAROUSEL : jenis === 'gabungan' ? ['ringkasan', 'render', 'metrik'] : BAGIAN_VIDEO;
-  const b = bagian || 'ringkasan';
+  if (!agen) bagianTerakhir.set(slug, bagian);
+  const b = (agen ? bagianTerakhir.get(slug) : bagian) || 'ringkasan';
   const judulRef = useRef(null);
   useEffect(() => {
     if (data && bagian && !daftarBagian.includes(bagian)) {
@@ -88,9 +85,8 @@ export default function Detail({ slug, bagian, agen }) {
     <>
       {galat && <KotakGalat pesan={`Data mungkin usang: ${galat}`} onCoba={muatUlang} />}
       <KepalaProyek data={data} kanal={kanal} seri={seri} r={r} bagian={b} daftarBagian={daftarBagian} judulRef={judulRef} agen={agen} />
-      {agen ? (
-        <Kosong judul="Agen belum tersedia" keterangan="Panel agen (claude -p) dikerjakan di tahap berikutnya. Sementara itu, salin perintah skill dari kotak kontrak." />
-      ) : b === 'ringkasan' ? (
+      {agen && <PanelAgen jenis="proyek" slug={slug} tugasAwal={new URLSearchParams(location.search).get('tugas')} onTutup={() => pergi(b === 'ringkasan' ? `/proyek/${slug}` : `/proyek/${slug}/${b}`)} />}
+      {b === 'ringkasan' ? (
         <Ringkasan data={data} kanal={kanal} r={r} info={info} muatUlang={muatUlang} />
       ) : (
         <>
