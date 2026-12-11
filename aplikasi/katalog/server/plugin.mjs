@@ -10,6 +10,7 @@ import { muatUlangKanal, ringkasRegistri, cssKanal } from './kanal.mjs';
 import { bacaPengaturan, ubahPengaturan } from './pengaturan.mjs';
 import { statusGit } from './git.mjs';
 import { buatRegistriTugas } from './tugas.mjs';
+import { pindahTahap, aturAntrean, periksaTautan } from './tahap.mjs';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
 const RENDER_CAROUSEL = path.join(data.AKAR, 'paket', 'carousel', 'render.mjs');
@@ -394,15 +395,27 @@ export default function katalogPlugin() {
               pesan: `Remotion Studio dibuka di jendela browser baru (port 3000)${lama ? `; ${lama} proses Studio lama dihentikan` : ''}. Log: ${path.relative(data.AKAR, log)}`,
             });
           }
+          if (p === '/api/antrean' && req.method === 'POST') {
+            const body = await bacaBody(req);
+            return kirimJson(res, 200, aturAntrean(body.urutan, { semua: body.semua !== false }));
+          }
+          m = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/tahap$/);
+          if (m && req.method === 'POST') {
+            const body = await bacaBody(req);
+            const r = pindahTahap(m[1], body);
+            return kirimJson(res, r.ok ? 200 : 409, r);
+          }
           m = p.match(/^\/api\/proyek\/([a-z0-9-]+)$/);
           if (m && req.method === 'GET') {
             const d = data.detailProyek(m[1]);
             return d ? kirimJson(res, 200, d) : kirimJson(res, 404, { galat: 'Proyek tidak ditemukan' });
           }
           if (m && req.method === 'PATCH') {
-            const body = await bacaBody(req);
+            const { versi, ...body } = await bacaBody(req);
             // kunci lain (termasuk akun) ditolak: akun hanya diubah langsung di proyek.yaml
             const boleh = {
+              tautan: (v) => v && typeof v === 'object' && Object.values(v).every((u) => !u || /^https:\/\/\S+$/.test(u)),
+              tanggal_tayang: (v) => v === null || /^\d{4}-\d{2}-\d{2}$/.test(v),
               tahap: (v) => data.TAHAP.includes(v),
               prioritas: (v) => v === null || Number.isInteger(v),
               catatan: (v) => typeof v === 'string',
@@ -417,10 +430,10 @@ export default function katalogPlugin() {
                   (v.judul == null || (typeof v.judul === 'string' && v.judul.length <= 160))),
             };
             const kunci = Object.keys(body);
-            if (!kunci.length || kunci.some((k) => !boleh[k] || !boleh[k](body[k]))) return kirimJson(res, 400, { galat: 'Hanya tahap, prioritas, catatan, dan pilihan sampul yang boleh diubah dari katalog.' });
-            for (const k of kunci) data.tulisKunci(m[1], k, body[k]);
-            const status = data.perbaruiStatus();
-            return kirimJson(res, 200, { ok: true, status });
+            if (!kunci.length || kunci.some((k) => !boleh[k] || !boleh[k](body[k]))) return kirimJson(res, 400, { galat: body.tautan && typeof body.tautan === 'object' && Object.values(body.tautan).some(Boolean) && periksaTautan(body.tautan) ? periksaTautan(body.tautan) : 'Hanya tahap, prioritas, catatan, tautan, tanggal tayang, dan pilihan sampul yang boleh diubah dari katalog.' });
+            data.tulisKunciBerkas(path.join(data.AKAR, 'proyek', m[1], 'proyek.yaml'), body, { versi });
+            const status = kunci.some((k) => ['tahap', 'prioritas'].includes(k)) ? data.perbaruiStatus() : null;
+            return kirimJson(res, 200, { ok: true, status, berkas: [`proyek/${m[1]}/proyek.yaml`] });
           }
           if (p === '/api/pustaka' && req.method === 'PATCH') {
             // Banyak kartu sekaligus: { kartu: [{jenis, id}], status }

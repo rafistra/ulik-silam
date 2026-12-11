@@ -7,9 +7,9 @@ import { cocokRute, alihkanHash } from './rute-dasar.js';
 import { PenyediaKanal, useKanal } from './kanal.jsx';
 import Kepala from './kerangka/Kepala.jsx';
 import { TumpukanToast, Banner } from './kerangka/Pemberitahuan.jsx';
-import Papan from './halaman/Papan.jsx';
-import Katalog from './halaman/Katalog.jsx';
-import Konsep from './halaman/Konsep.jsx';
+import Beranda from './halaman/Beranda.jsx';
+import Proyek from './halaman/Proyek.jsx';
+import Detail from './halaman/Detail.jsx';
 import Pustaka from './halaman/Pustaka.jsx';
 import Identitas from './halaman/Identitas.jsx';
 import Alat from './halaman/Alat.jsx';
@@ -66,10 +66,9 @@ function TidakAda() {
 
 function Isi({ rute, kueri }) {
   const { halaman, param } = rute;
-  // Sementara (tahap 1): halaman lama dipasang di route baru sampai halaman baru selesai.
-  if (halaman === 'beranda') return <Papan />;
-  if (halaman === 'proyek') return kueri.get('tampilan') === 'papan' ? <Papan /> : <Katalog cari={kueri.get('cari') || ''} />;
-  if (halaman === 'detail') return <Konsep slug={param.slug} tab={param.bagian === 'penutup' ? 'ulikan' : param.bagian || 'ringkasan'} />;
+  if (halaman === 'beranda') return <Beranda />;
+  if (halaman === 'proyek') return <Proyek />;
+  if (halaman === 'detail') return <Detail key={param.slug} slug={param.slug} bagian={param.bagian} agen={param.agen} />;
   if (halaman === 'seri') return <Seri />;
   if (halaman === 'seri-detail') return <Seri slug={param.slug} />;
   if (halaman === 'pustaka') return <Pustaka cari={kueri.get('cari') || ''} jenisAwal={kueri.get('jenis') || undefined} />;

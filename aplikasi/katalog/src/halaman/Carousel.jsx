@@ -4,7 +4,7 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { marked } from 'marked';
 import { Salin, tanggal, kirim, toast, useRender } from '../komponen.jsx';
 import { Slide as SlideBersama, ZonaAman, PLATFORM } from '../../../../paket/carousel/src/Slide.jsx';
-import { JudulProyek, Produksi } from './bersama.jsx';
+import { JudulProyek } from './bersama.jsx';
 
 const TAB = [
   ['ringkasan', 'Ringkasan'],
@@ -17,7 +17,9 @@ const TAB = [
 ];
 const dua = (n) => String(n).padStart(2, '0');
 
-export default function KonsepCarousel({ slug, tab, data, info, muatUlang }) {
+export default function KonsepCarousel({ slug, tab: tabMasuk, data, info, muatUlang, tertanam = false }) {
+  // Bagian baru (Detail): penutup dan caption memakai tab Kartu Ulikan; ringkasan ditangani Detail.
+  const tab = { penutup: 'ulikan', caption: 'ulikan' }[tabMasuk] || tabMasuk;
   const c = data.carousel;
   const [aktif, setAktif] = useState(1);
   const [pl, setPl] = useState('tiktok');
@@ -44,7 +46,7 @@ export default function KonsepCarousel({ slug, tab, data, info, muatUlang }) {
 
   return (
     <>
-      <JudulProyek slug={slug} meta={data.meta} konsep={c} />
+      {!tertanam && <JudulProyek slug={slug} meta={data.meta} konsep={c} />}
 
       <div className="konsep-atas">
         <aside className="pemutar" aria-label="Pratinjau slide">
@@ -117,20 +119,20 @@ export default function KonsepCarousel({ slug, tab, data, info, muatUlang }) {
         </aside>
 
         <section>
-          <nav className="tab" aria-label="Bagian carousel">
+          {!tertanam && <nav className="tab" aria-label="Bagian carousel">
             {TAB.map(([id, nama]) => (
-              <a key={id} href={`#/konsep/${slug}/${id}`} aria-current={t === id ? 'page' : undefined}>
+              <a key={id} href={`/proyek/${slug}/${id}`} aria-current={t === id ? 'page' : undefined}>
                 {nama}
               </a>
             ))}
-          </nav>
-          <div className="panel">
+          </nav>}
+          <div className="panel" style={tertanam ? { paddingTop: 0 } : undefined}>
             {!c && <p className="kosong">CAROUSEL.md belum ada untuk proyek ini.</p>}
             {c?.galat && <p className="kosong">Gagal mengurai CAROUSEL.md: {c.galat}</p>}
-            {c && !c.galat && t === 'ringkasan' && <Ringkasan data={data} info={info} muatUlang={muatUlang} />}
+            {c && !c.galat && t === 'ringkasan' && <RingkasanCarousel data={data} />}
             {c && !c.galat && t === 'slide' && <DaftarSlide c={c} aset={data.aset} aktif={aktif} pilih={setAktif} />}
             {c && !c.galat && t === 'prompt' && <Prompt c={c} aset={data.aset} pilih={setAktif} />}
-            {c && !c.galat && t === 'ulikan' && <Ulikan c={c} />}
+            {c && !c.galat && t === 'ulikan' && <Ulikan c={c} hanyaKartu={tertanam} />}
             {c && !c.galat && t === 'verifikasi' && <Verifikasi data={data} />}
             {c && !c.galat && t === 'aset' && <Aset c={c} aset={data.aset} pilih={setAktif} />}
             {c && !c.galat && t === 'render' && <Render c={c} aset={data.aset} pilih={setAktif} setMode={setMode} slug={slug} />}
@@ -190,7 +192,7 @@ function Kanvas({ pl, mini, onLuber, children }) {
 const Slide = (props) => <SlideBersama {...props} media={MEDIA} />;
 
 // ---------- Ringkasan ----------
-function Ringkasan({ data, info, muatUlang }) {
+export function RingkasanCarousel({ data }) {
   const c = data.carousel;
   const st = c.statistik;
   const k = data.aset.kelengkapan;
@@ -226,8 +228,6 @@ function Ringkasan({ data, info, muatUlang }) {
           </span>
         </div>
       </div>
-
-      <Produksi data={data} info={info} muatUlang={muatUlang} />
 
       <div className="blok">
         <h2 className="label">Ringkasan carousel</h2>
@@ -374,7 +374,7 @@ function Prompt({ c, aset, pilih }) {
 }
 
 // ---------- Kartu Ulikan dan caption ----------
-function Ulikan({ c }) {
+function Ulikan({ c, hanyaKartu = false }) {
   return (
     <>
       {c.ulikan.teks ? (
@@ -387,7 +387,7 @@ function Ulikan({ c }) {
       ) : (
         <p className="kosong">Kartu Ulikan belum diisi.</p>
       )}
-      {c.caption.map((x) => (
+      {!hanyaKartu && c.caption.map((x) => (
         <div key={x.platform} className="blok">
           <h2 className="label">{x.platform}</h2>
           {x.judul && (

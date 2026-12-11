@@ -5,7 +5,6 @@ import { Player } from '@remotion/player';
 import Pemutar from '../Pemutar.jsx';
 import KonsepCarousel from './Carousel.jsx';
 import RapikanAset from './RapikanAset.jsx';
-import { JudulProyek, Produksi } from './bersama.jsx';
 import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, BATAS_SKALA } from '../../../../paket/video/src/pemutar';
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
 
@@ -18,18 +17,7 @@ const MediaIlustrasi = ({ src, alt = '', lazy = true }) =>
     <img src={src} alt={alt} loading={lazy ? 'lazy' : undefined} />
   );
 
-const TAB = [
-  ['ringkasan', 'Ringkasan'],
-  ['naskah', 'Naskah'],
-  ['lembar', 'Lembar karakter'],
-  ['audio', 'Audio'],
-  ['ulikan', 'Kartu Ulikan dan caption'],
-  ['verifikasi', 'Verifikasi'],
-  ['aset', 'Aset'],
-  ['render', 'Render'],
-];
-// Ulik Malam: kartu Ulikan diganti kartu penutup (Bersambung atau Jejak); id tab tetap supaya alamat lama berlaku.
-const TAB_MALAM = TAB.map(([id, nama]) => [id, id === 'ulikan' ? 'Kartu penutup dan caption' : nama]);
+// Ulik Malam: kartu penutup Bersambung atau Jejak menggantikan kartu Ulikan.
 const adalahMalam = (data) => data.akun === 'ulik-malam';
 const detik = (w) => {
   const m = (w || '').match(/(\d+):(\d{2})/);
@@ -38,13 +26,11 @@ const detik = (w) => {
 const mmss = (d) => `${Math.floor(d / 60)}:${String(Math.round(d % 60)).padStart(2, '0')}`;
 const ukuran = (b) => (b > 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.round(b / 1e3)} KB`);
 
-export default function Konsep({ slug, tab }) {
-  const { data: info } = useData('/api/info');
-  const { data, galat, muatUlang } = useData(`/api/proyek/${slug}`);
-  if (!data || !info) return <Memuat galat={galat} />;
-  if (data.jenis === 'carousel') return <KonsepCarousel slug={slug} tab={tab} data={data} info={info} muatUlang={muatUlang} />;
+/** Isi satu bagian proyek di bawah kepala proyek (Detail.jsx). Ringkasan, Caption, dan Metrik ditangani Detail. */
+export default function IsiBagian({ slug, bagian, data, info, muatUlang }) {
+  if (data.jenis === 'carousel') return <KonsepCarousel slug={slug} tab={bagian} data={data} info={info} muatUlang={muatUlang} tertanam />;
   if (data.jenis === 'gabungan') return <KonsepGabungan data={data} info={info} muatUlang={muatUlang} />;
-  return <KonsepVideo slug={slug} tab={tab} data={data} info={info} muatUlang={muatUlang} />;
+  return <KonsepVideo slug={slug} tab={bagian} data={data} info={info} muatUlang={muatUlang} />;
 }
 
 /** Proyek gabungan seri: bagian yang digabung, isi GABUNGAN.md, dan perintah render. */
@@ -56,14 +42,13 @@ function KonsepGabungan({ data, info, muatUlang }) {
   const judulDari = (s) => (semua || []).find((p) => p.slug === s)?.judul;
   return (
     <div className="halaman-konsep" style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-      <JudulProyek slug={data.slug} meta={m} konsep={null} />
       <div className="blok">
         <h2 className="label">Bagian yang digabung ({bagian.length})</h2>
         {bagian.length ? (
           <ol style={{ margin: 0, paddingLeft: 22, display: 'flex', flexDirection: 'column', gap: 4 }}>
             {bagian.map((s) => (
               <li key={s}>
-                <a href={`#/konsep/${s}`}>{judulDari(s) || s}</a> <span className="redup kecil">{s}</span>
+                <a href={`/proyek/${s}`}>{judulDari(s) || s}</a> <span className="redup kecil">{s}</span>
               </li>
             ))}
           </ol>
@@ -83,7 +68,6 @@ function KonsepGabungan({ data, info, muatUlang }) {
         <h2 className="label">GABUNGAN.md</h2>
         {data.gabunganMd ? <div className="md" dangerouslySetInnerHTML={{ __html: marked.parse(data.gabunganMd) }} /> : <p className="redup">GABUNGAN.md belum ada.</p>}
       </div>
-      <Produksi data={data} info={info} muatUlang={muatUlang} />
     </div>
   );
 }
@@ -111,10 +95,21 @@ function KonsepVideo({ slug, tab, data, info, muatUlang }) {
   };
   const gambarAktif = data.aset.adegan[aktif]?.ilustrasi || data.aset.sampul;
 
+  if (!k && tab !== 'render') return <p className="kosong">KONSEP.md belum ada untuk proyek ini.</p>;
+  const isi = (
+    <>
+      {tab === 'naskah' && <Naskah data={data} aktif={aktif} lompat={lompat} />}
+      {tab === 'lembar' && <Lembar data={data} />}
+      {tab === 'audio' && <Audio data={data} />}
+      {tab === 'penutup' && (adalahMalam(data) ? <KartuPenutup data={data} /> : <Ulikan k={k} />)}
+      {tab === 'verifikasi' && <Verifikasi data={data} />}
+      {tab === 'aset' && <Aset data={data} lompat={lompat} muatUlang={muatUlang} />}
+      {tab === 'render' && <Render data={data} dataVideo={dataVideo?.data} />}
+    </>
+  );
+  if (!['naskah', 'aset', 'render'].includes(tab)) return <div className="panel">{isi}</div>;
   return (
     <>
-      <JudulProyek slug={slug} meta={m} konsep={k} />
-
       <div className="konsep-atas">
         <aside className="pemutar" aria-label="Pratinjau">
           <div className="tab" role="tablist" style={{ borderBottom: 0 }}>
@@ -176,24 +171,7 @@ function KonsepVideo({ slug, tab, data, info, muatUlang }) {
         </aside>
 
         <section>
-          <nav className="tab" aria-label="Bagian konsep">
-            {(adalahMalam(data) ? TAB_MALAM : TAB).map(([id, nama]) => (
-              <a key={id} href={`#/konsep/${slug}/${id}`} aria-current={tab === id ? 'page' : undefined}>
-                {nama}
-              </a>
-            ))}
-          </nav>
-          <div className="panel">
-            {!k && <p className="kosong">KONSEP.md belum ada untuk proyek ini.</p>}
-            {k && tab === 'ringkasan' && <Ringkasan data={data} info={info} muatUlang={muatUlang} />}
-            {k && tab === 'naskah' && <Naskah data={data} aktif={aktif} lompat={lompat} />}
-            {k && tab === 'lembar' && <Lembar data={data} />}
-            {k && tab === 'audio' && <Audio data={data} />}
-            {k && tab === 'ulikan' && (adalahMalam(data) ? <KartuPenutup data={data} /> : <Ulikan k={k} />)}
-            {k && tab === 'verifikasi' && <Verifikasi data={data} />}
-            {k && tab === 'aset' && <Aset data={data} lompat={lompat} muatUlang={muatUlang} />}
-            {tab === 'render' && <Render data={data} dataVideo={dataVideo?.data} />}
-          </div>
+          <div className="panel" style={{ paddingTop: 0 }}>{isi}</div>
         </section>
       </div>
     </>
@@ -201,7 +179,8 @@ function KonsepVideo({ slug, tab, data, info, muatUlang }) {
 }
 
 // ---------- Ringkasan ----------
-function Ringkasan({ data, info, muatUlang }) {
+/** Angka, seri, tabel ringkasan konsep, gaya visual per babak, dan pustaka (bagian Ringkasan di Detail). */
+export function RingkasanKonsep({ data }) {
   const k = data.konsep;
   const m = data.meta;
   const st = k.statistik;
@@ -251,8 +230,6 @@ function Ringkasan({ data, info, muatUlang }) {
 
       {adalahMalam(data) && <BlokSeri data={data} />}
 
-      <Produksi data={data} info={info} muatUlang={muatUlang} />
-
       <div className="blok">
         <h2 className="label">Ringkasan konsep</h2>
         <table className="tabel">
@@ -301,7 +278,7 @@ function Ringkasan({ data, info, muatUlang }) {
             {['tokoh', 'musik', 'sfx'].map((j) => {
               const n = data.pustakaDipakai.filter((p) => p.jenis === j).length;
               return n ? (
-                <a key={j} href={`#/pustaka/${j}`} style={{ marginRight: 16 }}>
+                <a key={j} href={`/pustaka?jenis=${j}`} style={{ marginRight: 16 }}>
                   {n} {j}
                 </a>
               ) : null;
@@ -319,7 +296,7 @@ function BlokSeri({ data }) {
   const m = data.meta;
   const r = k.ringkasan || {};
   const baris = [
-    ['Seri', k.seri ? (m.seri ? <a href={`#/seri/${m.seri}`}>{k.seri.nama}</a> : k.seri.nama) : '-'],
+    ['Seri', k.seri ? (m.seri ? <a href={`/seri/${m.seri}`}>{k.seri.nama}</a> : k.seri.nama) : '-'],
     ['Episode', k.seri ? `${m.episode ?? k.seri.episode} dari ${k.seri.total}` : '-'],
     ['Jenis cerita', <JenisCerita nama={k.jenisCerita} />],
     ['Kata kunci', k.kataKunci ? <span className="kata-kunci">{k.kataKunci}</span> : '-'],
@@ -568,7 +545,7 @@ function Lembar({ data }) {
           Berkas: <code>{l.berkas}</code> {l.gambar ? <span className="status-ada">ada</span> : <span className="status-kurang">belum ada</span>}
           {l.kartu && (
             <>
-              {' · '}Pustaka: <a href={`#/pustaka/tokoh`}>{l.kartu.id}</a> <span className="pil">{l.kartu.status}</span>
+              {' · '}Pustaka: <a href={`/pustaka?jenis=tokoh&kartu=${l.kartu.id}`}>{l.kartu.id}</a> <span className="pil">{l.kartu.status}</span>
             </>
           )}
         </p>
@@ -692,7 +669,7 @@ function DialogTokoh({ data }) {
     <div className="blok">
       <h2 className="label">Dialog tokoh</h2>
       <p className="kecil redup">
-        Setiap kalimat direkam terpisah dengan voice tokohnya, disimpan <code>narasi/dialog/adegan-NN-K.mp3</code>, lalu dirakit dengan alat <a href={`#/alat/dialog/${data.slug}`}>Rakit dialog</a>
+        Setiap kalimat direkam terpisah dengan voice tokohnya, disimpan <code>narasi/dialog/adegan-NN-K.mp3</code>, lalu dirakit dengan alat <a href={`/alat?alat=dialog&proyek=${data.slug}`}>Rakit dialog</a>
         {data.aset.waktuDialog ? ' (waktu.json ada).' : '.'}
       </p>
       <p className="kecil">
@@ -740,35 +717,15 @@ function DialogTokoh({ data }) {
 
 // ---------- Ulikan & caption ----------
 function Ulikan({ k }) {
-  return (
-    <>
-      {k.ulikan ? (
-        <div className="kotak-ulikan">
-          <span className="label">Ulikan</span>
-          <p className="teks">{k.ulikan.teks}</p>
-          {k.ulikan.sumber && k.ulikan.sumber !== '-' && <p className="redup kecil">{k.ulikan.sumber}</p>}
-          <p className="redup kecil">{k.ulikan.kata} kata</p>
-        </div>
-      ) : (
-        <p className="kosong">Kartu Ulikan belum diisi.</p>
-      )}
-      {k.caption.map((c) => (
-        <div key={c.platform} className="blok">
-          <h2 className="label">{c.platform}</h2>
-          {c.judul && (
-            <div style={{ display: 'flex', gap: 10, alignItems: 'center', flexWrap: 'wrap' }}>
-              <p style={{ fontFamily: 'var(--serif)', fontSize: 22, fontWeight: 600 }}>{c.judul}</p>
-              <Salin teks={c.judul} label="Salin judul" />
-            </div>
-          )}
-          {c.catatan && <p className="redup kecil">{c.catatan}</p>}
-          <pre className="prompt">{c.caption}</pre>
-          <div>
-            <Salin teks={c.caption} label="Salin caption" />
-          </div>
-        </div>
-      ))}
-    </>
+  return k.ulikan ? (
+    <div className="kotak-ulikan">
+      <span className="label">Ulikan</span>
+      <p className="teks">{k.ulikan.teks}</p>
+      {k.ulikan.sumber && k.ulikan.sumber !== '-' && <p className="redup kecil">{k.ulikan.sumber}</p>}
+      <p className={`kecil ${k.ulikan.kata > 15 ? 'teks-bahaya' : 'redup'}`}>{k.ulikan.kata} kata · batas ±15</p>
+    </div>
+  ) : (
+    <p className="kosong">Kartu Ulikan belum diisi.</p>
   );
 }
 
@@ -802,31 +759,6 @@ function KartuPenutup({ data }) {
           Kartu {kp.jenis} tidak sesuai urutan: episode {ep} dari {seri.total} {ep < seri.total ? 'harus ditutup kartu Bersambung' : 'adalah episode terakhir, jadi ditutup kartu Jejak'}.
         </p>
       )}
-      {k.caption.map((c) => {
-        const pertama = (c.caption || '').split(/\r?\n/).find((b) => b.trim()) || '';
-        const nyatakan = jenis && norm(pertama).includes(norm(jenis));
-        return (
-          <div key={c.platform} className="blok">
-            <h2 className="label">{c.platform}</h2>
-            {c.judul && (
-              <div style={{ display: 'flex', gap: 10, alignItems: 'center', flexWrap: 'wrap' }}>
-                <p className="judul-caption">
-                  <JudulKataKunci judul={c.judul} kataKunci={k.kataKunci} />
-                </p>
-                <Salin teks={c.judul} label="Salin judul" />
-              </div>
-            )}
-            {c.catatan && <p className="redup kecil">{c.catatan}</p>}
-            <p className={`kecil ${nyatakan ? 'status-ada' : 'status-kurang'}`}>
-              {nyatakan ? `Baris pertama caption menyatakan jenis cerita (${jenis}).` : `Baris pertama caption belum menyatakan jenis cerita${jenis ? ` (${jenis})` : ''}: "${pertama}"`}
-            </p>
-            <pre className="prompt">{c.caption}</pre>
-            <div>
-              <Salin teks={c.caption} label="Salin caption" />
-            </div>
-          </div>
-        );
-      })}
     </>
   );
 }
@@ -836,27 +768,6 @@ function Verifikasi({ data }) {
   const v = data.konsep.validasi;
   return (
     <>
-      <div className="blok">
-        <h2 className="label">Pemeriksaan kontrak KONSEP.md</h2>
-        {[
-          ['Masalah', v.masalah, 'status-kurang'],
-          ['Peringatan', v.peringatan, ''],
-          ['Penyesuaian', v.penyesuaian, 'redup'],
-        ].map(([j, d, c]) => (
-          <div key={j}>
-            <p className={`kecil ${c}`}>
-              <b>{j}</b>: {d.length}
-            </p>
-            {d.length > 0 && (
-              <ul className="kecil">
-                {d.map((x, i) => (
-                  <li key={i}>{x}</li>
-                ))}
-              </ul>
-            )}
-          </div>
-        ))}
-      </div>
       {adalahMalam(data) && <PakemJenis k={data.konsep} />}
       {data.catatanGenre ? (
         <div className="blok md" dangerouslySetInnerHTML={{ __html: marked.parse(data.catatanGenre) }} />
@@ -1209,13 +1120,13 @@ function Render({ data, dataVideo }) {
         </div>
         <p className="redup kecil">Hasil disimpan di aset/proyek/{data.slug}/render/ dengan tanggal dan versi konsep. Render pertama mengunduh Chrome Headless Shell (butuh internet).</p>
         <p className="kecil">
-          Alat proyek ini: <a href={`#/alat/cek-aset/${data.slug}`}>Periksa aset</a> · <a href={`#/alat/potong/${data.slug}`}>Potong narasi</a> ·{' '}
+          Alat proyek ini: <a href={`/alat?alat=cek-aset&proyek=${data.slug}`}>Periksa aset</a> · <a href={`/alat?alat=potong&proyek=${data.slug}`}>Potong narasi</a> ·{' '}
           {adalahMalam(data) && (
             <>
-              <a href={`#/alat/dialog/${data.slug}`}>Rakit dialog</a> ·{' '}
+              <a href={`/alat?alat=dialog&proyek=${data.slug}`}>Rakit dialog</a> ·{' '}
             </>
           )}
-          <a href={`#/alat/panen/${data.slug}`}>Panen ke pustaka</a>
+          <a href={`/alat?alat=panen&proyek=${data.slug}`}>Panen ke pustaka</a>
         </p>
         {t && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>

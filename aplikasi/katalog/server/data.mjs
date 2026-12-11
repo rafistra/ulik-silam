@@ -6,6 +6,7 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { uraiKonsep } from '../../../paket/urai-konsep/index.mjs';
 import { uraiCarousel } from '../../../paket/urai-carousel/index.mjs';
+import { rinciValidasi } from '../../../paket/urai-konsep/rincian.mjs';
 import { siapkanCarousel } from '../../../paket/carousel/siapkan.mjs';
 import { cariKanal, kanalBawaan } from './kanal.mjs';
 import { daftarSlot, cocokkan } from './cocok.mjs';
@@ -121,6 +122,7 @@ export function konsep(slug) {
   } catch (e) {
     hasil = { galat: e.message, adegan: [], validasi: { masalah: [e.message], peringatan: [], penyesuaian: [] } };
   }
+  hasil.validasi.rincian = rinciValidasi(hasil.validasi, teks);
   const nilai = { mtime, hasil, teks };
   simpanKonsep.set(slug, nilai);
   return nilai;
@@ -141,6 +143,7 @@ function carousel(slug) {
   } catch (e) {
     hasil = { galat: e.message, slide: [], validasi: { masalah: [e.message], peringatan: [] } };
   }
+  hasil.validasi.rincian = rinciValidasi(hasil.validasi, teks);
   const nilai = { mtime, hasil, teks };
   simpanCarousel.set(slug, nilai);
   return nilai;
@@ -393,6 +396,24 @@ export function akunProyek(meta, k = null) {
   return meta.akun || k?.akun || kanalBawaan()?.id;
 }
 
+/** Waktu ubah terakhir proyek.yaml atau KONSEP.md/CAROUSEL.md (ISO). */
+function waktuUbah(slug) {
+  let t = 0;
+  for (const f of ['proyek.yaml', 'KONSEP.md', 'CAROUSEL.md']) {
+    const p = path.join(AKAR, 'proyek', slug, f);
+    if (fs.existsSync(p)) t = Math.max(t, fs.statSync(p).mtimeMs);
+  }
+  return t ? new Date(t).toISOString() : null;
+}
+
+/** Berkas wajib (ilustrasi dan narasi per adegan): { ada, wajib, kurang }. */
+export function asetWajib(slug, meta, k) {
+  const a = asetProyek(slug, meta, k);
+  const il = a.kelengkapan.ilustrasi;
+  const na = a.kelengkapan.narasi;
+  return { ada: il.ada + na.ada, wajib: il.total + na.total, kurang: il.total + na.total - il.ada - na.ada };
+}
+
 export function daftarProyek() {
   return slugProyek().map((slug) => {
     const meta = bacaYaml(path.join(AKAR, 'proyek', slug, 'proyek.yaml'));
@@ -407,10 +428,26 @@ export function daftarProyek() {
       ? cariDi(sumber, 'ilustrasi', /^slide-01\.(png|jpe?g|webp)$/i)
       : cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i) || cariDi(sumber, 'ilustrasi', /^adegan-01\.(png|jpe?g|webp)$/i);
     const akun = akunProyek(meta, k);
+    const kn = cariKanal(akun);
     const malam = akun === 'ulik-malam';
+    const tax = kn?.taksonomi?.kunci;
+    const nilaiTax = tax ? meta[tax] ?? k?.[tax] ?? c?.[tax] : null;
+    const mt = meta.metrik_tiktok?.views || 0;
+    const ms = meta.metrik_shorts?.views || 0;
     return {
       slug,
       akun,
+      kanal: akun,
+      kanalDikenal: !!kn,
+      taksonomi: (Array.isArray(nilaiTax) ? nilaiTax : nilaiTax ? [nilaiTax] : []).filter(Boolean),
+      part: meta.part ?? meta.episode ?? null,
+      diubah: waktuUbah(slug),
+      tanggalTayang: meta.tanggal_tayang || null,
+      tautan: meta.tautan || null,
+      views: meta.metrik_tiktok || meta.metrik_shorts ? mt + ms : null,
+      bagian: Array.isArray(meta.bagian) ? meta.bagian : null,
+      dariSeri: meta.dari_seri || null,
+      ...(['Aset', 'Rakit & render'].includes(meta.tahap) && !c && k ? { asetWajib: asetWajib(slug, meta, k) } : {}),
       judul: meta.judul || k?.judul || c?.judul || slug,
       format: meta.format || '',
       lapisan: meta.lapisan || k?.lapisan || c?.lapisan || [],
@@ -493,7 +530,7 @@ export function detailProyek(slug) {
   const meta = bacaYaml(path.join(AKAR, 'proyek', slug, 'proyek.yaml'));
   if (meta.format === 'Gabungan') {
     const md = path.join(AKAR, 'proyek', slug, 'GABUNGAN.md');
-    return { slug, akun: akunProyek(meta), meta, jenis: 'gabungan', konsep: null, gabunganMd: fs.existsSync(md) ? fs.readFileSync(md, 'utf8') : '' };
+    return { slug, akun: akunProyek(meta), meta, versi: versiBerkas(path.join(AKAR, 'proyek', slug, 'proyek.yaml')), jenis: 'gabungan', konsep: null, gabunganMd: fs.existsSync(md) ? fs.readFileSync(md, 'utf8') : '' };
   }
   if (adalahCarousel(slug, meta)) {
     const cc = carousel(slug);
@@ -502,6 +539,7 @@ export function detailProyek(slug) {
       slug,
       akun: akunProyek(meta),
       meta,
+      versi: versiBerkas(path.join(AKAR, 'proyek', slug, 'proyek.yaml')),
       jenis: 'carousel',
       konsep: null,
       carousel: c,
@@ -534,6 +572,7 @@ export function detailProyek(slug) {
     slug,
     akun: akunProyek(meta, k),
     meta,
+    versi: versiBerkas(path.join(AKAR, 'proyek', slug, 'proyek.yaml')),
     jenis: 'video',
     konsep: k,
     lembar,
