@@ -704,3 +704,4 @@ div.rp-gbr { cursor: default; }
   .tabel-proyek td.sel-kosong { display: none; }
   .tabel-proyek td[data-label]::before { content: attr(data-label) ' '; color: var(--color-text-muted); }
 }
+.cek-skill { display: flex; flex-direction: column; gap: var(--space-2); padding-top: var(--space-3); border-top: 1px solid var(--color-border); }

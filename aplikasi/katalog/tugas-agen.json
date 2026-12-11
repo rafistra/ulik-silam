@@ -12,6 +12,14 @@
       "prompt": "Perbaiki masalah kontrak berikut di {konsep} tanpa mengubah isi cerita, fakta, atau gaya narasi. Ubah sesedikit mungkin dan ikuti saran di tiap butir.\n\n{masalah}\n\nSetelah selesai, sebutkan singkat apa yang kamu ubah untuk tiap butir."
     },
     {
+      "id": "cek-skill",
+      "judul": "Cek konsep terhadap skill {skill}",
+      "keterangan": "Claude membaca skill {skill} dan menilai apakah konsep sudah mengikutinya. Hasilnya daftar temuan; berkas tidak berubah.",
+      "cakupan": "proyek",
+      "izin": "baca",
+      "prompt": "Periksa apakah {konsep} sudah sesuai dengan skill {skill}. Baca dulu .claude/skills/{skill}/SKILL.md sampai habis (versi skill di repo ini, bukan skill akun claude.ai), lalu bagian \"Preferensi tetap\" di CLAUDE.md. Bandingkan konsep dengan setiap aturan skill: susunan dan urutan bagian, sudut dan gaya narasi, panjang dan durasi, aturan fakta dan lapisan, prompt gambar, audio, kartu, judul, caption, dan tagar. Pemeriksa kontrak otomatis katalog sudah mengecek format mekanis; utamakan aturan yang butuh penilaian. Jangan mengubah berkas apa pun.\n\nJawab dengan susunan ini:\n1. Kesimpulan satu baris: \"Sesuai skill\", \"Sesuai dengan catatan\", atau \"Perlu revisi\".\n2. Tabel temuan, urut dari yang paling berat, dengan kolom Tingkat (wajib atau saran), Bagian konsep (beserta nomor baris bila bisa), Aturan skill (kutipan singkat dan judul bagiannya di SKILL.md), dan Usulan perbaikan. Paling banyak 15 baris; tulis \"Tidak ada temuan\" bila semuanya sesuai.\n3. Daftar singkat aturan penting yang sudah dipenuhi.\n\nBila {konsep} belum ada, katakan itu saja dan sebutkan tahap skill yang perlu dikerjakan lebih dulu."
+    },
+    {
       "id": "lanjutkan-konsep",
       "judul": "Lanjutkan konsep",
       "keterangan": "Kerjakan tahap konsep berikutnya dengan {skill}. Berjalan di terminal.",

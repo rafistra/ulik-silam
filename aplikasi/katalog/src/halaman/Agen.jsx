@@ -5,6 +5,7 @@ import { Dialog } from '@base-ui/react/dialog';
 import { Marked } from 'marked';
 import { useData, kirim, dengar, toast, toastTulis, toastGalat } from '../data.jsx';
 import { DialogKonfirmasi } from '../ui.jsx';
+import { ubahKueri } from '../rute.jsx';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // HTML mentah dari jawaban agen tidak dirender (isi berkas yang dibaca agen bisa memuat HTML).
@@ -25,7 +26,7 @@ async function salinTeks(teks) {
   }
 }
 
-export default function PanelAgen({ jenis, slug, tugasAwal = null, onTutup }) {
+export default function PanelAgen({ jenis, slug, tugasAwal = null, jalankanAwal = false, onTutup }) {
   const url = `/api/agen/${jenis}/${slug}`;
   const { data, galat, muatUlang } = useData(url);
   const [st, setSt] = useState(null);
@@ -83,6 +84,16 @@ export default function PanelAgen({ jenis, slug, tugasAwal = null, onTutup }) {
     setIzin(t.izin);
     minta({ tugas: t.id });
   };
+  // Dibuka dari tombol yang meminta tugas langsung jalan (misalnya "Cek dengan skill"): jalankan sekali, hanya tugas baca-saja.
+  const sudahJalan = useRef(false);
+  useEffect(() => {
+    if (!jalankanAwal || sudahJalan.current || !st || berjalan) return;
+    const t = st.tugas?.find((x) => x.id === tugasAwal);
+    if (!t || t.panjang || t.izin !== 'baca') return;
+    sudahJalan.current = true;
+    ubahKueri({ jalan: null });
+    pilihTugas(t);
+  }, [jalankanAwal, tugasAwal, !!st, berjalan]); // eslint-disable-line react-hooks/exhaustive-deps
   const putuskan = async (aksi, u) => {
     try {
       const r = await kirim(`${url}/${aksi}`, { path: u.path }, 'POST');

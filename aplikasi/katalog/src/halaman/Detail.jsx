@@ -85,7 +85,7 @@ export default function Detail({ slug, bagian, agen }) {
     <>
       {galat && <KotakGalat pesan={`Data mungkin usang: ${galat}`} onCoba={muatUlang} />}
       <KepalaProyek data={data} kanal={kanal} seri={seri} r={r} bagian={b} daftarBagian={daftarBagian} judulRef={judulRef} agen={agen} />
-      {agen && <PanelAgen jenis="proyek" slug={slug} tugasAwal={new URLSearchParams(location.search).get('tugas')} onTutup={() => pergi(b === 'ringkasan' ? `/proyek/${slug}` : `/proyek/${slug}/${b}`)} />}
+      {agen && <PanelAgen jenis="proyek" slug={slug} tugasAwal={new URLSearchParams(location.search).get('tugas')} jalankanAwal={new URLSearchParams(location.search).get('jalan') === '1'} onTutup={() => pergi(b === 'ringkasan' ? `/proyek/${slug}` : `/proyek/${slug}/${b}`)} />}
       {b === 'ringkasan' ? (
         <Ringkasan data={data} kanal={kanal} r={r} info={info} muatUlang={muatUlang} />
       ) : (
@@ -484,6 +484,16 @@ function KotakKontrak({ data, kanal, r }) {
             </li>
           ))}
         </ul>
+      )}
+      {skill && (
+        <div className="cek-skill">
+          <p className="kecil redup">Pemeriksa ini hanya mengecek format. Kesesuaian isi dengan aturan skill {skill} dinilai Claude.</p>
+          <div>
+            <Tautan href={`/proyek/${data.slug}/agen?tugas=cek-skill&jalan=1`} className="tombol">
+              Cek dengan skill
+            </Tautan>
+          </div>
+        </div>
       )}
     </section>
   );
