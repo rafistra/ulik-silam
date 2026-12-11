@@ -6,6 +6,10 @@ import * as data from './data.mjs';
 import { buatPenjalan, skemaAlat } from './alat.mjs';
 import { buatPemeriksa, perintahClaude, pembandingClaude } from './claude.mjs';
 import { siapkan } from '../../../paket/video/siapkan.mjs';
+import { muatUlangKanal, ringkasRegistri, cssKanal } from './kanal.mjs';
+import { bacaPengaturan, ubahPengaturan } from './pengaturan.mjs';
+import { statusGit } from './git.mjs';
+import { buatRegistriTugas } from './tugas.mjs';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
 const RENDER_CAROUSEL = path.join(data.AKAR, 'paket', 'carousel', 'render.mjs');
@@ -22,6 +26,24 @@ const MIME = {
   '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.m4a': 'audio/mp4', '.aac': 'audio/aac', '.ogg': 'audio/ogg', '.flac': 'audio/flac', '.opus': 'audio/ogg',
   '.mp4': 'video/mp4', '.mov': 'video/quicktime', '.webm': 'video/webm', '.woff2': 'font/woff2', '.json': 'application/json',
 };
+
+/** Permintaan tulis hanya boleh dari halaman katalog sendiri (NFR-002); tanpa Origin (alat baris perintah) diizinkan. */
+export function originSah(req) {
+  const origin = req.headers.origin;
+  if (!origin) return true;
+  const host = req.headers.host || '';
+  return /^(127\.0\.0\.1|localhost)(:\d+)?$/.test(host) && origin === `http://${host}`;
+}
+
+/** Jenis peristiwa dari path berkas yang berubah (relatif terhadap folder pantau). */
+export function jenisPeristiwa(berkas) {
+  const [akar, kedua] = berkas.split(/[\\/]/);
+  if (akar === 'proyek') return { jenis: 'proyek', slug: kedua || null };
+  if (akar === 'seri') return { jenis: 'seri', slug: kedua || null };
+  if (akar === 'pustaka') return { jenis: 'pustaka', slug: null };
+  if (akar === 'kanal' || akar === 'merek') return { jenis: 'kanal', slug: kedua || null };
+  return { jenis: 'aset', slug: null };
+}
 
 function kirimJson(res, kode, isi) {
   res.statusCode = kode;
@@ -99,15 +121,30 @@ export default function katalogPlugin() {
   const siarkan = (peristiwa, isi) => {
     for (const res of pendengar) res.write(`event: ${peristiwa}\ndata: ${JSON.stringify(isi)}\n\n`);
   };
+  const registri = buatRegistriTugas({ siarkan });
+  const NAMA_RENDER = { video: 'Render video', sampul: 'Render sampul', 'sampul-tiktok': 'Render sampul TikTok', 'sampul-youtube': 'Render sampul YouTube', carousel: 'Render carousel', 'carousel-draf': 'Render draf carousel' };
   const mulaiRender = (slug, jenis) => {
     const ada = tugas.get(slug);
     if (ada && ada.status === 'jalan') throw new Error('Render proyek ini masih berjalan.');
     const t = { slug, jenis, status: 'jalan', selesai: 0, total: 0, pesan: 'Menyiapkan...', keluar: null, log: [], mulai: Date.now() };
     tugas.set(slug, t);
+    let p;
+    let dibatalkan = false;
+    const h = registri.daftarkan({
+      jenis: 'render',
+      nama: NAMA_RENDER[jenis] || 'Render',
+      slug,
+      kunci: `render:${slug}`,
+      tautan: `/proyek/${slug}/render`,
+      batal: () => {
+        dibatalkan = true;
+        p?.kill();
+      },
+    });
     const args = jenis.startsWith('carousel')
       ? [RENDER_CAROUSEL, slug, '--json', ...(jenis === 'carousel-draf' ? ['--draf'] : [])]
       : [RENDER, slug, '--json', ...(jenis === 'sampul' ? ['--sampul'] : jenis.startsWith('sampul-') ? [`--sampul=${jenis.slice(7)}`] : [])];
-    const p = spawn(process.execPath, args, { cwd: data.AKAR });
+    p = spawn(process.execPath, args, { cwd: data.AKAR });
     let sisa = '';
     p.stdout.on('data', (b) => {
       sisa += b.toString();
@@ -126,37 +163,59 @@ export default function katalogPlugin() {
           t.log.push(x.pesan);
         }
         if (x.keluar) t.keluar = x.keluar;
+        h.perbarui({ pesan: t.pesan, selesai: t.selesai, total: t.total, ...(x.pesan ? { log: x.pesan } : {}) });
         siarkan('render', t);
       }
     });
-    p.stderr.on('data', (b) => t.log.push(b.toString().slice(0, 500)));
+    p.stderr.on('data', (b) => {
+      t.log.push(b.toString().slice(0, 500));
+      h.perbarui({ log: b.toString().slice(0, 500) });
+    });
     p.on('close', (kode) => {
       t.status = kode === 0 ? 'selesai' : 'gagal';
-      if (kode !== 0 && !/gagal/i.test(t.pesan)) t.pesan = `Render gagal (kode ${kode}). ${t.log.slice(-2).join(' ')}`;
+      if (dibatalkan) t.pesan = 'Render dibatalkan.';
+      else if (kode !== 0 && !/gagal/i.test(t.pesan)) t.pesan = `Render gagal (kode ${kode}). ${t.log.slice(-2).join(' ')}`;
+      h.akhiri(dibatalkan ? 'dibatalkan' : t.status, t.pesan);
       siarkan('render', t);
     });
     return t;
   };
+  const tugasClaude = new Map(); // slug -> pengendali registri
   const periksa = buatPemeriksa({
-    siarkan,
+    siarkan: (peristiwa, isi) => {
+      siarkan(peristiwa, isi);
+      const h = tugasClaude.get(isi.slug);
+      if (!h) return;
+      if (isi.status === 'jalan') h.perbarui({ pesan: isi.pesan, selesai: isi.kelompok, total: isi.totalKelompok, log: isi.pesan });
+      else {
+        h.akhiri({ selesai: 'selesai', gagal: 'gagal', batal: 'dibatalkan' }[isi.status] || 'selesai', isi.pesan);
+        tugasClaude.delete(isi.slug);
+      }
+    },
     cwd: data.AKAR,
     perintah: (akarAset) => perintahClaude({ akarAset, akarRepo: data.AKAR }),
   });
-  const alat = buatPenjalan({ akar: data.AKAR, siarkan, slugProyek: data.slugProyek, sesudah: () => data.bersihkanSimpanan() });
+  const alat = buatPenjalan({ akar: data.AKAR, siarkan, registri, slugProyek: data.slugProyek, sesudah: () => data.bersihkanSimpanan() });
   let tunda = null;
+  const antre = new Map();
   const kabari = (berkas) => {
     // Berkas simpanan dan render yang sedang ditulis tidak perlu memuat ulang halaman; kabar render dikirim terpisah.
     if (/_cache/.test(berkas) || (/[\\/]render[\\/]/.test(berkas) && [...tugas.values()].some((t) => t.status === 'jalan'))) return;
     data.bersihkanSimpanan();
+    const jp = jenisPeristiwa(berkas);
+    if (jp.jenis === 'kanal') muatUlangKanal();
+    antre.set(`${jp.jenis}:${jp.slug}`, { berkas, ...jp });
     clearTimeout(tunda);
     tunda = setTimeout(() => {
-      for (const res of pendengar) res.write(`event: ubah\ndata: ${JSON.stringify({ berkas })}\n\n`);
+      const isi = [...antre.values()];
+      antre.clear();
+      for (const p of isi) siarkan('ubah', p);
     }, 400);
   };
   const pengamat = [];
 
   return {
-    name: 'katalog-ulik-silam',
+    name: 'katalog-ulik',
     configureServer(server) {
       for (const dir of data.folderPantau()) {
         try {
@@ -172,7 +231,13 @@ export default function katalogPlugin() {
         const p = url.pathname;
         try {
           if (p.startsWith('/media/')) return kirimBerkas(req, res, data.pathMedia(p));
+          if (p === '/tema.css') {
+            res.setHeader('Content-Type', 'text/css; charset=utf-8');
+            res.setHeader('Cache-Control', 'no-store');
+            return res.end(cssKanal());
+          }
           if (!p.startsWith('/api/')) return lanjut();
+          if (!['GET', 'HEAD'].includes(req.method) && !originSah(req)) return kirimJson(res, 403, { galat: 'Permintaan ditolak: asal permintaan bukan katalog.' });
 
           if (p === '/api/peristiwa') {
             res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache', Connection: 'keep-alive' });
@@ -186,13 +251,36 @@ export default function katalogPlugin() {
             return;
           }
           if (p === '/api/info' && req.method === 'GET') {
-            return kirimJson(res, 200, { tahap: data.TAHAP, batas: data.BATAS, asetDir: data.asetDir(), akar: data.AKAR });
+            return kirimJson(res, 200, { tahap: data.TAHAP, batas: data.BATAS, asetDir: data.asetDir(), akar: data.AKAR, asetAda: fs.existsSync(data.asetDir()) });
+          }
+          if (p === '/api/kanal' && req.method === 'GET') return kirimJson(res, 200, ringkasRegistri());
+          if (p === '/api/pengaturan' && req.method === 'GET') return kirimJson(res, 200, bacaPengaturan());
+          if (p === '/api/pengaturan' && req.method === 'PATCH') {
+            try {
+              return kirimJson(res, 200, { pengaturan: ubahPengaturan(await bacaBody(req)), berkas: ['pengaturan.local.json'] });
+            } catch (e) {
+              return kirimJson(res, 400, { galat: e.message });
+            }
+          }
+          if (p === '/api/git' && req.method === 'GET') return kirimJson(res, 200, statusGit(data.AKAR));
+          if (p === '/api/tugas' && req.method === 'GET') return kirimJson(res, 200, registri.semua());
+          const mt = p.match(/^\/api\/tugas\/(t\d+)(\/batal)?$/);
+          if (mt && req.method === 'GET' && !mt[2]) {
+            const t = registri.satu(mt[1]);
+            return t ? kirimJson(res, 200, t) : kirimJson(res, 404, { galat: 'Tugas tidak ditemukan' });
+          }
+          if (mt && mt[2] && req.method === 'POST') {
+            try {
+              return kirimJson(res, 200, { ok: registri.batalkan(mt[1]) });
+            } catch (e) {
+              return kirimJson(res, 400, { galat: e.message });
+            }
           }
           if (p === '/api/proyek' && req.method === 'GET') return kirimJson(res, 200, data.daftarProyek());
           if (p === '/api/pustaka' && req.method === 'GET') return kirimJson(res, 200, data.pustaka());
           if (p === '/api/merek' && req.method === 'GET') {
             try {
-              return kirimJson(res, 200, data.merek(url.searchParams.get('akun') || 'ulik-silam'));
+              return kirimJson(res, 200, data.merek(url.searchParams.get('kanal') || url.searchParams.get('akun') || undefined));
             } catch (e) {
               return kirimJson(res, 400, { galat: e.message });
             }
@@ -243,6 +331,10 @@ export default function katalogPlugin() {
                 berkasSah.set(path.join(r.akarAset, b.folder, b.nama), { folder: b.folder, nama: b.nama });
               }
               const pembanding = pembandingClaude(r.akarAset, d.terisi);
+              tugasClaude.set(
+                mc[1],
+                registri.daftarkan({ jenis: 'claude', nama: 'Periksa aset dengan Claude', slug: mc[1], kunci: `claude:${mc[1]}`, tautan: `/proyek/${mc[1]}/aset`, batal: () => periksa.batal(mc[1]) }),
+              );
               periksa.mulai({
                 slug: mc[1],
                 akarAset: r.akarAset,
@@ -277,8 +369,8 @@ export default function katalogPlugin() {
           let m = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/(video|render|studio)$/);
           if (m && m[2] === 'video' && req.method === 'GET') {
             const r = siapkan(m[1], { basisFont: '/media/merek/font' });
-            // Font Ulik Malam dari merek/ulik-malam/font; Ulik Silam tetap memakai URL lama (= merek/ulik-silam/font).
-            if (r.data.proyek.akun !== 'ulik-silam') r.data.basisFont = `/media/merek/${r.data.proyek.akun}/font`;
+            // Huruf dari merek/<kanal proyek>/font.
+            r.data.basisFont = `/media/merek/${r.data.proyek.akun}/font`;
             r.data.basis = basisMedia(m[1], r.lokasi.aset);
             return kirimJson(res, 200, { data: r.data, kurang: r.kurang, peringatan: r.peringatan });
           }
@@ -344,6 +436,7 @@ export default function katalogPlugin() {
           }
           return kirimJson(res, 404, { galat: 'Rute tidak dikenal' });
         } catch (e) {
+          if (e.status) return kirimJson(res, e.status, { galat: e.message, konflik: !!e.konflik });
           console.error(e);
           return kirimJson(res, 500, { galat: e.message });
         }

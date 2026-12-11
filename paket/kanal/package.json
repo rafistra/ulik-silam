@@ -1,0 +1,10 @@
+{
+  "name": "kanal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Registri kanal katalog Ulik: kanal/<id>/kanal.json dan tema dari merek/<id>/tokens.json",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": { ".": "./index.mjs" },
+  "scripts": { "uji": "node --test uji/*.test.mjs" }
+}

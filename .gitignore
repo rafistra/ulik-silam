@@ -41,3 +41,6 @@ _to_delete/
 
 # Python
 __pycache__/
+
+# Pengaturan lokal katalog
+*.local.json

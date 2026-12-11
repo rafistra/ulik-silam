@@ -1,0 +1,21 @@
+{
+  "id": "contoh",
+  "nama": "Kanal Contoh",
+  "urutan": 3,
+  "bawaan": true,
+  "tema": {
+    "mode": { "gelap": "gelap", "terang": "terang" },
+    "huruf": { "display": "judul", "sans": "teks" },
+    "warna": {
+      "primary": "utama", "on-primary": "latar", "accent": "utama",
+      "success": "#2f6b2a", "warning": "utama", "danger": { "gelap": "#f2907e", "terang": "#a3301f" }, "info": "tinta-redup",
+      "bg": "latar", "surface": "latar-naik", "border": "garis", "text": "tinta", "text-muted": "tinta-redup",
+      "layer-satu": "utama"
+    }
+  },
+  "taksonomi": { "kunci": "lapisan", "nama": "Golongan", "jamak": false, "nilai": [{ "id": "satu", "label": "Satu" }] },
+  "sebutanBagian": "Bab",
+  "seri": { "minBagian": 2, "maksBagian": 4 },
+  "skill": { "genre": ["contoh-genre"] },
+  "aturan": { "labelTaksonomi": "wajib", "aksenTunggal": true, "logoDiSampul": false }
+}

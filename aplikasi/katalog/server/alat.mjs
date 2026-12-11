@@ -178,7 +178,7 @@ export function susunPerintah(alat, masukan, { slugProyek }) {
 }
 
 /** Penjalan tugas alat: satu tugas berjalan per alat, keluaran disiarkan baris per baris. */
-export function buatPenjalan({ akar, siarkan, slugProyek, sesudah }) {
+export function buatPenjalan({ akar, siarkan, slugProyek, sesudah, registri = null }) {
   const tugas = new Map(); // id alat -> tugas terakhir
   let nomor = 0;
   const jalankan = (id, masukan) => {
@@ -201,20 +201,36 @@ export function buatPenjalan({ akar, siarkan, slugProyek, sesudah }) {
       keluaran: [],
     };
     tugas.set(id, t);
+    let p;
+    let dibatalkan = false;
+    const h = registri?.daftarkan({
+      jenis: 'alat',
+      nama: alat.judul,
+      slug: nilai.slug || null,
+      kunci: `alat:${id}`,
+      tautan: nilai.slug && alat.isian?.some((i) => i.jenis === 'proyek') ? `/proyek/${nilai.slug}/aset` : `/alat?alat=${id}`,
+      batal: () => {
+        dibatalkan = true;
+        p?.kill();
+      },
+    });
     const tambah = (teks) => {
+      const baru = [];
       for (const b of teks.replace(/\r(?!\n)/g, '\n').split(/\r?\n/)) {
         if (!b && !t.keluaran.length) continue;
         t.keluaran.push(b);
+        baru.push(b);
       }
+      h?.perbarui({ log: baru, pesan: baru.filter(Boolean).at(-1) || '' });
       if (t.keluaran.length > 3000) t.keluaran.splice(0, t.keluaran.length - 3000);
       siarkan('alat', { id, no: t.no, status: t.status, keluaran: t.keluaran.slice(-400) });
     };
-    let p;
     try {
       p = spawn(prog, args, { cwd: akar, env: { ...process.env, PYTHONIOENCODING: 'utf-8', PYTHONUNBUFFERED: '1', FORCE_COLOR: '0' } });
     } catch (e) {
       t.status = 'gagal';
       tambah(e.message);
+      h?.akhiri('gagal', e.message);
       return t;
     }
     p.stdout.on('data', (b) => tambah(b.toString()));
@@ -225,6 +241,7 @@ export function buatPenjalan({ akar, siarkan, slugProyek, sesudah }) {
       t.status = kode === 0 ? 'selesai' : 'gagal';
       t.selesai = Date.now();
       sesudah?.(t);
+      h?.akhiri(dibatalkan ? 'dibatalkan' : t.status, dibatalkan ? 'Dibatalkan.' : kode === 0 ? 'Selesai.' : `Gagal (kode ${kode}).`);
       siarkan('alat', { id, no: t.no, status: t.status, kode, keluaran: t.keluaran.slice(-400) });
     });
     return t;

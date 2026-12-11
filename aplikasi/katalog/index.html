@@ -4,7 +4,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="/media/merek/logo/mata-nyala.svg" />
-    <title>Katalog Ulik Silam</title>
+    <title>Katalog Ulik</title>
+    <script>
+      // Pasang tema terakhir sebelum halaman digambar supaya tidak ada kedipan (FR-KNL-003).
+      (function () {
+        var t = {};
+        try { t = JSON.parse(localStorage.getItem('katalog-tema') || '{}'); } catch (e) {}
+        var akar = document.documentElement;
+        if (t.kanal) akar.dataset.kanal = t.kanal;
+        akar.dataset.mode = t.mode === 'terang' ? 'terang' : 'gelap';
+      })();
+    </script>
+    <link rel="stylesheet" href="/tema.css" />
   </head>
   <body>
     <div id="akar"></div>

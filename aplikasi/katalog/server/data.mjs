@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { uraiKonsep } from '../../../paket/urai-konsep/index.mjs';
 import { uraiCarousel } from '../../../paket/urai-carousel/index.mjs';
 import { siapkanCarousel } from '../../../paket/carousel/siapkan.mjs';
-import { dirMerek, AKUN_SAH } from '../../../paket/video/merek.mjs';
+import { cariKanal, kanalBawaan } from './kanal.mjs';
 import { daftarSlot, cocokkan } from './cocok.mjs';
 import { pindaiFolder, rencanakan, terapkan, urungkan, abaikan, adaUrungkan } from './rapikan.mjs';
 
@@ -70,13 +70,31 @@ export function bacaYaml(file) {
 }
 
 /** Ubah satu kunci di proyek.yaml tanpa menyentuh baris lain. */
-export function tulisKunci(slug, kunci, nilai) {
-  const file = path.join(AKAR, 'proyek', slug, 'proyek.yaml');
-  let teks = fs.readFileSync(file, 'utf8');
-  const baris = `${kunci}: ${typeof nilai === 'string' && !/[:#\[\]{}]|^\s|\s$/.test(nilai) && nilai !== '' ? nilai : JSON.stringify(nilai)}`;
-  const re = new RegExp(`^${kunci}:.*$`, 'm');
-  teks = re.test(teks) ? teks.replace(re, () => baris) : teks.replace(/\n?$/, '\n') + baris + '\n';
-  fs.writeFileSync(file, teks);
+export function tulisKunci(slug, kunci, nilai, opsi) {
+  tulisKunciBerkas(path.join(AKAR, 'proyek', slug, 'proyek.yaml'), { [kunci]: nilai }, opsi);
+}
+
+/** Versi berkas untuk deteksi konflik: mtime dalam milidetik (teks). */
+export const versiBerkas = (file) => (fs.existsSync(file) ? String(Math.floor(fs.statSync(file).mtimeMs)) : null);
+
+/** Galat 409: berkas berubah di disk sejak dibaca katalog (NFR-003). */
+export const galatKonflik = () => Object.assign(new Error('Berkas berubah di luar katalog. Muat ulang lalu coba lagi.'), { status: 409, konflik: true });
+
+/**
+ * Ubah beberapa kunci di berkas YAML satu-kunci-per-baris tanpa menyentuh baris lain.
+ * Penulisan atomik (berkas sementara lalu rename). Bila `versi` diberikan dan berkas sudah berubah → galat 409.
+ */
+export function tulisKunciBerkas(file, isi, { versi } = {}) {
+  if (versi != null && versiBerkas(file) !== String(versi)) throw galatKonflik();
+  let teks = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+  for (const [kunci, nilai] of Object.entries(isi)) {
+    const baris = `${kunci}: ${typeof nilai === 'string' && !/[:#\[\]{}"]|^\s|\s$|^(null|true|false|-?\d+)$/.test(nilai) && nilai !== '' ? nilai : JSON.stringify(nilai)}`;
+    const re = new RegExp(`^${kunci}:.*$`, 'm');
+    teks = re.test(teks) ? teks.replace(re, () => baris) : (teks ? teks.replace(/\n?$/, '\n') : '') + baris + '\n';
+  }
+  const sementara = `${file}.${process.pid}.tmp`;
+  fs.writeFileSync(sementara, teks);
+  fs.renameSync(sementara, file);
 }
 
 /** Jalankan scripts/buat-status.py bila Python tersedia. */
@@ -372,7 +390,7 @@ export function slugProyek() {
  * bawaan ulik-silam. Aturannya sama dengan paket/video/siapkan.mjs. Hanya diubah di yaml, tidak lewat PATCH katalog.
  */
 export function akunProyek(meta, k = null) {
-  return meta.akun || k?.akun || 'ulik-silam';
+  return meta.akun || k?.akun || kanalBawaan()?.id;
 }
 
 export function daftarProyek() {
@@ -786,9 +804,9 @@ function petaKail(teks) {
 }
 
 // ---------- identitas merek ----------
-export function merek(akun = 'ulik-silam') {
-  if (!AKUN_SAH.includes(akun)) throw new Error(`Akun tidak dikenal: ${akun}`);
-  const dir = dirMerek(akun);
+export function merek(akun = kanalBawaan()?.id) {
+  if (!cariKanal(akun)) throw new Error(`Kanal tidak dikenal: ${akun}`);
+  const dir = path.join(AKAR, 'merek', akun);
   const baca = (f, json = true) => {
     const p = path.join(dir, f);
     if (!fs.existsSync(p)) return null;
@@ -819,13 +837,17 @@ export function pathMedia(urlPath) {
     return path.join(dir, ...bagian.slice(2));
   }
   // /media/merek/<akun>/..., atau URL lama tanpa akun (/media/merek/font/...) = merek Ulik Silam.
-  if (bagian[0] === 'merek') return AKUN_SAH.includes(bagian[1]) ? path.join(dirMerek(bagian[1]), ...bagian.slice(2)) : path.join(dirMerek(), ...bagian.slice(1));
+  if (bagian[0] === 'merek') {
+    if (cariKanal(bagian[1])) return path.join(AKAR, 'merek', bagian[1], ...bagian.slice(2));
+    const bawaan = kanalBawaan();
+    return bawaan ? path.join(AKAR, 'merek', bawaan.id, ...bagian.slice(1)) : null;
+  }
   return null;
 }
 
 /** Folder yang dipantau untuk pembaruan langsung. */
 export function folderPantau() {
-  return [path.join(AKAR, 'proyek'), path.join(AKAR, 'pustaka'), path.join(AKAR, 'merek'), path.join(AKAR, 'seri'), asetDir()].filter((d) => fs.existsSync(d));
+  return [path.join(AKAR, 'proyek'), path.join(AKAR, 'pustaka'), path.join(AKAR, 'merek'), path.join(AKAR, 'seri'), path.join(AKAR, 'kanal'), asetDir()].filter((d) => fs.existsSync(d));
 }
 
 // ---------- rapikan aset ----------

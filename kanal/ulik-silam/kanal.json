@@ -1,0 +1,118 @@
+{
+  "id": "ulik-silam",
+  "nama": "Ulik Silam",
+  "urutan": 1,
+  "bawaan": true,
+  "logo": {
+    "gelap": "mata-nyala.svg",
+    "terang": "mata-nyala-arang.svg"
+  },
+  "tema": {
+    "mode": {
+      "gelap": "malam",
+      "terang": "lontar"
+    },
+    "huruf": {
+      "display": "serif",
+      "sans": "sans"
+    },
+    "warna": {
+      "primary": "pelita",
+      "primary-hover": {
+        "gelap": "tinta",
+        "terang": "#d4922f"
+      },
+      "on-primary": "on-pelita",
+      "accent": "pelita-teks",
+      "sorot": "pelita-teks",
+      "success": {
+        "gelap": "#8fc58a",
+        "terang": "#2f6b2a"
+      },
+      "warning": "pelita-teks",
+      "danger": {
+        "gelap": "#f2907e",
+        "terang": "#a3301f"
+      },
+      "info": "lapis-rekaan",
+      "bg": "latar",
+      "surface": "latar-naik",
+      "border": "garis",
+      "text": "tinta",
+      "text-muted": "tinta-redup",
+      "suasana": "tanah",
+      "bayang": "bayang",
+      "layer-sejarah": "lapis-sejarah",
+      "layer-legenda": "lapis-legenda",
+      "layer-mitos": "lapis-mitos",
+      "layer-rekaan": "lapis-rekaan"
+    },
+    "cahaya": "cahaya"
+  },
+  "taksonomi": {
+    "kunci": "lapisan",
+    "nama": "Lapisan",
+    "jamak": true,
+    "nilai": [
+      {
+        "id": "sejarah",
+        "label": "Sejarah",
+        "keterangan": "yang tercatat dan bisa dibuktikan",
+        "ikon": "<path d=\"M8 4h10a2 2 0 0 1 0 4H8\"/><path d=\"M8 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V8\"/><path d=\"M9.5 12h6M9.5 15.5h4\"/>"
+      },
+      {
+        "id": "legenda",
+        "label": "Legenda",
+        "keterangan": "cerita rakyat yang diwariskan",
+        "ikon": "<path d=\"M6 12.5a3.3 3.3 0 0 1 .4-6.5 4.6 4.6 0 0 1 8.6-1.4 3.6 3.6 0 0 1 4.6 3.6A2.6 2.6 0 0 1 18.5 12.5z\"/><path d=\"M12 12.5V20M12 15.5l-2.2-3M12 15.5l2.2-3M7.5 12.5v4.5M16.5 12.5v4.5M9.5 20h5\"/>"
+      },
+      {
+        "id": "mitos",
+        "label": "Mitos",
+        "keterangan": "kepercayaan dan alam gaib leluhur",
+        "ikon": "<path d=\"M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>"
+      },
+      {
+        "id": "rekaan",
+        "label": "Rekaan",
+        "keterangan": "fiksi sejarah, kemungkinan yang tidak tercatat",
+        "ikon": "<path d=\"M20 4C13 4 8 9 7 16l-2.5 4\"/><path d=\"M20 4c0 6.5-4.5 11.5-12.5 12\"/><path d=\"M10 14l5-5\"/>"
+      }
+    ]
+  },
+  "sebutanBagian": "Part",
+  "seri": {
+    "minBagian": 2,
+    "maksBagian": 10,
+    "gabunganBawaan": true
+  },
+  "skill": {
+    "genre": [
+      "pov-sejarah",
+      "pov-mitos-legenda",
+      "pov-rekaan",
+      "narasi-sejarah",
+      "daftar-sejarah"
+    ],
+    "carousel": "carousel-ulik-silam",
+    "seri": "narasi-sejarah",
+    "produksi": "pov-produksi"
+  },
+  "kecepatanNarasi": [
+    130,
+    135
+  ],
+  "aturan": {
+    "labelTaksonomi": "wajib",
+    "aksenTunggal": false,
+    "logoDiSampul": true
+  },
+  "kartuPenutup": {
+    "nama": "Kartu Ulikan",
+    "label": "Kartu Ulikan dan caption"
+  },
+  "komponen": {
+    "kartuPenutup": "ulikan"
+  },
+  "bagianTambahan": []
+}

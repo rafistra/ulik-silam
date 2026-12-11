@@ -1,176 +1,32 @@
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React from 'react';
 
-// ---------- data ----------
-const pendengar = new Set();
-const pendengarRender = new Set();
-const pendengarAlat = new Set();
-const pendengarRapikanClaude = new Set();
+// ---------- data, toast, kanal (dipindah ke data.jsx dan kanal.jsx) ----------
+export { useData, useRender, kirim, toast, dengarAlat, dengarRapikanClaude } from './data.jsx';
+import { useKanal } from './kanal.jsx';
 
-/** Dengarkan kabar keluaran alat dari server; kembalikan fungsi untuk berhenti. */
-export function dengarAlat(f) {
-  pantau();
-  pendengarAlat.add(f);
-  return () => pendengarAlat.delete(f);
+/** Kanal aktif sebagai [id, pilih]; 'semua' untuk semua kanal. */
+export function useAkun() {
+  const { aktif, pilihAktif } = useKanal();
+  return [aktif, pilihAktif];
 }
-/** Dengarkan kabar pemeriksaan Claude untuk rapikan aset; kembalikan fungsi untuk berhenti. */
-export function dengarRapikanClaude(f) {
-  pantau();
-  pendengarRapikanClaude.add(f);
-  return () => pendengarRapikanClaude.delete(f);
+/** Nama kanal dari registri. */
+export function useNamaKanal() {
+  const { cari } = useKanal();
+  return (id) => cari(id)?.nama || id;
 }
-let sumber = null;
-function pantau() {
-  if (sumber) return;
-  sumber = new EventSource('/api/peristiwa');
-  sumber.addEventListener('ubah', (e) => {
-    const d = JSON.parse(e.data);
-    pendengar.forEach((f) => f(d));
-  });
-  sumber.addEventListener('alat', (e) => {
-    const d = JSON.parse(e.data);
-    pendengarAlat.forEach((f) => f(d));
-  });
-  sumber.addEventListener('rapikan-claude', (e) => {
-    const d = JSON.parse(e.data);
-    pendengarRapikanClaude.forEach((f) => f(d));
-  });
-  sumber.addEventListener('render', (e) => {
-    const d = JSON.parse(e.data);
-    pendengarRender.forEach((f) => f(d));
-    if (d.status !== 'jalan') pendengar.forEach((f) => f(d));
-  });
-}
-
-/** Status render per proyek, diperbarui lewat kabar dari server. */
-export function useRender(slug) {
-  const [t, setT] = useState(null);
-  useEffect(() => {
-    pantau();
-    fetch('/api/render')
-      .then((r) => r.json())
-      .then((d) => setT(d.find((x) => x.slug === slug) || null));
-    const f = (d) => d.slug === slug && setT({ ...d });
-    pendengarRender.add(f);
-    return () => pendengarRender.delete(f);
-  }, [slug]);
-  return t;
-}
-
-/** Ambil JSON dan muat ulang otomatis saat berkas di repo atau ASET_DIR berubah. */
-export function useData(url) {
-  const [state, setState] = useState({ data: null, galat: null, muat: true });
-  const urlRef = useRef(url);
-  urlRef.current = url;
-  const muat = useCallback(async () => {
-    // url null = tidak perlu memuat apa pun (misalnya data seri saat akun Ulik Silam).
-    if (!urlRef.current) return setState({ data: null, galat: null, muat: false });
-    try {
-      const r = await fetch(urlRef.current);
-      const d = await r.json();
-      if (!r.ok) throw new Error(d.galat || r.statusText);
-      setState({ data: d, galat: null, muat: false });
-    } catch (e) {
-      setState((s) => ({ ...s, galat: e.message, muat: false }));
-    }
-  }, []);
-  useEffect(() => {
-    setState({ data: null, galat: null, muat: true });
-    muat();
-  }, [url, muat]);
-  useEffect(() => {
-    pantau();
-    pendengar.add(muat);
-    return () => pendengar.delete(muat);
-  }, [muat]);
-  return { ...state, muatUlang: muat };
-}
-
-export async function kirim(url, isi, metode = 'PATCH') {
-  const r = await fetch(url, { method: metode, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(isi) });
-  const d = await r.json();
-  if (!r.ok) throw new Error(d.galat || r.statusText);
-  return d;
-}
-
-// ---------- toast ----------
-let pasangToast = () => {};
-export const toast = (pesan) => pasangToast(pesan);
-export function Toast() {
-  const [pesan, setPesan] = useState(null);
-  useEffect(() => {
-    let t;
-    pasangToast = (p) => {
-      setPesan(p);
-      clearTimeout(t);
-      t = setTimeout(() => setPesan(null), 3500);
-    };
-  }, []);
-  return pesan ? (
-    <div className="toast" role="status">
-      {pesan}
-    </div>
-  ) : null;
-}
-
-// ---------- akun ----------
-// Pilihan akun katalog: semua, ulik-silam, atau ulik-malam. Disimpan di localStorage dan alamat (?akun=).
+// Sementara untuk halaman lama (Papan, Katalog, Identitas) sampai diganti halaman baru.
 export const AKUN = [
   ['semua', 'Semua'],
   ['ulik-silam', 'Ulik Silam'],
   ['ulik-malam', 'Ulik Malam'],
 ];
 export const NAMA_AKUN = { 'ulik-silam': 'Ulik Silam', 'ulik-malam': 'Ulik Malam' };
-const KUNCI_AKUN = 'katalog-akun';
-const sahAkun = (a) => AKUN.some(([id]) => id === a);
-function akunAwal() {
-  const dariAlamat = new URLSearchParams(location.search).get('akun');
-  if (sahAkun(dariAlamat)) return dariAlamat;
-  try {
-    const t = localStorage.getItem(KUNCI_AKUN);
-    if (sahAkun(t)) return t;
-  } catch {
-    // localStorage tidak tersedia: pakai bawaan
-  }
-  return 'semua';
+export function Toast() {
+  return null;
 }
-let akunKini = akunAwal();
-const pendengarAkun = new Set();
-function terapkanAkun(a) {
-  // Tema mengikuti akun: hanya Ulik Malam yang menimpa variabel di gaya.css; Semua dan Ulik Silam memakai tema sekarang.
-  if (a === 'ulik-malam') document.documentElement.dataset.akun = 'ulik-malam';
-  else delete document.documentElement.dataset.akun;
-  const ikon = document.querySelector('link[rel="icon"]');
-  if (ikon) ikon.href = a === 'ulik-malam' ? '/media/merek/ulik-malam/logo/nyala-pucat-tulang.svg' : '/media/merek/ulik-silam/logo/mata-nyala.svg';
-  const u = new URL(location.href);
-  if (u.searchParams.get('akun') !== a) {
-    u.searchParams.set('akun', a);
-    history.replaceState(history.state, '', u);
-  }
-}
-terapkanAkun(akunKini);
-export function pasangAkun(a) {
-  if (!sahAkun(a) || a === akunKini) return;
-  akunKini = a;
-  try {
-    localStorage.setItem(KUNCI_AKUN, a);
-  } catch {
-    // abaikan
-  }
-  terapkanAkun(a);
-  pendengarAkun.forEach((f) => f(a));
-}
-/** Akun yang dipilih di kepala katalog: 'semua', 'ulik-silam', atau 'ulik-malam'. */
-export function useAkun() {
-  const [a, setA] = useState(akunKini);
-  useEffect(() => {
-    pendengarAkun.add(setA);
-    setA(akunKini);
-    return () => pendengarAkun.delete(setA);
-  }, []);
-  return [a, pasangAkun];
-}
-/** Proyek cocok dengan pilihan akun. */
-export const cocokAkun = (p, akun) => akun === 'semua' || (p.akun || 'ulik-silam') === akun;
+
+/** Proyek cocok dengan pilihan kanal. */
+export const cocokAkun = (p, akun) => akun === 'semua' || p.kanal === akun || p.akun === akun;
 
 // ---------- merek ----------
 export function Tanda({ ukuran = 28, akun = 'ulik-silam' }) {
