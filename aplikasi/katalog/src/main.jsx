@@ -12,6 +12,7 @@ import Proyek from './halaman/Proyek.jsx';
 import Detail from './halaman/Detail.jsx';
 import Pustaka from './halaman/Pustaka.jsx';
 import Identitas from './halaman/Identitas.jsx';
+import Pengaturan from './halaman/Pengaturan.jsx';
 import Alat from './halaman/Alat.jsx';
 import Seri from './halaman/Seri.jsx';
 
@@ -74,7 +75,8 @@ function Isi({ rute, kueri }) {
   if (halaman === 'seri-detail') return <Seri slug={param.slug} agen={param.agen} />;
   if (halaman === 'pustaka') return <Pustaka />;
   if (halaman === 'alat') return <Alat fokus={kueri.get('alat') || undefined} />;
-  if (halaman === 'kanal') return <Identitas />;
+  if (halaman === 'kanal') return <Identitas key={param.id} id={param.id} />;
+  if (halaman === 'pengaturan') return <Pengaturan />;
   return <TidakAda />;
 }
 

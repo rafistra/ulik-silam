@@ -196,20 +196,25 @@ const jam = (t) => (t ? new Date(t).toLocaleTimeString('id-ID', { hour: '2-digit
 
 export function useTugas() {
   const [daftar, setDaftar] = useState([]);
+  const ref = useRef([]);
   useEffect(() => {
+    const set = (d) => {
+      ref.current = d;
+      setDaftar(d);
+    };
     fetch('/api/tugas')
       .then((r) => r.json())
-      .then(setDaftar)
+      .then(set)
       .catch(() => {});
     return dengar('tugas', (t) => {
-      setDaftar((d) => {
-        const lama = d.find((x) => x.id === t.id);
-        if (['berjalan', 'menunggu'].includes(lama?.status) && !['berjalan', 'menunggu'].includes(t.status)) {
-          if (t.status === 'selesai') toast(`${t.nama} selesai`, { tautan: t.tautan ? { href: t.tautan, label: 'Lihat hasil' } : null });
-          if (t.status === 'gagal') toast(`${t.nama} gagal`, { galat: true, tautan: { href: `#log-${t.id}`, label: 'Lihat log', log: t.id } });
-        }
-        return lama ? d.map((x) => (x.id === t.id ? t : x)) : [t, ...d];
-      });
+      const d = ref.current;
+      const lama = d.find((x) => x.id === t.id);
+      // Toast di luar updater setState agar tidak memperbarui komponen lain saat render.
+      if (['berjalan', 'menunggu'].includes(lama?.status) && !['berjalan', 'menunggu'].includes(t.status)) {
+        if (t.status === 'selesai') toast(`${t.nama} selesai`, { tautan: t.tautan ? { href: t.tautan, label: 'Lihat hasil' } : null });
+        if (t.status === 'gagal') toast(`${t.nama} gagal`, { galat: true, tautan: { href: `#log-${t.id}`, label: 'Lihat log', log: t.id } });
+      }
+      set(lama ? d.map((x) => (x.id === t.id ? t : x)) : [t, ...d]);
     });
   }, []);
   return daftar;

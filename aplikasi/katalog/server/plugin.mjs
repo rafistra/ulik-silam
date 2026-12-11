@@ -4,7 +4,7 @@ import path from 'node:path';
 import { spawn, spawnSync } from 'node:child_process';
 import * as data from './data.mjs';
 import { buatPenjalan, skemaAlat } from './alat.mjs';
-import { buatPemeriksa, perintahClaude, pembandingClaude } from './claude.mjs';
+import { buatPemeriksa, perintahClaude, pembandingClaude, programClaude } from './claude.mjs';
 import { siapkan } from '../../../paket/video/siapkan.mjs';
 import { muatUlangKanal, ringkasRegistri, cssKanal, kanalProyek, cariKanal, semuaKanal } from './kanal.mjs';
 import { bacaPengaturan, ubahPengaturan } from './pengaturan.mjs';
@@ -324,6 +324,12 @@ export default function katalogPlugin() {
           }
           if (p === '/api/kanal' && req.method === 'GET') return kirimJson(res, 200, ringkasRegistri());
           if (p === '/api/pengaturan' && req.method === 'GET') return kirimJson(res, 200, bacaPengaturan());
+          if (p === '/api/lokasi' && req.method === 'GET') {
+            const pc = programClaude();
+            const r = spawnSync(pc.prog, ['--version'], { encoding: 'utf8', shell: pc.shell, timeout: 10000, windowsHide: true });
+            const claude = r.status === 0 ? (r.stdout || '').trim().split('\n')[0] : null;
+            return kirimJson(res, 200, { akar: data.AKAR, asetDir: data.asetDir(), asetAda: fs.existsSync(data.asetDir()), claude });
+          }
           if (p === '/api/pengaturan' && req.method === 'PATCH') {
             try {
               return kirimJson(res, 200, { pengaturan: ubahPengaturan(await bacaBody(req)), berkas: ['pengaturan.local.json'] });
