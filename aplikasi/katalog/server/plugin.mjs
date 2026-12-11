@@ -14,6 +14,7 @@ import { pindahTahap, aturAntrean, periksaTautan, faktaProyek } from './tahap.mj
 import * as seri from './seri.mjs';
 import { buatAgen, daftarMasalah } from './agen.mjs';
 import { buatJjcore } from './jjcore.mjs';
+import { buatFlow } from './flow.mjs';
 import { skillProyek } from '../src/skill.js';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
@@ -148,6 +149,7 @@ export default function katalogPlugin() {
     return { jenis, slug, judul: f.proyek.judul, kanal, kanalId: kanal?.id, tahap: f.proyek.tahap, masalah, skill: skillP, berkasUtama, folderAset, akar: data.AKAR, pola: { skill: skillP || 'kanal', konsep: berkasUtama, aset: folderAset, masalah: daftarMasalah(masalah), sebutan: String(kanal?.sebutanBagian || 'Part').toLowerCase() } };
   };
   const jjcore = buatJjcore({ bacaEnv: data.nilaiEnv, data, registri, folderAset: (slug) => folderProyek(slug).aset });
+  const flow = buatFlow({ bacaEnv: data.nilaiEnv, data, registri, folderAset: (slug) => folderProyek(slug).aset });
   const agen = buatAgen({ akar: data.AKAR, aset: data.asetDir(), konteks: konteksAgen, fileTugas: path.join(data.AKAR, 'aplikasi', 'katalog', 'tugas-agen.json'), siarkan, registri });
   const NAMA_RENDER = { video: 'Render final', draf: 'Render draf', sampul: 'Render sampul', 'sampul-tiktok': 'Render sampul TikTok', 'sampul-youtube': 'Render sampul YouTube', carousel: 'Render carousel', 'carousel-draf': 'Render draf carousel' };
   // Satu render sekaligus di seluruh katalog (FR-PRO-004); render lain menunggu di antrean ini.
@@ -472,6 +474,18 @@ export default function katalogPlugin() {
             if (aksi === 'suara') return kirimJson(res, 200, jjcore.simpanSuara(slug, body));
             if (aksi === 'perkiraan') return kirimJson(res, 200, await jjcore.perkiraan(slug, body));
             return kirimJson(res, 200, jjcore.buat(slug, body));
+          }
+          // Google Flow lewat useapi.net: ilustrasi, variasi, dan klip di tab Aset (server/flow.mjs).
+          if (p === '/api/flow' && req.method === 'GET') return kirimJson(res, 200, await flow.status({ detail: url.searchParams.get('detail') === '1' }));
+          if (p === '/api/flow/setelan' && req.method === 'POST') return kirimJson(res, 200, flow.simpanSetelan(await bacaBody(req)));
+          if (p === '/api/flow/aktifkan' && req.method === 'POST') return kirimJson(res, 200, flow.aktifkan((await bacaBody(req)).email));
+          const mf = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/flow(?:\/(pratinjau|prompt|ilustrasi|pilih|unggah|klip-perkiraan|klip))?$/);
+          if (mf && req.method === 'GET' && !mf[2]) return kirimJson(res, 200, flow.proyek(mf[1]));
+          if (mf && req.method === 'POST' && mf[2]) {
+            const body = await bacaBody(req);
+            const [, slug, aksi] = mf;
+            const f = { pratinjau: flow.pratinjau, prompt: flow.simpanPrompt, ilustrasi: flow.buatIlustrasi, pilih: flow.pilihVariasi, unggah: flow.unggahReferensi, 'klip-perkiraan': flow.perkiraanKlip, klip: flow.buatKlip }[aksi];
+            return kirimJson(res, 200, await f(slug, body));
           }
           const mr = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/rapikan(\/urungkan|\/abaikan)?$/);
           if (mr) {

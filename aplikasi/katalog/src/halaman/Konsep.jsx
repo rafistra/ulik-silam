@@ -12,6 +12,7 @@ import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, 
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
 import { PanelJjcore, TombolJjcore, useJjcore } from './Jjcore.jsx';
 import { NarasiBabak } from './NarasiSuara.jsx';
+import { useFlow, useFlowProyek, PanelFlow, ReferensiFlow, TugasFlow, AksiFlowAdegan, BatchFlow } from './Flow.jsx';
 
 /** Ilustrasi adegan bisa gambar diam atau klip video (adegan-NN.mp4 dan sejenisnya). */
 const KLIP = /\.(mp4|webm|mov|m4v)(\?|$)/i;
@@ -827,6 +828,8 @@ function Aset({ data, info, lompat, muatUlang }) {
   const a = data.aset;
   const k = data.konsep;
   const [pilih, setPilih] = useState(null);
+  const flow = useFlow();
+  const { data: fp } = useFlowProyek(data.slug, !!flow?.adaToken);
   const folder = `${info?.asetDir || '$ASET_DIR'}/proyek/${data.slug}`;
   const lembarAda = data.lembar.filter((l) => l.gambar).length;
   const batang = (nama, { ada, total }) => (
@@ -862,8 +865,14 @@ function Aset({ data, info, lompat, muatUlang }) {
       ) : (
         <RapikanAset slug={data.slug} data={data} muatUlang={muatUlang} />
       )}
+      <PanelFlow status={flow} />
+      <ReferensiFlow slug={data.slug} status={flow} info={fp} />
+      <TugasFlow slug={data.slug} />
       <div className="blok">
-        <h2 className="label">Per adegan</h2>
+        <div className="baris-judul-flow">
+          <h2 className="label">Per adegan</h2>
+          <BatchFlow slug={data.slug} status={flow} info={fp} />
+        </div>
         <div className="kisi-adegan">
           {k.adegan.map((x) => {
             const s = a.adegan[x.nomor] || {};
@@ -882,6 +891,10 @@ function Aset({ data, info, lompat, muatUlang }) {
                 <span className="gbr">{s.ilustrasi ? <MediaIlustrasi src={s.ilustrasi} alt="" /> : <span>Adegan {nn(x.nomor)}</span>}</span>
                 <span className="kecil">
                   {nn(x.nomor)} <span className={narasi ? 'teks-sukses' : 'teks-bahaya'} title={narasi ? 'Narasi ada' : 'Narasi kurang'}>{narasi ? '♪ ada' : '♪ kurang'}</span>
+                  {(() => {
+                    const fa = fp?.adegan.find((y) => y.nomor === x.nomor);
+                    return fa?.variasi.length && !fa.variasi.some((v) => v.berkas === fa.dipilih && v.putaran === fa.variasi[0].putaran) ? <span className="pil pelita" title="Variasi Flow menunggu dipilih">variasi</span> : null;
+                  })()}
                 </span>
               </button>
             );
@@ -900,6 +913,7 @@ function Aset({ data, info, lompat, muatUlang }) {
                 Narasi: <code>{sp.narasi ? pathDari(sp.narasi, info?.asetDir) : a.babak[terpilih.babak] ? `babak-${terpilih.babak} (rekaman babak; jalankan Potong narasi)` : `${folder}/narasi/adegan-${nn(terpilih.nomor)}.mp3`}</code>
               </p>
               {(sp.narasi || a.babak[terpilih.babak]) && <audio controls preload="none" src={sp.narasi || a.babak[terpilih.babak]} />}
+              <AksiFlowAdegan slug={data.slug} status={flow} info={fp} nomor={terpilih.nomor} />
             </div>
           </div>
         )}

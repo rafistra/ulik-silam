@@ -59,12 +59,12 @@ export function TombolSalin({ teks, label = 'Salin', className = '', ...sisa }) 
 }
 
 /** Dialog konfirmasi (§2.4). `aksi`: label tombol utama; `bahaya`: tombol berwarna danger. */
-export function DialogKonfirmasi({ buka, judul, isi, aksi, batal = 'Batal', bahaya = false, onAksi, onTutup, sibuk = false, tanpaAksi = false }) {
+export function DialogKonfirmasi({ buka, judul, isi, aksi, batal = 'Batal', bahaya = false, onAksi, onTutup, sibuk = false, tanpaAksi = false, lebar = false }) {
   return (
     <AlertDialog.Root open={buka} onOpenChange={(v) => !v && onTutup?.()}>
       <AlertDialog.Portal>
         <AlertDialog.Backdrop className="latar-dialog" />
-        <AlertDialog.Popup className="dialog">
+        <AlertDialog.Popup className={lebar ? 'dialog lebar' : 'dialog'}>
           <AlertDialog.Title>{judul}</AlertDialog.Title>
           {isi && <AlertDialog.Description render={<div />}>{isi}</AlertDialog.Description>}
           <div className="aksi-dialog">
