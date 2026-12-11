@@ -11,7 +11,7 @@ import { teksLabelSeri } from './komponen/LabelSeri';
 import { Tanda } from './komponen/Tanda';
 import { ASET } from './lib/data';
 import { muatFont } from './lib/font';
-import { AKUN, BAYANGAN_TEKS, TIPE, WARNA, ZONA } from './lib/merek';
+import { GAYA, BAYANGAN_TEKS, TIPE, WARNA, ZONA } from './lib/merek';
 import { reUtuh } from './lib/subtitle';
 import { jepitPosisi, POSISI_BAWAAN, POTONG_TIKTOK, type PlatformSampul, type PosisiSampul } from './lib/sampul';
 
@@ -73,7 +73,7 @@ const TeksSampulMalam: React.FC = () => (
 export const Sampul: React.FC<{ data: DataVideo; platform?: PlatformSampul; posisi?: PosisiSampul }> = ({ data, platform = 'youtube', posisi = POSISI_BAWAAN }) => {
   pasangData(data);
   // Font dimuat di halaman render itu sendiri (calculateMetadata berjalan di halaman lain saat render still).
-  muatFont(data.basisFont, data.proyek.akun);
+  muatFont(data.basisFont, data.proyek.gaya);
   const a = DAFTAR_ADEGAN.find((x) => x.nomor === SAMPUL_ADEGAN) ?? DAFTAR_ADEGAN[0];
   const src = ASET.sampul ?? ASET.ilustrasi(a.nomor);
   // Adegan berklip video: sampul memakai frame pertama klip.
@@ -87,7 +87,7 @@ export const Sampul: React.FC<{ data: DataVideo; platform?: PlatformSampul; posi
       <AbsoluteFill style={{ transform: `translate(${p.x}%, ${p.y}%) scale(${p.skala})` }}>
         <Ilustrasi nomor={a.nomor} src={src} gerak="zoom-masuk" kemajuan={0} visual={a.visual} klip={klip} />
       </AbsoluteFill>
-      {AKUN === 'ulik-malam' ? <TeksSampulMalam /> : <TeksSampulSilam platform={platform} />}
+      {GAYA === 'nyala-pucat' ? <TeksSampulMalam /> : <TeksSampulSilam platform={platform} />}
     </AbsoluteFill>
   );
 };

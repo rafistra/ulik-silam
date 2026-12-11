@@ -17,7 +17,7 @@ const mmss = (d: number) => `${Math.floor(d / 60)}:${(d % 60).toFixed(1).padStar
 // Props bawaan kosong; data proyek selalu dikirim lewat --props (lihat paket/video/render.mjs) atau Player katalog.
 const KOSONG = { data: null as unknown as DataVideo, durasiNarasi: [] } as PropsVideo;
 
-const BAB_BAWAAN: PropsBab = { akun: 'ulik-silam', penanda: 'Bagian 2 dari 5', judul: 'Judul Bab', keterangan: 'Keterangan', basisFont: null };
+const BAB_BAWAAN: PropsBab = { gaya: 'pelita', penanda: 'Bagian 2 dari 5', judul: 'Judul Bab', keterangan: 'Keterangan', basisFont: null };
 
 const metadataVideo: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
   if (!props.data) throw new Error('Data proyek belum dikirim. Jalankan lewat: node paket/video/render.mjs <slug> (atau --studio).');

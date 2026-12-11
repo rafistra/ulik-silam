@@ -31,7 +31,7 @@ let terpasang: DataVideo | null = null;
 export function pasangData(d: DataVideo) {
   if (d === terpasang) return;
   // Merek lebih dulu: token akun dibaca komponen saat render dan dipakai bawaan efek setelan di bawah.
-  pasangMerek(d.proyek.akun);
+  pasangMerek(d.proyek.gaya);
   pasangProyek(d.proyek);
   pasangAdegan({ namaBabak: d.namaBabak, adegan: d.adegan });
   pasangAudio({ cue: d.cue, sfx: d.sfx, adeganHening: d.adeganHening });

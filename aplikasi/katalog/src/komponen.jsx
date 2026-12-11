@@ -1,108 +1,7 @@
 import React from 'react';
 
-// ---------- data, toast, kanal (dipindah ke data.jsx dan kanal.jsx) ----------
+// ---------- data dan toast (dari data.jsx) ----------
 export { useData, useRender, kirim, toast, dengarAlat, dengarRapikanClaude } from './data.jsx';
-import { useKanal } from './kanal.jsx';
-
-/** Kanal aktif sebagai [id, pilih]; 'semua' untuk semua kanal. */
-export function useAkun() {
-  const { aktif, pilihAktif } = useKanal();
-  return [aktif, pilihAktif];
-}
-/** Nama kanal dari registri. */
-export function useNamaKanal() {
-  const { cari } = useKanal();
-  return (id) => cari(id)?.nama || id;
-}
-// Sementara untuk halaman lama (Papan, Katalog, Identitas) sampai diganti halaman baru.
-export const AKUN = [
-  ['semua', 'Semua'],
-  ['ulik-silam', 'Ulik Silam'],
-  ['ulik-malam', 'Ulik Malam'],
-];
-export const NAMA_AKUN = { 'ulik-silam': 'Ulik Silam', 'ulik-malam': 'Ulik Malam' };
-export function Toast() {
-  return null;
-}
-
-/** Proyek cocok dengan pilihan kanal. */
-export const cocokAkun = (p, akun) => akun === 'semua' || p.kanal === akun || p.akun === akun;
-
-// ---------- merek ----------
-export function Tanda({ ukuran = 28, akun = 'ulik-silam' }) {
-  const src = akun === 'ulik-malam' ? '/media/merek/ulik-malam/logo/nyala-pucat-tulang.svg' : '/media/merek/ulik-silam/logo/mata-nyala.svg';
-  return <img src={src} width={ukuran} height={ukuran} alt="" style={{ display: 'block' }} />;
-}
-
-/** Pemilih akun (Semua · Ulik Silam · Ulik Malam). `pilihan` membatasi daftar, misalnya tanpa Semua di Identitas. */
-export function PilihAkun({ pilihan = AKUN, label = 'Akun', nilai, onPilih }) {
-  const [akun, setAkun] = useAkun();
-  const kini = nilai ?? akun;
-  return (
-    <div className="pilih-akun" role="radiogroup" aria-label={label}>
-      {pilihan.map(([id, nama]) => (
-        <button key={id} type="button" role="radio" aria-checked={kini === id} className={kini === id ? 'aktif' : ''} onClick={() => (onPilih || setAkun)(id)}>
-          {nama}
-        </button>
-      ))}
-    </div>
-  );
-}
-
-export function Kepala({ aktif, cari, onCari }) {
-  const [q, setQ] = useState(cari);
-  const [akun] = useAkun();
-  useEffect(() => setQ(cari), [cari]);
-  const link = (href, teks, kunci) => (
-    <a href={href} aria-current={aktif === kunci ? 'page' : undefined}>
-      {teks}
-    </a>
-  );
-  const malam = akun === 'ulik-malam';
-  const nama = malam ? 'Ulik Malam' : 'Ulik Silam';
-  return (
-    <header className="kepala">
-      <a className="merek" href="#/papan" aria-label={`${nama}, papan produksi`}>
-        <Tanda ukuran={30} akun={malam ? 'ulik-malam' : 'ulik-silam'} />
-        <b>{nama}</b>
-        <span>Katalog</span>
-      </a>
-      <nav className="navigasi" aria-label="Navigasi utama">
-        {link('#/papan', 'Papan', 'papan')}
-        {link('#/katalog', 'Katalog', 'katalog')}
-        {akun !== 'ulik-silam' && link('#/seri', 'Seri', 'seri')}
-        {link('#/pustaka', 'Pustaka', 'pustaka')}
-        {link('#/alat', 'Alat', 'alat')}
-        {link('#/identitas', 'Identitas', 'identitas')}
-      </nav>
-      <PilihAkun />
-      <div style={{ flex: '1 1 40px' }} />
-      <form
-        role="search"
-        onSubmit={(e) => {
-          e.preventDefault();
-          onCari(q);
-        }}
-      >
-        <label htmlFor="cari" className="sr">
-          Cari konsep atau aset
-        </label>
-        <input
-          id="cari"
-          type="search"
-          value={q}
-          placeholder="Cari judul, tokoh, tempat"
-          onChange={(e) => {
-            setQ(e.target.value);
-            if (aktif === 'katalog' || aktif === 'pustaka') onCari(e.target.value);
-          }}
-          style={{ minWidth: 200, width: 260, maxWidth: "100%" }}
-        />
-      </form>
-    </header>
-  );
-}
-
 // ---------- lapisan ----------
 export const WARNA_LAPISAN = { Sejarah: 'var(--sejarah)', Legenda: 'var(--legenda)', Mitos: 'var(--mitos)', Rekaan: 'var(--rekaan)' };
 export const IKON = {
@@ -158,8 +57,8 @@ export function DaftarLapisan({ lapisan }) {
   );
 }
 
-// ---------- jenis cerita (Ulik Malam) ----------
-// Warna dari token lapis-* merek/ulik-malam/tokens.json (variabel --jenis-* di gaya.css).
+// ---------- jenis cerita (varian kontrak episode) ----------
+// Warna dari token lapis-* merek kanal (variabel --jenis-* di gaya.css).
 export const WARNA_JENIS = { Legenda: 'var(--jenis-legenda)', 'Urban Legend': 'var(--jenis-urban)', 'Kisah Nyata': 'var(--jenis-nyata)', Rekaan: 'var(--jenis-rekaan)' };
 export const IKON_JENIS = {
   // pohon mati
@@ -189,7 +88,7 @@ export const IKON_JENIS = {
   ),
 };
 
-/** Pil jenis cerita Ulik Malam (pengganti label lapisan di katalog; tidak tampil di video). */
+/** Pil jenis cerita (pengganti label lapisan di katalog; tidak tampil di video). */
 export function JenisCerita({ nama }) {
   if (!nama) return null;
   return (
@@ -202,12 +101,6 @@ export function JenisCerita({ nama }) {
       {nama}
     </span>
   );
-}
-
-/** Lencana akun untuk tampilan Semua. */
-export function LencanaAkun({ akun }) {
-  const a = akun || 'ulik-silam';
-  return <span className={`lencana-akun ${a}`}>{NAMA_AKUN[a] || a}</span>;
 }
 
 /** Label seri `NAMA SERI · EP n/N`. */

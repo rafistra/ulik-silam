@@ -18,7 +18,7 @@ import { ASET, JEDA_NARASI } from './lib/data';
 import { sembunyikanSebelumnya, tampilLabel } from './lib/gabungan';
 import { muatFont } from './lib/font';
 import { hitungLini, jedaTerakhir, keWaktuNarasi, type AdeganLini } from './lib/lini';
-import { ADEGAN, AKUN, KANVAS, KARTU, LABEL_LAPISAN, WARNA } from './lib/merek';
+import { ADEGAN, GAYA, KANVAS, KARTU, LABEL_LAPISAN, WARNA } from './lib/merek';
 import { kunciPerPotongan, pecahSubtitle, reUtuh, samarkan, susunDialog, waktuDariFrasa, waktuSubtitle } from './lib/subtitle';
 import { ADEGAN_FOTO_UTUH, EFEK_ADEGAN, FRASA_NARASI, BUTIRAN_FILM, TEPI_GELAP, GELAP_AWAL, KEJUTAN, POTONG_SUBTITLE, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT } from './data/setelan';
 
@@ -128,7 +128,7 @@ const SEBELUMNYA = { atas: 280, fade: 10 };
 const TeksAdegan: React.FC<{ a: AdeganLini; kunciProyek?: string | null }> = ({ a, kunciProyek = null }) => {
   const f = useCurrentFrame();
   const adaSebelumnya =
-    AKUN === 'ulik-malam' && a.indeks === 0 && (SERI?.episode ?? 0) >= 2 && /^Sebelumnya\b/i.test(a.teksLayar[0] ?? '');
+    GAYA === 'nyala-pucat' && a.indeks === 0 && (SERI?.episode ?? 0) >= 2 && /^Sebelumnya\b/i.test(a.teksLayar[0] ?? '');
   // Adegan sangat pendek (< 3 frame) tidak muat pudar masuk-keluar: kalimatnya dilewati. Pudar diperpendek agar rentang
   // interpolate selalu naik tegas (0 < pudar < lama − pudar < lama).
   // Video gabungan (bagian tengah/akhir): kalimat tetap dikenali dan dibuang dari sisa teks, tetapi tidak ditampilkan.
@@ -217,10 +217,10 @@ const Label: React.FC<{ seri?: boolean }> = ({ seri = false }) => {
 export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
   pasangData(data);
   // Font dimuat di setiap halaman render; calculateMetadata tidak berjalan di tab render.
-  muatFont(data.basisFont, data.proyek.akun);
+  muatFont(data.basisFont, data.proyek.gaya);
   const lini = useMemo(() => hitungLini(durasiNarasi), [data, durasiNarasi]);
   const terakhir = lini.adegan[lini.adegan.length - 1];
-  const malam = AKUN === 'ulik-malam';
+  const malam = GAYA === 'nyala-pucat';
   // Ulik Malam: kata kunci episode (judul) diwarnai bara-teks sekali saja, di adegan pertama yang menyebutnya.
   const kunci = malam ? KATA_KUNCI : null;
   const adeganKunci = kunci ? (lini.adegan.find((a) => reUtuh([kunci]).test(a.narasi))?.nomor ?? null) : null;

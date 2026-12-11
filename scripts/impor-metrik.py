@@ -2,14 +2,15 @@
 """Impor data penonton TikTok dan YouTube Shorts ke proyek/<slug>/proyek.yaml.
 
 Pemakaian:
-    python3 scripts/impor-metrik.py [--akun ulik-silam|ulik-malam] --youtube "<Table data.csv>" --tiktok "<Content.csv>" [--tiktok-studio <daftar.tsv>] [--periode-yt "2026-10-24..2026-11-21"] [--tahun 2026] [--arsipkan] [--tulis]
-    python3 scripts/impor-metrik.py [--akun ulik-malam] --tanggal 2026-11-28 [--periode-yt ...] [--tulis]
+    python3 scripts/impor-metrik.py [--akun <kanal>] --youtube "<Table data.csv>" --tiktok "<Content.csv>" [--tiktok-studio <daftar.tsv>] [--periode-yt "2026-10-24..2026-11-21"] [--tahun 2026] [--arsipkan] [--tulis]
+    python3 scripts/impor-metrik.py [--akun <kanal>] --tanggal 2026-11-28 [--periode-yt ...] [--tulis]
 
-- --akun (bawaan ulik-silam): hanya proyek dengan `akun` itu di proyek.yaml yang dipetakan (tanpa `akun` = ulik-silam).
+- --akun (bawaan: kanal bawaan di kanal/*/kanal.json): hanya proyek dengan `akun` itu di proyek.yaml yang dipetakan
+  (tanpa `akun` = kanal bawaan).
   Ekspor TikTok dan YouTube Studio diambil per akun.
 - Ekspor disimpan di data/metrik/<tanggal>/<akun>/ dengan nama youtube-konten.csv, tiktok-konten.csv, dan
   tiktok-studio-daftar.tsv. --tanggal membaca berkas dari folder itu; folder lama tanpa subfolder akun
-  (2026-11-22, 2026-11-28) tetap dibaca sebagai ulik-silam. --arsipkan menyalin berkas --youtube/--tiktok/
+  (2026-11-22, 2026-11-28) tetap dibaca sebagai kanal bawaan. --arsipkan menyalin berkas --youtube/--tiktok/
   --tiktok-studio ke data/metrik/<tanggal atau hari ini>/<akun>/. Tanggal `diperbarui` di metrik memakai
   --diperbarui, lalu --tanggal, lalu hari ini.
 
@@ -27,8 +28,12 @@ import json
 import os
 import re
 import shutil
+import sys
 
-AKUN = ("ulik-silam", "ulik-malam")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kanal  # noqa: E402
+
+AKUN = tuple(kanal.ID)
 BERKAS_EKSPOR = {"youtube": "youtube-konten.csv", "tiktok": "tiktok-konten.csv", "tiktok_studio": "tiktok-studio-daftar.tsv"}
 
 AKAR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -115,11 +120,11 @@ def ganti_kunci(teks, kunci, nilai):
 
 
 def akun_proyek(path):
-    """Nilai `akun` di proyek.yaml; tanpa kolom (atau tanpa proyek.yaml) berarti ulik-silam."""
+    """Nilai `akun` di proyek.yaml; tanpa kolom (atau tanpa proyek.yaml) berarti kanal bawaan."""
     if not os.path.exists(path):
-        return "ulik-silam"
+        return kanal.BAWAAN
     m = re.search(r"^akun:\s*[\"']?([\w-]+)", open(path, encoding="utf-8").read(), re.M)
-    return m.group(1) if m else "ulik-silam"
+    return m.group(1) if m else kanal.BAWAAN
 
 
 def handle_akun(akun):
@@ -131,11 +136,11 @@ def handle_akun(akun):
 
 
 def folder_ekspor(tanggal, akun):
-    """data/metrik/<tanggal>/<akun>/; folder tanggal lama tanpa subfolder akun dibaca sebagai ulik-silam."""
+    """data/metrik/<tanggal>/<akun>/; folder tanggal lama tanpa subfolder akun dibaca sebagai kanal bawaan."""
     dasar = os.path.join(AKAR, "data", "metrik", tanggal)
     if os.path.isdir(os.path.join(dasar, akun)):
         return os.path.join(dasar, akun)
-    if akun == "ulik-silam" and any(os.path.exists(os.path.join(dasar, b)) for b in BERKAS_EKSPOR.values()):
+    if akun == kanal.BAWAAN and any(os.path.exists(os.path.join(dasar, b)) for b in BERKAS_EKSPOR.values()):
         return dasar
     return None
 
@@ -152,8 +157,8 @@ def baca_yaml_flow(teks, kunci):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--akun", default="ulik-silam", choices=AKUN, help="akun yang ekspornya diimpor; hanya proyek akun ini yang dipetakan")
-    ap.add_argument("--tanggal", help="ambil ekspor dari data/metrik/<tanggal>/<akun>/ (folder lama tanpa subfolder akun = ulik-silam)")
+    ap.add_argument("--akun", default=kanal.BAWAAN, choices=AKUN, help="akun yang ekspornya diimpor; hanya proyek akun ini yang dipetakan")
+    ap.add_argument("--tanggal", help="ambil ekspor dari data/metrik/<tanggal>/<akun>/ (folder lama tanpa subfolder akun = kanal bawaan)")
     ap.add_argument("--diperbarui", help="tanggal `diperbarui` di metrik (bawaan --tanggal, lalu hari ini)")
     ap.add_argument("--arsipkan", action="store_true", help="salin berkas ekspor ke data/metrik/<tanggal atau hari ini>/<akun>/")
     ap.add_argument("--youtube")

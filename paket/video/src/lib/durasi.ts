@@ -7,7 +7,7 @@ import { muatFont } from './font';
 
 export async function hitungDurasiNarasi(data: DataVideo, hanyaFont = false): Promise<(number | null)[]> {
   pasangData(data);
-  await muatFont(data.basisFont, data.proyek.akun);
+  await muatFont(data.basisFont, data.proyek.gaya);
   if (hanyaFont) return [];
   return Promise.all(
     DAFTAR_ADEGAN.map((a) => {

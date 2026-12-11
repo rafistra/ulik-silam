@@ -5,10 +5,10 @@ Pemakaian:
     python3 scripts/impor-ide.py <folder-ide> [--prioritas slug1,slug2,...] [--tulis]
 
 Untuk setiap berkas .md di <folder-ide> (juga satu tingkat subfolder) yang berjudul
-"# Konsep Video POV:" atau "# Konsep Ulik Malam:":
+awalan judul KONSEP.md salah satu kanal (kanal.json kontrak.judulKonsep):
 - menyalin berkas itu ke proyek/<slug>/KONSEP.md (slug dari baris Slug, cadangannya nama berkas);
 - membuat proyek/<slug>/proyek.yaml dengan tahap "Naskah terverifikasi"; kolom akun diisi dari baris
-  Akun ("Ulik Malam" -> ulik-malam) atau judul Ulik Malam, dan tidak ditulis bila keduanya tidak ada.
+  Akun (nama kanal -> id, lihat scripts/kanal.py) atau awalan judul kanal berkontrak episode, dan tidak ditulis bila keduanya tidak ada.
 
 Proyek yang sudah punya folder di proyek/ dilewati (tidak ditimpa).
 Subfolder yang berisi lebih dari satu konsep dianggap satu seri bernama subfolder itu.
@@ -20,6 +20,9 @@ import os
 import re
 import shutil
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kanal  # noqa: E402
 
 AKAR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
@@ -37,18 +40,8 @@ def daftar(xs):
     return "[" + ", ".join(q(x) for x in xs) + "]"
 
 
-AKUN_SAH = ["ulik-silam", "ulik-malam"]
-
-
-def tebak_akun(md):
-    """Akun dari baris Akun di Ringkasan konsep ("Ulik Malam" -> ulik-malam), cadangannya judul
-    "# Konsep Ulik Malam:". None bila keduanya tidak ada (proyek.yaml tanpa akun = ulik-silam)."""
-    a = ambil(md, "Akun")
-    if a:
-        return re.sub(r"\s+", "-", a.strip().lower())
-    if re.search(r"^# Konsep Ulik Malam:", md, re.M):
-        return "ulik-malam"
-    return None
+AKUN_SAH = kanal.ID
+tebak_akun = kanal.akun_dari_konsep
 
 
 def tebak_format(slug, md):
@@ -98,7 +91,7 @@ def main():
     rencana = []
     for berkas, seri_folder in calon(sumber):
         md = open(berkas, encoding="utf-8", errors="replace").read()
-        if not re.search(r"^# Konsep (Video POV|Ulik Malam):", md, re.M):
+        if not re.search(r"^# (" + "|".join(re.escape(j) for j in kanal.judul_konsep()) + ")", md, re.M):
             rencana.append((None, berkas, "dilewati: bukan KONSEP.md"))
             continue
         slug = ambil(md, "Slug") or os.path.splitext(os.path.basename(berkas))[0]
@@ -113,7 +106,7 @@ def main():
         lapisan = [x.strip() for x in ambil(md, "Lapisan").split(",") if x.strip()]
         lembar = re.findall(r"\*\*Lembar karakter · (.+?)\*\*", md)
         adegan = len(re.findall(r"^\|\s*\d+\s*\|\s*\d+:\d\d", md, re.M))
-        judul = ambil(md, "Judul") or re.sub(r"^# (Konsep Video POV: |Konsep Ulik Malam: )?", "", (re.search(r"^# .*$", md, re.M) or [""])[0])
+        judul = ambil(md, "Judul") or re.sub(r"^# (" + "|".join(re.escape(j) + " " for j in kanal.judul_konsep()) + ")?", "", (re.search(r"^# .*$", md, re.M) or [""])[0])
         pr = prioritas.index(slug) + 1 if slug in prioritas else None
         baris = [
             f"judul: {q(judul)}",
@@ -122,7 +115,7 @@ def main():
             f"format: {tebak_format(slug, md)}",
             f"lapisan: {daftar(lapisan)}",
             f"latar: {q(ambil(md, 'Latar'))}",
-            f"seri: {q(seri_folder or (ambil(md, 'Seri') if akun == 'ulik-malam' else '') or tebak_seri(slug))}",
+            f"seri: {q(seri_folder or (ambil(md, 'Seri') if kanal.varian(akun) == 'episode' else '') or tebak_seri(slug))}",
             "tahap: Naskah terverifikasi",
             f"prioritas: {pr if pr else 'null'}",
             'platform: ["TikTok", "YouTube Shorts"]',

@@ -10,6 +10,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { siapkan, folderProyek, asetDir } from './siapkan.mjs';
+import { kanal } from './merek.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const ALAT = { potong: 'potong-narasi.mjs', 'peta-dasar': 'peta-dasar.mjs', 'peta-warna': 'peta-warna.mjs', transkripsi: 'transkripsi.mjs', dialog: 'dialog.mjs' };
@@ -28,9 +29,9 @@ const { data, konsep } = siapkan(slug);
 fs.mkdirSync(lokasi.cache, { recursive: true });
 fs.writeFileSync(path.join(lokasi.cache, 'konsep.json'), JSON.stringify(konsep, null, 2) + '\n');
 const babak = [...new Set(data.adegan.map((a) => a.babak))];
-// Ulik Malam: adegan tanpa kalimat narator (bunyi kunci ber-Narasi "-", adegan dialog saja) tidak punya paragraf di blok
+// Varian kontrak episode: adegan tanpa kalimat narator (bunyi kunci ber-Narasi "-", adegan dialog saja) tidak punya paragraf di blok
 // Narasi lengkap babaknya (sama dengan urai-konsep); potong-narasi melewatinya.
-const malam = data.proyek.akun === 'ulik-malam';
+const malam = kanal(data.proyek.akun).kontrak?.varian === 'episode';
 fs.writeFileSync(
   path.join(lokasi.cache, 'kebutuhan-aset.json'),
   JSON.stringify(

@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { uraiKonsep } from '../urai-konsep/index.mjs';
 import { ffmpeg } from './ffmpeg.mjs';
-import { dirMerek } from './merek.mjs';
+import { dirMerek, kanal, AKUN_BAWAAN } from './merek.mjs';
 
 /** Posisi gambar sampul sah: x, y −50…50 (% kanvas), skala 1–1,5. Sama dengan jepitPosisi di src/lib/sampul.ts. */
 export function jepitPosisi(p) {
@@ -102,10 +102,11 @@ function bagianMentah(md, judul, level) {
 }
 
 /**
- * Data komposisi dari hasil uraiKonsep. `akun` = akun proyek (proyek.yaml `akun`, cadangan hasil urai, bawaan ulik-silam);
- * menentukan merek (pasangMerek) di komposisi.
+ * Data komposisi dari hasil uraiKonsep. `akun` = kanal proyek (proyek.yaml `akun`, cadangan hasil urai, kanal bawaan);
+ * gaya video kanal (`komponen.video` di kanal.json) menentukan merek (pasangMerek) di komposisi.
  */
-export function dataKonsep(k, konsepMd, peringatan = [], akun = k.akun || 'ulik-silam') {
+export function dataKonsep(k, konsepMd, peringatan = [], akun = k.akun || AKUN_BAWAAN) {
+  const kn = kanal(akun);
   const reUtuh = (s) => new RegExp(`(?<![\\p{L}\\p{N}])${lepas(s)}(?![\\p{L}\\p{N}])`, 'iu');
   const kataKunciKonsep = ((bagianMentah(konsepMd, 'Teks dan subtitle', 3).match(/Kata kunci[^:\n]*:\s*(.+?)\.?(?=\.\s|\n|$)/i) || [])[1] || '')
     .split(/,\s*(?![^()]*\))/)
@@ -140,7 +141,7 @@ export function dataKonsep(k, konsepMd, peringatan = [], akun = k.akun || 'ulik-
     // Ulik Malam: adegan bunyi kunci (Narasi "-") tanpa rekaman narasi; durasinya dari SFX (durasiBunyi, diisi siapkan()).
     ...(a.bunyiKunci ? { bunyiKunci: true } : {}),
     // Ulik Malam: dialog tokoh adegan ini ({ tokoh, teks, posisi }); hanya adegan yang punya dialog.
-    ...(akun === 'ulik-malam' && a.dialog?.length ? { dialog: a.dialog.map(({ tokoh, teks, posisi }) => ({ tokoh, teks, posisi })) } : {}),
+    ...(kn.kontrak?.varian === 'episode' && a.dialog?.length ? { dialog: a.dialog.map(({ tokoh, teks, posisi }) => ({ tokoh, teks, posisi })) } : {}),
   }));
 
   const berkasBunyi = new Map();
@@ -164,6 +165,7 @@ export function dataKonsep(k, konsepMd, peringatan = [], akun = k.akun || 'ulik-
     (bagianSeri ? k.judul.replace(/\s*\(Part\s*\d+\)/i, '') : k.judul).replace(/\s*\(judul kerja\)/i, '').trim();
   const proyek = {
     akun,
+    gaya: kn.komponen?.video || 'pelita',
     judul: k.judul,
     judulSampul,
     slug: k.slug,
@@ -188,11 +190,8 @@ export function dataKonsep(k, konsepMd, peringatan = [], akun = k.akun || 'ulik-
 }
 
 // ---------- berkas aset (bagian pindai dari scripts/cek-aset.mjs) ----------
-/** Logo yang dipakai video per akun (nama berkas di merek/<akun>/logo dan di folder merek/ aset proyek, tanpa ekstensi). */
-const LOGO_AKUN = {
-  'ulik-silam': { tanda: 'mata-nyala', wordmark: 'wordmark-krem' },
-  'ulik-malam': { tanda: 'nyala-pucat-tulang', wordmark: 'wordmark-tulang' },
-};
+/** Logo yang dipakai video (kanal.json `video.logo`: nama berkas di merek/<kanal>/logo dan di folder merek/ aset proyek, tanpa ekstensi). */
+const logoVideo = (akun) => kanal(akun || AKUN_BAWAAN).video?.logo || {};
 const daftar = (dir) => (fs.existsSync(dir) ? fs.readdirSync(dir) : []);
 function cari1(akar, dir, dasar, eks) {
   const re = new RegExp(`^${lepas(dasar)}\\.(${eks.join('|')})$`, 'i');
@@ -246,7 +245,7 @@ export function pindaiAset(akar, d) {
       if (!kurang.sfx.includes(nama)) kurang.sfx.push(nama);
     }
   }
-  for (const [kunci, berkas] of Object.entries(LOGO_AKUN[d.proyek.akun || 'ulik-silam'])) {
+  for (const [kunci, berkas] of Object.entries(logoVideo(d.proyek.akun))) {
     const f = cari1(akar, 'merek', berkas, ['svg', 'png']);
     if (f) aset.merek[kunci] = f;
     else kurang.merek.push(`merek/${berkas}.svg`);
@@ -413,7 +412,7 @@ export function hitungJeda(akar, narasi, cacheDir, simpananLama = {}) {
  * Font dan logo akun dari merek/<akun>/ untuk proyek baru di $ASET_DIR (proyek lama sudah punya di public/).
  * Hanya menyalin yang belum ada.
  */
-function salinMerek(lokasi, akun = 'ulik-silam') {
+function salinMerek(lokasi, akun = AKUN_BAWAAN) {
   if (lokasi.lama && !lokasi.aset.startsWith(asetDir())) return;
   const salin = (dari, ke) => {
     if (fs.existsSync(dari) && !fs.existsSync(ke)) {
@@ -424,7 +423,7 @@ function salinMerek(lokasi, akun = 'ulik-silam') {
   const merek = dirMerek(akun);
   const font = path.join(merek, 'font');
   for (const f of daftar(font).filter((f) => f.endsWith('.woff2'))) salin(path.join(font, f), path.join(lokasi.aset, 'font', f));
-  for (const f of Object.values(LOGO_AKUN[akun]).map((b) => `${b}.svg`)) salin(path.join(merek, 'logo', f), path.join(lokasi.aset, 'merek', f));
+  for (const f of Object.values(logoVideo(akun)).map((b) => `${b}.svg`)) salin(path.join(merek, 'logo', f), path.join(lokasi.aset, 'merek', f));
 }
 
 const WARNA_BAWAAN = {
@@ -447,10 +446,10 @@ export function siapkan(slug, { basis = null, basisFont = null, gabungan = null 
   const k = uraiKonsep(konsepMd);
   const peringatan = [];
   const lokasi = folderProyek(slug);
-  // Akun: proyek.yaml lebih dulu, cadangan baris Akun di KONSEP.md (hasil urai), bawaan ulik-silam.
-  const akun = lokasi.meta.akun || k.akun || 'ulik-silam';
+  // Kanal: proyek.yaml lebih dulu, cadangan baris Akun di KONSEP.md (hasil urai), lalu kanal bawaan.
+  const akun = lokasi.meta.akun || k.akun || AKUN_BAWAAN;
   dirMerek(akun); // galat bila akun tidak dikenal
-  if (!lokasi.meta.akun && k.akun === 'ulik-malam') peringatan.push('akun tidak ada di proyek.yaml; dipakai KONSEP.md (ulik-malam) — tambahkan `akun: ulik-malam`');
+  if (!lokasi.meta.akun && k.akun && k.akun !== AKUN_BAWAAN) peringatan.push(`akun tidak ada di proyek.yaml; dipakai KONSEP.md (${k.akun}) — tambahkan \`akun: ${k.akun}\``);
   if (lokasi.meta.akun && k.akun && lokasi.meta.akun !== k.akun) peringatan.push(`akun di proyek.yaml (${lokasi.meta.akun}) berbeda dari KONSEP.md (${k.akun}); dipakai proyek.yaml`);
   const d = dataKonsep(k, konsepMd, peringatan, akun);
   salinMerek(lokasi, akun);

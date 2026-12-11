@@ -108,6 +108,11 @@
     "seri": "ulik-malam-konsep",
     "produksi": "pov-produksi"
   },
+  "kontrak": {
+    "varian": "episode",
+    "judulKonsep": "# Konsep Ulik Malam:",
+    "contohJudul": "# Konsep Ulik Malam: <Seri> - Episode <n>"
+  },
   "kecepatanNarasi": [
     125,
     130
@@ -125,7 +130,15 @@
     "kartuPenutup": "bersambung-jejak",
     "lencanaKartu": "penampakan",
     "pemeriksaKontrak": "komponen/kontrak.mjs",
-    "bagianTambahan": "seri"
+    "bagianTambahan": "seri",
+    "video": "nyala-pucat"
+  },
+  "video": {
+    "logo": {
+      "tanda": "nyala-pucat-tulang",
+      "wordmark": "wordmark-tulang"
+    },
+    "satuanGabungan": "Episode"
   },
   "bagianTambahan": [
     {

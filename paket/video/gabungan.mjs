@@ -44,19 +44,19 @@ export function rencanaBagian(bagianList) {
   }));
 }
 
-/** Teks penanda kartu bab (`i` dari `n`) atau sampul (jumlah `n`). */
-export function teksPenanda(akun, jenis, i, n) {
-  const satuan = akun === 'ulik-malam' ? 'episode' : 'bagian';
-  return jenis === 'sampul' ? `Seri lengkap · ${n} ${satuan}` : `${akun === 'ulik-malam' ? 'Episode' : 'Bagian'} ${i} dari ${n}`;
+/** Teks penanda kartu bab (`i` dari `n`) atau sampul (jumlah `n`). `satuan` = kanal.json `video.satuanGabungan` ("Bagian"). */
+export function teksPenanda(satuan, jenis, i, n) {
+  satuan ||= 'Bagian';
+  return jenis === 'sampul' ? `Seri lengkap · ${n} ${satuan.toLowerCase()}` : `${satuan} ${i} dari ${n}`;
 }
 
-/** Daftar masalah gabungan; kosong = lolos. `bagian`: {slug, ada, akun}. */
-export function periksaGabungan(meta, bagianList, urai) {
+/** Daftar masalah gabungan; kosong = lolos. `bagian`: {slug, ada, akun}; akun kosong = `bawaan` (id kanal bawaan). */
+export function periksaGabungan(meta, bagianList, urai, bawaan) {
   const masalah = [];
   if (bagianList.length < 2) masalah.push('Gabungan butuh minimal 2 bagian.');
   for (const b of bagianList) if (!b.ada) masalah.push(`Proyek bagian tidak ada: ${b.slug}`);
-  const akunGab = meta.akun ?? 'ulik-silam';
-  const akun = new Set(bagianList.map((b) => b.akun ?? 'ulik-silam'));
+  const akunGab = meta.akun ?? bawaan;
+  const akun = new Set(bagianList.map((b) => b.akun ?? bawaan));
   if (akun.size > 1 || (bagianList.length && !akun.has(akunGab))) {
     masalah.push(`Semua bagian harus satu akun yang sama dengan gabungan (${akunGab}).`);
   }

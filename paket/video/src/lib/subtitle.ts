@@ -1,18 +1,18 @@
 // Memecah narasi bersih menjadi potongan subtitle: per kalimat, dan setiap potongan dijamin muat dua baris
 // pada lebar subtitle sebenarnya (diukur dengan tabel lebar huruf, bukan jumlah karakter).
 import { LEBAR_HURUF, LEBAR_HURUF_ARCHIVO, LEBAR_LAIN, LEBAR_LAIN_ARCHIVO, UKURAN_UKUR } from './lebar-huruf';
-import { AKUN, KANVAS, TIPE, ZONA, type Akun } from './merek';
+import { GAYA, KANVAS, TIPE, ZONA, type Gaya } from './merek';
 
 const IDEAL = 38;
 /** Lebar kolom subtitle (kiri = kanan = zona kanan), disisakan 1,5% untuk kerning dan pembulatan. Dibaca saat dipakai (token per akun). */
 const lebarBaris = () => (KANVAS.lebar - 2 * ZONA.kanan) * 0.985;
-/** Tabel lebar huruf subtitle per akun (Silam: Plus Jakarta Sans 700; Malam: Archivo 700). */
-const TABEL_LEBAR: Record<Akun, { huruf: Record<string, number>; lain: number }> = {
-  'ulik-silam': { huruf: LEBAR_HURUF, lain: LEBAR_LAIN },
-  'ulik-malam': { huruf: LEBAR_HURUF_ARCHIVO, lain: LEBAR_LAIN_ARCHIVO },
+/** Tabel lebar huruf subtitle per gaya (pelita: Plus Jakarta Sans 700; nyala-pucat: Archivo 700). */
+const TABEL_LEBAR: Record<Gaya, { huruf: Record<string, number>; lain: number }> = {
+  pelita: { huruf: LEBAR_HURUF, lain: LEBAR_LAIN },
+  'nyala-pucat': { huruf: LEBAR_HURUF_ARCHIVO, lain: LEBAR_LAIN_ARCHIVO },
 };
 const lebar = (s: string) => {
-  const t = TABEL_LEBAR[AKUN];
+  const t = TABEL_LEBAR[GAYA];
   return [...s].reduce((n, c) => n + (t.huruf[c] ?? t.lain), 0) * (TIPE.subtitle.fontSize / UKURAN_UKUR);
 };
 

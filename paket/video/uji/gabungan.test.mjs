@@ -56,10 +56,10 @@ test('rencanaBagian: posisi dan label', () => {
 });
 
 test('teksPenanda', () => {
-  assert.equal(teksPenanda('ulik-silam', 'bab', 2, 5), 'Bagian 2 dari 5');
-  assert.equal(teksPenanda('ulik-malam', 'bab', 2, 3), 'Episode 2 dari 3');
-  assert.equal(teksPenanda('ulik-silam', 'sampul', 0, 5), 'Seri lengkap · 5 bagian');
-  assert.equal(teksPenanda('ulik-malam', 'sampul', 0, 3), 'Seri lengkap · 3 episode');
+  assert.equal(teksPenanda('Bagian', 'bab', 2, 5), 'Bagian 2 dari 5');
+  assert.equal(teksPenanda('Episode', 'bab', 2, 3), 'Episode 2 dari 3');
+  assert.equal(teksPenanda('Bagian', 'sampul', 0, 5), 'Seri lengkap · 5 bagian');
+  assert.equal(teksPenanda('Episode', 'sampul', 0, 3), 'Seri lengkap · 3 episode');
 });
 
 test('periksaGabungan', () => {
@@ -95,7 +95,7 @@ test('perluNormalUlang: ukuran tak terbaca (-inf) berarti normalisasi ulang', ()
 test('periksaGabungan: akun kosong dianggap ulik-silam', () => {
   const urai = { bab: [{ nomor: 1 }, { nomor: 2 }] };
   const dua = (akun) => [{ slug: 'a', ada: true, akun }, { slug: 'b', ada: true, akun }];
-  assert.deepEqual(periksaGabungan({}, dua('ulik-silam'), urai), []);
+  assert.deepEqual(periksaGabungan({}, dua('ulik-silam'), urai, 'ulik-silam'), []);
   assert.deepEqual(periksaGabungan({}, dua(undefined), urai), []);
 });
 

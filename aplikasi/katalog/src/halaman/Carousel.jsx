@@ -78,8 +78,8 @@ export default function KonsepCarousel({ slug, tab: tabMasuk, data, info, muatUl
             </div>
           ) : (
             <Kanvas pl={pl}>
-              <Slide s={s} c={c} a={data.aset.slide[s.nomor]} pl={pl} total={slide.length} />
-              {zona && <ZonaAman pl={pl} />}
+              <Slide s={s} c={c} a={data.aset.slide[s.nomor]} pl={pl} total={slide.length} merek={data.merekCarousel} />
+              {zona && <ZonaAman pl={pl} media={media(data.merekCarousel)} />}
             </Kanvas>
           )}
           {s && (
@@ -99,7 +99,7 @@ export default function KonsepCarousel({ slug, tab: tabMasuk, data, info, muatUl
             {slide.map((x) => (
               <button key={x.nomor} type="button" role="listitem" className={`mini${luber[`${pl}-${x.nomor}`] ? ' luber' : ''}`} aria-current={x.nomor === aktif} aria-label={`Slide ${x.nomor}: ${x.jenis} ${x.nama || x.judul}`} onClick={() => setAktif(x.nomor)}>
                 <Kanvas pl={pl} mini onLuber={(v) => tandaiLuber(`${pl}-${x.nomor}`, v)}>
-                  <Slide s={x} c={c} a={data.aset.slide[x.nomor]} pl={pl} total={slide.length} />
+                  <Slide s={x} c={c} a={data.aset.slide[x.nomor]} pl={pl} total={slide.length} merek={data.merekCarousel} />
                 </Kanvas>
                 <span>{dua(x.nomor)}</span>
               </button>
@@ -145,7 +145,7 @@ export default function KonsepCarousel({ slug, tab: tabMasuk, data, info, muatUl
 
 // ---------- kanvas pratinjau ----------
 // Templat slide dari paket/carousel (sama dengan yang dipakai render), dengan URL katalog.
-const MEDIA = { url: (u) => u, Img: 'img', tanda: '/media/merek/logo/mata-nyala.svg', wordmark: '/media/merek/logo/wordmark-krem.svg' };
+const media = (merek) => ({ url: (u) => u, Img: 'img', ...merek });
 
 /** Bidang 1080 px yang diskalakan ke lebar wadahnya; melaporkan bila isi slide melewati zona aman. */
 function Kanvas({ pl, mini, onLuber, children }) {
@@ -189,7 +189,7 @@ function Kanvas({ pl, mini, onLuber, children }) {
   );
 }
 
-const Slide = (props) => <SlideBersama {...props} media={MEDIA} />;
+const Slide = ({ merek, ...props }) => <SlideBersama {...props} media={media(merek)} />;
 
 // ---------- Ringkasan ----------
 export function RingkasanCarousel({ data }) {

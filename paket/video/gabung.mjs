@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { siapkan, bacaYaml, jepitPosisi, asetDir, AKAR } from './siapkan.mjs';
+import { kanal, AKUN_BAWAAN } from './merek.mjs';
 import { jalankanRemotion } from './remotion.mjs';
 import { normalkan, ukurKenyaringan } from './kenyaringan.mjs';
 import { ffmpeg } from './ffmpeg.mjs';
@@ -34,7 +35,9 @@ if (!slug || !fs.existsSync(fileYaml)) {
 
 // ---------- Langkah 1: pemeriksaan ----------
 const meta = bacaYaml(fileYaml);
-const akun = meta.akun || 'ulik-silam';
+const akun = meta.akun || AKUN_BAWAAN;
+const kn = kanal(akun);
+const satuan = kn.video?.satuanGabungan;
 const daftarSlug = Array.isArray(meta.bagian) ? meta.bagian : [];
 const masalah = [];
 if (meta.format !== 'Gabungan') masalah.push('proyek.yaml: format harus Gabungan.');
@@ -46,7 +49,7 @@ const bagianAda = daftarSlug.map((s) => {
   const y = ada(s) ? bacaYaml(path.join(AKAR, 'proyek', s, 'proyek.yaml')) : {};
   return { slug: s, ada: ada(s), akun: y.akun || undefined };
 });
-masalah.push(...periksaGabungan({ akun }, bagianAda, urai));
+masalah.push(...periksaGabungan({ akun }, bagianAda, urai, AKUN_BAWAAN));
 
 const siap = [];
 for (const b of bagianAda.filter((x) => x.ada)) {
@@ -111,7 +114,7 @@ if (sy.bagian && !daftarSlug.includes(sy.bagian)) gagal(`sampul.bagian (${sy.bag
 
 if (opsi.cek) {
   lapor('lengkap', { pesan: `Gabungan ${slug} (${akun}) lengkap: ${n} bagian.` });
-  rencana.forEach((r, i) => lapor('bagian', { pesan: `  ${nn(i)} ${r.slug}: posisi ${r.posisi}, label ${r.label ? 'tampil' : 'sembunyi'}${i ? `, kartu bab "${urai.bab[i].judul}" (${teksPenanda(akun, 'bab', i + 1, n)})` : ''}` }));
+  rencana.forEach((r, i) => lapor('bagian', { pesan: `  ${nn(i)} ${r.slug}: posisi ${r.posisi}, label ${r.label ? 'tampil' : 'sembunyi'}${i ? `, kartu bab "${urai.bab[i].judul}" (${teksPenanda(satuan, 'bab', i + 1, n)})` : ''}` }));
   if (opsi.lanjut) rencana.forEach((r, i) => lapor('bagian', { pesan: `  ${nn(i)} ${r.slug}: --lanjut ${segmenMasihMutakhir(i) ? 'akan dilewati' : 'akan dirender'}` }));
   process.exit(0);
 }
@@ -125,8 +128,9 @@ if (opsi.sampul) {
   const { data, lokasi } = siapkan(asal);
   const lapisan = lapisanSampul(siap.map((s) => s.data.proyek.lapisan));
   Object.assign(data.proyek, { judulSampul: urai.judulSampul, latar: urai.latarSampul, kataKunci: urai.kataKunciSampul, lapisan });
-  if (akun === 'ulik-malam') data.proyek.seri = { nama: teksPenanda(akun, 'sampul', 0, n), episode: null, total: n };
-  else data.proyek.bagianSeri = teksPenanda(akun, 'sampul', 0, n);
+  // Varian kontrak episode menampilkan label seri dari proyek.seri; varian lain dari bagianSeri.
+  if (kn.kontrak?.varian === 'episode') data.proyek.seri = { nama: teksPenanda(satuan, 'sampul', 0, n), episode: null, total: n };
+  else data.proyek.bagianSeri = teksPenanda(satuan, 'sampul', 0, n);
   if (sy.adegan != null) {
     if (sy.adegan === 'khusus') {
       if (!data.aset.sampul.gambar) gagal(`Bagian ${asal} tidak punya ilustrasi/sampul.* untuk adegan "khusus".`);
@@ -180,7 +184,7 @@ for (let i = 1; i < n; i++) {
     continue;
   }
   const bab = urai.bab[i];
-  const props = { akun, penanda: teksPenanda(akun, 'bab', i + 1, n), judul: bab.judul, keterangan: bab.keterangan, basisFont: null };
+  const props = { gaya: kn.komponen?.video || 'pelita', penanda: teksPenanda(satuan, 'bab', i + 1, n), judul: bab.judul, keterangan: bab.keterangan, basisFont: null };
   const fileProps = path.join(cache, `props-bab-${nn(i)}.json`);
   fs.writeFileSync(fileProps, JSON.stringify(props));
   const bisu = path.join(kerja, `bab-${nn(i)}-bisu.mp4`);

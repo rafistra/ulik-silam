@@ -93,7 +93,7 @@ export const LEBAR_HURUF: Record<string, number> = {
   "Z": 31.98,
 };
 
-// Archivo 700 pada 56 px (gaya subtitle Ulik Malam), diukur dengan cara yang sama dari merek/ulik-malam/font/
+// Archivo 700 pada 56 px (gaya subtitle Ulik Malam), diukur dengan cara yang sama dari merek/<kanal>/font/ (gaya nyala-pucat)
 // archivo-latin-700-normal.woff2 (November 2026; pengukuran ulang Plus Jakarta Sans dengan alat yang sama cocok persis dengan
 // tabel di atas). Jumlah lebar per huruf menyimpang < 0,5% dari lebar kalimat utuh. Rata-rata huruf kecil ±4% lebih sempit.
 /** Lebar Archivo untuk huruf yang tidak ada di tabel (sedikit di atas rata-rata, perbandingan sama dengan LEBAR_LAIN). */

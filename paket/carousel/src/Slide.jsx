@@ -1,8 +1,8 @@
 // Templat slide carousel Ulik Silam, dipakai bersama oleh pratinjau katalog dan render Remotion (paket/carousel/render.mjs).
-// Ukuran dari skill carousel-ulik-silam (bagian Identitas carousel); warna dari merek/ulik-silam/tokens.json.
+// Ukuran dari skill carousel kanal (bagian Identitas carousel); warna dan huruf dari media.akar (tokens.json merek kanal).
 import React from 'react';
 import './slide.css';
-import { VAR_WARNA, HURUF, WARNA_LAPISAN } from './token.js';
+import { WARNA_LAPISAN } from './token.js';
 
 const dua = (n) => String(n).padStart(2, '0');
 
@@ -69,10 +69,10 @@ const IKON = {
 
 const posisi = (fokus) => ({ atas: 'center top', bawah: 'center bottom' })[fokus] || 'center center';
 const huruf = (P, gaya) => ({ fontSize: P.huruf[gaya][0], lineHeight: `${P.huruf[gaya][1]}px` });
-const akar = { ...VAR_WARNA, '--cs-serif': HURUF.serif, '--cs-sans': HURUF.sans };
 
 /**
- * media: { url(rel) → URL berkas aset proyek, Img: komponen gambar (img atau Img Remotion), tanda, wordmark: URL logo }.
+ * media: { url(rel) → URL berkas aset proyek, Img: komponen gambar (img atau Img Remotion), tanda, wordmark: URL logo,
+ *   nama: nama kanal (alt wordmark), akar: variabel CSS slide dari gayaAkar() }.
  */
 function Latar({ src, fokus, berkas, redup = 0, blur = 0, media }) {
   const Img = media.Img;
@@ -128,14 +128,14 @@ function Merek({ besar, media }) {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16 }}>
       <img src={media.tanda} width={besar ? 88 : 64} height={besar ? 88 : 64} alt="" style={{ display: 'block' }} />
-      <img src={media.wordmark} alt="Ulik Silam" style={{ height: besar ? 56 : 44 }} />
+      <img src={media.wordmark} alt={media.nama} style={{ height: besar ? 56 : 44 }} />
     </div>
   );
 }
 
-export function ZonaAman({ pl }) {
+export function ZonaAman({ pl, media }) {
   const a = PLATFORM[pl].aman;
-  return <div className="cs-zona-aman" style={{ ...akar, top: a.atas, bottom: a.bawah, left: a.kiri, right: a.kanan }} aria-hidden="true" />;
+  return <div className="cs-zona-aman" style={{ ...media?.akar, top: a.atas, bottom: a.bawah, left: a.kiri, right: a.kanan }} aria-hidden="true" />;
 }
 
 /**
@@ -150,7 +150,7 @@ export function Slide({ s, c, a = {}, pl, total, media, draf = false }) {
   const hal = s.nomor > 1 && <Halaman s={s} total={total} P={P} media={media} />;
   const tandaDraf = draf && <span className="cs-draf">DRAF</span>;
   const bungkus = (isi, radial = false) => (
-    <div className={`cs-slide${radial ? ' cs-radial' : ''}`} style={akar}>
+    <div className={`cs-slide${radial ? ' cs-radial' : ''}`} style={media.akar}>
       {isi}
       {tandaDraf}
     </div>
@@ -432,7 +432,7 @@ export function LembarKontak({ c, aset, pl, media, draf }) {
   const P = PLATFORM[pl];
   const skala = 0.25;
   return (
-    <div className="cs-lembar" style={akar}>
+    <div className="cs-lembar" style={media.akar}>
       {c.slide.map((s) => (
         <div key={s.nomor}>
           <div className="cs-skala" style={{ width: P.w, height: P.h, transform: `scale(${skala})` }}>

@@ -98,6 +98,11 @@
     "seri": "narasi-sejarah",
     "produksi": "pov-produksi"
   },
+  "kontrak": {
+    "varian": "pov",
+    "judulKonsep": "# Konsep Video POV:",
+    "contohJudul": "# Konsep Video POV: <topik>"
+  },
   "kecepatanNarasi": [
     130,
     135
@@ -112,7 +117,15 @@
     "label": "Kartu Ulikan dan caption"
   },
   "komponen": {
-    "kartuPenutup": "ulikan"
+    "kartuPenutup": "ulikan",
+    "video": "pelita"
+  },
+  "video": {
+    "logo": {
+      "tanda": "mata-nyala",
+      "wordmark": "wordmark-krem"
+    },
+    "satuanGabungan": "Bagian"
   },
   "bagianTambahan": []
 }

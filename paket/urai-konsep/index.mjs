@@ -2,6 +2,34 @@
 // Dipakai bersama oleh katalog, skill, dan render. Asal: scripts/urai-konsep.mjs proyek Kayan part 2.
 // Pemakaian modul: import { uraiKonsep } from 'urai-konsep'; const hasil = uraiKonsep(teks, { sumber: 'KONSEP.md' });
 
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { muatRegistri, AKAR as AKAR_REPO } from '../kanal/index.mjs';
+
+// Varian kontrak per kanal dari kanal.json `kontrak` (varian "pov" atau "episode", awalan judul dokumen).
+let REGISTRI = { kanal: [] };
+try {
+  REGISTRI = muatRegistri();
+} catch {
+  // registri tidak terbaca: pengurai memakai varian pov tanpa kanal
+}
+const KANAL_CADANGAN = { id: null, nama: '', kontrak: { varian: 'pov', judulKonsep: '# Konsep Video POV:', contohJudul: '# Konsep Video POV: <topik>' }, kartuPenutup: { nama: 'Kartu Ulikan' } };
+const KANAL_BAWAAN = REGISTRI.kanal.find((k) => k.bawaan) || REGISTRI.kanal[0] || KANAL_CADANGAN;
+const namaRapat = (s) => String(s).toLowerCase().replace(/[\s-]+/g, '');
+
+// Titik sambung pemeriksaKontrak (FR-KNL-005): aturan kontrak tambahan dari kanal/<id>/<path> di kanal.json.
+const PEMERIKSA = new Map();
+export const GALAT_KOMPONEN = [];
+for (const k of REGISTRI.kanal) {
+  const rel = k.komponen?.pemeriksaKontrak;
+  if (!rel) continue;
+  try {
+    PEMERIKSA.set(k.id, (await import(pathToFileURL(path.join(AKAR_REPO, 'kanal', k.id, rel)).href)).default);
+  } catch (e) {
+    GALAT_KOMPONEN.push(`Komponen pemeriksaKontrak kanal ${k.id} gagal dimuat: ${e.message}`);
+  }
+}
+
 export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
   // Ekspor Docs meloloskan tanda markdown (mis. \[calm\]); buang escape di luar blok kode.
   let diBlok = false;
@@ -120,22 +148,24 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     return { narator, dialog };
   }
 
-  // ---------- akun ----------
-  // Ulik Malam dikenali dari judul "# Konsep Ulik Malam:" atau baris ringkasan Akun; selain itu Ulik Silam.
+  // ---------- kanal ----------
+  // Kanal dikenali dari awalan judul dokumen varian episode (kanal.json kontrak.judulKonsep) atau baris ringkasan Akun;
+  // selain itu kanal dari baris Akun, lalu kanal bawaan.
   const barisAkun = baris.find((b) => /^\|\s*Akun\s*\|/.test(b));
   const nilaiAkun = barisAkun ? selKolom(barisAkun)[1] || '' : '';
-  const judulMalam = baris.find((b) => b.startsWith('# Konsep Ulik Malam:'));
-  const malam = !!judulMalam || /^ulik[\s-]*malam$/i.test(nilaiAkun);
-  const akun = malam ? 'ulik-malam' : 'ulik-silam';
-  if (nilaiAkun && !/^ulik[\s-]*(silam|malam)$/i.test(nilaiAkun)) masalah.push(`Akun "${nilaiAkun}" tidak sah (Ulik Silam atau Ulik Malam).`);
-  if (judulMalam && /^ulik[\s-]*silam$/i.test(nilaiAkun)) masalah.push('Judul dokumen "# Konsep Ulik Malam:" tetapi baris Akun berisi Ulik Silam.');
+  const kanalAkun = nilaiAkun ? REGISTRI.kanal.find((k) => namaRapat(k.nama) === namaRapat(nilaiAkun)) || null : null;
+  const kanalJudul = REGISTRI.kanal.find((k) => k.kontrak?.varian === 'episode' && baris.some((b) => b.startsWith(k.kontrak.judulKonsep))) || null;
+  const kanalDok = kanalJudul || kanalAkun || KANAL_BAWAAN;
+  const kontrak = kanalDok.kontrak || KANAL_CADANGAN.kontrak;
+  const malam = kontrak.varian === 'episode';
+  const akun = kanalDok.id;
+  if (nilaiAkun && !kanalAkun) masalah.push(`Akun "${nilaiAkun}" tidak sah (${REGISTRI.kanal.map((k) => k.nama).join(' atau ')}).`);
+  if (kanalJudul && kanalAkun && kanalAkun.id !== kanalJudul.id) masalah.push(`Judul dokumen "${kanalJudul.kontrak.judulKonsep}" tetapi baris Akun berisi ${kanalAkun.nama}.`);
 
   // ---------- judul & bagian wajib ----------
-  const judulDok = judulMalam
-    ? judulMalam.replace('# Konsep Ulik Malam:', '').trim()
-    : (baris.find((b) => b.startsWith('# Konsep Video POV:')) || '').replace('# Konsep Video POV:', '').trim();
-  if (!judulDok) masalah.push(malam ? 'Judul "# Konsep Ulik Malam: <Seri> - Episode <n>" tidak ada.' : 'Judul "# Konsep Video POV: <topik>" tidak ada.');
-  const KARTU = malam ? 'Kartu penutup' : 'Kartu Ulikan';
+  const judulDok = (baris.find((b) => b.startsWith(kontrak.judulKonsep)) || '').replace(kontrak.judulKonsep, '').trim();
+  if (!judulDok) masalah.push(`Judul "${kontrak.contohJudul}" tidak ada.`);
+  const KARTU = kanalDok.kartuPenutup?.nama || 'Kartu Ulikan';
   const WAJIB = [
     'Ringkasan konsep',
     'Gaya visual dan konsistensi tokoh',
@@ -208,7 +238,7 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     if (ringkasan.Episode && !em) masalah.push(`Episode "${ringkasan.Episode}" tidak berformat "<n> dari <N>".`);
     if (em && (+em[1] < 1 || +em[1] > +em[2])) masalah.push(`Episode ${em[1]} di luar rentang 1 sampai ${em[2]}.`);
     if (ringkasan.Seri || em) seri = { nama: ringkasan.Seri || '', episode: em ? +em[1] : null, total: em ? +em[2] : null };
-    if (judulMalam) {
+    if (kanalJudul) {
       const tm = judulDok.match(/^(.+?)\s+[-–]\s+Episode\s+(\d+)$/);
       if (!tm) peringatan.push('Judul dokumen tidak berformat "# Konsep Ulik Malam: <Seri> - Episode <n>".');
       else {
@@ -765,7 +795,7 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
 
   // ---------- kartu ulikan ----------
   let ulikan = null;
-  if (malam && bagian('Kartu Ulikan')) masalah.push('Ulik Malam memakai ## Kartu penutup, bukan ## Kartu Ulikan.');
+  if (malam && bagian('Kartu Ulikan')) masalah.push(`${kanalDok.nama} memakai ## ${KARTU}, bukan ## Kartu Ulikan.`);
   {
     const b = !malam && bagian('Kartu Ulikan');
     if (b) {
@@ -814,20 +844,6 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     }
   }
   if (lapisan.includes('Rekaan')) peringatan.push('Lapisan Rekaan: caption wajib menyebut bahwa kisahnya rekaan.');
-  if (malam && jenisCerita) {
-    // Kejujuran di luar cerita: baris pertama caption menyatakan jenis; "kisah nyata" hanya untuk Kisah Nyata.
-    const reJenis = new RegExp(`^${escRe(jenisCerita)}\\b`, 'i');
-    for (const c of caption) {
-      const pertama = (c.caption.split('\n').find((x) => x.trim()) || '').trim();
-      if (!reJenis.test(pertama)) peringatan.push(`Platform ${c.platform}: baris pertama caption tidak menyatakan jenis cerita (${jenisCerita}).`);
-    }
-    if (jenisCerita !== 'Kisah Nyata') {
-      const tempat = [['Judul ringkasan', ringkasan.Judul || ''], ...caption.flatMap((c) => [[`judul ${c.platform}`, c.judul || ''], [`caption ${c.platform}`, c.caption]])];
-      for (const [nama, isi] of tempat)
-        if (/kisah\s+nyata/i.test(isi)) peringatan.push(`"kisah nyata" muncul di ${nama}, padahal jenis cerita ${jenisCerita}.`);
-    }
-  }
-
   // ---------- pemetaan ----------
   let pemetaan = null;
   {
@@ -930,6 +946,13 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
       kataDialog,
     });
   }
+  // Aturan kontrak tambahan kanal (titik sambung pemeriksaKontrak).
+  const periksa = PEMERIKSA.get(akun);
+  if (periksa) {
+    const r = periksa(hasil) || {};
+    masalah.push(...(r.masalah || []));
+    peringatan.push(...(r.peringatan || []));
+  }
   return hasil;
 }
 
@@ -939,12 +962,13 @@ const mmss = (d) => `${Math.floor(d / 60)}:${String(Math.round(d % 60)).padStart
 export function ringkas(hasil) {
   const { adegan, lembarKarakter, cueMusik, sfx, ulikan, statistik, validasi } = hasil;
   const daftarValidasi = [['MASALAH', validasi.masalah], ['PERINGATAN', validasi.peringatan], ['PENYESUAIAN', validasi.penyesuaian]].flatMap(([j, d]) => [`${j}: ${d.length}`, ...d.map((x) => '  - ' + x)]);
-  if (hasil.akun === 'ulik-malam') {
+  if ('seri' in hasil) {
+    const namaKanal = REGISTRI.kanal.find((k) => k.id === hasil.akun)?.nama || hasil.akun;
     const q1 = statistik.perkiraanDetik130, q2 = statistik.perkiraanDetik125;
     const s = hasil.seri || {};
     const kp = hasil.kartuPenutup;
     return [
-      `Slug ${hasil.slug} · ${hasil.versi} · Ulik Malam · ${s.nama || '-'} episode ${s.episode ?? '?'} dari ${s.total ?? '?'} · ${hasil.jenisCerita || '-'} · kata kunci ${hasil.kataKunci || '-'}`,
+      `Slug ${hasil.slug} · ${hasil.versi} · ${namaKanal} · ${s.nama || '-'} episode ${s.episode ?? '?'} dari ${s.total ?? '?'} · ${hasil.jenisCerita || '-'} · kata kunci ${hasil.kataKunci || '-'}`,
       `${adegan.length} adegan (${statistik.jumlahBunyiKunci} bunyi kunci), ${statistik.jumlahBabak} babak, ${statistik.totalKata} kata narator, ${statistik.jumlahDialog} dialog (${statistik.kataDialog} kata), ${lembarKarakter.length} lembar karakter, ${cueMusik.length} cue, ${sfx.length} SFX`,
       `Perkiraan ${mmss(q1.narasi)}–${mmss(q2.narasi)}, dengan kartu penutup ${mmss(q1.denganMerek)}–${mmss(q2.denganMerek)} (maks. ${hasil.durasiMaksDetik == null ? '-' : mmss(hasil.durasiMaksDetik)}; kpm 130–125)`,
       `Kartu penutup: ${kp ? `${kp.jenis || '-'}, ${(kp.teks.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) || []).length} kata` : '-'} · prompt sampul: ${hasil.promptSampul ? 'ada' : '-'}`,

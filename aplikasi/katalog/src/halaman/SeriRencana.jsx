@@ -1,11 +1,11 @@
-// Rincian rencana seri dari SERI.md (rencana, grid profil, konsistensi, playlist). Saat ini diisi skill Ulik Malam;
+// Rincian rencana seri dari SERI.md (rencana, grid profil, konsistensi, playlist). Diisi skill seri kanal (kanal.json skill.seri);
 // blok yang datanya kosong tidak ditampilkan.
 import React from 'react';
 import { Player } from '@remotion/player';
 import { Sampul, KANVAS } from '../../../../paket/video/src/pemutar';
 import { useData, Salin } from '../komponen.jsx';
 
-// Alur template struktur seri (skill ulik-malam-konsep, Tahap S).
+// Alur template struktur seri (skill seri kanal, Tahap S).
 const ALUR_TEMPLATE = {
   A: ['aturan ganjil', 'aturan dilanggar', 'akibat'],
   B: ['malam pertama', 'gangguan mendekat', 'malam terakhir'],

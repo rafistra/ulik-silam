@@ -1,12 +1,13 @@
-// Token identitas per akun, diselaraskan dengan sistem desain masing-masing:
-// - Ulik Silam (tema Malam): https://claude.ai/artifact/VAzJGVmAGbxEvFpyD7jt6W (merek/ulik-silam/tokens.json, Oktober 2026).
-// - Ulik Malam (tema Pekat): https://claude.ai/artifact/Wzc74inS8u33Kv3hJMNnJf (merek/ulik-malam/tokens.json).
-// Satu-satunya sumber warna, huruf, dan ukuran di proyek ini. Kedua set berbentuk sama; pasangMerek(akun) (dipanggil
+// Token identitas per gaya video, diselaraskan dengan sistem desain kanal yang memakainya. Kanal memilih gaya lewat
+// `komponen.video` di kanal/<id>/kanal.json (siapkan.mjs mengisinya ke data.proyek.gaya):
+// - "pelita" (tema Malam): https://claude.ai/artifact/VAzJGVmAGbxEvFpyD7jt6W (merek/<kanal>/tokens.json, Oktober 2026).
+// - "nyala-pucat" (tema Pekat): https://claude.ai/artifact/Wzc74inS8u33Kv3hJMNnJf.
+// Satu-satunya sumber warna, huruf, dan ukuran di proyek ini. Kedua set berbentuk sama; pasangMerek(gaya) (dipanggil
 // pertama di pasangData) mengganti ekspor `let` di bawah. Komponen membaca token saat render (WARNA.tinta di dalam
 // komponen atau fungsi); jangan menyalinnya ke konstanta tingkat modul, karena salinan itu tidak ikut berganti akun.
 import type { CSSProperties } from 'react';
 
-export type Akun = 'ulik-silam' | 'ulik-malam';
+export type Gaya = 'pelita' | 'nyala-pucat';
 
 type NamaTipe = 'judulSampul' | 'kutipan' | 'subtitle' | 'isi' | 'label' | 'labelSeri' | 'keterangan';
 type Tipe = CSSProperties & { fontFamily: string; fontSize: number; lineHeight: string };
@@ -156,7 +157,7 @@ const HURUF_MALAM = {
   sans: '"Archivo", system-ui, -apple-system, "Segoe UI", sans-serif',
 };
 
-/** Ulik Malam (tema Pekat), dari merek/ulik-malam/tokens.json. */
+/** Gaya nyala-pucat (tema Pekat), dari tokens.json merek kanal yang memakainya. */
 export const MEREK_MALAM: Merek = {
   WARNA: {
     latar: '#0C0D10',
@@ -223,9 +224,10 @@ export const MEREK_MALAM: Merek = {
   EFEK: { BUTIRAN_FILM: 0.06 / BUTIRAN_PER_KUAT, TEPI_GELAP: 0.85 },
 };
 
-const SEMUA_MEREK: Record<Akun, Merek> = { 'ulik-silam': MEREK_SILAM, 'ulik-malam': MEREK_MALAM };
+const SEMUA_MEREK: Record<Gaya, Merek> = { pelita: MEREK_SILAM, 'nyala-pucat': MEREK_MALAM };
+export const GAYA_BAWAAN: Gaya = 'pelita';
 
-export let AKUN: Akun = 'ulik-silam';
+export let GAYA: Gaya = GAYA_BAWAAN;
 export let WARNA = MEREK_SILAM.WARNA;
 export let CAHAYA = MEREK_SILAM.CAHAYA;
 export let CAHAYA_FILTER = MEREK_SILAM.CAHAYA_FILTER;
@@ -237,17 +239,17 @@ export let ADEGAN = MEREK_SILAM.ADEGAN;
 export let KARTU = MEREK_SILAM.KARTU;
 export let EFEK_MEREK = MEREK_SILAM.EFEK;
 
-/** Token satu akun tanpa memasangnya. */
-export function merekAkun(akun: string | null | undefined): Merek {
-  const m = SEMUA_MEREK[(akun || 'ulik-silam') as Akun];
-  if (!m) throw new Error(`Akun merek tidak dikenal: ${akun} (sah: ${Object.keys(SEMUA_MEREK).join(', ')})`);
+/** Token satu gaya tanpa memasangnya. */
+export function merekGaya(gaya: string | null | undefined): Merek {
+  const m = SEMUA_MEREK[(gaya || GAYA_BAWAAN) as Gaya];
+  if (!m) throw new Error(`Gaya video tidak dikenal: ${gaya} (sah: ${Object.keys(SEMUA_MEREK).join(', ')})`);
   return m;
 }
 
-/** Pasang token akun; tanpa akun = Ulik Silam. Akun tidak dikenal = galat, bukan diam-diam jatuh ke Ulik Silam. */
-export function pasangMerek(akun?: string | null) {
-  const m = merekAkun(akun);
-  AKUN = (akun || 'ulik-silam') as Akun;
+/** Pasang token gaya; tanpa gaya = gaya bawaan. Gaya tidak dikenal = galat, bukan diam-diam jatuh ke bawaan. */
+export function pasangMerek(gaya?: string | null) {
+  const m = merekGaya(gaya);
+  GAYA = (gaya || GAYA_BAWAAN) as Gaya;
   WARNA = m.WARNA;
   CAHAYA = m.CAHAYA;
   CAHAYA_FILTER = m.CAHAYA_FILTER;

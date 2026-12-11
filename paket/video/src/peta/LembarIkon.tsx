@@ -10,7 +10,7 @@ import { muatFont } from '../lib/font';
 
 export const LembarIkon: React.FC<{ data: DataVideo }> = ({ data }) => {
   pasangData(data);
-  muatFont(data.basisFont, data.proyek.akun);
+  muatFont(data.basisFont, data.proyek.gaya);
   const nomor = Object.keys(DATA_PETA)[0];
   const w = ((WARNA_PETA as Record<string, unknown>)[nomor ?? ''] ?? Object.values(WARNA_PETA)[0]) as WarnaPeta;
   const dipakai = new Set(Object.values(DATA_PETA).flatMap((d) => d.titik.map((t) => t.ikon.replace(/^umum:/, ''))).concat('pohon'));

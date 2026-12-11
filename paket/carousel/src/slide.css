@@ -1,4 +1,4 @@
-/* Templat slide carousel Ulik Silam. Warna dari variabel --c-* (merek/ulik-silam/tokens.json, lihat token.js). */
+/* Templat slide carousel. Warna dan huruf dari variabel --c-* dan --cs-* (tokens.json merek kanal, lihat token.js). */
 .cs-slide { position: absolute; inset: 0; overflow: hidden; background: var(--c-latar); color: var(--c-tinta); font-family: var(--cs-sans); font-weight: 500; }
 .cs-slide p, .cs-slide h3 { margin: 0; }
 .cs-slide .cs-serif { font-family: var(--cs-serif); font-weight: 600; font-feature-settings: 'lnum' 1; }

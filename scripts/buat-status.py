@@ -6,25 +6,35 @@ Pemakaian:
 
 STATUS.md jangan diedit manual: ubah tahap di proyek.yaml (atau lewat katalog), lalu jalankan skrip ini.
 Ringkasan tahap dan batas (2 proyek di Aset dan di Rakit & render) dihitung gabungan semua akun;
-daftar proyek dikelompokkan per akun (kolom `akun` di proyek.yaml, bawaan ulik-silam). Akun tanpa proyek tidak ditampilkan.
-Bagian Ulik Malam menampilkan seri dan episode (seri/<slug-seri>/seri.yaml, kolom `seri` dan `episode` di proyek.yaml),
-termasuk seri di seri/ yang belum punya proyek episode.
+daftar proyek dikelompokkan per kanal (kolom `akun` di proyek.yaml, kosong = kanal bawaan; daftar kanal dari
+kanal/*/kanal.json lewat scripts/kanal.py). Kanal tanpa proyek tidak ditampilkan.
+Kanal berkontrak episode (kanal.json kontrak.varian) menampilkan seri dan episode (seri/<slug-seri>/seri.yaml, kolom
+`seri` dan `episode` di proyek.yaml), termasuk seri di seri/ yang belum punya proyek episode.
 """
 import datetime
 import glob
 import json
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kanal  # noqa: E402
 
 TAHAP = ["Bank ide", "Brief", "Naskah terverifikasi", "Aset", "Rakit & render", "Tayang", "Evaluasi"]
 BATAS = {"Aset": 2, "Rakit & render": 2}  # dihitung gabungan untuk semua akun
-AKUN = ["ulik-silam", "ulik-malam"]
-NAMA_AKUN = {"ulik-silam": "Ulik Silam", "ulik-malam": "Ulik Malam"}
+AKUN = kanal.ID
+NAMA_AKUN = kanal.NAMA
 
 
 def akun(p):
-    """Akun proyek; tanpa kolom akun berarti ulik-silam."""
-    return p.get("akun") or "ulik-silam"
+    """Kanal proyek; tanpa kolom akun berarti kanal bawaan."""
+    return p.get("akun") or kanal.BAWAAN
+
+
+def episode(a):
+    """Kanal berkontrak episode: tabel memakai kolom Seri dan bagian Seri."""
+    return kanal.varian(a) == "episode"
 
 
 def gabungan(p):
@@ -34,7 +44,7 @@ def gabungan(p):
 
 def label_gabungan(p):
     n = len(p.get("bagian") or [])
-    return f"Gabungan · {n} " + ("episode" if akun(p) == "ulik-malam" else "bagian")
+    return f"Gabungan · {n} " + kanal.satuan_gabungan(akun(p))
 
 
 def baca(path):
@@ -55,7 +65,7 @@ def baca(path):
 
 
 def baca_seri(akar):
-    """Seri Ulik Malam dari seri/<slug>/seri.yaml, berkunci slug."""
+    """Seri dari seri/<slug>/seri.yaml, berkunci slug."""
     hasil = {}
     for f in sorted(glob.glob(os.path.join(akar, "seri", "*", "seri.yaml"))):
         slug = os.path.basename(os.path.dirname(f))
@@ -78,7 +88,7 @@ def cari_seri(seri, kunci):
 
 
 def label_seri(p, seri):
-    """`Nama Seri · Ep n/N` untuk tabel Ulik Malam."""
+    """`Nama Seri · Ep n/N` untuk tabel kanal berkontrak episode."""
     s = cari_seri(seri, p.get("seri"))
     nama = s["nama"] if s else (p.get("seri") or "")
     if not nama:
@@ -93,7 +103,7 @@ def main():
     proyek = [baca(p) for p in sorted(glob.glob(os.path.join(akar, "proyek", "*", "proyek.yaml")))]
     seri = baca_seri(akar)
     out = [
-        "# Papan produksi Ulik Silam",
+        "# Papan produksi " + NAMA_AKUN.get(kanal.BAWAAN, ""),
         "",
         "Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.",
         "",
@@ -111,28 +121,28 @@ def main():
     akun_ada = AKUN + sorted({akun(p) for p in proyek} - set(AKUN))
     for a in akun_ada:
         milik = [p for p in proyek if akun(p) == a]
-        if not milik and not (a == "ulik-malam" and seri):
+        if not milik and not (episode(a) and seri):
             continue
         out += ["", f"## {NAMA_AKUN.get(a, a)}"]
-        if a == "ulik-malam" and seri:
+        if episode(a) and seri:
             out += ["", "### Seri", "", "| Seri | Jenis | Template | Episode berproyek | Status |", "| --- | --- | --- | --- | --- |"]
             for s in seri.values():
                 ep = sorted(p.get("episode") for p in milik if cari_seri(seri, p.get("seri")) is s and isinstance(p.get("episode"), int))
                 ada = ", ".join(str(n) for n in ep) if ep else "belum ada"
                 out.append(f"| {s['nama']} (`seri/{s['slug']}`) | {s.get('jenis') or '-'} | {s.get('template') or '-'} | {ada} dari {s.get('jumlah') or '?'} | {s.get('status') or '-'} |")
-        kolom = "Seri" if a == "ulik-malam" else "Lapisan"
+        kolom = "Seri" if episode(a) else "Lapisan"
         for t in TAHAP:
             isi = [p for p in milik if p.get("tahap") == t]
             if not isi:
                 continue
             isi.sort(key=lambda p: str(p.get("tanggal_render") or ""), reverse=True)
             isi.sort(key=lambda p: p.get("prioritas") if isinstance(p.get("prioritas"), int) else 99)
-            if a == "ulik-malam":
+            if episode(a):
                 # per seri, lalu nomor episode
                 isi.sort(key=lambda p: (label_seri(p, seri).split(" · ")[0], p.get("episode") if isinstance(p.get("episode"), int) else 99))
             out += ["", f"### {t}", "", f"| Proyek | Judul | Format | {kolom} | Render | Views TikTok | Views Shorts |", "| --- | --- | --- | --- | --- | --- | --- |"]
             for p in isi:
-                lap = label_gabungan(p) if gabungan(p) else label_seri(p, seri) if a == "ulik-malam" else ", ".join(p.get("lapisan") or [])
+                lap = label_gabungan(p) if gabungan(p) else label_seri(p, seri) if episode(a) else ", ".join(p.get("lapisan") or [])
                 vt = (p.get("metrik_tiktok") or {}).get("views") if isinstance(p.get("metrik_tiktok"), dict) else None
                 vs = (p.get("metrik_shorts") or {}).get("views") if isinstance(p.get("metrik_shorts"), dict) else None
                 f = lambda v: f"{v:,}".replace(",", ".") if isinstance(v, int) else "-"

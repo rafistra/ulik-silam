@@ -88,7 +88,7 @@ export function daftarSeri() {
   return data.slugSeri().map((s) => ringkas(s, proyek));
 }
 
-/** Rincian seri: ringkasan umum plus isi SERI.md dan pemeriksaan lama (Ulik Malam) bila ada. */
+/** Rincian seri: ringkasan umum plus isi SERI.md dan pemeriksaan lama bila ada. */
 export function detailSeri(slug) {
   if (!data.slugSeri().includes(slug)) return null;
   const r = ringkas(slug, data.daftarProyek());

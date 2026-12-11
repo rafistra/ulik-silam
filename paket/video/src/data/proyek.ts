@@ -1,13 +1,15 @@
 // Data proyek yang sedang dirender. Diisi saat render lewat pasangData() (src/data/pasang.ts) dari props;
 // isinya disiapkan paket/video/siapkan.mjs dari KONSEP.md, setelan.json, dan berkas aset.
-import type { Akun, NamaLapisan } from '../lib/merek';
+import type { Gaya, NamaLapisan } from '../lib/merek';
 import type { Gabungan } from '../lib/gabungan';
 
 export type JenisCerita = 'Legenda' | 'Urban Legend' | 'Kisah Nyata' | 'Rekaan';
 
 export interface DataProyek {
-  /** Akun pemilik (`akun` di proyek.yaml, cadangan baris Akun di KONSEP.md); menentukan merek lewat pasangMerek(). */
-  akun: Akun;
+  /** Kanal pemilik (`akun` di proyek.yaml, cadangan baris Akun di KONSEP.md). */
+  akun: string;
+  /** Gaya video kanal (`komponen.video` di kanal.json); menentukan merek lewat pasangMerek(). */
+  gaya: Gaya;
   judul: string;
   /** Judul di sampul: baris "Judul di layar sampul" di bagian caption KONSEP.md bila ada, selain itu judul. */
   judulSampul: string;

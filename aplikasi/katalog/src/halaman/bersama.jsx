@@ -1,9 +1,12 @@
 // Bagian halaman proyek yang dipakai video dan carousel.
 import React, { useEffect, useState } from 'react';
 import { kirim, toast, DaftarLapisan, JenisCerita, labelSeri } from '../komponen.jsx';
+import { useKanal } from '../kanal.jsx';
 
 /** Remah, judul, dan chip proyek. */
 export function JudulProyek({ slug, meta: m, konsep: k }) {
+  // Varian kontrak episode (kanal.json kontrak.varian): jenis cerita dan label seri menggantikan lapisan.
+  const episode = useKanal().cari(m.akun)?.kontrak?.varian === 'episode';
   return (
     <div className="judul-hal">
       <div>
@@ -11,7 +14,7 @@ export function JudulProyek({ slug, meta: m, konsep: k }) {
           <a href="#/katalog">Katalog</a> <span className="redup">/ {slug}</span>
         </p>
         <h1>{m.judul || k?.judul}</h1>
-        {(m.akun || 'ulik-silam') === 'ulik-malam' ? (
+        {episode ? (
           <div className="baris-chip" style={{ alignItems: 'center' }}>
             <JenisCerita nama={k?.jenisCerita} />
             {k?.seri && (

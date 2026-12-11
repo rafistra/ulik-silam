@@ -7,6 +7,7 @@ import KonsepCarousel from './Carousel.jsx';
 import RapikanAset from './RapikanAset.jsx';
 import AlatProyek from './AlatProyek.jsx';
 import { TombolSalin } from '../ui.jsx';
+import { useKanal } from '../kanal.jsx';
 import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, BATAS_SKALA } from '../../../../paket/video/src/pemutar';
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
 
@@ -19,8 +20,10 @@ const MediaIlustrasi = ({ src, alt = '', lazy = true }) =>
     <img src={src} alt={alt} loading={lazy ? 'lazy' : undefined} />
   );
 
-// Ulik Malam: kartu penutup Bersambung atau Jejak menggantikan kartu Ulikan.
-const adalahMalam = (data) => data.akun === 'ulik-malam';
+/** Kanal proyek dari registri (kolom akun proyek). */
+const useKanalProyek = (data) => useKanal().cari(data.akun);
+// Varian kontrak episode (kanal.json kontrak.varian): seri, jenis cerita, dialog tokoh, dan pakem jenis.
+const varianEpisode = (kanal) => kanal?.kontrak?.varian === 'episode';
 const detik = (w) => {
   const m = (w || '').match(/(\d+):(\d{2})/);
   return m ? +m[1] * 60 + +m[2] : null;
@@ -75,6 +78,7 @@ function KonsepGabungan({ data, info, muatUlang }) {
 }
 
 function KonsepVideo({ slug, tab, data, info, muatUlang }) {
+  const kanal = useKanalProyek(data);
   const [aktif, setAktif] = useState(1);
   const [pilihMode, setMode] = useState(null);
   const videoRef = useRef(null);
@@ -103,7 +107,7 @@ function KonsepVideo({ slug, tab, data, info, muatUlang }) {
       {tab === 'naskah' && <Naskah data={data} aktif={aktif} lompat={lompat} />}
       {tab === 'lembar' && <Lembar data={data} />}
       {tab === 'audio' && <Audio data={data} />}
-      {tab === 'penutup' && (adalahMalam(data) ? <KartuPenutup data={data} /> : <Ulikan k={k} />)}
+      {tab === 'penutup' && (kanal?.komponen?.kartuPenutup === 'bersambung-jejak' ? <KartuPenutup data={data} kanal={kanal} /> : <Ulikan k={k} />)}
       {tab === 'verifikasi' && <Verifikasi data={data} />}
       {tab === 'aset' && <Aset data={data} info={info} lompat={lompat} muatUlang={muatUlang} />}
       {tab === 'render' && <Render data={data} dataVideo={dataVideo?.data} />}
@@ -205,7 +209,7 @@ export function RingkasanKonsep({ data }) {
         <div>
           <span className="label">Perkiraan durasi</span>
           <b>
-            {/* Ulik Silam memakai 130–135 kpm; Ulik Malam 125–130 kpm (lebih lambat). */}
+            {/* Varian pov memakai 130–135 kpm; varian episode 125–130 kpm (lebih lambat). */}
             {mmss((st.perkiraanDetik135 || st.perkiraanDetik130).denganMerek)}–{mmss((st.perkiraanDetik135 ? st.perkiraanDetik130 : st.perkiraanDetik125 || st.perkiraanDetik130).denganMerek)}
           </b>
           <span className="redup kecil">maks. {mmss(k.durasiMaksDetik || 180)}</span>
@@ -230,7 +234,7 @@ export function RingkasanKonsep({ data }) {
         )}
       </div>
 
-      {adalahMalam(data) && <BlokSeri data={data} />}
+      {varianEpisode(kanal) && <BlokSeri data={data} />}
 
       <div className="blok">
         <h2 className="label">Ringkasan konsep</h2>
@@ -562,6 +566,7 @@ function Lembar({ data }) {
 
 // ---------- Audio ----------
 function Audio({ data }) {
+  const kanal = useKanalProyek(data);
   const k = data.konsep;
   const s = k.suara || {};
   return (
@@ -573,7 +578,7 @@ function Audio({ data }) {
         </p>
         {s.arahan && <p>{s.arahan}</p>}
       </div>
-      {adalahMalam(data) && <DialogTokoh data={data} />}
+      {varianEpisode(kanal) && <DialogTokoh data={data} />}
       {Object.entries(k.namaBabak).map(([n, nama]) => (
         <div key={n} className="blok">
           <h2 className="label">
@@ -620,7 +625,7 @@ function Audio({ data }) {
           </div>
         ))}
         <p className="kecil redup">Adegan hening: {k.adeganHening?.length ? k.adeganHening.join(', ') : '-'}</p>
-        {adalahMalam(data) && (
+        {varianEpisode(kanal) && (
           <p className="kecil">
             <b>Motif bunyi seri:</b> {k.ringkasan?.['Motif bunyi'] || '-'}
             {k.adegan.some((a) => a.bunyiKunci) && <span className="redup"> · adegan bunyi kunci {k.adegan.filter((a) => a.bunyiKunci).map((a) => a.nomor).join(', ')}</span>}
@@ -731,11 +736,11 @@ function Ulikan({ k }) {
   );
 }
 
-// ---------- Kartu penutup & caption (Ulik Malam) ----------
+// ---------- Kartu penutup Bersambung/Jejak & caption ----------
 const norm = (t) => (t || '').toString().toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
 
 /** Pratinjau kartu Bersambung atau Jejak, lalu caption dengan cek baris pertama menyatakan jenis cerita. */
-function KartuPenutup({ data }) {
+function KartuPenutup({ data, kanal }) {
   const k = data.konsep;
   const kp = k.kartuPenutup;
   const seri = k.seri;
@@ -751,7 +756,7 @@ function KartuPenutup({ data }) {
           <p className="teks">{kp.teks}</p>
           {kp.jenis === 'Jejak' && kp.sumber && kp.sumber !== '-' && <p className="redup kecil">{kp.sumber}</p>}
           <p className="nama-seri">{seri?.nama}</p>
-          <img src="/media/merek/ulik-malam/logo/nyala-pucat-tulang.svg" alt="" width="48" height="48" className="pendar-mata" />
+          {kanal?.logo?.gelap && <img src={kanal.logo.gelap} alt="" width="48" height="48" className="pendar-mata" />}
         </div>
       ) : (
         <p className="kosong">Kartu penutup belum diisi.</p>
@@ -767,10 +772,11 @@ function KartuPenutup({ data }) {
 
 // ---------- Verifikasi ----------
 function Verifikasi({ data }) {
+  const kanal = useKanalProyek(data);
   const v = data.konsep.validasi;
   return (
     <>
-      {adalahMalam(data) && <PakemJenis k={data.konsep} />}
+      {varianEpisode(kanal) && <PakemJenis k={data.konsep} />}
       {data.catatanGenre ? (
         <div className="blok md" dangerouslySetInnerHTML={{ __html: marked.parse(data.catatanGenre) }} />
       ) : (

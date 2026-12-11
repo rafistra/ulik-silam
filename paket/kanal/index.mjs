@@ -5,7 +5,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const AKAR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+// ULIK_AKAR menimpa akar repo (dipakai uji kanal baru dengan folder sementara berisi kanal/ dan merek/).
+export const AKAR = process.env.ULIK_AKAR ? path.resolve(process.env.ULIK_AKAR) : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
 const WAJIB = ['id', 'nama', 'urutan', 'tema', 'taksonomi', 'sebutanBagian', 'seri', 'skill'];
 const POLA_ID = /^[a-z0-9-]+$/;

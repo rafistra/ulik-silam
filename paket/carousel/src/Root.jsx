@@ -4,30 +4,25 @@ import { AbsoluteFill, Composition, Img, staticFile, useCurrentFrame } from 'rem
 import { loadFont } from '@remotion/fonts';
 import { Slide, LembarKontak, PLATFORM } from './Slide.jsx';
 
-const FONT = [
-  ['Cormorant Garamond', 'cormorant-garamond-latin-500-normal.woff2', '500', 'normal'],
-  ['Cormorant Garamond', 'cormorant-garamond-latin-600-normal.woff2', '600', 'normal'],
-  ['Cormorant Garamond', 'cormorant-garamond-latin-500-italic.woff2', '500', 'italic'],
-  ['Plus Jakarta Sans', 'plus-jakarta-sans-latin-500-normal.woff2', '500', 'normal'],
-  ['Plus Jakarta Sans', 'plus-jakarta-sans-latin-700-normal.woff2', '700', 'normal'],
-  ['Plus Jakarta Sans', 'plus-jakarta-sans-latin-800-normal.woff2', '800', 'normal'],
-];
+// Font dan logo kanal proyek dari data.merek (siapkan.mjs: merekCarousel), disalin ke font/ dan merek/ aset proyek.
 let font = null;
-const muatFont = () => (font ??= Promise.all(FONT.map(([family, f, weight, style]) => loadFont({ family, url: staticFile(`font/${f}`), weight, style, format: 'woff2' }))));
-
-const media = {
+const muatFont = (daftar) => (font ??= Promise.all(daftar.map((x) => loadFont({ family: x.family, url: staticFile(`font/${x.berkas}`), weight: x.weight, style: x.style, format: 'woff2' }))));
+const mediaDari = (merek) => ({
   url: (rel) => staticFile(rel),
   Img,
+  nama: merek.nama,
+  akar: merek.akar,
   get tanda() {
-    return staticFile('merek/mata-nyala.svg');
+    return staticFile(`merek/${merek.logo.tanda}`);
   },
   get wordmark() {
-    return staticFile('merek/wordmark-krem.svg');
+    return staticFile(`merek/${merek.logo.wordmark}`);
   },
-};
+});
 
 function Carousel({ data, platform, draf }) {
-  muatFont();
+  muatFont(data.merek.font);
+  const media = mediaDari(data.merek);
   const f = useCurrentFrame();
   const c = data.carousel;
   const s = c.slide[f];
@@ -44,7 +39,7 @@ function Carousel({ data, platform, draf }) {
 
 const metadata = async ({ props }) => {
   if (!props.data) throw new Error('Data carousel belum dikirim. Jalankan lewat: npm run carousel -- <slug>');
-  await muatFont();
+  await muatFont(props.data.merek.font);
   const P = PLATFORM[props.platform] || PLATFORM.tiktok;
   return { width: P.w, height: P.h, durationInFrames: props.data.carousel.slide.length + 1, fps: 1 };
 };

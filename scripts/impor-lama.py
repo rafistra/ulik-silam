@@ -7,7 +7,7 @@ Pemakaian:
 Yang dilakukan, untuk setiap subfolder yang punya KONSEP.md:
 - menyalin KONSEP.md dan konsep.json ke proyek/<slug>/ (menimpa salinan lama di repo);
 - membuat proyek/<slug>/proyek.yaml bila belum ada (yang sudah ada tidak disentuh); kolom akun diisi dari
-  baris Akun ("Ulik Malam" -> ulik-malam) atau judul Ulik Malam, dan tidak ditulis bila keduanya tidak ada.
+  baris Akun (nama kanal -> id, lihat scripts/kanal.py) atau awalan judul kanal berkontrak episode, dan tidak ditulis bila keduanya tidak ada.
 
 Folder lama tidak diubah sama sekali. Aset dan render tetap di sana.
 """
@@ -18,6 +18,9 @@ import os
 import re
 import shutil
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kanal  # noqa: E402
 
 
 def ambil(md, kunci):
@@ -33,18 +36,8 @@ def daftar(xs):
     return "[" + ", ".join(q(x) for x in xs) + "]"
 
 
-AKUN_SAH = ["ulik-silam", "ulik-malam"]
-
-
-def tebak_akun(md):
-    """Akun dari baris Akun di Ringkasan konsep ("Ulik Malam" -> ulik-malam), cadangannya judul
-    "# Konsep Ulik Malam:". None bila keduanya tidak ada (proyek.yaml tanpa akun = ulik-silam)."""
-    a = ambil(md, "Akun")
-    if a:
-        return re.sub(r"\s+", "-", a.strip().lower())
-    if re.search(r"^# Konsep Ulik Malam:", md, re.M):
-        return "ulik-malam"
-    return None
+AKUN_SAH = kanal.ID
+tebak_akun = kanal.akun_dari_konsep
 
 
 def tebak_format(slug):
@@ -117,7 +110,7 @@ def main():
         lembar = re.findall(r"\*\*Lembar karakter · (.+?)\*\*", md)
         adegan = len(re.findall(r"^\|\s*\d+\s*\|\s*\d+:\d\d", md, re.M))
         render, tgl = render_final(folder)
-        judul = ambil(md, "Judul") or re.sub(r"^# (Konsep Video POV: |Konsep Ulik Malam: )?", "", (re.search(r"^# .*$", md, re.M) or [""])[0])
+        judul = ambil(md, "Judul") or re.sub(r"^# (" + "|".join(re.escape(j) + " " for j in kanal.judul_konsep()) + ")?", "", (re.search(r"^# .*$", md, re.M) or [""])[0])
         baris = [
             f"judul: {q(judul)}",
             f"slug: {slug}",

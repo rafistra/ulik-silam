@@ -1,4 +1,4 @@
-// Membaca repo Ulik Silam: proyek.yaml, KONSEP.md (lewat urai-konsep), CAROUSEL.md (lewat urai-carousel), kartu pustaka, dan berkas aset.
+// Membaca repo: proyek.yaml, KONSEP.md (lewat urai-konsep), CAROUSEL.md (lewat urai-carousel), kartu pustaka, dan berkas aset.
 // Katalog hanya menulis proyek.yaml (tahap, prioritas, catatan) dan status kartu pustaka.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { uraiKonsep } from '../../../paket/urai-konsep/index.mjs';
 import { uraiCarousel } from '../../../paket/urai-carousel/index.mjs';
 import { rinciValidasi } from '../../../paket/urai-konsep/rincian.mjs';
-import { siapkanCarousel } from '../../../paket/carousel/siapkan.mjs';
+import { siapkanCarousel, merekCarousel } from '../../../paket/carousel/siapkan.mjs';
 import { cariKanal, kanalBawaan } from './kanal.mjs';
 import { daftarSlot, cocokkan } from './cocok.mjs';
 import { pindaiFolder, rencanakan, terapkan, urungkan, abaikan, adaUrungkan } from './rapikan.mjs';
@@ -214,7 +214,7 @@ export function asetProyek(slug, meta, k) {
   const sfx = {};
   for (const x of k?.sfx || []) sfx[x.nomor] = cariDi(sumber, 'sfx', new RegExp(`^sfx-0*${x.nomor}-.*${AUDIO.source}`, 'i'));
   const sampul = cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i);
-  // Ulik Malam: rekaman dialog per kalimat di narasi/dialog/adegan-NN-K.* (K = urutan dialog di adegan itu).
+  // Varian kontrak episode: rekaman dialog per kalimat di narasi/dialog/adegan-NN-K.* (K = urutan dialog di adegan itu).
   const dialog = {};
   for (const a of k?.adegan || []) {
     (a.dialog || []).forEach((_, i) => {
@@ -248,6 +248,13 @@ export function asetProyek(slug, meta, k) {
     ...(Object.keys(dialog).length ? { dialog: hitung(dialog) } : {}),
   };
   return { adegan, babak, musik, sfx, sampul, dialog, waktuDialog, lembar, render, kelengkapan, adaFolder: sumber.length > 0 };
+}
+
+/** Merek carousel kanal dengan URL katalog (logo dari /media/merek/<kanal>/logo). */
+function merekKatalog(akun) {
+  const m = merekCarousel(akun);
+  const url = (f) => `/media/merek/${m.kanal}/logo/${encodeURIComponent(f)}`;
+  return { nama: m.nama, akar: m.akar, tanda: url(m.logo.tanda), wordmark: url(m.logo.wordmark) };
 }
 
 /** Berkas per slide carousel: ilustrasi/slide-XX, arsip/slide-XX, render/tiktok/NN.png, render/instagram/NN.png. */
@@ -390,7 +397,7 @@ export function slugProyek() {
 
 /**
  * Akun proyek: kolom akun di proyek.yaml lebih dulu, cadangan akun hasil urai KONSEP.md (sudah tersimpan per mtime),
- * bawaan ulik-silam. Aturannya sama dengan paket/video/siapkan.mjs. Hanya diubah di yaml, tidak lewat PATCH katalog.
+ * lalu kanal bawaan. Aturannya sama dengan paket/video/siapkan.mjs. Hanya diubah di yaml, tidak lewat PATCH katalog.
  */
 export function akunProyek(meta, k = null) {
   return meta.akun || k?.akun || kanalBawaan()?.id;
@@ -429,7 +436,7 @@ export function daftarProyek() {
       : cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i) || cariDi(sumber, 'ilustrasi', /^adegan-01\.(png|jpe?g|webp)$/i);
     const akun = akunProyek(meta, k);
     const kn = cariKanal(akun);
-    const malam = akun === 'ulik-malam';
+    const episode = kn?.kontrak?.varian === 'episode';
     const tax = kn?.taksonomi?.kunci;
     const nilaiTax = tax ? meta[tax] ?? k?.[tax] ?? c?.[tax] : null;
     const mt = meta.metrik_tiktok?.views || 0;
@@ -465,8 +472,8 @@ export function daftarProyek() {
       tokoh: (k?.lembarKarakter || []).map((l) => l.nama),
       gambar,
       masalah: (c || k)?.validasi?.masalah?.length || 0,
-      // Ulik Malam: seri, episode, jenis cerita, kata kunci, dan sampul render terakhir (untuk kartu Papan).
-      ...(malam ? ringkasMalam(slug, meta, k, sumber) : {}),
+      // Varian kontrak episode: seri, episode, jenis cerita, kata kunci, dan sampul render terakhir (untuk kartu proyek).
+      ...(episode ? ringkasEpisode(slug, meta, k, sumber) : {}),
     };
   });
 }
@@ -509,7 +516,7 @@ function sampulRender(sumber) {
   return null;
 }
 
-function ringkasMalam(slug, meta, k, sumber) {
+function ringkasEpisode(slug, meta, k, sumber) {
   // seri di proyek.yaml = slug folder seri/; nama seri (data lama) juga dikenali.
   const s = cariSeri(meta.seri || k?.seri?.nama);
   return {
@@ -543,6 +550,7 @@ export function detailProyek(slug) {
       jenis: 'carousel',
       konsep: null,
       carousel: c,
+      merekCarousel: merekKatalog(akunProyek(meta)),
       aset: asetCarousel(slug, meta, c),
       catatanGenre: cc ? bagianMentah(cc.teks, 'Catatan genre') : '',
       sumberMd: cc ? bagianMentah(cc.teks, 'Sumber') : '',
@@ -586,7 +594,7 @@ export function detailProyek(slug) {
   };
 }
 
-// ---------- seri Ulik Malam (seri/<slug>/SERI.md dan seri.yaml) ----------
+// ---------- seri (seri/<slug>/SERI.md dan seri.yaml) ----------
 const DIR_SERI = () => path.join(AKAR, 'seri');
 export function slugSeri() {
   const dir = DIR_SERI();
@@ -660,16 +668,6 @@ function tokohBakuKonsep(teks) {
 }
 
 const normTeks = (s) => (s || '').toString().toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
-
-/** Ringkasan semua seri (untuk menu Seri dan kartu ide di Papan). */
-export function daftarSeri() {
-  const proyek = daftarProyek().filter((p) => p.akun === 'ulik-malam');
-  return slugSeri().map((slug) => {
-    const m = metaSeri(slug);
-    const ep = proyek.filter((p) => p.seri === slug);
-    return { slug, nama: m.nama, jenis: m.jenis || '', template: m.template || '', jumlah: m.jumlah || null, status: m.status || '', episodeAda: ep.length, tahap: ep.map((p) => p.tahap) };
-  });
-}
 
 export function detailSeri(slug) {
   if (!slugSeri().includes(slug)) return null;
@@ -783,47 +781,7 @@ export function periksaSeri(m, seriMd, episode) {
   return hasil;
 }
 
-/** Buat proyek/<slug>/proyek.yaml tahap Bank ide untuk episode berikutnya yang belum punya proyek. */
-export function episodeBaru(slugS) {
-  const d = detailSeri(slugS);
-  if (!d) throw new Error('Seri tidak ditemukan');
-  const ada = new Set(d.episode.map((e) => e.nomor));
-  const jumlah = d.jumlah || d.petaEpisode.length;
-  let n = 1;
-  while (ada.has(n)) n++;
-  if (jumlah && n > jumlah) throw new Error(`Semua ${jumlah} episode seri ${d.nama} sudah punya proyek.`);
-  const peta = d.petaEpisode.find((p) => p.nomor === n) || {};
-  const slug = ['malam', slugS, n, slugNama(peta.kataKunci || '')].filter((x) => x !== '').join('-');
-  const dir = path.join(AKAR, 'proyek', slug);
-  if (fs.existsSync(dir)) throw new Error(`proyek/${slug} sudah ada.`);
-  const q = (v) => JSON.stringify(v ?? '');
-  const baris = [
-    `judul: ${q(peta.judul || `${d.nama} - Episode ${n}`)}`,
-    `slug: ${slug}`,
-    'akun: ulik-malam',
-    `format: ${/pov/i.test(d.sudutPandang || '') ? 'POV' : 'Narasi'}`,
-    'lapisan: []',
-    `latar: ${q(d.rencana?.Latar || '')}`,
-    `seri: ${slugS}`,
-    `episode: ${n}`,
-    'tahap: Bank ide',
-    'prioritas: null',
-    'platform: ["TikTok", "YouTube Shorts"]',
-    'versi_konsep: ""',
-    'merek: null',
-    'render: ""',
-    'tanggal_render: null',
-    'tanggal_tayang: null',
-    'tautan: {tiktok: null, shorts: null}',
-    `asal_ide: ${q(`seri/${slugS}/SERI.md`)}`,
-    `catatan: ${q(`Episode ${n} dari ${jumlah || '?'} seri ${d.nama}; dibuat dari katalog. ${peta.isi ? `Isi: ${peta.isi}.` : ''}`.trim())}`,
-  ];
-  fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, 'proyek.yaml'), baris.join('\n') + '\n');
-  return { slug, episode: n, status: perbaruiStatus() };
-}
-
-/** Peta kail dari "### Peta kail" (tabel | Detik | Kail | Adegan | Isi |) di KONSEP.md Ulik Malam. */
+/** Peta kail dari "### Peta kail" (tabel | Detik | Kail | Adegan | Isi |) di KONSEP.md varian episode. */
 function petaKail(teks) {
   if (!teks) return [];
   const t = teks.replace(/\r\n/g, '\n');
@@ -875,7 +833,7 @@ export function pathMedia(urlPath) {
     if (!dir || !['public', 'out'].includes(bagian[2])) return null;
     return path.join(dir, ...bagian.slice(2));
   }
-  // /media/merek/<akun>/..., atau URL lama tanpa akun (/media/merek/font/...) = merek Ulik Silam.
+  // /media/merek/<kanal>/..., atau URL lama tanpa kanal (/media/merek/font/...) = merek kanal bawaan.
   if (bagian[0] === 'merek') {
     if (cariKanal(bagian[1])) return path.join(AKAR, 'merek', bagian[1], ...bagian.slice(2));
     const bawaan = kanalBawaan();

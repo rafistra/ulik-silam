@@ -1,5 +1,5 @@
 import React from 'react';
-import { AKUN, BAYANGAN_TEKS, TIPE, WARNA, ZONA } from '../lib/merek';
+import { GAYA, BAYANGAN_TEKS, TIPE, WARNA, ZONA } from '../lib/merek';
 import { reUtuh } from '../lib/subtitle';
 
 /**
@@ -23,7 +23,7 @@ function warnai(teks: string, kataKunci: string[], satu = false): React.ReactNod
 const sambungKataUlang = (teks: string) => teks.replace(/(?<=\p{L})-(?=\p{L})/gu, '⁠-⁠');
 
 /**
- * Potongan dialog Ulik Malam berbentuk `Nama: "kalimat"` (format kolom Narasi di skill ulik-malam-konsep; nama 1–3 kata
+ * Potongan dialog Ulik Malam berbentuk `Nama: "kalimat"` (format kolom Narasi varian kontrak episode; nama 1–3 kata
  * berhuruf kapital, kutip lurus atau lengkung). Potongan dialog dibuat Task 7 (subtitle.ts); di sini hanya dikenali dari bentuk teksnya.
  * Kutip penutup tidak diwajibkan, agar potongan pertama dialog panjang yang terbelah tetap menampilkan nama tokoh dengan benar.
  */
@@ -35,7 +35,7 @@ const RE_DIALOG = /^(\p{Lu}[\p{L}.'’-]*(?: \p{Lu}[\p{L}.'’-]*){0,2}):\s*(["�
  * italic) dengan tanda kutip; narator tetap tegak tanpa label.
  */
 function isi(teks: string, kataKunci: string[]): React.ReactNode {
-  if (AKUN !== 'ulik-malam') return warnai(teks, kataKunci);
+  if (GAYA !== 'nyala-pucat') return warnai(teks, kataKunci);
   const m = teks.match(RE_DIALOG);
   if (!m) return warnai(teks, kataKunci, true);
   return (

@@ -1,4 +1,4 @@
-// Pengurai CAROUSEL.md Ulik Silam (Kontrak CAROUSEL.md v1.2, lihat .claude/skills/carousel-ulik-silam/SKILL.md).
+// Pengurai CAROUSEL.md (Kontrak CAROUSEL.md v1.2; skill carousel kanal, lihat kanal.json skill.carousel).
 // Mengembalikan data terstruktur untuk katalog dan (kelak) paket/carousel, plus hasil pemeriksaan kontrak.
 
 export const JENIS_SLIDE = ['Sampul', 'Ilustrasi', 'Teks', 'Entri', 'Banding', 'Linimasa', 'Arsip', 'Ulikan', 'Penutup'];

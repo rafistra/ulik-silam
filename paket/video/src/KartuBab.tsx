@@ -2,10 +2,10 @@ import React from 'react';
 import { AbsoluteFill, interpolate, useCurrentFrame } from 'remotion';
 import { DURASI_BAB, PUDAR_BAB } from './lib/gabungan';
 import { muatFont } from './lib/font';
-import { AKUN, pasangMerek, TIPE, WARNA, ZONA, type Akun } from './lib/merek';
+import { GAYA, pasangMerek, TIPE, WARNA, ZONA, type Gaya } from './lib/merek';
 
 export type PropsBab = {
-  akun: Akun;
+  gaya: Gaya;
   penanda: string;
   judul: string;
   keterangan: string;
@@ -13,12 +13,12 @@ export type PropsBab = {
 };
 
 /** Kartu bab 2 detik tanpa suara di antara bagian video gabungan: penanda, judul, keterangan; tanpa logo. */
-export const KartuBab: React.FC<PropsBab> = ({ akun, penanda, judul, keterangan, basisFont }) => {
-  pasangMerek(akun);
-  muatFont(basisFont, akun);
+export const KartuBab: React.FC<PropsBab> = ({ gaya, penanda, judul, keterangan, basisFont }) => {
+  pasangMerek(gaya);
+  muatFont(basisFont, gaya);
   const f = useCurrentFrame();
   const opacity = interpolate(f, [0, PUDAR_BAB, DURASI_BAB - PUDAR_BAB, DURASI_BAB], [0, 1, 1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-  const malam = AKUN === 'ulik-malam';
+  const malam = GAYA === 'nyala-pucat';
   return (
     <AbsoluteFill style={{ background: WARNA.latar }}>
       <div
