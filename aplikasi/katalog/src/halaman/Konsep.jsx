@@ -33,7 +33,7 @@ const ukuran = (b) => (b > 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.round(b 
 
 /** Isi satu bagian proyek di bawah kepala proyek (Detail.jsx). Ringkasan, Caption, dan Metrik ditangani Detail. */
 export default function IsiBagian({ slug, bagian, data, info, muatUlang }) {
-  if (data.jenis === 'carousel') return <KonsepCarousel slug={slug} tab={bagian} data={data} info={info} muatUlang={muatUlang} tertanam />;
+  if (data.jenis === 'carousel') return <KonsepCarousel slug={slug} tab={bagian} data={data} info={info} muatUlang={muatUlang} />;
   if (data.jenis === 'gabungan') return <KonsepGabungan data={data} info={info} muatUlang={muatUlang} />;
   return <KonsepVideo slug={slug} tab={bagian} data={data} info={info} muatUlang={muatUlang} />;
 }

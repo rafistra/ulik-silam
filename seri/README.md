@@ -31,8 +31,8 @@ Satu kunci per baris; nilai daftar dan objek ditulis sebagai JSON dalam satu bar
 - Bagian `## Rencana seri` memuat blok kode dengan templat Tahap S (`Nama seri:`, `Aturan inti:`, `Peta episode:` dengan satu baris `Episode n · judul kerja · kata kunci ... · isi · cliffhanger ... · detail tersembunyi ... · penampakan ...` per episode, `Hindari:`).
 - Bagian `## Deskripsi playlist` memuat deskripsi playlist TikTok dan YouTube (baris pertama menyatakan jenis cerita) dan baris hashtag seri.
 
-Katalog (`#/seri/<slug-seri>`) membaca kedua berkas ini, menampilkan episode yang sudah ada, dan memeriksa konsistensi antarepisode. Tombol "Episode baru" di katalog membuat `proyek/<slug>/proyek.yaml` tahap Bank ide untuk episode berikutnya yang belum punya proyek.
+Katalog (`/seri/<slug-seri>`) membaca kedua berkas ini, menampilkan bagian yang sudah ada, dan memeriksa konsistensi antarepisode. Bagian baru ditambahkan dari detail seri (**Tambah Episode** atau **Tambah Part**, sesuai sebutan bagian kanal), yang membuat `proyek/<slug>/proyek.yaml` tahap Bank ide.
 
 ## Rencana seri Ulik Silam
 
-Seri Ulik Silam (misalnya `seri/sehelai-sarung/`) hanya berisi `SERI.md` sebagai rencana kerja, tanpa `seri.yaml`, karena katalog dan `scripts/buat-status.py` memperlakukan setiap `seri.yaml` sebagai seri Ulik Malam. Setiap bagiannya tetap proyek biasa di `proyek/<slug>/` dengan skill genre Ulik Silam.
+Seri Ulik Silam boleh hanya berisi `SERI.md` sebagai rencana kerja; katalog menawarkannya sebagai kandidat seri di halaman Seri. Seri yang dibuat dari katalog (**Buat seri**) mendapat `seri.yaml` dengan kolom `kanal`, dan bagiannya mencatat `seri` dan `part` di `proyek.yaml`. Setiap bagiannya tetap proyek biasa di `proyek/<slug>/` dengan skill genre Ulik Silam. `scripts/buat-status.py` menampilkan tabel seri hanya untuk kanal berkontrak episode.

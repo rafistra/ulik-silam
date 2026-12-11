@@ -164,7 +164,7 @@ Tulis rencana di dokumen seri (atau chat bila Rafi hanya ingin cepat) dan simpan
 - **Di repo ulik-silam (Claude Code):** simpan rencana yang disetujui ke `seri/<slug-seri>/`. `<slug-seri>` adalah nama seri dalam kebab-case tanpa awalan `malam-` (misalnya `kos-putri`). Isinya:
   - `SERI.md`: rencana seri lengkap (templat S.3), ditambah deskripsi tokoh baku setelah episode 1 disetujui (2B.1) dan status tiap episode.
   - `seri.yaml`: kolom `nama`, `slug`, `jenis`, `template`, `jumlah`, `sudutPandang`, `warna`, `motifBunyi`, `tokohBaku`, dan `status`. Isinya sama dengan SERI.md; bila `seri/README.md` ada, ikuti contoh di sana.
-  - Katalog (halaman Seri dan kartu ide di Papan) dan `STATUS.md` membaca folder ini. Episode yang sudah punya proyek mencatat `seri: <slug-seri>` dan `episode: <n>` di `proyek/<slug>/proyek.yaml`.
+  - Katalog (halaman Seri `/seri/<slug-seri>` dan halaman Proyek) dan `STATUS.md` membaca folder ini. Episode yang sudah punya proyek mencatat `seri: <slug-seri>` dan `episode: <n>` di `proyek/<slug>/proyek.yaml`.
 - **Di Claude Chat:** serahkan `SERI.md` di chat (atau dokumen Docs). Rafi menyimpannya ke `seri/<slug-seri>/` di repo.
 
 ## Tahap 1: Brief episode

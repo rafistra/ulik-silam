@@ -2,61 +2,6 @@ import React from 'react';
 
 // ---------- data dan toast (dari data.jsx) ----------
 export { useData, useRender, kirim, toast, dengarAlat, dengarRapikanClaude } from './data.jsx';
-// ---------- lapisan ----------
-export const WARNA_LAPISAN = { Sejarah: 'var(--sejarah)', Legenda: 'var(--legenda)', Mitos: 'var(--mitos)', Rekaan: 'var(--rekaan)' };
-export const IKON = {
-  Sejarah: (
-    <>
-      <path d="M8 4h10a2 2 0 0 1 0 4H8" />
-      <path d="M8 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V8" />
-      <path d="M9.5 12h6M9.5 15.5h4" />
-    </>
-  ),
-  Legenda: (
-    <>
-      <path d="M6 12.5a3.3 3.3 0 0 1 .4-6.5 4.6 4.6 0 0 1 8.6-1.4 3.6 3.6 0 0 1 4.6 3.6A2.6 2.6 0 0 1 18.5 12.5z" />
-      <path d="M12 12.5V20M12 15.5l-2.2-3M12 15.5l2.2-3M7.5 12.5v4.5M16.5 12.5v4.5M9.5 20h5" />
-    </>
-  ),
-  Mitos: (
-    <>
-      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" />
-      <circle cx="12" cy="12" r="3" />
-    </>
-  ),
-  Rekaan: (
-    <>
-      <path d="M20 4C13 4 8 9 7 16l-2.5 4" />
-      <path d="M20 4c0 6.5-4.5 11.5-12.5 12" />
-      <path d="M10 14l5-5" />
-    </>
-  ),
-};
-
-/** Label lapisan. Rekaan tidak boleh disembunyikan atau dikecilkan. */
-export function Lapisan({ nama }) {
-  return (
-    <span className="chip" style={{ color: WARNA_LAPISAN[nama] || 'var(--redup)' }}>
-      {IKON[nama] && (
-        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style={{ fill: 'none', stroke: 'currentColor', strokeWidth: 1.9, strokeLinecap: 'round', strokeLinejoin: 'round' }}>
-          {IKON[nama]}
-        </svg>
-      )}
-      {nama}
-    </span>
-  );
-}
-
-export function DaftarLapisan({ lapisan }) {
-  return (
-    <span className="baris-chip">
-      {(lapisan || []).map((l) => (
-        <Lapisan key={l} nama={l} />
-      ))}
-    </span>
-  );
-}
-
 // ---------- jenis cerita (varian kontrak episode) ----------
 // Warna dari token lapis-* merek kanal (variabel --jenis-* di gaya.css).
 export const WARNA_JENIS = { Legenda: 'var(--jenis-legenda)', 'Urban Legend': 'var(--jenis-urban)', 'Kisah Nyata': 'var(--jenis-nyata)', Rekaan: 'var(--jenis-rekaan)' };
@@ -103,9 +48,6 @@ export function JenisCerita({ nama }) {
   );
 }
 
-/** Label seri `NAMA SERI · EP n/N`. */
-export const labelSeri = (p) => (p.seriNama ? `${p.seriNama.toUpperCase()} · EP ${p.episode ?? '?'}${p.seriTotal ? `/${p.seriTotal}` : ''}` : '');
-
 /** Judul dengan kata kunci ditandai merah (bara-teks); satu kemunculan saja. */
 export function JudulKataKunci({ judul, kataKunci }) {
   if (!kataKunci || !judul) return judul || null;
@@ -122,12 +64,6 @@ export function JudulKataKunci({ judul, kataKunci }) {
 
 // ---------- angka ----------
 export const angka = (v) => (typeof v === 'number' ? v.toLocaleString('id-ID') : '-');
-export const ringkasAngka = (v) => {
-  if (typeof v !== 'number') return '-';
-  if (v >= 1e6) return (v / 1e6).toLocaleString('id-ID', { maximumFractionDigits: 1 }) + ' jt';
-  if (v >= 1e3) return (v / 1e3).toLocaleString('id-ID', { maximumFractionDigits: 1 }) + ' rb';
-  return String(v);
-};
 export const tanggal = (s) => (s ? new Date(s).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : '-');
 
 export function Salin({ teks, label = 'Salin' }) {

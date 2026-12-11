@@ -46,7 +46,7 @@ Proyek lama (sebelum repo) tetap di folder `pov/` (`arsip_lama` di proyek.yaml);
 | Node, Remotion, ffmpeg | Shell lokal (Claude Code) di repo | ffmpeg di PATH tidak wajib: `paket/video/ffmpeg.mjs` memakai ffmpeg bawaan Remotion |
 | Render | Tombol Render di katalog, atau `npm run render -- <slug>` | `--browser=<path Chrome>` bila Chrome Headless Shell tidak bisa diunduh |
 | Pratinjau dan cek visual | Pemutar Pratinjau di katalog | `npm run render -- <slug> --frames=a-b`, atau still lewat Remotion Studio (`--studio`) |
-| Teks dan prompt untuk Rafi | Halaman konsep di katalog (tombol salin) | Kutip dari KONSEP.md di chat |
+| Teks dan prompt untuk Rafi | Detail proyek di katalog (`/proyek/<slug>`, tombol salin) | Kutip dari KONSEP.md di chat |
 | Token dan logo merek | `merek/<akun>/` di repo | Sistem desain akun itu lewat alat Artifact (URL di CLAUDE.md) |
 
 ## Identitas Ulik Silam
@@ -157,7 +157,7 @@ Hasil tahap ini: folder aset proyek siap diisi, daftar aset yang harus dibuat Ra
 ### 2.1 Folder dan tahap
 
 - Buat `$ASET_DIR/proyek/<slug>/` dengan subfolder `ilustrasi/`, `narasi/`, `musik/`, `sfx/` (dan `peta/` bila ada adegan peta; Ulik Malam dengan dialog: `narasi/dialog/`). Font dan logo disalin otomatis dari `merek/<akun>/` saat data disiapkan.
-- Ubah `tahap` di proyek.yaml menjadi `Aset` (lewat Papan di katalog atau tulis langsung, lalu `python3 scripts/buat-status.py`). Periksa batas kerja: paling banyak 2 proyek di tahap Aset dan Rakit & render. Bila penuh, beri tahu Rafi dan tanyakan proyek mana yang ditunda.
+- Ubah `tahap` di proyek.yaml menjadi `Aset` (lewat tombol Pindah tahap di detail proyek atau tampilan papan halaman Proyek di katalog, atau tulis langsung lalu `python3 scripts/buat-status.py`). Periksa batas kerja: paling banyak 2 proyek di tahap Aset dan Rakit & render. Bila penuh, beri tahu Rafi dan tanyakan proyek mana yang ditunda.
 
 ### 2.2 Pustaka
 
@@ -194,7 +194,7 @@ Contoh: `{ "SETELAN_ADEGAN": { "6": { "kenBurns": { "skala": [1.14, 1.1], "geser
 
 ### 2.5 Bahan untuk Rafi
 
-Semua bahan dibaca langsung dari KONSEP.md di halaman konsep katalog, dengan tombol salin: prompt lembar karakter dan adegan (tab Lembar karakter dan Naskah), prompt batch Google Flow beserta nama aset Flow tiap tokoh (tab Naskah dan Lembar karakter; paling banyak 12 adegan per batch, dipotong di batas babak bila bisa; dibuat otomatis oleh `paket/urai-konsep/flow.mjs`, juga `npm run urai -- <KONSEP.md> --flow`, dan tidak disimpan sebagai berkas), teks ElevenLabs per babak dan arahan suara (tab Audio), Style of Music dan Exclude Styles per cue, daftar SFX dengan prompt, serta judul dan caption per platform. Tidak perlu membuat folder `bahan/`. Bila teks satu babak melebihi batas karakter ElevenLabs (± 3.000), sarankan membaginya di batas adegan menjadi `babak-N-a` dan `babak-N-b`. Alat `potong` membagi babak di tengah daftar adegan bernarator: bagian a berisi separuh pertama (dibulatkan ke atas) adegan babak itu yang punya teks narator, bagian b sisanya. Di Ulik Malam, adegan bunyi kunci dan adegan dialog saja tidak dihitung, jadi rekaman a dan b harus mengikuti pembagian itu.
+Semua bahan dibaca langsung dari KONSEP.md di detail proyek katalog (`/proyek/<slug>`), dengan tombol salin: prompt lembar karakter dan adegan (tab Lembar karakter dan Naskah), prompt batch Google Flow beserta nama aset Flow tiap tokoh (tab Naskah dan Lembar karakter; paling banyak 12 adegan per batch, dipotong di batas babak bila bisa; dibuat otomatis oleh `paket/urai-konsep/flow.mjs`, juga `npm run urai -- <KONSEP.md> --flow`, dan tidak disimpan sebagai berkas), teks ElevenLabs per babak dan arahan suara (tab Audio), Style of Music dan Exclude Styles per cue, daftar SFX dengan prompt, serta judul dan caption per platform. Tidak perlu membuat folder `bahan/`. Bila teks satu babak melebihi batas karakter ElevenLabs (± 3.000), sarankan membaginya di batas adegan menjadi `babak-N-a` dan `babak-N-b`. Alat `potong` membagi babak di tengah daftar adegan bernarator: bagian a berisi separuh pertama (dibulatkan ke atas) adegan babak itu yang punya teks narator, bagian b sisanya. Di Ulik Malam, adegan bunyi kunci dan adegan dialog saja tidak dihitung, jadi rekaman a dan b harus mengikuti pembagian itu.
 
 Untuk Ulik Malam, teks ElevenLabs narator per babak hanya memuat kalimat narator: kalimat dialog dibuang, dan adegan bunyi kunci serta adegan dialog saja tidak ditulis (tanpa baris pengganti). Kalimat dialog dan voice tiap tokoh ada di `### Dialog tokoh` (tab Audio).
 
@@ -217,7 +217,7 @@ Setiap perubahan di `paket/video` diuji dengan proyek acuan Kayan part 2 (`naras
 Dialog tidak ada di rekaman narator, jadi setiap adegan berdialog disusun ulang setelah narasi dipotong:
 
 1. `npm run alat -- potong <slug>` memotong rekaman babak menjadi potongan narator per adegan (adegan bunyi kunci dan adegan dialog saja dilewati).
-2. `npm run alat -- dialog <slug>` (di katalog: halaman Alat, **Rakit dialog**; tombol Pratinjau menjalankan `--pratinjau` tanpa menulis apa pun) menyusun `narasi/potongan/adegan-NN.wav` untuk setiap adegan berdialog: dialog posisi awal, lalu potongan narator, lalu dialog posisi akhir, dengan jeda 0,3 dtk dan kenyaringan disamakan ke −24 LUFS. Adegan dialog saja hanya berisi rekamannya. Sumber narator adalah pengganti `narasi/adegan-NN.<ext>` bila ada, selain itu potongan dari `potong` (disimpan dulu di `narasi/dialog/narator/`). Waktu setiap bagian dicatat di `narasi/dialog/waktu.json` untuk subtitle.
+2. `npm run alat -- dialog <slug>` (di katalog: bagian Aset di detail proyek, **Susun dialog**; tombol Pratinjau menjalankan `--pratinjau` tanpa menulis apa pun) menyusun `narasi/potongan/adegan-NN.wav` untuk setiap adegan berdialog: dialog posisi awal, lalu potongan narator, lalu dialog posisi akhir, dengan jeda 0,3 dtk dan kenyaringan disamakan ke −24 LUFS. Adegan dialog saja hanya berisi rekamannya. Sumber narator adalah pengganti `narasi/adegan-NN.<ext>` bila ada, selain itu potongan dari `potong` (disimpan dulu di `narasi/dialog/narator/`). Waktu setiap bagian dicatat di `narasi/dialog/waktu.json` untuk subtitle.
 3. Bila ada rekaman yang kurang, alat mencetak `KURANG: narasi/dialog/adegan-NN-K.mp3 (Tokoh: "...")`, melewati adegan itu, dan keluar dengan kode 1.
 
 Aturan:
@@ -282,7 +282,7 @@ Segmen bagian disimpan sebagai PCM `.mkv` di `$ASET_DIR/proyek/<slug-gabungan>/r
 - [ ] Label hanya di awal; setiap sambungan (pudar, kartu bab, bagian berikut) tanpa kedip atau letupan audio; kartu Ulikan atau Jejak hanya di akhir; kenyaringan rata antarbagian dan tidak ada `PERINGATAN` kenyaringan.
 - [ ] Ditonton di ponsel sebelum unggah. Sesudah tayang, catat slug gabungan di `SERI.md` atau `seri.yaml`.
 
-Papan katalog dan STATUS.md menampilkan gabungan seperti proyek lain (`Gabungan · M bagian`); halaman Konsep menampilkan bagian, isi GABUNGAN.md, dan perintah yang bisa disalin. Ingatkan Rafi mengunggah ulang skill ini ke claude.ai bila diubah.
+Halaman Proyek di katalog dan STATUS.md menampilkan gabungan seperti proyek lain (`Gabungan · M bagian`); detail proyeknya menampilkan bagian, isi GABUNGAN.md, dan perintah yang bisa disalin. Ingatkan Rafi mengunggah ulang skill ini ke claude.ai bila diubah.
 
 ## Tahap 5: Pembaruan konsep
 

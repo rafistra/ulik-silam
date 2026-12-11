@@ -87,6 +87,16 @@ def cari_seri(seri, kunci):
     return None
 
 
+def kanal_seri(s, proyek):
+    """Kanal seri: kolom kanal di seri.yaml, lalu kanal bagian pertamanya, lalu kanal berkontrak episode pertama."""
+    if s.get("kanal"):
+        return s["kanal"]
+    for p in proyek:
+        if p.get("seri") == s["slug"] and not gabungan(p):
+            return akun(p)
+    return next((k for k in AKUN if episode(k)), kanal.BAWAAN)
+
+
 def label_seri(p, seri):
     """`Nama Seri · Ep n/N` untuk tabel kanal berkontrak episode."""
     s = cari_seri(seri, p.get("seri"))
@@ -121,12 +131,13 @@ def main():
     akun_ada = AKUN + sorted({akun(p) for p in proyek} - set(AKUN))
     for a in akun_ada:
         milik = [p for p in proyek if akun(p) == a]
-        if not milik and not (episode(a) and seri):
+        seri_kanal = {k: s for k, s in seri.items() if kanal_seri(s, proyek) == a}
+        if not milik and not (episode(a) and seri_kanal):
             continue
         out += ["", f"## {NAMA_AKUN.get(a, a)}"]
-        if episode(a) and seri:
+        if episode(a) and seri_kanal:
             out += ["", "### Seri", "", "| Seri | Jenis | Template | Episode berproyek | Status |", "| --- | --- | --- | --- | --- |"]
-            for s in seri.values():
+            for s in seri_kanal.values():
                 ep = sorted(p.get("episode") for p in milik if cari_seri(seri, p.get("seri")) is s and isinstance(p.get("episode"), int))
                 ada = ", ".join(str(n) for n in ep) if ep else "belum ada"
                 out.append(f"| {s['nama']} (`seri/{s['slug']}`) | {s.get('jenis') or '-'} | {s.get('template') or '-'} | {ada} dari {s.get('jumlah') or '?'} | {s.get('status') or '-'} |")
