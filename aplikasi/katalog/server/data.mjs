@@ -696,6 +696,7 @@ export function detailSeri(slug) {
         tayanganTiktok: p.metrikTiktok?.views ?? null,
         sampul: p.sampulRender || p.gambar,
         adaRender: !!p.sampulRender,
+        adaKonsep: !!k,
         totalKonsep: k?.seri?.total ?? null,
         episodeKonsep: k?.seri?.episode ?? null,
         motif: k?.ringkasan?.['Motif bunyi'] || '',

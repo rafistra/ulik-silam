@@ -96,7 +96,7 @@ export default function SeriRencana({ s }) {
             const e = ep(n);
             return (
               <div key={n} className="petak-profil">
-                {e?.adaRender ? <img src={e.sampul} alt={`Sampul episode ${n}`} loading="lazy" /> : e ? <PratinjauSampul slug={e.slug} /> : <span className="redup kecil">Episode {n} belum ada</span>}
+                {e?.adaRender ? <img src={e.sampul} alt={`Sampul episode ${n}`} loading="lazy" /> : e?.adaKonsep ? <PratinjauSampul slug={e.slug} /> : e ? <span className="redup kecil">KONSEP.md belum ada</span> : <span className="redup kecil">Episode {n} belum ada</span>}
               </div>
             );
           })}

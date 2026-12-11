@@ -83,7 +83,7 @@ function KonsepVideo({ slug, tab, data, info, muatUlang }) {
   const [pilihMode, setMode] = useState(null);
   const videoRef = useRef(null);
   const pemutarRef = useRef(null);
-  const { data: dataVideo, galat: galatVideo } = useData(`/api/proyek/${slug}/video`);
+  const { data: dataVideo, galat: galatVideo } = useData(data.konsep ? `/api/proyek/${slug}/video` : null);
   const render = data.aset.render.find((r) => r.jenis === 'video' && !r.mentah) || data.aset.render.find((r) => r.jenis === 'video');
   const k = data.konsep;
   const m = data.meta;
