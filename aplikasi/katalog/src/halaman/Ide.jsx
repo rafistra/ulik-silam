@@ -251,6 +251,7 @@ export function ObrolanIde({ st }) {
           </p>
         </div>
         {!st.selesai && <PilihModel ringkas model={st.model} effort={st.effort} bawaan={bawaanIde} disabled={berjalan} onUbah={atur} />}
+        <TombolDokumen st={st} />
         <Tautan href={`/${st.jenis}/baru`} className="tombol kecil">
           Semua draf
         </Tautan>
@@ -302,41 +303,98 @@ export function ObrolanIde({ st }) {
   );
 }
 
+/** Urutan baca: rencana seri dulu, lalu KONSEP.md per bagian, lalu berkas lain. */
+const urutDokumen = (a, b) => {
+  const r = (p) => (/SERI\.md$/.test(p) ? 0 : /KONSEP\.md$/.test(p) ? 1 : /\.md$/i.test(p) ? 2 : 3);
+  return r(a.path) - r(b.path) || a.path.localeCompare(b.path, 'id', { numeric: true });
+};
+
+/**
+ * Pembaca dokumen di folder kerja draf: daftar berkas di atas, isi di bawah.
+ * Isi dimuat ulang tiap agen selesai satu putaran, jadi perubahan langsung terlihat.
+ */
+function PembacaDokumen({ st, path, onPilih, onTutup }) {
+  const [isi, setIsi] = useState(null);
+  const daftar = useMemo(() => [...(st.berkas || [])].sort(urutDokumen), [st.berkas]);
+  useEffect(() => {
+    if (!path) return;
+    let batal = false;
+    fetch(`/api/ide/${st.id}/berkas?path=${encodeURIComponent(path)}`)
+      .then((x) => x.json())
+      .then((r) => {
+        if (r.galat) throw new Error(r.galat);
+        if (!batal) setIsi(r);
+      })
+      .catch((e) => !batal && (setIsi(null), toastGalat(e)));
+    return () => {
+      batal = true;
+    };
+  }, [st.id, path, st.diperbarui]);
+  const tampil = isi?.path === path ? isi : null;
+  return (
+    <DialogKonfirmasi
+      buka={!!path}
+      lebar
+      tanpaAksi
+      judul="Dokumen draf"
+      onTutup={onTutup}
+      isi={
+        <div className="pembaca-dokumen">
+          <nav className="pilih-dokumen" aria-label="Pilih dokumen">
+            {daftar.map((b) => (
+              <button key={b.path} type="button" className="kecil" aria-pressed={b.path === path} onClick={() => onPilih(b.path)}>
+                {b.path}
+              </button>
+            ))}
+          </nav>
+          {!tampil ? (
+            <p className="redup">Memuat…</p>
+          ) : /\.md$/i.test(tampil.path) ? (
+            <div className="md pratinjau-dokumen" dangerouslySetInnerHTML={{ __html: md.parse(tampil.isi) }} />
+          ) : (
+            <pre className="prompt pratinjau-dokumen">{tampil.isi}</pre>
+          )}
+        </div>
+      }
+    />
+  );
+}
+
+/** Tombol "Dokumen" di kepala obrolan: buka SERI.md/KONSEP.md kapan saja tanpa menggulir. */
+function TombolDokumen({ st }) {
+  const [path, setPath] = useState(null);
+  const daftar = useMemo(() => [...(st.berkas || [])].sort(urutDokumen), [st.berkas]);
+  if (!daftar.length) return null;
+  return (
+    <>
+      <button type="button" className="kecil" onClick={() => setPath(daftar[0].path)}>
+        Dokumen ({daftar.length})
+      </button>
+      <PembacaDokumen st={st} path={path} onPilih={setPath} onTutup={() => setPath(null)} />
+    </>
+  );
+}
+
 /** Dokumen yang ditulis agen di folder kerja draf, dengan pratinjau. Ditaruh di kolom form. */
 export function DokumenIde({ st }) {
-  const [lihat, setLihat] = useState(null);
-  if (!st?.berkas?.length) return null;
-  const buka = async (p) => {
-    try {
-      const r = await fetch(`/api/ide/${st.id}/berkas?path=${encodeURIComponent(p)}`).then((x) => x.json());
-      if (r.galat) throw new Error(r.galat);
-      setLihat(r);
-    } catch (e) {
-      toastGalat(e);
-    }
-  };
+  const [path, setPath] = useState(null);
+  const daftar = useMemo(() => [...(st?.berkas || [])].sort(urutDokumen), [st?.berkas]);
+  if (!daftar.length) return null;
   return (
     <section className="blok berkas-ide" aria-label="Dokumen dari agen">
       <h2 className="label">Dokumen dari agen</h2>
       <p className="kecil redup">Disalin ke repo saat kamu menekan Buat.</p>
       <ul className="daftar-berkas-ide kecil">
-        {st.berkas.map((b) => (
+        {daftar.map((b) => (
           <li key={b.path}>
             <code>{b.path}</code>
-            <button type="button" className="kecil" onClick={() => buka(b.path)}>
+            <button type="button" className="kecil" onClick={() => setPath(b.path)}>
               Lihat
             </button>
           </li>
         ))}
       </ul>
-      <DialogKonfirmasi
-        buka={!!lihat}
-        lebar
-        tanpaAksi
-        judul={lihat?.path || ''}
-        onTutup={() => setLihat(null)}
-        isi={lihat && (/\.md$/i.test(lihat.path) ? <div className="md pratinjau-dokumen" dangerouslySetInnerHTML={{ __html: md.parse(lihat.isi) }} /> : <pre className="prompt">{lihat.isi}</pre>)}
-      />
+      <PembacaDokumen st={st} path={path} onPilih={setPath} onTutup={() => setPath(null)} />
     </section>
   );
 }

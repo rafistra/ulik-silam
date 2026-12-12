@@ -815,3 +815,7 @@ div.rp-gbr { cursor: default; }
 .pilih-model.ringkas label { flex-direction: row; align-items: center; gap: var(--space-2); }
 .pilih-model.ringkas span { font: var(--text-caption); color: var(--color-text-muted); }
 .pilih-model.ringkas select { width: auto; min-width: 0; font: var(--text-small); padding: var(--space-1) var(--space-6) var(--space-1) var(--space-2); }
+.pembaca-dokumen { display: flex; flex-direction: column; gap: var(--space-3); }
+.pilih-dokumen { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.pilih-dokumen button { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; }
+.pilih-dokumen button[aria-pressed="true"] { border-color: var(--color-primary); color: var(--color-primary); }
