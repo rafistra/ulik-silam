@@ -819,3 +819,10 @@ div.rp-gbr { cursor: default; }
 .pilih-dokumen { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .pilih-dokumen button { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; }
 .pilih-dokumen button[aria-pressed="true"] { border-color: var(--color-primary); color: var(--color-primary); }
+/* Isi pesan agen dibungkus ke lebar panel: tanpa gulir horizontal. */
+.isi-agen { overflow-x: hidden; }
+.isi-agen > * { min-width: 0; max-width: 100%; }
+.isi-agen pre { white-space: pre-wrap; overflow-wrap: anywhere; overflow-x: hidden; }
+.isi-agen code, .isi-agen a, .isi-agen td, .isi-agen th, .isi-agen li, .isi-agen p { overflow-wrap: anywhere; }
+.isi-agen table { width: 100%; table-layout: fixed; }
+.isi-agen img { max-width: 100%; height: auto; }
