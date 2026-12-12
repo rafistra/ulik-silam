@@ -25,6 +25,53 @@ const waktu = (ms) =>
     minute: '2-digit',
   });
 
+export const MODEL = [
+  ['opus', 'Opus'],
+  ['sonnet', 'Sonnet'],
+  ['fable', 'Fable'],
+  ['haiku', 'Haiku'],
+];
+export const EFFORT = ['low', 'medium', 'high', 'xhigh', 'max'];
+const namaModel = (m) => MODEL.find(([id]) => id === m)?.[1] || m;
+
+/**
+ * Dua select model dan effort. Nilai '' = ikut `bawaan` ({model, effort} dari Pengaturan, null = bawaan Claude Code).
+ * `labelBawaan` mengganti teks opsi kosong (dipakai halaman Pengaturan).
+ */
+export function PilihModel({ model, effort, onUbah, bawaan = {}, disabled = false, labelBawaan = null, ringkas = false }) {
+  const kosong = (v, nama) => labelBawaan || `Bawaan katalog (${v ? nama(v) : 'bawaan Claude Code'})`;
+  return (
+    <div className={ringkas ? 'pilih-model ringkas' : 'pilih-model'}>
+      <label>
+        <span>Model</span>
+        <select value={model || ''} disabled={disabled} onChange={(e) => onUbah({ model: e.target.value || null })}>
+          <option value="">{kosong(bawaan.model, namaModel)}</option>
+          {MODEL.map(([id, nama]) => (
+            <option key={id} value={id}>
+              {nama}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label>
+        <span>Effort</span>
+        <select value={effort || ''} disabled={disabled} onChange={(e) => onUbah({ effort: e.target.value || null })}>
+          <option value="">{kosong(bawaan.effort, (x) => x)}</option>
+          {EFFORT.map((x) => (
+            <option key={x}>{x}</option>
+          ))}
+        </select>
+      </label>
+    </div>
+  );
+}
+
+/** Model dan effort bawaan brainstorming dari Pengaturan. */
+function useBawaanIde() {
+  const { pengaturan } = useKanal();
+  return { model: pengaturan?.ideModel || null, effort: pengaturan?.ideEffort || null };
+}
+
 /** Skill yang boleh dipakai untuk draf: genre kanal, ditambah skill seri untuk seri. */
 export function skillUntuk(kanal, jenis) {
   return [...new Set([...(jenis === 'seri' && kanal?.skill?.seri ? [kanal.skill.seri] : []), ...(kanal?.skill?.genre || [])])];
@@ -38,6 +85,8 @@ export function MulaiIde({ jenis, onManual = null }) {
   const pilihanSkill = skillUntuk(k, jenis);
   const [skill, setSkill] = useState('');
   const [ide, setIde] = useState('');
+  const [mesin, setMesin] = useState({ model: null, effort: null });
+  const bawaanIde = useBawaanIde();
   const [sibuk, setSibuk] = useState(false);
   const [buang, setBuang] = useState(null);
   const { data: draf, muatUlang } = useData(`/api/ide?jenis=${jenis}`, {
@@ -49,7 +98,7 @@ export function MulaiIde({ jenis, onManual = null }) {
     e.preventDefault();
     setSibuk(true);
     try {
-      const r = await kirim('/api/ide', { jenis, kanal, skill, ide }, 'POST');
+      const r = await kirim('/api/ide', { jenis, kanal, skill, ide, ...mesin }, 'POST');
       pergi(`/${jenis}/baru?ide=${r.id}`);
     } catch (er) {
       toastGalat(er);
@@ -103,6 +152,8 @@ export function MulaiIde({ jenis, onManual = null }) {
             required
           />
         </label>
+        <PilihModel {...mesin} bawaan={bawaanIde} onUbah={(x) => setMesin((m) => ({ ...m, ...x }))} />
+        <p className="kecil redup">Fable dan effort xhigh atau max menghabiskan kuota lebih cepat dan membuat tiap putaran lebih lama. Bisa diganti nanti di tengah percakapan.</p>
         <div className="aksi-dialog" style={{ justifyContent: 'flex-start' }}>
           <button type="submit" className="utama" disabled={sibuk || !skill || !ide.trim()}>
             {sibuk ? 'Memulai…' : 'Mulai brainstorming'}
@@ -127,7 +178,7 @@ export function MulaiIde({ jenis, onManual = null }) {
                   <Tautan href={`/${jenis}/baru?ide=${d.id}`}>{d.judul}</Tautan>
                   <br />
                   <span className="kecil redup">
-                    {d.skill} · {d.putaran} pesan · {waktu(d.diperbarui)}
+                    {d.skill} · {d.dipakai?.model ? namaModel(d.dipakai.model) : 'model bawaan'} · {d.putaran} pesan · {waktu(d.diperbarui)}
                     {d.status === 'berjalan' ? ' · agen bekerja' : ''}
                   </span>
                 </span>
@@ -167,6 +218,8 @@ export function ObrolanIde({ st }) {
   const [lihat, setLihat] = useState(null);
   const isiRef = useRef(null);
   const berjalan = st.status === 'berjalan';
+  const bawaanIde = useBawaanIde();
+  const atur = (x) => kirim(`/api/ide/${st.id}/atur`, x, 'POST').catch(toastGalat);
   useEffect(() => {
     const el = isiRef.current;
     if (el) el.scrollTop = el.scrollHeight;
@@ -196,6 +249,7 @@ export function ObrolanIde({ st }) {
         <div>
           <h2 className="label">Brainstorming · {st.skill}</h2>
           <p className="kecil redup">Draf dimulai {waktu(st.dibuat)} · tersimpan otomatis</p>
+          {!st.selesai && <PilihModel ringkas model={st.model} effort={st.effort} bawaan={bawaanIde} disabled={berjalan} onUbah={atur} />}
         </div>
         <Tautan href={`/${st.jenis}/baru`} className="tombol kecil">
           Semua draf

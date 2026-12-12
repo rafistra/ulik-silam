@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Versi** | 1.7 |
+| **Versi** | 1.8 |
 | **Tanggal** | 12 Desember 2026 |
 | **Penyusun** | Rafi, disusun bersama Claude Code |
 | **Status** | Approved |
@@ -733,6 +733,7 @@ Panel samping tempat PGL memberi tugas kepada Claude Code dengan konteks proyek 
 | **US-AGN-009** | Sebagai **Pengelola**, saya ingin menjawab pertanyaan agen dan melihat dokumen yang ditulisnya dalam satu percakapan yang tersimpan agar brainstorming bisa dilanjutkan kapan saja. | FR-AGN-009 |
 | **US-AGN-010** | Sebagai **Pengelola**, saya ingin form seri atau proyek terisi dari hasil brainstorming lalu memeriksanya sebelum membuat agar tidak mengetik ulang dan repo hanya berubah atas persetujuan saya. | FR-AGN-009, FR-AGN-010 |
 | **US-AGN-011** | Sebagai **Claude Code**, saya ingin menerima skill, aturan, dan folder kerja draf dalam prompt agar saya bisa mengikuti skill tanpa AskUserQuestion dan tanpa menulis ke repo. | FR-AGN-007 |
+| **US-AGN-012** | Sebagai **Pengelola**, saya ingin memilih model dan effort Claude untuk brainstorming, termasuk bawaannya dan menggantinya di tengah percakapan, agar mutu dan pemakaian kuota sesuai kebutuhan tiap ide. | FR-AGN-011 |
 
 ## 9.2 Functional Requirements
 
@@ -748,6 +749,7 @@ Panel samping tempat PGL memberi tugas kepada Claude Code dengan konteks proyek 
 | **FR-AGN-008** | **Ide baru** | Halaman `/proyek/baru` untuk brainstorming satu proyek. | • Tombol primer "Ide baru" di kepala Daftar Proyek → `/proyek/baru`<br>• Breadcrumb "Proyek › Ide baru", judul "Ide baru"; tanpa `?ide=` → panel FR-AGN-007 jenis proyek; dengan `?ide={id}` → obrolan FR-AGN-009 dan form proyek<br>• Form proyek: "Kanal" (terkunci ke kanal draf), "Judul" (teks, wajib, maks. 120 karakter), "Slug" (terisi dari judul dengan awalan kanal, pola `^[a-z0-9-]+$`), "Catatan (opsional)"; ringkasan skill, tahap, dan meta dari `ide.json`; daftar berkas yang akan ditulis<br>• Tombol "Buat proyek" disabled selama agen bekerja (label "Tunggu agen selesai") atau judul atau slug kosong | BR-015 | Sedang |
 | **FR-AGN-009** | **Obrolan draf dan isian form** | Percakapan bersambung dengan CLD, dokumen draf, dan form yang mengikuti `ide.json`. | • Kepala "Brainstorming · {skill}", "Draf dimulai {waktu} · tersimpan otomatis", tombol "Semua draf" → `/{jenis}/baru`<br>• Pesan PGL, baris langkah ("Membaca SKILL.md", "Mencari di web: \"{kueri}\"", "Membuka {host}", "Menulis {path}"), dan jawaban CLD (Markdown, HTML di-escape) seperti FR-AGN-003; status "Agen bekerja…" selama berjalan<br>• Kotak "Jawaban untuk agen", Ctrl+Enter mengirim; "Kirim" disabled bila kosong; selama berjalan tombol menjadi "Hentikan"<br>• Putaran berikutnya hanya membawa pesan PGL dengan `claude --resume {sesi}`; batas 20 menit per putaran → "Putaran dihentikan setelah 20 menit. Kirim \"lanjut\" untuk meneruskan."<br>• "Dokumen di folder kerja": setiap berkas teks dengan tombol "Lihat" → dialog pratinjau (Markdown dirender, lainnya teks apa adanya)<br>• Isian form dibaca dari `ide.json` setiap putaran selesai; kolom yang sudah diubah PGL tidak ditimpa; kolom `tahap`, `slug`, `kanal`, `seri`, `part`, `prioritas`, dan kolom catatan katalog di `meta` dibuang<br>• Putaran berjalan tercatat di panel tugas (FR-KRG-007) sebagai "Brainstorming: {judul}" dengan tautan ke draf | BR-015 | Sedang |
 | **FR-AGN-010** | **Buat dari draf** | Menulis seri atau proyek ke repo dari isian form dan dokumen draf. | • Seri: validasi dan penulisan FR-SRI-002, lalu `seri/SERI.md` draf menimpa templat dan `bagian-{n}/` disalin ke `proyek/{slug-bagian}/`; judul dan meta bagian dari `ide.json` ditulis ke `proyek.yaml` bagian<br>• Proyek: "Judul wajib diisi.", "Slug hanya huruf kecil, angka, dan tanda hubung.", "Slug diawali {awalan}", "Slug {slug} sudah dipakai" di bawah field; berhasil → `proyek.yaml` (tahap Bank ide, `akun` kanal, `asal_ide: katalog: brainstorming`, meta dari `ide.json`) dan isi `proyek/` draf disalin<br>• Berkas `.yaml` dari folder kerja tidak pernah disalin (level **Usulan agen** dan **Data katalog** §1.4)<br>• Tahap dari `ide.json` di atas Bank ide dicapai lewat gerbang tahap satu per satu; gerbang menolak → proyek tetap di tahap terakhir yang lolos dan toast "{slug} tetap {tahap}: {alasan}"<br>• Berhasil → toast FR-KRG-008, redirect `/seri/{slug}` atau `/proyek/{slug}`, draf ditandai selesai dan tidak bisa dikirimi pesan lagi ("Draf ini sudah dibuat.")<br>• Agen masih bekerja → "Tunggu agen selesai dulu." | BR-004, BR-015 | Sedang |
+| **FR-AGN-011** | **Model dan effort** | Pilihan model dan effort Claude Code per draf brainstorming, dengan bawaan di Pengaturan. | • Panel mulai FR-AGN-007: select "Model" ("Bawaan katalog ({model})", "Opus", "Sonnet", "Fable", "Haiku") dan "Effort" ("Bawaan katalog ({effort})", `low`, `medium`, `high`, `xhigh`, `max`); keterangan "Fable dan effort xhigh atau max menghabiskan kuota lebih cepat dan membuat tiap putaran lebih lama. Bisa diganti nanti di tengah percakapan."<br>• Pengaturan seksi "Brainstorming": select yang sama dengan opsi kosong "Bawaan Claude Code"; disimpan sebagai `ideModel` dan `ideEffort` di `pengaturan.local.json` (level **Data katalog** §1.4)<br>• Urutan yang dipakai setiap putaran: pilihan draf → bawaan Pengaturan → tanpa opsi (bawaan Claude Code); terpilih → `claude --model {alias}` dan `--effort {level}`<br>• Kepala obrolan FR-AGN-009 memuat select yang sama, disabled selama agen bekerja; mengganti → baris sistem "Putaran berikutnya memakai {Model} · effort {level}" dan percakapan tetap bersambung (sesi yang sama dilanjutkan)<br>• Daftar draf menampilkan model yang dipakai<br>• Nilai di luar daftar → "Model tidak dikenal." atau "Effort tidak dikenal." | BR-015 | Rendah |
 
 ## 9.3 Wireframe
 
@@ -778,7 +780,7 @@ Panel samping tempat PGL memberi tugas kepada Claude Code dengan konteks proyek 
 > **Komponen**
 > - Panel mulai FR-AGN-007: "Kanal", "Skill", "Ide awal", tombol "Mulai brainstorming", teks kecil "Claude Code dengan akun yang sudah masuk di komputer ini · boleh mencari di web · tanpa git"
 > - Kolom "Draf yang belum selesai" FR-AGN-007
-> - Obrolan FR-AGN-009: kepala, isi bergulir, "Dokumen di folder kerja", kotak jawaban dengan "Kirim" atau "Hentikan"
+> - Obrolan FR-AGN-009: kepala dengan select model dan effort FR-AGN-011, isi bergulir, "Dokumen di folder kerja", kotak jawaban dengan "Kirim" atau "Hentikan"
 > - Form proyek FR-AGN-008 dengan tombol "Buat proyek" latar `--color-primary`
 >
 > **Behavior**
@@ -979,11 +981,12 @@ Pengaturan katalog lokal dan halaman identitas setiap kanal.
 > **Wireframe: Pengaturan (`/pengaturan`)**
 >
 > **Layout**
-> - Header, judul "Pengaturan" `--text-h1`, satu kolom selebar maks. 880px berisi seksi "Tampilan", "Kanal", "Lokasi"
+> - Header, judul "Pengaturan" `--text-h1`, satu kolom selebar maks. 880px berisi seksi "Tampilan", "Kanal", "Brainstorming", "Lokasi"
 >
 > **Komponen**
 > - Tampilan: tiga pilihan mode dengan pratinjau
 > - Kanal: select kanal bawaan, tabel kanal
+> - Brainstorming: select "Model" dan "Effort" bawaan FR-AGN-011
 > - Lokasi: baris path dengan tombol "Salin path"
 >
 > **Behavior**
@@ -1072,6 +1075,7 @@ Pengaturan katalog lokal dan halaman identitas setiap kanal.
 | Ide baru (FR-AGN-008) | ✓ | — |
 | Obrolan draf dan isian form (FR-AGN-009) | ✓ | ✓ |
 | Buat dari draf (FR-AGN-010) | ✓ | — |
+| Model dan effort (FR-AGN-011) | ✓ | — |
 | Daftar seri (FR-SRI-001) | ✓ | — |
 | Buat seri (FR-SRI-002) | ✓ | — |
 | Detail seri (FR-SRI-003) | ✓ | — |
@@ -1108,7 +1112,7 @@ Keterangan: ✓ = punya akses · — = tidak punya akses · R = hanya baca. CLD 
 | BR-012 | US-AGN-004, US-AGN-005, US-AGN-007, US-PRO-002, US-PRO-003 | FR-PRO-002, FR-AGN-004, FR-AGN-005 | Produksi, Agen |
 | BR-013 | US-KNL-006, US-PRO-005 | FR-KNL-006, FR-PRO-005 | Kanal, Produksi |
 | BR-014 | US-AGN-001, US-AGN-002, US-AGN-003, US-AGN-006, US-AGN-007 | FR-AGN-001, FR-AGN-002, FR-AGN-003, FR-AGN-006 | Agen |
-| BR-015 | US-AGN-008, US-AGN-009, US-AGN-010, US-AGN-011 | FR-AGN-007, FR-AGN-008, FR-AGN-009, FR-AGN-010 | Agen, Seri |
+| BR-015 | US-AGN-008, US-AGN-009, US-AGN-010, US-AGN-011, US-AGN-012 | FR-AGN-007, FR-AGN-008, FR-AGN-009, FR-AGN-010, FR-AGN-011 | Agen, Seri |
 
 ## C. Integrasi Sistem Eksternal
 
@@ -1135,6 +1139,7 @@ Keterangan: ✓ = punya akses · — = tidak punya akses · R = hanya baca. CLD 
 | 1.5 | 12-12-2026 | Sesi Google Flow setengah otomatis tanpa biaya: salin prompt, folder unduhan diamati, impor banyak (US-DTL-012, FR-DTL-015); panel useapi.net hanya tampil bila token diisi (FR-DTL-014) | Rafi, bersama Claude Code |
 | 1.6 | 12-12-2026 | Hapus integrasi useapi.net (US-DTL-011, FR-DTL-014 dibatalkan); dialog pilih variasi masuk FR-DTL-015; Lampiran A dan C disesuaikan | Rafi, bersama Claude Code |
 | 1.7 | 12-12-2026 | Brainstorming seri dan proyek baru dengan agen sampai `KONSEP.md` (BR-015, US-AGN-008–011, FR-AGN-007–010); route `/proyek/baru`; Buat Seri dibuka dengan brainstorming | Rafi, bersama Claude Code |
+| 1.8 | 12-12-2026 | Pilihan model dan effort Claude untuk brainstorming, bawaannya di Pengaturan (US-AGN-012, FR-AGN-011) | Rafi, bersama Claude Code |
 
 ## E. Daftar Periksa Sebelum Dokumen Disetujui
 

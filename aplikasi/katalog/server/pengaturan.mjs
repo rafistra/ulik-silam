@@ -4,12 +4,15 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const BERKAS = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'pengaturan.local.json');
-const BAWAAN = { mode: 'gelap', kanalBawaan: null, kanalTerakhir: null, bukanSeri: [] };
+const BAWAAN = { mode: 'gelap', kanalBawaan: null, kanalTerakhir: null, bukanSeri: [], ideModel: null, ideEffort: null };
 const SAH = {
   mode: (v) => ['gelap', 'terang', 'sistem'].includes(v),
   kanalBawaan: (v) => v === null || (typeof v === 'string' && /^[a-z0-9-]+$/.test(v)),
   kanalTerakhir: (v) => v === null || v === 'semua' || (typeof v === 'string' && /^[a-z0-9-]+$/.test(v)),
   bukanSeri: (v) => Array.isArray(v) && v.every((x) => typeof x === 'string'),
+  // Model dan effort bawaan brainstorming (server/ide.mjs); null = bawaan Claude Code.
+  ideModel: (v) => v === null || ['opus', 'sonnet', 'fable', 'haiku'].includes(v),
+  ideEffort: (v) => v === null || ['low', 'medium', 'high', 'xhigh', 'max'].includes(v),
 };
 
 export function bacaPengaturan(berkas = BERKAS) {

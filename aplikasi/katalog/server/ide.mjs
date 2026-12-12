@@ -16,6 +16,12 @@ const BATAS_BERKAS = 2 * 1024 * 1024;
 const SLUG = /^[a-z0-9-]+$/;
 const ID = /^[a-z0-9]{6,20}$/;
 const ALAT = 'Read,Glob,Grep,Edit,Write,WebSearch,WebFetch';
+/** Pilihan model (alias Claude Code) dan effort untuk brainstorming; null = bawaan. */
+export const MODEL_IDE = ['opus', 'sonnet', 'fable', 'haiku'];
+export const EFFORT_IDE = ['low', 'medium', 'high', 'xhigh', 'max'];
+export const NAMA_MODEL = { opus: 'Opus', sonnet: 'Sonnet', fable: 'Fable', haiku: 'Haiku' };
+const sahPilihan = (v, daftar) => v === null || v === undefined || v === '' || daftar.includes(v);
+const pilihan = (v) => (v === '' || v === undefined ? null : v);
 /** Tahap yang boleh diminta agen; tahap sesudahnya hanya lewat produksi. */
 export const TAHAP_IDE = ['Bank ide', 'Brief', 'Naskah terverifikasi'];
 /** Kunci proyek.yaml yang diatur katalog, bukan dari ide.json. */
@@ -26,12 +32,14 @@ export const dirIdeBawaan = () => path.join(os.homedir(), '.local', 'share', 'ka
 const polaAbs = (p) => `/${path.resolve(p).replace(/\\/g, '/').replace(/^\/+/, '')}/**`;
 
 /** Argumen claude untuk satu putaran brainstorming: tulis hanya di folder kerja, repo dan aset baca saja, web boleh. */
-export function argumenIde({ akar, aset, sesi = null }) {
+export function argumenIde({ akar, aset, sesi = null, model = null, effort = null }) {
   const larang = ['Bash', 'NotebookEdit'];
   for (const d of [akar, aset]) if (d) larang.push(`Edit(/${polaAbs(d)})`, `Write(/${polaAbs(d)})`);
   const args = ['-p', '--output-format', 'stream-json', '--verbose', '--tools', ALAT, '--allowedTools', ALAT, '--add-dir', akar];
   if (aset && path.relative(akar, aset).startsWith('..')) args.push('--add-dir', aset);
   args.push('--disallowedTools', larang.join(','), '--permission-mode', 'dontAsk', '--strict-mcp-config');
+  if (model) args.push('--model', model);
+  if (effort) args.push('--effort', effort);
   if (sesi) args.push('--resume', sesi);
   return args;
 }
@@ -134,7 +142,7 @@ export function bacaIsian(ruang, jenis) {
  * @param {object} o.data  modul data (slugProyek, tulisKunciBerkas, perbaruiStatus)
  * @param {(slug:string, isi:object) => object} o.pindahTahap
  */
-export function buatIde({ akar, aset, cariKanal, seri, data, pindahTahap, siarkan = () => {}, registri = null, dirIde = dirIdeBawaan, jalankan = spawn, program = programClaude, batasMs = BATAS_MS, sekarang = () => Date.now() }) {
+export function buatIde({ akar, aset, cariKanal, seri, data, pindahTahap, siarkan = () => {}, registri = null, dirIde = dirIdeBawaan, pengaturan = () => ({}), jalankan = spawn, program = programClaude, batasMs = BATAS_MS, sekarang = () => Date.now() }) {
   const anak = new Map(); // id -> proses berjalan
   const folder = (id) => {
     if (!ID.test(id || '')) throw galat('Draf tidak dikenal.', 404);
@@ -171,6 +179,9 @@ export function buatIde({ akar, aset, cariKanal, seri, data, pindahTahap, siarka
     kanal: st.kanal,
     skill: st.skill,
     ide: st.ide,
+    model: st.model ?? null,
+    effort: st.effort ?? null,
+    dipakai: dipakai(st),
     status: anak.has(st.id) ? 'berjalan' : 'diam',
     pesan: st.pesan,
     dibuat: st.dibuat,
@@ -180,6 +191,11 @@ export function buatIde({ akar, aset, cariKanal, seri, data, pindahTahap, siarka
     berkas: berkasRuang(st.id),
   });
   const kabar = (st) => siarkan('ide', publik(st));
+  /** Model dan effort yang dipakai putaran berikutnya: pilihan draf, lalu bawaan katalog, lalu bawaan Claude Code (null). */
+  function dipakai(st) {
+    const p = pengaturan() || {};
+    return { model: st.model || (MODEL_IDE.includes(p.ideModel) ? p.ideModel : null), effort: st.effort || (EFFORT_IDE.includes(p.ideEffort) ? p.ideEffort : null) };
+  }
 
   function jalan(st, perintah) {
     if (anak.has(st.id)) throw galat('Agen masih bekerja di draf ini.', 409);
@@ -192,7 +208,7 @@ export function buatIde({ akar, aset, cariKanal, seri, data, pindahTahap, siarka
     const p = program();
     let proses;
     try {
-      proses = jalankan(p.prog, argumenIde({ akar, aset: aset(), sesi: st.sesi }), { cwd: ruang, env: lingkunganAnak(), shell: !!p.shell, windowsHide: true, stdio: ['pipe', 'pipe', 'pipe'] });
+      proses = jalankan(p.prog, argumenIde({ akar, aset: aset(), sesi: st.sesi, ...dipakai(st) }), { cwd: ruang, env: lingkunganAnak(), shell: !!p.shell, windowsHide: true, stdio: ['pipe', 'pipe', 'pipe'] });
     } catch (e) {
       catat(st, 'galat', e.code === 'ENOENT' ? PESAN_TIDAK_ADA : e.message);
       simpan(st);
@@ -321,12 +337,12 @@ export function buatIde({ akar, aset, cariKanal, seri, data, pindahTahap, siarka
         .filter((st) => st && !st.selesai && (!jenis || st.jenis === jenis))
         .map((st) => {
           const isian = bacaIsian(ruangDari(st.id), st.jenis);
-          return { id: st.id, jenis: st.jenis, kanal: st.kanal, skill: st.skill, judul: isian?.nama || isian?.judul || st.ide.slice(0, 80), diperbarui: st.diperbarui, status: anak.has(st.id) ? 'berjalan' : 'diam', putaran: st.pesan.filter((m) => m.peran === 'pgl').length };
+          return { id: st.id, jenis: st.jenis, kanal: st.kanal, skill: st.skill, judul: isian?.nama || isian?.judul || st.ide.slice(0, 80), diperbarui: st.diperbarui, status: anak.has(st.id) ? 'berjalan' : 'diam', dipakai: dipakai(st), putaran: st.pesan.filter((m) => m.peran === 'pgl').length };
         })
         .sort((a, b) => b.diperbarui - a.diperbarui);
     },
 
-    mulai({ jenis, kanal, skill, ide }) {
+    mulai({ jenis, kanal, skill, ide, model = null, effort = null }) {
       if (!['seri', 'proyek'].includes(jenis)) throw galat('Jenis draf tidak dikenal.');
       const k = cariKanal(kanal);
       if (!k) throw galat('Pilih kanal.');
@@ -335,8 +351,10 @@ export function buatIde({ akar, aset, cariKanal, seri, data, pindahTahap, siarka
       const teks = String(ide || '').trim();
       if (!teks) throw galat('Tulis ide awal dulu.');
       if (teks.length > 4000) throw galat('Ide awal paling banyak 4000 karakter.');
+      if (!sahPilihan(model, MODEL_IDE)) throw galat('Model tidak dikenal.');
+      if (!sahPilihan(effort, EFFORT_IDE)) throw galat('Effort tidak dikenal.');
       const id = sekarang().toString(36) + Math.random().toString(36).slice(2, 6);
-      const st = { id, jenis, kanal: k.id, skill, ide: teks, dibuat: sekarang(), sesi: null, pesan: [], no: 0, selesai: null };
+      const st = { id, jenis, kanal: k.id, skill, ide: teks, model: pilihan(model), effort: pilihan(effort), dibuat: sekarang(), sesi: null, pesan: [], no: 0, selesai: null };
       fs.mkdirSync(ruangDari(id), { recursive: true });
       simpan(st);
       return jalan(st, teks);
@@ -348,6 +366,29 @@ export function buatIde({ akar, aset, cariKanal, seri, data, pindahTahap, siarka
       const t = String(teks || '').trim();
       if (!t) throw galat('Pesan kosong.');
       return jalan(baca(id), t);
+    },
+
+    /** Ganti model atau effort draf; berlaku mulai putaran berikutnya, percakapan tetap bersambung. */
+    atur(id, isi = {}) {
+      const st = baca(id);
+      if (st.selesai) throw galat('Draf ini sudah dibuat.', 409);
+      const ubah = {};
+      if ('model' in isi) {
+        if (!sahPilihan(isi.model, MODEL_IDE)) throw galat('Model tidak dikenal.');
+        ubah.model = pilihan(isi.model);
+      }
+      if ('effort' in isi) {
+        if (!sahPilihan(isi.effort, EFFORT_IDE)) throw galat('Effort tidak dikenal.');
+        ubah.effort = pilihan(isi.effort);
+      }
+      const lama = dipakai(st);
+      Object.assign(st, ubah);
+      const baru = dipakai(st);
+      if (lama.model !== baru.model || lama.effort !== baru.effort)
+        catat(st, 'sistem', `Putaran berikutnya memakai ${baru.model ? NAMA_MODEL[baru.model] : 'model bawaan Claude Code'} · effort ${baru.effort || 'bawaan'}`);
+      simpan(st);
+      kabar(st);
+      return publik(st);
     },
 
     hentikan: (id) => ({ ok: hentikanProses(id) }),

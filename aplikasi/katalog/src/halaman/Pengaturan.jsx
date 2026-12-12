@@ -3,6 +3,7 @@ import React from 'react';
 import { useData } from '../data.jsx';
 import { useKanal, TandaKanal } from '../kanal.jsx';
 import { Tautan } from '../rute.jsx';
+import { PilihModel } from './Ide.jsx';
 import { TombolSalin, Kerangka } from '../ui.jsx';
 
 const MODE = [
@@ -12,7 +13,7 @@ const MODE = [
 ];
 
 export default function Pengaturan() {
-  const { daftar, galat, bawaan, mode, setMode, ubahPengaturan, kanalTema } = useKanal();
+  const { daftar, galat, bawaan, mode, setMode, ubahPengaturan, kanalTema, pengaturan } = useKanal();
   const { data: proyek } = useData('/api/proyek', { jenis: ['proyek'] });
   const { data: lokasi } = useData('/api/lokasi');
   const jumlah = (id) => (proyek || []).filter((p) => p.kanal === id).length;
@@ -101,6 +102,14 @@ export default function Pengaturan() {
         <p className="kecil redup">
           Kanal baru ditambahkan dengan membuat <code>kanal/{'{id}'}/kanal.json</code> dan <code>merek/{'{id}'}/</code>.
         </p>
+      </section>
+
+      <section className="seksi" aria-labelledby="j-brainstorming">
+        <h2 id="j-brainstorming" className="judul-seksi">
+          Brainstorming
+        </h2>
+        <p className="kecil redup">Model dan effort Claude Code bawaan untuk draf baru di Buat seri dan Ide baru. Setiap draf bisa memilih sendiri.</p>
+        <PilihModel model={pengaturan?.ideModel} effort={pengaturan?.ideEffort} labelBawaan="Bawaan Claude Code" onUbah={(x) => ubahPengaturan(x.model !== undefined ? { ideModel: x.model } : { ideEffort: x.effort })} />
       </section>
 
       <section className="seksi" aria-labelledby="j-lokasi">

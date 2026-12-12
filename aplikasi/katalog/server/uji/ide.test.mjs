@@ -12,7 +12,7 @@ const TEKS = (t) => ({ type: 'assistant', message: { content: [{ type: 'text', t
 const ALAT = (name, input) => ({ type: 'assistant', message: { content: [{ type: 'tool_use', name, input }] } });
 
 /** Lingkungan: repo sementara, modul seri/data tiruan, dan claude palsu yang menjalankan `naskah[putaran](cwd)`. */
-function siapkan(naskah) {
+function siapkan(naskah, pengaturan = () => ({})) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ide-uji-'));
   const akar = path.join(tmp, 'repo');
   fs.mkdirSync(path.join(akar, 'proyek'), { recursive: true });
@@ -43,6 +43,7 @@ function siapkan(naskah) {
     data,
     pindahTahap: (slug, { ke }) => (tahap.push([slug, ke]), ke === 'Naskah terverifikasi' ? { tolak: { pesan: 'masih ada 2 masalah kontrak' } } : { ok: true }),
     dirIde: () => path.join(tmp, 'ide'),
+    pengaturan,
     program: () => ({ prog: 'claude', shell: false }),
     jalankan: (prog, args, opsi) => {
       const anak = new EventEmitter();
@@ -182,4 +183,30 @@ test('mulai menolak isian yang tidak sah; buang menghapus draf', async () => {
   u.ide.buang(st.id);
   assert.throws(() => u.ide.keadaan(st.id), /tidak ditemukan/);
   assert.throws(() => u.ide.keadaan('../x'), /tidak dikenal/);
+});
+
+test('argumen: model dan effort hanya dikirim bila dipilih', () => {
+  assert.ok(!argumenIde({ akar: '/r' }).includes('--model'));
+  const a = argumenIde({ akar: '/r', model: 'sonnet', effort: 'high', sesi: 's' });
+  assert.deepEqual(a.slice(-6), ['--model', 'sonnet', '--effort', 'high', '--resume', 's']);
+});
+
+test('model dan effort: pilihan draf, lalu bawaan Pengaturan; bisa diganti di tengah percakapan', async () => {
+  const bawaan = { ideModel: 'opus', ideEffort: 'high' };
+  const u = siapkan([() => [{ type: 'system', session_id: 's1' }, TEKS('ok'), { type: 'result' }], () => [TEKS('ok'), { type: 'result' }]], () => bawaan);
+  assert.throws(() => u.ide.mulai({ jenis: 'proyek', kanal: 'ulik-silam', skill: 'pov-sejarah', ide: 'a', model: 'gpt' }), /Model tidak dikenal/);
+  const st = u.ide.mulai({ jenis: 'proyek', kanal: 'ulik-silam', skill: 'pov-sejarah', ide: 'a', effort: 'max' });
+  assert.deepEqual(st.dipakai, { model: 'opus', effort: 'max' });
+  await u.tunggu();
+  const a0 = u.panggilan[0].args;
+  assert.equal(a0[a0.indexOf('--model') + 1], 'opus');
+  assert.equal(a0[a0.indexOf('--effort') + 1], 'max');
+  const k = u.ide.atur(st.id, { model: 'sonnet', effort: '' });
+  assert.deepEqual(k.dipakai, { model: 'sonnet', effort: 'high' });
+  assert.equal(k.pesan.at(-1).teks, 'Putaran berikutnya memakai Sonnet · effort high');
+  u.ide.kirim(st.id, { teks: 'lanjut' });
+  await u.tunggu();
+  assert.deepEqual(u.panggilan[1].args.slice(-6), ['--model', 'sonnet', '--effort', 'high', '--resume', 's1']);
+  assert.throws(() => u.ide.atur(st.id, { effort: 'ultra' }), /Effort tidak dikenal/);
+  assert.equal(u.ide.daftar('proyek')[0].dipakai.model, 'sonnet');
 });
