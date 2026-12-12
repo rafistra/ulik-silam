@@ -17,7 +17,7 @@ import { buatAgen, daftarMasalah } from './agen.mjs';
 import { buatJjcore } from './jjcore.mjs';
 import { buatFlow } from './flow.mjs';
 import { buatSesiFlow } from './flow-manual.mjs';
-import { buatIde } from './ide.mjs';
+import { buatIde, PENANDA_BROWSER } from './ide.mjs';
 import { skillProyek } from '../src/skill.js';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
@@ -325,6 +325,15 @@ export default function katalogPlugin() {
         berhentiUnduhan();
       });
 
+      // Browser agen brainstorming (user agent bertanda) tidak boleh membuka atau mengubah katalog.
+      server.middlewares.use((req, res, lanjut) => {
+        if (String(req.headers['user-agent'] || '').includes(PENANDA_BROWSER)) {
+          res.statusCode = 403;
+          res.end('Ditolak: browser agen tidak boleh membuka katalog.');
+          return;
+        }
+        lanjut();
+      });
       server.middlewares.use(async (req, res, lanjut) => {
         const url = new URL(req.url, 'http://lokal');
         const p = url.pathname;

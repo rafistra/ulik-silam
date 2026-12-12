@@ -4,7 +4,8 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { EventEmitter } from 'node:events';
-import { buatIde, argumenIde, promptIde, bacaIsian, saringMeta } from '../ide.mjs';
+import { buatIde, argumenIde, promptIde, bacaIsian, saringMeta, konfigBrowser, cariChromium, PENANDA_BROWSER } from '../ide.mjs';
+import { namaLangkah } from '../agen.mjs';
 import { slugBagian, isiProyekBaru } from '../seri.mjs';
 
 const KANAL = { id: 'ulik-silam', nama: 'Ulik Silam', sebutanBagian: 'Part', awalanSlug: '', skill: { genre: ['pov-sejarah', 'narasi-sejarah'], seri: 'narasi-sejarah' }, aturan: { gaya: 'vektor' } };
@@ -12,7 +13,7 @@ const TEKS = (t) => ({ type: 'assistant', message: { content: [{ type: 'text', t
 const ALAT = (name, input) => ({ type: 'assistant', message: { content: [{ type: 'tool_use', name, input }] } });
 
 /** Lingkungan: repo sementara, modul seri/data tiruan, dan claude palsu yang menjalankan `naskah[putaran](cwd)`. */
-function siapkan(naskah, pengaturan = () => ({})) {
+function siapkan(naskah, pengaturan = () => ({}), browser = () => ({})) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ide-uji-'));
   const akar = path.join(tmp, 'repo');
   fs.mkdirSync(path.join(akar, 'proyek'), { recursive: true });
@@ -44,6 +45,7 @@ function siapkan(naskah, pengaturan = () => ({})) {
     pindahTahap: (slug, { ke }) => (tahap.push([slug, ke]), ke === 'Naskah terverifikasi' ? { tolak: { pesan: 'masih ada 2 masalah kontrak' } } : { ok: true }),
     dirIde: () => path.join(tmp, 'ide'),
     pengaturan,
+    browser,
     program: () => ({ prog: 'claude', shell: false }),
     jalankan: (prog, args, opsi) => {
       const anak = new EventEmitter();
@@ -209,4 +211,54 @@ test('model dan effort: pilihan draf, lalu bawaan Pengaturan; bisa diganti di te
   assert.deepEqual(u.panggilan[1].args.slice(-6), ['--model', 'sonnet', '--effort', 'high', '--resume', 's1']);
   assert.throws(() => u.ide.atur(st.id, { effort: 'ultra' }), /Effort tidak dikenal/);
   assert.equal(u.ide.daftar('proyek')[0].dipakai.model, 'sonnet');
+});
+
+test('browser: konfigurasi MCP terpisah, tanpa alamat lokal, alat berbahaya dilarang', () => {
+  const cfg = konfigBrowser({ cli: '/m/cli.js', chromium: '/c/chrome', keluaran: '/d/browser', node: '/bin/node' });
+  const a = JSON.parse(cfg).mcpServers.browser;
+  assert.equal(a.command, '/bin/node');
+  for (const f of ['--headless', '--isolated', '/c/chrome', '/d/browser']) assert.ok(a.args.includes(f), f);
+  assert.match(a.args[a.args.indexOf('--blocked-origins') + 1], /http:\/\/127\.0\.0\.1:\*/);
+  assert.match(a.args[a.args.indexOf('--user-agent') + 1], new RegExp(PENANDA_BROWSER));
+  const args = argumenIde({ akar: '/r', browser: cfg });
+  assert.match(args[args.indexOf('--allowedTools') + 1], /,mcp__browser$/);
+  assert.doesNotMatch(args[args.indexOf('--tools') + 1], /mcp__browser/);
+  assert.match(args[args.indexOf('--disallowedTools') + 1], /mcp__browser__browser_file_upload,mcp__browser__browser_run_code_unsafe/);
+  assert.equal(args[args.indexOf('--mcp-config') + 1], cfg);
+  assert.ok(!argumenIde({ akar: '/r' }).includes('--mcp-config'));
+});
+
+test('browser: Chromium dari env, lalu versi tertinggi di cache Playwright', () => {
+  const ada = (p) => ['/x/chrome', '/h/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome', '/h/.cache/ms-playwright/chromium-1300/chrome-linux/chrome'].includes(p);
+  const isiDir = () => ['chromium-1255', 'chromium_headless_shell-1255', 'chromium-1300', 'ffmpeg-1'];
+  assert.equal(cariChromium({ env: { BROWSER_AGEN: '/x/chrome' }, ada, isiDir }), '/x/chrome');
+  assert.equal(cariChromium({ env: {}, rumah: '/h', platform: 'linux', ada, isiDir }), '/h/.cache/ms-playwright/chromium-1300/chrome-linux/chrome');
+  assert.equal(cariChromium({ env: {}, rumah: '/h', platform: 'linux', ada, isiDir: () => { throw new Error('tidak ada'); } }), null);
+});
+
+test('browser: prompt pembuka memuat catatan sebelum ide; draf lama diberi tahu sekali', async () => {
+  const u = siapkan([() => [{ type: 'system', session_id: 's1' }, TEKS('ok'), { type: 'result' }], () => [TEKS('ok'), { type: 'result' }], () => [TEKS('ok'), { type: 'result' }]], () => ({}), () => ({ cli: '/m/cli.js', chromium: '/c/chrome' }));
+  const st = u.ide.mulai({ jenis: 'proyek', kanal: 'ulik-silam', skill: 'pov-sejarah', ide: 'Perang Banjar' });
+  await u.tunggu();
+  assert.match(u.panggilan[0].prompt, /browser terpisah[\s\S]*Ide awal dari Rafi:\nPerang Banjar$/);
+  assert.ok(u.panggilan[0].args.includes('--mcp-config'));
+  assert.equal(u.ide.keadaan(st.id).browser, true);
+  // simulasikan draf lama yang belum pernah diberi tahu
+  const f = path.join(u.tmp, 'ide', st.id, 'keadaan.json');
+  const k = JSON.parse(fs.readFileSync(f, 'utf8'));
+  delete k.browserDiberitahu;
+  fs.writeFileSync(f, JSON.stringify(k));
+  u.ide.kirim(st.id, { teks: 'lanjut' });
+  await u.tunggu();
+  assert.match(u.panggilan[1].prompt, /^\[Catatan dari katalog, bukan dari Rafi\][\s\S]*\[Pesan Rafi\]\nlanjut$/);
+  assert.equal(u.ide.keadaan(st.id).pesan.filter((m) => m.peran === 'pgl').at(-1).teks, 'lanjut', 'catatan tidak tampil sebagai pesan Rafi');
+  u.ide.kirim(st.id, { teks: 'a' });
+  await u.tunggu();
+  assert.equal(u.panggilan[2].prompt, 'a');
+});
+
+test('browser: label langkah', () => {
+  assert.equal(namaLangkah('mcp__browser__browser_navigate', { url: 'https://books.google.com/books?id=1' }), 'Membuka di browser: books.google.com');
+  assert.equal(namaLangkah('mcp__browser__browser_snapshot', {}), 'Membaca halaman di browser');
+  assert.equal(namaLangkah('mcp__browser__browser_press_key', {}), 'Browser: press key');
 });

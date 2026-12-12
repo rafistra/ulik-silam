@@ -164,7 +164,7 @@ export function MulaiIde({ jenis, onManual = null }) {
             </button>
           )}
         </div>
-        <p className="kecil redup">Claude Code dengan akun yang sudah masuk di komputer ini · boleh mencari di web · tanpa git</p>
+        <p className="kecil redup">Claude Code dengan akun yang sudah masuk di komputer ini · boleh mencari di web dan memakai browser terpisah tanpa login · tanpa git</p>
       </form>
       <aside className="blok">
         <h2 className="label">Draf yang belum selesai</h2>
@@ -246,7 +246,9 @@ export function ObrolanIde({ st }) {
       <header className="kepala-obrolan">
         <div className="judul-obrolan">
           <h2 className="label">Brainstorming · {st.skill}</h2>
-          <p className="kecil redup">Draf dimulai {waktu(st.dibuat)} · tersimpan otomatis</p>
+          <p className="kecil redup">
+            Draf dimulai {waktu(st.dibuat)} · tersimpan otomatis{st.browser === true ? ' · browser terpisah aktif' : st.browser === false ? ' · browser tidak tersedia' : ''}
+          </p>
         </div>
         {!st.selesai && <PilihModel ringkas model={st.model} effort={st.effort} bawaan={bawaanIde} disabled={berjalan} onUbah={atur} />}
         <Tautan href={`/${st.jenis}/baru`} className="tombol kecil">

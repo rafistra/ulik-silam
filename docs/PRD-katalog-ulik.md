@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Versi** | 1.8 |
+| **Versi** | 1.9 |
 | **Tanggal** | 12 Desember 2026 |
 | **Penyusun** | Rafi, disusun bersama Claude Code |
 | **Status** | Approved |
@@ -734,6 +734,7 @@ Panel samping tempat PGL memberi tugas kepada Claude Code dengan konteks proyek 
 | **US-AGN-010** | Sebagai **Pengelola**, saya ingin form seri atau proyek terisi dari hasil brainstorming lalu memeriksanya sebelum membuat agar tidak mengetik ulang dan repo hanya berubah atas persetujuan saya. | FR-AGN-009, FR-AGN-010 |
 | **US-AGN-011** | Sebagai **Claude Code**, saya ingin menerima skill, aturan, dan folder kerja draf dalam prompt agar saya bisa mengikuti skill tanpa AskUserQuestion dan tanpa menulis ke repo. | FR-AGN-007 |
 | **US-AGN-012** | Sebagai **Pengelola**, saya ingin memilih model dan effort Claude untuk brainstorming, termasuk bawaannya dan menggantinya di tengah percakapan, agar mutu dan pemakaian kuota sesuai kebutuhan tiap ide. | FR-AGN-011 |
+| **US-AGN-013** | Sebagai **Claude Code**, saya ingin membuka halaman web di browser terpisah bila pencarian web biasa tidak cukup agar riset brainstorming bisa memakai situs berbasis JavaScript. | FR-AGN-012 |
 
 ## 9.2 Functional Requirements
 
@@ -750,6 +751,7 @@ Panel samping tempat PGL memberi tugas kepada Claude Code dengan konteks proyek 
 | **FR-AGN-009** | **Obrolan draf dan isian form** | Percakapan bersambung dengan CLD, dokumen draf, dan form yang mengikuti `ide.json`. | • Kepala "Brainstorming · {skill}", "Draf dimulai {waktu} · tersimpan otomatis", tombol "Semua draf" → `/{jenis}/baru`<br>• Pesan PGL, baris langkah ("Membaca SKILL.md", "Mencari di web: \"{kueri}\"", "Membuka {host}", "Menulis {path}"), dan jawaban CLD (Markdown, HTML di-escape) seperti FR-AGN-003; status "Agen bekerja…" selama berjalan<br>• Kotak "Jawaban untuk agen", Ctrl+Enter mengirim; "Kirim" disabled bila kosong; selama berjalan tombol menjadi "Hentikan"<br>• Putaran berikutnya hanya membawa pesan PGL dengan `claude --resume {sesi}`; batas 20 menit per putaran → "Putaran dihentikan setelah 20 menit. Kirim \"lanjut\" untuk meneruskan."<br>• "Dokumen di folder kerja": setiap berkas teks dengan tombol "Lihat" → dialog pratinjau (Markdown dirender, lainnya teks apa adanya)<br>• Isian form dibaca dari `ide.json` setiap putaran selesai; kolom yang sudah diubah PGL tidak ditimpa; kolom `tahap`, `slug`, `kanal`, `seri`, `part`, `prioritas`, dan kolom catatan katalog di `meta` dibuang<br>• Putaran berjalan tercatat di panel tugas (FR-KRG-007) sebagai "Brainstorming: {judul}" dengan tautan ke draf | BR-015 | Sedang |
 | **FR-AGN-010** | **Buat dari draf** | Menulis seri atau proyek ke repo dari isian form dan dokumen draf. | • Seri: validasi dan penulisan FR-SRI-002, lalu `seri/SERI.md` draf menimpa templat dan `bagian-{n}/` disalin ke `proyek/{slug-bagian}/`; judul dan meta bagian dari `ide.json` ditulis ke `proyek.yaml` bagian<br>• Proyek: "Judul wajib diisi.", "Slug hanya huruf kecil, angka, dan tanda hubung.", "Slug diawali {awalan}", "Slug {slug} sudah dipakai" di bawah field; berhasil → `proyek.yaml` (tahap Bank ide, `akun` kanal, `asal_ide: katalog: brainstorming`, meta dari `ide.json`) dan isi `proyek/` draf disalin<br>• Berkas `.yaml` dari folder kerja tidak pernah disalin (level **Usulan agen** dan **Data katalog** §1.4)<br>• Tahap dari `ide.json` di atas Bank ide dicapai lewat gerbang tahap satu per satu; gerbang menolak → proyek tetap di tahap terakhir yang lolos dan toast "{slug} tetap {tahap}: {alasan}"<br>• Berhasil → toast FR-KRG-008, redirect `/seri/{slug}` atau `/proyek/{slug}`, draf ditandai selesai dan tidak bisa dikirimi pesan lagi ("Draf ini sudah dibuat.")<br>• Agen masih bekerja → "Tunggu agen selesai dulu." | BR-004, BR-015 | Sedang |
 | **FR-AGN-011** | **Model dan effort** | Pilihan model dan effort Claude Code per draf brainstorming, dengan bawaan di Pengaturan. | • Panel mulai FR-AGN-007: select "Model" ("Bawaan katalog ({model})", "Opus", "Sonnet", "Fable", "Haiku") dan "Effort" ("Bawaan katalog ({effort})", `low`, `medium`, `high`, `xhigh`, `max`); keterangan "Fable dan effort xhigh atau max menghabiskan kuota lebih cepat dan membuat tiap putaran lebih lama. Bisa diganti nanti di tengah percakapan."<br>• Pengaturan seksi "Brainstorming": select yang sama dengan opsi kosong "Bawaan Claude Code"; disimpan sebagai `ideModel` dan `ideEffort` di `pengaturan.local.json` (level **Data katalog** §1.4)<br>• Urutan yang dipakai setiap putaran: pilihan draf → bawaan Pengaturan → tanpa opsi (bawaan Claude Code); terpilih → `claude --model {alias}` dan `--effort {level}`<br>• Kepala obrolan FR-AGN-009 memuat select yang sama, disabled selama agen bekerja; mengganti → baris sistem "Putaran berikutnya memakai {Model} · effort {level}" dan percakapan tetap bersambung (sesi yang sama dilanjutkan)<br>• Daftar draf menampilkan model yang dipakai<br>• Nilai di luar daftar → "Model tidak dikenal." atau "Effort tidak dikenal." | BR-015 | Rendah |
+| **FR-AGN-012** | **Browser terpisah** | Brainstorming boleh memakai Chromium headless tanpa login lewat Playwright MCP (`@playwright/mcp`). | • Selalu aktif bila paket `@playwright/mcp` terpasang dan Chromium ditemukan (`BROWSER_AGEN` di `.env`, lalu Chromium Playwright versi tertinggi di cache); tidak ada → brainstorming tetap jalan tanpa browser dan kepala obrolan menulis "browser tidak tersedia", ada → "browser terpisah aktif"<br>• Server MCP dijalankan per putaran: `--headless --isolated` (profil di memori, tanpa data akun PGL), keluaran di `IDE_DIR/{id}/browser/`, origin lokal (`localhost`, `127.0.0.1`, `[::1]`, `0.0.0.0`, semua port) diblokir<br>• Alat `mcp__browser` diizinkan kecuali `browser_file_upload`, `browser_run_code_unsafe`, dan `browser_drop`<br>• User agent browser memuat penanda `KatalogUlikAgen`; katalog menolak setiap permintaan dengan penanda itu → 403 "Ditolak: browser agen tidak boleh membuka katalog."<br>• Prompt pembuka memuat catatan cara pakai browser sebelum ide awal; draf yang dimulai sebelum fitur ini menerima catatan itu sekali di depan pesan berikutnya, dan catatan tidak tampil sebagai pesan PGL<br>• Langkah tampil sebagai "Membuka di browser: {host}", "Membaca halaman di browser", "Mengklik {elemen} di browser", "Menutup browser"<br>• Menghentikan agen menutup server MCP dan Chromium tanpa proses tersisa | BR-015 | Rendah |
 
 ## 9.3 Wireframe
 
@@ -1076,6 +1078,7 @@ Pengaturan katalog lokal dan halaman identitas setiap kanal.
 | Obrolan draf dan isian form (FR-AGN-009) | ✓ | ✓ |
 | Buat dari draf (FR-AGN-010) | ✓ | — |
 | Model dan effort (FR-AGN-011) | ✓ | — |
+| Browser terpisah (FR-AGN-012) | — | ✓ |
 | Daftar seri (FR-SRI-001) | ✓ | — |
 | Buat seri (FR-SRI-002) | ✓ | — |
 | Detail seri (FR-SRI-003) | ✓ | — |
@@ -1112,7 +1115,7 @@ Keterangan: ✓ = punya akses · — = tidak punya akses · R = hanya baca. CLD 
 | BR-012 | US-AGN-004, US-AGN-005, US-AGN-007, US-PRO-002, US-PRO-003 | FR-PRO-002, FR-AGN-004, FR-AGN-005 | Produksi, Agen |
 | BR-013 | US-KNL-006, US-PRO-005 | FR-KNL-006, FR-PRO-005 | Kanal, Produksi |
 | BR-014 | US-AGN-001, US-AGN-002, US-AGN-003, US-AGN-006, US-AGN-007 | FR-AGN-001, FR-AGN-002, FR-AGN-003, FR-AGN-006 | Agen |
-| BR-015 | US-AGN-008, US-AGN-009, US-AGN-010, US-AGN-011, US-AGN-012 | FR-AGN-007, FR-AGN-008, FR-AGN-009, FR-AGN-010, FR-AGN-011 | Agen, Seri |
+| BR-015 | US-AGN-008, US-AGN-009, US-AGN-010, US-AGN-011, US-AGN-012, US-AGN-013 | FR-AGN-007, FR-AGN-008, FR-AGN-009, FR-AGN-010, FR-AGN-011, FR-AGN-012 | Agen, Seri |
 
 ## C. Integrasi Sistem Eksternal
 
@@ -1125,6 +1128,7 @@ Keterangan: ✓ = punya akses · — = tidak punya akses · R = hanya baca. CLD 
 | Ekspor TikTok Studio dan YouTube Studio | Berkas CSV atau TSV yang diunggah PGL | Views, waktu tonton, simpan, bagikan per video | Kolom tidak dikenal → pesan menyebut berkas dan kolom; video tak cocok dilaporkan (FR-ALT-002) |
 | Gemini, ElevenLabs, Suno | Tidak ada integrasi langsung; PGL menyalin prompt dari katalog | Prompt teks (keluar lewat clipboard) | — |
 | jjcore (`https://jjcore.id/mcp`) | MCP lewat HTTP (JSON-RPC, jawaban JSON atau SSE) dari server katalog, kunci Bearer `JJCORE_API_KEY` | Teks narasi, voice, prompt musik dan SFX (keluar); perkiraan kredit, berkas audio dan kata berwaktu lewat URL 24 jam (masuk) | Kunci kosong → petunjuk di tab Audio; kunci ditolak → "Kunci jjcore ditolak. Periksa JJCORE_API_KEY di .env."; jaringan atau job gagal → tugas "Gagal" dengan pesan, tidak ada berkas yang ditulis |
+| Playwright MCP (`@playwright/mcp`, lokal) | MCP lewat stdio yang dijalankan Claude Code saat brainstorming; Chromium headless dengan profil di memori | URL dan aksi halaman (keluar ke situs web publik); isi halaman dan snapshot (masuk ke CLD) | Paket atau Chromium tidak ada → brainstorming tanpa browser dengan keterangan "browser tidak tersedia"; halaman gagal dimuat → galat alat yang dibaca CLD, putaran tetap jalan |
 | Google Flow (`https://labs.google/fx/tools/flow`) | Tanpa integrasi: Pengelola membuka Flow di browser dengan akunnya sendiri; katalog hanya menyalin prompt dan mengamati folder unduhan lokal (FR-DTL-015) | Prompt lewat clipboard (keluar); gambar dan video hasil unduhan (masuk) | Unduhan tidak masuk → seret gambar ke kotak sesi atau pakai "Impor banyak" |
 
 ## D. Riwayat Revisi
@@ -1140,6 +1144,7 @@ Keterangan: ✓ = punya akses · — = tidak punya akses · R = hanya baca. CLD 
 | 1.6 | 12-12-2026 | Hapus integrasi useapi.net (US-DTL-011, FR-DTL-014 dibatalkan); dialog pilih variasi masuk FR-DTL-015; Lampiran A dan C disesuaikan | Rafi, bersama Claude Code |
 | 1.7 | 12-12-2026 | Brainstorming seri dan proyek baru dengan agen sampai `KONSEP.md` (BR-015, US-AGN-008–011, FR-AGN-007–010); route `/proyek/baru`; Buat Seri dibuka dengan brainstorming | Rafi, bersama Claude Code |
 | 1.8 | 12-12-2026 | Pilihan model dan effort Claude untuk brainstorming, bawaannya di Pengaturan (US-AGN-012, FR-AGN-011) | Rafi, bersama Claude Code |
+| 1.9 | 12-12-2026 | Browser terpisah (Playwright MCP, Chromium headless tanpa login) untuk agen brainstorming (US-AGN-013, FR-AGN-012) | Rafi, bersama Claude Code |
 
 ## E. Daftar Periksa Sebelum Dokumen Disetujui
 

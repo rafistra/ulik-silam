@@ -127,8 +127,33 @@ export function namaLangkah(alat, input = {}, akar = '') {
       return `Membuka ${host}`;
     }
     default:
+      if (String(alat).startsWith('mcp__browser__')) return langkahBrowser(alat.slice('mcp__browser__'.length), input);
       return `Memakai ${alat}`;
   }
+}
+
+/** Label langkah untuk alat browser terpisah (Playwright MCP) di brainstorming. */
+function langkahBrowser(nama, input = {}) {
+  const host = (u) => {
+    try {
+      return new URL(String(u)).hostname;
+    } catch {
+      return String(u || '').slice(0, 60);
+    }
+  };
+  const label = {
+    browser_navigate: () => `Membuka di browser: ${host(input.url)}`,
+    browser_navigate_back: () => 'Kembali ke halaman sebelumnya di browser',
+    browser_snapshot: () => 'Membaca halaman di browser',
+    browser_take_screenshot: () => 'Memotret halaman di browser',
+    browser_click: () => `Mengklik ${String(input.element || 'tautan').slice(0, 60)} di browser`,
+    browser_type: () => 'Mengetik di browser',
+    browser_find: () => `Mencari "${String(input.text || input.query || '').slice(0, 60)}" di halaman`,
+    browser_wait_for: () => 'Menunggu halaman di browser',
+    browser_tabs: () => 'Mengatur tab browser',
+    browser_close: () => 'Menutup browser',
+  }[nama];
+  return label ? label() : `Browser: ${nama.replace(/^browser_/, '').replace(/_/g, ' ')}`;
 }
 
 /** Pesan galat API buatan Claude Code sendiri (bukan jawaban model), misalnya "API Error: The response stopped arriving". */
