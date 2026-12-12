@@ -2,13 +2,13 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-11 · 91 proyek
+Diperbarui: 2026-12-12 · 94 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 28 | - |
+| Naskah terverifikasi | 31 | - |
 | Aset | 0 | 0 / 2 |
 | Rakit & render | 1 | 0 / 2 |
 | Tayang | 61 | - |
@@ -20,6 +20,9 @@ Diperbarui: 2026-12-11 · 91 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi · pencerita · Part 1 dari 3 | Sejarah | - | - | - |
+| narasi-inggit-garnasih-part-2 | Harga yang Inggit Bayar karena Ikut Soekarno Dibuang (Part 2) | Narasi · pencerita · Part 2 dari 3 | Sejarah | - | - | - |
+| narasi-inggit-garnasih-part-3 | Surat Bertanda Tangan Hatta untuk Inggit dan Soekarno (Part 3) | Narasi · pencerita · Part 3 dari 3 | Sejarah | - | - | - |
 | pov-awak-benares-tambora | POV: Kamu Awak Kapal Inggris saat Tambora Meletus 1815 | POV | Sejarah | - | - | - |
 | pov-awak-jung-pati-unus | POV: Kamu Awak Jung Pati Unus di Malaka 1513 | POV | Sejarah | - | - | - |
 | pov-awak-macan-tutul-laut-aru | POV: Kamu Awak Kapal Macan Tutul di Laut Aru | POV | Sejarah | - | - | - |
