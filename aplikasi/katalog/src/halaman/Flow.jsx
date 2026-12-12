@@ -24,20 +24,8 @@ export function PanelFlow({ status }) {
   const [rinci, setRinci] = useState(null);
   const [sibuk, setSibuk] = useState(false);
   if (!status) return null;
-  if (!status.adaToken)
-    return (
-      <div className="blok">
-        <h2 className="label">Google Flow</h2>
-        <p className="kecil">
-          Ilustrasi dan klip bisa dibuat langsung dari konsep ini lewat useapi.net. Hubungkan akun Google di{' '}
-          <a href="https://useapi.net/docs/start-here/setup-google-flow" target="_blank" rel="noreferrer">
-            useapi.net
-          </a>
-          , tambahkan <code>USEAPI_TOKEN=...</code> ke <code>.env</code>, lalu muat ulang halaman.
-        </p>
-        <CatatanRisiko />
-      </div>
-    );
+  // Tanpa USEAPI_TOKEN panel tidak tampil: alur gratis (FlowManual.jsx) yang dipakai.
+  if (!status.adaToken) return null;
   const akun = (rinci?.akun || status.akun).map((a) => ({ ...a, ...(status.akun.find((x) => x.email === a.email) || {}), ...(rinci?.akun.find((x) => x.email === a.email) || {}) }));
   const siap = akun.filter((a) => a.health === 'OK' && !a.dijeda).length;
   const cek = async () => {
@@ -284,8 +272,17 @@ export function TugasFlow({ slug }) {
 export function AksiFlowAdegan({ slug, status, info, nomor }) {
   const [buka, setBuka] = useState(null);
   const tugas = useTugas();
-  if (!status?.adaToken || !info) return null;
+  if (!info) return null;
   const a = info.adegan.find((x) => x.nomor === nomor);
+  if (a && !status?.adaToken)
+    return a.variasi.length ? (
+      <div className="baris-tombol">
+        <button type="button" className="kecil" onClick={() => setBuka('variasi')}>
+          Pilih variasi
+        </button>
+        {buka === 'variasi' && <DialogVariasi slug={slug} a={a} onTutup={() => setBuka(null)} />}
+      </div>
+    ) : null;
   if (!a) return <p className="kecil redup">Adegan ini tidak punya prompt Gemini di KONSEP.md.</p>;
   const jalanIl = tugas.some((t) => t.kunci === `flow:${slug}:ilustrasi` && AKTIF.includes(t.status));
   const jalanKlip = tugas.some((t) => t.kunci === `flow:${slug}:klip:${nomor}` && AKTIF.includes(t.status));
@@ -510,7 +507,7 @@ function Referensi({ pra }) {
   );
 }
 
-function DialogVariasi({ slug, a, onTutup }) {
+export function DialogVariasi({ slug, a, onTutup }) {
   const [pilih, setPilih] = useState(a.dipilih || a.variasi[0]?.berkas);
   const [sibuk, setSibuk] = useState(false);
   const putaran = [...new Set(a.variasi.map((v) => v.putaran))];

@@ -13,6 +13,7 @@ import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs
 import { PanelJjcore, TombolJjcore, useJjcore } from './Jjcore.jsx';
 import { NarasiBabak } from './NarasiSuara.jsx';
 import { useFlow, useFlowProyek, PanelFlow, ReferensiFlow, TugasFlow, AksiFlowAdegan, BatchFlow } from './Flow.jsx';
+import { SesiFlow } from './FlowManual.jsx';
 
 /** Ilustrasi adegan bisa gambar diam atau klip video (adegan-NN.mp4 dan sejenisnya). */
 const KLIP = /\.(mp4|webm|mov|m4v)(\?|$)/i;
@@ -829,7 +830,7 @@ function Aset({ data, info, lompat, muatUlang }) {
   const k = data.konsep;
   const [pilih, setPilih] = useState(null);
   const flow = useFlow();
-  const { data: fp } = useFlowProyek(data.slug, !!flow?.adaToken);
+  const { data: fp } = useFlowProyek(data.slug, true);
   const folder = `${info?.asetDir || '$ASET_DIR'}/proyek/${data.slug}`;
   const lembarAda = data.lembar.filter((l) => l.gambar).length;
   const batang = (nama, { ada, total }) => (
@@ -865,6 +866,7 @@ function Aset({ data, info, lompat, muatUlang }) {
       ) : (
         <RapikanAset slug={data.slug} data={data} muatUlang={muatUlang} />
       )}
+      <SesiFlow data={data} fp={fp} />
       <PanelFlow status={flow} />
       <ReferensiFlow slug={data.slug} status={flow} info={fp} />
       <TugasFlow slug={data.slug} />

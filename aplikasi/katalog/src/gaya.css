@@ -771,3 +771,26 @@ div.rp-gbr { cursor: default; }
 .bingkai-awal { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: var(--radius-md); }
 .dialog .baris-centang { display: flex; }
 .dialog .baris-centang input { width: 18px; height: 18px; min-height: 0; accent-color: var(--color-primary); }
+
+/* ---------- Google Flow setengah otomatis (FlowManual.jsx) ---------- */
+.flow-manual { display: flex; flex-direction: column; gap: var(--space-4); }
+.langkah-flow { margin: 0; padding-left: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4); }
+.langkah-flow > li { display: flex; flex-direction: column; gap: var(--space-2); }
+.langkah-flow > li::marker { font-weight: 700; color: var(--color-primary); }
+.form-tegak.rapat { gap: var(--space-1); }
+.flow-manual .baris-centang { display: inline-flex; align-items: center; gap: var(--space-2); cursor: pointer; }
+.flow-manual .baris-centang input { width: 18px; height: 18px; min-height: 0; margin: 0; accent-color: var(--color-primary); }
+.strip-adegan { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.strip-adegan button { min-width: 44px; }
+.strip-adegan button.aktif { border: 2px solid var(--color-primary); color: var(--color-text); font-weight: 700; opacity: 1; }
+.kisi-sesi { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--space-4); align-items: start; }
+@media (max-width: 899px) { .kisi-sesi { grid-template-columns: 1fr; } }
+.narasi-sesi { margin: 0; padding: var(--space-2) var(--space-3); border-left: 3px solid var(--color-primary); font: var(--text-body); }
+.langkah-pendek { margin: 0; padding-left: var(--space-5); color: var(--color-text-muted); }
+.zona-unduhan { display: flex; flex-direction: column; gap: var(--space-3); min-height: 280px; padding: var(--space-4); border: 2px dashed var(--color-border); border-radius: var(--radius-lg); background: var(--color-bg); }
+.zona-unduhan.seret { border-color: var(--color-primary); }
+.kisi-masuk { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: var(--space-2); }
+.kisi-masuk li { display: flex; flex-direction: column; gap: var(--space-1); }
+.kisi-masuk img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: var(--radius-sm); }
+.kisi-masuk select { width: 100%; }
+.baris-ragu td { background: color-mix(in srgb, var(--color-warning) 14%, transparent); }

@@ -15,6 +15,7 @@ import * as seri from './seri.mjs';
 import { buatAgen, daftarMasalah } from './agen.mjs';
 import { buatJjcore } from './jjcore.mjs';
 import { buatFlow } from './flow.mjs';
+import { buatSesiFlow } from './flow-manual.mjs';
 import { skillProyek } from '../src/skill.js';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
@@ -69,6 +70,23 @@ function bacaBody(req) {
         gagal(e);
       }
     });
+  });
+}
+
+/** Isi permintaan mentah (unggahan berkas), dibatasi `maks` byte. */
+function bacaMentah(req, maks) {
+  return new Promise((ok, gagal) => {
+    const bagian = [];
+    let n = 0;
+    req.on('data', (c) => {
+      n += c.length;
+      if (n > maks) {
+        gagal(Object.assign(new Error('Berkas terlalu besar.'), { status: 413 }));
+        req.destroy();
+      } else bagian.push(c);
+    });
+    req.on('end', () => ok(Buffer.concat(bagian)));
+    req.on('error', gagal);
   });
 }
 
@@ -150,6 +168,7 @@ export default function katalogPlugin() {
   };
   const jjcore = buatJjcore({ bacaEnv: data.nilaiEnv, data, registri, folderAset: (slug) => folderProyek(slug).aset });
   const flow = buatFlow({ bacaEnv: data.nilaiEnv, data, registri, folderAset: (slug) => folderProyek(slug).aset });
+  const sesiFlow = buatSesiFlow({ data, flow, bacaEnv: data.nilaiEnv });
   const agen = buatAgen({ akar: data.AKAR, aset: data.asetDir(), konteks: konteksAgen, fileTugas: path.join(data.AKAR, 'aplikasi', 'katalog', 'tugas-agen.json'), siarkan, registri });
   const NAMA_RENDER = { video: 'Render final', draf: 'Render draf', sampul: 'Render sampul', 'sampul-tiktok': 'Render sampul TikTok', 'sampul-youtube': 'Render sampul YouTube', carousel: 'Render carousel', 'carousel-draf': 'Render draf carousel' };
   // Satu render sekaligus di seluruh katalog (FR-PRO-004); render lain menunggu di antrean ini.
@@ -297,7 +316,11 @@ export default function katalogPlugin() {
           console.warn(`Tidak bisa memantau ${dir}: ${e.message}`);
         }
       }
-      server.httpServer?.on('close', () => pengamat.forEach((w) => w.close()));
+      const berhentiUnduhan = sesiFlow.mulaiPantau();
+      server.httpServer?.on('close', () => {
+        pengamat.forEach((w) => w.close());
+        berhentiUnduhan();
+      });
 
       server.middlewares.use(async (req, res, lanjut) => {
         const url = new URL(req.url, 'http://lokal');
@@ -479,6 +502,21 @@ export default function katalogPlugin() {
           if (p === '/api/flow' && req.method === 'GET') return kirimJson(res, 200, await flow.status({ detail: url.searchParams.get('detail') === '1' }));
           if (p === '/api/flow/setelan' && req.method === 'POST') return kirimJson(res, 200, flow.simpanSetelan(await bacaBody(req)));
           if (p === '/api/flow/aktifkan' && req.method === 'POST') return kirimJson(res, 200, flow.aktifkan((await bacaBody(req)).email));
+          // Flow setengah otomatis (gratis): sesi per adegan, folder unduhan, impor banyak (server/flow-manual.mjs).
+          if (p === '/api/flow/unduhan' && req.method === 'GET') return kirimJson(res, 200, sesiFlow.unduhan());
+          const mfs = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/flow\/(sesi|sesi\/(?:mulai|lanjut|jeda|lanjutkan|tutup|di-flow|pindah|unggah)|impor)$/);
+          if (mfs) {
+            const [, slug, aksi] = mfs;
+            if (aksi === 'sesi' && req.method === 'GET') return kirimJson(res, 200, sesiFlow.keadaan(slug));
+            if (req.method !== 'POST') return kirimJson(res, 405, { galat: 'Metode tidak didukung.' });
+            if (aksi === 'sesi/unggah') {
+              const bytes = await bacaMentah(req, 40 * 1024 * 1024);
+              return kirimJson(res, 200, sesiFlow.unggah(slug, { nomor: url.searchParams.get('nomor'), nama: url.searchParams.get('nama') || 'gambar.png' }, bytes));
+            }
+            const isi = await bacaBody(req);
+            const f = { 'sesi/mulai': sesiFlow.mulai, 'sesi/lanjut': sesiFlow.lanjut, 'sesi/jeda': sesiFlow.jeda, 'sesi/lanjutkan': sesiFlow.lanjutkan, 'sesi/tutup': sesiFlow.tutup, 'sesi/di-flow': sesiFlow.tandaiDiFlow, 'sesi/pindah': sesiFlow.pindahVariasi, impor: sesiFlow.impor }[aksi];
+            return kirimJson(res, 200, f(slug, isi));
+          }
           const mf = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/flow(?:\/(pratinjau|prompt|ilustrasi|pilih|unggah|klip-perkiraan|klip))?$/);
           if (mf && req.method === 'GET' && !mf[2]) return kirimJson(res, 200, flow.proyek(mf[1]));
           if (mf && req.method === 'POST' && mf[2]) {

@@ -152,7 +152,7 @@ function cariBerkas(dir, dasar, ekst) {
 }
 
 /** Pindahkan berkas dasar.<ekst> ke _lama/ di folder yang sama; kembalikan path relatif yang dipindah. */
-function cadangkan(akar, relDasar, ekst) {
+export function cadangkan(akar, relDasar, ekst) {
   const dir = path.join(akar, path.dirname(relDasar));
   if (!fs.existsSync(dir)) return [];
   const re = new RegExp(`^${lolos(path.basename(relDasar))}\\.(${ekst.join('|')})$`, 'i');
@@ -431,6 +431,9 @@ export function buatFlow({ bacaEnv, data, registri, folderAset, ambil = fetch, t
   }
 
   return {
+    /** Pembantu untuk sesi manual (server/flow-manual.mjs). */
+    _dalam: { konteks, variasi, urlDari, gambarAdegan, promptTersimpan },
+
     status: async ({ detail = false } = {}) => {
       const { token } = konfigurasi();
       const s = setelan();
