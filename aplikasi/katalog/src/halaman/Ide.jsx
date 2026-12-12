@@ -215,8 +215,8 @@ export function useIde(id) {
 
 export function ObrolanIde({ st }) {
   const [teks, setTeks] = useState('');
-  const [lihat, setLihat] = useState(null);
   const isiRef = useRef(null);
+  const panelRef = useRef(null);
   const berjalan = st.status === 'berjalan';
   const bawaanIde = useBawaanIde();
   const atur = (x) => kirim(`/api/ide/${st.id}/atur`, x, 'POST').catch(toastGalat);
@@ -224,6 +224,13 @@ export function ObrolanIde({ st }) {
     const el = isiRef.current;
     if (el) el.scrollTop = el.scrollHeight;
   }, [st.pesan.length]);
+  // Saat draf dibuka, gulir halaman sampai panel obrolan mengisi layar (judul halaman tergulir ke atas).
+  useEffect(() => {
+    const el = panelRef.current;
+    if (!el || window.innerWidth < 1024) return;
+    const atas = el.getBoundingClientRect().top + window.scrollY - 16;
+    if (window.scrollY < atas) window.scrollTo({ top: atas });
+  }, [st.id]);
   const kirimPesan = async () => {
     const t = teks.trim();
     if (!t || berjalan) return;
@@ -234,28 +241,17 @@ export function ObrolanIde({ st }) {
       toastGalat(e);
     }
   };
-  const buka = async (p) => {
-    try {
-      const r = await fetch(`/api/ide/${st.id}/berkas?path=${encodeURIComponent(p)}`).then((x) => x.json());
-      if (r.galat) throw new Error(r.galat);
-      setLihat(r);
-    } catch (e) {
-      toastGalat(e);
-    }
-  };
   return (
-    <section className="blok obrolan-ide" aria-label="Brainstorming dengan agen">
+    <section className="blok obrolan-ide" aria-label="Brainstorming dengan agen" ref={panelRef}>
       <header className="kepala-obrolan">
-        <div className="baris-judul-proyek">
-          <div>
-            <h2 className="label">Brainstorming · {st.skill}</h2>
-            <p className="kecil redup">Draf dimulai {waktu(st.dibuat)} · tersimpan otomatis</p>
-          </div>
-          <Tautan href={`/${st.jenis}/baru`} className="tombol kecil">
-            Semua draf
-          </Tautan>
+        <div className="judul-obrolan">
+          <h2 className="label">Brainstorming · {st.skill}</h2>
+          <p className="kecil redup">Draf dimulai {waktu(st.dibuat)} · tersimpan otomatis</p>
         </div>
         {!st.selesai && <PilihModel ringkas model={st.model} effort={st.effort} bawaan={bawaanIde} disabled={berjalan} onUbah={atur} />}
+        <Tautan href={`/${st.jenis}/baru`} className="tombol kecil">
+          Semua draf
+        </Tautan>
       </header>
       <div className="isi-agen" ref={isiRef} aria-live="polite">
         {st.pesan.map((m) => (
@@ -267,27 +263,12 @@ export function ObrolanIde({ st }) {
           </p>
         )}
       </div>
-      {st.berkas.length > 0 && (
-        <div className="berkas-ide">
-          <p className="kecil redup">Dokumen di folder kerja</p>
-          <ul className="daftar-berkas-ide kecil">
-            {st.berkas.map((b) => (
-              <li key={b.path}>
-                <code>{b.path}</code>
-                <button type="button" className="kecil" onClick={() => buka(b.path)}>
-                  Lihat
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
       {st.selesai ? (
-        <p className="kecil">
+        <p className="kecil kaki-agen">
           Sudah dibuat: <Tautan href={st.selesai.href}>{st.selesai.slug}</Tautan>. Lanjutkan di panel Agen {st.jenis === 'seri' ? 'seri' : 'proyek'} itu.
         </p>
       ) : (
-        <div className="kaki-agen">
+        <div className="kaki-agen kaki-obrolan">
           <label className="sr-only" htmlFor="pesan-ide">
             Jawaban untuk agen
           </label>
@@ -295,7 +276,7 @@ export function ObrolanIde({ st }) {
             id="pesan-ide"
             rows={2}
             value={teks}
-            placeholder="Jawab pertanyaan agen atau tulis arahan… (Ctrl+Enter untuk kirim)"
+            placeholder={berjalan ? 'Agen sedang bekerja; jawabanmu bisa dikirim setelah selesai.' : 'Jawab pertanyaan agen atau tulis arahan… (Ctrl+Enter untuk kirim)'}
             onChange={(e) => setTeks(e.target.value)}
             onKeyDown={(e) => {
               if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) {
@@ -304,20 +285,48 @@ export function ObrolanIde({ st }) {
               }
             }}
           />
-          <div className="baris-judul-proyek">
-            <span className="kecil redup">{berjalan ? 'Agen sedang bekerja; jawabanmu bisa dikirim setelah selesai.' : 'Agen berhenti di setiap akhir tahap skill dan menunggu jawabanmu.'}</span>
-            {berjalan ? (
-              <button type="button" className="bahaya" onClick={() => kirim(`/api/ide/${st.id}/hentikan`, {}, 'POST').catch(toastGalat)}>
-                Hentikan
-              </button>
-            ) : (
-              <button type="button" className="utama" disabled={!teks.trim()} onClick={kirimPesan}>
-                Kirim
-              </button>
-            )}
-          </div>
+          {berjalan ? (
+            <button type="button" className="bahaya" onClick={() => kirim(`/api/ide/${st.id}/hentikan`, {}, 'POST').catch(toastGalat)}>
+              Hentikan
+            </button>
+          ) : (
+            <button type="button" className="utama" disabled={!teks.trim()} onClick={kirimPesan}>
+              Kirim
+            </button>
+          )}
         </div>
       )}
+    </section>
+  );
+}
+
+/** Dokumen yang ditulis agen di folder kerja draf, dengan pratinjau. Ditaruh di kolom form. */
+export function DokumenIde({ st }) {
+  const [lihat, setLihat] = useState(null);
+  if (!st?.berkas?.length) return null;
+  const buka = async (p) => {
+    try {
+      const r = await fetch(`/api/ide/${st.id}/berkas?path=${encodeURIComponent(p)}`).then((x) => x.json());
+      if (r.galat) throw new Error(r.galat);
+      setLihat(r);
+    } catch (e) {
+      toastGalat(e);
+    }
+  };
+  return (
+    <section className="blok berkas-ide" aria-label="Dokumen dari agen">
+      <h2 className="label">Dokumen dari agen</h2>
+      <p className="kecil redup">Disalin ke repo saat kamu menekan Buat.</p>
+      <ul className="daftar-berkas-ide kecil">
+        {st.berkas.map((b) => (
+          <li key={b.path}>
+            <code>{b.path}</code>
+            <button type="button" className="kecil" onClick={() => buka(b.path)}>
+              Lihat
+            </button>
+          </li>
+        ))}
+      </ul>
       <DialogKonfirmasi
         buka={!!lihat}
         lebar
@@ -399,57 +408,60 @@ function DrafProyek({ id }) {
     <div className="kisi-ide">
       <ObrolanIde st={st} />
       {!st.selesai && (
-        <form className="blok form-tegak" onSubmit={buat} noValidate>
-          <h2 className="label">Proyek</h2>
-          <p className="kecil redup">Terisi dari hasil agen; kolom yang kamu ubah sendiri tidak ditimpa lagi.</p>
-          <label>
-            <span>Kanal</span>
-            <select value={st.kanal} disabled>
-              <option value={st.kanal}>{k?.nama || st.kanal}</option>
-            </select>
-          </label>
-          <label>
-            <span>Judul</span>
-            <input type="text" maxLength={120} value={isi.judul} onChange={(e) => ubah('judul', e.target.value)} required />
-            {rincian.judul && <span className="kecil teks-bahaya">{rincian.judul}</span>}
-          </label>
-          <label>
-            <span>Slug</span>
-            <input type="text" value={slug} pattern="^[a-z0-9-]+$" onChange={(e) => ubah('slug', e.target.value)} required />
-            {rincian.slug && <span className="kecil teks-bahaya">{rincian.slug}</span>}
-          </label>
-          <label>
-            <span>Catatan (opsional)</span>
-            <textarea rows={3} value={isi.catatan} onChange={(e) => ubah('catatan', e.target.value)} />
-          </label>
-          <dl className="ringkas-ide kecil">
-            <dt>Skill</dt>
-            <dd>{st.skill}</dd>
-            <dt>Tahap</dt>
-            <dd>{st.isian?.tahap || 'Bank ide'}</dd>
-            {Object.entries(st.isian?.meta || {}).map(([a, b]) => (
-              <React.Fragment key={a}>
-                <dt>{a}</dt>
-                <dd>{Array.isArray(b) ? b.join(', ') : String(b)}</dd>
-              </React.Fragment>
-            ))}
-          </dl>
-          <p className="kecil redup">Berkas ditulis:</p>
-          <ul className="daftar-ringkas kecil">
-            <li>
-              <code>proyek/{slug || '<slug>'}/proyek.yaml</code>
-            </li>
-            {target.map((t) => (
-              <li key={t}>
-                <code>{t}</code>
+        <div className="kolom-ide">
+          <DokumenIde st={st} />
+          <form className="blok form-tegak" onSubmit={buat} noValidate>
+            <h2 className="label">Proyek</h2>
+            <p className="kecil redup">Terisi dari hasil agen; kolom yang kamu ubah sendiri tidak ditimpa lagi.</p>
+            <label>
+              <span>Kanal</span>
+              <select value={st.kanal} disabled>
+                <option value={st.kanal}>{k?.nama || st.kanal}</option>
+              </select>
+            </label>
+            <label>
+              <span>Judul</span>
+              <input type="text" maxLength={120} value={isi.judul} onChange={(e) => ubah('judul', e.target.value)} required />
+              {rincian.judul && <span className="kecil teks-bahaya">{rincian.judul}</span>}
+            </label>
+            <label>
+              <span>Slug</span>
+              <input type="text" value={slug} pattern="^[a-z0-9-]+$" onChange={(e) => ubah('slug', e.target.value)} required />
+              {rincian.slug && <span className="kecil teks-bahaya">{rincian.slug}</span>}
+            </label>
+            <label>
+              <span>Catatan (opsional)</span>
+              <textarea rows={3} value={isi.catatan} onChange={(e) => ubah('catatan', e.target.value)} />
+            </label>
+            <dl className="ringkas-ide kecil">
+              <dt>Skill</dt>
+              <dd>{st.skill}</dd>
+              <dt>Tahap</dt>
+              <dd>{st.isian?.tahap || 'Bank ide'}</dd>
+              {Object.entries(st.isian?.meta || {}).map(([a, b]) => (
+                <React.Fragment key={a}>
+                  <dt>{a}</dt>
+                  <dd>{Array.isArray(b) ? b.join(', ') : String(b)}</dd>
+                </React.Fragment>
+              ))}
+            </dl>
+            <p className="kecil redup">Berkas ditulis:</p>
+            <ul className="daftar-ringkas kecil">
+              <li>
+                <code>proyek/{slug || '<slug>'}/proyek.yaml</code>
               </li>
-            ))}
-          </ul>
-          <button type="submit" className="utama" disabled={sibuk || st.status === 'berjalan' || !isi.judul.trim() || !slug}>
-            {st.status === 'berjalan' ? 'Tunggu agen selesai' : 'Buat proyek'}
-          </button>
-          <p className="kecil redup">Tahap di atas Bank ide dinaikkan lewat gerbang tahap; bila KONSEP.md belum lolos kontrak, proyek tetap di tahap sebelumnya.</p>
-        </form>
+              {target.map((t) => (
+                <li key={t}>
+                  <code>{t}</code>
+                </li>
+              ))}
+            </ul>
+            <button type="submit" className="utama" disabled={sibuk || st.status === 'berjalan' || !isi.judul.trim() || !slug}>
+              {st.status === 'berjalan' ? 'Tunggu agen selesai' : 'Buat proyek'}
+            </button>
+            <p className="kecil redup">Tahap di atas Bank ide dinaikkan lewat gerbang tahap; bila KONSEP.md belum lolos kontrak, proyek tetap di tahap sebelumnya.</p>
+          </form>
+        </div>
       )}
     </div>
   );

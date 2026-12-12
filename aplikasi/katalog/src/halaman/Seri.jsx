@@ -7,7 +7,7 @@ import { Tautan, pergi, useLokasi } from '../rute.jsx';
 import { idTahap, DialogKonfirmasi, KotakGalat, Kosong, Kerangka, Pegangan } from '../ui.jsx';
 import SeriRencana from './SeriRencana.jsx';
 import PanelAgen from './Agen.jsx';
-import { MulaiIde, ObrolanIde, useIde } from './Ide.jsx';
+import { MulaiIde, ObrolanIde, DokumenIde, useIde } from './Ide.jsx';
 
 const URUT_STATUS = { berjalan: 0, selesai: 1, rencana: 2 };
 const keSlug = (s) =>
@@ -343,7 +343,10 @@ function FormSeri({ dari, idIde }) {
       {galatKirim && <KotakGalat pesan={galatKirim} />}
       <div className={idIde ? 'kisi-ide' : 'ringkasan-proyek'}>
         {idIde && (ide ? <ObrolanIde st={ide} /> : <p className="redup">Memuat draf…</p>)}
-        {!ide?.selesai && (idIde ? <div className="kolom-ide">{bagianForm}</div> : bagianForm)}
+        {!ide?.selesai && (idIde ? <div className="kolom-ide">
+              <DokumenIde st={ide} />
+              {bagianForm}
+            </div> : bagianForm)}
       </div>
     </>
   );
