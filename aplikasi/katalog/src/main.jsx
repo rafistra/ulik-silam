@@ -15,6 +15,7 @@ import Identitas from './halaman/Identitas.jsx';
 import Pengaturan from './halaman/Pengaturan.jsx';
 import Alat from './halaman/Alat.jsx';
 import Seri from './halaman/Seri.jsx';
+import BuatProyek from './halaman/Ide.jsx';
 
 const JUDUL = {
   beranda: 'Beranda',
@@ -22,6 +23,7 @@ const JUDUL = {
   detail: 'Proyek',
   seri: 'Seri',
   'seri-baru': 'Buat seri',
+  'proyek-baru': 'Ide baru',
   'seri-detail': 'Seri',
   pustaka: 'Pustaka',
   alat: 'Alat',
@@ -69,6 +71,7 @@ function Isi({ rute, kueri }) {
   const { halaman, param } = rute;
   if (halaman === 'beranda') return <Beranda />;
   if (halaman === 'proyek') return <Proyek />;
+  if (halaman === 'proyek-baru') return <BuatProyek />;
   if (halaman === 'detail') return <Detail key={param.slug} slug={param.slug} bagian={param.bagian} agen={param.agen} />;
   if (halaman === 'seri') return <Seri />;
   if (halaman === 'seri-baru') return <Seri baru />;

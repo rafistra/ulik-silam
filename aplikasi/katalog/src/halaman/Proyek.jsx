@@ -114,6 +114,9 @@ export default function Proyek() {
             </button>
           ))}
         </div>
+        <Tautan href="/proyek/baru" className="tombol utama">
+          Ide baru
+        </Tautan>
       </div>
 
       <div className="bilah-saringan" role="search">

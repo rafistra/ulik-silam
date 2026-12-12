@@ -1,5 +1,5 @@
 // Seri semua kanal (PRD §10): daftar seri dan kandidat, buat seri, detail seri dengan atur bagian dan video utuh.
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { marked } from 'marked';
 import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
 import { useKanal, useTemaObjek, cocokKanal } from '../kanal.jsx';
@@ -7,6 +7,7 @@ import { Tautan, pergi, useLokasi } from '../rute.jsx';
 import { idTahap, DialogKonfirmasi, KotakGalat, Kosong, Kerangka, Pegangan } from '../ui.jsx';
 import SeriRencana from './SeriRencana.jsx';
 import PanelAgen from './Agen.jsx';
+import { MulaiIde, ObrolanIde, useIde } from './Ide.jsx';
 
 const URUT_STATUS = { berjalan: 0, selesai: 1, rencana: 2 };
 const keSlug = (s) =>
@@ -131,6 +132,25 @@ function DaftarSeri() {
 function BuatSeri() {
   const { kueri } = useLokasi();
   const dari = kueri.get('dari');
+  const idIde = dari ? null : kueri.get('ide');
+  const [manual, setManual] = useState(false);
+  if (!dari && !idIde && !manual)
+    return (
+      <>
+        <nav aria-label="Remah" className="remah kecil">
+          <Tautan href="/seri">Seri</Tautan> <span aria-hidden="true">›</span> <span>Buat seri</span>
+        </nav>
+        <h1>Buat seri</h1>
+        <MulaiIde jenis="seri" onManual={() => setManual(true)} />
+      </>
+    );
+  return <FormSeri key={idIde || 'manual'} dari={dari} idIde={idIde} />;
+}
+
+/** Form buat seri; dengan `idIde` form terisi dari draf brainstorming dan obrolannya tampil di kiri. */
+function FormSeri({ dari, idIde }) {
+  const { st: ide } = useIde(idIde);
+  const disentuh = useRef(new Set());
   const { daftar, aktif, cari, setTimpaTema } = useKanal();
   const { data: kandidat } = useData(dari ? '/api/seri/kandidat' : null);
   const g = dari && kandidat?.find((x) => x.kunci === dari);
@@ -170,13 +190,31 @@ function BuatSeri() {
   const pakaiSkill = (kanal?.skill?.genre || []).length > 1;
   const gl = rencana?.galat || {};
   const sentuh = (k) => (k === 'slug' ? isi.slug : isi[k]) !== '' || galatKirim;
-  const ubah = (k) => (e) => setIsi({ ...isi, [k]: e.target.type === 'checkbox' ? e.target.checked : e.target.value });
+  const ubah = (k) => (e) => {
+    disentuh.current.add(k);
+    setIsi({ ...isi, [k]: e.target.type === 'checkbox' ? e.target.checked : e.target.value });
+  };
+  // Draf brainstorming: kanal draf, dan kolom yang belum diubah tangan mengikuti ide.json.
+  const kunciIsian = JSON.stringify(ide?.isian || null);
+  useEffect(() => {
+    if (!ide) return;
+    const x = ide.isian || {};
+    const peta = { nama: x.nama, skill: x.skill, jenis: x.jenis, jumlah: x.jumlah ? String(x.jumlah) : '', gabungan: x.gabungan, catatan: x.catatan };
+    setIsi((s) => {
+      const y = { ...s, kanal: ide.kanal };
+      for (const [k, v] of Object.entries(peta)) if (!disentuh.current.has(k) && v !== '' && v != null) y[k] = v;
+      if (x.slug && !disentuh.current.has('slug')) y.slug = x.slug;
+      return y;
+    });
+    if (x.slug && !disentuh.current.has('slug')) setSlugManual(true);
+  }, [kunciIsian, ide?.kanal]); // eslint-disable-line react-hooks/exhaustive-deps
   const kirimSeri = async (e) => {
     e.preventDefault();
     setSibuk(true);
     try {
-      const r = await kirim('/api/seri', badan, 'POST');
+      const r = await kirim(idIde ? `/api/ide/${idIde}/buat` : '/api/seri', badan, 'POST');
       toastTulis(`Seri ${isi.nama} dibuat`, r);
+      r.catatan?.forEach((c) => toastGalat(new Error(c)));
       pergi(`/seri/${r.slug}`);
     } catch (er) {
       setGalatKirim(er.message);
@@ -185,6 +223,117 @@ function BuatSeri() {
     setSibuk(false);
   };
   const Pesan = ({ k }) => (gl[k] && sentuh(k) ? <span className="kecil teks-bahaya">{gl[k]}</span> : null);
+  const bagianForm = (
+    <>
+    <form className="blok form-tegak" onSubmit={kirimSeri} noValidate>
+      <label>
+        <span>Kanal</span>
+        <select value={isi.kanal || ''} onChange={ubah('kanal')} required disabled={!!g || !!idIde}>
+          {daftar.map((k) => (
+            <option key={k.id} value={k.id}>
+              {k.nama}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label>
+        <span>Nama seri</span>
+        <input type="text" maxLength={80} value={isi.nama} onChange={ubah('nama')} required />
+        <Pesan k="nama" />
+      </label>
+      <label>
+        <span>Slug</span>
+        <input
+          type="text"
+          value={isi.slug}
+          pattern="^[a-z0-9-]+$"
+          onChange={(e) => {
+            disentuh.current.add('slug');
+            setSlugManual(true);
+            setIsi({ ...isi, slug: e.target.value });
+          }}
+          required
+        />
+        <Pesan k="slug" />
+      </label>
+      {pakaiSkill ? (
+        <label>
+          <span>Skill</span>
+          <select value={isi.skill} onChange={ubah('skill')} required>
+            <option value="">Pilih skill</option>
+            {kanal.skill.genre.map((s) => (
+              <option key={s}>{s}</option>
+            ))}
+          </select>
+          <Pesan k="skill" />
+        </label>
+      ) : (
+        kanal?.taksonomi && (
+          <label>
+            <span>{kanal.taksonomi.nama}</span>
+            <select value={isi.jenis} onChange={ubah('jenis')} required>
+              <option value="">Pilih</option>
+              {kanal.taksonomi.nilai.map((v) => (
+                <option key={v.id} value={v.label}>
+                  {v.label}
+                </option>
+              ))}
+            </select>
+            <Pesan k="jenis" />
+          </label>
+        )
+      )}
+      <label>
+        <span>Jumlah {kanal?.sebutanBagian || 'Part'}</span>
+        <input type="number" min={kanal?.seri?.minBagian ?? 2} max={kanal?.seri?.maksBagian ?? 10} value={isi.jumlah} onChange={ubah('jumlah')} disabled={!!g} required />
+        <Pesan k="jumlah" />
+      </label>
+      <label className="baris-centang">
+        <input type="checkbox" checked={isi.gabungan} onChange={ubah('gabungan')} />
+        <span>Gabungkan jadi satu video utuh</span>
+      </label>
+      <label>
+        <span>Catatan (opsional)</span>
+        <textarea rows={3} value={isi.catatan} onChange={ubah('catatan')} />
+      </label>
+      <div className="aksi-dialog" style={{ justifyContent: 'flex-start' }}>
+        <button type="submit" className="utama" disabled={sibuk || !rencana || !!rencana.galat}>
+          Buat seri
+        </button>
+        <Tautan href="/seri" className="tombol">
+          Batal
+        </Tautan>
+      </div>
+    </form>
+    <aside className="blok">
+      <h2 className="label">Pratinjau</h2>
+      {rencana?.bagian?.length ? (
+        <>
+          <p className="kecil">{g ? 'Proyek yang sudah ada diberi seri dan nomor:' : 'Proyek yang akan dibuat (tahap Bank ide):'}</p>
+          <ol className="daftar-ringkas">
+            {rencana.bagian.map((b) => (
+              <li key={b.slug}>
+                <span className="kecil">
+                  {kanal?.sebutanBagian || 'Part'} {b.part} · <code>{b.slug}</code>
+                </span>
+              </li>
+            ))}
+          </ol>
+          <p className="kecil redup">Berkas ditulis:</p>
+          <ul className="daftar-ringkas kecil">
+            {rencana.berkas.map((f) => (
+              <li key={f}>
+                <code>{f}</code>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : (
+        <p className="kecil redup">Isi nama dan jumlah untuk melihat proyek yang akan dibuat.</p>
+      )}
+    </aside>
+    </>
+  );
   return (
     <>
       <nav aria-label="Remah" className="remah kecil">
@@ -192,113 +341,9 @@ function BuatSeri() {
       </nav>
       <h1>{g ? 'Jadikan seri' : 'Buat seri'}</h1>
       {galatKirim && <KotakGalat pesan={galatKirim} />}
-      <div className="ringkasan-proyek">
-        <form className="blok form-tegak" onSubmit={kirimSeri} noValidate>
-          <label>
-            <span>Kanal</span>
-            <select value={isi.kanal || ''} onChange={ubah('kanal')} required disabled={!!g}>
-              {daftar.map((k) => (
-                <option key={k.id} value={k.id}>
-                  {k.nama}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label>
-            <span>Nama seri</span>
-            <input type="text" maxLength={80} value={isi.nama} onChange={ubah('nama')} required />
-            <Pesan k="nama" />
-          </label>
-          <label>
-            <span>Slug</span>
-            <input
-              type="text"
-              value={isi.slug}
-              pattern="^[a-z0-9-]+$"
-              onChange={(e) => {
-                setSlugManual(true);
-                setIsi({ ...isi, slug: e.target.value });
-              }}
-              required
-            />
-            <Pesan k="slug" />
-          </label>
-          {pakaiSkill ? (
-            <label>
-              <span>Skill</span>
-              <select value={isi.skill} onChange={ubah('skill')} required>
-                <option value="">Pilih skill</option>
-                {kanal.skill.genre.map((s) => (
-                  <option key={s}>{s}</option>
-                ))}
-              </select>
-              <Pesan k="skill" />
-            </label>
-          ) : (
-            kanal?.taksonomi && (
-              <label>
-                <span>{kanal.taksonomi.nama}</span>
-                <select value={isi.jenis} onChange={ubah('jenis')} required>
-                  <option value="">Pilih</option>
-                  {kanal.taksonomi.nilai.map((v) => (
-                    <option key={v.id} value={v.label}>
-                      {v.label}
-                    </option>
-                  ))}
-                </select>
-                <Pesan k="jenis" />
-              </label>
-            )
-          )}
-          <label>
-            <span>Jumlah {kanal?.sebutanBagian || 'Part'}</span>
-            <input type="number" min={kanal?.seri?.minBagian ?? 2} max={kanal?.seri?.maksBagian ?? 10} value={isi.jumlah} onChange={ubah('jumlah')} disabled={!!g} required />
-            <Pesan k="jumlah" />
-          </label>
-          <label className="baris-centang">
-            <input type="checkbox" checked={isi.gabungan} onChange={ubah('gabungan')} />
-            <span>Gabungkan jadi satu video utuh</span>
-          </label>
-          <label>
-            <span>Catatan (opsional)</span>
-            <textarea rows={3} value={isi.catatan} onChange={ubah('catatan')} />
-          </label>
-          <div className="aksi-dialog" style={{ justifyContent: 'flex-start' }}>
-            <button type="submit" className="utama" disabled={sibuk || !rencana || !!rencana.galat}>
-              Buat seri
-            </button>
-            <Tautan href="/seri" className="tombol">
-              Batal
-            </Tautan>
-          </div>
-        </form>
-        <aside className="blok">
-          <h2 className="label">Pratinjau</h2>
-          {rencana?.bagian?.length ? (
-            <>
-              <p className="kecil">{g ? 'Proyek yang sudah ada diberi seri dan nomor:' : 'Proyek yang akan dibuat (tahap Bank ide):'}</p>
-              <ol className="daftar-ringkas">
-                {rencana.bagian.map((b) => (
-                  <li key={b.slug}>
-                    <span className="kecil">
-                      {kanal?.sebutanBagian || 'Part'} {b.part} · <code>{b.slug}</code>
-                    </span>
-                  </li>
-                ))}
-              </ol>
-              <p className="kecil redup">Berkas ditulis:</p>
-              <ul className="daftar-ringkas kecil">
-                {rencana.berkas.map((f) => (
-                  <li key={f}>
-                    <code>{f}</code>
-                  </li>
-                ))}
-              </ul>
-            </>
-          ) : (
-            <p className="kecil redup">Isi nama dan jumlah untuk melihat proyek yang akan dibuat.</p>
-          )}
-        </aside>
+      <div className={idIde ? 'kisi-ide' : 'ringkasan-proyek'}>
+        {idIde && (ide ? <ObrolanIde st={ide} /> : <p className="redup">Memuat draf…</p>)}
+        {!ide?.selesai && (idIde ? <div className="kolom-ide">{bagianForm}</div> : bagianForm)}
       </div>
     </>
   );

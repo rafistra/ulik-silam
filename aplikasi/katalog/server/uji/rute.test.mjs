@@ -9,6 +9,8 @@ test('cocokRute mengenali semua route PRD §1.7', () => {
   assert.deepEqual(cocokRute('/proyek/pov-a/naskah').param, { slug: 'pov-a', bagian: 'naskah', agen: false });
   assert.deepEqual(cocokRute('/proyek/pov-a/agen').param, { slug: 'pov-a', bagian: null, agen: true });
   assert.equal(cocokRute('/seri/baru').halaman, 'seri-baru');
+  assert.equal(cocokRute('/proyek/baru').halaman, 'proyek-baru');
+  assert.equal(menuAktif('proyek-baru'), 'proyek');
   assert.deepEqual(cocokRute('/seri/kos-putri').param, { slug: 'kos-putri', agen: false });
   assert.deepEqual(cocokRute('/seri/kos-putri/agen').param, { slug: 'kos-putri', agen: true });
   assert.equal(cocokRute('/kanal/ulik-malam').param.id, 'ulik-malam');

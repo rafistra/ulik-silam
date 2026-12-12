@@ -99,7 +99,7 @@ export function detailSeri(slug) {
 /** Slug proyek untuk bagian ke-n: <slug-seri>-<sebutan>-<n>. */
 export const slugBagian = (slugSeri, sebutan, n) => `${slugSeri}-${String(sebutan || 'part').toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${n}`;
 
-function isiProyekBaru({ slug, judul, kanal, seri, part }) {
+export function isiProyekBaru({ slug, judul, kanal, seri, part }) {
   return {
     judul,
     slug,

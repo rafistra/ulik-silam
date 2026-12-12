@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Versi** | 1.6 |
+| **Versi** | 1.7 |
 | **Tanggal** | 12 Desember 2026 |
 | **Penyusun** | Rafi, disusun bersama Claude Code |
 | **Status** | Approved |
@@ -37,7 +37,7 @@ Seri hanya didukung penuh untuk Ulik Malam (`seri/<slug>/seri.yaml`, `episode` d
 | Peran | Kode | Deskripsi | Tipe |
 |---|---|---|---|
 | **Pengelola** | PGL | Rafi. Membuka katalog di komputer sendiri tanpa login dan punya semua wewenang yang diberikan katalog. | Default |
-| **Claude Code** | CLD | Agen yang dijalankan katalog dari panel Agen dan dari pemeriksaan otomatis (Rapikan aset). Membaca berkas proyek dan kanal; dalam izin "Boleh mengusulkan perubahan" menghasilkan usulan perubahan berkas yang baru ditulis setelah PGL menyetujuinya. | Otomatis |
+| **Claude Code** | CLD | Agen yang dijalankan katalog dari panel Agen, dari brainstorming seri atau proyek baru, dan dari pemeriksaan otomatis (Rapikan aset). Membaca berkas proyek dan kanal; dalam izin "Boleh mengusulkan perubahan" menghasilkan usulan perubahan berkas yang baru ditulis setelah PGL menyetujuinya. | Otomatis |
 
 > **Catatan:** Katalog hanya berjalan di `127.0.0.1` dan tidak punya akun atau login. CLD tidak punya antarmuka sendiri; ia menerima tugas dari katalog dan hasilnya tampil di panel Agen. CLD tidak pernah menulis berkas secara langsung dan tidak pernah menjalankan git saat dipanggil katalog.
 
@@ -49,7 +49,7 @@ Karena katalog satu pengguna, level akses di sini mengatur **siapa yang boleh me
 |---|---|---|
 | **Sumber** | Dibaca katalog dan CLD. Katalog tidak menulisnya langsung; berkas ini hanya berubah lewat skill di Claude, editor teks, atau usulan agen yang disetujui (level **Usulan agen**). Berkas: `KONSEP.md`, `CAROUSEL.md`, `SERI.md`, `merek/<kanal>/`, `kanal/<kanal>/kanal.json`. | Ya; isinya ditampilkan apa adanya |
 | **Data katalog** | Ditulis katalog atas aksi PGL. Berkas: kolom `tahap`, `prioritas`, `catatan`, `sampul`, `seri`, `part`, `tautan`, `tanggal_tayang`, `render`, `tanggal_render`, `metrik_tiktok`, `metrik_shorts` di `proyek.yaml` (nilai `episode` lama dibaca sebagai `part`); proyek baru dari Buat Seri; `seri/<slug>/seri.yaml`; `status` kartu pustaka; `pengaturan.local.json`. | Ya |
-| **Usulan agen** | Ditulis katalog hanya setelah PGL menekan "Terapkan" pada usulan CLD. Cakupan: berkas di dalam `proyek/<slug>/` dan `seri/<slug>/` milik proyek atau seri tempat panel dibuka, termasuk berkas Sumber di folder itu. Di luar cakupan ini usulan ditolak. | Ya; sebagai diff di panel Agen sebelum diterapkan |
+| **Usulan agen** | Ditulis katalog hanya setelah PGL menekan "Terapkan" pada usulan CLD, atau "Buat seri" / "Buat proyek" pada draf brainstorming (FR-AGN-010) untuk dokumen yang ditulis CLD di folder kerja draf. Cakupan: berkas di dalam `proyek/<slug>/` dan `seri/<slug>/` milik proyek atau seri tempat panel dibuka, termasuk berkas Sumber di folder itu. Di luar cakupan ini usulan ditolak. | Ya; sebagai diff di panel Agen sebelum diterapkan |
 | **Hasil alat** | Ditulis skrip repo yang dijalankan PGL dari katalog. Berkas: `STATUS.md`, berkas di `$ASET_DIR` (render, potongan narasi, data peta, salinan pustaka). | Ya; ditampilkan sebagai hasil, tidak bisa diedit di katalog |
 
 > Tabel ini satu-satunya sumber aturan tulis. FR yang menulis berkas di modul mana pun merujuk ke level di tabel ini, tidak mendefinisikan ulang. Katalog tidak pernah menjalankan `git commit`, `git push`, atau perintah git yang menulis.
@@ -72,6 +72,7 @@ Karena katalog satu pengguna, level akses di sini mengatur **siapa yang boleh me
 | **BR-012** | Claude Code yang dijalankan katalog tidak menulis berkas sendiri: setiap perubahan berupa usulan yang ditinjau dan disetujui PGL, dan tidak pernah menjalankan git. | `server/claude.mjs`; commit "Claude baca-saja"; diskusi 11 Desember 2026. | Tinggi |
 | **BR-013** | Label lapisan Rekaan di kanal Ulik Silam tidak boleh disembunyikan atau dikecilkan, termasuk di pratinjau katalog. | `CLAUDE.md` bagian Preferensi tetap. | Tinggi |
 | **BR-014** | PGL bisa bekerja dengan agen AI dari dalam katalog dengan konteks proyek terisi otomatis, tanpa terminal di dalam katalog. | Diskusi 11 Desember 2026: terminal penuh dinilai berisiko dan tidak tahu konteks; panel agen per proyek dipilih. | Sedang |
+| **BR-015** | Ide seri dan proyek baru bisa dikembangkan bersama agen di katalog mengikuti skill genre sampai `KONSEP.md` lengkap, sebelum seri atau proyeknya dibuat di repo. | Permintaan 12 Desember 2026: brainstorming dilakukan di katalog, form terisi dari hasil agen. | Sedang |
 
 > Kolom **Ref BR** di tabel FR merujuk kode di tabel ini. FR tanpa Ref BR lahir dari kebutuhan teknis atau UX, dan itu wajar.
 
@@ -85,7 +86,7 @@ Karena katalog satu pengguna, level akses di sini mengatur **siapa yang boleh me
 | 6 | Daftar Proyek | PRY | Semua proyek dalam tampilan tabel, papan, atau kisi, dengan saringan, urutan, dan pemindahan tahap | Tinggi |
 | 7 | Detail Proyek | DTL | Halaman satu proyek: kepala bersama, langkah berikutnya sesuai tahap, dan bagian Konsep, Produksi, Publikasi | Tinggi |
 | 8 | Produksi | PRO | Pemeriksaan aset, Rapikan aset dengan Claude, potong narasi, data peta, panen pustaka, render video dan sampul, dan Remotion Studio | Tinggi |
-| 9 | Agen | AGN | Panel agen per proyek dan seri: tugas sesuai tahap, perintah bebas, izin baca-saja atau mengusulkan, diff yang disetujui sebelum ditulis | Sedang |
+| 9 | Agen | AGN | Panel agen per proyek dan seri: tugas sesuai tahap, perintah bebas, izin baca-saja atau mengusulkan, diff yang disetujui sebelum ditulis; brainstorming seri dan proyek baru sampai `KONSEP.md` | Sedang |
 | 10 | Seri | SRI | Daftar seri, buat seri, halaman seri dengan bagian berurutan, kandidat seri, dan video gabungan | Tinggi |
 | 11 | Pustaka | PUS | Kartu aset pakai ulang lintas kanal dengan status persetujuan | Sedang |
 | 12 | Alat | ALT | Menjalankan skrip repo yang tidak terikat satu proyek (impor metrik, impor ide, validasi semua konsep, salin pustaka, STATUS.md) | Sedang |
@@ -99,11 +100,12 @@ Routing memakai path (History API) dengan fallback ke `index.html` dari server V
 |---|---|---|---|
 | `/` | Beranda | PGL | BRD |
 | `/proyek` | Daftar Proyek | PGL | PRY |
+| `/proyek/baru` | Ide Baru (brainstorming proyek) | PGL | AGN |
 | `/proyek/:slug` | Detail Proyek | PGL | DTL |
 | `/proyek/:slug/:bagian` | Detail Proyek, bagian tertentu | PGL | DTL |
 | `/proyek/:slug/agen` | Detail Proyek dengan panel Agen terbuka | PGL | AGN |
 | `/seri` | Daftar Seri | PGL | SRI |
-| `/seri/baru` | Buat Seri | PGL | SRI |
+| `/seri/baru` | Buat Seri (brainstorming atau form manual) | PGL | SRI |
 | `/seri/:slug` | Detail Seri | PGL | SRI |
 | `/pustaka` | Pustaka | PGL | PUS |
 | `/alat` | Alat | PGL | ALT |
@@ -126,6 +128,7 @@ Routing memakai path (History API) dengan fallback ke `index.html` dari server V
 | Video gabungan | Proyek berformat Gabungan yang menyambung semua bagian satu seri menjadi satu video. |
 | Lapisan / Jenis cerita | Taksonomi isi kanal: lapisan di Ulik Silam (Sejarah, Legenda, Mitos, Rekaan), jenis cerita di Ulik Malam (Legenda, Urban Legend, Kisah Nyata, Rekaan). |
 | Panel Agen | Panel samping di Detail Proyek atau Detail Seri tempat PGL memberi tugas kepada CLD dan meninjau usulannya. |
+| Draf brainstorming | Percakapan CLD dengan PGL untuk seri atau proyek yang belum dibuat, beserta folder kerjanya di luar repo; disimpan di `IDE_DIR` (bawaan `~/.local/share/katalog-ulik/ide/`). |
 | Usulan | Perubahan berkas yang disusun CLD dan ditampilkan sebagai diff; baru ditulis setelah PGL menekan "Terapkan". |
 | Kartu penutup | Kartu di akhir video: Ulikan di Ulik Silam; Bersambung atau Jejak di Ulik Malam. |
 | Masalah kontrak | Ketidaksesuaian `KONSEP.md` dengan format yang diharapkan pengurai, dilaporkan `paket/urai-konsep`. |
@@ -151,7 +154,7 @@ Alur di bagian ini menjadi rujukan semua modul. Langkah bertanda **(luar)** dike
 
 ### Alur A: Dari ide sampai naskah siap produksi
 
-1. **(luar)** PGL menyusun konsep dengan skill genre kanal di Claude. Skill menulis `proyek/<slug>/KONSEP.md` dan `proyek.yaml` dengan tahap Bank ide, lalu Brief, lalu Naskah terverifikasi.
+1. PGL menyusun konsep dengan skill genre kanal, di Claude **(luar)** atau lewat "Ide baru" di katalog (`/proyek/baru`, FR-AGN-008). Skill menulis `proyek/<slug>/KONSEP.md` dan `proyek.yaml` dengan tahap Bank ide, lalu Brief, lalu Naskah terverifikasi; lewat katalog, keduanya baru ditulis saat PGL menekan "Buat proyek".
 2. Katalog menampilkan proyek baru di Daftar Proyek dan, bila tahapnya Naskah terverifikasi, di **Antrean produksi** Beranda. Masalah kontrak dari `paket/urai-konsep` tampil di kartu proyek.
 3. PGL mengatur urutan antrean dengan menyeret baris atau dengan tombol naik dan turun. Katalog menulis `prioritas` 1, 2, 3, … ke `proyek.yaml` sesuai urutan baru.
 
@@ -170,8 +173,8 @@ Alur di bagian ini menjadi rujukan semua modul. Langkah bertanda **(luar)** dike
 
 ### Alur C: Seri
 
-1. PGL membuka `/seri/baru`, memilih kanal, mengisi nama seri, skill atau jenis cerita, dan jumlah bagian (batas minimum dan maksimum dari kanal).
-2. Katalog menulis `seri/<slug>/seri.yaml`, `SERI.md` kosong bertemplat, dan satu `proyek.yaml` tahap Bank ide per bagian dengan `seri` dan `part` terisi.
+1. PGL membuka `/seri/baru` dan memulai brainstorming dengan agen dari ide awal (FR-AGN-007), atau memilih "Isi form manual tanpa agen". Dengan brainstorming, agen mengikuti skill sampai `SERI.md` dan `KONSEP.md` bagian siap, dan form seri terisi dari hasilnya. PGL memeriksa form: kanal, nama seri, skill atau jenis cerita, dan jumlah bagian (batas minimum dan maksimum dari kanal).
+2. Katalog menulis `seri/<slug>/seri.yaml`, `SERI.md` (dari draf, atau kosong bertemplat), dan satu `proyek.yaml` per bagian dengan `seri` dan `part` terisi. Bagian yang punya `KONSEP.md` dari draf dinaikkan tahapnya lewat gerbang tahap (FR-AGN-010); lainnya di Bank ide.
 3. Setiap bagian menjalani Alur A dan Alur B sendiri-sendiri. Halaman seri (`/seri/<slug>`) menampilkan progres semua bagian.
 4. PGL boleh menambah bagian (proyek baru atau proyek yang sudah ada) dan mengubah urutan bagian selama bagian yang dipindah belum Tayang.
 5. Seri direncanakan menjadi satu video utuh sejak dibuat (bawaan). Setelah semua bagian punya render final (tidak harus sudah tayang), halaman seri menawarkan "Buat video gabungan", yang membuat proyek format Gabungan berisi daftar bagian sesuai urutan. Proyek ini menjalani Alur B mulai dari Rakit & render dan tidak memakai slot kerja (BR-003).
@@ -546,7 +549,7 @@ Satu halaman untuk semua proyek, menggantikan Papan dan Katalog lama. Tampilanny
 > - Bilah saringan satu baris yang boleh membungkus, di bawahnya daftar sesuai tampilan; lebar maks. `--content-max-width`, kecuali Papan yang boleh menggulir mendatar
 >
 > **Komponen**
-> - Pengalih tampilan "Tabel", "Papan", "Kisi"
+> - Pengalih tampilan "Tabel", "Papan", "Kisi", dan tombol primer "Ide baru" → `/proyek/baru` (FR-AGN-008)
 > - Saringan: select banyak pilihan Tahap, taksonomi, Format, Seri; centang "Masalah kontrak"; kolom cari; tombol "Hapus saringan"
 > - Tabel: kolom FR-PRY-001, menu "Pindah tahap" di ujung baris
 > - Papan: tujuh kolom tahap, kolom Tayang dan Evaluasi diciutkan
@@ -726,6 +729,10 @@ Panel samping tempat PGL memberi tugas kepada Claude Code dengan konteks proyek 
 | **US-AGN-005** | Sebagai **Pengelola**, saya ingin meninjau setiap usulan sebagai diff lalu menerapkan atau menolaknya agar tidak ada berkas yang berubah tanpa persetujuan saya. | FR-AGN-005 |
 | **US-AGN-006** | Sebagai **Pengelola**, saya ingin memindahkan pekerjaan panjang ke terminal dengan konteks yang sama agar tidak perlu menjelaskan ulang. | FR-AGN-006 |
 | **US-AGN-007** | Sebagai **Claude Code**, saya ingin menerima konteks proyek, aturan kanal, dan batas cakupan dalam prompt agar hasil kerja saya sesuai aturan repo. | FR-AGN-001, FR-AGN-004 |
+| **US-AGN-008** | Sebagai **Pengelola**, saya ingin memulai brainstorming seri atau proyek baru dari ide awal bersama agen di katalog agar konsep tersusun tanpa pindah ke Claude. | FR-AGN-007, FR-AGN-008 |
+| **US-AGN-009** | Sebagai **Pengelola**, saya ingin menjawab pertanyaan agen dan melihat dokumen yang ditulisnya dalam satu percakapan yang tersimpan agar brainstorming bisa dilanjutkan kapan saja. | FR-AGN-009 |
+| **US-AGN-010** | Sebagai **Pengelola**, saya ingin form seri atau proyek terisi dari hasil brainstorming lalu memeriksanya sebelum membuat agar tidak mengetik ulang dan repo hanya berubah atas persetujuan saya. | FR-AGN-009, FR-AGN-010 |
+| **US-AGN-011** | Sebagai **Claude Code**, saya ingin menerima skill, aturan, dan folder kerja draf dalam prompt agar saya bisa mengikuti skill tanpa AskUserQuestion dan tanpa menulis ke repo. | FR-AGN-007 |
 
 ## 9.2 Functional Requirements
 
@@ -737,6 +744,10 @@ Panel samping tempat PGL memberi tugas kepada Claude Code dengan konteks proyek 
 | **FR-AGN-004** | **Izin agen** | Dua mode izin yang menentukan alat yang boleh dipakai CLD. | • Pilihan "Baca-saja" (bawaan setiap panel dibuka) dan "Boleh mengusulkan perubahan" dengan keterangan masing-masing di bawahnya<br>• Baca-saja: `--allowedTools Read,Glob,Grep`; tidak ada berkas yang berubah<br>• Boleh mengusulkan: katalog menyalin `proyek/{slug}/` (atau `seri/{slug}/`) ke folder sementara di luar repo, CLD dijalankan dengan direktori kerja folder itu dan `Read,Glob,Grep,Edit,Write`<br>• Di kedua mode `Bash`, `WebFetch`, `WebSearch`, dan `NotebookEdit` selalu dilarang lewat `--disallowedTools`<br>• Izin tidak bisa diubah selama tugas berjalan | BR-012 | Tinggi |
 | **FR-AGN-005** | **Usulan dan diff** | Perubahan di folder sementara ditampilkan sebagai diff per berkas dan baru ditulis setelah disetujui. | • Setelah tugas selesai, katalog membandingkan folder sementara dengan aslinya; setiap berkas berubah tampil dengan path relatif repo dan "+{a} −{b} baris"<br>• Diff baris dengan tambahan `--color-success` dan hapusan `--color-danger`; berkas baru ditandai "Berkas baru"<br>• Tombol "Terapkan" dan "Tolak" per berkas, serta "Terapkan semua"<br>• "Terapkan" menulis berkas ke repo (level **Usulan agen** §1.4) dan menampilkan toast FR-KRG-008; tombol "Urungkan" mengembalikan isi sebelumnya selama panel terbuka<br>• Berkas di luar cakupan (§1.4) tidak ditampilkan sebagai usulan dan dicatat "Diabaikan: {path} di luar proyek"<br>• Berkas asli berubah sejak tugas dimulai → "Terapkan" ditolak dengan pesan "Berkas berubah sejak agen mulai. Jalankan ulang tugas."<br>• Folder sementara dihapus setelah semua usulan diterapkan atau ditolak, atau saat panel ditutup | BR-004, BR-012 | Tinggi |
 | **FR-AGN-006** | **Lanjutkan di terminal** | Menyalin perintah `claude` dengan konteks yang sama untuk dijalankan di terminal. | • Tombol "Lanjutkan di terminal" di kaki panel<br>• Isi clipboard: `cd` ke akar repo lalu `claude` dengan prompt pembuka berisi konteks FR-AGN-001 dan tugas yang dipilih; bila ada sesi → `claude --resume {id sesi}`<br>• Label berganti "Perintah tersalin" selama 2 detik<br>• Tidak ada proses yang dijalankan oleh katalog | BR-014 | Sedang |
+| **FR-AGN-007** | **Mulai brainstorming** | Panel di `/seri/baru` dan `/proyek/baru` yang membuat draf dari ide awal dan menjalankan CLD dengan skill pilihan. | • Field: "Kanal" (select, wajib, bawaan kanal aktif), "Skill" (select, wajib; proyek: `skill.genre` kanal; seri: `skill.seri` ditambah `skill.genre`; satu pilihan → terpilih otomatis), "Ide awal" (textarea, wajib, maks. 4000 karakter)<br>• Tombol "Mulai brainstorming" disabled sampai skill dan ide terisi; berhasil → `/{jenis}/baru?ide={id}`<br>• Kanal atau skill di luar daftar → "Pilih kanal." atau "Pilih skill."; ide kosong → "Tulis ide awal dulu."<br>• Draf disimpan di `IDE_DIR/{id}/` (bawaan `~/.local/share/katalog-ulik/ide/`), di luar repo; CLD bekerja di `IDE_DIR/{id}/ruang/` dengan akar repo ditambahkan sebagai direktori baca (opsi add-dir)<br>• Prompt (lewat stdin) meminta CLD membaca `.claude/skills/{skill}/SKILL.md`, `CLAUDE.md`, dan `pustaka/`; mengikuti tahap skill dan berhenti di akhir setiap tahap; bertanya lewat daftar bernomor dengan opsi a/b/c dan tanda "(saran)", tanpa AskUserQuestion, artifact, atau Docs; menulis `SERI.md` dan `bagian-{n}/KONSEP.md` (seri) atau `proyek/KONSEP.md` (proyek) di folder kerja; memperbarui `ide.json`; tidak menulis `proyek.yaml`, `seri.yaml`, `STATUS.md`, dan tidak menjalankan git<br>• Alat: `Read,Glob,Grep,Edit,Write,WebSearch,WebFetch`; `Bash`, `NotebookEdit`, serta `Edit` dan `Write` di akar repo dan `$ASET_DIR` dilarang lewat `--disallowedTools` (pengecualian FR-AGN-004: riset web diizinkan untuk brainstorming)<br>• Kolom "Draf yang belum selesai": judul (nama atau judul dari `ide.json`, atau 80 karakter awal ide), skill, jumlah pesan, waktu terakhir; klik → draf; tombol "Buang" → dialog "Buang draf?" §2.4 dengan aksi "Buang draf"; draf yang sudah dibuat tidak tampil; kosong → "Belum ada draf. Draf tersimpan otomatis dan bisa dilanjutkan kapan saja." | BR-015 | Sedang |
+| **FR-AGN-008** | **Ide baru** | Halaman `/proyek/baru` untuk brainstorming satu proyek. | • Tombol primer "Ide baru" di kepala Daftar Proyek → `/proyek/baru`<br>• Breadcrumb "Proyek › Ide baru", judul "Ide baru"; tanpa `?ide=` → panel FR-AGN-007 jenis proyek; dengan `?ide={id}` → obrolan FR-AGN-009 dan form proyek<br>• Form proyek: "Kanal" (terkunci ke kanal draf), "Judul" (teks, wajib, maks. 120 karakter), "Slug" (terisi dari judul dengan awalan kanal, pola `^[a-z0-9-]+$`), "Catatan (opsional)"; ringkasan skill, tahap, dan meta dari `ide.json`; daftar berkas yang akan ditulis<br>• Tombol "Buat proyek" disabled selama agen bekerja (label "Tunggu agen selesai") atau judul atau slug kosong | BR-015 | Sedang |
+| **FR-AGN-009** | **Obrolan draf dan isian form** | Percakapan bersambung dengan CLD, dokumen draf, dan form yang mengikuti `ide.json`. | • Kepala "Brainstorming · {skill}", "Draf dimulai {waktu} · tersimpan otomatis", tombol "Semua draf" → `/{jenis}/baru`<br>• Pesan PGL, baris langkah ("Membaca SKILL.md", "Mencari di web: \"{kueri}\"", "Membuka {host}", "Menulis {path}"), dan jawaban CLD (Markdown, HTML di-escape) seperti FR-AGN-003; status "Agen bekerja…" selama berjalan<br>• Kotak "Jawaban untuk agen", Ctrl+Enter mengirim; "Kirim" disabled bila kosong; selama berjalan tombol menjadi "Hentikan"<br>• Putaran berikutnya hanya membawa pesan PGL dengan `claude --resume {sesi}`; batas 20 menit per putaran → "Putaran dihentikan setelah 20 menit. Kirim \"lanjut\" untuk meneruskan."<br>• "Dokumen di folder kerja": setiap berkas teks dengan tombol "Lihat" → dialog pratinjau (Markdown dirender, lainnya teks apa adanya)<br>• Isian form dibaca dari `ide.json` setiap putaran selesai; kolom yang sudah diubah PGL tidak ditimpa; kolom `tahap`, `slug`, `kanal`, `seri`, `part`, `prioritas`, dan kolom catatan katalog di `meta` dibuang<br>• Putaran berjalan tercatat di panel tugas (FR-KRG-007) sebagai "Brainstorming: {judul}" dengan tautan ke draf | BR-015 | Sedang |
+| **FR-AGN-010** | **Buat dari draf** | Menulis seri atau proyek ke repo dari isian form dan dokumen draf. | • Seri: validasi dan penulisan FR-SRI-002, lalu `seri/SERI.md` draf menimpa templat dan `bagian-{n}/` disalin ke `proyek/{slug-bagian}/`; judul dan meta bagian dari `ide.json` ditulis ke `proyek.yaml` bagian<br>• Proyek: "Judul wajib diisi.", "Slug hanya huruf kecil, angka, dan tanda hubung.", "Slug diawali {awalan}", "Slug {slug} sudah dipakai" di bawah field; berhasil → `proyek.yaml` (tahap Bank ide, `akun` kanal, `asal_ide: katalog: brainstorming`, meta dari `ide.json`) dan isi `proyek/` draf disalin<br>• Berkas `.yaml` dari folder kerja tidak pernah disalin (level **Usulan agen** dan **Data katalog** §1.4)<br>• Tahap dari `ide.json` di atas Bank ide dicapai lewat gerbang tahap satu per satu; gerbang menolak → proyek tetap di tahap terakhir yang lolos dan toast "{slug} tetap {tahap}: {alasan}"<br>• Berhasil → toast FR-KRG-008, redirect `/seri/{slug}` atau `/proyek/{slug}`, draf ditandai selesai dan tidak bisa dikirimi pesan lagi ("Draf ini sudah dibuat.")<br>• Agen masih bekerja → "Tunggu agen selesai dulu." | BR-004, BR-015 | Sedang |
 
 ## 9.3 Wireframe
 
@@ -757,6 +768,23 @@ Panel samping tempat PGL memberi tugas kepada Claude Code dengan konteks proyek 
 > - Fokus pindah ke kotak perintah saat panel terbuka; Esc menutup panel kecuali ada usulan belum diputuskan → dialog "Tutup panel? {n} usulan belum diterapkan akan dibuang."
 > - Tugas tetap berjalan bila panel ditutup dan tercatat di panel tugas header (FR-KRG-007)
 > - Detail Seri membuka panel yang sama dengan cakupan `seri/{slug}/`
+
+> **Wireframe: Ide Baru (`/proyek/baru`)**
+>
+> **Layout**
+> - Header, breadcrumb "Proyek › Ide baru", judul "Ide baru" `--text-h1`
+> - Tanpa draf: dua kolom (panel mulai 2/3, daftar draf 1/3); dengan draf: dua kolom (obrolan 3/5 setinggi layar dan menempel saat digulir, form 2/5); satu kolom di bawah `--bp-desktop`
+>
+> **Komponen**
+> - Panel mulai FR-AGN-007: "Kanal", "Skill", "Ide awal", tombol "Mulai brainstorming", teks kecil "Claude Code dengan akun yang sudah masuk di komputer ini · boleh mencari di web · tanpa git"
+> - Kolom "Draf yang belum selesai" FR-AGN-007
+> - Obrolan FR-AGN-009: kepala, isi bergulir, "Dokumen di folder kerja", kotak jawaban dengan "Kirim" atau "Hentikan"
+> - Form proyek FR-AGN-008 dengan tombol "Buat proyek" latar `--color-primary`
+>
+> **Behavior**
+> - Pesan baru menggulir obrolan ke bawah; status dan isian diperbarui lewat SSE tanpa muat ulang
+> - Form mengikuti `ide.json` sampai PGL mengubah kolomnya sendiri
+> - "Buat proyek" berhasil → redirect `/proyek/{slug}`; draf yang sudah dibuat menampilkan "Sudah dibuat: {slug}" sebagai pengganti kotak jawaban dan form
 
 ## 9.4 Aturan Bisnis Modul
 
@@ -817,12 +845,15 @@ Seri berlaku untuk semua kanal. Satu seri adalah satu kisah dengan beberapa bagi
 > - Header, breadcrumb "Seri › Buat seri", dua kolom: form di kiri, pratinjau di kanan; satu kolom di bawah `--bp-desktop`
 >
 > **Komponen**
+> - Tanpa `?ide=` dan `?dari=`: panel mulai brainstorming FR-AGN-007 dengan tombol "Isi form manual tanpa agen" yang menampilkan form di bawah
 > - Field FR-SRI-002 berurutan; pesan validasi di bawah setiap field berwarna `--color-danger`
 > - Pratinjau: daftar slug proyek dan berkas yang akan ditulis
 > - Tombol "Buat seri" dan "Batal" (kembali ke `/seri`)
+> - Dengan `?ide={id}`: obrolan FR-AGN-009 di kolom kiri, form dan pratinjau di kolom kanan; "Kanal" terkunci ke kanal draf
 >
 > **Behavior**
 > - Ganti kanal → tema form, sebutan bagian, batas jumlah, dan pilihan skill ikut berubah
+> - Dengan draf: field terisi dari `ide.json` FR-AGN-009; "Buat seri" menjalankan FR-AGN-010
 > - Dibuka dari "Jadikan seri" → field terisi dan pratinjau menampilkan proyek yang sudah ada, bukan proyek baru
 
 > **Wireframe: Detail Seri (`/seri/:slug`)**
@@ -1037,6 +1068,10 @@ Pengaturan katalog lokal dan halaman identitas setiap kanal.
 | Izin agen (FR-AGN-004) | ✓ | ✓ |
 | Usulan dan diff (FR-AGN-005) | ✓ | ✓ |
 | Lanjutkan di terminal (FR-AGN-006) | ✓ | — |
+| Mulai brainstorming (FR-AGN-007) | ✓ | ✓ |
+| Ide baru (FR-AGN-008) | ✓ | — |
+| Obrolan draf dan isian form (FR-AGN-009) | ✓ | ✓ |
+| Buat dari draf (FR-AGN-010) | ✓ | — |
 | Daftar seri (FR-SRI-001) | ✓ | — |
 | Buat seri (FR-SRI-002) | ✓ | — |
 | Detail seri (FR-SRI-003) | ✓ | — |
@@ -1073,6 +1108,7 @@ Keterangan: ✓ = punya akses · — = tidak punya akses · R = hanya baca. CLD 
 | BR-012 | US-AGN-004, US-AGN-005, US-AGN-007, US-PRO-002, US-PRO-003 | FR-PRO-002, FR-AGN-004, FR-AGN-005 | Produksi, Agen |
 | BR-013 | US-KNL-006, US-PRO-005 | FR-KNL-006, FR-PRO-005 | Kanal, Produksi |
 | BR-014 | US-AGN-001, US-AGN-002, US-AGN-003, US-AGN-006, US-AGN-007 | FR-AGN-001, FR-AGN-002, FR-AGN-003, FR-AGN-006 | Agen |
+| BR-015 | US-AGN-008, US-AGN-009, US-AGN-010, US-AGN-011 | FR-AGN-007, FR-AGN-008, FR-AGN-009, FR-AGN-010 | Agen, Seri |
 
 ## C. Integrasi Sistem Eksternal
 
@@ -1098,6 +1134,7 @@ Keterangan: ✓ = punya akses · — = tidak punya akses · R = hanya baca. CLD 
 | 1.4 | 11-12-2026 | Ilustrasi dan klip lewat Google Flow dengan useapi.net di tab Aset (US-DTL-011, FR-DTL-014, Lampiran C) | Rafi, bersama Claude Code |
 | 1.5 | 12-12-2026 | Sesi Google Flow setengah otomatis tanpa biaya: salin prompt, folder unduhan diamati, impor banyak (US-DTL-012, FR-DTL-015); panel useapi.net hanya tampil bila token diisi (FR-DTL-014) | Rafi, bersama Claude Code |
 | 1.6 | 12-12-2026 | Hapus integrasi useapi.net (US-DTL-011, FR-DTL-014 dibatalkan); dialog pilih variasi masuk FR-DTL-015; Lampiran A dan C disesuaikan | Rafi, bersama Claude Code |
+| 1.7 | 12-12-2026 | Brainstorming seri dan proyek baru dengan agen sampai `KONSEP.md` (BR-015, US-AGN-008–011, FR-AGN-007–010); route `/proyek/baru`; Buat Seri dibuka dengan brainstorming | Rafi, bersama Claude Code |
 
 ## E. Daftar Periksa Sebelum Dokumen Disetujui
 

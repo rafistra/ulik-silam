@@ -301,7 +301,7 @@ function DaftarTugas({ st, tugasAwal, ringkas, berjalan, onPilih }) {
   );
 }
 
-function Pesan({ m }) {
+export function Pesan({ m }) {
   const html = useMemo(() => (m.peran === 'agen' ? md.parse(m.teks) : null), [m.peran, m.teks]);
   if (m.peran === 'pgl') return <div className="pesan-pgl">{m.teks}</div>;
   if (m.peran === 'langkah') return <p className="langkah-agen">{m.teks}</p>;

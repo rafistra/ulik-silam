@@ -782,3 +782,20 @@ div.rp-gbr { cursor: default; }
 .kisi-masuk img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: var(--radius-sm); }
 .kisi-masuk select { width: 100%; }
 .baris-ragu td { background: color-mix(in srgb, var(--color-warning) 14%, transparent); }
+
+/* ---------- Brainstorming seri dan proyek baru (Ide.jsx) ---------- */
+.kisi-ide { display: grid; grid-template-columns: minmax(0, 3fr) minmax(320px, 2fr); gap: var(--space-6); align-items: start; }
+@media (max-width: 1023px) { .kisi-ide { grid-template-columns: 1fr; } }
+.kolom-ide { display: flex; flex-direction: column; gap: var(--space-4); }
+.obrolan-ide { display: flex; flex-direction: column; gap: var(--space-3); padding: 0; height: min(78vh, 900px); position: sticky; top: var(--space-4); }
+.obrolan-ide > .baris-judul-proyek { padding: var(--space-4) var(--space-5) 0; }
+.obrolan-ide .isi-agen { min-height: 0; }
+.berkas-ide { padding: 0 var(--space-5); }
+.daftar-berkas-ide { list-style: none; margin: var(--space-1) 0 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-1); }
+.berkas-ide li { display: flex; justify-content: space-between; align-items: center; gap: var(--space-2); }
+.daftar-draf { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); }
+.daftar-draf li { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); padding: var(--space-2) 0; border-bottom: 1px solid var(--color-border); }
+.ringkas-ide { display: grid; grid-template-columns: auto 1fr; gap: var(--space-1) var(--space-3); margin: 0; }
+.ringkas-ide dt { color: var(--color-text-muted); }
+.ringkas-ide dd { margin: 0; }
+.pratinjau-dokumen { max-height: 65vh; overflow: auto; }

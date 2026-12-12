@@ -2,7 +2,7 @@
 import React, { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 
 // ---------- peristiwa (SSE) ----------
-const pendengar = { ubah: new Set(), render: new Set(), alat: new Set(), 'rapikan-claude': new Set(), tugas: new Set(), agen: new Set() };
+const pendengar = { ubah: new Set(), render: new Set(), alat: new Set(), 'rapikan-claude': new Set(), tugas: new Set(), agen: new Set(), ide: new Set() };
 const koneksi = { putus: false, gagal: 0 };
 const pendengarKoneksi = new Set();
 let sumber = null;

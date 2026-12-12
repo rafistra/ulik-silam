@@ -117,6 +117,15 @@ export function namaLangkah(alat, input = {}, akar = '') {
       return `Mengubah ${rel(input.file_path)}`;
     case 'Write':
       return `Menulis ${rel(input.file_path)}`;
+    case 'WebSearch':
+      return `Mencari di web: "${String(input.query || '').slice(0, 80)}"`;
+    case 'WebFetch': {
+      let host = String(input.url || '');
+      try {
+        host = new URL(host).hostname;
+      } catch {}
+      return `Membuka ${host}`;
+    }
     default:
       return `Memakai ${alat}`;
   }
@@ -145,7 +154,7 @@ export function uraiBaris(baris, akar) {
   return keluar;
 }
 
-const tampakBelumMasuk = (t) => /not logged in|please run \/login|invalid api key|authentication|unauthorized|login/i.test(t || '');
+export const tampakBelumMasuk = (t) => /not logged in|please run \/login|invalid api key|authentication|unauthorized|login/i.test(t || '');
 
 // ---------- diff ----------
 
@@ -243,7 +252,7 @@ function tulisAtomik(file, isi) {
   fs.renameSync(sementara, file);
 }
 
-function matikan(anak) {
+export function matikan(anak) {
   try {
     if (process.platform === 'win32' && anak.pid) spawnSync('taskkill', ['/pid', String(anak.pid), '/T', '/F']);
     else anak.kill('SIGKILL');

@@ -1,5 +1,6 @@
 // Plugin Vite: API katalog, berkas media (dengan Range), dan kabar perubahan (SSE).
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { spawn, spawnSync } from 'node:child_process';
 import * as data from './data.mjs';
@@ -16,6 +17,7 @@ import { buatAgen, daftarMasalah } from './agen.mjs';
 import { buatJjcore } from './jjcore.mjs';
 import { buatFlow } from './flow.mjs';
 import { buatSesiFlow } from './flow-manual.mjs';
+import { buatIde } from './ide.mjs';
 import { skillProyek } from '../src/skill.js';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
@@ -168,6 +170,7 @@ export default function katalogPlugin() {
   };
   const jjcore = buatJjcore({ bacaEnv: data.nilaiEnv, data, registri, folderAset: (slug) => folderProyek(slug).aset });
   const flow = buatFlow({ data, folderAset: (slug) => folderProyek(slug).aset });
+  const ide = buatIde({ akar: data.AKAR, aset: data.asetDir, cariKanal, seri, data, pindahTahap, siarkan, registri, dirIde: () => (data.nilaiEnv().IDE_DIR ? path.resolve(data.AKAR, data.nilaiEnv().IDE_DIR) : path.join(os.homedir(), '.local', 'share', 'katalog-ulik', 'ide')) });
   const sesiFlow = buatSesiFlow({ data, flow, bacaEnv: data.nilaiEnv });
   const agen = buatAgen({ akar: data.AKAR, aset: data.asetDir(), konteks: konteksAgen, fileTugas: path.join(data.AKAR, 'aplikasi', 'katalog', 'tugas-agen.json'), siarkan, registri });
   const NAMA_RENDER = { video: 'Render final', draf: 'Render draf', sampul: 'Render sampul', 'sampul-tiktok': 'Render sampul TikTok', 'sampul-youtube': 'Render sampul YouTube', carousel: 'Render carousel', 'carousel-draf': 'Render draf carousel' };
@@ -414,6 +417,27 @@ export default function katalogPlugin() {
             return kirimJson(res, 200, f());
           }
 
+          // Brainstorming seri atau proyek baru dengan agen (server/ide.mjs).
+          if (p === '/api/ide' && req.method === 'GET') return kirimJson(res, 200, ide.daftar(url.searchParams.get('jenis')));
+          if (p === '/api/ide' && req.method === 'POST') return kirimJson(res, 200, ide.mulai(await bacaBody(req)));
+          const mi = p.match(/^\/api\/ide\/([a-z0-9]+)(?:\/(kirim|hentikan|buang|berkas|buat))?$/);
+          if (mi) {
+            const [, id, aksi] = mi;
+            if (!aksi && req.method === 'GET') return kirimJson(res, 200, ide.keadaan(id));
+            if (aksi === 'berkas' && req.method === 'GET') return kirimJson(res, 200, ide.berkas(id, url.searchParams.get('path')));
+            if (req.method !== 'POST') return kirimJson(res, 405, { galat: 'Metode tidak didukung.' });
+            const body = await bacaBody(req);
+            if (aksi === 'buat') {
+              const st = ide.keadaan(id);
+              try {
+                return kirimJson(res, 200, st.jenis === 'seri' ? ide.buatSeri(id, body) : ide.buatProyek(id, body));
+              } catch (e) {
+                if (e.rincian) return kirimJson(res, 400, { galat: e.message, rincian: e.rincian });
+                throw e;
+              }
+            }
+            return kirimJson(res, 200, { kirim: () => ide.kirim(id, body), hentikan: () => ide.hentikan(id), buang: () => ide.buang(id) }[aksi]());
+          }
           // Panel Agen (server/agen.mjs).
           const mg = p.match(/^\/api\/agen\/(proyek|seri)\/([a-z0-9-]+)(?:\/(kirim|hentikan|terapkan|tolak|urungkan|tutup|terminal))?$/);
           if (mg && !mg[3] && req.method === 'GET') {

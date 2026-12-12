@@ -10,6 +10,7 @@ export function cocokRute(pathname) {
   let m;
   if (p === '/') return { halaman: 'beranda', param: {} };
   if (p === '/proyek') return { halaman: 'proyek', param: {} };
+  if (p === '/proyek/baru') return { halaman: 'proyek-baru', param: {} };
   if ((m = new RegExp(`^/proyek/(${SLUG})(?:/(${SLUG}))?$`).exec(p))) {
     const bagian = m[2] || null;
     if (bagian === 'agen') return { halaman: 'detail', param: { slug: m[1], bagian: null, agen: true } };
@@ -27,7 +28,7 @@ export function cocokRute(pathname) {
 
 /** Menu utama yang aktif untuk sebuah halaman. */
 export function menuAktif(halaman) {
-  if (halaman === 'detail' || halaman === 'proyek') return 'proyek';
+  if (halaman === 'detail' || halaman.startsWith('proyek')) return 'proyek';
   if (halaman.startsWith('seri')) return 'seri';
   if (halaman === 'kanal') return 'pengaturan';
   return halaman;
