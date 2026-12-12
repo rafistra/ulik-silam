@@ -39,7 +39,7 @@ const namaModel = (m) => MODEL.find(([id]) => id === m)?.[1] || m;
  * `labelBawaan` mengganti teks opsi kosong (dipakai halaman Pengaturan).
  */
 export function PilihModel({ model, effort, onUbah, bawaan = {}, disabled = false, labelBawaan = null, ringkas = false }) {
-  const kosong = (v, nama) => labelBawaan || `Bawaan katalog (${v ? nama(v) : 'bawaan Claude Code'})`;
+  const kosong = (v, nama) => labelBawaan || (ringkas ? (v ? `Bawaan (${nama(v)})` : 'Bawaan') : `Bawaan katalog (${v ? nama(v) : 'bawaan Claude Code'})`);
   return (
     <div className={ringkas ? 'pilih-model ringkas' : 'pilih-model'}>
       <label>
@@ -245,19 +245,21 @@ export function ObrolanIde({ st }) {
   };
   return (
     <section className="blok obrolan-ide" aria-label="Brainstorming dengan agen">
-      <div className="baris-judul-proyek">
-        <div>
-          <h2 className="label">Brainstorming · {st.skill}</h2>
-          <p className="kecil redup">Draf dimulai {waktu(st.dibuat)} · tersimpan otomatis</p>
-          {!st.selesai && <PilihModel ringkas model={st.model} effort={st.effort} bawaan={bawaanIde} disabled={berjalan} onUbah={atur} />}
+      <header className="kepala-obrolan">
+        <div className="baris-judul-proyek">
+          <div>
+            <h2 className="label">Brainstorming · {st.skill}</h2>
+            <p className="kecil redup">Draf dimulai {waktu(st.dibuat)} · tersimpan otomatis</p>
+          </div>
+          <Tautan href={`/${st.jenis}/baru`} className="tombol kecil">
+            Semua draf
+          </Tautan>
         </div>
-        <Tautan href={`/${st.jenis}/baru`} className="tombol kecil">
-          Semua draf
-        </Tautan>
-      </div>
+        {!st.selesai && <PilihModel ringkas model={st.model} effort={st.effort} bawaan={bawaanIde} disabled={berjalan} onUbah={atur} />}
+      </header>
       <div className="isi-agen" ref={isiRef} aria-live="polite">
         {st.pesan.map((m) => (
-          <Pesan key={m.id} m={m} />
+          <Pesan key={m.id} m={m} putus />
         ))}
         {berjalan && (
           <p className="langkah-agen berjalan" role="status">
@@ -291,7 +293,7 @@ export function ObrolanIde({ st }) {
           </label>
           <textarea
             id="pesan-ide"
-            rows={3}
+            rows={2}
             value={teks}
             placeholder="Jawab pertanyaan agen atau tulis arahan… (Ctrl+Enter untuk kirim)"
             onChange={(e) => setTeks(e.target.value)}

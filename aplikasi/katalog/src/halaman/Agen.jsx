@@ -10,6 +10,8 @@ import { ubahKueri } from '../rute.jsx';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // HTML mentah dari jawaban agen tidak dirender (isi berkas yang dibaca agen bisa memuat HTML).
 const md = new Marked({ renderer: { html: ({ text }) => esc(text) } });
+// Brainstorming: baris baru tunggal tetap baris baru, supaya opsi a/b/c tidak menyatu.
+const mdPutus = new Marked({ breaks: true, renderer: { html: ({ text }) => esc(text) } });
 
 const KET_IZIN = {
   baca: 'Agen hanya membaca berkas. Tidak ada berkas yang berubah.',
@@ -301,8 +303,8 @@ function DaftarTugas({ st, tugasAwal, ringkas, berjalan, onPilih }) {
   );
 }
 
-export function Pesan({ m }) {
-  const html = useMemo(() => (m.peran === 'agen' ? md.parse(m.teks) : null), [m.peran, m.teks]);
+export function Pesan({ m, putus = false }) {
+  const html = useMemo(() => (m.peran === 'agen' ? (putus ? mdPutus : md).parse(m.teks) : null), [m.peran, m.teks, putus]);
   if (m.peran === 'pgl') return <div className="pesan-pgl">{m.teks}</div>;
   if (m.peran === 'langkah') return <p className="langkah-agen">{m.teks}</p>;
   if (m.peran === 'galat') return <p className="pesan-galat" role="alert">{m.teks}</p>;

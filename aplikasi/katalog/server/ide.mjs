@@ -60,7 +60,7 @@ export function promptIde({ jenis, kanal, skill, ide, akar, ruang }) {
     jenis === 'seri' ? `Sebutan bagian seri: ${sebutan}.` : null,
     '',
     'Cara kerja di katalog (menang atas aturan skill yang bertentangan):',
-    '- Percakapan hanya lewat pesan teks. Tidak ada AskUserQuestion, artifact, atau Docs. Saat skill menyuruh bertanya, tulis pertanyaan bernomor dengan pilihan a/b/c, tandai pilihan yang kamu sarankan "(saran)", lalu berhenti dan tunggu jawaban Rafi di pesan berikutnya.',
+    '- Percakapan hanya lewat pesan teks. Tidak ada AskUserQuestion, artifact, atau Docs. Saat skill menyuruh bertanya, tulis pertanyaan sebagai daftar bernomor, dan setiap pilihan di barisnya sendiri sebagai sub-daftar "   - a) …", "   - b) …" (paling banyak 4 pilihan, tiap pilihan satu kalimat pendek). Tandai pilihan yang kamu sarankan "(saran)" di akhir barisnya, lalu berhenti dan tunggu jawaban Rafi di pesan berikutnya.',
     '- Berhenti di setiap akhir tahap skill dan tunggu Rafi bilang lanjut. Jangan mengerjakan beberapa tahap sekaligus.',
     `- Tulis berkas hanya di folder kerja ${ruang}. Jalur proyek/<slug>/ atau seri/<slug>/ di skill berarti folder kerja berikut:`,
     jenis === 'seri'
@@ -385,7 +385,7 @@ export function buatIde({ akar, aset, cariKanal, seri, data, pindahTahap, siarka
       Object.assign(st, ubah);
       const baru = dipakai(st);
       if (lama.model !== baru.model || lama.effort !== baru.effort)
-        catat(st, 'sistem', `Putaran berikutnya memakai ${baru.model ? NAMA_MODEL[baru.model] : 'model bawaan Claude Code'} · effort ${baru.effort || 'bawaan'}`);
+        catat(st, 'sistem', `Putaran berikutnya memakai ${baru.model ? NAMA_MODEL[baru.model] : 'model bawaan Claude Code'} · effort ${baru.effort || 'bawaan Claude Code'}`);
       simpan(st);
       kabar(st);
       return publik(st);
