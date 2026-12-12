@@ -5,7 +5,6 @@ import os from 'node:os';
 import path from 'node:path';
 import { buatFlow } from '../flow.mjs';
 import { buatSesiFlow } from '../flow-manual.mjs';
-import { buatRegistriTugas } from '../tugas.mjs';
 import { slugNama } from '../data.mjs';
 
 const PNG = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 1, 2, 3]);
@@ -38,7 +37,7 @@ function siapkan() {
     bersihkanSimpanan() {},
   };
   let jam = Date.UTC(2026, 11, 12, 8, 0, 0);
-  const flow = buatFlow({ bacaEnv: () => ({}), data, registri: buatRegistriTugas({ siarkan() {} }), folderAset: (slug) => path.join(tmp, 'proyek', slug) });
+  const flow = buatFlow({ data, folderAset: (slug) => path.join(tmp, 'proyek', slug) });
   const sesi = buatSesiFlow({ data, flow, bacaEnv: () => ({}), sekarang: () => jam });
   const unduh = (nama, isi = PNG) => {
     const f = path.join(tmp, '_unduhan', nama);

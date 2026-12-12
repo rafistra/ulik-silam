@@ -167,7 +167,7 @@ export default function katalogPlugin() {
     return { jenis, slug, judul: f.proyek.judul, kanal, kanalId: kanal?.id, tahap: f.proyek.tahap, masalah, skill: skillP, berkasUtama, folderAset, akar: data.AKAR, pola: { skill: skillP || 'kanal', konsep: berkasUtama, aset: folderAset, masalah: daftarMasalah(masalah), sebutan: String(kanal?.sebutanBagian || 'Part').toLowerCase() } };
   };
   const jjcore = buatJjcore({ bacaEnv: data.nilaiEnv, data, registri, folderAset: (slug) => folderProyek(slug).aset });
-  const flow = buatFlow({ bacaEnv: data.nilaiEnv, data, registri, folderAset: (slug) => folderProyek(slug).aset });
+  const flow = buatFlow({ data, folderAset: (slug) => folderProyek(slug).aset });
   const sesiFlow = buatSesiFlow({ data, flow, bacaEnv: data.nilaiEnv });
   const agen = buatAgen({ akar: data.AKAR, aset: data.asetDir(), konteks: konteksAgen, fileTugas: path.join(data.AKAR, 'aplikasi', 'katalog', 'tugas-agen.json'), siarkan, registri });
   const NAMA_RENDER = { video: 'Render final', draf: 'Render draf', sampul: 'Render sampul', 'sampul-tiktok': 'Render sampul TikTok', 'sampul-youtube': 'Render sampul YouTube', carousel: 'Render carousel', 'carousel-draf': 'Render draf carousel' };
@@ -498,10 +498,6 @@ export default function katalogPlugin() {
             if (aksi === 'perkiraan') return kirimJson(res, 200, await jjcore.perkiraan(slug, body));
             return kirimJson(res, 200, jjcore.buat(slug, body));
           }
-          // Google Flow lewat useapi.net: ilustrasi, variasi, dan klip di tab Aset (server/flow.mjs).
-          if (p === '/api/flow' && req.method === 'GET') return kirimJson(res, 200, await flow.status({ detail: url.searchParams.get('detail') === '1' }));
-          if (p === '/api/flow/setelan' && req.method === 'POST') return kirimJson(res, 200, flow.simpanSetelan(await bacaBody(req)));
-          if (p === '/api/flow/aktifkan' && req.method === 'POST') return kirimJson(res, 200, flow.aktifkan((await bacaBody(req)).email));
           // Flow setengah otomatis (gratis): sesi per adegan, folder unduhan, impor banyak (server/flow-manual.mjs).
           if (p === '/api/flow/unduhan' && req.method === 'GET') return kirimJson(res, 200, sesiFlow.unduhan());
           const mfs = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/flow\/(sesi|sesi\/(?:mulai|lanjut|jeda|lanjutkan|tutup|di-flow|pindah|unggah)|impor)$/);
@@ -517,14 +513,9 @@ export default function katalogPlugin() {
             const f = { 'sesi/mulai': sesiFlow.mulai, 'sesi/lanjut': sesiFlow.lanjut, 'sesi/jeda': sesiFlow.jeda, 'sesi/lanjutkan': sesiFlow.lanjutkan, 'sesi/tutup': sesiFlow.tutup, 'sesi/di-flow': sesiFlow.tandaiDiFlow, 'sesi/pindah': sesiFlow.pindahVariasi, impor: sesiFlow.impor }[aksi];
             return kirimJson(res, 200, f(slug, isi));
           }
-          const mf = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/flow(?:\/(pratinjau|prompt|ilustrasi|pilih|unggah|klip-perkiraan|klip))?$/);
+          const mf = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/flow(\/pilih)?$/);
           if (mf && req.method === 'GET' && !mf[2]) return kirimJson(res, 200, flow.proyek(mf[1]));
-          if (mf && req.method === 'POST' && mf[2]) {
-            const body = await bacaBody(req);
-            const [, slug, aksi] = mf;
-            const f = { pratinjau: flow.pratinjau, prompt: flow.simpanPrompt, ilustrasi: flow.buatIlustrasi, pilih: flow.pilihVariasi, unggah: flow.unggahReferensi, 'klip-perkiraan': flow.perkiraanKlip, klip: flow.buatKlip }[aksi];
-            return kirimJson(res, 200, await f(slug, body));
-          }
+          if (mf && req.method === 'POST' && mf[2]) return kirimJson(res, 200, flow.pilihVariasi(mf[1], await bacaBody(req)));
           const mr = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/rapikan(\/urungkan|\/abaikan)?$/);
           if (mr) {
             if (req.method === 'GET' && !mr[2]) {

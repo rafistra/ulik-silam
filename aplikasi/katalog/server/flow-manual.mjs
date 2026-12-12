@@ -113,7 +113,7 @@ export function buatSesiFlow({ data, flow, bacaEnv, sekarang = () => Date.now() 
     else pindahkanBerkas(sumber, path.join(dir, berkas), pindah);
     const fMeta = path.join(dir, `${putaran}.json`);
     const a = ctx.pf.adegan.find((x) => x.nomor === nomor);
-    const meta = baca(fMeta, null) || { sumber: 'flow-manual', prompt: flow._dalam.promptTersimpan(ctx.slug)[nomor] ?? a?.teks ?? null, berkasAsli: [], dibuat: new Date(sekarang()).toISOString() };
+    const meta = baca(fMeta, null) || { sumber: 'flow-manual', prompt: a?.teks ?? null, berkasAsli: [], dibuat: new Date(sekarang()).toISOString() };
     meta.berkasAsli = [...(meta.berkasAsli || []), { berkas, asal }];
     tulis(fMeta, meta);
     return berkas;
