@@ -9,8 +9,8 @@ Diperbarui: 2026-12-13 · 94 proyek
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 30 | - |
-| Aset | 1 | 1 / 2 |
-| Rakit & render | 1 | 0 / 2 |
+| Aset | 0 | 0 / 2 |
+| Rakit & render | 2 | 1 / 2 |
 | Tayang | 61 | - |
 | Evaluasi | 0 | - |
 
@@ -51,17 +51,12 @@ Diperbarui: 2026-12-13 · 94 proyek
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
 
-### Aset
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi · pencerita · Part 1 dari 3 | Sejarah | - | - | - |
-
 ### Rakit & render
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan · 5 bagian | 2026-12-10 | - | - |
+| narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi · pencerita · Part 1 dari 3 | Sejarah | - | - | - |
 
 ### Tayang
 
