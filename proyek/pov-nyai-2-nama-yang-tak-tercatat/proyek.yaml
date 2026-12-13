@@ -3,7 +3,7 @@ slug: pov-nyai-2-nama-yang-tak-tercatat
 format: POV
 lapisan: ["Sejarah"]
 latar: "Semarang, masa Hindia Belanda"
-seri: ""
+seri: derita-seorang-nyai
 tahap: Tayang
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1, 2026-10-24"
@@ -19,3 +19,4 @@ catatan: ""
 metrik_shorts: {"views": 3088, "jam_tonton": 36.1, "rata_tonton_detik": 42.1, "durasi_detik": 118, "persen_ditonton": 35.7, "subscriber": 7, "impresi": 4074, "ctr": 2.21, "periode": "2026-10-15..2026-11-28", "diperbarui": "2026-11-28"}
 metrik_tiktok: {"views": 722523, "suka": 72319, "komentar": 130, "bagikan": 2926, "diperbarui": "2026-11-28"}
 tayang: {"shorts": "2026-10-25", "tiktok": "2026-11-02"}
+part: 2
