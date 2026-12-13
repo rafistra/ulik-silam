@@ -609,7 +609,10 @@ export default function katalogPlugin() {
           }
           if (m && m[2] === 'render' && req.method === 'POST') {
             const body = await bacaBody(req);
-            const jenis = ['draf', 'sampul', 'sampul-tiktok', 'sampul-youtube', 'carousel', 'carousel-draf'].includes(body.jenis) ? body.jenis : 'video';
+            // Jenis yang tidak dikenal ditolak; dulu jatuh ke render final dan langsung memulai render panjang.
+            const JENIS_RENDER = ['video', 'draf', 'sampul', 'sampul-tiktok', 'sampul-youtube', 'carousel', 'carousel-draf'];
+            const jenis = body.jenis ?? 'video';
+            if (!JENIS_RENDER.includes(jenis)) return kirimJson(res, 400, { galat: `Jenis render tidak dikenal: ${jenis}. Pilihan: ${JENIS_RENDER.join(', ')}.` });
             return kirimJson(res, 200, mulaiRender(m[1], jenis));
           }
           if (m && m[2] === 'studio' && req.method === 'POST') {
