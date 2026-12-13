@@ -185,3 +185,27 @@ describe('cocokkan', () => {
     assert.match(u.alasan, /slot sudah terisi/);
   });
 });
+
+describe('foto rujukan tokoh nyata', () => {
+  const ki = konsep('narasi-inggit-garnasih-part-1');
+  const si = daftarSlot(ki);
+  const berkas = (nama) => ({ folder: 'ilustrasi', nama, mtimeMs: 1 });
+  const cocok = (nama) => cocokkan([berkas(nama)], si, {})[0];
+  it('satu slot per baris Foto rujukan, nama baku dikenali', () => {
+    const s = si.find((x) => x.id === 'rujukan-inggit-garnasih-1920-an');
+    assert.ok(s && s.jenis === 'rujukan' && s.dasarNama === 'rujukan-inggit-garnasih-1920-an');
+    assert.ok(si.find((x) => x.id === 'rujukan-soekarno-1920-an'));
+    assert.equal(si.find((x) => x.id === 'rujukan-gerbang-sukamiskin'), undefined);
+    assert.ok(polaBaku('ilustrasi').test('rujukan-soekarno-1920-an.jpg'));
+  });
+  it('unduhan Commons dicocokkan lewat judulnya', () => {
+    const u = cocok('Koleksi_Foto_Inggit_Garnasih_(umur_25_&_70_tahun).jpg');
+    assert.equal(u.slot, 'rujukan-inggit-garnasih-1920-an');
+    assert.equal(u.keyakinan, 'yakin');
+    assert.equal(cocok('Inggit_Garnasih,_Soekarno_dan_keluarga.jpg').slot, 'rujukan-soekarno-1920-an');
+  });
+  it('kata foto dan nama tokoh ke rujukan, nama tokoh saja tetap ke lembar', () => {
+    assert.equal(cocok('foto soekarno.jpg').slot, 'rujukan-soekarno-1920-an');
+    assert.equal(cocok('soekarno baru.png').slot, 'lembar-soekarno-1920-an');
+  });
+});

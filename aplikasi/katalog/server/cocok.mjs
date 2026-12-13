@@ -34,6 +34,20 @@ export function daftarSlot(k) {
   for (const l of k?.lembarKarakter || []) {
     const s = slugNama(l.nama);
     slot.push({ id: `lembar-${s}`, folder: 'ilustrasi', jenis: 'lembar', label: `Lembar ${l.nama}`, teks: l.prompt || l.nama, durasiPerkiraan: null, dasarNama: `lembar-${s}` });
+    // Foto rujukan tokoh nyata: satu slot per baris "Foto rujukan:" (rujukan-<tokoh>, rujukan-<tokoh>-2, ...).
+    (l.rujukan || []).forEach((r, i) => {
+      const id = `rujukan-${s}${i ? `-${i + 1}` : ''}`;
+      slot.push({
+        id,
+        folder: 'ilustrasi',
+        jenis: 'rujukan',
+        label: `Foto rujukan ${l.nama}${l.rujukan.length > 1 ? ` ${i + 1}` : ''}`,
+        teks: r.judul || l.nama,
+        tokoh: l.nama,
+        durasiPerkiraan: null,
+        dasarNama: id,
+      });
+    });
   }
   for (const n of Object.keys(k?.namaBabak || {})) {
     const dalam = adegan.filter((a) => String(a.babak) === String(n) && a.narasi && !a.bunyiKunci);
@@ -100,7 +114,7 @@ export function daftarSlot(k) {
 
 const MEDIA = '(png|jpe?g|webp|mp4|webm|mov|m4v|mp3|wav|m4a|ogg|flac|aac)';
 const POLA = {
-  ilustrasi: `(adegan-\\d{2}|sampul|lembar-[a-z0-9-]+)`,
+  ilustrasi: `(adegan-\\d{2}|sampul|lembar-[a-z0-9-]+|rujukan-[a-z0-9-]+)`,
   narasi: `(babak-\\d+(-[ab])?|adegan-\\d{2})`,
   'narasi/dialog': `adegan-\\d{2}-\\d+`,
   musik: `cue-\\d+(-[a-z0-9-]+)?`,
@@ -149,6 +163,9 @@ function petunjukIlustrasi(b, slot) {
   const kw = /(?<![a-z])(?:adegan|scene|slide|frame|shot)[\s-]*0*(\d{1,2})(?!\d)/.exec(nama);
   if (kw) return hasil(Number(kw[1]), 'kata kunci');
   const tk = himpunan(nama);
+  // Foto rujukan dicek sebelum lembar: nama tokoh muncul di keduanya.
+  const rujukan = petunjukRujukan(nama, tk, slot);
+  if (rujukan) return rujukan;
   const tokoh = slot
     .filter((s) => s.jenis === 'lembar')
     .map((s) => ({ s, t: token(s.label.replace(/^Lembar /, '')).filter((w) => !/^\d+$/.test(w)) }))
@@ -169,6 +186,31 @@ function petunjukIlustrasi(b, slot) {
       : { slot: null, keyakinan: 'cek', alasan: `angka ${n} di nama, tetapi konsep tidak punya adegan ${n}` };
   }
   return null;
+}
+
+/**
+ * Foto rujukan tokoh nyata: nama berkas cocok dengan judul sumbernya (unduhan Commons memakai judul berkas),
+ * atau memuat kata rujukan/foto/photo/reference bersama nama tokoh.
+ */
+function petunjukRujukan(nama, tk, slot) {
+  const calon = slot.filter((s) => s.jenis === 'rujukan');
+  if (!calon.length) return null;
+  const t = terbaik(calon.map((s) => ({ slot: s, skor: dice(tk, himpunan(s.teks)) })));
+  if (t) {
+    return t.jelas
+      ? { slot: t.slot.id, keyakinan: 'yakin', alasan: `nama berkas cocok dengan judul foto rujukan (${Math.round(t.skor * 100)}%)` }
+      : { slot: t.slot.id, keyakinan: 'cek', alasan: 'nama berkas cocok dengan lebih dari satu foto rujukan' };
+  }
+  if (!/\b(rujukan|referensi|reference|ref|foto|photo|potret|portrait|commons|wikimedia)\b/.test(nama)) return null;
+  const tokoh = calon
+    .map((s) => ({ s, t: token(s.tokoh.replace(/\(.*?\)/g, '')).filter((w) => !/^\d+$/.test(w)) }))
+    .filter((x) => x.t.length && x.t.some((w) => tk.has(w)));
+  if (!tokoh.length) return null;
+  const nama1 = new Set(tokoh.map((x) => x.s.tokoh));
+  // Tokoh dengan beberapa foto: slot pertama yang dipilih, Rafi bisa memindahkannya.
+  return nama1.size === 1
+    ? { slot: tokoh[0].s.id, keyakinan: tokoh.length === 1 ? 'yakin' : 'cek', alasan: `kata foto atau rujukan dan nama tokoh ${[...nama1][0]} di nama` }
+    : { slot: tokoh[0].s.id, keyakinan: 'cek', alasan: 'kata foto atau rujukan dengan lebih dari satu nama tokoh' };
 }
 
 function petunjukNarasi(b, slot) {
