@@ -5,6 +5,7 @@
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { muatRegistri, AKAR as AKAR_REPO } from '../kanal/index.mjs';
+import { kumpulkanFotoRujukan } from './rujukan.mjs';
 
 // Varian kontrak per kanal dari kanal.json `kontrak` (varian "pov" atau "episode", awalan judul dokumen).
 let REGISTRI = { kanal: [] };
@@ -401,7 +402,11 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
           if (/^\*\*0[A-Z] · /.test(b.isi[i])) penyesuaian.push(`Label lama lembar karakter "${b.isi[i]}" dibaca sebagai nama tokoh.`);
           const k = blokKodeSetelah(b.isi, i);
           if (!k) masalah.push(`Lembar karakter ${m[1]} tanpa blok kode.`);
-          else lembarKarakter.push({ nama: m[1].trim(), prompt: k.isi.trim() });
+          else {
+            // Baris "Foto rujukan: ..." tepat di bawah blok kode, sebelum label atau judul berikutnya.
+            const { rujukan, tanpaPotret } = kumpulkanFotoRujukan(b.isi.slice(k.akhir + 1));
+            lembarKarakter.push({ nama: m[1].trim(), prompt: k.isi.trim(), rujukan, tanpaPotret });
+          }
           continue;
         }
         if (malam && /^\*\*Sampul · Adegan dasar:\*\*\s*$/.test(b.isi[i])) {

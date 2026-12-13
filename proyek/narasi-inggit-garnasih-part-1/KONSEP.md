@@ -141,13 +141,14 @@ Character reference sheet of Inggit Garnasih (1920-an).
 Inggit Garnasih, a Sundanese woman in her mid-thirties to early forties in 1920s Bandung, the keeper of a modest boarding house and wife of a young nationalist. Medium height, slender but sturdy build, warm light-brown skin. Oval face with high cheekbones, strong dark arched eyebrows, large dark almond-shaped eyes, a straight nose and full lips; a calm, intelligent, determined expression. Glossy black hair parted in the middle and pulled back smoothly into a low round bun at the nape. She wears a fitted long-sleeved Sundanese kebaya of thin cotton printed with small dark floral sprigs on a muted ochre ground, fastened at the front with three small plain brooches; an ankle-length wrapped batik sinjang in brown and indigo with small scattered flower motifs and no diagonal bands; a narrow plain cream selendang over one shoulder; simple dark leather slippers. Small plain gold stud earrings. Upright posture with shoulders back, hands usually busy, quick and decisive movements.
 Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of her face, and one detail panel of the small floral kebaya print, the three plain brooches and the batik sinjang pattern, on a plain light background.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1920s Sundanese town dress in Bandung, Dutch East Indies.
+Use the uploaded photograph only as a reference for her face shape, brows and hairstyle, not for the pose or photographic style.
 Avoid parang batik motif, diagonal batik bands, headscarf, modern lace or sequined kebaya, heavy makeup, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-Referensi opsional: foto domain publik "Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)" di Wikimedia Commons. Bila diunggah, tambahkan kalimat ini sebelum baris Avoid: "Use the uploaded photograph only as a reference for her face shape, brows and hairstyle, not for the pose or photographic style."
+Foto rujukan: [Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)](https://commons.wikimedia.org/wiki/File:Koleksi_Foto_Inggit_Garnasih_(umur_25_%26_70_tahun).jpg) · domain publik (Disparbud Jawa Barat) · bentuk wajah, alis, dan tatanan rambut
 
 **Lembar karakter · Soekarno (1920-an)**
 
@@ -156,13 +157,14 @@ Character reference sheet of Soekarno (1920-an).
 Soekarno, a Javanese man in his early to late twenties in 1920s Bandung, an engineering student and young nationalist leader. Tall for his time, slim and upright. Light-brown skin, oval face with a high forehead, thick straight dark eyebrows, deep-set dark eyes, a straight nose and full lips, clean-shaven. Black hair combed back neatly under a black velvet peci cap. He wears a white cotton drill suit: a single-breasted white jacket with notched lapels, a white shirt, a slim dark tie, white trousers and black leather shoes. Often carries books or a slim leather case. Confident posture, chin slightly lifted, expressive hand gestures when he speaks.
 Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of his face, and one detail panel of the black velvet peci, the jacket lapels and the slim leather case, on a plain light background.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1920s Indonesian nationalist student dress in Bandung, Dutch East Indies.
+Use the uploaded photograph only as a reference for his face and the cut of the white suit and peci, not for the pose or photographic style.
 Avoid moustache, glasses, sunglasses, military uniform, medals, baton, older or heavier face, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-Referensi opsional: foto domain publik "Inggit Garnasih, Soekarno dan keluarga" (BPNB Jawa Barat) di Wikimedia Commons, dengan kalimat "Use the uploaded photograph only as a reference for his face and the cut of the white suit and peci, not for the pose or photographic style."
+Foto rujukan: [Inggit Garnasih, Soekarno dan keluarga](https://commons.wikimedia.org/wiki/File:Inggit_Garnasih,_Soekarno_dan_keluarga.jpg) · domain publik (BPNB Jawa Barat) · wajah, potongan setelan putih, dan peci
 
 **Lembar karakter · Gerbang Sukamiskin**
 

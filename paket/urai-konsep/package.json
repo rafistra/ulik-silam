@@ -5,6 +5,6 @@
   "description": "Pengurai KONSEP.md Ulik Silam dan Ulik Malam (Kontrak v1 sampai v1.5 + ekstensi Ulik Malam)",
   "type": "module",
   "main": "index.mjs",
-  "exports": { ".": "./index.mjs", "./flow": "./flow.mjs" },
+  "exports": { ".": "./index.mjs", "./flow": "./flow.mjs", "./rujukan": "./rujukan.mjs" },
   "bin": { "urai-konsep": "./cli.mjs" }
 }

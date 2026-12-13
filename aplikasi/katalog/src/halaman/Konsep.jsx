@@ -560,6 +560,7 @@ function Lembar({ data }) {
             </>
           )}
         </p>
+        <FotoRujukan l={l} />
         <pre className="prompt">{l.prompt}</pre>
         <div>
           <Salin teks={l.prompt} label="Salin prompt" />
@@ -567,6 +568,43 @@ function Lembar({ data }) {
       </div>
     </div>
   ));
+}
+
+/** Foto rujukan tokoh nyata (baris "Foto rujukan:" di bawah prompt lembar): diunggah ke Gemini atau Flow bersama prompt lembar. */
+function FotoRujukan({ l }) {
+  const daftar = l.rujukan || [];
+  if (!daftar.length) {
+    return l.tanpaPotret ? <p className="kecil redup">Foto rujukan: tidak ada potret yang bisa dipakai; wajah rekaan.</p> : null;
+  }
+  return (
+    <div className="rujukan">
+      <p className="kecil">
+        <b>Foto rujukan.</b> Simpan di folder aset proyek dengan nama berkas di bawah, lalu unggah ke Gemini atau Flow bersama prompt lembar ini. Hanya acuan wajah dan busana, bukan pose atau gaya foto.
+      </p>
+      <div className="rujukan-daftar">
+        {daftar.map((r) => (
+          <div key={r.berkas} className="rujukan-item">
+            <div className="gbr-kecil">
+              {r.gambar ? (
+                <a href={r.gambar} target="_blank" rel="noreferrer" style={{ display: 'contents' }}>
+                  <img src={r.gambar} alt={`Foto rujukan ${l.nama}`} loading="lazy" />
+                </a>
+              ) : (
+                <span>belum ada</span>
+              )}
+            </div>
+            <div className="kecil" style={{ minWidth: 0 }}>
+              <div>{r.url ? <a href={r.url} target="_blank" rel="noreferrer">{r.judul}</a> : r.judul}</div>
+              {(r.lisensi || r.unsur) && <div className="redup">{[r.lisensi, r.unsur].filter(Boolean).join(' · ')}</div>}
+              <div className="redup">
+                Berkas: <code>{r.berkas}</code> {r.gambar ? <span className="status-ada">ada</span> : <span className="status-kurang">belum ada</span>}
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
 }
 
 // ---------- Audio ----------

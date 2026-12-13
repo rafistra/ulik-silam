@@ -327,6 +327,18 @@ function Prompt({ c, aset, pilih }) {
       {lembar.map((l) => (
         <div key={l.nama} className="blok">
           <h2 className="label">Lembar karakter · {l.nama}</h2>
+          {l.rujukan?.length > 0 && (
+            <div className="rujukan kecil">
+              <b>Foto rujukan</b> (unggah bersama prompt lembar ini; acuan wajah dan busana saja):
+              {l.rujukan.map((r, i) => (
+                <div key={i}>
+                  {r.url ? <a href={r.url} target="_blank" rel="noreferrer">{r.judul}</a> : r.judul}
+                  {(r.lisensi || r.unsur) && <span className="redup"> · {[r.lisensi, r.unsur].filter(Boolean).join(' · ')}</span>}
+                </div>
+              ))}
+            </div>
+          )}
+          {l.tanpaPotret && <p className="kecil redup">Foto rujukan: tidak ada potret yang bisa dipakai; wajah rekaan.</p>}
           <pre className="prompt">{l.prompt}</pre>
           <div>
             <Salin teks={l.prompt} label="Salin prompt" />

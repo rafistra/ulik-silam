@@ -2,7 +2,7 @@
 """Panen aset pakai ulang dari KONSEP.md proyek ke pustaka/ sebagai kartu berstatus draf.
 
 Yang dipanen:
-- tokoh: setiap lembar karakter (prompt, deskripsi baku, catatan akurasi visual, dan gambar ilustrasi/lembar-<nama>.* atau ilustrasi/lembar/<nama>.* bila ada; nama dicocokkan tanpa spasi, tanda hubung, dan huruf besar);
+- tokoh: setiap lembar karakter (prompt, deskripsi baku, catatan akurasi visual, baris Foto rujukan, gambar ilustrasi/lembar-<nama>.* atau ilustrasi/lembar/<nama>.*, dan foto rujukan ilustrasi/rujukan-<nama>.* bila ada; nama dicocokkan tanpa spasi, tanda hubung, dan huruf besar);
 - musik: setiap cue Suno (Style of Music, Exclude Styles, suasana) beserta berkas cue-nya bila ada;
 - sfx: setiap efek suara yang berkasnya ada (bunyi, kata kunci, prompt generator).
 
@@ -148,6 +148,44 @@ def cari_lembar(folder, nama):
     return None, sisa
 
 
+def urai_foto_rujukan(sisa_md):
+    """Baris "Foto rujukan: [judul](url) · lisensi · unsur" tepat di bawah blok kode lembar, sampai label atau judul
+    berikutnya. "Foto rujukan: tidak ada (...)" dilewati. Sama dengan paket/urai-konsep/rujukan.mjs."""
+    hasil = []
+    for b in sisa_md.split("\n")[1:]:
+        if b.startswith("**") or re.match(r"#+ ", b):
+            break
+        m = re.match(r"\s*(?:[-*]\s+)?Foto rujukan:\s*(.+?)\s*$", b, re.I)
+        if not m or re.match(r"tidak ada\b", m.group(1), re.I):
+            continue
+        kepala, *sisa = re.split(r"\s+·\s+", m.group(1))
+        t = re.match(r"^\[(.+?)\]\((\S+?)\)$", kepala)
+        r = {"judul": (t.group(1) if t else kepala).strip('"').strip()}
+        if t:
+            r["url"] = t.group(2)
+        if sisa:
+            r["lisensi"] = sisa[0].strip()
+        if len(sisa) > 1:
+            r["unsur"] = " · ".join(sisa[1:]).strip()
+        hasil.append(r)
+    return hasil
+
+
+def cari_rujukan(folder, nama):
+    """Foto rujukan tokoh nyata: ilustrasi/rujukan-<nama>.* dan rujukan-<nama>-2.*, dst."""
+    hasil = []
+    for c in ("public/ilustrasi", "ilustrasi"):
+        d = os.path.join(folder or "", c)
+        if not folder or not os.path.isdir(d):
+            continue
+        for f in sorted(os.listdir(d)):
+            if re.match(rf"rujukan-{re.escape(slug(nama, 60))}(-\d+)?\.(png|jpe?g|webp)$", f, re.I):
+                hasil.append(f"{c}/{f}")
+        if hasil:
+            break
+    return hasil
+
+
 SIDIK = None
 
 
@@ -202,6 +240,7 @@ def panen(slug_proyek):
     # Catatan boleh ada di antara judul lembar dan blok prompt, mis. "Sudah ada di pustaka (`sumirah-1978`, ...)".
     for m in re.finditer(r"^\*\*(?:Lembar karakter · |0[A-Z] · )([^*\n]+?)\*\*[ \t]*\n((?:(?!```|\*\*)[^\n]*\n)*?)```[a-z]*\n(.*?)```", md, re.M | re.S):
         nama, catatan, prompt = m.group(1).strip(), m.group(2), m.group(3).strip()
+        rujukan = urai_foto_rujukan(md[m.end():])
         ulang = re.search(r"(?i)sudah ada di pustaka \(`([^`]+)`", catatan)
         baris = prompt.split("\n")
         deskripsi = baris[1] if len(baris) > 1 and baris[0].lower().startswith("character reference sheet") else ""
@@ -220,12 +259,18 @@ def panen(slug_proyek):
             if akhir not in id_:
                 id_ += "-" + akhir
         gambar, sisa = cari_lembar(lama, nama)
+        foto = cari_rujukan(lama, nama)
         k = {
             "jenis": "tokoh", "id": id_,
             "judul": nama, "era": era, "wilayah": wilayah, "tokoh": [nama],
             "file": [os.path.basename(gambar)] if gambar else [], "alat": "Gemini", "akurasi": ak,
             "_prompt": prompt, "_deskripsi": deskripsi,
         }
+        if rujukan:
+            k["rujukan"] = rujukan
+        if foto:
+            k["file"] += [os.path.basename(f) for f in foto]
+            k["_asal_rujukan"] = foto
         if ulang:
             k["_pakai_ulang"] = ("tokoh", ulang.group(1))
         elif gambar:
@@ -336,12 +381,15 @@ def daftarkan(k):
         k["id"] = f"{k['id']}-{akhiran(k)}"
         return daftarkan(k)
     kartu = {"id": k["id"], "jenis": k["jenis"], "judul": k["judul"], "versi": 1, "status": "draf"}
-    for f in ("era", "wilayah", "tokoh", "file", "alat", "akurasi", "lisensi"):
+    for f in ("era", "wilayah", "tokoh", "file", "alat", "akurasi", "rujukan", "lisensi"):
         if k.get(f):
             kartu[f] = k[f]
     kartu.setdefault("file", [])
-    if k.get("_asal"):
-        kartu["asal"] = [{"proyek": k["_proyek"], "berkas": k["_asal"]}]
+    asal = [k["_asal"]] if k.get("_asal") else []
+    if not k.get("_pakai_ulang"):
+        asal += k.get("_asal_rujukan", [])
+    if asal:
+        kartu["asal"] = [{"proyek": k["_proyek"], "berkas": b} for b in asal]
     kartu["dipakai_di"] = [k["_proyek"]]
     if k.get("catatan"):
         kartu["catatan"] = k["catatan"]

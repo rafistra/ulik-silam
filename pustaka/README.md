@@ -28,3 +28,4 @@ Huruf kecil, dipisah tanda hubung: `<subjek>-<era atau tahun>[-<detail>]`, misal
 - Lembar yang direvisi disimpan sebagai versi baru (`versi` naik), supaya proyek lama tetap memakai versi lamanya.
 - Riset dan sumber disalin dari catatan akurasi visual di KONSEP.md proyek asal.
 - Foto arsip wajib punya koleksi dan status lisensi sebelum dipakai.
+- Kartu tokoh nyata menyimpan foto rujukannya (`rujukan-<nama-tokoh>.*` di `file`, sumber dan lisensinya di `rujukan`), supaya proyek berikutnya tidak perlu mencarinya lagi. Foto rujukan hanya acuan wajah dan busana untuk generator, bukan ilustrasi.

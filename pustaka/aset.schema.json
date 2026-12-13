@@ -32,6 +32,20 @@
         }
       }
     },
+    "rujukan": {
+      "type": "array",
+      "description": "Tokoh nyata: foto atau potret sezaman yang diunggah bersama prompt lembar (baris Foto rujukan di KONSEP.md); berkasnya rujukan-<nama-tokoh>.* di daftar file",
+      "items": {
+        "type": "object",
+        "required": ["judul"],
+        "properties": {
+          "judul": { "type": "string" },
+          "url": { "type": "string", "description": "Halaman sumber yang menyebut lisensinya" },
+          "lisensi": { "type": "string" },
+          "unsur": { "type": "string", "description": "Unsur yang diambil, misalnya wajah, alis, dan sanggul" }
+        }
+      }
+    },
     "lisensi": { "type": "string", "description": "Paket Suno, status domain publik foto, atau izin" },
     "koleksi": { "type": "string", "description": "Untuk arsip: lembaga dan nomor koleksi" },
     "asal": {

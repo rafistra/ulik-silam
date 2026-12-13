@@ -221,6 +221,15 @@ export function slugNama(s) {
     .replace(/^-+|-+$/g, '');
 }
 
+/** Semua berkas yang cocok di sumber pertama yang punya: [{ nama, url }]. */
+function semuaDi(sumber, sub, re) {
+  for (const s of sumber) {
+    const f = daftar(path.join(s.akar, sub), re);
+    if (f.length) return f.map((n) => ({ nama: n, url: `${s.url}/${enc(sub)}/${encodeURIComponent(n)}` }));
+  }
+  return [];
+}
+
 function cariDi(sumber, sub, re) {
   for (const s of sumber) {
     const f = daftar(path.join(s.akar, sub), re)[0];
@@ -260,9 +269,12 @@ export function asetProyek(slug, meta, k) {
   }
   const waktuDialog = cariDi(sumber, 'narasi/dialog', /^waktu\.json$/i);
   const lembar = {};
+  const rujukan = {};
   for (const l of k?.lembarKarakter || []) {
     const n = slugNama(l.nama);
     lembar[`lembar-${n}`] = cariDi(sumber, 'ilustrasi', new RegExp(`^lembar-(karakter-)?${n}\\.(png|jpe?g|webp)$`, 'i'));
+    // foto rujukan tokoh nyata: ilustrasi/rujukan-<nama-tokoh>.<ext>, berikutnya rujukan-<nama-tokoh>-2.<ext>, dst.
+    rujukan[n] = semuaDi(sumber, 'ilustrasi', new RegExp(`^rujukan-${n}(-\\d+)?\\.(png|jpe?g|webp)$`, 'i'));
   }
 
   const render = [];
@@ -284,7 +296,7 @@ export function asetProyek(slug, meta, k) {
     sfx: hitung(sfx),
     ...(Object.keys(dialog).length ? { dialog: hitung(dialog) } : {}),
   };
-  return { adegan, babak, musik, sfx, sampul, dialog, waktuDialog, lembar, render, kelengkapan, adaFolder: sumber.length > 0 };
+  return { adegan, babak, musik, sfx, sampul, dialog, waktuDialog, lembar, rujukan, render, kelengkapan, adaFolder: sumber.length > 0 };
 }
 
 /** Merek carousel kanal dengan URL katalog (logo dari /media/merek/<kanal>/logo). */
@@ -606,8 +618,21 @@ export function detailProyek(slug) {
     // gambar lembar karakter di folder aset proyek: ilustrasi/lembar-<nama-tokoh>.<png|jpg|webp>
     const berkasLembar = `lembar-${slugNama(l.nama)}`;
     const gambarProyek = aset.lembar?.[berkasLembar] || null;
+    const nama = slugNama(l.nama);
+    const fileRujukan = aset.rujukan?.[nama] || [];
+    const dasar = (i) => `rujukan-${nama}${i ? `-${i + 1}` : ''}`;
+    const tanpaExt = (f) => f.replace(/\.[^.]+$/, '').toLowerCase();
+    // Setiap baris Foto rujukan mendapat berkas ke-i; berkas lebih yang tidak punya baris tetap ditampilkan.
+    const rujukan = (l.rujukan || []).map((r, i) => {
+      const f = fileRujukan.find((x) => tanpaExt(x.nama) === dasar(i));
+      return { ...r, berkas: `ilustrasi/${f ? f.nama : `${dasar(i)}.jpg`}`, gambar: f?.url || null };
+    });
+    for (const f of fileRujukan) {
+      if (!rujukan.some((r) => r.gambar === f.url)) rujukan.push({ judul: f.nama, url: null, lisensi: null, unsur: null, berkas: `ilustrasi/${f.nama}`, gambar: f.url });
+    }
     return {
       ...l,
+      rujukan,
       berkas: `ilustrasi/${berkasLembar}.png`,
       gambar: gambarProyek,
       kartu: kartu ? { id: kartu.id, status: kartu.status, gambar: kartu.berkas.find((b) => b.ada && GAMBAR.test(b.nama))?.url || null } : null,

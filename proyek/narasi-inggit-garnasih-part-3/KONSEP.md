@@ -154,13 +154,14 @@ Use the uploaded Inggit Garnasih (1930-an) reference image only for her face sha
 Inggit Garnasih in old age, a Sundanese woman from her early seventies to her early nineties, living simply in her own house in Bandung between 1960 and 1984. Small and slightly stooped but alert and dignified. Warm light-brown wrinkled skin, an oval face with high cheekbones, strong arched grey brows and sharp dark eyes, silver-grey wavy hair pulled back into a small low bun. She wears a long-sleeved kebaya printed with small dark floral sprigs, a plain brown batik sinjang with no diagonal bands and a thin cream shawl over her shoulders; simple dark slippers. Small plain gold stud earrings. Calm, upright bearing, slow and deliberate movements, a warm but firm gaze.
 Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of her face, and one detail panel of the floral-sprig kebaya, the cream shawl and the plain brown sinjang, on a plain light background.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate Sundanese older women's dress in Bandung from the 1960s to the early 1980s.
+Use the uploaded photograph only as a reference for her face in old age and the cut of her kebaya, not for the pose or photographic style.
 Avoid parang batik motif, diagonal batik bands, headscarf, walking stick, glasses, heavy makeup, black hair, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-Referensi opsional: foto domain publik "Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)" di Wikimedia Commons, dengan kalimat "Use the uploaded photograph only as a reference for her face in old age and the cut of her kebaya, not for the pose or photographic style."
+Foto rujukan: [Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)](https://commons.wikimedia.org/wiki/File:Koleksi_Foto_Inggit_Garnasih_(umur_25_%26_70_tahun).jpg) · domain publik (Disparbud Jawa Barat) · wajah di usia tua dan potongan kebaya
 
 **Lembar karakter · Rumah Inggit di Ciateul**
 

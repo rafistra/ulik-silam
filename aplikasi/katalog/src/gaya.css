@@ -229,6 +229,11 @@ details summary { cursor: pointer; font-weight: 700; font-size: 13px; color: var
 .lembar { display: grid; grid-template-columns: minmax(160px, 240px) 1fr; gap: 18px; }
 .lembar .gbr { aspect-ratio: 9 / 16; border-radius: 8px; overflow: hidden; background: var(--tanah); display: flex; align-items: center; justify-content: center; color: var(--redup); font-size: 12px; text-align: center; padding: 8px; }
 .lembar .gbr img { width: 100%; height: 100%; object-fit: cover; }
+.rujukan { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; border: 1px solid var(--garis); border-radius: 8px; }
+.rujukan-daftar { display: flex; flex-direction: column; gap: 10px; }
+.rujukan-item { display: grid; grid-template-columns: 72px 1fr; gap: 12px; align-items: start; }
+.rujukan-item .gbr-kecil { width: 72px; aspect-ratio: 3 / 4; border-radius: 6px; overflow: hidden; background: var(--tanah); display: flex; align-items: center; justify-content: center; color: var(--redup); font-size: 11px; text-align: center; }
+.rujukan-item .gbr-kecil img { width: 100%; height: 100%; object-fit: cover; }
 audio { width: 100%; height: 36px; }
 .kotak-ulikan { padding: 28px; border-radius: 20px; border: 2px solid var(--garis); background: var(--naik); display: flex; flex-direction: column; gap: 14px; max-width: 560px; }
 .kotak-ulikan .label { color: var(--pelita); letter-spacing: 0.2em; }

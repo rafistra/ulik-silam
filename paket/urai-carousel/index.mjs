@@ -1,6 +1,8 @@
 // Pengurai CAROUSEL.md (Kontrak CAROUSEL.md v1.2; skill carousel kanal, lihat kanal.json skill.carousel).
 // Mengembalikan data terstruktur untuk katalog dan (kelak) paket/carousel, plus hasil pemeriksaan kontrak.
 
+import { kumpulkanFotoRujukan } from '../urai-konsep/rujukan.mjs';
+
 export const JENIS_SLIDE = ['Sampul', 'Ilustrasi', 'Teks', 'Entri', 'Banding', 'Linimasa', 'Arsip', 'Ulikan', 'Penutup'];
 export const LAPISAN = ['Sejarah', 'Legenda', 'Mitos', 'Rekaan'];
 export const LABEL_ARSIP = ['Foto arsip', 'Lukisan sezaman', 'Peta sezaman', 'Naskah', 'Relief', 'Arca'];
@@ -123,7 +125,7 @@ function uraiPrompt(teks) {
   let m;
   while ((m = re.exec(teks || ''))) {
     const isi = m[5].replace(/\n$/, '');
-    if (m[2]) lembar.push({ nama: m[2].trim(), prompt: isi });
+    if (m[2]) lembar.push({ nama: m[2].trim(), prompt: isi, ...kumpulkanFotoRujukan(teks.slice(re.lastIndex).split('\n').slice(1)) });
     else ilustrasi.push({ nomor: +m[3], slide: +m[4], prompt: isi });
   }
   return { lembar, ilustrasi };
