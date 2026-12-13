@@ -10,7 +10,7 @@
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
-| Jumlah ilustrasi | 21 (18 adegan + 3 lembar baru: Inggit Garnasih (1930-an), lembar rujukan Rumah Pengasingan Ende dan Rumah Pengasingan Bengkulu); lembar Soekarno (1920-an) dipakai ulang dari Part 1 |
+| Jumlah ilustrasi | 22 (18 adegan + 4 lembar baru: Inggit Garnasih (1930-an), Soekarno (1930-an), lembar rujukan Rumah Pengasingan Ende dan Rumah Pengasingan Bengkulu); lembar Inggit Garnasih (1920-an) dan Soekarno (1920-an) dari Part 1 dipakai sebagai acuan wajah |
 | Lapisan | Sejarah |
 | Latar | Ende dan Bengkulu, masa Hindia Belanda |
 | Format | Narasi, pencerita, Part 2 dari 3 |
@@ -19,7 +19,7 @@
 | Sudut cerita | Dari sudut Inggit: apa saja yang ia korbankan karena memilih ikut ke pembuangan, dibuktikan lewat kenangan Soekarno sendiri dan kajian sejarah |
 | Dipilih karena | Peta seri dari brief yang disetujui; Rafi memilih opsi 1(a): Fatmawati tampil sebagai fakta datar dari kenangan Soekarno, termasuk pamitan 1942, dan hanya digambar dari jauh |
 | Asumsi | Klaim yang hanya bersumber dari otobiografi Soekarno dinaungi satu penanda bingkai di adegan 2 ("Soekarno kelak menuliskan semua ini dalam otobiografinya"), jadi cerita berjalan urut waktu tanpa "kenang" di tiap kalimat. "Toneel" dibaca "tonil" di narasi; ejaan aslinya dipasang di subtitle (2B). Tanggal tiba di Ende dan pindah ke Bengkulu berbeda antarsumber, jadi hanya tahun yang disebut |
-| Versi | v2.2, 2026-12-13 (v1.1: kartu Ulikan dan teks "Bersambung" menyambung ke pembuka Part 3; v2: diperpanjang ke ±2:50 sesuai keputusan seri, 18 adegan: Ende yang menjauhi mereka, lima hari tidur Ibu Amsi, kaki Inggit di pelarian; v2.1: Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 9, 10, 11, 12, 14, 16, 18); v2.2: alur urut waktu dari pembuangan 1934, nisan pindah ke adegan 8, kata "kenang" diganti satu penanda bingkai) |
+| Versi | v2.3, 2026-12-13 (v1.1: kartu Ulikan dan teks "Bersambung" menyambung ke pembuka Part 3; v2: diperpanjang ke ±2:50 sesuai keputusan seri, 18 adegan: Ende yang menjauhi mereka, lima hari tidur Ibu Amsi, kaki Inggit di pelarian; v2.1: Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 9, 10, 11, 12, 14, 16, 18); v2.2: alur urut waktu dari pembuangan 1934, nisan pindah ke adegan 8, kata "kenang" diganti satu penanda bingkai; v2.3: lembar baru Soekarno (1930-an)) |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -45,11 +45,9 @@ Utamakan bidikan sedang dan sedang-lebar dengan wajah di sekitar tengah. Adegan 
 
 Inggit Garnasih, a Sundanese woman in her late forties to early fifties in the 1930s, living in political exile with her husband in Ende, Flores, and later Bengkulu, Sumatra. Medium height, slender and slightly thinner than in her youth, warm light-brown skin. Oval face with high cheekbones, strong dark arched eyebrows, large dark almond-shaped eyes with faint lines at the corners, a straight nose and full lips; a composed, watchful, resilient expression. Black hair with a few thin grey streaks, parted in the middle and pulled back into a low round bun at the nape. She wears a fitted long-sleeved Sundanese kebaya of thin plain cotton in faded muted ochre with no print, fastened at the front with three small plain brooches; an ankle-length wrapped dark brown batik sinjang with a tiny scattered dot pattern and no diagonal bands; a narrow plain cream selendang over one shoulder; simple dark leather slippers. Small plain gold stud earrings. Upright posture, hands often busy with sewing or household work, calm and deliberate movements.
 
-**Soekarno (1920-an)** (dipakai ulang dari Part 1; disalin persis)
+**Soekarno (1930-an)** (lembar baru; wajah diturunkan dari lembar Soekarno (1920-an) Part 1)
 
-Soekarno, a Javanese man in his early to late twenties in 1920s Bandung, an engineering student and young nationalist leader. Tall for his time, slim and upright. Light-brown skin, oval face with a high forehead, thick straight dark eyebrows, deep-set dark eyes, a straight nose and full lips, clean-shaven. Black hair combed back neatly under a black velvet peci cap. He wears a white cotton drill suit: a single-breasted white jacket with notched lapels, a white shirt, a slim dark tie, white trousers and black leather shoes. Often carries books or a slim leather case. Confident posture, chin slightly lifted, expressive hand gestures when he speaks.
-
-Di prompt adegan Part 2, lembar ini dipakai dengan kalimat tambahan bahwa ia kini berusia pertengahan sampai akhir tiga puluhan, wajah sedikit lebih berisi, dan sering hanya berkemeja putih tanpa dasi.
+Soekarno, a Javanese man in his mid-thirties to early forties in 1934–1942, a nationalist leader living in political exile with his wife in Ende, Flores, and later Bengkulu, Sumatra. Tall for his time and upright, slightly fuller in the face and body than in his student years. Light-brown skin, oval face with a high forehead, thick straight dark eyebrows, deep-set dark eyes, a straight nose and full lips, clean-shaven; an alert, intense expression with a trace of tiredness around the eyes. Black hair combed back neatly, usually under a black velvet peci cap. He wears a plain white long-sleeved cotton shirt with an open collar and no tie, sleeves sometimes rolled to the forearm, loose white cotton trousers and simple dark leather shoes; on formal occasions a single-breasted white jacket over the shirt. Often holds a book or a sheaf of papers. Confident upright posture, chin slightly lifted, expressive hand gestures when he speaks.
 
 **Rumah Pengasingan Ende (lembar rujukan)**
 
@@ -135,7 +133,7 @@ Perkiraan durasi (v2.2): 276 kata, 18 adegan; dengan kecepatan suara Citra (elev
 
 ## Prompt ilustrasi untuk Gemini
 
-Cara pakai: pakai lagi gambar lembar **Soekarno (1920-an)** dari Part 1. Buat tiga lembar baru dulu: untuk lembar Inggit, unggah lembar Inggit Garnasih (1920-an) dari Part 1 sebagai acuan wajah. Simpan dengan nama persis seperti labelnya, lalu buat adegan per babak dengan lembar yang disebut di baris "Same ..." setiap prompt. Bila hasilnya tidak vertikal, minta Gemini mengubahnya ke 9:16.
+Cara pakai: buat empat lembar baru dulu. Untuk lembar Inggit dan Soekarno, unggah lembar 1920-an masing-masing dari Part 1 sebagai acuan wajah, bersama foto rujukannya. Simpan dengan nama persis seperti labelnya, lalu buat adegan per babak dengan lembar yang disebut di baris "Same ..." setiap prompt. Bila hasilnya tidak vertikal, minta Gemini mengubahnya ke 9:16.
 
 ### Lembar karakter
 
@@ -182,25 +180,30 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter: Soekarno (1920-an)**: pakai gambar lembar dari Part 1. Prompt lengkapnya ada di `proyek/narasi-inggit-garnasih-part-1/KONSEP.md` dan tidak perlu dibuat ulang.
+**Lembar karakter: Soekarno (1930-an)**
 
 ```
-Character reference sheet of Soekarno (1920-an).
-Soekarno, a Javanese man in his early to late twenties in 1920s Bandung, an engineering student and young nationalist leader. Tall for his time, slim and upright. Light-brown skin, oval face with a high forehead, thick straight dark eyebrows, deep-set dark eyes, a straight nose and full lips, clean-shaven. Black hair combed back neatly under a black velvet peci cap. He wears a white cotton drill suit: a single-breasted white jacket with notched lapels, a white shirt, a slim dark tie, white trousers and black leather shoes. Often carries books or a slim leather case. Confident posture, chin slightly lifted, expressive hand gestures when he speaks.
-Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of his face, and one detail panel of the black velvet peci, the jacket lapels and the slim leather case, on a plain light background.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1920s Indonesian nationalist student dress in Bandung, Dutch East Indies.
-Avoid moustache, glasses, sunglasses, military uniform, medals, baton, older or heavier face, text, labels, watermarks.
+Character reference sheet of Soekarno (1930-an).
+Use the uploaded Soekarno (1920-an) reference image only for his face shape and features; he is now about ten to fifteen years older.
+Soekarno, a Javanese man in his mid-thirties to early forties in 1934–1942, a nationalist leader living in political exile with his wife in Ende, Flores, and later Bengkulu, Sumatra. Tall for his time and upright, slightly fuller in the face and body than in his student years. Light-brown skin, oval face with a high forehead, thick straight dark eyebrows, deep-set dark eyes, a straight nose and full lips, clean-shaven; an alert, intense expression with a trace of tiredness around the eyes. Black hair combed back neatly, usually under a black velvet peci cap. He wears a plain white long-sleeved cotton shirt with an open collar and no tie, sleeves sometimes rolled to the forearm, loose white cotton trousers and simple dark leather shoes; on formal occasions a single-breasted white jacket over the shirt. Often holds a book or a sheaf of papers. Confident upright posture, chin slightly lifted, expressive hand gestures when he speaks.
+Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of his face, and one detail panel of the black velvet peci and the open-collar white shirt, on a plain light background.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1930s Indonesian nationalist dress worn in exile in the Dutch East Indies.
+Use the uploaded photographs only as a reference for his face shape, brows and hairline, not for the pose, clothing or photographic style.
+Avoid moustache, glasses, sunglasses, military uniform, medals, baton, grey hair, heavy jowls, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
+
+Foto rujukan: [Sukarno pada proses PNI, 1930](https://commons.wikimedia.org/wiki/File:1930sukarnoprocestegenpni.jpg); domain publik (PD-old); bentuk wajah dan peci, empat tahun sebelum Ende
+Foto rujukan: [Soekarno met de Japanse premier generaal Hideki Tojo, 1943](https://commons.wikimedia.org/wiki/File:Soekarno_met_de_Japanse_premier_generaal_Hideki_Tojo_-_Nationaal_Archief.jpg); CC0 (Nationaal Archief, Anefo); wajah dan perawakan setahun setelah Bengkulu
 
 ### Babak 1: Ujung Dunia
 
 **Narasi adegan 1 (0:00–0:14):** Tahun 1934, Soekarno dibuang ke Ende, di Pulau Flores. Inggit ikut... bersama anak angkat mereka, dan ibunya, Ibu Amsi... yang tak akan pernah pulang.
 
 ```
-Same character as the Soekarno (1920-an) reference image, now in his early thirties.
+Same character as the Soekarno (1930-an) reference image, now in his early thirties.
 Same character as the Inggit Garnasih (1930-an) reference image.
 Wide high-angle shot over the sea at the harbour of Ende, Flores, in 1934, at hot midday. Foreground: blue-green water and the foam of oars. Middle ground: a wooden rowing boat heading for shore; Soekarno stands at the bow in his white suit and peci, looking guardedly toward the land; Inggit Garnasih sits upright holding the hand of a young girl in a plain cotton dress; beside them sits a small elderly woman with white hair in a bun and a plain dark brown kebaya. Two plainclothes detectives in pale shirts watch from the stern while local rowers of different ages pull the oars; they are different people from Soekarno, with no white suit and no velvet peci. Background: a small single-funnel steamer at anchor, a wooden jetty, low-roofed houses and green hills. Harsh overhead sunlight, seagulls overhead.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of blue-green sea, sand, ochre and wood brown, historically accurate 1930s harbour of Ende, Flores, Dutch East Indies.
@@ -222,7 +225,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
-Same character as the Soekarno (1920-an) reference image, now in his early thirties, in a plain white shirt without jacket or tie.
+Same character as the Soekarno (1930-an) reference image, now in his early thirties, in a plain white shirt without jacket or tie.
 Same building as the Rumah Pengasingan Ende reference image.
 Medium shot at eye level inside the exile house in Ende, Flores, in 1934, on the first night. Foreground: a woven basket full of books, its lid open. Middle ground: Inggit Garnasih stands in the middle of the dark, almost empty room, raising an oil lamp and looking around at the bare walls; her brows knitted, lips half open as if asking a question. Behind her, Soekarno kneels by the basket, lifting out a book and glancing up at her. Background: pale plastered brick walls, a timber post and a closed wooden shutter, nearly no furniture. The oil lamp is the only light, throwing long shadows across the cement floor; the flame flickers.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep brown, ochre and lamp yellow with deep shadows, one oil lamp as the only light source, historically accurate 1934 small house in Flores, Dutch East Indies.
@@ -251,7 +254,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
-Same character as the Soekarno (1920-an) reference image, now in his early thirties, in a plain white shirt and black velvet peci.
+Same character as the Soekarno (1930-an) reference image, now in his early thirties, in a plain white shirt and black velvet peci.
 Medium-wide shot at eye level on a dusty village lane in Ende, Flores, in 1934, at midday. Foreground: the edge of a woven bamboo fence and a wooden doorway where a village woman in a plain dark kebaya pulls the door shut, her face turned away. Middle ground: Inggit Garnasih and Soekarno walk side by side along the lane; Inggit glances toward the closing door, brows slightly drawn together, lips pressed, her hand tightening on the edge of her selendang; Soekarno looks straight ahead. Background: two local men on the bench of a small wooden roadside stall turn their heads away, one rising to leave; low houses with simple roofs and coconut palms. The villagers are different people from Inggit Garnasih and Soekarno: no ochre kebaya, no cream selendang, no velvet peci, no white shirt. Only these adults appear. Harsh midday light casts short shadows, and dust lifts around their feet.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of dusty ochre, sea-washed blue and warm brown in harsh midday light, historically accurate 1930s fishing village in Flores, Dutch East Indies.
 Avoid children, crowds, hostile gestures, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
@@ -265,7 +268,7 @@ Aspect ratio: 9:16
 **Narasi adegan 5 (0:41–0:50):** Di sana Soekarno mendirikan sandiwara, Tonil Kelimutu. Menurut sejarawan Flores, Inggit dan ibunya ikut membantu.
 
 ```
-Same character as the Soekarno (1920-an) reference image, now in his early thirties, in a plain white shirt and black velvet peci.
+Same character as the Soekarno (1930-an) reference image, now in his early thirties, in a plain white shirt and black velvet peci.
 Same character as the Inggit Garnasih (1930-an) reference image.
 Wide shot from a slightly low angle in a yard in Ende, Flores, in the mid-1930s, on a bright moonlit night. Foreground: tree roots and folded costume cloth. Middle ground: six amateur actors, local men of different ages and builds in plain shirts, sarongs and simple headcloths, rehearse under a large tree; one raises his arm mid-declamation, two others laugh. Soekarno stands among them holding a handwritten script and gesturing with energy. The actors are different people from Soekarno, with no velvet peci. At the edge of the frame, small and distant, Inggit Garnasih and a small elderly woman with white hair in a bun arrange costumes and a tray of food. Background: dark village houses. Bluish moonlight and one warm lantern hanging from a branch.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of moon blue, lantern yellow and dark green, historically accurate 1930s village in Flores, Dutch East Indies.
@@ -279,7 +282,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
-Same character as the Soekarno (1920-an) reference image, now in his early thirties, in a plain white shirt, without peci.
+Same character as the Soekarno (1930-an) reference image, now in his early thirties, in a plain white shirt, without peci.
 Same building as the Rumah Pengasingan Ende reference image.
 Medium shot from a slightly high angle in a small bedroom of the exile house in Ende, Flores, in October 1935, at night. Foreground: a low wooden table with an oil lamp and a cup of untouched water. Middle ground: Ibu Amsi, a small, frail elderly Sundanese woman with white hair in a low bun, wearing a plain dark brown kebaya, lies asleep on a wooden bed with her eyes closed and her face calm, her head resting on Soekarno's lap; Soekarno sits at the head of the bed, one hand on her shoulder, looking down at her with worried, tired eyes; Inggit Garnasih sits at the side of the bed holding her mother's hand in both of hers, her eyes red and fixed on her mother's face. Ibu Amsi is a different person from Inggit Garnasih: much older, white hair, no ochre kebaya and no selendang. Only these adults appear. Background: a pale plastered wall and a pulled-back white mosquito net. The single oil lamp throws a small circle of warm light, and its flame trembles.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep brown, lamp amber and shadowed cream, one oil lamp as the only light source, historically accurate 1935 exile house interior in Flores, Dutch East Indies.
@@ -292,7 +295,7 @@ Aspect ratio: 9:16
 **Narasi adegan 7 (0:56–1:04):** Pagi 12 Oktober 1935, Ibu Amsi wafat di pangkuan Soekarno.
 
 ```
-Same character as the Soekarno (1920-an) reference image, now in his early thirties, in a plain white shirt, sarong and black velvet peci.
+Same character as the Soekarno (1930-an) reference image, now in his early thirties, in a plain white shirt, sarong and black velvet peci.
 Same character as the Inggit Garnasih (1930-an) reference image.
 Wide shot from behind at eye level on a narrow footpath through the forest to a village cemetery in Ende, Flores, in October 1935, on an overcast day. Foreground: shrubs and tree roots across the path. Middle ground: a small funeral procession; four men carry a simple wooden bier covered with a plain cloth on their shoulders, Soekarno at the front holding one end; Inggit Garnasih walks behind the bier with her head bowed, her face not visible. Background: a few villagers in plain sarongs and kebaya follow at a distance among dense trees. The bearers and villagers are different people from Soekarno and Inggit Garnasih: no velvet peci on the others, no ochre kebaya. Pale light falls through the leaves under a grey sky, and the edge of the cloth on the bier stirs.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of grey, dark forest green and muted earth brown in pale overcast light, historically accurate 1930s village funeral in Flores, Dutch East Indies.
@@ -336,7 +339,7 @@ Aspect ratio: 9:16
 **Narasi adegan 10 (1:19–1:30):** Lalu malaria nyaris merenggut nyawa Soekarno. Thamrin memprotes, dan tahun 1938 Soekarno dipindah ke Bengkulu.
 
 ```
-Same character as the Soekarno (1920-an) reference image, now in his mid-thirties, without peci, in a plain white undershirt.
+Same character as the Soekarno (1930-an) reference image, now in his mid-thirties, without peci, in a plain white undershirt.
 Same character as the Inggit Garnasih (1930-an) reference image.
 Same building as the Rumah Pengasingan Ende reference image.
 Medium shot from above in a bedroom of the exile house in Ende, Flores, in 1938, at midday. Foreground: a metal basin of water and a folded cloth. Middle ground: Soekarno lies weak on a wooden bed under a pulled-back white mosquito net, shivering beneath a thin blanket, eyes half closed, lips pale, damp hair on his forehead. Inggit Garnasih sits on the edge of the bed wringing out a cloth over the basin, her eyes fixed anxiously on his face, brows drawn together, jaw tight. Background: a half-closed wooden window shutter and a pale plastered wall. No other people. Dim daylight slips through the gaps in the shutter, and the mosquito net sways slightly.
@@ -352,7 +355,7 @@ Aspect ratio: 9:16
 **Narasi adegan 11 (1:30–1:38):** Di Bengkulu, tokoh Muhammadiyah Hassan Din meminta Soekarno mengajar. Salah satu muridnya: putri Hassan Din, Fatmawati.
 
 ```
-Same character as the Soekarno (1920-an) reference image, now in his late thirties, in a white jacket without tie and black velvet peci.
+Same character as the Soekarno (1930-an) reference image, now in his late thirties, in a white jacket without tie and black velvet peci.
 Medium-wide shot from the back of a classroom at a Muhammadiyah school in Bengkulu, Sumatra, in 1938, in the morning. Foreground: the backs of pupils on long wooden benches, boys in peci and girls in simple headscarves, none singled out. Middle ground: Soekarno stands at a black chalkboard, teaching with one hand raised, eyebrows lifted and face animated. In the doorway stands Hassan Din, a middle-aged Malay man with a short moustache, in a dark jacket, sarong and black peci, arms folded, nodding slightly; he and the pupils are different people from Soekarno, with no white jacket. Background: faint illegible chalk marks and tall side windows. Morning light from the windows, chalk dust floating in the beam.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of golden morning light, cream and dark brown, historically accurate 1938 religious school in Bengkulu, Dutch East Indies.
 Avoid readable writing on the board, faces of the pupils, any pupil in focus, modern school uniforms, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
@@ -398,7 +401,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 **Narasi adegan 14 (1:56–2:06):** Soekarno ingin anak... dan Inggit tak bisa melahirkan. Padahal Soekarno sendiri berkata: "Selama ini kau jadi tulang punggungku."
 
 ```
-Same character as the Soekarno (1920-an) reference image, now in his late thirties, in a plain white shirt without peci.
+Same character as the Soekarno (1930-an) reference image, now in his late thirties, in a plain white shirt without peci.
 Same character as the Inggit Garnasih (1930-an) reference image.
 Same building as the Rumah Pengasingan Bengkulu reference image.
 Medium shot at eye level in the main room of the exile house in Bengkulu, Sumatra, around 1941, at night. Foreground: the end of a wooden table with two untouched cups of cold tea. Middle ground: Soekarno and Inggit Garnasih sit facing each other across the table; Soekarno leans forward, speaking earnestly with one open hand extended; Inggit turns her face to the side, lips closed, chin raised, eyes lowered and steady. No other people. Background: a pale wall, a tall wooden cupboard and a louvered shutter. A single oil lamp with a glass chimney stands on the table, and their two long shadows fall apart from each other on the wall.
@@ -414,7 +417,7 @@ Aspect ratio: 9:16
 **Narasi adegan 15 (2:06–2:18):** Tahun 1942, Jepang mendarat di Sumatra. Belanda membakar persediaan bensin... dan mengungsikan Soekarno dan Inggit ke arah Padang.
 
 ```
-Same character as the Soekarno (1920-an) reference image, now in his early forties, in a white shirt and black velvet peci.
+Same character as the Soekarno (1930-an) reference image, now in his early forties, in a white shirt and black velvet peci.
 Same character as the Inggit Garnasih (1930-an) reference image.
 Wide shot from a low angle on a dirt lane behind the exile house in Bengkulu, Sumatra, in 1942, at midnight. Foreground: dark shrubs and overgrown grass. Middle ground: a black early-1940s pick-up truck hidden behind the shrubs; Soekarno and Inggit Garnasih hurry toward it carrying two small suitcases, their faces tense and lit orange by distant fire; Inggit holds her selendang against the wind. Four colonial policemen in plain dark uniforms with no readable insignia escort them, one pointing urgently down the road. The policemen are different people from Soekarno: no white shirt and no velvet peci. Background: the sky over Bengkulu glowing orange from burning fuel stores, with thick black smoke rolling upward.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of night black, fire orange and smoky grey with strong contrast, historically accurate 1942 colonial town in Bengkulu, Dutch East Indies.
@@ -428,7 +431,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
-Same character as the Soekarno (1920-an) reference image, now in his early forties, in a white shirt with sleeves rolled and black velvet peci.
+Same character as the Soekarno (1930-an) reference image, now in his early forties, in a white shirt with sleeves rolled and black velvet peci.
 Wide side view of a muddy dirt road through dense forest near Muko-Muko, Sumatra, in 1942, on a misty morning. Foreground: mud puddles and wheel ruts. Middle ground: a two-wheeled wooden cart pulled slowly by a pair of oxen, loaded with sacks of rice and tins; Inggit Garnasih sits upright on the cart among the sacks, looking straight ahead, her face tired but composed; Soekarno walks beside the cart with one hand on its side. Three armed escorts in plain dark uniforms walk ahead and behind, rifles slung on their shoulders and pistols in holsters. The escorts are different people from Soekarno: no velvet peci. Background: tall forest and a muddy river crossing. Pale morning light through the mist; mud splashes from the cart wheel.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of mud brown, misty grey and deep green in pale morning light, historically accurate 1942 forest road in Sumatra, Dutch East Indies.
 Avoid modern vehicles, asphalt, violence, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
@@ -441,7 +444,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
-Same character as the Soekarno (1920-an) reference image, now in his early forties, in a white shirt with rolled sleeves, without peci.
+Same character as the Soekarno (1930-an) reference image, now in his early forties, in a white shirt with rolled sleeves, without peci.
 Medium shot from a low angle inside a small stilt hut of a forest hunter on the west coast of Sumatra in 1942, at night. Foreground: Inggit Garnasih's bare feet in worn open sandals at the edge of a coarse woven mat, the skin scratched and swollen. Middle ground: Soekarno lies stretched out on the same mat, propped on one elbow, his eyes half open and turned toward the dark doorway; Inggit Garnasih lies on the mat with her head resting on his thigh, eyes closed, her face exhausted but peaceful, one hand still holding the edge of her selendang. Background: a gap in the bamboo wall showing dense black forest and a sliver of moon; a gecko on the thatched roof beam. No other people. Pale blue moonlight falls through the gaps in the walls in thin stripes.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of night blue, moon silver and dark earth brown, historically accurate 1942 forest hut in Sumatra, Dutch East Indies.
 Avoid blood, open wounds, wild animals inside the hut, other people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
@@ -453,7 +456,7 @@ Aspect ratio: 9:16
 **Narasi adegan 18 (2:35–2:44):** Sebelum berangkat, Soekarno sempat pamit lima menit... kepada Fatmawati, yang tetap tinggal di Bengkulu.
 
 ```
-Same character as the Soekarno (1920-an) reference image, now in his early forties, in a white shirt and black velvet peci.
+Same character as the Soekarno (1930-an) reference image, now in his early forties, in a white shirt and black velvet peci.
 Medium shot from behind on the steps of a simple wooden house on stilts in Bengkulu, Sumatra, in 1942, at night. Foreground: the wooden steps of the veranda. Middle ground: Soekarno seen from behind, standing before a half-open door with one hand reaching out; his shoulders tense, his weight leaning forward, his face not visible. Background: inside the house, several family members appear only as dark faceless silhouettes against the warm light of a hanging oil lamp; no face is visible. The moment feels hurried and silent. Yellow lamplight spills through the door onto the steps, and a faint orange glow lights the distant sky.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of night black, lamp yellow and faint fire orange, historically accurate 1942 wooden house in Bengkulu, Dutch East Indies.
 Avoid faces on the silhouettes, an embrace, a couple shown together, his face, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
@@ -771,6 +774,8 @@ Foto Inggit dan Soekarno masa 1930-an yang bisa dibuka hitam-putih, jadi semua w
 | Lembar | Inggit Garnasih (1930-an) | Wajah | Wajah lembar Part 1, ditua kira-kira lima belas tahun, sedikit uban | Foto "Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)", Wikimedia Commons (A); usia sekitar 46–54 tahun pada 1934–1942 (Inggit lahir 1888, Nirdi (B)) | Tafsir |
 | Lembar | Inggit Garnasih (1930-an) | Kebaya | Kebaya Sunda polos oker pudar, tanpa motif, tiga bros | Bentuk dari lembar Part 1 (Russanti 2007, B); kebaya polos menggambarkan hidup sederhana di pembuangan dan ia menjahit kebayanya sendiri (Adams hlm. 72, A) | Tafsir; warna Rekaan |
 | Lembar | Inggit Garnasih (1930-an) | Sinjang dan selendang | Sinjang batik cokelat tua bermotif titik kecil; selendang krem | Tidak ada sumber; selendang krem jadi pembeda dari figuran | Rekaan |
+| Lembar | Soekarno (1930-an) | Wajah | Wajah lembar Part 1, ditua sepuluh sampai lima belas tahun, sedikit lebih berisi, tanpa kumis | Foto proses PNI 1930 (PD-old) dan foto bersama Tojo 1943 (Nationaal Archief, CC0), Wikimedia Commons (A); Soekarno lahir 1901, jadi berusia 33–41 tahun pada 1934–1942 | Tafsir; isi foto belum dicek mata, periksa saat mengunggah |
+| Lembar | Soekarno (1930-an) | Busana | Kemeja putih polos tanpa dasi, celana putih, peci beludru hitam; jas putih untuk acara resmi | Diturunkan dari busana lembar Part 1 dan foto 1930 dan 1943; tidak ada foto masa Ende dan Bengkulu di Commons | Tafsir |
 | Lembar | Rumah Pengasingan Ende | Bangunan | Rumah satu lantai, dinding bata berplester kapur pucat, tiang kayu ramping, lantai semen, pintu dan daun jendela kayu, sumur | GNFI 2024 mengutip Kemendikbud (C lewat media): dibangun 1927, dinding bata, tiang kayu, lantai semen; CAROUSEL istri-istri Soekarno (riset repo) | Terverifikasi (bahan); tata letak Tafsir |
 | Lembar | Rumah Pengasingan Ende | Atap | Atap perisai rendah, penutup gelap polos | GNFI 2024 (D): atap seng masa kini; RMOL 2013 (D): beratap ilalang pada masa Soekarno | Diperdebatkan; dibuat netral |
 | Lembar | Rumah Pengasingan Bengkulu | Bangunan | Rumah satu lantai ±9 × 18 m, atap limas tinggi, gaya Eropa-Tionghoa, jendela dan pintu kayu tinggi berkisi, beranda depan, halaman luas, sumur timba di belakang | Detik 2024 (D): limas, 9 × 18 m, pemilik pedagang Tionghoa; The Jakarta Post 2014 (D): 9 × 18,5 m, bulu tangkis di halaman | Tafsir (dua sumber D yang saling cocok) |
@@ -807,7 +812,7 @@ Foto Inggit dan Soekarno masa 1930-an yang bisa dibuka hitam-putih, jadi semua w
 
 ## Alur produksi dan checklist
 
-1. **Gemini:** pakai ulang lembar Soekarno (1920-an) dari Part 1. Buat 3 lembar baru (Inggit Garnasih (1930-an) dengan lembar 1920-an sebagai acuan wajah, Rumah Pengasingan Ende, Rumah Pengasingan Bengkulu), lalu 18 adegan per babak dengan lembar yang disebut di setiap prompt. Adegan 1, 9, dan 18 sengaja tanpa wajah; Ibu Amsi di adegan 8 tanpa lembar (deskripsi lengkap di prompt).
+1. **Gemini:** buat 4 lembar baru (Inggit Garnasih (1930-an) dan Soekarno (1930-an), masing-masing dengan lembar 1920-an dari Part 1 sebagai acuan wajah, Rumah Pengasingan Ende, Rumah Pengasingan Bengkulu), lalu 18 adegan per babak dengan lembar yang disebut di setiap prompt. Adegan 7, 8, dan 18 sengaja tanpa wajah; Ibu Amsi di adegan 6 tanpa lembar (deskripsi lengkap di prompt).
 2. **Flow (Frames to Video):** klip 8 dtk untuk adegan 1, 8, 13, dan 18 dari ilustrasi yang sudah disetujui. Tolak klip yang wajahnya bergeser, memunculkan wajah di siluet adegan 18, atau bertanda air.
 3. **ElevenLabs:** voice yang sama dengan Part 1; generate satu blok per babak dari `### Narasi lengkap (ElevenLabs)`, lalu cek lafal "Tonil", "Muko-Muko", dan "Thamrin".
 4. **Suno:** 3 cue, 2 sampai 4 variasi masing-masing.
@@ -817,6 +822,7 @@ Foto Inggit dan Soekarno masa 1930-an yang bisa dibuka hitam-putih, jadi semua w
 Checklist:
 - [ ] Semua ilustrasi vertikal 9:16 dan tanpa tulisan terbaca (nisan, papan tulis, naskah, ukiran ventilasi)
 - [ ] Wajah Inggit konsisten dengan lembar 1930-an dan masih terbaca sebagai Inggit Part 1
+- [ ] Wajah Soekarno konsisten dengan lembar 1930-an: lebih matang dari Part 1, tanpa kumis, tidak beruban
 - [ ] Fatmawati tidak pernah tampil berwajah jelas, tidak pernah berdua dengan Soekarno
 - [ ] Tidak ada tembakan, jenazah yang terlihat, atau ledakan di latar depan
 - [ ] Subtitle adegan 5 memakai "Toneel Kelimutu"
@@ -832,6 +838,7 @@ Checklist:
 | v2 | 2026-12-13 | Diperpanjang ke ±2:50 sesuai keputusan seri: adegan baru 6 (Ende menjauhi mereka, kutipan Inggit), 8 (lima hari tidur Ibu Amsi; adegan 7 lama dipecah), 17 (sandal terbuka dan malam di pondok pemburu); adegan 2 diperjelas ("istri yang dulu menyambut Soekarno keluar dari Sukamiskin", sesuai Adams); tanggal wafat Ibu Amsi dipindah ke adegan 9; target 3:00 maksimum, 18 adegan; cue musik dan SFX disesuaikan | Belum ada aset; ilustrasi dan rekaman memakai nomor baru |
 | v2.1 | 2026-12-13 | Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 9, 10, 11, 12, 14, 16, 18) | Belum ada rekaman; tidak ada aset yang dibuat ulang |
 | v2.2 | 2026-12-13 | Alur urut waktu: dibuka dari pembuangan ke Ende 1934 (hook baru dengan isyarat Ibu Amsi tak akan pulang), nisan dari batu kali pindah ke adegan 8 setelah wafatnya Ibu Amsi; rekap Part 1 dibuang; delapan "kenang Soekarno" diganti satu penanda bingkai di adegan 2; babak 1–3 disusun ulang (Ujung Dunia, Tanah Buangan, Panggung dan Makam); klip baru adegan 1; perkiraan ±2:47 | Belum ada ilustrasi dan rekaman; tidak ada aset yang dibuat ulang |
+| v2.3 | 2026-12-13 | Lembar baru Soekarno (1930-an), usia 33–41, dengan lembar 1920-an Part 1 sebagai acuan wajah dan dua foto rujukan (1930 dan 1943); 13 prompt adegan merujuk lembar baru ini | Belum ada ilustrasi; satu lembar tambahan dibuat sebelum adegan |
 
 ### Pemetaan nomor adegan
 
