@@ -212,14 +212,26 @@ export function RingkasanKonsep({ data }) {
           <span className="label">Kata narasi</span>
           <b>{st.totalKata}</b>
         </div>
-        <div>
-          <span className="label">Perkiraan durasi</span>
-          <b>
-            {/* Varian pov memakai 130–135 kpm; varian episode 125–130 kpm (lebih lambat). */}
-            {mmss((st.perkiraanDetik135 || st.perkiraanDetik130).denganMerek)}–{mmss((st.perkiraanDetik135 ? st.perkiraanDetik130 : st.perkiraanDetik125 || st.perkiraanDetik130).denganMerek)}
-          </b>
-          <span className="redup kecil">maks. {mmss(k.durasiMaksDetik || 180)}</span>
-        </div>
+        {data.perkiraanSuara ? (
+          <div title={`Dihitung dari suku kata ucapan (angka dan tahun dibaca sebagai kata) dengan kecepatan suara proyek. ${data.perkiraanSuara.kecepatan.terukur ? `Kecepatan terukur dari ${data.perkiraanSuara.kecepatan.sampel} rekaman adegan.` : 'Suara ini belum terukur: dipakai kecepatan hati-hati sampai babak pertama direkam.'}`}>
+            <span className="label">Perkiraan durasi</span>
+            <b className={data.perkiraanSuara.detik > data.perkiraanSuara.maks ? 'teks-peringatan' : undefined}>±{mmss(data.perkiraanSuara.detik)}</b>
+            <span className="redup kecil">
+              maks. {mmss(data.perkiraanSuara.maks)}
+              <Pisah />
+              {data.perkiraanSuara.kecepatan.terukur ? `${data.perkiraanSuara.kecepatan.nama}, ±${data.perkiraanSuara.kecepatan.kpm} kpm` : data.perkiraanSuara.kecepatan.sumber}
+            </span>
+          </div>
+        ) : (
+          <div>
+            <span className="label">Perkiraan durasi</span>
+            <b>
+              {/* Varian pov memakai 130–135 kpm; varian episode 125–130 kpm (lebih lambat). */}
+              {mmss((st.perkiraanDetik135 || st.perkiraanDetik130).denganMerek)}–{mmss((st.perkiraanDetik135 ? st.perkiraanDetik130 : st.perkiraanDetik125 || st.perkiraanDetik130).denganMerek)}
+            </b>
+            <span className="redup kecil">maks. {mmss(k.durasiMaksDetik || 180)}</span>
+          </div>
+        )}
         {mt && (
           <div>
             <span className="label">Views TikTok</span>

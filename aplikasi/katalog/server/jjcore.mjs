@@ -248,7 +248,7 @@ export function rencana(k, meta, jenis, nomor, ganti = {}) {
         voice_settings: stab != null ? { stability: stab } : undefined,
         prefix: jenis === 'narasi' ? `babak-${nomor}` : `adegan-${dua(nomor)}`,
       },
-      keluaran: adegan.map((a) => ({ rel: `narasi/adegan-${dua(a.nomor)}`, kata: `narasi/kata/adegan-${dua(a.nomor)}.words.json`, label: `Adegan ${a.nomor}` })),
+      keluaran: adegan.map((a) => ({ rel: `narasi/adegan-${dua(a.nomor)}`, kata: `narasi/kata/adegan-${dua(a.nomor)}.words.json`, label: `Adegan ${a.nomor}`, nomor: a.nomor, teks: teksSuara(a, ganti) })),
       karakter: adegan.reduce((n, a) => n + teksSuara(a, ganti).length, 0),
     };
   }
@@ -457,7 +457,13 @@ export function buatJjcore({ bacaEnv, data, registri, folderAset = null, ambil =
         const d = await c.panggil(r.alat, { ...args, dry_run: true });
         biaya = { tersedia: true, sumber: 'jjcore', kredit: kreditDari(d), rincian: typeof d?.teks === 'string' ? d.teks.slice(0, 600) : JSON.stringify(d).slice(0, 600) };
       } else biaya = { tersedia: true, sumber: 'tarif', ...kreditLokal(r.alat, args, r.karakter || 0) };
-      return { judul: r.judul, alat: r.alat, berkas, karakter: r.karakter || null, detik: r.detik || null, loop: !!r.loop, model: args.model || (r.alat === 'generate_speech' ? 'eleven_v4_turbo' : null), biaya };
+      // Narasi: perkiraan durasi seluruh video dengan kecepatan suara ini, agar kelebihan durasi terlihat sebelum kredit terpakai.
+      let durasi = null;
+      if (r.alat === 'generate_speech') {
+        const p = data.perkiraanSuaraProyek?.(slug, meta, k);
+        if (p) durasi = { detik: p.detik, maks: p.maks, terukur: p.kecepatan.terukur, sampel: p.kecepatan.sampel, kpm: p.kecepatan.kpm, suara: p.kecepatan.nama };
+      }
+      return { judul: r.judul, alat: r.alat, berkas, karakter: r.karakter || null, detik: r.detik || null, loop: !!r.loop, model: args.model || (r.alat === 'generate_speech' ? 'eleven_v4_turbo' : null), biaya, durasi };
     },
 
     /** Jalankan pembuatan sebagai tugas latar; berkas diunduh ke folder aset proyek. */
@@ -521,6 +527,21 @@ export function buatJjcore({ bacaEnv, data, registri, folderAset = null, ambil =
             }
           }
           data.bersihkanSimpanan();
+          // Kecepatan suara: setiap rekaman narasi baru menjadi sampel untuk perkiraan durasi proyek berikutnya.
+          if (r.alat === 'generate_speech' && data.catatKecepatanSuara) {
+            try {
+              const sampel = unduhan
+                .filter((u) => u.kata && u.o.nomor != null)
+                .map((u) => {
+                  const w = JSON.parse(u.kata);
+                  return { adegan: u.o.nomor, teks: w.text || u.o.teks, detik: (w.duration_ms || 0) / 1000 };
+                });
+              const kec = data.catatKecepatanSuara({ voiceId: meta.jjcore_voice_id, voiceNama: meta.jjcore_voice, model: args.model, slug, sampel });
+              if (kec) h.perbarui({ log: `kecepatan suara: ±${kec.kpm} kata per menit dari ${kec.sampel} adegan` });
+            } catch (e) {
+              h.perbarui({ log: `kecepatan suara tidak dicatat: ${e.message}` });
+            }
+          }
           h.perbarui({ log: [...ditulis.map((x) => `ditulis ${x}`), ...dicadangkan.map((x) => `cadangan ${x}`)] });
           h.akhiri('selesai', `${ditulis.filter((x) => !x.endsWith('.json')).length} berkas ditulis${dicadangkan.length ? `, ${dicadangkan.length} berkas lama di _lama/` : ''}`);
         } catch (e) {

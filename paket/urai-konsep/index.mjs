@@ -985,7 +985,7 @@ export function ringkas(hasil) {
   return [
     `Slug ${hasil.slug}, ${hasil.versi}, lapisan ${hasil.lapisan.join(', ')}`,
     `${adegan.length} adegan, ${statistik.jumlahBabak} babak, ${statistik.totalKata} kata, ${lembarKarakter.length} lembar karakter, ${cueMusik.length} cue, ${sfx.length} SFX`,
-    `Perkiraan narasi ${mmss(p1.narasi)}–${mmss(p2.narasi)}, dengan merek ${mmss(p1.denganMerek)}–${mmss(p2.denganMerek)} (maks. ${mmss(hasil.durasiMaksDetik)})`,
+    `Perkiraan kasar (patokan 130–135 kata per menit) ${mmss(p1.narasi)}–${mmss(p2.narasi)}, dengan merek ${mmss(p1.denganMerek)}–${mmss(p2.denganMerek)} (maks. ${mmss(hasil.durasiMaksDetik)})`,
     `Kartu Ulikan: ${ulikan ? ulikan.kata + ' kata' : '-'}`,
     ...[['MASALAH', validasi.masalah], ['PERINGATAN', validasi.peringatan], ['PENYESUAIAN', validasi.penyesuaian]].flatMap(([j, d]) => [`${j}: ${d.length}`, ...d.map((x) => '  - ' + x)]),
   ];

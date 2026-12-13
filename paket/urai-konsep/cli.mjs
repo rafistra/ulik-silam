@@ -8,6 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { uraiKonsep, ringkas } from './index.mjs';
 import { promptFlow } from './flow.mjs';
+import { baca, kecepatanSuara, perkiraanDurasi, ringkasPerkiraan, suaraDariYaml } from './kecepatan.mjs';
 
 const AKAR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const arg = process.argv.slice(2);
@@ -18,6 +19,13 @@ function satu(masuk, keluar, diam = false) {
   if (!diam) {
     if (keluar) console.log(`Ditulis: ${keluar}`);
     ringkas(hasil).forEach((b) => console.log(b));
+    // Perkiraan memakai kecepatan suara proyek (data/kecepatan-suara.json); angka kpm di atas hanya patokan lama.
+    const yaml = path.join(path.dirname(path.resolve(masuk)), 'proyek.yaml');
+    if (fs.existsSync(yaml)) {
+      const s = suaraDariYaml(fs.readFileSync(yaml, 'utf8'));
+      const baris = ringkasPerkiraan(perkiraanDurasi(hasil, kecepatanSuara(baca(AKAR), s.voiceId, s.model)), hasil.durasiMaksDetik);
+      if (baris) console.log(baris);
+    }
   }
   return hasil;
 }

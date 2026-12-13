@@ -111,6 +111,25 @@ function PilihSuara({ data, onTutup }) {
   );
 }
 
+const mmssDurasi = (d) => `${Math.floor(d / 60)}:${String(Math.round(d % 60)).padStart(2, '0')}`;
+/** Perkiraan durasi video dengan kecepatan suara proyek; peringatan bila naskah akan melewati batas. */
+function PerkiraanDurasiNarasi({ d }) {
+  const lebih = d.detik - d.maks;
+  const dasar = d.terukur ? `kecepatan ${d.suara} terukur dari ${d.sampel} adegan, ±${d.kpm} kata per menit` : 'suara ini belum terukur, jadi dipakai kecepatan hati-hati';
+  if (lebih > 0)
+    return (
+      <p className="teks-peringatan">
+        <b>Naskah diperkirakan {mmssDurasi(d.detik)}, lewat {lebih.toFixed(1)} dtk dari batas {mmssDurasi(d.maks)}.</b> Pangkas naskah dulu sebelum merekam, supaya kredit tidak terpakai dua kali ({dasar}).
+      </p>
+    );
+  return (
+    <p className="redup">
+      Perkiraan durasi video ±{mmssDurasi(d.detik)} dari batas {mmssDurasi(d.maks)} ({dasar}).
+      {!d.terukur && ' Rekam satu babak dulu, lalu cek durasinya sebelum babak lain.'}
+    </p>
+  );
+}
+
 /** Tombol "Buat dengan jjcore": minta perkiraan, tampilkan konfirmasi, lalu jalankan sebagai tugas latar. */
 export function TombolJjcore({ data, status, jenis, nomor, label = 'Buat dengan jjcore', perluSuara = false, nonaktif = null }) {
   const tugas = useTugas();
@@ -181,6 +200,7 @@ export function TombolJjcore({ data, status, jenis, nomor, label = 'Buat dengan 
                 ))}
               </ul>
               {ditimpa.length > 0 && <p className="teks-peringatan">{ditimpa.length} berkas yang sudah ada akan diganti.</p>}
+              {p.durasi && <PerkiraanDurasiNarasi d={p.durasi} />}
             </div>
           }
         />

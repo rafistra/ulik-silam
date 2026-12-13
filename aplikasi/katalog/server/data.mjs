@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { uraiKonsep } from '../../../paket/urai-konsep/index.mjs';
 import { uraiCarousel } from '../../../paket/urai-carousel/index.mjs';
 import { rinciValidasi } from '../../../paket/urai-konsep/rincian.mjs';
+import { baca as bacaKecepatan, catat as catatKecepatan, kecepatanSuara, perkiraanDurasi } from '../../../paket/urai-konsep/kecepatan.mjs';
 import { siapkanCarousel, merekCarousel } from '../../../paket/carousel/siapkan.mjs';
 import { cariKanal, kanalBawaan } from './kanal.mjs';
 import { daftarSlot, cocokkan } from './cocok.mjs';
@@ -143,6 +144,16 @@ export function simpanNarasiSuara(slug, nomor, teks, { versi } = {}) {
   }
   return { ok: true, berkas: [`proyek/${slug}/narasi-suara.json`], narasiSuara: urut, versiNarasi: versiBerkas(file) };
 }
+
+// ---------- Perkiraan durasi per suara (data/kecepatan-suara.json) ----------
+/** Perkiraan durasi video dengan kecepatan suara jjcore proyek ini (teks ubahan narasi-suara.json ikut dihitung). */
+export function perkiraanSuaraProyek(slug, meta, k) {
+  const kec = kecepatanSuara(bacaKecepatan(AKAR), meta.jjcore_voice_id, meta.jjcore_model);
+  const p = perkiraanDurasi(k, kec, narasiSuara(slug) || {});
+  return p ? { ...p, maks: k.durasiMaksDetik || 180 } : null;
+}
+/** Catat sampel rekaman narasi jjcore (teks yang dibacakan dan durasinya) ke kecepatan suara bersama. */
+export const catatKecepatanSuara = (isi) => catatKecepatan(AKAR, isi);
 
 // ---------- KONSEP.md (disimpan sementara per mtime) ----------
 const simpanKonsep = new Map();
@@ -664,6 +675,7 @@ export function detailProyek(slug) {
     versi: versiBerkas(path.join(AKAR, 'proyek', slug, 'proyek.yaml')),
     jenis: 'video',
     konsep: k,
+    perkiraanSuara: k ? perkiraanSuaraProyek(slug, meta, k) : null,
     lembar,
     aset,
     catatanGenre: kk ? bagianMentah(kk.teks, 'Catatan genre') : '',
