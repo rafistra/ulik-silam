@@ -55,8 +55,8 @@ Diperbarui: 2026-12-13, 94 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi, pencerita, Part 1 dari 3 | Sejarah | 2026-12-13 | - | - |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
-| narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi, pencerita, Part 1 dari 3 | Sejarah | - | - | - |
 
 ### Tayang
 
