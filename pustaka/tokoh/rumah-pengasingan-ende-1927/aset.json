@@ -1,0 +1,25 @@
+{
+  "id": "rumah-pengasingan-ende-1927",
+  "jenis": "tokoh",
+  "judul": "Rumah Pengasingan Ende",
+  "versi": 1,
+  "status": "draf",
+  "era": "1927",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "tokoh": [
+    "Rumah Pengasingan Ende"
+  ],
+  "file": [
+    "lembar-rumah-pengasingan-ende.jpeg"
+  ],
+  "alat": "Gemini",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "ilustrasi/lembar-rumah-pengasingan-ende.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

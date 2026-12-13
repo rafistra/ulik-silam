@@ -1,0 +1,21 @@
+{
+  "id": "ledakan-jauh-lalu-mesin-mobil-tua-menyala",
+  "jenis": "sfx",
+  "judul": "Ledakan jauh, lalu mesin mobil tua menyala",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "file": [
+    "sfx-10-ledakan-jauh-lalu-mesin-mobil-tua-menyala.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "sfx/sfx-10-ledakan-jauh-lalu-mesin-mobil-tua-menyala.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

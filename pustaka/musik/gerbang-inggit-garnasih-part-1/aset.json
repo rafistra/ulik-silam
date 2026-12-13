@@ -1,0 +1,22 @@
+{
+  "id": "gerbang-inggit-garnasih-part-1",
+  "jenis": "musik",
+  "judul": "Gerbang (Waswas, lalu lega dan hangat, lalu menggantung dan terputus)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Bandung, masa Hindia Belanda",
+  "file": [
+    "cue-3-gerbang.m4a"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-1",
+      "berkas": "musik/cue-3-gerbang.m4a"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-1"
+  ]
+}

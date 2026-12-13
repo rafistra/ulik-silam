@@ -1,0 +1,22 @@
+{
+  "id": "malam-pelarian-inggit-garnasih-part-2",
+  "jenis": "musik",
+  "judul": "Malam Pelarian (Genting dan terburu, lalu menggantung dan terputus)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "file": [
+    "cue-3-malam-pelarian.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "musik/cue-3-malam-pelarian.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

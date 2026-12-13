@@ -1,0 +1,21 @@
+{
+  "id": "pahat-besi-diketuk-palu-kayu-ke-batu",
+  "jenis": "sfx",
+  "judul": "Pahat besi diketuk palu kayu ke batu",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "file": [
+    "sfx-07-pahat-besi-diketuk-palu-kayu-ke-batu.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "sfx/sfx-07-pahat-besi-diketuk-palu-kayu-ke-batu.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

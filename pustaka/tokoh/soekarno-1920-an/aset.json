@@ -1,0 +1,33 @@
+{
+  "id": "soekarno-1920-an",
+  "jenis": "tokoh",
+  "judul": "Soekarno (1920-an)",
+  "versi": 1,
+  "status": "draf",
+  "era": "1920",
+  "wilayah": "Bandung, masa Hindia Belanda",
+  "tokoh": [
+    "Soekarno (1920-an)"
+  ],
+  "file": [
+    "lembar-soekarno-1920-an.jpeg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Inggit Garnasih, Soekarno dan keluarga",
+      "url": "https://commons.wikimedia.org/wiki/File:Inggit_Garnasih,_Soekarno_dan_keluarga.jpg",
+      "lisensi": "domain publik (BPNB Jawa Barat)",
+      "unsur": "wajah, potongan setelan putih, dan peci"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-1",
+      "berkas": "ilustrasi/lembar-soekarno-1920-an.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-1"
+  ]
+}

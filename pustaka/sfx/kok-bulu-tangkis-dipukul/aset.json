@@ -1,0 +1,21 @@
+{
+  "id": "kok-bulu-tangkis-dipukul",
+  "jenis": "sfx",
+  "judul": "Kok bulu tangkis dipukul",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "file": [
+    "sfx-08-kok-bulu-tangkis-dipukul.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "sfx/sfx-08-kok-bulu-tangkis-dipukul.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "langkah-iring-iringan-di-jalan-hutan-angin",
+  "jenis": "sfx",
+  "judul": "Langkah iring-iringan di jalan hutan, angin",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "file": [
+    "sfx-06-langkah-iring-iringan-di-jalan-hutan-angin.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "sfx/sfx-06-langkah-iring-iringan-di-jalan-hutan-angin.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

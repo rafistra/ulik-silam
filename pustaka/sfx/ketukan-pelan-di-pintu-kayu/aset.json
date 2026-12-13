@@ -1,0 +1,21 @@
+{
+  "id": "ketukan-pelan-di-pintu-kayu",
+  "jenis": "sfx",
+  "judul": "Ketukan pelan di pintu kayu",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "file": [
+    "sfx-13-ketukan-pelan-di-pintu-kayu.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "sfx/sfx-13-ketukan-pelan-di-pintu-kayu.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "malam-sunyi-di-kamar-desis-lampu-minyak",
+  "jenis": "sfx",
+  "judul": "Malam sunyi di kamar, desis lampu minyak",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "file": [
+    "sfx-05-malam-sunyi-di-kamar-desis-lampu-minyak.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "sfx/sfx-05-malam-sunyi-di-kamar-desis-lampu-minyak.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

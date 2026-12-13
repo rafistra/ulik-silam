@@ -1,0 +1,25 @@
+{
+  "id": "gerbang-sukamiskin-1918",
+  "jenis": "tokoh",
+  "judul": "Gerbang Sukamiskin",
+  "versi": 1,
+  "status": "draf",
+  "era": "1918",
+  "wilayah": "Bandung, masa Hindia Belanda",
+  "tokoh": [
+    "Gerbang Sukamiskin"
+  ],
+  "file": [
+    "lembar-gerbang-sukamiskin.jpeg"
+  ],
+  "alat": "Gemini",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-1",
+      "berkas": "ilustrasi/lembar-gerbang-sukamiskin.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-1"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "telur-dan-ibu-kos-inggit-garnasih-part-1",
+  "jenis": "musik",
+  "judul": "Telur dan Ibu Kos (Rahasia dan dingin, lalu hangat dan penuh harapan)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Bandung, masa Hindia Belanda",
+  "file": [
+    "cue-1-telur-dan-ibu-kos.m4a"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-1",
+      "berkas": "musik/cue-1-telur-dan-ibu-kos.m4a"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-1"
+  ]
+}

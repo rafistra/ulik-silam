@@ -1,0 +1,21 @@
+{
+  "id": "roda-gerobak-kayu-berderit-di-lumpur-lenguh-sapi",
+  "jenis": "sfx",
+  "judul": "Roda gerobak kayu berderit di lumpur, lenguh sapi",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "file": [
+    "sfx-11-roda-gerobak-kayu-berderit-di-lumpur-lenguh-sapi.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "sfx/sfx-11-roda-gerobak-kayu-berderit-di-lumpur-lenguh-sapi.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

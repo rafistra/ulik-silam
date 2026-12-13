@@ -1,0 +1,33 @@
+{
+  "id": "inggit-garnasih-1920-an",
+  "jenis": "tokoh",
+  "judul": "Inggit Garnasih (1920-an)",
+  "versi": 1,
+  "status": "draf",
+  "era": "1920",
+  "wilayah": "Bandung, masa Hindia Belanda",
+  "tokoh": [
+    "Inggit Garnasih (1920-an)"
+  ],
+  "file": [
+    "lembar-inggit-garnasih-1920-an.jpeg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)",
+      "url": "https://commons.wikimedia.org/wiki/File:Koleksi_Foto_Inggit_Garnasih_(umur_25_%26_70_tahun).jpg",
+      "lisensi": "domain publik (Disparbud Jawa Barat)",
+      "unsur": "bentuk wajah, alis, dan tatanan rambut"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-1",
+      "berkas": "ilustrasi/lembar-inggit-garnasih-1920-an.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-1"
+  ]
+}

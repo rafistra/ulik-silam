@@ -1,0 +1,21 @@
+{
+  "id": "tutup-rantang-logam-dibuka-piring-beradu-pelan",
+  "jenis": "sfx",
+  "judul": "Tutup rantang logam dibuka, piring beradu pelan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Bandung, masa Hindia Belanda",
+  "file": [
+    "sfx-10-tutup-rantang-logam-dibuka-piring-beradu-pelan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-1",
+      "berkas": "sfx/sfx-10-tutup-rantang-logam-dibuka-piring-beradu-pelan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-1"
+  ]
+}

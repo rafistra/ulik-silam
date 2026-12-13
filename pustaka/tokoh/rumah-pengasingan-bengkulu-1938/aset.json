@@ -1,0 +1,25 @@
+{
+  "id": "rumah-pengasingan-bengkulu-1938",
+  "jenis": "tokoh",
+  "judul": "Rumah Pengasingan Bengkulu",
+  "versi": 1,
+  "status": "draf",
+  "era": "1938",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "tokoh": [
+    "Rumah Pengasingan Bengkulu"
+  ],
+  "file": [
+    "lembar-rumah-pengasingan-bengkulu.jpeg"
+  ],
+  "alat": "Gemini",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "ilustrasi/lembar-rumah-pengasingan-bengkulu.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

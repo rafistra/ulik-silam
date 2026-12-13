@@ -1,0 +1,22 @@
+{
+  "id": "ujung-dunia-inggit-garnasih-part-2",
+  "jenis": "musik",
+  "judul": "Ujung Dunia (Asing dan sendu, lalu getir)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "file": [
+    "cue-1-ujung-dunia.m4a"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "musik/cue-1-ujung-dunia.m4a"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "gumam-latihan-sandiwara-di-luar-ruang-daun",
+  "jenis": "sfx",
+  "judul": "Gumam latihan sandiwara di luar ruang, daun berdesir",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "file": [
+    "sfx-04-gumam-latihan-sandiwara-di-luar-ruang-daun-berdesir.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "sfx/sfx-04-gumam-latihan-sandiwara-di-luar-ruang-daun-berdesir.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "firasat-dan-kebaya-inggit-garnasih-part-1",
+  "jenis": "musik",
+  "judul": "Firasat dan Kebaya (Tegang dan gelap, nyaris hening di adegan 13, berat di vonis)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Bandung, masa Hindia Belanda",
+  "file": [
+    "cue-2-firasat-dan-kebaya.m4a"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-1",
+      "berkas": "musik/cue-2-firasat-dan-kebaya.m4a"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-1"
+  ]
+}

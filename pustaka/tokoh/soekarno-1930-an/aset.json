@@ -1,0 +1,39 @@
+{
+  "id": "soekarno-1930-an",
+  "jenis": "tokoh",
+  "judul": "Soekarno (1930-an)",
+  "versi": 1,
+  "status": "draf",
+  "era": "1930",
+  "wilayah": "Ende dan Bengkulu, masa Hindia Belanda",
+  "tokoh": [
+    "Soekarno (1930-an)"
+  ],
+  "file": [
+    "lembar-soekarno-1930-an.jpeg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Sukarno pada proses PNI, 1930",
+      "url": "https://commons.wikimedia.org/wiki/File:1930sukarnoprocestegenpni.jpg",
+      "lisensi": "domain publik (PD-old)",
+      "unsur": "bentuk wajah dan peci, empat tahun sebelum Ende"
+    },
+    {
+      "judul": "Soekarno met de Japanse premier generaal Hideki Tojo, 1943",
+      "url": "https://commons.wikimedia.org/wiki/File:Soekarno_met_de_Japanse_premier_generaal_Hideki_Tojo_-_Nationaal_Archief.jpg",
+      "lisensi": "CC0 (Nationaal Archief, Anefo)",
+      "unsur": "wajah dan perawakan setahun setelah Bengkulu"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-2",
+      "berkas": "ilustrasi/lembar-soekarno-1930-an.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-2"
+  ]
+}
