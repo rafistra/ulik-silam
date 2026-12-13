@@ -350,12 +350,13 @@ Aturan rinci lain mengikuti skill pov-mitos-legenda bagian 2B.1 (riset rupa, tan
 Format dan urutan isi prompt sama dengan pov-mitos-legenda 2B.2 (lembar karakter `**Lembar karakter: <Nama tokoh>**`, prompt adegan `**Narasi adegan <n> (<m:ss–m:ss>):** <narasi tanpa tag>` diikuti blok kode). Untuk Ulik Malam, setiap prompt adegan memuat kalimat suasana ini sebelum kalimat "Avoid ...":
 
 ```
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of <warna seri>, Indonesian setting.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of <warna seri>, Indonesian setting.
 ```
 
 - Adegan biasa: tambahkan `creature only partially visible or in silhouette` bila makhluk ada.
 - Adegan penampakan jelas: tambahkan `full figure visible at medium or long distance, no close-up of the face`.
-- Kalimat "Avoid ..." selalu memuat: `saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks`, ditambah isi Hindari dan motif parang bila relevan.
+- Kalimat "Avoid ..." selalu memuat: `saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks`, ditambah isi Hindari dan motif parang bila relevan.
+- **Tanpa bingkai.** Gemini kadang menambahkan bingkai putih atau krem dengan garis tepi di sekeliling gambar, seperti panel komik. Bingkai itu ikut terlihat di video karena gambar mengisi penuh kanvas 9:16. Karena itu kalimat gaya di setiap prompt diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan kalimat "Avoid ..." selalu memuat "white border, frame or margin around the image". Hasil yang masih berbingkai dibuat ulang, atau bingkainya dipotong tanpa mengubah rasio 9:16.
 - Adegan bunyi kunci tetap punya prompt (visual yang bertahan selama bunyi).
 - **Prompt sampul:** di bawah prompt adegan, tambahkan `**Sampul adegan dasar:**` diikuti satu blok kode: benda pusat seri ditonjolkan cahaya, tanpa makhluk, tanpa tokoh menatap kamera, dengan bagian bawah gambar yang cukup gelap untuk judul. Diakhiri penutup Aturan tetap 1.
 - Gerak klip (opsional) mengikuti pov-mitos-legenda 2B.2a, paling banyak 4 adegan.

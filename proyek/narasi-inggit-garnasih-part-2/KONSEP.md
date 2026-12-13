@@ -19,7 +19,7 @@
 | Sudut cerita | Dari sudut Inggit: apa saja yang ia korbankan karena memilih ikut ke pembuangan, dibuktikan lewat kenangan Soekarno sendiri dan kajian sejarah |
 | Dipilih karena | Peta seri dari brief yang disetujui; Rafi memilih opsi 1(a): Fatmawati tampil sebagai fakta datar dari kenangan Soekarno, termasuk pamitan 1942, dan hanya digambar dari jauh |
 | Asumsi | Klaim yang hanya bersumber dari otobiografi Soekarno dinaungi satu penanda bingkai di adegan 2 ("Soekarno kelak menuliskan semua ini dalam otobiografinya"), jadi cerita berjalan urut waktu tanpa "kenang" di tiap kalimat. "Toneel" dibaca "tonil" di narasi; ejaan aslinya dipasang di subtitle (2B). Tanggal tiba di Ende dan pindah ke Bengkulu berbeda antarsumber, jadi hanya tahun yang disebut |
-| Versi | v2.3, 2026-12-13 (v1.1: kartu Ulikan dan teks "Bersambung" menyambung ke pembuka Part 3; v2: diperpanjang ke ±2:50 sesuai keputusan seri, 18 adegan: Ende yang menjauhi mereka, lima hari tidur Ibu Amsi, kaki Inggit di pelarian; v2.1: Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 9, 10, 11, 12, 14, 16, 18); v2.2: alur urut waktu dari pembuangan 1934, nisan pindah ke adegan 8, kata "kenang" diganti satu penanda bingkai; v2.3: lembar baru Soekarno (1930-an)) |
+| Versi | v2.4, 2026-12-13 (v1.1: kartu Ulikan dan teks "Bersambung" menyambung ke pembuka Part 3; v2: diperpanjang ke ±2:50 sesuai keputusan seri, 18 adegan: Ende yang menjauhi mereka, lima hari tidur Ibu Amsi, kaki Inggit di pelarian; v2.1: Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 9, 10, 11, 12, 14, 16, 18); v2.2: alur urut waktu dari pembuangan 1934, nisan pindah ke adegan 8, kata "kenang" diganti satu penanda bingkai; v2.3: lembar baru Soekarno (1930-an); v2.4: prompt tanpa bingkai putih ("Full-bleed ... edge to edge" dan "white border, frame or margin around the image" di Avoid)) |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -144,9 +144,9 @@ Character reference sheet of Inggit Garnasih (1930-an).
 Use the uploaded Inggit Garnasih (1920-an) reference image only for her face shape and features; she is now about fifteen years older.
 Inggit Garnasih, a Sundanese woman in her late forties to early fifties in the 1930s, living in political exile with her husband in Ende, Flores, and later Bengkulu, Sumatra. Medium height, slender and slightly thinner than in her youth, warm light-brown skin. Oval face with high cheekbones, strong dark arched eyebrows, large dark almond-shaped eyes with faint lines at the corners, a straight nose and full lips; a composed, watchful, resilient expression. Black hair with a few thin grey streaks, parted in the middle and pulled back into a low round bun at the nape. She wears a fitted long-sleeved Sundanese kebaya of thin plain cotton in faded muted ochre with no print, fastened at the front with three small plain brooches; an ankle-length wrapped dark brown batik sinjang with a tiny scattered dot pattern and no diagonal bands; a narrow plain cream selendang over one shoulder; simple dark leather slippers. Small plain gold stud earrings. Upright posture, hands often busy with sewing or household work, calm and deliberate movements.
 Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of her face, and one detail panel of the plain kebaya with its three brooches and the dotted batik sinjang, on a plain light background.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1930s Sundanese women's dress worn in exile in the Dutch East Indies.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate 1930s Sundanese women's dress worn in exile in the Dutch East Indies.
 Use the uploaded photograph only as a reference for her face shape and hairstyle, not for the pose or photographic style.
-Avoid parang batik motif, diagonal batik bands, floral kebaya print, headscarf, heavy makeup, fully grey hair, text, labels, watermarks.
+Avoid parang batik motif, diagonal batik bands, floral kebaya print, headscarf, heavy makeup, fully grey hair, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -160,8 +160,8 @@ Foto rujukan: [Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)](https://common
 Reference sheet of Rumah Pengasingan Ende.
 A modest single-storey house built in 1927 in Ende, Flores, used as Soekarno's place of exile in the 1930s: brick walls finished in pale lime plaster, slender timber posts holding up a small front veranda, a plain cement-plastered floor, simple wooden doors and wooden window shutters, a simple low hipped roof with plain dark roofing, and a small dry yard with banana trees and a well at the back. Sparse, plain and slightly worn. Roughly twice the height of a person at the roof ridge.
 Front view, side view and a three-quarter aerial view, one detail panel of the timber veranda post, the plastered brick wall and the wooden shutter, and one small human figure standing by the veranda for scale, on a plain light background.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1930s small-town house in Flores, Dutch East Indies.
-Avoid museum signage, glass windows with modern frames, tiled floor, power lines, cars, plaques, text, labels, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate 1930s small-town house in Flores, Dutch East Indies.
+Avoid museum signage, glass windows with modern frames, tiled floor, power lines, cars, plaques, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -173,8 +173,8 @@ Aspect ratio: 9:16
 Reference sheet of Rumah Pengasingan Bengkulu.
 A single-storey rectangular house in Bengkulu, Sumatra, about 9 by 18 metres, built by a Chinese merchant in a mix of European and Chinese styles and used as Soekarno's place of exile from 1938 to 1942: a tall pyramid-shaped hipped roof, pale plastered walls, tall paired wooden doors and windows with louvered shutters, a carved ventilation panel above each window and door, a front veranda, a wide yard in front and a bucket well at the back. Well kept and orderly. Roughly two and a half times the height of a person at the roof ridge.
 Front view, side view and a three-quarter aerial view, one detail panel of a louvered window with the carved ventilation panel above it, and one small human figure standing on the veranda for scale, on a plain light background.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate late-1930s colonial town house in Bengkulu, Dutch East Indies.
-Avoid readable characters or letters in the carved panels, museum signage, statues, modern fences, power lines, cars, text, labels, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate late-1930s colonial town house in Bengkulu, Dutch East Indies.
+Avoid readable characters or letters in the carved panels, museum signage, statues, modern fences, power lines, cars, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -187,9 +187,9 @@ Character reference sheet of Soekarno (1930-an).
 Use the uploaded Soekarno (1920-an) reference image only for his face shape and features; he is now about ten to fifteen years older.
 Soekarno, a Javanese man in his mid-thirties to early forties in 1934–1942, a nationalist leader living in political exile with his wife in Ende, Flores, and later Bengkulu, Sumatra. Tall for his time and upright, slightly fuller in the face and body than in his student years. Light-brown skin, oval face with a high forehead, thick straight dark eyebrows, deep-set dark eyes, a straight nose and full lips, clean-shaven; an alert, intense expression with a trace of tiredness around the eyes. Black hair combed back neatly, usually under a black velvet peci cap. He wears a plain white long-sleeved cotton shirt with an open collar and no tie, sleeves sometimes rolled to the forearm, loose white cotton trousers and simple dark leather shoes; on formal occasions a single-breasted white jacket over the shirt. Often holds a book or a sheaf of papers. Confident upright posture, chin slightly lifted, expressive hand gestures when he speaks.
 Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of his face, and one detail panel of the black velvet peci and the open-collar white shirt, on a plain light background.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1930s Indonesian nationalist dress worn in exile in the Dutch East Indies.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate 1930s Indonesian nationalist dress worn in exile in the Dutch East Indies.
 Use the uploaded photographs only as a reference for his face shape, brows and hairline, not for the pose, clothing or photographic style.
-Avoid moustache, glasses, sunglasses, military uniform, medals, baton, grey hair, heavy jowls, text, labels, watermarks.
+Avoid moustache, glasses, sunglasses, military uniform, medals, baton, grey hair, heavy jowls, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -206,8 +206,8 @@ Foto rujukan: [Soekarno met de Japanse premier generaal Hideki Tojo, 1943](https
 Same character as the Soekarno (1930-an) reference image, now in his early thirties.
 Same character as the Inggit Garnasih (1930-an) reference image.
 Wide high-angle shot over the sea at the harbour of Ende, Flores, in 1934, at hot midday. Foreground: blue-green water and the foam of oars. Middle ground: a wooden rowing boat heading for shore; Soekarno stands at the bow in his white suit and peci, looking guardedly toward the land; Inggit Garnasih sits upright holding the hand of a young girl in a plain cotton dress; beside them sits a small elderly woman with white hair in a bun and a plain dark brown kebaya. Two plainclothes detectives in pale shirts watch from the stern while local rowers of different ages pull the oars; they are different people from Soekarno, with no white suit and no velvet peci. Background: a small single-funnel steamer at anchor, a wooden jetty, low-roofed houses and green hills. Harsh overhead sunlight, seagulls overhead.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of blue-green sea, sand, ochre and wood brown, historically accurate 1930s harbour of Ende, Flores, Dutch East Indies.
-Avoid motorboats, lettering on the ship, figures copying Soekarno's or Inggit Garnasih's outfit, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of blue-green sea, sand, ochre and wood brown, historically accurate 1930s harbour of Ende, Flores, Dutch East Indies.
+Avoid motorboats, lettering on the ship, figures copying Soekarno's or Inggit Garnasih's outfit, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -228,8 +228,8 @@ Same character as the Inggit Garnasih (1930-an) reference image.
 Same character as the Soekarno (1930-an) reference image, now in his early thirties, in a plain white shirt without jacket or tie.
 Same building as the Rumah Pengasingan Ende reference image.
 Medium shot at eye level inside the exile house in Ende, Flores, in 1934, on the first night. Foreground: a woven basket full of books, its lid open. Middle ground: Inggit Garnasih stands in the middle of the dark, almost empty room, raising an oil lamp and looking around at the bare walls; her brows knitted, lips half open as if asking a question. Behind her, Soekarno kneels by the basket, lifting out a book and glancing up at her. Background: pale plastered brick walls, a timber post and a closed wooden shutter, nearly no furniture. The oil lamp is the only light, throwing long shadows across the cement floor; the flame flickers.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep brown, ochre and lamp yellow with deep shadows, one oil lamp as the only light source, historically accurate 1934 small house in Flores, Dutch East Indies.
-Avoid electric lights, modern furniture, readable book titles, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of deep brown, ochre and lamp yellow with deep shadows, one oil lamp as the only light source, historically accurate 1934 small house in Flores, Dutch East Indies.
+Avoid electric lights, modern furniture, readable book titles, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -243,8 +243,8 @@ Aspect ratio: 9:16
 Same character as the Inggit Garnasih (1930-an) reference image.
 Same building as the Rumah Pengasingan Ende reference image.
 Three-quarter close-up on the small front veranda of the exile house in Ende, Flores, in 1934, late afternoon. Foreground: a half-finished plain kebaya in her lap, a needle and thread in her fingers. Middle ground: Inggit Garnasih pauses her sewing and lifts her eyes toward her husband beyond the frame; her eyes are sorrowful but dry, her lips pressed together in quiet restraint, her shoulders straight. A slender timber veranda post stands beside her. Background: a dry yard with banana trees and a low wall. No other people. Warm low sunlight from the side; the thread catches a glint of light.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of ochre, wood brown and sand in warm late-afternoon light, historically accurate 1934 small house in Flores, Dutch East Indies.
-Avoid tears, other people, sewing machine, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of ochre, wood brown and sand in warm late-afternoon light, historically accurate 1934 small house in Flores, Dutch East Indies.
+Avoid tears, other people, sewing machine, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -256,8 +256,8 @@ Aspect ratio: 9:16
 Same character as the Inggit Garnasih (1930-an) reference image.
 Same character as the Soekarno (1930-an) reference image, now in his early thirties, in a plain white shirt and black velvet peci.
 Medium-wide shot at eye level on a dusty village lane in Ende, Flores, in 1934, at midday. Foreground: the edge of a woven bamboo fence and a wooden doorway where a village woman in a plain dark kebaya pulls the door shut, her face turned away. Middle ground: Inggit Garnasih and Soekarno walk side by side along the lane; Inggit glances toward the closing door, brows slightly drawn together, lips pressed, her hand tightening on the edge of her selendang; Soekarno looks straight ahead. Background: two local men on the bench of a small wooden roadside stall turn their heads away, one rising to leave; low houses with simple roofs and coconut palms. The villagers are different people from Inggit Garnasih and Soekarno: no ochre kebaya, no cream selendang, no velvet peci, no white shirt. Only these adults appear. Harsh midday light casts short shadows, and dust lifts around their feet.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of dusty ochre, sea-washed blue and warm brown in harsh midday light, historically accurate 1930s fishing village in Flores, Dutch East Indies.
-Avoid children, crowds, hostile gestures, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of dusty ochre, sea-washed blue and warm brown in harsh midday light, historically accurate 1930s fishing village in Flores, Dutch East Indies.
+Avoid children, crowds, hostile gestures, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -271,8 +271,8 @@ Aspect ratio: 9:16
 Same character as the Soekarno (1930-an) reference image, now in his early thirties, in a plain white shirt and black velvet peci.
 Same character as the Inggit Garnasih (1930-an) reference image.
 Wide shot from a slightly low angle in a yard in Ende, Flores, in the mid-1930s, on a bright moonlit night. Foreground: tree roots and folded costume cloth. Middle ground: six amateur actors, local men of different ages and builds in plain shirts, sarongs and simple headcloths, rehearse under a large tree; one raises his arm mid-declamation, two others laugh. Soekarno stands among them holding a handwritten script and gesturing with energy. The actors are different people from Soekarno, with no velvet peci. At the edge of the frame, small and distant, Inggit Garnasih and a small elderly woman with white hair in a bun arrange costumes and a tray of food. Background: dark village houses. Bluish moonlight and one warm lantern hanging from a branch.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of moon blue, lantern yellow and dark green, historically accurate 1930s village in Flores, Dutch East Indies.
-Avoid stage lights, readable script, identical faces, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of moon blue, lantern yellow and dark green, historically accurate 1930s village in Flores, Dutch East Indies.
+Avoid stage lights, readable script, identical faces, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -285,8 +285,8 @@ Same character as the Inggit Garnasih (1930-an) reference image.
 Same character as the Soekarno (1930-an) reference image, now in his early thirties, in a plain white shirt, without peci.
 Same building as the Rumah Pengasingan Ende reference image.
 Medium shot from a slightly high angle in a small bedroom of the exile house in Ende, Flores, in October 1935, at night. Foreground: a low wooden table with an oil lamp and a cup of untouched water. Middle ground: Ibu Amsi, a small, frail elderly Sundanese woman with white hair in a low bun, wearing a plain dark brown kebaya, lies asleep on a wooden bed with her eyes closed and her face calm, her head resting on Soekarno's lap; Soekarno sits at the head of the bed, one hand on her shoulder, looking down at her with worried, tired eyes; Inggit Garnasih sits at the side of the bed holding her mother's hand in both of hers, her eyes red and fixed on her mother's face. Ibu Amsi is a different person from Inggit Garnasih: much older, white hair, no ochre kebaya and no selendang. Only these adults appear. Background: a pale plastered wall and a pulled-back white mosquito net. The single oil lamp throws a small circle of warm light, and its flame trembles.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep brown, lamp amber and shadowed cream, one oil lamp as the only light source, historically accurate 1935 exile house interior in Flores, Dutch East Indies.
-Avoid hospital equipment, a corpse, tears streaming, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of deep brown, lamp amber and shadowed cream, one oil lamp as the only light source, historically accurate 1935 exile house interior in Flores, Dutch East Indies.
+Avoid hospital equipment, a corpse, tears streaming, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -298,8 +298,8 @@ Aspect ratio: 9:16
 Same character as the Soekarno (1930-an) reference image, now in his early thirties, in a plain white shirt, sarong and black velvet peci.
 Same character as the Inggit Garnasih (1930-an) reference image.
 Wide shot from behind at eye level on a narrow footpath through the forest to a village cemetery in Ende, Flores, in October 1935, on an overcast day. Foreground: shrubs and tree roots across the path. Middle ground: a small funeral procession; four men carry a simple wooden bier covered with a plain cloth on their shoulders, Soekarno at the front holding one end; Inggit Garnasih walks behind the bier with her head bowed, her face not visible. Background: a few villagers in plain sarongs and kebaya follow at a distance among dense trees. The bearers and villagers are different people from Soekarno and Inggit Garnasih: no velvet peci on the others, no ochre kebaya. Pale light falls through the leaves under a grey sky, and the edge of the cloth on the bier stirs.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of grey, dark forest green and muted earth brown in pale overcast light, historically accurate 1930s village funeral in Flores, Dutch East Indies.
-Avoid a visible body, coffins of Western style, crosses, Inggit's face, characters looking at the camera, identical faces, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of grey, dark forest green and muted earth brown in pale overcast light, historically accurate 1930s village funeral in Flores, Dutch East Indies.
+Avoid a visible body, coffins of Western style, crosses, Inggit's face, characters looking at the camera, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -309,8 +309,8 @@ Aspect ratio: 9:16
 
 ```
 Close-up from the side and slightly above, in a small village cemetery in Ende, Flores, in October 1935, on an overcast afternoon. Foreground: chips and grey dust of river stone scattered on red earth. Middle ground: a man's two hands, light-brown and sinewy, holding an iron chisel and a wooden mallet, slowly carving and smoothing a flat grey river stone into a simple headstone; the knuckles pale with effort, the movement patient and careful; only his hands and the rolled cuffs of a plain white shirt are visible, no face. The stone carries no letters or symbols. Background: a mound of fresh red earth and dark green forest undergrowth. No other people. Grey light falls from the left, and fine stone dust drifts upward.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of stone grey, red earth, muted forest green and cream under grey overcast light, historically accurate 1930s village cemetery in Flores, Dutch East Indies.
-Avoid faces, letters or symbols carved on the stone, crosses, modern tools, power tools, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of stone grey, red earth, muted forest green and cream under grey overcast light, historically accurate 1930s village cemetery in Flores, Dutch East Indies.
+Avoid faces, letters or symbols carved on the stone, crosses, modern tools, power tools, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -329,8 +329,8 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
 Medium shot from behind at eye level, at a new grave in a village cemetery in Ende, Flores, in 1935, in the late afternoon. Foreground: wild grass and fallen leaves. Middle ground: Inggit Garnasih kneels beside a low grave enclosed by a small brick wall, one hand resting on a plain grey river-stone headstone; her shoulders drop with grief but her back stays straight, her face not visible. Background: a narrow footpath leading into dense forest, where three villagers, men and women of different ages in plain sarongs and plain grey or brown kebaya, stand at a distance with heads bowed. The villagers are different people from Inggit Garnasih: no ochre kebaya and no cream selendang. Dim dusk light filters through the trees, and dry leaves stir in the wind.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of stone grey, red earth, muted forest green and cream in dim dusk light, historically accurate 1930s village cemetery in Flores, Dutch East Indies.
-Avoid her face, letters on the headstone, crosses, flowers in modern wrapping, background figures copying Inggit Garnasih's face or outfit, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of stone grey, red earth, muted forest green and cream in dim dusk light, historically accurate 1930s village cemetery in Flores, Dutch East Indies.
+Avoid her face, letters on the headstone, crosses, flowers in modern wrapping, background figures copying Inggit Garnasih's face or outfit, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -343,8 +343,8 @@ Same character as the Soekarno (1930-an) reference image, now in his mid-thirtie
 Same character as the Inggit Garnasih (1930-an) reference image.
 Same building as the Rumah Pengasingan Ende reference image.
 Medium shot from above in a bedroom of the exile house in Ende, Flores, in 1938, at midday. Foreground: a metal basin of water and a folded cloth. Middle ground: Soekarno lies weak on a wooden bed under a pulled-back white mosquito net, shivering beneath a thin blanket, eyes half closed, lips pale, damp hair on his forehead. Inggit Garnasih sits on the edge of the bed wringing out a cloth over the basin, her eyes fixed anxiously on his face, brows drawn together, jaw tight. Background: a half-closed wooden window shutter and a pale plastered wall. No other people. Dim daylight slips through the gaps in the shutter, and the mosquito net sways slightly.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of grey, pale cream and muted brown in dim daylight, historically accurate 1938 sickroom in Flores, Dutch East Indies.
-Avoid hospital equipment, modern medicine bottles, electric fan, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of grey, pale cream and muted brown in dim daylight, historically accurate 1938 sickroom in Flores, Dutch East Indies.
+Avoid hospital equipment, modern medicine bottles, electric fan, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -357,8 +357,8 @@ Aspect ratio: 9:16
 ```
 Same character as the Soekarno (1930-an) reference image, now in his late thirties, in a white jacket without tie and black velvet peci.
 Medium-wide shot from the back of a classroom at a Muhammadiyah school in Bengkulu, Sumatra, in 1938, in the morning. Foreground: the backs of pupils on long wooden benches, boys in peci and girls in simple headscarves, none singled out. Middle ground: Soekarno stands at a black chalkboard, teaching with one hand raised, eyebrows lifted and face animated. In the doorway stands Hassan Din, a middle-aged Malay man with a short moustache, in a dark jacket, sarong and black peci, arms folded, nodding slightly; he and the pupils are different people from Soekarno, with no white jacket. Background: faint illegible chalk marks and tall side windows. Morning light from the windows, chalk dust floating in the beam.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of golden morning light, cream and dark brown, historically accurate 1938 religious school in Bengkulu, Dutch East Indies.
-Avoid readable writing on the board, faces of the pupils, any pupil in focus, modern school uniforms, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of golden morning light, cream and dark brown, historically accurate 1938 religious school in Bengkulu, Dutch East Indies.
+Avoid readable writing on the board, faces of the pupils, any pupil in focus, modern school uniforms, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -370,8 +370,8 @@ Aspect ratio: 9:16
 Same character as the Inggit Garnasih (1930-an) reference image.
 Same building as the Rumah Pengasingan Bengkulu reference image.
 Wide shot from a high angle over the front yard of the exile house in Bengkulu, Sumatra, around 1939, in the late afternoon. Foreground: a low fence and potted plants. Middle ground: a few teenage girls play badminton across the yard with simple rackets, all small and distant with indistinct faces, in plain long-sleeved blouses, long skirts and simple headscarves; a shuttlecock hangs in the air; no one is singled out. Background: Inggit Garnasih stands on the front veranda of the house with her arms folded, watching the game quietly, her expression unreadable at this distance. Golden late-afternoon light from the right casts long shadows across the yard.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of golden afternoon light, cream and warm brown, historically accurate late-1930s house and yard in Bengkulu, Dutch East Indies.
-Avoid any man in the scene, a clear face on any of the young players, any young player in focus, close-ups of the young players, background figures copying Inggit Garnasih's face or outfit, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of golden afternoon light, cream and warm brown, historically accurate late-1930s house and yard in Bengkulu, Dutch East Indies.
+Avoid any man in the scene, a clear face on any of the young players, any young player in focus, close-ups of the young players, background figures copying Inggit Garnasih's face or outfit, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -383,8 +383,8 @@ Aspect ratio: 9:16
 Same character as the Inggit Garnasih (1930-an) reference image.
 Same building as the Rumah Pengasingan Bengkulu reference image.
 Three-quarter close-up in a dark back room of the exile house in Bengkulu, Sumatra, around 1940, at night. Foreground: the edge of a tall wooden door frame and Inggit's shoulder. Middle ground: Inggit Garnasih stands in the dark doorway, one hand gripping the door frame, looking toward a brightly lit room beyond; her jaw is set, her eyes sharp and glistening, her lips pressed into a thin line. Background: the lit room, blurred, where a few figures sit around a wooden-cased valve radio on a table, shown only as faceless dark silhouettes. Warm yellow light from that room falls across half of her face, leaving the other half in shadow.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep brown and lamp yellow with the deepest shadows of the video, a single warm light source, historically accurate 1940 interior in Bengkulu, Dutch East Indies.
-Avoid faces on the silhouettes, readable radio dial markings, tears running down her face, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of deep brown and lamp yellow with the deepest shadows of the video, a single warm light source, historically accurate 1940 interior in Bengkulu, Dutch East Indies.
+Avoid faces on the silhouettes, readable radio dial markings, tears running down her face, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -405,8 +405,8 @@ Same character as the Soekarno (1930-an) reference image, now in his late thirti
 Same character as the Inggit Garnasih (1930-an) reference image.
 Same building as the Rumah Pengasingan Bengkulu reference image.
 Medium shot at eye level in the main room of the exile house in Bengkulu, Sumatra, around 1941, at night. Foreground: the end of a wooden table with two untouched cups of cold tea. Middle ground: Soekarno and Inggit Garnasih sit facing each other across the table; Soekarno leans forward, speaking earnestly with one open hand extended; Inggit turns her face to the side, lips closed, chin raised, eyes lowered and steady. No other people. Background: a pale wall, a tall wooden cupboard and a louvered shutter. A single oil lamp with a glass chimney stands on the table, and their two long shadows fall apart from each other on the wall.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep brown, cream and lamp yellow with deep shadows, one oil lamp as the only light source, historically accurate early-1940s interior in Bengkulu, Dutch East Indies.
-Avoid other people, electric light, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of deep brown, cream and lamp yellow with deep shadows, one oil lamp as the only light source, historically accurate early-1940s interior in Bengkulu, Dutch East Indies.
+Avoid other people, electric light, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -420,8 +420,8 @@ Aspect ratio: 9:16
 Same character as the Soekarno (1930-an) reference image, now in his early forties, in a white shirt and black velvet peci.
 Same character as the Inggit Garnasih (1930-an) reference image.
 Wide shot from a low angle on a dirt lane behind the exile house in Bengkulu, Sumatra, in 1942, at midnight. Foreground: dark shrubs and overgrown grass. Middle ground: a black early-1940s pick-up truck hidden behind the shrubs; Soekarno and Inggit Garnasih hurry toward it carrying two small suitcases, their faces tense and lit orange by distant fire; Inggit holds her selendang against the wind. Four colonial policemen in plain dark uniforms with no readable insignia escort them, one pointing urgently down the road. The policemen are different people from Soekarno: no white shirt and no velvet peci. Background: the sky over Bengkulu glowing orange from burning fuel stores, with thick black smoke rolling upward.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of night black, fire orange and smoky grey with strong contrast, historically accurate 1942 colonial town in Bengkulu, Dutch East Indies.
-Avoid gunfire, explosions in the foreground, violence, modern vehicles, Japanese soldiers, identical faces, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of night black, fire orange and smoky grey with strong contrast, historically accurate 1942 colonial town in Bengkulu, Dutch East Indies.
+Avoid gunfire, explosions in the foreground, violence, modern vehicles, Japanese soldiers, identical faces, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -433,8 +433,8 @@ Aspect ratio: 9:16
 Same character as the Inggit Garnasih (1930-an) reference image.
 Same character as the Soekarno (1930-an) reference image, now in his early forties, in a white shirt with sleeves rolled and black velvet peci.
 Wide side view of a muddy dirt road through dense forest near Muko-Muko, Sumatra, in 1942, on a misty morning. Foreground: mud puddles and wheel ruts. Middle ground: a two-wheeled wooden cart pulled slowly by a pair of oxen, loaded with sacks of rice and tins; Inggit Garnasih sits upright on the cart among the sacks, looking straight ahead, her face tired but composed; Soekarno walks beside the cart with one hand on its side. Three armed escorts in plain dark uniforms walk ahead and behind, rifles slung on their shoulders and pistols in holsters. The escorts are different people from Soekarno: no velvet peci. Background: tall forest and a muddy river crossing. Pale morning light through the mist; mud splashes from the cart wheel.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of mud brown, misty grey and deep green in pale morning light, historically accurate 1942 forest road in Sumatra, Dutch East Indies.
-Avoid modern vehicles, asphalt, violence, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of mud brown, misty grey and deep green in pale morning light, historically accurate 1942 forest road in Sumatra, Dutch East Indies.
+Avoid modern vehicles, asphalt, violence, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -446,8 +446,8 @@ Aspect ratio: 9:16
 Same character as the Inggit Garnasih (1930-an) reference image.
 Same character as the Soekarno (1930-an) reference image, now in his early forties, in a white shirt with rolled sleeves, without peci.
 Medium shot from a low angle inside a small stilt hut of a forest hunter on the west coast of Sumatra in 1942, at night. Foreground: Inggit Garnasih's bare feet in worn open sandals at the edge of a coarse woven mat, the skin scratched and swollen. Middle ground: Soekarno lies stretched out on the same mat, propped on one elbow, his eyes half open and turned toward the dark doorway; Inggit Garnasih lies on the mat with her head resting on his thigh, eyes closed, her face exhausted but peaceful, one hand still holding the edge of her selendang. Background: a gap in the bamboo wall showing dense black forest and a sliver of moon; a gecko on the thatched roof beam. No other people. Pale blue moonlight falls through the gaps in the walls in thin stripes.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of night blue, moon silver and dark earth brown, historically accurate 1942 forest hut in Sumatra, Dutch East Indies.
-Avoid blood, open wounds, wild animals inside the hut, other people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of night blue, moon silver and dark earth brown, historically accurate 1942 forest hut in Sumatra, Dutch East Indies.
+Avoid blood, open wounds, wild animals inside the hut, other people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -458,8 +458,8 @@ Aspect ratio: 9:16
 ```
 Same character as the Soekarno (1930-an) reference image, now in his early forties, in a white shirt and black velvet peci.
 Medium shot from behind on the steps of a simple wooden house on stilts in Bengkulu, Sumatra, in 1942, at night. Foreground: the wooden steps of the veranda. Middle ground: Soekarno seen from behind, standing before a half-open door with one hand reaching out; his shoulders tense, his weight leaning forward, his face not visible. Background: inside the house, several family members appear only as dark faceless silhouettes against the warm light of a hanging oil lamp; no face is visible. The moment feels hurried and silent. Yellow lamplight spills through the door onto the steps, and a faint orange glow lights the distant sky.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of night black, lamp yellow and faint fire orange, historically accurate 1942 wooden house in Bengkulu, Dutch East Indies.
-Avoid faces on the silhouettes, an embrace, a couple shown together, his face, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of night black, lamp yellow and faint fire orange, historically accurate 1942 wooden house in Bengkulu, Dutch East Indies.
+Avoid faces on the silhouettes, an embrace, a couple shown together, his face, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -839,6 +839,7 @@ Checklist:
 | v2.1 | 2026-12-13 | Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 9, 10, 11, 12, 14, 16, 18) | Belum ada rekaman; tidak ada aset yang dibuat ulang |
 | v2.2 | 2026-12-13 | Alur urut waktu: dibuka dari pembuangan ke Ende 1934 (hook baru dengan isyarat Ibu Amsi tak akan pulang), nisan dari batu kali pindah ke adegan 8 setelah wafatnya Ibu Amsi; rekap Part 1 dibuang; delapan "kenang Soekarno" diganti satu penanda bingkai di adegan 2; babak 1–3 disusun ulang (Ujung Dunia, Tanah Buangan, Panggung dan Makam); klip baru adegan 1; perkiraan ±2:47 | Belum ada ilustrasi dan rekaman; tidak ada aset yang dibuat ulang |
 | v2.3 | 2026-12-13 | Lembar baru Soekarno (1930-an), usia 33–41, dengan lembar 1920-an Part 1 sebagai acuan wajah dan dua foto rujukan (1930 dan 1943); 13 prompt adegan merujuk lembar baru ini | Belum ada ilustrasi; satu lembar tambahan dibuat sebelum adegan |
+| v2.4 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Ilustrasi yang sudah berbingkai dibuat ulang atau bingkainya dipotong |
 
 ### Pemetaan nomor adegan
 

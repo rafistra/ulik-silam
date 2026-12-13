@@ -378,6 +378,7 @@ Video tampil di kanvas 1080 × 1920: teks layar di sepertiga atas, subtitle dan 
 - Utamakan bidikan sedang atau sedang-lebar dengan wajah di sekitar tengah gambar dan ruang di atas kepala; jangan menaruh wajah atau benda kunci tepat di tepi bawah atau tepi kanan.
 - Untuk adegan yang punya teks layar, pilih isi adegan yang wajar memberi ruang di bagian atas (langit, atap, dinding, kegelapan), ditulis sebagai isi adegan.
 - Prompt tidak memuat kalimat tata letak zona seperti "open space in the top third" atau "nothing important in the bottom third"; cukup tulis jenis bidikan dan sudut kameranya.
+- **Tanpa bingkai.** Gemini kadang menambahkan bingkai putih atau krem dengan garis tepi di sekeliling gambar, seperti panel komik. Bingkai itu ikut terlihat di video karena gambar mengisi penuh kanvas 9:16. Karena itu kalimat gaya di setiap prompt diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan kalimat "Avoid ..." selalu memuat "white border, frame or margin around the image". Hasil yang masih berbingkai dibuat ulang, atau bingkainya dipotong tanpa mengubah rasio 9:16.
 
 **Palet dan cahaya**
 
@@ -387,7 +388,7 @@ Palet dan cahaya diselaraskan dengan identitas Ulik Silam ("pelita di kegelapan 
 
 - Lembar karakter disebut dengan nama tokohnya: `**Lembar karakter: <Nama tokoh>**`. Tokoh utama yang tampil (bidikan B), posisi "kamu" yang tampil di 3 adegan atau lebih, serta setiap tokoh pendukung atau makhluk yang muncul di 3 adegan atau lebih mendapat satu lembar. Sosok yang hanya digambarkan simbolis tidak mendapat lembar. Nama tokoh ditulis persis sama di semua prompt yang merujuknya.
 - **Lembar terpisah untuk penampilan yang berubah besar.** Bila penampilan tokoh berubah jauh di tengah cerita (kilas balik bertahun-tahun, sebelum dan sesudah jatuh miskin, luka berat, penyamaran), buat lembar kedua bernama berbeda (misalnya `Sumirah` untuk masa kini dan `Sumirah Muda` untuk kilas balik), lalu unggah hanya lembar yang sesuai di setiap adegan. Menulis perubahan di prompt saja tidak cukup: Gemini mengikuti gambar acuan, sehingga sobekan, uban, atau gendongan terbawa ke masa lalu. Lembar kedua boleh dibuat dengan mengunggah lembar pertama sebagai acuan wajah ("Use the <Nama> reference image only for her face shape and body ...").
-- Isi prompt lembar karakter: "Character reference sheet of <Nama tokoh>.", deskripsi tokoh baku (persis), tampak depan, samping, dan belakang seluruh badan dalam sikap berdiri yang santai dan wajar, satu potret wajah tiga perempat, satu panel detail motif kain dan perhiasan, panel tangan orang pertama untuk lembar "kamu", latar polos terang, "Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading", "faithful to <tradisi dan pakem rupa> ..." dengan rincian dari riset, kalimat referensi visual bila Rafi mengunggah gambar, kalimat "Avoid ...", satu baris kosong, lalu dua baris Aturan tetap 1.
+- Isi prompt lembar karakter: "Character reference sheet of <Nama tokoh>.", deskripsi tokoh baku (persis), tampak depan, samping, dan belakang seluruh badan dalam sikap berdiri yang santai dan wajar, satu potret wajah tiga perempat, satu panel detail motif kain dan perhiasan, panel tangan orang pertama untuk lembar "kamu", latar polos terang, "Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading", "faithful to <tradisi dan pakem rupa> ..." dengan rincian dari riset, kalimat referensi visual bila Rafi mengunggah gambar, kalimat "Avoid ...", satu baris kosong, lalu dua baris Aturan tetap 1.
 - Urutan isi setiap prompt adegan:
   1. "Same character as the <Nama tokoh> reference image." untuk setiap tokoh berlembar karakter yang tampil; untuk "kamu" di bidikan A, kalimat "The viewer is <Nama tokoh> ...".
   2. Bidikan dan sudut kamera, tempat, waktu, dan suasana adegan.
@@ -395,10 +396,10 @@ Palet dan cahaya diselaraskan dengan identitas Ulik Silam ("pelita di kegelapan 
   4. Untuk setiap tokoh: gerak, ekspresi dan emosi, serta arah pandang.
   5. Kejadian gaib, digambarkan konkret sebagai bagian adegan.
   6. Figuran beserta kalimat pembedanya.
-  7. "Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading".
+  7. "Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading".
   8. Palet dan cahaya adegan itu, diturunkan dari palet babak: sebut hanya waktu, cuaca, dan sumber cahaya yang memang ada di adegan itu. Jangan menyalin kalimat palet babak yang memuat beberapa suasana (misalnya "kabut pagi, pelita, dan terik pelabuhan") ke setiap adegannya, karena Gemini akan menggabungkan semuanya; kalimat "historically accurate ..." juga hanya menyebut latar adegan itu.
   9. "faithful to <tradisi dan pakem rupa> ..." dengan rincian pakaian dan arsitektur dari riset.
-  10. Kalimat "Avoid ...": isi kolom Hindari, unsur berstatus Dihindari, yang relevan dari 2B.1, ditambah "extra or malformed hands and fingers, text, watermarks". Kalimat ini hanya memuat unsur yang memang berisiko muncul di adegan itu: daftar anakronisme panjang yang sama di setiap prompt (ponsel, botol plastik, mal, lampu LED) justru bisa memancing generator menggambarnya, jadi tulis anakronisme yang relevan dengan latarnya saja.
+  10. Kalimat "Avoid ...": isi kolom Hindari, unsur berstatus Dihindari, yang relevan dari 2B.1, ditambah "extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks". Kalimat ini hanya memuat unsur yang memang berisiko muncul di adegan itu: daftar anakronisme panjang yang sama di setiap prompt (ponsel, botol plastik, mal, lampu LED) justru bisa memancing generator menggambarnya, jadi tulis anakronisme yang relevan dengan latarnya saja.
   11. Satu baris kosong, lalu dua baris Aturan tetap 1.
 - Cara pakai untuk Rafi: buat lembar karakter dulu (unggah foto rujukan tokoh nyata (`ilustrasi/rujukan-<nama-tokoh>.*`, tautannya di bawah prompt lembar) bersama prompt lembarnya, bila ada), lalu unggah lembar tokoh yang tampil sebagai referensi di setiap adegan, termasuk lembar "kamu" di setiap bidikan A. Kerjakan dalam satu percakapan Gemini dan minta ubah ke 9:16 bila hasilnya tidak vertikal. Bila ada yang meleset, minta Gemini memperbaiki bagian itu saja.
 - Perbarui baris `Jumlah ilustrasi` di Ringkasan konsep (adegan + lembar karakter).
@@ -408,8 +409,8 @@ Contoh prompt bidikan B:
 ```
 Same character as the Sangkuriang reference image.
 Medium-wide shot from a low angle, a half-built earthen dam on a mountain river before dawn. Sangkuriang drives a heavy wooden stake into the mud with both arms, weight thrown forward, jaw clenched, eyes fixed on the darkening water. Around him, shadowy spirit workers with faint ember-like eyes haul logs through the mist, their bodies dissolving into smoke at the edges. Torch flames lean in the wind and wet earth sprays from his feet.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and torch gold with deep shadows, faithful to Sundanese folklore with simple woven cloth and a plain headcloth.
-Avoid characters looking at the camera, stiff symmetrical poses, generic fantasy armor, parang batik pattern, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and torch gold with deep shadows, faithful to Sundanese folklore with simple woven cloth and a plain headcloth.
+Avoid characters looking at the camera, stiff symmetrical poses, generic fantasy armor, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -422,7 +423,7 @@ The viewer is Peladang: the hands and forearms in the foreground match the first
 Medium shot at eye level, the edge of a misty hillside field before dawn, a faint red glow rising behind the eastern ridge.
 First-person point of view. <deskripsi tangan baku babak 1–3, disalin persis>. The left hand grips a wooden pestle; the right hand is raised to shield a small oil lamp.
 An old village woman, small and stooped with grey hair in a loose bun and a faded indigo cloth, stops mid-step and looks straight at the viewer, eyes wide, lips parted, one finger pressed to her mouth. She is a different person from Peladang, with no jewelry.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre and lamp gold against cool grey mist, faithful to Sundanese folklore and rural highland life.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre and lamp gold against cool grey mist, faithful to Sundanese folklore and rural highland life.
 Avoid stiff symmetrical poses, parang batik pattern, extra or malformed hands and fingers, mismatched sleeves, text, watermarks.
 
 Style: detailed vector art

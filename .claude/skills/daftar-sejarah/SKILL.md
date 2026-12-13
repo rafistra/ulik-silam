@@ -449,6 +449,7 @@ Video tampil di kanvas 1080 × 1920: teks layar di sepertiga atas, subtitle dan 
 - Utamakan bidikan sedang atau sedang-lebar dengan wajah di sekitar tengah dan ruang di atas kepala.
 - Adegan pertama setiap entri selalu punya teks layar penanda, jadi pilih isi adegan yang wajar memberi ruang di bagian atas (langit, atap, dinding, kegelapan), ditulis sebagai isi adegan.
 - Prompt tidak memuat kalimat tata letak zona seperti "open space in the top third"; cukup jenis bidikan dan sudut kamera.
+- **Tanpa bingkai.** Gemini kadang menambahkan bingkai putih atau krem dengan garis tepi di sekeliling gambar, seperti panel komik. Bingkai itu ikut terlihat di video karena gambar mengisi penuh kanvas 9:16. Karena itu kalimat gaya di setiap prompt diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan kalimat "Avoid ..." selalu memuat "white border, frame or margin around the image". Hasil yang masih berbingkai dibuat ulang, atau bingkainya dipotong tanpa mengubah rasio 9:16.
 
 **Palet dan cahaya**
 
@@ -458,7 +459,7 @@ Palet mengikuti identitas Ulik Silam ("pelita di kegelapan masa silam"): warna t
 
 - Lembar karakter berlabel `**Lembar karakter: <Nama tokoh>**`, nama persis sama di semua prompt yang merujuknya.
 - **Lembar terpisah untuk penampilan yang berubah besar.** Bila penampilan tokoh berubah jauh di tengah cerita (kilas balik bertahun-tahun, sebelum dan sesudah jatuh miskin, luka berat, penyamaran), buat lembar kedua bernama berbeda (misalnya `Sumirah` untuk masa kini dan `Sumirah Muda` untuk kilas balik), lalu unggah hanya lembar yang sesuai di setiap adegan. Menulis perubahan di prompt saja tidak cukup: Gemini mengikuti gambar acuan, sehingga sobekan, uban, atau gendongan terbawa ke masa lalu. Lembar kedua boleh dibuat dengan mengunggah lembar pertama sebagai acuan wajah ("Use the <Nama> reference image only for her face shape and body ...").
-- Isi prompt lembar karakter: "Character reference sheet of <Nama tokoh>.", deskripsi tokoh baku (persis), tampak depan, samping, dan belakang seluruh badan dalam sikap santai, satu potret wajah tiga perempat, satu panel detail motif kain dan perhiasan, latar polos terang, "Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading", "historically accurate ..." dengan rincian dari riset, kalimat referensi visual bila ada, kalimat "Avoid ..." (anakronisme, teks, label, watermark), satu baris kosong, lalu dua baris Aturan tetap 1.
+- Isi prompt lembar karakter: "Character reference sheet of <Nama tokoh>.", deskripsi tokoh baku (persis), tampak depan, samping, dan belakang seluruh badan dalam sikap santai, satu potret wajah tiga perempat, satu panel detail motif kain dan perhiasan, latar polos terang, "Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading", "historically accurate ..." dengan rincian dari riset, kalimat referensi visual bila ada, kalimat "Avoid ..." (anakronisme, teks, label, watermark), satu baris kosong, lalu dua baris Aturan tetap 1.
 - Urutan isi setiap prompt adegan:
   1. "Same character as the <Nama tokoh> reference image." untuk setiap tokoh berlembar karakter yang tampil, dan "Same building as the <Nama> reference image." atau "Same object as the <Nama> reference image." untuk setiap bangunan atau benda berlembar rujukan; untuk tokoh entri yang tampil sekali, deskripsi tokoh bakunya; untuk entri tanpa lembar, deskripsi baku latarnya.
   2. Bidikan dan sudut kamera, tempat bernama dan bagian ruangnya, masa, waktu hari, cuaca, dan suasana.
@@ -467,10 +468,10 @@ Palet mengikuti identitas Ulik Silam ("pelita di kegelapan masa silam"): warna t
   5. Figuran: jumlah, peran, keragaman, reaksi, dan kalimat pembedanya.
   6. Detail sejarah dari `### Catatan akurasi visual` (arsitektur, bahan, properti, senjata, kendaraan, panji), ditulis dengan bentuk, bahan, dan warnanya, bukan hanya namanya.
   7. Cahaya: sumber, arah, dan warna, plus unsur yang bergerak (asap, debu, kain, air, api).
-  8. "Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading".
+  8. "Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading".
   9. Palet dan cahaya adegan itu, diturunkan dari palet babak: sebut hanya waktu, cuaca, dan sumber cahaya yang memang ada di adegan itu. Jangan menyalin kalimat palet babak yang memuat beberapa suasana (misalnya "kabut pagi, pelita, dan terik pelabuhan") ke setiap adegannya, karena Gemini akan menggabungkan semuanya; kalimat "historically accurate ..." juga hanya menyebut latar adegan itu.
   10. "historically accurate ..." dengan rincian era, tempat, pakaian, dan arsitektur dari riset.
-  11. Kalimat "Avoid ...": isi kolom Hindari, unsur berstatus Dihindari, dan yang relevan dari 2B.1, ditambah "extra or malformed hands and fingers, text, watermarks". Kalimat ini hanya memuat unsur yang memang berisiko muncul di adegan itu: daftar anakronisme panjang yang sama di setiap prompt (ponsel, botol plastik, mal, lampu LED) justru bisa memancing generator menggambarnya, jadi tulis anakronisme yang relevan dengan latarnya saja.
+  11. Kalimat "Avoid ...": isi kolom Hindari, unsur berstatus Dihindari, dan yang relevan dari 2B.1, ditambah "extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks". Kalimat ini hanya memuat unsur yang memang berisiko muncul di adegan itu: daftar anakronisme panjang yang sama di setiap prompt (ponsel, botol plastik, mal, lampu LED) justru bisa memancing generator menggambarnya, jadi tulis anakronisme yang relevan dengan latarnya saja.
   12. Satu baris kosong, lalu dua baris Aturan tetap 1.
 - Setiap unsur di kolom `Bidikan dan visual` adegan itu harus muncul di prompt. Panjang prompt adegan ± 120 sampai 220 kata di luar baris penutup; prompt yang jauh lebih pendek biasanya berarti ada unsur yang hilang.
 - Detail visual lain (arsitektur, perabot, kendaraan, senjata) diperiksa dan dicatat di `### Catatan akurasi visual`.
@@ -482,8 +483,8 @@ Contoh prompt adegan pertama sebuah entri:
 ```
 Same character as the Sultan Agung reference image.
 Medium-wide shot from a slightly low angle, a palace courtyard at dusk with a tall dark roofline against an amber sky. Sultan Agung strides down the pendopo steps, one hand on the hilt of his keris, the other raised to halt the kneeling commanders; brows drawn low, jaw set, eyes fixed on the distant western horizon. Three commanders, weathered men of different ages in plain dark cloth and simple headcloths, kneel on the stone with heads bowed, one glancing up uneasily. The commanders are different people from Sultan Agung, with no gold jewelry. Torch flames lean in the evening wind. Foreground: the edge of the stone steps and a torch stand; middle ground: Sultan Agung and the commanders; background: the dark roof of the pendopo against the amber sky.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of copper, deep brown and torch gold with deep shadows, historically accurate early 17th-century Javanese court of Mataram.
-Avoid characters looking at the camera, stiff symmetrical poses, background figures copying Sultan Agung's face or outfit, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of copper, deep brown and torch gold with deep shadows, historically accurate early 17th-century Javanese court of Mataram.
+Avoid characters looking at the camera, stiff symmetrical poses, background figures copying Sultan Agung's face or outfit, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -495,7 +496,7 @@ Contoh lembar rujukan bangunan:
 Reference sheet of Benteng Rotterdam.
 <deskripsi baku bangunan dari riset, disalin persis: bentuk dan denah kasar, bahan dan warna dinding, bastion, gerbang, bangunan di dalam benteng, kondisi pada akhir abad ke-17>.
 Front view, side view, and three-quarter aerial view of the whole fort, plus one close-up panel of the wall stonework and gate. One small human figure beside the gate for scale. Plain light background.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate late 17th-century VOC fort in Makassar.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate late 17th-century VOC fort in Makassar.
 Avoid modern buildings, power lines, cars, signage, readable text, labels, watermarks.
 
 Style: detailed vector art
@@ -507,7 +508,7 @@ Contoh prompt adegan entri tempat:
 ```
 Same building as the Benteng Rotterdam reference image.
 Wide shot from the sea at early morning, low mist over calm water and a pale gold sky above the fort walls. Small wooden boats row toward the water gate; on the nearest boat an older fisherman with a faded headcloth pulls the oars while a boy at the bow points up at the bastion. Two sentries on the wall walk slowly along the parapet, one leaning on his musket, both looking out to sea. The sentries and boatmen are varied in age and build, with plain period clothing. Gulls wheel above the flagpole. Foreground: the bow of the nearest boat and rippling water; middle ground: the sea wall and water gate; background: the bastion, the roofs inside the fort, and the pale sky.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sandstone, sea grey-green and morning gold with soft shadows, historically accurate late 17th-century Makassar harbor.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sandstone, sea grey-green and morning gold with soft shadows, historically accurate late 17th-century Makassar harbor.
 Avoid characters looking at the camera, stiff symmetrical poses, modern buildings, power lines, motorboats, readable text, extra or malformed hands and fingers, watermarks.
 
 Style: detailed vector art

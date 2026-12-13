@@ -19,7 +19,7 @@
 | Sudut cerita | Dari sudut Inggit: perceraian sebagai pilihannya sendiri (menolak dimadu), hidup tanpa menuntut, dan pengampunan; dibuka dengan surat cerai bertanda tangan para pendiri bangsa |
 | Dipilih karena | Peta seri dari brief yang disetujui; Rafi memilih hook opsi 1(a): empat tanda tangan di surat cerai 1943; v3: menjadi "tiga saksi" karena salinan surat menunjukkan Soekarno dan Inggit sebagai penanda tangan |
 | Asumsi | Klaim yang hanya bersumber dari otobiografi Soekarno dipakai dengan penanda "kenang Soekarno" (seperti Part 1 dan 2). Waktu pertama kali Soekarno meminta izin beristri lagi diperdebatkan (Bengkulu menurut Adams hlm. 82, Jakarta menurut Tirto), jadi narasi tidak menyebut kapan permintaan itu diajukan. Kutipan Sunda tahun 1970 dan 1980 dibacakan dalam terjemahan Indonesia; aslinya dipasang di subtitle (2B). Kutipan Inggit tahun 1980 ("tidak mau seperti kucing") dipindah dari Part 1 ke adegan 10 sebagai suara Inggit sendiri tentang hidup mandiri |
-| Versi | v3.1, 2026-12-13 (v1: judul "Inggit Memilih Cerai daripada Dimadu Soekarno"; v2: judul menjaga kejutan pembuka, klausa rekap di adegan 3, kutipan 1980 dari Part 1 masuk adegan 10, isi adegan 9 dan 10 lama digabung di adegan 9, kalimat wafatnya Fatmawati di adegan 16 dihapus; v3: verifikasi ulang, hook menjadi "tiga saksi", bedak dan pengiring Fatmawati dihapus, penanda sumber ditambahkan; v3.1: Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 4, 6, 8, 9, 12, 13); penanda sumber tetap) |
+| Versi | v3.2, 2026-12-13 (v1: judul "Inggit Memilih Cerai daripada Dimadu Soekarno"; v2: judul menjaga kejutan pembuka, klausa rekap di adegan 3, kutipan 1980 dari Part 1 masuk adegan 10, isi adegan 9 dan 10 lama digabung di adegan 9, kalimat wafatnya Fatmawati di adegan 16 dihapus; v3: verifikasi ulang, hook menjadi "tiga saksi", bedak dan pengiring Fatmawati dihapus, penanda sumber ditambahkan; v3.1: Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 4, 6, 8, 9, 12, 13); penanda sumber tetap; v3.2: prompt tanpa bingkai putih ("Full-bleed ... edge to edge" dan "white border, frame or margin around the image" di Avoid)) |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -153,9 +153,9 @@ Character reference sheet of Inggit Garnasih (masa tua).
 Use the uploaded Inggit Garnasih (1930-an) reference image only for her face shape and features; she is now twenty to forty years older.
 Inggit Garnasih in old age, a Sundanese woman from her early seventies to her early nineties, living simply in her own house in Bandung between 1960 and 1984. Small and slightly stooped but alert and dignified. Warm light-brown wrinkled skin, an oval face with high cheekbones, strong arched grey brows and sharp dark eyes, silver-grey wavy hair pulled back into a small low bun. She wears a long-sleeved kebaya printed with small dark floral sprigs, a plain brown batik sinjang with no diagonal bands and a thin cream shawl over her shoulders; simple dark slippers. Small plain gold stud earrings. Calm, upright bearing, slow and deliberate movements, a warm but firm gaze.
 Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of her face, and one detail panel of the floral-sprig kebaya, the cream shawl and the plain brown sinjang, on a plain light background.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate Sundanese older women's dress in Bandung from the 1960s to the early 1980s.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate Sundanese older women's dress in Bandung from the 1960s to the early 1980s.
 Use the uploaded photograph only as a reference for her face in old age and the cut of her kebaya, not for the pose or photographic style.
-Avoid parang batik motif, diagonal batik bands, headscarf, walking stick, glasses, heavy makeup, black hair, text, labels, watermarks.
+Avoid parang batik motif, diagonal batik bands, headscarf, walking stick, glasses, heavy makeup, black hair, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -169,8 +169,8 @@ Foto rujukan: [Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)](https://common
 Reference sheet of Rumah Inggit di Ciateul.
 A modest single-storey house on a quiet street in Bandung, the home of Inggit Garnasih: white plastered walls over a low dark stone plinth, a terracotta tile roof made of two joined hipped sections with wide overhanging eaves, tall wooden casement windows with small glass panes in dark-stained frames, plain dark wooden doors, small ventilation slits above the windows, a small raised front terrace with a few potted plants, and a small front garden with a low fence. Plain, tidy and slightly worn. Roughly twice the height of a person at the roof ridge.
 Front view, side view and a three-quarter aerial view, one detail panel of a casement window with its small glass panes and the stone plinth below it, and one small human figure standing on the terrace for scale, on a plain light background.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate modest town house in Bandung from the 1950s to the 1980s.
-Avoid museum signage, plaques, motorcycles, modern tall buildings, power lines, satellite dishes, text, labels, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate modest town house in Bandung from the 1950s to the 1980s.
+Avoid museum signage, plaques, motorcycles, modern tall buildings, power lines, satellite dishes, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -184,8 +184,8 @@ Aspect ratio: 9:16
 
 ```
 Overhead close-up of a wooden desk in a room in Jakarta in January 1943, at midday. Foreground: the edge of a typed sheet of paper in old-style typewriting, the lines too small and blurred to read. Middle ground: a man's hand in a white shirt cuff and dark jacket sleeve signs at the bottom of the sheet with a dip pen, while a woman's hand in a plain cream kebaya sleeve rests beside the sheet holding a second pen, waiting her turn; three other men's hands in dark jacket sleeves wait at the edges of the frame, one resting beside an inkwell, one with fingers lightly drumming on the wood, one holding a third pen; no faces are visible. Background: the polished desk surface, a glass inkwell, a blotter and the soft shadows of the men standing around the desk. Cool daylight from a side window falls across the paper, and the wet ink glints.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of cream paper, black ink, cool grey-blue window light and warm wood brown, historically accurate 1943 office interior in Jakarta during the Japanese occupation.
-Avoid faces, readable writing on the paper, ballpoint pens, modern stationery, flags, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of cream paper, black ink, cool grey-blue window light and warm wood brown, historically accurate 1943 office interior in Jakarta during the Japanese occupation.
+Avoid faces, readable writing on the paper, ballpoint pens, modern stationery, flags, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -204,8 +204,8 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image, now in her mid-fifties.
 Medium shot from behind three standing men in a plain room in Jakarta in January 1943, at midday. Foreground: the backs and shoulders of three men in plain dark jackets and black peci caps, of different builds, one tall and slim, one stocky, one slightly stooped; their faces are not visible. Middle ground: a wooden desk with a single typed sheet and an inkwell. Background: across the desk, Inggit Garnasih sits upright on a wooden chair, small in the frame and seen in profile, hands folded in her lap, gaze lowered to the paper, her expression composed and unreadable; a plain whitewashed wall behind her. The three men are different people from Soekarno, with no white suit. Cool, flat light from a tall window on the left.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of cream, cool grey-blue, dark navy and warm wood brown, historically accurate 1943 interior in Jakarta during the Japanese occupation.
-Avoid faces of the three men, readable writing, flags, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of cream, cool grey-blue, dark navy and warm wood brown, historically accurate 1943 interior in Jakarta during the Japanese occupation.
+Avoid faces of the three men, readable writing, flags, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -216,8 +216,8 @@ Aspect ratio: 9:16
 ```
 Same character as the Inggit Garnasih (1930-an) reference image, now in her mid-fifties.
 Three-quarter close-up of Inggit Garnasih seated at a wooden desk in a room in Jakarta in January 1943, at midday. Foreground: the blurred edge of a typed sheet of paper and an inkwell. Middle ground: Inggit looks down at the paper with dry eyes, her jaw set, her lips pressed together and her chin slightly raised; a few grey streaks in her hair, the cream selendang over her shoulder, the plain ochre kebaya with three small brooches. No other people in the frame. Background: a softly blurred plain room with a tall window. Cool daylight from the window falls across half of her face, leaving the other half in soft shadow.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of cream, ochre, cool grey-blue and soft shadow brown, historically accurate 1943 interior in Jakarta during the Japanese occupation.
-Avoid tears, readable writing, heavy makeup, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of cream, ochre, cool grey-blue and soft shadow brown, historically accurate 1943 interior in Jakarta during the Japanese occupation.
+Avoid tears, readable writing, heavy makeup, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -231,8 +231,8 @@ Aspect ratio: 9:16
 Same character as the Soekarno (1920-an) reference image, now in his early forties, in a crumpled white suit and black velvet peci.
 Same character as the Inggit Garnasih (1930-an) reference image, now in her mid-fifties.
 Wide high-angle shot of the fish harbour in Jakarta in July 1942, in hot late-afternoon light. Foreground: murky water and the bows of wooden fishing sailboats. Middle ground: a small motorboat bumps against old stone steps; Soekarno climbs onto the steps, tired and thin, while a boatman helps Inggit Garnasih up behind him, her face weary but upright, one hand holding her selendang. Fishermen and fish sellers of different ages, men in shorts, singlets and headcloths and women in plain kebaya, carry baskets nearby; they are different people from Soekarno and Inggit, with no white suit and no ochre kebaya. Background: a crowded fish market with low tiled roofs and moored sailboats. Golden late light and long shadows.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of ochre, murky sea green, weathered wood brown and golden light, historically accurate 1942 fish harbour in Batavia during the Japanese occupation.
-Avoid outboard motors, lettering on boats, identical faces, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of ochre, murky sea green, weathered wood brown and golden light, historically accurate 1942 fish harbour in Batavia during the Japanese occupation.
+Avoid outboard motors, lettering on boats, identical faces, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -244,8 +244,8 @@ Aspect ratio: 9:16
 Same character as the Soekarno (1920-an) reference image, now in his early forties, in a plain white shirt without tie and black velvet peci.
 Same character as the Inggit Garnasih (1930-an) reference image, now in her mid-fifties.
 Medium shot at eye level in the main room of a house in Jakarta in 1942, at night. Foreground: an empty rattan chair. Middle ground: Soekarno stands by a tall window with his back turned to Inggit, one hand on the window frame, his shoulders heavy; Inggit Garnasih sits on a rattan chair across the room, watching his back with a still, searching gaze. A wide empty stretch of floor lies between them. No other people. Background: the dark window, plain walls and simple wooden furniture. A single table lamp on one side casts warm yellow light, and their two long shadows fall apart on the floor without touching.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep brown, ochre and lamp yellow with deep shadows, historically accurate 1942 house interior in Jakarta during the Japanese occupation.
-Avoid other people, modern furniture, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of deep brown, ochre and lamp yellow with deep shadows, historically accurate 1942 house interior in Jakarta during the Japanese occupation.
+Avoid other people, modern furniture, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -257,8 +257,8 @@ Aspect ratio: 9:16
 Same character as the Soekarno (1920-an) reference image, now in his early forties, in a plain white shirt without tie and black velvet peci.
 Same character as the Inggit Garnasih (1930-an) reference image, now in her mid-fifties.
 Close-up over Inggit's shoulder in a house in Jakarta in 1942, at night. Foreground: the blurred back of Inggit Garnasih's head with her low bun and the edge of her cream selendang. Middle ground: Soekarno sits facing her across a small table, leaning forward, speaking earnestly with one open palm extended toward her; his eyebrows raised, his eyes pleading and persuasive. Background: a plain wall and the dark wood of a tall cupboard. A table lamp below the frame lights his face warmly from beneath, and the rest of the room falls into shadow.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep brown, cream and lamp yellow with deep shadows, historically accurate 1942 house interior in Jakarta during the Japanese occupation.
-Avoid Inggit's face, other people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of deep brown, cream and lamp yellow with deep shadows, historically accurate 1942 house interior in Jakarta during the Japanese occupation.
+Avoid Inggit's face, other people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -269,8 +269,8 @@ Aspect ratio: 9:16
 ```
 Same character as the Inggit Garnasih (1930-an) reference image, now in her mid-fifties.
 Three-quarter close-up from slightly below in a house in Jakarta in 1942, at night. Foreground: the edge of a wooden table and her hand pressed flat on it as she rises. Middle ground: Inggit Garnasih stands up from her chair and turns toward someone outside the frame; her eyes are sharp and wet but no tears fall, her lips are closed tight, her head held high and her shoulders square. No other people in the frame. Background: a dark room dissolving into shadow. A single warm lamp light sweeps across her face from the side, the strongest light in the scene.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep brown and lamp yellow with the deepest shadows of the video, a single warm light source, historically accurate 1942 house interior in Jakarta during the Japanese occupation.
-Avoid tears running down her face, other people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of deep brown and lamp yellow with the deepest shadows of the video, a single warm light source, historically accurate 1942 house interior in Jakarta during the Japanese occupation.
+Avoid tears running down her face, other people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -292,8 +292,8 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 Same character as the Soekarno (1920-an) reference image, now in his early forties, in a white shirt with rolled sleeves and black velvet peci.
 Same character as the Inggit Garnasih (1930-an) reference image, now in her mid-fifties.
 Wide shot at eye level of the front yard of a simple house in Bandung in 1943, in pale morning light. Foreground: a low bamboo fence and a few potted plants. Middle ground: Soekarno kneels on the small front terrace, opening a wooden chest and a leather suitcase and lifting out folded cloth and household things; Inggit Garnasih stands in the open doorway above him, hands clasped, watching quietly with a steady, sorrowful gaze. Background: the plain house with whitewashed walls and a tiled roof; on the street behind the fence a black early-1940s sedan waits with a driver in a plain dark shirt, small and distant, a different person from Soekarno with no peci. Cool morning light and soft mist.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of pale cream, faded green and soft grey morning light, historically accurate 1943 house in Bandung during the Japanese occupation.
-Avoid modern cars, readable number plates, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of pale cream, faded green and soft grey morning light, historically accurate 1943 house in Bandung during the Japanese occupation.
+Avoid modern cars, readable number plates, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -304,8 +304,8 @@ Aspect ratio: 9:16
 ```
 Same character as the Inggit Garnasih (1930-an) reference image, now in her late fifties.
 Medium shot from slightly above in a simple kitchen in Bandung in the 1940s, at midday. Foreground: a woven bamboo rice basket half full of rice. Middle ground: Inggit Garnasih sits on a low wooden stool, winnowing rice on a round flat woven bamboo tray with steady hands, her face calm and focused, eyes on the grains. No other people. Background: a woven bamboo wall, a clay wood-fired stove, a wooden shelf with clay jars and a small window. Midday light from the window catches a few light husks drifting in the air.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of cream, warm brown and pale straw in midday light, historically accurate 1940s Sundanese home kitchen in Bandung.
-Avoid plastic, metal pots with brand labels, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of cream, warm brown and pale straw in midday light, historically accurate 1940s Sundanese home kitchen in Bandung.
+Avoid plastic, metal pots with brand labels, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -316,8 +316,8 @@ Aspect ratio: 9:16
 ```
 Same character as the Inggit Garnasih (1930-an) reference image, now in her late fifties.
 Close-up from above of a small wooden table in a simple house in Bandung in the 1940s, at night. Foreground: a few worn coins beside a small woven bamboo basket. Middle ground: Inggit Garnasih's hands, with fine wrinkles, count the coins slowly into a small cloth pouch; only her hands and the sleeves of her ochre kebaya are visible. Background: a folded, sealed letter lies untouched at the far corner of the table beside a small oil lamp. No other people. The oil lamp gives a small circle of warm yellow light, and the edges of the table fall into darkness.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep brown, brass and lamp yellow, one oil lamp as the only light source, historically accurate 1940s Sundanese home in Bandung.
-Avoid readable writing on the letter or coins, paper banknotes, faces, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of deep brown, brass and lamp yellow, one oil lamp as the only light source, historically accurate 1940s Sundanese home in Bandung.
+Avoid readable writing on the letter or coins, paper banknotes, faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -328,8 +328,8 @@ Aspect ratio: 9:16
 ```
 Same character as the Inggit Garnasih (1930-an) reference image, now in her late fifties.
 Wide side view of the front veranda of a simple house in Bandung on 17 August 1945, at dusk. Foreground: a wooden veranda post and a hanging fern in a basket. Middle ground: Inggit Garnasih sits alone on a wooden chair on the veranda, hands resting in her lap, looking out at the quiet street; her expression is calm, distant and dignified, with a trace of sorrow at the corners of her mouth. No other people. Background: an empty village lane, trees and tiled roofs under a fading orange and violet sky. Warm dusk light from the side lays long soft shadows across the veranda floor.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of fading orange, violet, cream and warm brown in dusk light, historically accurate 1945 house and street in Bandung.
-Avoid flags, crowds, radios, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of fading orange, violet, cream and warm brown in dusk light, historically accurate 1945 house and street in Bandung.
+Avoid flags, crowds, radios, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -343,8 +343,8 @@ Aspect ratio: 9:16
 Same character as the Inggit Garnasih (masa tua) reference image, in her early seventies.
 Same building as the Rumah Inggit di Ciateul reference image.
 Medium shot from slightly behind Soekarno in the front room of Inggit's house in Bandung in 1960, at midday. Foreground: the back and shoulder of President Soekarno, now about sixty, in a cream military-style presidential jacket and a black velvet peci, seen from behind and in partial profile so that his face is not clearly visible. Middle ground: Inggit Garnasih stands facing him, one hand resting on his shoulder, looking up at him with a gentle but firm gaze, her lips slightly parted as if giving advice. Background: old wooden furniture, framed photographs with no recognizable faces on a plain white wall, and a wooden casement window with small glass panes. Soft midday light from the window.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of warm cream, soft wood brown and pale gold light, historically accurate 1960 Bandung home interior.
-Avoid Soekarno's full face, detailed medals, sunglasses, baton, television, recognizable faces in the photographs, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of warm cream, soft wood brown and pale gold light, historically accurate 1960 Bandung home interior.
+Avoid Soekarno's full face, detailed medals, sunglasses, baton, television, recognizable faces in the photographs, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -355,8 +355,8 @@ Aspect ratio: 9:16
 ```
 Same character as the Inggit Garnasih (masa tua) reference image, in her early eighties.
 Medium side shot in a hushed mourning room in Jakarta in June 1970, in dim daylight. Foreground: the edge of a white cloth draped over a bier and a few strings of white jasmine. Middle ground: Inggit Garnasih, frail and small, sits on a wooden chair beside the covered bier, one hand touching the edge of the white cloth; her head is bowed, her eyes closed and her lips trembling as she whispers. The body is fully covered and not visible. Background: mourners as quiet, faceless dark silhouettes standing along the wall, and a tall window with pale light. Pale, cool light falls on her silver hair and the white cloth.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of white, pale grey, soft cream and muted green, historically accurate 1970 mourning room in Jakarta.
-Avoid a visible body or face of the deceased, lettering, flags, faces on the silhouettes, cameras, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of white, pale grey, soft cream and muted green, historically accurate 1970 mourning room in Jakarta.
+Avoid a visible body or face of the deceased, lettering, flags, faces on the silhouettes, cameras, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -368,8 +368,8 @@ Aspect ratio: 9:16
 Same character as the Inggit Garnasih (masa tua) reference image, in her early nineties.
 Same building as the Rumah Inggit di Ciateul reference image.
 Wide shot at eye level in the front room of Inggit's house in Bandung in early 1980, at midday. Foreground: the back of an old wooden armchair. Middle ground: Fatmawati, a dignified Indonesian woman in her late fifties wearing a long white kerudung draped loosely over her head and shoulders, a pale long kebaya and a dark batik sarong, steps slowly into the room with her head bowed so that her face is not clearly visible. Inggit Garnasih sits in the armchair and turns toward the visitor with a calm, attentive face. Fatmawati is a different person from Inggit, with no floral kebaya and no cream shawl. Background: the bright open door and a white wall. Daylight streams in from the doorway.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of warm cream, white and soft wood brown in bright daylight, historically accurate 1980 Bandung home interior.
-Avoid a clear face on Fatmawati, other people, kneeling, television, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of warm cream, white and soft wood brown in bright daylight, historically accurate 1980 Bandung home interior.
+Avoid a clear face on Fatmawati, other people, kneeling, television, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -380,8 +380,8 @@ Aspect ratio: 9:16
 ```
 Same character as the Inggit Garnasih (masa tua) reference image, in her early nineties.
 Close-up in the front room of Inggit's house in Bandung in early 1980, at midday. Foreground: the shoulder of a visitor in a long white kerudung, her face hidden against Inggit's shoulder. Middle ground: Inggit Garnasih, seated, embraces the visitor and gently strokes the back of her covered head with one wrinkled hand; Inggit's eyes are wet and soft, with a faint, forgiving smile. Both women are seated side by side. Background: a softly blurred white wall and a wooden casement window. Warm side light from the window wraps around them.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of white, warm cream and soft amber, historically accurate 1980 Bandung home interior.
-Avoid the visitor's face, kneeling, other people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of white, warm cream and soft amber, historically accurate 1980 Bandung home interior.
+Avoid the visitor's face, kneeling, other people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -394,8 +394,8 @@ Aspect ratio: 9:16
 ```
 Same building as the Rumah Inggit di Ciateul reference image.
 Medium shot of a simple bedroom in Inggit's house in Bandung in April 1984, in early morning. Foreground: a small wooden side table with a porcelain cup and saucer. Middle ground: an empty wooden chair by the window, with a neatly folded kebaya printed with small dark floral sprigs on its seat and a thin cream shawl draped over its back. No people. Background: a wooden casement window with small glass panes, a white wall and the green leaves of a tree outside. Pale morning light slants across the empty chair and the floor, with fine dust floating in the beam.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of pale cream, soft white, muted green and gentle gold, historically accurate 1984 Bandung home interior.
-Avoid people, coffins, flowers in modern wrapping, television, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of pale cream, soft white, muted green and gentle gold, historically accurate 1984 Bandung home interior.
+Avoid people, coffins, flowers in modern wrapping, television, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -406,8 +406,8 @@ Aspect ratio: 9:16
 ```
 Same building as the Rumah Inggit di Ciateul reference image.
 Wide shot from across the street of Inggit's house in Bandung today, in 2026, in the late afternoon. Foreground: a paved sidewalk and the edge of an asphalt street. Middle ground: the modest white house with its terracotta tile roof, kept simple and slightly worn, a small garden, a low fence, a squat stone marker block on the lawn and a red-and-white flag on a thin pole; a street-name sign on a pole at the corner with no readable letters. Two passers-by in present-day casual clothes walk past, small and distant, their faces indistinct. Background: a tall plain modern building rising behind the house, and trees against a soft gold sky. Warm late-afternoon light.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of warm gold, white, terracotta and soft green, accurate present-day street in Bandung.
-Avoid readable signs, logos, billboards, motorcycles in the foreground, close-up faces, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of warm gold, white, terracotta and soft green, accurate present-day street in Bandung.
+Avoid readable signs, logos, billboards, motorcycles in the foreground, close-up faces, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -419,8 +419,8 @@ Aspect ratio: 9:16
 Same character as the Inggit Garnasih (1930-an) reference image.
 Same building as the Gerbang Sukamiskin reference image, used here as a symbolic gate.
 Wide symbolic shot from behind on a dirt road at dusk. Foreground: the tall whitewashed gateway with its heavy dark timber doors swung wide open, warm golden light pouring out from beyond it onto the road. Middle ground: Inggit Garnasih walks away from the gate along the road, seen from behind, her head held high and her back straight, her steps calm; her cream selendang lifts gently in the wind. No other people. Background: the road stretching toward low green hills under a wide dusk sky in warm orange and soft violet. The long shadow of the gate falls on the road behind her.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of warm gold, soft orange, violet and earthy brown in dusk light, historically inspired 1940s landscape near Bandung.
-Avoid red paint on the gate, guards, crowds, her face, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of warm gold, soft orange, violet and earthy brown in dusk light, historically inspired 1940s landscape near Bandung.
+Avoid red paint on the gate, guards, crowds, her face, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -795,6 +795,7 @@ Checklist:
 | --- | --- | --- | --- |
 | v3 | 2026-12-13 | Verifikasi ulang klaim: hook menjadi "tiga saksi" (Soekarno dan Inggit menandatangani, tiga tokoh menjadi saksi) dengan penanda di adegan 3; bedak dihapus dari adegan 9 dan 10; pengiring Fatmawati dihapus dari adegan 14; "Februari 1980" menjadi "awal 1980"; penanda di adegan 4, 8, 13; "berbisik" menjadi "berkata di sisi jenazahnya"; "sejak 2009" menjadi "sudah berkali-kali diusulkan"; teks layar adegan 16 "Bandung, 1984" | Belum ada aset; ilustrasi adegan 1, 9, 10, 14 dan rekaman semua babak memakai teks v3 |
 | v3.1 | 2026-12-13 | Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 4, 6, 8, 9, 12, 13); penanda sumber tetap | Belum ada rekaman; tidak ada aset yang dibuat ulang |
+| v3.2 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Ilustrasi yang sudah berbingkai dibuat ulang atau bingkainya dipotong |
 
 ## Sumber
 
