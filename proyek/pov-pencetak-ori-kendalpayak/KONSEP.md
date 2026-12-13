@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Pengepak Uang ORI di Malang, 1946 |
 | Slug | pov-pencetak-ori-kendalpayak |
-| Versi | v2, 2026-11-07 |
+| Versi | v2.1, 2026-12-13 (v2.1: prompt tanpa bingkai putih) |
 | Lapisan | Sejarah |
 | Latar | Kendalpayak, Malang |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -140,7 +140,7 @@ Character reference sheet of Pengepak Uang.
 Pengepak Uang, a fictional Javanese printing-house worker of about forty in 1946, from Kendalpayak near Malang, East Java. Lean, wiry build, warm medium-brown skin, an oval face with high cheekbones, deep-set dark brown eyes, thick straight brows, a broad nose, thin lips, clean-shaven, short black hair greying at the temples. Wears a plain black velvet peci cap; a faded off-white collarless cotton shirt with sleeves rolled to just below the elbow; loose dark-brown cotton trousers held by a plain cloth belt; simple worn leather sandals. A thin pale scar across the back of the left hand and faint blue-grey ink stains in the finger creases. A short pencil tucked behind the right ear. No jewelry. Moves with quick, careful hands and the slight forward stoop of someone who has leaned over printing machines for twenty years.
 Full-body front, side and back views in a relaxed natural standing pose, one three-quarter face portrait, one detail panel of the peci, shirt fabric and sandals, and one first-person panel showing only the hands and forearms from the viewer's own point of view, raised at chest height holding a tied bundle of banknotes: Lean medium-brown Javanese man's hands of about forty with broad knuckles, short clean nails, faint blue-grey ink stains in the finger creases and a thin pale scar across the back of the left hand, sleeves of a faded off-white collarless cotton shirt rolled to just below the elbow, bare wrists, no rings or jewelry.
 Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate 1940s East Javanese factory worker clothing: black velvet peci, collarless cotton shirt, plain cotton trousers.
-Avoid parang batik pattern, military uniform, wristwatch, rings, modern clothing, labels, text, watermarks.
+Avoid parang batik pattern, military uniform, wristwatch, rings, modern clothing, labels, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -154,7 +154,7 @@ Yu Sarni, a fictional Javanese woman packer of about thirty-five in 1946, from a
 Full-body front, side and back views in a relaxed natural standing pose, one three-quarter face portrait, and one detail panel of the lurik stripe pattern (dark brown cotton with narrow cream and rust-red vertical stripes), the safety-pin kebaya fastening, the konde bun with iron hairpin and the brass stud earrings.
 Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate 1940s Javanese working woman's dress: simple cotton kebaya fastened with safety pins, hand-woven striped lurik kain, plain konde bun.
 If an archival photo of women workers at a NIMEF factory is uploaded, use it only as a reference for the working women's everyday clothing, not for faces, poses or art style.
-Avoid parang batik pattern, gold jewelry, lace or embroidered kebaya, modern hijab styles, sandals with heels, labels, text, watermarks.
+Avoid parang batik pattern, gold jewelry, lace or embroidered kebaya, modern hijab styles, sandals with heels, labels, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -171,8 +171,8 @@ Medium close shot at chest height across a long wooden packing table, inside a d
 First-person point of view. Lean medium-brown Javanese man's hands of about forty with broad knuckles, short clean nails, faint blue-grey ink stains in the finger creases and a thin pale scar across the back of the left hand, sleeves of a faded off-white collarless cotton shirt rolled to just below the elbow, bare wrists, no rings or jewelry. Both hands press a thick bundle of banknotes into an open besek (a square box about twenty centimetres wide and ten centimetres deep, woven from thin pale yellowish-white bamboo strips in a diagonal two-over-two twill, closed by pressing a second matching besek over it as a lid); the right hand pulls a length of hemp twine tight around the bundle; the banknotes are grey-blue, teal and green paper notes with fine guilloche line borders, a small oval portrait at the left end and a landscape of terraced rice fields under a smoking volcano, all markings blurred and illegible.
 Across the table Yu Sarni freezes mid-reach for the next besek lid, looks straight at the viewer with narrowed eyes and brows drawn together, one finger raised to her pressed lips, shoulders tense.
 Behind her, two other packers, an older grey-haired man in a dark shirt and a thin teenage boy in a white singlet, bend over stacks of besek, glancing toward a dark doorway; they are different people from Yu Sarni, with plainer clothes and no earrings.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and lamp gold with muted blue-green paper tones, deep shadows, light from bare hanging bulbs under tin shades, historically accurate 1940s East Javanese factory setting, long wooden tables, stacked besek boxes and folded burlap jute sacks.
-Avoid background figures copying Yu Sarni's face or outfit, identical faces, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and lamp gold with muted blue-green paper tones, deep shadows, light from bare hanging bulbs under tin shades, historically accurate 1940s East Javanese factory setting, long wooden tables, stacked besek boxes and folded burlap jute sacks.
+Avoid background figures copying Yu Sarni's face or outfit, identical faces, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -185,8 +185,8 @@ Same character as the Yu Sarni reference image.
 Medium-wide shot from a slightly low angle, the same packing hall at night, sacks piled by a wide wooden warehouse door that opens onto narrow steam-tram rails.
 Yu Sarni kneels on one knee, mid-motion shoving a closed square pale-bamboo besek, tied crosswise with twine, into the mouth of a rough brown jute sack held open by her other hand; jaw set, lips pressed thin, eyes on the sack mouth, a loose strand of hair swinging.
 Beside her a stocky middle-aged man with a shaved head and a faded grey shirt stitches a full sack shut with a large curved needle, frowning in concentration; a lanky young man in a brown shirt drags another full sack toward the door. They are different people from Yu Sarni, with plainer clothes, no earrings and no kebaya.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and lamp gold with muted blue-green paper tones, deep shadows, light from bare hanging bulbs under tin shades, historically accurate 1940s East Javanese factory setting, burlap jute sacks, square woven bamboo besek boxes, wooden warehouse doors with narrow steam-tram rails outside.
-Avoid characters looking at the camera, background figures copying Yu Sarni's face or outfit, identical faces, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and lamp gold with muted blue-green paper tones, deep shadows, light from bare hanging bulbs under tin shades, historically accurate 1940s East Javanese factory setting, burlap jute sacks, square woven bamboo besek boxes, wooden warehouse doors with narrow steam-tram rails outside.
+Avoid characters looking at the camera, background figures copying Yu Sarni's face or outfit, identical faces, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -198,8 +198,8 @@ Aspect ratio: 9:16
 Wide shot at eye level of a factory gate at night, a long low brick-and-plaster factory building behind it with tall lit windows and a brick chimney against a dark starless sky, narrow steam-tram rails running through the gate into the factory yard.
 Two Republican guards of 1946 in improvised, unmatched clothing stand at the iron gate: one young, tall and thin in a faded khaki short-sleeved shirt and khaki shorts with a woven pale pandan-leaf cap, barefoot, turning his head sharply toward the dark road and gripping the sling of an old long bolt-action rifle; the other older and stocky, bareheaded, in a mismatched dark-green shirt, rolled long trousers and worn canvas shoes, leaning on the gatepost with an old short carbine and squinting into the darkness. Through the windows, silhouettes of big cast-iron printing presses.
 The guards are different people from each other, varied in age, height and dress.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and lamp gold with muted blue-green paper tones, deep shadows, light from bare hanging bulbs under tin shades, historically accurate 1940s East Javanese factory setting, Republican guards of 1946 in mismatched improvised clothing (shorts, plain shirts, peci or bare heads, often barefoot) with old Japanese and Dutch bolt-action rifles.
-Avoid characters looking at the camera, modern camouflage uniforms, matching standard uniforms, assault rifles, helmets with netting, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and lamp gold with muted blue-green paper tones, deep shadows, light from bare hanging bulbs under tin shades, historically accurate 1940s East Javanese factory setting, Republican guards of 1946 in mismatched improvised clothing (shorts, plain shirts, peci or bare heads, often barefoot) with old Japanese and Dutch bolt-action rifles.
+Avoid characters looking at the camera, modern camouflage uniforms, matching standard uniforms, assault rifles, helmets with netting, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -213,8 +213,8 @@ Aspect ratio: 9:16
 Medium-wide shot from a slightly high angle inside a simple coffee-roasting shed in 1901, open timber roof, smoke drifting through sunbeams.
 Two Javanese workers, one older with a plain dark indigo headcloth tied as an iket and bare chest, one young in a loose undyed cotton shirt, lean into turning the crank of a big black iron roasting drum over a wood fire, sweat on their brows, eyes on the smoking beans; a third worker pours roasted beans from a flat bamboo tray, coughing slightly.
 Two Dutch businessmen in white linen suits and pith helmets stand by the doorway, one pointing at the drum and talking, the other writing in a notebook; they are clearly different people from the workers, pale-skinned and moustached.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm sepia palette of coffee brown, cream and brass, dusty afternoon sunbeams slanting through high factory windows, historically accurate turn-of-the-century colonial East Java coffee roasting shed, iron roasting drum, bamboo trays, jute coffee sacks.
-Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm sepia palette of coffee brown, cream and brass, dusty afternoon sunbeams slanting through high factory windows, historically accurate turn-of-the-century colonial East Java coffee roasting shed, iron roasting drum, bamboo trays, jute coffee sacks.
+Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -226,8 +226,8 @@ Aspect ratio: 9:16
 Wide shot at eye level of a large factory printing hall in the 1920s, high windows, rows of heavy machines, some driven by electric motors through leather belts.
 A young Javanese worker seen from behind and slightly to the side, in a white collarless shirt and dark trousers, black peci, mid-motion feeding a sheet of cardboard into the jaws of a black cast-iron platen press, his weight on the front foot; further along, an older foreman in a grey jacket checks a freshly printed sheet against the light.
 Several other workers of varied ages tend a big flatbed cylinder press and stack flat folded cardboard boxes and bundles of small tickets; they wear plain shirts in different muted colours.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm sepia palette of coffee brown, cream and brass, dusty afternoon sunbeams slanting through high factory windows, historically accurate 1920s Dutch East Indies packaging and printing factory, black cast-iron platen and flatbed cylinder presses with flywheels, electric motors with leather drive belts, bronze fittings.
-Avoid characters looking at the camera, modern offset or digital printing machines, computers, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm sepia palette of coffee brown, cream and brass, dusty afternoon sunbeams slanting through high factory windows, historically accurate 1920s Dutch East Indies packaging and printing factory, black cast-iron platen and flatbed cylinder presses with flywheels, electric motors with leather drive belts, bronze fittings.
+Avoid characters looking at the camera, modern offset or digital printing machines, computers, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -239,8 +239,8 @@ Aspect ratio: 9:16
 Medium-wide shot from a low angle inside the same printing hall during the Japanese occupation, now dim and dusty, a large press in the corner covered with a grey dust sheet.
 A Japanese soldier in a light khaki cotton tropical field uniform with a stand-and-fall collar, a soft khaki cotton peaked field cap with a small yellow five-pointed star on the front, khaki puttees wound to the knee and brown leather ankle boots, stands with hands clasped behind his back, chin lifted, watching coldly; two thin Javanese workers in sweat-stained singlets hunch under the weight of a plain unmarked wooden crate on a bamboo carrying pole, eyes lowered, one glancing nervously at the soldier.
 The workers are different people from each other: one older and balding, one young with a shaved head.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, muted ochre and grey palette with dusty sunbeams and deep shadows, historically accurate 1943 occupied Java factory interior, Imperial Japanese Army khaki cotton tropical uniform and Type 98 field cap, plain wooden crates.
-Avoid characters looking at the camera, rising sun flags, samurai swords, caricatured facial features, explosions, blood, flags with text, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted ochre and grey palette with dusty sunbeams and deep shadows, historically accurate 1943 occupied Java factory interior, Imperial Japanese Army khaki cotton tropical uniform and Type 98 field cap, plain wooden crates.
+Avoid characters looking at the camera, rising sun flags, samurai swords, caricatured facial features, explosions, blood, flags with text, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -254,8 +254,8 @@ Aspect ratio: 9:16
 Wide shot at eye level of a small railway yard at night beside a paper mill, steam drifting from a distant locomotive.
 Six workers of varied ages strain together to push a huge cast-iron paper-machine roller up wooden planks onto a flat railway wagon, bodies angled, feet braced, faces gritted; a lean older man holding a kerosene lantern high turns sharply to look back down the dark tracks, eyes wide.
 The workers are different people from each other, in plain shirts, singlets and sarongs of muted browns and greys, some bareheaded, some in peci.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, night palette of deep indigo, iron grey and lantern amber, hard warm lantern light against cold moonlit shadows, historically accurate 1940s Java railway yard, flat wagons, kerosene lanterns, heavy paper-machine rollers.
-Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep indigo, iron grey and lantern amber, hard warm lantern light against cold moonlit shadows, historically accurate 1940s Java railway yard, flat wagons, kerosene lanterns, heavy paper-machine rollers.
+Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -267,8 +267,8 @@ Aspect ratio: 9:16
 The viewer is Pengepak Uang: the hands and forearms in the foreground match the first-person panel of the Pengepak Uang reference image.
 Close medium shot at chest height over a worn wooden workbench in a small ink-mixing room at night.
 First-person point of view. Lean medium-brown Javanese man's hands of about forty with broad knuckles, short clean nails, faint blue-grey ink stains in the finger creases and a thin pale scar across the back of the left hand, sleeves of a faded off-white collarless cotton shirt rolled to just below the elbow, bare wrists, no rings or jewelry. The right hand tilts a brown glass bottle, pouring thick blue-green ink into an enamel basin; the left hand steadies a tin funnel. On the shelf behind: unlabelled brown and clear glass bottles, small cloth sacks and a stack of blank paper reams.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, night palette of deep indigo, iron grey and lantern amber, hard warm lantern light against cold moonlit shadows, historically accurate 1940s East Javanese factory setting, glass chemical bottles, enamel basins, paper reams.
-Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep indigo, iron grey and lantern amber, hard warm lantern light against cold moonlit shadows, historically accurate 1940s East Javanese factory setting, glass chemical bottles, enamel basins, paper reams.
+Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -280,8 +280,8 @@ Aspect ratio: 9:16
 The viewer is Pengepak Uang: the hands and forearms in the foreground match the first-person panel of the Pengepak Uang reference image.
 Close-up from a low angle looking up toward a bare hanging bulb under a tin shade, in the dim packing hall.
 First-person point of view. Lean medium-brown Javanese man's hands of about forty with broad knuckles, short clean nails, faint blue-grey ink stains in the finger creases and a thin pale scar across the back of the left hand, sleeves of a faded off-white collarless cotton shirt rolled to just below the elbow, bare wrists, no rings or jewelry. The right hand holds a single banknote up against the bulb so light glows through the paper; the left hand holds a small stack of identical notes at chest height; the banknotes are grey-blue, teal and green paper notes with fine guilloche line borders, a small oval portrait at the left end and a landscape of terraced rice fields under a smoking volcano, all markings blurred and illegible, a small scribbled signature mark visible only as an illegible flourish.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and lamp gold with muted blue-green paper tones, deep shadows, light from bare hanging bulbs under tin shades, historically accurate 1940s East Javanese factory setting.
-Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and lamp gold with muted blue-green paper tones, deep shadows, light from bare hanging bulbs under tin shades, historically accurate 1940s East Javanese factory setting.
+Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -296,8 +296,8 @@ Same character as the Yu Sarni reference image.
 Medium-wide shot at eye level, the packing hall at night, the printing presses behind now still.
 Yu Sarni steps forward in front of the group, twine still coiled over her left wrist, both hands clenched at her chest, eyes fixed on the radio, lips slightly parted, holding her breath.
 Around her, a crowd of workers of varied ages lean in toward a wooden tabletop valve radio on the foreman's desk: an old man cupping his ear, a young man half-standing on a crate, a woman covering her mouth. They are different people from Yu Sarni, with different clothes, no sky-blue kebaya and no brass earrings.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark brown and charcoal palette with a single warm amber glow from the radio dial and one dim bulb, faces lit from below, historically accurate 1940s East Javanese factory setting, 1940s wooden tabletop valve radio with a glowing dial.
-Avoid characters looking at the camera, background figures copying Yu Sarni's face or outfit, identical faces, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark brown and charcoal palette with a single warm amber glow from the radio dial and one dim bulb, faces lit from below, historically accurate 1940s East Javanese factory setting, 1940s wooden tabletop valve radio with a glowing dial.
+Avoid characters looking at the camera, background figures copying Yu Sarni's face or outfit, identical faces, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -310,8 +310,8 @@ Same character as the Yu Sarni reference image.
 Close shot from just behind and below a 1940s wooden tabletop valve radio, its round glowing dial and cloth speaker grille in the foreground, faces beyond it.
 Yu Sarni leans in, eyes glistening, brows lifted, a slow smile starting at the corners of her lips, looking at the radio dial.
 Beside her, an old grey-stubbled man closes his eyes and nods slowly; a young man grips his own peci in both hands, staring at the speaker. They are different people from Yu Sarni, with plainer clothes and no earrings.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark brown and charcoal palette with a single warm amber glow from the radio dial and one dim bulb, faces lit from below, historically accurate 1940s East Javanese factory setting, 1940s valve radio with a plain dial without numbers.
-Avoid characters looking at the camera, background figures copying Yu Sarni's face or outfit, identical faces, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark brown and charcoal palette with a single warm amber glow from the radio dial and one dim bulb, faces lit from below, historically accurate 1940s East Javanese factory setting, 1940s valve radio with a plain dial without numbers.
+Avoid characters looking at the camera, background figures copying Yu Sarni's face or outfit, identical faces, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -323,8 +323,8 @@ Aspect ratio: 9:16
 The viewer is Pengepak Uang: the hands and forearms in the foreground match the first-person panel of the Pengepak Uang reference image.
 Close medium shot at chest height in the dim packing hall, a wooden pendulum wall clock on the plaster wall behind.
 First-person point of view. Lean medium-brown Javanese man's hands of about forty with broad knuckles, short clean nails, faint blue-grey ink stains in the finger creases and a thin pale scar across the back of the left hand, sleeves of a faded off-white collarless cotton shirt rolled to just below the elbow, bare wrists, no rings or jewelry. The left hand holds a creased, worn older banknote of a different design, faded greyish-brown and soft from use, printed with a banyan tree beside rice fields; the right hand holds one crisp new blue Republic note; both are raised side by side for comparison; all markings blurred and illegible. The clock face shows only plain tick marks, its hands near eight o'clock.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark brown and charcoal palette with a single warm amber glow from the radio dial and one dim bulb, faces lit from below, historically accurate 1940s East Javanese factory setting, 1940s wooden pendulum wall clock.
-Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark brown and charcoal palette with a single warm amber glow from the radio dial and one dim bulb, faces lit from below, historically accurate 1940s East Javanese factory setting, 1940s wooden pendulum wall clock.
+Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -338,8 +338,8 @@ Aspect ratio: 9:16
 Medium shot at eye level in front of a post-office exchange counter in Malang on an early morning, a long queue of people under a deep tiled veranda, low sun slanting across the floor tiles.
 A thin middle-aged man in a worn white shirt and checked sarong pushes a thick wad of old greyish-brown notes through the barred wooden counter window with both hands, brows raised in disbelief; behind the counter a bespectacled middle-aged clerk in a white shirt and black peci hands back a single small grey-blue note with a tired, wry half-smile, a rubber stamp in his other hand.
 Behind the man, a young mother with a baby in a cloth sling frowns at a handful of old notes; an older woman in a dark-brown kebaya and indigo lurik kain clutches a cloth bundle of money to her chest; a boy at the end of the queue cranes his neck to see the new note. All are different people with varied faces and plain everyday clothes.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, soft dawn palette of pale gold, warm cream and muted green, low early-morning sun, historically accurate 1946 East Javanese colonial-era post office, barred wooden counter windows, tiled veranda, plain everyday clothes of the time.
-Avoid characters looking at the camera, modern bank interiors, ATMs, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, soft dawn palette of pale gold, warm cream and muted green, low early-morning sun, historically accurate 1946 East Javanese colonial-era post office, barred wooden counter windows, tiled veranda, plain everyday clothes of the time.
+Avoid characters looking at the camera, modern bank interiors, ATMs, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -351,8 +351,8 @@ Aspect ratio: 9:16
 The viewer is Pengepak Uang: the hands and forearms in the foreground match the first-person panel of the Pengepak Uang reference image.
 Close shot at chest height beside an open wooden factory window at dawn, mist over rice fields and the factory chimney outside.
 First-person point of view. Lean medium-brown Javanese man's hands of about forty with broad knuckles, short clean nails, faint blue-grey ink stains in the finger creases and a thin pale scar across the back of the left hand, sleeves of a faded off-white collarless cotton shirt rolled to just below the elbow, bare wrists, no rings or jewelry. Both hands cradle a single small grey-blue one-rupiah note at chest height, the right thumb slowly smoothing its edge; the banknotes are grey-blue, teal and green paper notes with fine guilloche line borders, a small oval portrait at the left end and a landscape of terraced rice fields under a smoking volcano, all markings blurred and illegible.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, soft dawn palette of pale gold, warm cream and muted green, low early-morning sun, historically accurate 1940s East Javanese factory setting, wooden shutters, rice fields beyond.
-Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, soft dawn palette of pale gold, warm cream and muted green, low early-morning sun, historically accurate 1940s East Javanese factory setting, wooden shutters, rice fields beyond.
+Avoid characters looking at the camera, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -366,8 +366,8 @@ Aspect ratio: 9:16
 Wide shot from a slightly low angle in the factory yard at night, the dark factory building behind, an old open-backed truck with its headlamps dimmed.
 Republican soldiers and workers hurry in a chain, passing sealed wooden crates and full jute sacks up into the truck bed; a stocky soldier in a faded khaki shirt and cap points urgently toward the road, mouth open mid-order; a young worker stumbles under a heavy sack, looking back over his shoulder at the factory.
 Soldiers and workers are varied in age, height and dress, with mismatched khaki shirts, shorts and plain civilian clothes, some in peci, some bareheaded, a few barefoot, old Japanese and Dutch bolt-action rifles slung.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, night palette of deep indigo, iron grey and lantern amber, hard warm lantern light against cold moonlit shadows, historically accurate 1947 East Java, Republican soldiers in improvised unmatched clothing, a 1930s-style open-backed truck.
-Avoid characters looking at the camera, modern camouflage uniforms, matching standard uniforms, assault rifles, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep indigo, iron grey and lantern amber, hard warm lantern light against cold moonlit shadows, historically accurate 1947 East Java, Republican soldiers in improvised unmatched clothing, a 1930s-style open-backed truck.
+Avoid characters looking at the camera, modern camouflage uniforms, matching standard uniforms, assault rifles, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -380,8 +380,8 @@ Same character as the Yu Sarni reference image.
 Wide shot at eye level from the road at night, the long factory building fully ablaze, sparks and dark smoke rising into the sky.
 Yu Sarni stands at the front of a small group on the roadside, seen in three-quarter view, her face lit orange by the fire, eyes glistening but steady, jaw clenched, one hand gripping the coil of twine on her wrist; her kain stirs in the hot wind.
 Beside her, an old man lowers his head and removes his peci; a young worker wipes his face with the back of his hand. They are different people from Yu Sarni, with plainer clothes and no earrings.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, black and charcoal palette with ember orange and smoke grey, the burning factory as the single warm light source, historically accurate 1940s East Javanese factory setting, scorched-earth fire of 1947.
-Avoid characters looking at the camera, background figures copying Yu Sarni's face or outfit, identical faces, people injured or burning, gore, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, black and charcoal palette with ember orange and smoke grey, the burning factory as the single warm light source, historically accurate 1940s East Javanese factory setting, scorched-earth fire of 1947.
+Avoid characters looking at the camera, background figures copying Yu Sarni's face or outfit, identical faces, people injured or burning, gore, legible text, letters or numbers on banknotes, signs, labels or clocks, modern rupiah banknotes, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -701,6 +701,7 @@ Gambar di daftar ini belum dilihat Claude; halamannya sudah dibuka. Rafi perlu m
 | --- | --- | --- | --- |
 | v1 | 2026-11-07 | Konsep awal | - |
 | v2 | 2026-11-07 | Riset susulan (Tahap R): rupa uang ORI dikonfirmasi ke abanknote, Numisquare, dan GNFI 2024, lalu deskripsi uang di prompt adegan 1, 9, 14 diperbarui (potret oval di kiri, sawah dan gunung berapi, biru keabuan/teal/hijau); besek dirinci dari sumber kerajinan (adegan 1, 2); penjaga dan tentara republik berpakaian seadanya dengan senapan Jepang/Belanda (adegan 3, 15); seragam dan topi lapangan serdadu Jepang terverifikasi (adegan 6); rel trem uap ke gudang ditambahkan (adegan 2, 3); uang Jepang bergambar beringin (adegan 12); adegan 13 dipindah dari pasar ke loket penukaran kantor pos (kolom visual, prompt, SFX 9); kalimat referensi di lembar Yu Sarni; tabel verifikasi, Catatan akurasi visual, Analisis konsep, dan Sumber diperbarui; daftar Referensi visual untuk diunggah dibuat. Narasi, hook, dan nomor adegan tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
+| v2.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
 
 ## Sumber
 

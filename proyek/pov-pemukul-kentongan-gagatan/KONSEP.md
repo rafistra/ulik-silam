@@ -20,7 +20,7 @@ Nov 2, 2026 oleh @Rafi
 | Dipilih karena | Dari brainstorming: Wonosegoro, Jaragan, Repaking, dan Pengkol hampir tak punya catatan sejarah, sedangkan riset Karanggede menemukan Gagatan (Wonosegoro) dan Prawirodigdoyo. Alur A (tiga pukulan) dan akhir epilog patung disetujui Rafi. |
 | Asumsi | "Kamu" pemukul kentongan (supaya pola pukulan datang dari tangan "kamu"); durasi default 3:00; Diponegoro tidak tampil (kehadirannya saat wafat hanya tutur); perempuan perawat tidak dinamai di layar. |
 | Catatan sumber | Kisah Prawirodigdoyo bersumber dari tutur Trah Gagatan dan buku lokal Suwarno Adinoto, Sawung Gagatan (1985), lewat Solopos dan blog; belum ditemukan di sumber akademik. Bagian tutur ditandai di narasi. |
-| Versi | v1, 2026-11-02 |
+| Versi | v1.1, 2026-12-13 (v1.1: prompt tanpa bingkai putih) |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -102,8 +102,8 @@ Aspect ratio: 9:16
 [First-person point of view. <tangan baku sesuai babak>. <apa yang dilakukan setiap tangan>.]
 <gerak, ekspresi, dan arah pandang setiap tokoh>
 <figuran + kalimat pembeda>
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, <palet dan cahaya babak>, historically accurate <rincian zaman>.
-Avoid <...>, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, <palet dan cahaya babak>, historically accurate <rincian zaman>.
+Avoid <...>, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -187,7 +187,7 @@ Pemukul Kentongan is a Javanese farmer of about twenty from the hamlet of Gagata
 Front, side and back full-body views standing in a relaxed, natural pose; one three-quarter face portrait; one detail panel of the dark indigo headcloth, the checked hip cloth and the wooden kris sheath; one first-person panel of the hands and forearms seen from the viewer's eyes: Young farmer's hands with warm brown skin, thick calluses across the palms, short blunt nails with soil in the cracks, forearms bare where the sleeves of a faded dark indigo cotton jacket are rolled to the elbow, no rings or bracelets.
 Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate rural central Javanese commoner of the 1820s in a tied cloth headcloth, short dark cotton jacket and handwoven checked hip cloth.
 If an image is uploaded, use the uploaded 1817 print only as a reference for the headcloth, jacket and hip cloth, not for the pose, face or art style.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, shoes or sandals, text, labels, watermarks.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, shoes or sandals, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -201,7 +201,7 @@ Prawirodigdoyo is Raden Tumenggung Prawirodigdoyo, the Javanese district chief (
 Front, side and back full-body views standing in a relaxed, natural pose; one three-quarter face portrait; one detail panel of the white turban, the reddish-brown sash with the white shawl, and the carved kris hilt.
 Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate devout Javanese Muslim nobleman of the Java War era, 1820s.
 If an image is uploaded, use the uploaded statue photo only as a reference for the turban, robe, sash, shawl and kris, not for the face, pose or art style.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, prayer beads, gold ornaments, shoes, text, labels, watermarks.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, prayer beads, gold ornaments, shoes, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -216,8 +216,8 @@ The viewer is Pemukul Kentongan: the hands and forearms in the foreground match 
 Medium shot at chest height, slightly low angle, at dusk inside a small raised open-sided guard shelter of bamboo and wood with an alang-alang thatched roof on the edge of the hamlet of Gagatan; beyond it the hazy ridge of the Kendeng hills under a wide amber sky.
 First-person point of view. Young farmer's hands with warm brown skin, thick calluses across the palms, short blunt nails with soil in the cracks, forearms bare where the sleeves of a faded dark indigo cotton jacket are rolled to the elbow, no rings or bracelets. A large old slit drum made from a hollowed log, dark with age, with a long narrow slit, hangs horizontally from the roof beam by rattan ropes in front of the viewer. The right hand grips a wooden beater raised and ready; the left hand rests flat on the curved body of the drum, steadying it.
 No other people; a thin plume of cooking smoke rises from a bamboo house in the distance, palm fronds stir in the evening wind.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm amber, dusty ochre and earth brown with long golden dusk light and deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm amber, dusty ochre and earth brown with long golden dusk light and deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -230,8 +230,8 @@ Same character as the Pemukul Kentongan reference image.
 Medium-wide shot at eye level from beside the guard shelter, late afternoon on a dusty dirt road entering the hamlet from the south, dust hanging in golden light.
 A young messenger reins in a small, dust-covered brown Javanese horse mid-stop, the horse tossing its head; he leans forward in the saddle, mouth open mid-shout, brows raised, one arm pointing back down the road. Pemukul Kentongan stands in front of the guard shelter with the wooden beater in his right hand, body turned toward the rider, eyes wide and fixed on him, lips parted. Five villagers crowd behind: an old man shading his eyes, a woman clutching a child to her hip, two young men exchanging anxious looks, a boy peeking from behind a post.
 The messenger is a different person from Pemukul Kentongan: thinner, with a rust-brown headcloth, a brown jacket and a hip cloth hitched up for riding. The villagers wear headcloths in brown and black, bare chests or dark jackets, checked hip cloths, the women in dark breast cloths and hip cloths with hair in buns; varied ages and faces.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm amber, dusty ochre and earth brown with long golden dusk light and deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, stiff symmetrical poses, characters standing straight and facing forward, background figures copying Pemukul Kentongan's face or outfit, identical faces, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm amber, dusty ochre and earth brown with long golden dusk light and deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, stiff symmetrical poses, characters standing straight and facing forward, background figures copying Pemukul Kentongan's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -244,8 +244,8 @@ The viewer is Pemukul Kentongan: the hands and forearms in the foreground match 
 Medium shot at chest height from inside the guard shelter at dusk, looking past the slit drum toward the hamlet.
 First-person point of view. Young farmer's hands with warm brown skin, thick calluses across the palms, short blunt nails with soil in the cracks, forearms bare where the sleeves of a faded dark indigo cotton jacket are rolled to the elbow, no rings or bracelets. The right hand swings the wooden beater against the slit drum in mid-strike, the drum swaying slightly on its rattan ropes; the left hand grips the roof post for balance.
 Beyond the drum, doors of bamboo houses with thatched roofs swing open and villagers lean out: an old woman with a lamp, a man half-stepping out with a spear, children peeking; heads turned toward the guard shelter, faces alert and uneasy. The villagers are different people from Pemukul Kentongan, in brown and black headcloths and checked hip cloths, varied ages.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm amber, dusty ochre and earth brown with long golden dusk light and deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, background figures copying Pemukul Kentongan's face or outfit, identical faces, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm amber, dusty ochre and earth brown with long golden dusk light and deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, background figures copying Pemukul Kentongan's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -260,8 +260,8 @@ Same character as the Prawirodigdoyo reference image.
 Medium shot at a slightly high angle inside a simple open wooden pendopo at night: four sturdy teak pillars, a raised floor covered with pandanus mats, a dark wooden shingle roof above, the night beyond the pillars black.
 Prawirodigdoyo sits cross-legged on a mat, back straight, head slightly bowed, one hand resting on his knee and the other fingering the edge of his sash; brows drawn together, eyes lowered to the floor in heavy thought, lips pressed thin. A small clay oil lamp on the floor in front of him flickers, its light catching his white robe.
 Four village elders sit cross-legged in a half circle, heads bowed, glancing up at him from under their brows, one old man with his hands clasped tightly. The elders are different people from Prawirodigdoyo: older and thinner, grey-haired, in brown and black headcloths, dark jackets and checked hip cloths, with no white robes and no turbans.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, deep indigo-brown night with small pools of warm oil-lamp gold and heavy shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, stiff symmetrical poses, background figures copying Prawirodigdoyo's face or outfit, identical faces, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep indigo-brown night with small pools of warm oil-lamp gold and heavy shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, stiff symmetrical poses, background figures copying Prawirodigdoyo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -275,8 +275,8 @@ Same character as the Pemukul Kentongan reference image.
 Low-angle medium-wide shot inside the same lamp-lit wooden pendopo at night, the oil-lamp flame leaning in a draft.
 Prawirodigdoyo rises to his feet mid-motion, weight on one leg, his right hand closing on the carved hilt of the kris at his sash, chin lifted; eyes steady and resolute, fixed on the elders, jaw set. The seated elders look up at him, one with mouth half open, another lowering his head in assent. At the edge of the pendopo floor, Pemukul Kentongan kneels with both hands on his knees, looking up at Prawirodigdoyo with wide, awed eyes.
 The elders are different people from Prawirodigdoyo and Pemukul Kentongan: older and grey-haired, in brown and black headcloths and checked hip cloths.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, deep indigo-brown night with small pools of warm oil-lamp gold and heavy shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, stiff symmetrical poses, background figures copying Prawirodigdoyo's face or outfit, identical faces, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep indigo-brown night with small pools of warm oil-lamp gold and heavy shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, stiff symmetrical poses, background figures copying Prawirodigdoyo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -289,8 +289,8 @@ The viewer is Pemukul Kentongan: the hands and forearms in the foreground match 
 Medium shot at chest height from inside the guard shelter on a dark night, the slit drum lit from below by a small oil lamp on the shelter floor.
 First-person point of view. Young farmer's hands with warm brown skin, thick calluses across the palms, short blunt nails with soil in the cracks, forearms bare where the sleeves of a faded dark indigo cotton jacket are rolled to the elbow, no rings or bracelets. The right hand drives the wooden beater down onto the slit drum for the second strike; the left hand holds the small clay oil lamp aside.
 Across the dark hamlet, oil lamps flare up one by one in the doorways and window gaps of bamboo houses; dim figures step out, a dog barks with its head raised, a man pulls on his jacket as he hurries out.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, deep indigo-brown night with small pools of warm oil-lamp gold and heavy shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep indigo-brown night with small pools of warm oil-lamp gold and heavy shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -305,8 +305,8 @@ The viewer is Pemukul Kentongan: the hands and forearms in the foreground match 
 Medium-wide shot from the raised guard shelter looking down over the hamlet square at misty dawn, the sky pale behind the Kendeng hills.
 First-person point of view. Young farmer's hands with warm brown skin, thick calluses across the palms, short blunt nails with soil in the cracks, forearms bare where the sleeves of a faded dark indigo cotton jacket are rolled to the elbow, no rings or bracelets. Both hands grip the wooden beater, swinging it hard against the slit drum, the drum jolting on its ropes.
 Below, men run toward the square from every path: a young man with a long spear, an older man buckling a sword at his waist, a man swinging a braided cord sling, another carrying a sharpened bamboo pole; their headcloths in brown, black and dull red, some small cloth turbans, hip cloths hitched up, faces tense and determined. They are different people from Pemukul Kentongan, varied in age, build and faces.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, misty grey-green dawn with pale gold sunrise and muted earth tones, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, background figures copying Pemukul Kentongan's face or outfit, identical faces, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, misty grey-green dawn with pale gold sunrise and muted earth tones, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, background figures copying Pemukul Kentongan's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -319,8 +319,8 @@ Same character as the Prawirodigdoyo reference image.
 Wide shot at a low angle across the hamlet square in early morning mist, the Kendeng hills behind.
 Prawirodigdoyo sits on a small bay Javanese horse at the head of a long column, reins in his left hand, his right hand raised forward, head turned toward the southern road, gaze far and steady, the tail of his white turban stirring in the wind. Behind him a long column of men holds long spears upright, their spear points catching the light; four small old bronze cannons on two-wheeled wooden carriages are hauled by grey water buffalo, a driver tapping a buffalo with a stick; a boy runs alongside the column.
 The fighters are different people from Prawirodigdoyo: no white robes, wearing headcloths and small turbans in brown, black and dull red, dark jackets or bare chests, checked hip cloths, varied ages and faces.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, misty grey-green dawn with pale gold sunrise and muted earth tones, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, stiff symmetrical poses, background figures copying Prawirodigdoyo's face or outfit, identical faces, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, misty grey-green dawn with pale gold sunrise and muted earth tones, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, stiff symmetrical poses, background figures copying Prawirodigdoyo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -333,8 +333,8 @@ The viewer is Pemukul Kentongan: the hands and forearms in the foreground match 
 Medium shot at eye level in front of the guard shelter in morning light, the column of fighters moving away along the road behind.
 First-person point of view. Young farmer's hands with warm brown skin, thick calluses across the palms, short blunt nails with soil in the cracks, forearms bare where the sleeves of a faded dark indigo cotton jacket are rolled to the elbow, no rings or bracelets. The left hand passes the wooden drum beater into the hands of an old man; the right hand grips the shaft of a long spear, its point rising out of frame.
 The old guardian, very thin and stooped with white stubble, a faded white headcloth and a bare chest above a brown checked hip cloth, takes the beater in both trembling hands and looks straight at the viewer, eyes wet, mouth tight with a small nod. He is a different person from Pemukul Kentongan.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, misty grey-green dawn with pale gold sunrise and muted earth tones, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, background figures copying Pemukul Kentongan's face or outfit, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, misty grey-green dawn with pale gold sunrise and muted earth tones, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, background figures copying Pemukul Kentongan's face or outfit, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -349,8 +349,8 @@ Same character as the Prawirodigdoyo reference image.
 Wide shot at a low angle on an open, harvested rice field turned battlefield, thick white gun smoke rolling across the field and rising into a hazy sky.
 Prawirodigdoyo rides at a gallop on his small bay horse, leaning forward, right arm thrust out pointing ahead, mouth open in a shout, eyes narrowed through the smoke. Around him Gagatan fighters charge with lowered spears, faces strained, one swinging a sling overhead. In the distance a line of colonial infantry in dark blue coats, white trousers and tall black shakos fires muskets with bayonets fixed, beside a field cannon belching flame and smoke.
 The fighters are different people from Prawirodigdoyo: no white robes, wearing brown, black and dull red headcloths and checked hip cloths.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, smoky off-white, scorched earth brown and muted rust with harsh hazy daylight cut by gun smoke, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch; early 19th-century Dutch colonial infantry.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, blood and gore, characters looking at the camera, stiff symmetrical poses, background figures copying Prawirodigdoyo's face or outfit, identical faces, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, smoky off-white, scorched earth brown and muted rust with harsh hazy daylight cut by gun smoke, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch; early 19th-century Dutch colonial infantry.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, blood and gore, characters looking at the camera, stiff symmetrical poses, background figures copying Prawirodigdoyo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -363,8 +363,8 @@ The viewer is Pemukul Kentongan: the hands and forearms in the foreground match 
 Close medium shot looking down at the ground of the smoke-filled rice field, smoke drifting low.
 First-person point of view. Young farmer's hands with warm brown skin, thick calluses across the palms, short broken nails, knuckles scraped and smudged with soot and dried mud, forearms bare where the torn, dirt-stained sleeves of a faded dark indigo cotton jacket are rolled to the elbow, no rings or bracelets. Both hands hold Prawirodigdoyo's shoulders, lifting him slightly from the churned earth; the long spear lies dropped in the mud beside him.
 Prawirodigdoyo lies on his back, his white robe streaked with mud and soot, turban loosened, no blood visible; brows knotted in pain, eyes half closed and looking up at the viewer, lips parted in a strained breath, one hand gripping the viewer's forearm. In the background his riderless bay horse bolts away through the smoke.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, smoky off-white, scorched earth brown and muted rust with harsh hazy daylight cut by gun smoke, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, blood and gore, open wounds, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, smoky off-white, scorched earth brown and muted rust with harsh hazy daylight cut by gun smoke, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, blood and gore, open wounds, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -380,8 +380,8 @@ Same character as the Pemukul Kentongan reference image.
 Medium-wide shot at eye level inside a dim room with plaited bamboo walls in Kedung Gubah during a light rain, the thatched roof dripping at the eaves, darkness under the roof above.
 Prawirodigdoyo lies on a low wooden bed covered with a pandanus mat, his white robe clean, turban removed and a white cloth over his hair, face pale and drawn, eyes closed. A Javanese woman of about thirty, slim, with warm brown skin, a calm oval face, tired gentle eyes and hair in a low bun, wearing a plain dark brown breast cloth (kemben), a dark brown batik hip cloth with a small dotted pattern and a faded cream shawl over her shoulders, kneels beside the bed pressing a damp cloth to his forehead, eyes on his face, lips pressed together with quiet worry. Pemukul Kentongan sits on the threshold of the doorway, knees drawn up, watching them with a heavy, exhausted face. An earthenware water jug and a small clay oil lamp stand on the floor.
 The woman is a different person from Prawirodigdoyo and Pemukul Kentongan, with no turban or white robe.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dim bamboo-brown interior lit only by a small amber oil lamp, deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, blood and gore, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dim bamboo-brown interior lit only by a small amber oil lamp, deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, blood and gore, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -394,8 +394,8 @@ The viewer is Pemukul Kentongan: the hands and forearms in the foreground match 
 Close medium shot at a slightly high angle beside the low wooden bed at night, inside the bamboo-walled room.
 First-person point of view. Young farmer's hands with warm brown skin, thick calluses across the palms, short broken nails, knuckles scraped and smudged with soot and dried mud, forearms bare where the torn, dirt-stained sleeves of a faded dark indigo cotton jacket are rolled to the elbow, no rings or bracelets. The right hand holds a small round earthenware water jug with a spout, tilting it toward his lips; the left hand supports the back of Prawirodigdoyo's head.
 Prawirodigdoyo turns his head weakly toward the viewer, white cloth over his hair, pale and hollow-cheeked, eyes half open and looking straight at the viewer, lips moving as he speaks softly, his hand lifted a little from the mat. A small clay oil lamp glows at the bedside.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dim bamboo-brown interior lit only by a small amber oil lamp, deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, blood and gore, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dim bamboo-brown interior lit only by a small amber oil lamp, deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, blood and gore, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -409,8 +409,8 @@ Same character as the Pemukul Kentongan reference image.
 Medium-wide shot at a high angle inside the dark bamboo-walled room, almost black except for one small clay oil lamp at the bedside, its flame shrinking to a dim glow.
 Prawirodigdoyo lies still on the low wooden bed, eyes closed, hands folded on his chest, a white cloth over his hair, face peaceful. A Javanese woman of about thirty, slim, with warm brown skin, a calm oval face, tired gentle eyes and hair in a low bun, wearing a plain dark brown breast cloth (kemben), a dark brown batik hip cloth with a small dotted pattern and a faded cream shawl over her shoulders, kneels beside the bed with her head bowed and the end of her shawl pressed to her mouth, shoulders trembling. Pemukul Kentongan kneels at the foot of the bed, sitting back on his heels, head bowed low, his hands clenched on his thighs.
 The woman is a different person from Prawirodigdoyo and Pemukul Kentongan.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dim bamboo-brown interior lit only by a small amber oil lamp, deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, blood and gore, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dim bamboo-brown interior lit only by a small amber oil lamp, deep shadows, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, blood and gore, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -425,8 +425,8 @@ The viewer is Pemukul Kentongan: the hands and forearms in the foreground match 
 Medium shot at chest height from inside the same raised guard shelter of Gagatan at a grey dusk, heavy clouds over the Kendeng hills.
 First-person point of view. Young farmer's hands with warm brown skin, thick calluses across the palms, short broken nails, knuckles scraped and smudged with soot and dried mud, forearms bare where the torn, dirt-stained sleeves of a faded dark indigo cotton jacket are rolled to the elbow, no rings or bracelets. The right hand lifts the wooden beater toward the old slit drum, held still for a moment before the strike; the left hand rests on the drum's worn surface.
 Below the shelter, villagers stand silent with heads bowed: the old guardian with his faded white headcloth, women with shawls drawn over their heads, a few fighters leaning on their spears, a child holding a woman's hand. They are different people from Pemukul Kentongan, varied ages and faces.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, grey-violet dusk and faded gold under heavy clouds, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
-Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, background figures copying Pemukul Kentongan's face or outfit, identical faces, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, grey-violet dusk and faded gold under heavy clouds, historically accurate rural central Java in the 1820s, Java War era: villagers in tied cloth headcloths, short dark cotton jackets and checked handwoven hip cloths, bamboo houses with alang-alang thatch.
+Avoid parang batik pattern, molded blangkon caps, beskap or surjan jackets, black velvet peci caps, lace kebaya, modern clothing, green turbans, characters looking at the camera, background figures copying Pemukul Kentongan's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -439,8 +439,8 @@ Wide shot at eye level of a small roundabout at a present-day four-way crossroad
 In the middle of the roundabout stands a painted concrete equestrian statue: a charcoal-black horse rearing on its hind legs with both front legs raised and bent, head turned slightly to the side, mouth wide open showing white teeth, wearing a red bridle, red reins, a terracotta-red saddle cloth and red-tipped hooves; the rider, with painted reddish-brown skin, wears a rounded white wrapped turban, a long white robe tied with a reddish-brown sash at the waist and a white shawl billowing out behind his shoulders like a sail, his left hand holding the reins and his right arm raised high gripping a long, wavy-bladed grey kris pointing up at the sky. The statue stands on a grass-covered mound on top of a round plinth painted in alternating red and white vertical panels, ringed at the base by a black-and-white striped curb, with a round blue roundabout traffic sign at the front and several red ornamental lamp posts with hanging lanterns around it.
 Around it, a green box truck rounds the roundabout, motorbikes with helmeted riders pass, a woman on a scooter glances up at the statue, a young man in a black T-shirt and sandals crosses the road; two-storey shops with red clay-tiled roofs and painted shop fronts line the roads.
 If an image is uploaded, use it only as a reference for the statue's shape, pose and colors, not for the art style, the background or any watermark.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, bright warm afternoon light over sunlit, muted modern colors, accurate present-day small-town Central Java.
-Avoid characters looking at the camera, a bronze or gold statue, a green turban, a standing or walking horse, a straight sword instead of a wavy kris, readable shop names or signs, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, bright warm afternoon light over sunlit, muted modern colors, accurate present-day small-town Central Java.
+Avoid characters looking at the camera, a bronze or gold statue, a green turban, a standing or walking horse, a straight sword instead of a wavy kris, readable shop names or signs, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -453,8 +453,8 @@ Low-angle medium shot looking up at the same statue at the Karanggede roundabout
 The statue is a painted concrete equestrian statue: a charcoal-black horse rearing on its hind legs with both front legs raised and bent, head turned slightly to the side, mouth wide open showing white teeth, wearing a red bridle, red reins, a terracotta-red saddle cloth and red-tipped hooves; the rider, with painted reddish-brown skin, wears a rounded white wrapped turban, a long white robe tied with a reddish-brown sash at the waist and a white shawl billowing out behind his shoulders like a sail, his left hand holding the reins and his right arm raised high gripping a long, wavy-bladed grey kris pointing up at the sky. The statue stands on a grass-covered mound on top of a round plinth painted in alternating red and white vertical panels, ringed at the base by a black-and-white striped curb, with a round blue roundabout traffic sign at the front and several red ornamental lamp posts with hanging lanterns around it.
 The rider's painted face is calm and resolute, eyes fixed far ahead; the horse's open mouth and raised front hooves are frozen mid-rear; the red lamp posts frame the statue on both sides. Far below, blurred motorbikes streak past.
 If an image is uploaded, use it only as a reference for the statue's shape, pose and colors, not for the art style, the background or any watermark.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm late-afternoon gold against a hazy blue sky, accurate present-day small-town Central Java.
-Avoid characters looking at the camera, a bronze or gold statue, a green turban, a standing or walking horse, a straight sword instead of a wavy kris, readable shop names or signs, extra or malformed hands and fingers, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm late-afternoon gold against a hazy blue sky, accurate present-day small-town Central Java.
+Avoid characters looking at the camera, a bronze or gold statue, a green turban, a standing or walking horse, a straight sword instead of a wavy kris, readable shop names or signs, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -728,6 +728,14 @@ Tidak ada potret sezaman Prawirodigdoyo maupun gambar Gagatan tahun 1820-an. Bus
 
 - Lembar Pemukul Kentongan: pelat Raffles "A Javan of the lower class" (1817, domain publik) dari [NYPL Digital Collections](https://digitalcollections.nypl.org/items/7352b760-c54c-012f-c84e-58d385a7bc34), hanya untuk ikat kepala, jaket, dan kain.
 - Lembar Prawirodigdoyo dan adegan 16–17: foto patung di bundaran Karanggede yang dikirim Rafi, hanya untuk bentuk, pose, dan warna patung. Foto-foto itu milik akun lain (bertanda air), jadi cukup dipakai sebagai referensi di Gemini dan tidak dimasukkan ke video.
+
+## Alur produksi dan checklist
+
+### Riwayat revisi
+
+| Versi | Tanggal | Perubahan | Dampak ke produksi |
+| --- | --- | --- | --- |
+| v1.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
 
 ## Sumber
 
