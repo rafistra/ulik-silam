@@ -69,6 +69,10 @@ test('rencana narasi per babak melewati adegan bunyi kunci dan memakai voice pro
   assert.deepEqual(r.args.lines, ['[tense] Demam menggigilkanmu.', 'Kamu menulis surat.']);
   assert.equal(r.args.model, 'eleven_v3');
   assert.deepEqual(r.args.voice_settings, { stability: 0.5 });
+  assert.equal('language' in r.args, false, 'bahasa dibiarkan otomatis; kode bahasa mengubah warna suara');
+  const t = rencana(konsep, { jjcore_voice_id: 'v1', jjcore_model: 'eleven_v4_turbo' }, 'narasi', 1);
+  assert.equal(t.args.model, 'eleven_v4_turbo');
+  assert.equal(t.args.voice_settings, undefined, 'stabilitas Creative/Natural/Robust hanya untuk v3');
   assert.deepEqual(r.keluaran.map((o) => o.rel), ['narasi/adegan-01', 'narasi/adegan-02']);
   const g = rencana(konsep, { jjcore_voice_id: 'v1' }, 'narasi', 1, { 2: '[sad] Kamu menulis surat itu.' });
   assert.deepEqual(g.args.lines, ['[tense] Demam menggigilkanmu.', '[sad] Kamu menulis surat itu.']);

@@ -224,7 +224,9 @@ export function rencana(k, meta, jenis, nomor, ganti = {}) {
     if (!adegan.length) throw galat(`Babak ${nomor} tidak punya narasi narator.`);
     const voice = meta.jjcore_voice_id;
     if (!voice) throw galat('Pilih voice jjcore dulu.');
-    const stab = STABILITAS[String(k.suara?.stability || '').trim().toLowerCase()];
+    const model = meta.jjcore_model || modelDariKonsep(k.suara?.model) || undefined;
+    // Creative/Natural/Robust adalah mode stabilitas Eleven v3; model lain memakai pengaturan bawaan voice.
+    const stab = model === 'eleven_v3' ? STABILITAS[String(k.suara?.stability || '').trim().toLowerCase()] : undefined;
     return {
       alat: 'generate_speech',
       judul: `Narasi babak ${nomor}`,
@@ -232,8 +234,9 @@ export function rencana(k, meta, jenis, nomor, ganti = {}) {
         lines: adegan.map((a) => teksSuara(a, ganti)),
         voice_id: voice,
         voice_name: meta.jjcore_voice || undefined,
-        model: meta.jjcore_model || modelDariKonsep(k.suara?.model) || undefined,
-        language: 'id',
+        model,
+        // Tanpa language: kode bahasa yang dipaksa mengubah warna suara voice pustaka (uji Citra, Desember 2026);
+        // bahasa otomatis dari naskah, sama dengan pilihan bawaan di situs jjcore.
         voice_settings: stab != null ? { stability: stab } : undefined,
         prefix: `babak-${nomor}`,
       },
