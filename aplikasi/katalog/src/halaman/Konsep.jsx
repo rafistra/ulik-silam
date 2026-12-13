@@ -12,7 +12,7 @@ import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, 
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
 import { PanelJjcore, TombolJjcore, useJjcore } from './Jjcore.jsx';
 import { NarasiBabak, StatusRekamanBabak } from './NarasiSuara.jsx';
-import { useSfxPustaka, TombolSfxPustaka, PanelSfxPustaka } from './SfxPustaka.jsx';
+import { useSfxPustaka, TombolSfxPustaka, PanelSfxPustaka, TombolCekCue } from './SfxPustaka.jsx';
 import { useFlowProyek, AksiFlowAdegan } from './Flow.jsx';
 import { SesiFlow } from './FlowManual.jsx';
 
@@ -658,6 +658,7 @@ function Audio({ data }) {
             <p className="kecil">Exclude Styles: {c.exclude || '-'}</p>
             <div className="baris-tombol">
               <Salin teks={c.style} label="Salin Style of Music" />
+              <TombolCekCue data={data} cue={c} />
               <TombolJjcore data={data} status={jj} jenis="musik" nomor={c.nomor} />
             </div>
           </div>

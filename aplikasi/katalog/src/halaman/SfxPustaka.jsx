@@ -1,6 +1,6 @@
-// SFX pustaka di tabel Efek suara (tab Audio): kartu pustaka yang cocok, pencarian bebas, dan tombol Pakai.
+// Tab Audio: SFX pustaka di tabel Efek suara (kartu cocok, pencarian, tombol Pakai) dan tombol Cek di cue musik.
 import React, { useState } from 'react';
-import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
+import { useData, kirim, toast, toastTulis, toastGalat } from '../data.jsx';
 import { DialogKonfirmasi } from '../ui.jsx';
 
 /** Kecocokan pustaka untuk semua baris Efek suara satu proyek. */
@@ -98,5 +98,33 @@ export function PanelSfxPustaka({ data, sfx, cocok, adaBerkas }) {
         onTutup={() => setTanya(null)}
       />
     </div>
+  );
+}
+
+/** Tombol Cek di cue musik: unduhan Suno berawalan c1, cue2, ... di musik/ dipasang dengan nama baku cue-N-<nama>. */
+export function TombolCekCue({ data, cue }) {
+  const [sibuk, setSibuk] = useState(false);
+  const cek = async () => {
+    setSibuk(true);
+    try {
+      const r = await kirim(`/api/proyek/${data.slug}/musik-cek`, { nomor: cue.nomor }, 'POST');
+      if (r.status === 'dipasang') {
+        const catatan = [r.dicadangkan.length ? `${r.dicadangkan.length} berkas lama di musik/_lama/` : null].filter(Boolean).join('; ');
+        toastTulis(`Cue ${cue.nomor} dipasang dari ${r.dari.replace('musik/', '')}${catatan ? `; ${catatan}` : ''}`, { berkas: [r.berkas] });
+      } else if (r.status === 'sudah') {
+        toast(`Cue ${cue.nomor} sudah ada: ${r.berkas.replace('musik/', '')}`);
+      } else {
+        toast(`Cue ${cue.nomor} belum ada. Simpan unduhan Suno di folder musik/ proyek dengan awalan c${cue.nomor}, lalu klik Cek lagi.`, { galat: true });
+      }
+    } catch (e) {
+      toastGalat(e);
+    } finally {
+      setSibuk(false);
+    }
+  };
+  return (
+    <button type="button" disabled={sibuk} onClick={cek} title={`Cari berkas berawalan c${cue.nomor} atau cue${cue.nomor} di folder musik/ proyek`}>
+      {sibuk ? 'Memeriksa…' : 'Cek'}
+    </button>
   );
 }

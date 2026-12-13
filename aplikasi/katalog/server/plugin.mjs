@@ -16,6 +16,7 @@ import * as seri from './seri.mjs';
 import { buatAgen, daftarMasalah } from './agen.mjs';
 import { buatJjcore, cadangkan } from './jjcore.mjs';
 import * as sfxPustaka from './sfx-pustaka.mjs';
+import { cekCue } from './musik-cek.mjs';
 import { buatFlow } from './flow.mjs';
 import { buatSesiFlow } from './flow-manual.mjs';
 import { buatIde, PENANDA_BROWSER } from './ide.mjs';
@@ -523,6 +524,15 @@ export default function katalogPlugin() {
           if (mn && req.method === 'POST') {
             const body = await bacaBody(req);
             return kirimJson(res, 200, data.simpanNarasiSuara(mn[1], body.nomor, body.teks, { versi: body.versi }));
+          }
+          // Cek cue musik: unduhan berawalan c1, cue2, ... di musik/ dipasang dengan nama baku (server/musik-cek.mjs).
+          const mmc = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/musik-cek$/);
+          if (mmc && req.method === 'POST') {
+            const body = await bacaBody(req);
+            const k = data.konsep(mmc[1])?.hasil;
+            const hasil = cekCue({ akar: path.join(data.asetDir(), 'proyek', mmc[1]), k, nomor: body.nomor, cadangkan });
+            data.bersihkanSimpanan();
+            return kirimJson(res, 200, hasil);
           }
           // SFX pustaka: kartu yang cocok per baris Efek suara, pencarian bebas, dan salin ke proyek (server/sfx-pustaka.mjs).
           const msp = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/sfx-pustaka$/);
