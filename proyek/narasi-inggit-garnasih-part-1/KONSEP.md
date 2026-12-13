@@ -19,7 +19,7 @@
 | Sudut cerita | Dari sudut Inggit; jasanya dibuktikan lewat pengakuan Soekarno sendiri (otobiografi, Cindy Adams) dan kesaksian Inggit |
 | Dipilih karena | Sudut A dari brainstorming: titik belok tiap Part nyata, visual bervariasi, "gerbang" jadi benang merah seri |
 | Asumsi | Hook (v3.2) menyebut Inggit menolak dimadu (Terverifikasi, Adams hlm. 82), lalu berbelok ke kode telur (otobiografi Soekarno) dengan penanda atribusi; Rafi memilih opsi 1(a): tiga klaim 1 sumber tetap dipakai dengan penanda. Nama seri "Sampai ke Gerbang" masih sementara |
-| Versi | v3.2 · 2026-12-13 (v1: 15 adegan; v2: adegan kilas 1980 dipindah ke Part 3, kartu Ulikan dan teks "Bersambung" menyambung ke Part 2; v3: diperpanjang ke ±2:50 sesuai keputusan seri, 18 adegan; v3.1: klaim v3 dicek ke teks Adams, narasi adegan 10 disesuaikan; v3.2: hook baru "Kamu mungkin tahu Inggit Garnasih... istri yang menolak dimadu Soekarno", visual adegan 1 dan 2 ditukar) |
+| Versi | v3.3 · 2026-12-13 (v1: 15 adegan; v2: adegan kilas 1980 dipindah ke Part 3, kartu Ulikan dan teks "Bersambung" menyambung ke Part 2; v3: diperpanjang ke ±2:50 sesuai keputusan seri, 18 adegan; v3.1: klaim v3 dicek ke teks Adams, narasi adegan 10 disesuaikan; v3.2: hook baru "Kamu mungkin tahu Inggit Garnasih... istri yang menolak dimadu Soekarno", visual adegan 1 dan 2 ditukar; v3.3: Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 2, 9, 10, 12, 13, 14, 15, 18; sebagian dari teks yang Rafi ubah di tab Audio, tag ikut disesuaikan)) |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -92,7 +92,7 @@ Revisi v3: diperpanjang ke ±2:50 (keputusan seri, 12 Desember 2026) dengan empa
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 0:00–0:12 | B. Sedang-dekat tiga perempat, sedikit dari bawah; depan gerbang penjara Sukamiskin, Bandung, sekitar 1931, pagi berkabut; Inggit berhenti di depan gerbang yang tertutup dengan rantang bersusun di satu tangan, wajahnya menoleh ke pintu gerbang; tatapan teguh, alis datar, bibir terkatup menahan sesuatu, dagu sedikit terangkat; seorang penjaga berseragam khaki pudar berdiri kecil dan kabur di pos gerbang; rantang logam bersusun, kebaya bermotif bunga kecil dan selendang krem, tembok tinggi bercat kapur dan pintu kayu berpalang besi (lembar rujukan Gerbang Sukamiskin); latar depan rantang dan ujung selendang, tengah wajah Inggit, belakang gerbang dan tembok menjulang ke langit pucat, cahaya pagi pucat dari kiri, kabut tipis bergerak, ujung selendang bergoyang | [curious] Kamu mungkin tahu Inggit Garnasih... istri yang menolak dimadu Soekarno. [tense] Tapi jauh sebelum itu, ia mengirim kabar rahasia ke penjara Soekarno... lewat sebutir telur. | Part 1 · Telur Berlubang Jarum | Nama dan "menolak dimadu" diucapkan jelas dan tegas, lalu turun ke nada rahasia di "lewat sebutir telur" |
-| 2 | 0:12–0:21 | B. Close-up ekstrem, sedikit dari atas; sel penjara Sukamiskin, Bandung, sekitar 1931, malam; dua jari seorang lelaki memutar sebutir telur di bawah cahaya, mencari lubang kecil di kulitnya; jari bergerak pelan dan hati-hati, napas tertahan; tidak ada orang lain di bingkai; telur ayam biasa dengan satu titik tusukan halus, piring aluminium penyok; latar depan telur dan jari, tengah piring aluminium di atas dipan keras bertikar tipis, belakang dinding sel gelap dan jeruji samar, cahaya tipis dari lubang pintu di kanan, debu melayang | [whispers] Satu tusukan peniti, kenang Soekarno... kabar baik. [tense] Dua tusukan... seorang kawan ditangkap. | Penjara Sukamiskin, Bandung | Narator berbisik, tempo lambat |
+| 2 | 0:12–0:21 | B. Close-up ekstrem, sedikit dari atas; sel penjara Sukamiskin, Bandung, sekitar 1931, malam; dua jari seorang lelaki memutar sebutir telur di bawah cahaya, mencari lubang kecil di kulitnya; jari bergerak pelan dan hati-hati, napas tertahan; tidak ada orang lain di bingkai; telur ayam biasa dengan satu titik tusukan halus, piring aluminium penyok; latar depan telur dan jari, tengah piring aluminium di atas dipan keras bertikar tipis, belakang dinding sel gelap dan jeruji samar, cahaya tipis dari lubang pintu di kanan, debu melayang | [calm] Satu tusukan peniti, kenang Soekarno artinya kabar baik. [calm] Dua tusukan artinya seorang kawan ditangkap. | Penjara Sukamiskin, Bandung | Narator berbisik, tempo lambat |
 
 ### Babak 2: Ibu Kos di Bandung
 
@@ -109,26 +109,26 @@ Revisi v3: diperpanjang ke ±2:50 (keputusan seri, 12 Desember 2026) dengan empa
 | --- | --- | --- | --- | --- | --- |
 | 7 | 0:57–1:06 | B. Sedang, sudut rendah dari sisi ranjang; kamar rumah Bandung, akhir 1929, larut malam; Inggit duduk terjaga di tepi ranjang kayu, menatap jendela yang gelap; alis berkerut cemas, bibir terkatup, kedua tangan menggenggam ujung selendang di pangkuan; tidak ada orang lain; ranjang kayu berkelambu putih, lampu minyak kecil di meja rendah, jendela berdaun kayu tertutup; latar depan tiang ranjang dan tepi kelambu, tengah Inggit, belakang jendela gelap dan dinding kapur, cahaya lampu minyak dari bawah melempar bayang panjang ke dinding, nyala lampu bergoyang | [tense] Akhir 1929, Soekarno mengenang sebuah firasat. [whispers] Lima malam berturut-turut... Inggit melihat polisi dalam bayangannya. | - | Berbisik, tegang, jeda panjang di "berturut-turut" |
 | 8 | 1:06–1:16 | B. Close-up tiga perempat; ruang depan rumah Bandung, akhir 1929, pagi mendung; Inggit menahan lengan baju Soekarno yang hendak berangkat membawa tas; alis terangkat cemas, mata basah menatap wajah suaminya; Soekarno setengah berbalik ke pintu, wajah tak terlihat; tas kulit kecil, lengan jas putih dan peci beludru hitam Soekarno; latar depan tangan Inggit di lengan baju, tengah wajah Inggit, belakang pintu terbuka ke jalan berkabut, cahaya pucat dari pintu, ujung selendang bergerak tertiup angin | [serious] Di hari kelima, Soekarno hendak berangkat ke Solo. [whispers] Inggit memanggil nama kecilnya, lunak: "Kus... jangan pergi... jangan kau pergi." | - | Kutipan dibaca lembut, hampir berbisik |
-| 9 | 1:16–1:24 | B. Lebar, sudut rendah; halaman dan pintu rumah tempat Soekarno menginap, 29 Desember 1929, menjelang subuh, gelap; seorang perwira polisi kolonial mengetuk keras pintu, beberapa polisi bersenjata berdiri di halaman; sikap tegang dan sigap; seorang perwira Eropa dan enam polisi pribumi berseragam polos gelap memegang pistol, satu memegang lentera minyak; mobil hitam akhir 1920-an di jalan; latar depan sepatu bot dan sarung pistol, tengah pintu kayu diketuk, belakang mobil dan langit gelap, cahaya lentera kuning dari bawah, nyala lentera bergoyang | [tense] Ia tetap pergi. [serious] 29 Desember 1929... polisi kolonial menangkapnya. [whispers] Firasat Inggit menjadi nyata. | 29 Desember 1929 | Ketukan pintu keras (SFX) di awal |
-| 10 | 1:24–1:33 | B. Lebar dari sudut dekat langit-langit, sudut tinggi; sel penjara Banceuy, Bandung, awal 1930, siang tapi gelap; Soekarno duduk di tepi dipan besi dengan lutut ditekuk, menghadap pintu; wajah tirus, tatapan lurus, rahang mengeras; tidak ada orang lain; sel selebar satu setengah meter tanpa jendela, dinding plester kiri-kanan nyaris tersentuh, dipan besi bertikar rumput, Soekarno berkepala nyaris gundul dengan pakaian tahanan biru bernomor di punggung; latar depan ujung dipan, tengah Soekarno, belakang pintu besi dengan lubang intip kecil, satu berkas cahaya pucat dari lubang intip, debu melayang di berkas itu | [serious] Ia ditahan di Penjara Banceuy. [tense] Soekarno mengenang: rambutnya dipotong nyaris botak... selnya selebar satu setengah meter, tanpa jendela. | Penjara Banceuy | Datar, berat, jeda sebelum "tanpa jendela" |
+| 9 | 1:16–1:24 | B. Lebar, sudut rendah; halaman dan pintu rumah tempat Soekarno menginap, 29 Desember 1929, menjelang subuh, gelap; seorang perwira polisi kolonial mengetuk keras pintu, beberapa polisi bersenjata berdiri di halaman; sikap tegang dan sigap; seorang perwira Eropa dan enam polisi pribumi berseragam polos gelap memegang pistol, satu memegang lentera minyak; mobil hitam akhir 1920-an di jalan; latar depan sepatu bot dan sarung pistol, tengah pintu kayu diketuk, belakang mobil dan langit gelap, cahaya lentera kuning dari bawah, nyala lentera bergoyang | [tense] Soekarno tetap pergi. [serious] 29 Desember 1929... polisi kolonial menangkapnya. [whispers] Firasat Inggit menjadi nyata. | 29 Desember 1929 | Ketukan pintu keras (SFX) di awal |
+| 10 | 1:24–1:33 | B. Lebar dari sudut dekat langit-langit, sudut tinggi; sel penjara Banceuy, Bandung, awal 1930, siang tapi gelap; Soekarno duduk di tepi dipan besi dengan lutut ditekuk, menghadap pintu; wajah tirus, tatapan lurus, rahang mengeras; tidak ada orang lain; sel selebar satu setengah meter tanpa jendela, dinding plester kiri-kanan nyaris tersentuh, dipan besi bertikar rumput, Soekarno berkepala nyaris gundul dengan pakaian tahanan biru bernomor di punggung; latar depan ujung dipan, tengah Soekarno, belakang pintu besi dengan lubang intip kecil, satu berkas cahaya pucat dari lubang intip, debu melayang di berkas itu | [serious] Soekarno ditahan di Penjara Banceuy. [tense] Ia mengenang: rambutnya dipotong nyaris botak... selnya selebar satu setengah meter, tanpa jendela. | Penjara Banceuy | Datar, berat, jeda sebelum "tanpa jendela" |
 | 11 | 1:33–1:42 | B. Sedang, melalui kawat pemisah; ruang besuk penjara Banceuy, Bandung, awal 1930, siang redup; Inggit duduk tegak di balik kawat, tangan terlipat di pangkuan, menatap ke seberang; mata menahan rindu, senyum tipis yang dipaksakan; dua penjaga berdiri di sisinya, satu menulis di buku catatan; jaring kawat pemisah, bangku kayu sederhana, dinding plester kusam; latar depan kawat kabur, tengah Inggit, belakang penjaga dan dinding kusam, cahaya dari jendela tinggi, debu di berkas cahaya | [sad] Empat puluh hari, kenang Soekarno, baru Inggit boleh membesuk. [serious] Setiap kata dicatat penjaga... bahasa Sunda dilarang. | - | Pelan, berat |
 
 ### Babak 4: Di Balik Kebaya
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 1:42–1:53 | B. Close-up sedang dari samping, sedikit dari atas; sel penjara Banceuy, 1930, malam; Soekarno duduk di lantai membungkuk, menulis cepat di kertas yang dialasi tutup datar sebuah kaleng logam persegi di depannya; kening berkerut, rahang mengeras, tangan cepat; tidak ada orang lain; kaleng logam persegi bertutup datar sebagai meja, tumpukan kertas tulisan tangan, kepala nyaris gundul dan pakaian tahanan biru; latar depan tumpukan kertas, tengah tangan dan kertas di atas kaleng, belakang dinding sel gelap dan tepi pintu besi, cahaya tipis dari lubang intip di kanan, bayang tangan memanjang di kertas | [serious] Di sel, ia menyusun pembelaannya... [whispers] di atas kaleng tempat buang air, kenangnya. [tense] Ia butuh buku... padahal bawaan Inggit selalu diperiksa. | - | Tegang, tempo naik; "kaleng tempat buang air" dibisikkan datar, tanpa nada jijik |
-| 13 | 1:53–2:06 | B. Close-up sedang, setinggi dada; kamar rumah Bandung, 1930, fajar; Inggit merapikan kebaya, menyelipkan sebuah buku tipis di balik kainnya; wajah tirus, mata cekung tapi tatapan teguh ke cermin; tidak ada orang lain; kebaya bermotif bunga kecil dan sinjang batik, buku tipis bersampul polos tanpa tulisan; latar depan cermin berbingkai kayu, tengah Inggit, belakang jendela dengan cahaya biru fajar dan satu lampu minyak yang hampir padam, ujung kain bergerak pelan **Momen hening** | [whispers] Menurut penuturan Inggit dan keluarganya, ia berpuasa tiga hari... [sad] agar buku yang ia selipkan di balik kebaya tak mencurigakan. | - | Berbisik; musik turun, hening 1,5 dtk |
-| 14 | 2:06–2:14 | B. Lebar, dari belakang ruang sidang; Landraad Bandung, 1930, siang; Soekarno berdiri di depan meja hakim membacakan naskah, tangan terangkat; punggung tegak, suara terasa lantang dari gestur; hakim bertoga gelap di meja tinggi bertaplak hijau, pengunjung penuh sesak di bangku, beberapa mencondongkan badan; Soekarno di bangku terdakwa yang ditinggikan, langit-langit papan berwarna suram; latar depan kepala-kepala pengunjung, tengah Soekarno, belakang meja hakim dan langit-langit papan, cahaya dari jendela tinggi, kipas langit-langit berputar pelan | [serious] Tahun 1930, di ruang sidang Bandung, ia membacakannya: Indonesia Menggugat. [tense] Vonisnya tetap empat tahun penjara. | Indonesia Menggugat · 1930 | Lantang lalu jatuh di kata "empat tahun" |
+| 12 | 1:42–1:53 | B. Close-up sedang dari samping, sedikit dari atas; sel penjara Banceuy, 1930, malam; Soekarno duduk di lantai membungkuk, menulis cepat di kertas yang dialasi tutup datar sebuah kaleng logam persegi di depannya; kening berkerut, rahang mengeras, tangan cepat; tidak ada orang lain; kaleng logam persegi bertutup datar sebagai meja, tumpukan kertas tulisan tangan, kepala nyaris gundul dan pakaian tahanan biru; latar depan tumpukan kertas, tengah tangan dan kertas di atas kaleng, belakang dinding sel gelap dan tepi pintu besi, cahaya tipis dari lubang intip di kanan, bayang tangan memanjang di kertas | [serious] Di sel, Soekarno menyusun pembelaannya... [whispers] di atas kaleng tempat buang air, kenangnya. [tense] Ia butuh buku... padahal bawaan Inggit selalu diperiksa. | - | Tegang, tempo naik; "kaleng tempat buang air" dibisikkan datar, tanpa nada jijik |
+| 13 | 1:53–2:06 | B. Close-up sedang, setinggi dada; kamar rumah Bandung, 1930, fajar; Inggit merapikan kebaya, menyelipkan sebuah buku tipis di balik kainnya; wajah tirus, mata cekung tapi tatapan teguh ke cermin; tidak ada orang lain; kebaya bermotif bunga kecil dan sinjang batik, buku tipis bersampul polos tanpa tulisan; latar depan cermin berbingkai kayu, tengah Inggit, belakang jendela dengan cahaya biru fajar dan satu lampu minyak yang hampir padam, ujung kain bergerak pelan **Momen hening** | [sad] Menurut penuturan Inggit dan keluarganya, Inggit berpuasa tiga hari... [sad] agar buku yang ia selipkan di balik kebaya tak mencurigakan. | - | Berbisik; musik turun, hening 1,5 dtk |
+| 14 | 2:06–2:14 | B. Lebar, dari belakang ruang sidang; Landraad Bandung, 1930, siang; Soekarno berdiri di depan meja hakim membacakan naskah, tangan terangkat; punggung tegak, suara terasa lantang dari gestur; hakim bertoga gelap di meja tinggi bertaplak hijau, pengunjung penuh sesak di bangku, beberapa mencondongkan badan; Soekarno di bangku terdakwa yang ditinggikan, langit-langit papan berwarna suram; latar depan kepala-kepala pengunjung, tengah Soekarno, belakang meja hakim dan langit-langit papan, cahaya dari jendela tinggi, kipas langit-langit berputar pelan | [serious] Tahun 1930, di ruang sidang Bandung, Soekarno membacakannya: Indonesia Menggugat. [tense] Vonisnya tetap empat tahun penjara. | Indonesia Menggugat · 1930 | Lantang lalu jatuh di kata "empat tahun" |
 
 ### Babak 5: Gerbang Sukamiskin
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 15 | 2:14–2:24 | B. Sedang, setinggi pinggang dari sisi meja; ruang pemeriksaan di gerbang penjara Sukamiskin, 1931, pagi; seorang penjaga membuka rantang bawaan Inggit dan memeriksa isinya satu per satu, satu tangan mengangkat sebutir telur ke arah cahaya; mata penjaga menyipit curiga; Inggit berdiri tegak di seberang meja, terlihat dari belakang-samping, wajah tidak terlihat, penjaga kedua mengawasi di pintu; rantang logam bersusun berisi nasi, lauk, dan beberapa butir telur, meja kayu kasar, seragam polos khaki pudar dan gelap tanpa lambang; latar depan rantang terbuka, tengah tangan penjaga dan telur, belakang Inggit dan dinding kapur, cahaya pagi dari pintu, uap tipis dari makanan | [serious] Setelah vonis, ia dipindah ke Sukamiskin. [tense] Di sana pun, makanan bawaan Inggit diperiksa teliti penjaga. [curious] Lalu... bagaimana kabar bisa masuk? | - | Tegang, pertanyaan dibiarkan menggantung sesaat |
+| 15 | 2:14–2:24 | B. Sedang, setinggi pinggang dari sisi meja; ruang pemeriksaan di gerbang penjara Sukamiskin, 1931, pagi; seorang penjaga membuka rantang bawaan Inggit dan memeriksa isinya satu per satu, satu tangan mengangkat sebutir telur ke arah cahaya; mata penjaga menyipit curiga; Inggit berdiri tegak di seberang meja, terlihat dari belakang-samping, wajah tidak terlihat, penjaga kedua mengawasi di pintu; rantang logam bersusun berisi nasi, lauk, dan beberapa butir telur, meja kayu kasar, seragam polos khaki pudar dan gelap tanpa lambang; latar depan rantang terbuka, tengah tangan penjaga dan telur, belakang Inggit dan dinding kapur, cahaya pagi dari pintu, uap tipis dari makanan | [serious] Setelah vonis, Soekarno dipindah ke Sukamiskin. [tense] Di sana pun, makanan bawaan Inggit diperiksa teliti penjaga. [curious] Lalu... bagaimana kabar bisa masuk? | - | Tegang, pertanyaan dibiarkan menggantung sesaat |
 | 16 | 2:24–2:34 | B. Close-up ekstrem dari samping; sel penjara Sukamiskin, 1931, malam; ujung jari meraba halaman mushaf yang terbuka, mencari bintik bekas jarum di bawah huruf; jari lambat dan penuh konsentrasi; tidak ada orang lain; mushaf bersampul kulit gelap di atas meja kayu kecil, huruf berupa guratan samar yang tidak terbaca; latar depan halaman mushaf, tengah ujung jari, belakang dinding sel gelap, cahaya sempit dari lubang pintu menyapu halaman, bayang jari memanjang | [serious] Lewat telur... dan lewat Al-Qur'an. [curious] Soekarno mengenang: ia meraba bekas jarum di bawah huruf-huruf tertentu... seperti braille. | - | Pelan, penuh rasa ingin tahu; "Lewat telur" menggemakan hook |
 | 17 | 2:34–2:43 | B. Sedang-lebar, sudut sedikit rendah; jalan di depan gerbang Sukamiskin, 31 Desember 1931, pagi; Inggit berdiri di depan barisan pengikut, menatap gerbang yang mulai terbuka; mata berbinar, tangan menggenggam ujung selendang; ratusan pengikut berbaris rapi di pinggir jalan, beberapa menjinjitkan kaki; pengikut lelaki berkemeja, sarung, dan peci, perempuan berkebaya polos (lembar rujukan Gerbang Sukamiskin); latar depan punggung pengikut, tengah Inggit, belakang gerbang terbuka dan sosok lelaki melangkah keluar sebagai siluet, cahaya pagi dari belakang gerbang | [calm] Hukumannya kemudian dipotong. [serious] Pada 31 Desember 1931, Soekarno keluar dari Sukamiskin... [calm] dan Inggit sudah menunggu. | 31 Desember 1931 | Lega, hangat |
-| 18 | 2:43–2:52 | B. Lebar dari dalam rumah ke pintu; rumah di Bandung, Agustus 1933, senja; Inggit dari belakang berdiri di ambang pintu, satu tangan di kusen, menatap jalan; bahu tegak meski lelah; tidak ada orang lain di bingkai; peti kayu perjalanan terikat tali di lantai, perabot ditutup kain; latar depan peti dan perabot berselubung, tengah Inggit, belakang jalan dan langit jingga, cahaya senja masuk dari pintu, debu melayang | [tense] Kebebasan itu tak lama. [serious] Agustus 1933, Soekarno ditangkap lagi... [whispers] dan kali ini, Inggit ikut ke pembuangan. | Bersambung ke Part 2 | Menggantung, musik naik sedikit lalu putus |
+| 18 | 2:43–2:52 | B. Lebar dari dalam rumah ke pintu; rumah di Bandung, Agustus 1933, senja; Inggit dari belakang berdiri di ambang pintu, satu tangan di kusen, menatap jalan; bahu tegak meski lelah; tidak ada orang lain di bingkai; peti kayu perjalanan terikat tali di lantai, perabot ditutup kain; latar depan peti dan perabot berselubung, tengah Inggit, belakang jalan dan langit jingga, cahaya senja masuk dari pintu, debu melayang | [tense] Kebebasan itu tak lama. [serious] Agustus 1933, Soekarno ditangkap lagi... [sad] dan kali ini, Inggit ikut ke pembuangan. | Bersambung ke Part 2 | Menggantung, musik naik sedikit lalu putus |
 
 ## Prompt ilustrasi untuk Gemini
 
@@ -204,7 +204,7 @@ An 8-second clip: slow, even motion throughout, with the key movement in the fir
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 2 · Narasi (0:12–0:21):** Satu tusukan peniti, kenang Soekarno... kabar baik. Dua tusukan... seorang kawan ditangkap.
+**Adegan 2 · Narasi (0:12–0:21):** Satu tusukan peniti, kenang Soekarno artinya kabar baik. Dua tusukan artinya seorang kawan ditangkap.
 
 ```
 Extreme close-up from slightly above, inside a prison cell at Sukamiskin near Bandung, around 1931, at night. Foreground: an ordinary hen's egg held between a man's thumb and forefinger, turned slowly toward the light as he searches its shell, one tiny pin-prick hole just visible. Middle ground: a dented aluminium prison plate resting on a hard plank cot covered with a thin worn mat. Background: a dark plastered cell wall and the faint shadow of bars. The fingers move slowly and carefully, knuckles tense, as if he is holding his breath; only his hand and the cuff of a plain dark prison sleeve are visible, no face. No other people. A single narrow beam of pale light falls from a small hole in the cell door on the right, catching floating dust motes.
@@ -301,7 +301,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:16–1:24):** Ia tetap pergi. 29 Desember 1929... polisi kolonial menangkapnya. Firasat Inggit menjadi nyata.
+**Adegan 9 · Narasi (1:16–1:24):** Soekarno tetap pergi. 29 Desember 1929... polisi kolonial menangkapnya. Firasat Inggit menjadi nyata.
 
 ```
 Wide low-angle shot of the front yard and wooden door of a modest town house in Java, 29 December 1929, just before dawn, still dark. Foreground: police boots on damp ground and a holstered pistol at a hip. Middle ground: a European police officer in a plain dark uniform and peaked cap pounds hard on the closed wooden door with his fist, body leaning into the blow, jaw clenched. Six Indonesian policemen of different ages and builds in plain dark uniforms with no readable insignia stand tense and alert in the yard, pistols drawn and pointed at the ground, one holding up an oil lantern; some faces lit from below, others in shadow. The policemen are different people from Soekarno: no white suit, no velvet peci. Background: a black late-1920s motorcar parked on the street under a dark sky. Yellow lantern light from below throws long shadows across the door; the lantern flame sways.
@@ -312,7 +312,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:24–1:33):** Ia ditahan di Penjara Banceuy. Soekarno mengenang: rambutnya dipotong nyaris botak... selnya selebar satu setengah meter, tanpa jendela.
+**Adegan 10 · Narasi (1:24–1:33):** Soekarno ditahan di Penjara Banceuy. Ia mengenang: rambutnya dipotong nyaris botak... selnya selebar satu setengah meter, tanpa jendela.
 
 ```
 Use the Soekarno (1920-an) reference image only for his face shape, eyes, brows and build.
@@ -338,7 +338,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Di Balik Kebaya
 
-**Adegan 12 · Narasi (1:42–1:53):** Di sel, ia menyusun pembelaannya... di atas kaleng tempat buang air, kenangnya. Ia butuh buku... padahal bawaan Inggit selalu diperiksa.
+**Adegan 12 · Narasi (1:42–1:53):** Di sel, Soekarno menyusun pembelaannya... di atas kaleng tempat buang air, kenangnya. Ia butuh buku... padahal bawaan Inggit selalu diperiksa.
 
 ```
 Use the Soekarno (1920-an) reference image only for his face shape, eyes, brows and build.
@@ -350,7 +350,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:53–2:06):** Menurut penuturan Inggit dan keluarganya, ia berpuasa tiga hari... agar buku yang ia selipkan di balik kebaya tak mencurigakan.
+**Adegan 13 · Narasi (1:53–2:06):** Menurut penuturan Inggit dan keluarganya, Inggit berpuasa tiga hari... agar buku yang ia selipkan di balik kebaya tak mencurigakan.
 
 ```
 Same character as the Inggit Garnasih (1920-an) reference image.
@@ -370,7 +370,7 @@ An 8-second clip: slow, even motion throughout, with the key movement in the fir
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 14 · Narasi (2:06–2:14):** Tahun 1930, di ruang sidang Bandung, ia membacakannya: Indonesia Menggugat. Vonisnya tetap empat tahun penjara.
+**Adegan 14 · Narasi (2:06–2:14):** Tahun 1930, di ruang sidang Bandung, Soekarno membacakannya: Indonesia Menggugat. Vonisnya tetap empat tahun penjara.
 
 ```
 Same character as the Soekarno (1920-an) reference image.
@@ -384,7 +384,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Gerbang Sukamiskin
 
-**Adegan 15 · Narasi (2:14–2:24):** Setelah vonis, ia dipindah ke Sukamiskin. Di sana pun, makanan bawaan Inggit diperiksa teliti penjaga. Lalu... bagaimana kabar bisa masuk?
+**Adegan 15 · Narasi (2:14–2:24):** Setelah vonis, Soekarno dipindah ke Sukamiskin. Di sana pun, makanan bawaan Inggit diperiksa teliti penjaga. Lalu... bagaimana kabar bisa masuk?
 
 ```
 Same character as the Inggit Garnasih (1920-an) reference image.
@@ -466,10 +466,10 @@ Saran voice: pencerita perempuan atau lelaki Indonesia yang hangat dan bertekstu
 ```
 [curious] Kamu mungkin tahu Inggit Garnasih... istri yang menolak dimadu Soekarno. [tense] Tapi jauh sebelum itu, ia mengirim kabar rahasia ke penjara Soekarno... lewat sebutir telur...
 
-[whispers] Satu tusukan peniti, kenang Soekarno... kabar baik. [tense] Dua tusukan... seorang kawan ditangkap...
+[calm] Satu tusukan peniti, kenang Soekarno artinya kabar baik. [calm] Dua tusukan artinya seorang kawan ditangkap...
 ```
 
-Karakter: 299
+Karakter: 304
 
 **Babak 2: Ibu Kos di Bandung**
 
@@ -483,7 +483,7 @@ Karakter: 299
 [serious] Juli 1927, PNI berdiri. [calm] Ke rapat-rapatnya, Inggit selalu ikut... [calm] Soekarno mengenang: "Ke mana saja aku pergi, dia turut."...
 ```
 
-Karakter: ±500 (hitungan manual)
+Karakter: 517
 
 **Babak 3: Firasat**
 
@@ -492,40 +492,40 @@ Karakter: ±500 (hitungan manual)
 
 [serious] Di hari kelima, Soekarno hendak berangkat ke Solo. [whispers] Inggit memanggil nama kecilnya, lunak: "Kus... jangan pergi... jangan kau pergi."...
 
-[tense] Ia tetap pergi. [serious] 29 Desember 1929... polisi kolonial menangkapnya. [whispers] Firasat Inggit menjadi nyata...
+[tense] Soekarno tetap pergi. [serious] 29 Desember 1929... polisi kolonial menangkapnya. [whispers] Firasat Inggit menjadi nyata...
 
-[serious] Ia ditahan di Penjara Banceuy. [tense] Soekarno mengenang: rambutnya dipotong nyaris botak... selnya selebar satu setengah meter, tanpa jendela...
+[serious] Soekarno ditahan di Penjara Banceuy. [tense] Ia mengenang: rambutnya dipotong nyaris botak... selnya selebar satu setengah meter, tanpa jendela...
 
 [sad] Empat puluh hari, kenang Soekarno, baru Inggit boleh membesuk. [serious] Setiap kata dicatat penjaga... bahasa Sunda dilarang...
 ```
 
-Karakter: ±710 (hitungan manual)
+Karakter: 723
 
 **Babak 4: Di Balik Kebaya**
 
 ```
-[serious] Di sel, ia menyusun pembelaannya... [whispers] di atas kaleng tempat buang air, kenangnya. [tense] Ia butuh buku... padahal bawaan Inggit selalu diperiksa...
+[serious] Di sel, Soekarno menyusun pembelaannya... [whispers] di atas kaleng tempat buang air, kenangnya. [tense] Ia butuh buku... padahal bawaan Inggit selalu diperiksa...
 
-[whispers] Menurut penuturan Inggit dan keluarganya, ia berpuasa tiga hari... [sad] agar buku yang ia selipkan di balik kebaya tak mencurigakan...
+[sad] Menurut penuturan Inggit dan keluarganya, Inggit berpuasa tiga hari... [sad] agar buku yang ia selipkan di balik kebaya tak mencurigakan...
 
-[serious] Tahun 1930, di ruang sidang Bandung, ia membacakannya: Indonesia Menggugat. [tense] Vonisnya tetap empat tahun penjara...
+[serious] Tahun 1930, di ruang sidang Bandung, Soekarno membacakannya: Indonesia Menggugat. [tense] Vonisnya tetap empat tahun penjara...
 ```
 
-Karakter: ±455 (hitungan manual)
+Karakter: 459
 
 **Babak 5: Gerbang Sukamiskin**
 
 ```
-[serious] Setelah vonis, ia dipindah ke Sukamiskin. [tense] Di sana pun, makanan bawaan Inggit diperiksa teliti penjaga. [curious] Lalu... bagaimana kabar bisa masuk?...
+[serious] Setelah vonis, Soekarno dipindah ke Sukamiskin. [tense] Di sana pun, makanan bawaan Inggit diperiksa teliti penjaga. [curious] Lalu... bagaimana kabar bisa masuk?...
 
 [serious] Lewat telur... dan lewat Al-Qur'an. [curious] Soekarno mengenang: ia meraba bekas jarum di bawah huruf-huruf tertentu... seperti braille...
 
 [calm] Hukumannya kemudian dipotong. [serious] Pada 31 Desember 1931, Soekarno keluar dari Sukamiskin... [calm] dan Inggit sudah menunggu...
 
-[tense] Kebebasan itu tak lama. [serious] Agustus 1933, Soekarno ditangkap lagi... [whispers] dan kali ini, Inggit ikut ke pembuangan...
+[tense] Kebebasan itu tak lama. [serious] Agustus 1933, Soekarno ditangkap lagi... [sad] dan kali ini, Inggit ikut ke pembuangan...
 ```
 
-Karakter: ±580 (hitungan manual)
+Karakter: 601
 
 Jumlah karakter dihitung manual karena skrip tidak tersedia di sesi ini; pov-produksi menghitung ulang.
 
@@ -794,6 +794,7 @@ Checklist:
 | --- | --- | --- | --- |
 | v3.1 | 2026-12-13 | Klaim #3, #20, #28, #44, #47–49 dicek ulang ke teks Adams; adegan 10: "kepalanya dicukur nyaris gundul" menjadi "rambutnya dipotong nyaris botak"; status #3 dan #28 menjadi 1 sumber | Belum ada aset; rekam adegan 10 memakai teks baru |
 | v3.2 | 2026-12-13 | Hook baru: "Kamu mungkin tahu Inggit Garnasih... istri yang menolak dimadu Soekarno" lalu kode telur; visual adegan 1 (wajah Inggit di gerbang) dan 2 (telur di sel) ditukar; klaim #50–51; adegan 3–18 bergeser 6 dtk; cue 1 menjadi 1:05 | Rekam ulang babak 1; ilustrasi adegan 1 dan 2 (belum ada); cue 1 bila sudah dibuat |
+| v3.3 | 2026-12-13 | Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 2, 9, 10, 12, 13, 14, 15, 18; sebagian dari teks yang Rafi ubah di tab Audio, tag ikut disesuaikan) | Rekam ulang adegan yang berubah; subtitle kini sama dengan rekaman |
 
 ## Sumber
 

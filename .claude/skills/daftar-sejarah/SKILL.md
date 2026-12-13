@@ -210,6 +210,7 @@ Satu teks saja, tanpa ` / `, agar tampil bersamaan. Nama ditulis sesuai sumber d
 **Aturan lain**
 
 - Narasi orang ketiga, kalimat pendek, kala yang konsisten. Sikap tidak menghakimi kecuali brief meminta lain.
+- **Kata ganti yang jelas sekali dengar:** "ia", "dia", dan "-nya" tidak membedakan laki-laki dan perempuan, dan penonton hanya mendengarnya sekali. Kata ganti hanya merujuk ke subjek kalimat tepat sebelumnya, dan hanya bila tidak ada tokoh lain yang disebut di antaranya; bila subjek berganti, termasuk di awal adegan dan di setiap entri baru, sebut namanya. "-nya" kepemilikan yang bisa milik dua tokoh diganti nama ("pasukan Diponegoro", bukan "pasukannya" sesudah kalimat tentang De Kock). Pengulangan nama lebih baik daripada rujukan yang ragu; kutipan terdokumentasi tidak diubah.
 - Setiap adegan 8 sampai 12 detik.
 - Superlatif ("terbesar", "pertama", "satu-satunya", "terlama") hanya dipakai bila terverifikasi; bila tidak, perhalus ("salah satu ...", "termasuk yang ...").
 - Kolom `Bidikan dan visual` selalu diawali `B.` (sorotan tokoh atau peristiwa; tidak ada bidikan orang pertama di format ini), lalu deskripsi rinci ± 50 sampai 90 kata yang memuat tujuh unsur ini, berurutan dan dipisah titik koma:
@@ -324,6 +325,7 @@ Dikerjakan setelah tabel verifikasi selesai dan sebelum menyerahkan 2A, supaya v
 - [ ] `### Dasar peringkat` terisi untuk semua entri, dan setiap alasan peringkat berstatus Terverifikasi, atau Diperdebatkan dengan penanda.
 - [ ] Narasi tidak mengklaim peringkat sebagai kebenaran mutlak; nomor 1 tidak dibocorkan di hook.
 - [ ] Setiap kalimat narasi diawali tag emosi; tag bunyi paling banyak satu per adegan.
+- [ ] Setiap "ia", "dia", dan "-nya" di narasi merujuk ke subjek kalimat tepat sebelumnya tanpa tokoh lain di antaranya; setiap pergantian subjek (termasuk di awal adegan dan entri) menyebut nama.
 - [ ] Hook dan kalimat penutup jelas sekali dengar (tidak bermakna ganda, kontrasnya diucapkan); anggapan ditandai sebagai anggapan.
 - [ ] Nama berejaan lama di narasi ditulis sesuai cara bacanya, dan pasangan ejaan aslinya tercatat di `**Ejaan di subtitle:**`.
 - [ ] Bagian Sumber hanya berisi halaman yang benar-benar dibuka; isi kolom Hindari tidak muncul.

@@ -217,6 +217,11 @@ dengan M = durasi elemen merek yang dipasang pov-produksi (saat ini 3,5 detik: k
 - **Dialog dan isi pikiran (Aturan tetap 4).** Kutipan terdokumentasi boleh dibacakan dengan nada berbeda dan ditandai di kolom Suara. Bila isi pikiran tidak tercatat, jadikan kekosongan arsip itu bagian cerita: "[curious] Apa yang ada di benaknya malam itu? [calm] Tak satu pun catatan menyimpannya."
 - **Perbedaan sumber sebagai momen naratif:** "[serious] Babad menyebutnya kemenangan. [tense] Catatan VOC menulis cerita yang lain sama sekali."
 - **Ritme:** kalimat lebih panjang di latar, kalimat pendek di puncak. Variasikan pembuka kalimat.
+- **Kata ganti yang jelas sekali dengar:** "ia", "dia", dan "-nya" tidak membedakan laki-laki dan perempuan, dan penonton hanya mendengarnya sekali. Pelajaran dari seri Inggit Garnasih (Desember 2026): "ia" yang bisa berarti Inggit atau Soekarno membuat Rafi harus membetulkan narasi satu per satu sebelum direkam. Aturannya:
+  - Kata ganti hanya merujuk ke subjek kalimat tepat sebelumnya, dan hanya bila tidak ada tokoh lain yang disebut di antaranya. Bila subjek berganti, termasuk di awal adegan baru, sebut namanya ("Soekarno tetap pergi.", bukan "Ia tetap pergi." sesudah kalimat tentang Inggit).
+  - Penanda atribusi tidak diikuti "ia" yang subjeknya bisa tertukar: tulis "Soekarno berjanji, kenangnya, ..." atau "Soekarno mengenang, ia ...", bukan "Kenang Soekarno, ia berjanji ..." sesudah adegan tentang tokoh lain.
+  - "-nya" kepemilikan yang bisa milik dua tokoh diganti nama: "keluarga Inggit", "penulis biografi Inggit", "di sisi Soekarno", bukan "keluarganya", "biografinya", "di sisinya".
+  - Pengulangan nama lebih baik daripada rujukan yang ragu. Kutipan terdokumentasi tidak diubah.
 - **Sikap narator:** tidak menghakimi tokoh atau kelompok. Renungan di akhir boleh, asal tidak melampaui apa yang didukung sumber. Tokoh yang penilaiannya diperdebatkan diceritakan dari lebih dari satu sudut secara adil.
 - **Kala dan adegan masa kini:** narasi masa lalu memakai kala yang konsisten. Adegan tentang kondisi sekarang ditulis jelas sebagai masa kini ("Hari ini, ...") dan diverifikasi ke sumber terbaru.
 - **Kadar dramatis (1.4)** membatasi semua teknik di atas.
@@ -347,6 +352,7 @@ Dikerjakan setelah tabel verifikasi selesai dan sebelum menyerahkan 2A.
 - [ ] Pemeriksaan silang (2A.4a) sudah dijalankan, dicatat, dan semua perbedaannya diselesaikan.
 - [ ] Untuk seri: penanda part ada di teks layar adegan 1, rekap ≤ 1 kalimat, `### Peta seri` terisi dan sama dengan dokumen peta seri.
 - [ ] Setiap kalimat narasi diawali tag emosi; tag bunyi paling banyak satu per adegan.
+- [ ] Setiap "ia", "dia", dan "-nya" di narasi merujuk ke subjek kalimat tepat sebelumnya tanpa tokoh lain di antaranya; setiap pergantian subjek (termasuk di awal adegan) menyebut nama.
 - [ ] Hook dan kalimat penutup jelas sekali dengar (tidak bermakna ganda, kontrasnya diucapkan); anggapan ditandai sebagai anggapan.
 - [ ] Nama berejaan lama di narasi ditulis sesuai cara bacanya, dan pasangan ejaan aslinya tercatat di `**Ejaan di subtitle:**`.
 - [ ] Bagian Sumber hanya berisi halaman yang benar-benar dibuka; isi kolom Hindari tidak muncul.
