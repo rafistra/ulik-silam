@@ -14,7 +14,8 @@ import { buatRegistriTugas } from './tugas.mjs';
 import { pindahTahap, aturAntrean, periksaTautan, faktaProyek } from './tahap.mjs';
 import * as seri from './seri.mjs';
 import { buatAgen, daftarMasalah } from './agen.mjs';
-import { buatJjcore } from './jjcore.mjs';
+import { buatJjcore, cadangkan } from './jjcore.mjs';
+import * as sfxPustaka from './sfx-pustaka.mjs';
 import { buatFlow } from './flow.mjs';
 import { buatSesiFlow } from './flow-manual.mjs';
 import { buatIde, PENANDA_BROWSER } from './ide.mjs';
@@ -522,6 +523,22 @@ export default function katalogPlugin() {
           if (mn && req.method === 'POST') {
             const body = await bacaBody(req);
             return kirimJson(res, 200, data.simpanNarasiSuara(mn[1], body.nomor, body.teks, { versi: body.versi }));
+          }
+          // SFX pustaka: kartu yang cocok per baris Efek suara, pencarian bebas, dan salin ke proyek (server/sfx-pustaka.mjs).
+          const msp = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/sfx-pustaka$/);
+          if (msp && req.method === 'GET') {
+            const k = data.konsep(msp[1])?.hasil;
+            if (!k) return kirimJson(res, 404, { galat: 'KONSEP.md tidak terbaca.' });
+            const cari = (url.searchParams.get('cari') || '').trim();
+            if (cari) return kirimJson(res, 200, { hasil: sfxPustaka.urutkan([[cari, 1]], sfxPustaka.kartuSfx(data.pustaka()), { batas: 12, ambang: 0.01 }) });
+            return kirimJson(res, 200, { baris: sfxPustaka.cocokSemua(k, data.pustaka()) });
+          }
+          if (msp && req.method === 'POST') {
+            const body = await bacaBody(req);
+            const k = data.konsep(msp[1])?.hasil;
+            const hasil = sfxPustaka.pakai({ slug: msp[1], k, nomor: body.nomor, id: body.id, nama: body.nama, akarRepo: data.AKAR, asetDir: data.asetDir(), cadangkan });
+            data.bersihkanSimpanan();
+            return kirimJson(res, 200, hasil);
           }
           const mj = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/jjcore\/(suara|perkiraan|buat)$/);
           if (mj && req.method === 'POST') {

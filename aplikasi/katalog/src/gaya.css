@@ -831,3 +831,8 @@ div.rp-gbr { cursor: default; }
 .isi-agen code, .isi-agen a, .isi-agen td, .isi-agen th, .isi-agen li, .isi-agen p { overflow-wrap: anywhere; }
 .isi-agen table { width: 100%; table-layout: fixed; }
 .isi-agen img { max-width: 100%; height: auto; }
+
+/* SFX pustaka di tabel Efek suara (tab Audio) */
+.sfx-pustaka { display: grid; gap: var(--space-2); padding-bottom: var(--space-2); }
+.daftar-sfx-pustaka { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.daftar-sfx-pustaka li { display: grid; gap: var(--space-1); padding-top: var(--space-2); border-top: 1px solid var(--garis); }

@@ -378,7 +378,7 @@ const ekstensi = (url, jenis) => {
 };
 
 /** Berkas lama dengan nama dasar sama (ekstensi audio apa pun) dipindah ke <folder>/_lama/ sebelum ditimpa. */
-function cadangkan(akar, relDasar) {
+export function cadangkan(akar, relDasar) {
   const dir = path.join(akar, path.dirname(relDasar));
   const dasar = path.basename(relDasar);
   if (!fs.existsSync(dir)) return [];

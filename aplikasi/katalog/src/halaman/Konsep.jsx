@@ -12,6 +12,7 @@ import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, 
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
 import { PanelJjcore, TombolJjcore, useJjcore } from './Jjcore.jsx';
 import { NarasiBabak, StatusRekamanBabak } from './NarasiSuara.jsx';
+import { useSfxPustaka, TombolSfxPustaka, PanelSfxPustaka } from './SfxPustaka.jsx';
 import { useFlowProyek, AksiFlowAdegan } from './Flow.jsx';
 import { SesiFlow } from './FlowManual.jsx';
 
@@ -613,6 +614,8 @@ function Audio({ data }) {
   const k = data.konsep;
   const s = k.suara || {};
   const jj = useJjcore();
+  const pustakaSfx = useSfxPustaka(data.slug);
+  const [bukaSfx, setBukaSfx] = useState(null);
   return (
     <>
       <PanelJjcore data={data} status={jj} />
@@ -681,7 +684,8 @@ function Audio({ data }) {
           </thead>
           <tbody>
             {k.sfx.map((x) => (
-              <tr key={x.nomor}>
+              <React.Fragment key={x.nomor}>
+              <tr>
                 <td>{x.nomor}</td>
                 <td>{x.adegan}</td>
                 <td>
@@ -692,10 +696,21 @@ function Audio({ data }) {
                 <td>
                   {data.aset.sfx[x.nomor] ? <audio controls preload="none" src={data.aset.sfx[x.nomor]} /> : <span className="status-kurang kecil">belum ada</span>}
                   <div>
-                    <TombolJjcore data={data} status={jj} jenis="sfx" nomor={x.nomor} label="Buat" />
+                    <div className="baris-tombol">
+                      <TombolJjcore data={data} status={jj} jenis="sfx" nomor={x.nomor} label="Buat" />
+                      <TombolSfxPustaka jumlah={pustakaSfx.data?.baris?.[x.nomor]?.length || 0} buka={bukaSfx === x.nomor} onUbah={() => setBukaSfx(bukaSfx === x.nomor ? null : x.nomor)} />
+                    </div>
                   </div>
                 </td>
               </tr>
+              {bukaSfx === x.nomor && (
+                <tr>
+                  <td colSpan={5}>
+                    <PanelSfxPustaka data={data} sfx={x} cocok={pustakaSfx.data?.baris?.[x.nomor]} adaBerkas={!!data.aset.sfx[x.nomor]} />
+                  </td>
+                </tr>
+              )}
+              </React.Fragment>
             ))}
           </tbody>
         </table>
