@@ -1,9 +1,9 @@
 // Lini waktu video: adegan (durasi dari rekaman narasi), kartu akhir (Ulik Silam: kartu Ulikan; Ulik Malam: kartu penutup).
-import { ADEGAN, KANVAS, KARTU } from './merek';
+import { ADEGAN as ADEGAN_MEREK, KANVAS, KARTU } from './merek';
 import { ADEGAN_TERPAKAI, type AdeganTerpakai } from './data';
 import { GABUNGAN } from '../data/proyek';
 import { masukPelan, PUDAR_GABUNGAN, ujungGabungan } from './gabungan';
-import { GELAP_SESUDAH, KEJUTAN, SISIP_JEDA } from '../data/setelan';
+import { GELAP_SESUDAH, JEDA_ADEGAN, KEJUTAN, SISIP_JEDA } from '../data/setelan';
 
 /** Jeda sisipan dalam frame: `pada` dihitung dari awal rekaman narasi adegan (tanpa geseran jeda sebelumnya). */
 export interface Sisip {
@@ -80,6 +80,8 @@ export interface Lini {
 const f = (detik: number) => Math.round(detik * KANVAS.fps);
 
 export function hitungLini(durasiNarasi: (number | null)[]): Lini {
+  // Jeda adegan: nilai merek, ditimpa JEDA_ADEGAN di setelan.json proyek.
+  const ADEGAN = { ...ADEGAN_MEREK, ...JEDA_ADEGAN };
   let t = 0;
   const adegan: AdeganLini[] = ADEGAN_TERPAKAI.map((a, i) => {
     const n = durasiNarasi[i] ?? null;

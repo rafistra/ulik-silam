@@ -97,6 +97,13 @@ export let BUTIRAN_FILM = 0;
  */
 export let TEPI_GELAP = 0;
 
+/**
+ * Jeda di sekitar narasi setiap adegan (detik), menimpa nilai merek per proyek: `jedaAwal` sebelum narator mulai,
+ * `jedaAkhir` sesudah narator selesai, `jedaHening` tambahan di adegan hening. Kosong = nilai merek (0,3; 0,6; 1,5).
+ * Dipakai bila video sedikit melewati batas durasi tanpa perlu merekam ulang.
+ */
+export let JEDA_ADEGAN: { jedaAwal?: number; jedaAkhir?: number; jedaHening?: number } = {};
+
 /** Nomor adegan yang ilustrasinya dipakai di sampul (bawaan skill: 1). */
 export let SAMPUL_ADEGAN = 1;
 
@@ -121,7 +128,7 @@ export let SETELAN_AUDIO = {
   sfx: 1,
 };
 
-const BAWAAN = structuredClone({ SETELAN_ADEGAN, ADEGAN_FOTO_UTUH, GELAP_AWAL, GELAP_SESUDAH, KEJUTAN, SETELAN_SFX, SETELAN_MUSIK, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT, POTONG_SUBTITLE, FRASA_NARASI, SISIP_JEDA, SAMPUL_ADEGAN, SETELAN_PETA, SETELAN_AUDIO, EFEK_ADEGAN, BUTIRAN_FILM, TEPI_GELAP });
+const BAWAAN = structuredClone({ SETELAN_ADEGAN, ADEGAN_FOTO_UTUH, GELAP_AWAL, GELAP_SESUDAH, KEJUTAN, SETELAN_SFX, SETELAN_MUSIK, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT, POTONG_SUBTITLE, FRASA_NARASI, SISIP_JEDA, SAMPUL_ADEGAN, SETELAN_PETA, SETELAN_AUDIO, EFEK_ADEGAN, BUTIRAN_FILM, TEPI_GELAP, JEDA_ADEGAN });
 export type Setelan = Partial<{ [K in keyof typeof BAWAAN]: (typeof BAWAAN)[K] }>;
 
 /** Pasang setelan proyek; kunci yang tidak diisi kembali ke bawaan. */
@@ -142,6 +149,7 @@ export function pasangSetelan(d: Setelan = {}) {
   EFEK_ADEGAN = d.EFEK_ADEGAN ?? BAWAAN.EFEK_ADEGAN;
   BUTIRAN_FILM = d.BUTIRAN_FILM ?? BAWAAN.BUTIRAN_FILM;
   TEPI_GELAP = d.TEPI_GELAP ?? BAWAAN.TEPI_GELAP;
+  JEDA_ADEGAN = d.JEDA_ADEGAN ?? BAWAAN.JEDA_ADEGAN;
   SETELAN_PETA = d.SETELAN_PETA ?? BAWAAN.SETELAN_PETA;
   SETELAN_AUDIO = { ...BAWAAN.SETELAN_AUDIO, ...(d.SETELAN_AUDIO || {}) };
 }

@@ -1,11 +1,14 @@
 {
+  "JEDA_ADEGAN": {
+    "jedaAkhir": 0.5
+  },
   "SETELAN_SFX": {
     "1": {
-      "durasi": 11.6,
+      "durasi": 11.5,
       "fadeKeluar": 1
     },
     "8": {
-      "durasi": 10.7,
+      "durasi": 10.6,
       "fadeKeluar": 1
     }
   },
