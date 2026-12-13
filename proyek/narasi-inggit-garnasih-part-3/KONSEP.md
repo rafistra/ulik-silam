@@ -19,7 +19,7 @@
 | Sudut cerita | Dari sudut Inggit: perceraian sebagai pilihannya sendiri (menolak dimadu), hidup tanpa menuntut, dan pengampunan; dibuka dengan surat cerai bertanda tangan para pendiri bangsa |
 | Dipilih karena | Peta seri dari brief yang disetujui; Rafi memilih hook opsi 1(a): empat tanda tangan di surat cerai 1943; v3: menjadi "tiga saksi" karena salinan surat menunjukkan Soekarno dan Inggit sebagai penanda tangan |
 | Asumsi | Klaim yang hanya bersumber dari otobiografi Soekarno dipakai dengan penanda "kenang Soekarno" (seperti Part 1 dan 2). Waktu pertama kali Soekarno meminta izin beristri lagi diperdebatkan (Bengkulu menurut Adams hlm. 82, Jakarta menurut Tirto), jadi narasi tidak menyebut kapan permintaan itu diajukan. Kutipan Sunda tahun 1970 dan 1980 dibacakan dalam terjemahan Indonesia; aslinya dipasang di subtitle (2B). Kutipan Inggit tahun 1980 ("tidak mau seperti kucing") dipindah dari Part 1 ke adegan 10 sebagai suara Inggit sendiri tentang hidup mandiri |
-| Versi | v3 · 2026-12-13 (v1: judul "Inggit Memilih Cerai daripada Dimadu Soekarno"; v2: judul menjaga kejutan pembuka, klausa rekap di adegan 3, kutipan 1980 dari Part 1 masuk adegan 10, isi adegan 9 dan 10 lama digabung di adegan 9, kalimat wafatnya Fatmawati di adegan 16 dihapus); v3: verifikasi ulang, hook menjadi "tiga saksi", bedak dan pengiring Fatmawati dihapus, penanda sumber ditambahkan) |
+| Versi | v3 · 2026-12-13 (v1: judul "Inggit Memilih Cerai daripada Dimadu Soekarno"; v2: judul menjaga kejutan pembuka, klausa rekap di adegan 3, kutipan 1980 dari Part 1 masuk adegan 10, isi adegan 9 dan 10 lama digabung di adegan 9, kalimat wafatnya Fatmawati di adegan 16 dihapus; v3: verifikasi ulang, hook menjadi "tiga saksi", bedak dan pengiring Fatmawati dihapus, penanda sumber ditambahkan) |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -176,7 +176,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar dipakai ulang:** Inggit Garnasih (1930-an) dari `bagian-2/KONSEP.md`, Soekarno (1920-an) dan Gerbang Sukamiskin dari `bagian-1/KONSEP.md`. Pakai gambar lembar yang sudah dibuat; prompt lengkapnya ada di berkas masing-masing.
+**Lembar dipakai ulang:** Inggit Garnasih (1930-an) dari `proyek/narasi-inggit-garnasih-part-2/KONSEP.md`, Soekarno (1920-an) dan Gerbang Sukamiskin dari `proyek/narasi-inggit-garnasih-part-1/KONSEP.md`. Pakai gambar lembar yang sudah dibuat; prompt lengkapnya ada di berkas masing-masing.
 
 ### Babak 1: Tiga Saksi
 

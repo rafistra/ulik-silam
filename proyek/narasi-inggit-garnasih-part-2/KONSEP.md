@@ -178,7 +178,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Soekarno (1920-an)**: pakai gambar lembar dari Part 1. Prompt lengkapnya ada di `bagian-1/KONSEP.md` dan tidak perlu dibuat ulang.
+**Lembar karakter · Soekarno (1920-an)**: pakai gambar lembar dari Part 1. Prompt lengkapnya ada di `proyek/narasi-inggit-garnasih-part-1/KONSEP.md` dan tidak perlu dibuat ulang.
 
 ```
 Character reference sheet of Soekarno (1920-an).
