@@ -40,6 +40,7 @@ export let PETA_TERBANGUN: Record<string, DataPetaTerbangun> = {};
 
 let daftar: DaftarAset = { ilustrasi: {}, narasi: {}, musik: {}, sfx: {}, merek: {}, sampul: {} };
 let jedaNarasi: Record<string, { jeda: number[][] }> = {};
+let kataNarasi: Record<string, number[][]> = {};
 /** Awalan URL berkas aset; null = staticFile() dari --public-dir saat render dan Studio. */
 let basis: string | null = null;
 
@@ -77,12 +78,17 @@ export const ASET = {
 export const JEDA_NARASI = (nomor: number): [number, number][] =>
   (jedaNarasi[String(nomor)]?.jeda ?? []).map(([s, e]) => [s, e] as [number, number]);
 
+/** Waktu tiap kata rekaman jjcore adegan, [mulai, akhir] dalam detik; null bila tidak ada atau tidak cocok dengan naskah. */
+export const KATA_NARASI = (nomor: number): [number, number][] | null =>
+  kataNarasi[String(nomor)]?.map(([s, e]) => [s, e] as [number, number]) ?? null;
+
 export const dua = (n: number) => String(n).padStart(2, '0');
 
 /** Hitung ulang data turunan. Dipanggil pasangData() sesudah adegan, audio, dan setelan terpasang. */
-export function pasangAset(d: { aset: DaftarAset; jeda: Record<string, { jeda: number[][] }>; petaTerbangun: Record<string, DataPetaTerbangun>; basis: string | null }) {
+export function pasangAset(d: { aset: DaftarAset; jeda: Record<string, { jeda: number[][] }>; kataNarasi?: Record<string, number[][]>; petaTerbangun: Record<string, DataPetaTerbangun>; basis: string | null }) {
   daftar = d.aset;
   jedaNarasi = d.jeda;
+  kataNarasi = d.kataNarasi ?? {};
   PETA_TERBANGUN = d.petaTerbangun;
   basis = d.basis ? d.basis.replace(/\/$/, '') : null;
   ADEGAN_TERPAKAI = DAFTAR_ADEGAN.map((a) => ({ ...a, ...SETELAN_ADEGAN[a.nomor] }));

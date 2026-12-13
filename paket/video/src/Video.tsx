@@ -14,12 +14,12 @@ import { LabelLapisan } from './komponen/LabelLapisan';
 import { LabelSeri } from './komponen/LabelSeri';
 import { Subtitle } from './komponen/Subtitle';
 import { TeksLayar } from './komponen/TeksLayar';
-import { ASET, JEDA_NARASI } from './lib/data';
+import { ASET, JEDA_NARASI, KATA_NARASI } from './lib/data';
 import { sembunyikanSebelumnya, tampilLabel } from './lib/gabungan';
 import { muatFont } from './lib/font';
 import { hitungLini, jedaTerakhir, keWaktuNarasi, type AdeganLini } from './lib/lini';
 import { ADEGAN, GAYA, KANVAS, KARTU, LABEL_LAPISAN, WARNA } from './lib/merek';
-import { kunciPerPotongan, pecahSubtitle, reUtuh, samarkan, susunDialog, waktuDariFrasa, waktuSubtitle } from './lib/subtitle';
+import { kunciPerPotongan, pecahSubtitle, reUtuh, samarkan, susunDialog, waktuDariFrasa, waktuDariKata, waktuSubtitle } from './lib/subtitle';
 import { ADEGAN_FOTO_UTUH, EFEK_ADEGAN, FRASA_NARASI, BUTIRAN_FILM, TEPI_GELAP, GELAP_AWAL, KEJUTAN, POTONG_SUBTITLE, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT } from './data/setelan';
 
 export type PropsVideo = { data: DataVideo; durasiNarasi: (number | null)[] };
@@ -176,6 +176,10 @@ const TeksAdegan: React.FC<{ a: AdeganLini; kunciProyek?: string | null }> = ({ 
       const dariFrasa = frasa && a.narasiDurasi != null ? waktuDariFrasa(potonganNarator, frasa, lama, jedaN) : null;
       return dariFrasa ?? waktuSubtitle(potonganNarator, lama, jedaN, manual ? 12 : 0);
     };
+    // Rekaman jjcore dengan waktu kata yang cocok dengan naskah: subtitle mengikuti kata yang diucapkan.
+    const kata = !waktuDialog && a.narasiDurasi != null ? KATA_NARASI(a.nomor) : null;
+    const dariKata = kata ? waktuDariKata(potonganNarator, kata.map(([s, e]) => [s * KANVAS.fps, e * KANVAS.fps] as [number, number]), panjang) : null;
+    if (dariKata) return { potongan: potonganNarator, waktu: dariKata };
     if (!waktuDialog) return { potongan: potonganNarator, waktu: waktuNarator(panjang, jeda) };
     return susunDialog(potonganNarator, waktuDialog, KANVAS.fps, panjang, jeda, waktuNarator);
   }, [potonganNarator, panjang, a.narasiDurasi, a.nomor, manual, waktuDialog]);

@@ -379,6 +379,37 @@ export function pasangDialog(akar, d, aset, kurang, slug) {
   return peringatan;
 }
 
+// ---------- waktu kata rekaman jjcore (narasi/kata/adegan-NN.words.json) ----------
+const normKata = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+/**
+ * Waktu tiap kata [mulai, akhir] (detik) untuk adegan yang rekamannya `narasi/adegan-NN.*` punya words.json dari jjcore
+ * dan kata-katanya sama dengan narasi KONSEP.md; dipakai untuk pewaktuan subtitle. Rekaman yang kata-katanya berbeda
+ * (teks diubah sesudah direkam) dilewati dan dilaporkan, sehingga subtitle kembali ke perkiraan suku kata.
+ */
+export function bacaKataNarasi(akar, narasi, adegan, peringatan = []) {
+  const hasil = {};
+  for (const a of adegan) {
+    const rel = narasi[a.nomor];
+    if (!rel || !/^narasi\/adegan-\d+\./.test(rel)) continue;
+    const f = path.join(akar, 'narasi', 'kata', `adegan-${dua(a.nomor)}.words.json`);
+    if (!fs.existsSync(f)) continue;
+    let w;
+    try {
+      w = JSON.parse(fs.readFileSync(f, 'utf8'));
+    } catch {
+      continue;
+    }
+    const kata = (w.words || []).filter((x) => !/^\s*\[.*\]\s*$/.test(x.text || '') && normKata(x.text || ''));
+    const naskah = (a.narasi || '').split(/\s+/).map(normKata).filter(Boolean);
+    if (kata.map((x) => normKata(x.text)).join(' ') !== naskah.join(' ')) {
+      peringatan.push(`Adegan ${a.nomor}: kata di rekaman jjcore berbeda dari naskah; subtitle memakai perkiraan waktu`);
+      continue;
+    }
+    hasil[a.nomor] = kata.map((x) => [x.start_ms / 1000, x.end_ms / 1000]);
+  }
+  return hasil;
+}
+
 // ---------- jeda di rekaman narasi (ffmpeg silencedetect), disimpan menurut ukuran dan waktu ubah berkas ----------
 const JEDA_DB = -35;
 const JEDA_MIN = 0.18;
@@ -463,6 +494,7 @@ export function siapkan(slug, { basis = null, basisFont = null, gabungan = null 
   const bacaLama = (rel) => (lokasi.lama && fs.existsSync(path.join(lokasi.lama, rel)) ? JSON.parse(fs.readFileSync(path.join(lokasi.lama, rel), 'utf8')) : null);
   const { jeda, tanpaFfmpeg } = hitungJeda(lokasi.aset, aset.narasi, lokasi.cache, bacaLama('src/generated/jeda.json') || {});
   if (tanpaFfmpeg) peringatan.push('ffmpeg gagal dijalankan: jeda narasi tidak dihitung, pewaktuan subtitle memakai perkiraan');
+  const kataNarasi = bacaKataNarasi(lokasi.aset, aset.narasi, d.adegan, peringatan);
 
   const baca = (rel) => (rel && fs.existsSync(path.join(lokasi.aset, rel)) ? JSON.parse(fs.readFileSync(path.join(lokasi.aset, rel), 'utf8')) : null);
   const petaTerbangun = Object.fromEntries(Object.entries(aset.peta).map(([n, e]) => [n, { dasar: baca(e.dasar), kata: baca(e.kata), waktu: baca(e.waktu) }]));
@@ -491,6 +523,6 @@ export function siapkan(slug, { basis = null, basisFont = null, gabungan = null 
   const posisi = Object.fromEntries(['tiktok', 'youtube'].map((pl) => [pl, jepitPosisi(pilih[pl])]));
   const sampul = { adegan: adeganSampul, judul: judulSampul, bawaan, adaKhusus: bawaan.adegan === 'khusus', posisi };
 
-  const data = { ...d, warnaPeta, setelan, aset, jeda, petaTerbangun, basis, basisFont, sampul };
+  const data = { ...d, warnaPeta, setelan, aset, jeda, kataNarasi, petaTerbangun, basis, basisFont, sampul };
   return { data, kurang, peringatan, lokasi, konsep: k };
 }

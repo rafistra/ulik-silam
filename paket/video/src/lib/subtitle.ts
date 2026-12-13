@@ -204,6 +204,27 @@ export function samarkan(teks: string, peta: Record<string, string>): string {
   return teks.replace(reUtuh(kunci), (m) => kecil[m.toLowerCase()] ?? m);
 }
 
+const normKata = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+/** Subtitle muncul sesaat sebelum kata pertamanya diucapkan (frame). */
+const MENDAHULUI = 3;
+/**
+ * Pewaktuan dari waktu kata rekaman (jjcore words.json): setiap potongan mulai tepat sebelum kata pertamanya
+ * diucapkan. `kata` dalam frame, relatif awal narasi, satu entri per kata naskah (tanpa tag). Mengembalikan null
+ * bila jumlah kata potongan tidak sama dengan jumlah kata rekaman, agar pemanggil memakai cara lain.
+ */
+export function waktuDariKata(potongan: string[], kata: [number, number][], durasi: number): [number, number][] | null {
+  const jumlah = potongan.map((p) => p.split(/\s+/).filter((k) => normKata(k)).length);
+  if (jumlah.reduce((s, n) => s + n, 0) !== kata.length) return null;
+  const batas: number[] = [0];
+  let i = 0;
+  for (let p = 0; p < potongan.length - 1; p++) {
+    i += jumlah[p];
+    batas.push(Math.min(durasi - 6, Math.max(batas[batas.length - 1] + 6, Math.round(kata[i][0]) - MENDAHULUI)));
+  }
+  batas.push(durasi);
+  return potongan.map((_, k) => [batas[k], batas[k + 1]]);
+}
+
 /** Perkiraan panjang ucapan: jumlah suku kata (gugus vokal), angka dihitung ± 3 suku kata per digit. */
 const bobotUcapan = (s: string) =>
   (s.toLowerCase().replace(/\d/g, '').match(/[aiueo]+/g) || []).length + 3 * (s.match(/\d/g) || []).length || 1;

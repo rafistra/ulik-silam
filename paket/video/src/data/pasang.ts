@@ -20,6 +20,8 @@ export interface DataVideo {
   setelan: Setelan;
   aset: DaftarAset;
   jeda: Record<string, { jeda: number[][] }>;
+  /** Waktu kata rekaman jjcore per adegan, [mulai, akhir] detik (siapkan.mjs bacaKataNarasi); opsional. */
+  kataNarasi?: Record<string, number[][]>;
   petaTerbangun: Record<string, DataPetaTerbangun>;
   /** Awalan URL berkas aset (katalog); null = staticFile() dari --public-dir. */
   basis: string | null;
@@ -38,6 +40,6 @@ export function pasangData(d: DataVideo) {
   pasangPeta({ peta: d.peta, warnaPeta: d.warnaPeta });
   // Bawaan efek akun (Silam: semua 0 = sama dengan bawaan setelan) di bawah setelan.json proyek.
   pasangSetelan({ ...EFEK_MEREK, ...d.setelan });
-  pasangAset({ aset: d.aset, jeda: d.jeda, petaTerbangun: d.petaTerbangun, basis: d.basis });
+  pasangAset({ aset: d.aset, jeda: d.jeda, kataNarasi: d.kataNarasi, petaTerbangun: d.petaTerbangun, basis: d.basis });
   terpasang = d;
 }
