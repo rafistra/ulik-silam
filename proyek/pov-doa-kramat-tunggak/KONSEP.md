@@ -1,6 +1,6 @@
 # Konsep Video POV: Doa di Malam Terakhir Kramat Tunggak
 
-Nov 20, 2026 · @Rafi
+Nov 20, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -23,7 +23,7 @@ Seorang pekerja seks melewati malam terakhir sebelum Kramat Tunggak ditutup pada
 | Benang merah | Doa "jangan biarkan anakmu tahu" terkabul, tetapi penonton diajak bertanya doa siapa yang sebenarnya didengar. |
 | Dipilih karena | Ironi yang tersedia dari sejarahnya sendiri (masjid di atas bekas lokalisasi), hook kuat, dan pertanyaan moral yang tidak hitam-putih. |
 | Asumsi | Malam cerita: 30 Desember 1999, malam ke-23 Ramadan 1420 H (puasa dimulai 9 Desember 1999), sehari sebelum penutupan resmi 31 Desember. "Kamu" tiba pada 1984 di usia 23 tahun. Tokoh pejabat yang menutup lokalisasi tidak disebut namanya karena masih hidup. |
-| Versi | v4 · 2026-11-20 |
+| Versi | v4, 2026-11-20 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -42,25 +42,25 @@ Ilustrasi vektor detail. Malam di kamar diterangi satu bohlam merah redup dengan
 
 **Tokoh berlembar karakter.** Sumiati ("kamu"; semua adegan, termasuk versi muda di adegan 4 dan versi sekitar 42 tahun di epilog) dan Pak Harun (tamu langganan, adegan 5–7). Kang Warsa (adegan 9–10) cukup dideskripsikan di prompt.
 
-**Deskripsi baku · Sumiati**
+**Deskripsi baku: Sumiati**
 
 ```
 Sumiati, a 38-year-old Javanese woman from Indramayu on Java's north coast, a sex worker in Jakarta's Kramat Tunggak in December 1999. Medium height and slim with soft feminine curves, light-brown skin with a warm sheen, oval face with high cheekbones, faint lines at the corners of her eyes, dark-brown almond-shaped eyes lined with black kohl under a slightly heavy-lidded gaze, thin arched eyebrows drawn with pencil, small nose, full lips with glossy dark-red lipstick, a soft rosy blush on her cheeks. Shoulder-length wavy black hair, permed in late-1990s style, glossy and worn loose, swept over one shoulder. She wears a fitted knee-length dress of soft floral rayon in deep maroon with small cream flowers, short puffed sleeves, a modest closed V-neckline and a fabric tie belt cinched at the waist so the dress follows her figure, and low-heeled strappy sandals. A thin gold-plated bangle on her right wrist, a small ring with a red glass stone on her left hand, and small gold hoop earrings. She carries herself with a slow, practiced grace and quiet confidence, a faint knowing half-smile on her lips; only her eyes, often drifting away from whoever is in front of her, betray her tiredness.
 ```
 
-**Deskripsi baku · Pak Harun**
+**Deskripsi baku: Pak Harun**
 
 ```
 Pak Harun, a Javanese man in his late forties, a regular visitor of Kramat Tunggak in December 1999. Stocky with a round belly, brown skin, square face, thick black moustache, receding black hair combed back with pomade, small tired eyes. He wears an untucked short-sleeved batik shirt with a brown-and-navy floral coastal batik pattern, grey trousers, a black leather belt, a steel wristwatch and brown leather sandals. He has a gentle, slightly sheepish manner, often rubbing the back of his neck.
 ```
 
-**Tangan baku · Sumiati · Babak 1–4**
+**Tangan baku: Sumiati, Babak 1–4**
 
 ```
 Hands and forearms of a 38-year-old Javanese woman: light-brown skin, slim fingers with slightly rough knuckles, neatly filed nails with glossy dark-red polish, a thin gold-plated bangle on the right wrist, a small ring with a red glass stone on the left hand, bare forearms below the short puffed sleeves of a deep maroon floral rayon dress
 ```
 
-**Tangan baku · Sumiati · Babak 5 (mukena)**
+**Tangan baku: Sumiati, Babak 5 (mukena)**
 
 ```
 Hands of a 38-year-old Javanese woman: light-brown skin, slim fingers with slightly rough knuckles, neatly filed nails with glossy dark-red polish, no jewelry, the wrists and forearms covered by the loose white cotton sleeves of a prayer garment (mukena) with a simple embroidered edge
@@ -149,7 +149,7 @@ Cara pakai: buat lembar karakter `Sumiati` dan `Pak Harun` dulu, simpan dengan n
 
 ### Lembar karakter
 
-**Lembar karakter · Sumiati**
+**Lembar karakter: Sumiati**
 
 ```
 Character reference sheet of Sumiati.
@@ -162,7 +162,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Pak Harun**
+**Lembar karakter: Pak Harun**
 
 ```
 Character reference sheet of Pak Harun.
@@ -177,7 +177,7 @@ Aspect ratio: 9:16
 
 ### Babak 1
 
-**Adegan 1 · Narasi (0:00–0:10):** Besok kamarmu yang biasa kamu gunakan untuk menerima tamu ditutup selamanya. Kelak, di tempat yang sama, orang-orang akan bersujud.
+**Narasi adegan 1 (0:00–0:10):** Besok kamarmu yang biasa kamu gunakan untuk menerima tamu ditutup selamanya. Kelak, di tempat yang sama, orang-orang akan bersujud.
 
 ```
 The viewer is Sumiati: the hands and forearms in the foreground match the first-person panel of the Sumiati reference image.
@@ -192,7 +192,7 @@ Aspect ratio: 9:16
 
 ### Babak 2
 
-**Adegan 2 · Narasi (0:10–0:21):** Sore itu kamu berdandan seperti biasa. Bedak, gincu, dan alis yang sama selama lima belas tahun. Koper di bawah ranjang sudah setengah terisi.
+**Narasi adegan 2 (0:10–0:21):** Sore itu kamu berdandan seperti biasa. Bedak, gincu, dan alis yang sama selama lima belas tahun. Koper di bawah ranjang sudah setengah terisi.
 
 ```
 The viewer is Sumiati: the hands and forearms in the foreground match the first-person panel of the Sumiati reference image.
@@ -205,7 +205,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:21–0:32):** Gang mulai sepi. Separuh wisma sudah gelap, penghuninya pulang kampung atau pindah. Tiga bulan terakhir, para dai berceramah di musala dekat sini.
+**Narasi adegan 3 (0:21–0:32):** Gang mulai sepi. Separuh wisma sudah gelap, penghuninya pulang kampung atau pindah. Tiga bulan terakhir, para dai berceramah di musala dekat sini.
 
 ```
 Same character as the Sumiati reference image.
@@ -218,7 +218,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:32–0:41):** Kamu datang dari Indramayu, umur dua puluh tiga. Di kampung, anak perempuanmu mengira ibunya kerja di pabrik.
+**Narasi adegan 4 (0:32–0:41):** Kamu datang dari Indramayu, umur dua puluh tiga. Di kampung, anak perempuanmu mengira ibunya kerja di pabrik.
 
 ```
 Same character as the Sumiati reference image.
@@ -233,7 +233,7 @@ Aspect ratio: 9:16
 
 ### Babak 3
 
-**Adegan 5 · Narasi (0:41–0:49):** Malam ke-23 Ramadan, masih ada yang datang. Langgananmu memutar kaset dangdut, lalu menarikmu berdansa pelan.
+**Narasi adegan 5 (0:41–0:49):** Malam ke-23 Ramadan, masih ada yang datang. Langgananmu memutar kaset dangdut, lalu menarikmu berdansa pelan.
 
 ```
 Same character as the Sumiati reference image.
@@ -247,7 +247,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:49–0:57):** Tangannya di pinggangmu, kepalamu di bahunya. Ia membisikkan namamu... tapi pikiranmu jauh di Indramayu.
+**Narasi adegan 6 (0:49–0:57):** Tangannya di pinggangmu, kepalamu di bahunya. Ia membisikkan namamu... tapi pikiranmu jauh di Indramayu.
 
 ```
 Same character as the Sumiati reference image.
@@ -261,7 +261,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:57–1:05):** Kamu menyalakan rokok untuknya, seperti ratusan malam sebelumnya. Lalu pintu ditutup. Lorong kembali merah dan sunyi.
+**Narasi adegan 7 (0:57–1:05):** Kamu menyalakan rokok untuknya, seperti ratusan malam sebelumnya. Lalu pintu ditutup. Lorong kembali merah dan sunyi.
 
 ```
 Same character as the Sumiati reference image.
@@ -275,7 +275,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:05–1:16):** Ia pergi lewat tengah malam. Lembaran uang tertinggal di meja rias, di samping ranjang yang kusut. Kamu kira, itulah tamu terakhirmu.
+**Narasi adegan 8 (1:05–1:16):** Ia pergi lewat tengah malam. Lembaran uang tertinggal di meja rias, di samping ranjang yang kusut. Kamu kira, itulah tamu terakhirmu.
 
 ```
 The viewer is Sumiati: the hands and forearms in the foreground match the first-person panel of the Sumiati reference image.
@@ -290,7 +290,7 @@ Aspect ratio: 9:16
 
 ### Babak 4
 
-**Adegan 9 · Narasi (1:16–1:24):** Menjelang sahur, pintumu diketuk lagi. Kang Warsa, sopir truk dari desamu sendiri. Ia menunduk, tak berani masuk.
+**Narasi adegan 9 (1:16–1:24):** Menjelang sahur, pintumu diketuk lagi. Kang Warsa, sopir truk dari desamu sendiri. Ia menunduk, tak berani masuk.
 
 ```
 Same character as the Sumiati reference image.
@@ -303,7 +303,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:24–1:35):** Ia tidak datang untuk menyewamu. Ia membawa surat, tulisan tangan anakmu. Bu, aku diterima kerja di Jakarta. Nanti kita tinggal bersama.
+**Narasi adegan 10 (1:24–1:35):** Ia tidak datang untuk menyewamu. Ia membawa surat, tulisan tangan anakmu. Bu, aku diterima kerja di Jakarta. Nanti kita tinggal bersama.
 
 ```
 The viewer is Sumiati: the hands and forearms in the foreground match the first-person panel of the Sumiati reference image.
@@ -316,7 +316,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:35–1:44):** Kamu menggenggam surat itu lama sekali. Anakmu akan datang ke kota ini. Ke kota yang tahu siapa ibunya.
+**Narasi adegan 11 (1:35–1:44):** Kamu menggenggam surat itu lama sekali. Anakmu akan datang ke kota ini. Ke kota yang tahu siapa ibunya.
 
 ```
 Same character as the Sumiati reference image.
@@ -331,7 +331,7 @@ Aspect ratio: 9:16
 
 ### Babak 5
 
-**Adegan 12 · Narasi (1:44–1:56):** Azan subuh terdengar dari kejauhan. Untuk pertama kalinya, kamu membentangkan sajadah di kamar ini. Doamu cuma satu: jangan biarkan anakmu tahu.
+**Narasi adegan 12 (1:44–1:56):** Azan subuh terdengar dari kejauhan. Untuk pertama kalinya, kamu membentangkan sajadah di kamar ini. Doamu cuma satu: jangan biarkan anakmu tahu.
 
 ```
 The viewer is Sumiati: the hands and forearms in the foreground match the first-person panel of the Sumiati reference image.
@@ -344,7 +344,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:56–2:06):** Pagi itu, petugas datang membawa uang modal dan janji pelatihan menjahit. Kamu menyeret koper melewati gerbang... tanpa menoleh.
+**Narasi adegan 13 (1:56–2:06):** Pagi itu, petugas datang membawa uang modal dan janji pelatihan menjahit. Kamu menyeret koper melewati gerbang... tanpa menoleh.
 
 ```
 Same character as the Sumiati reference image.
@@ -359,7 +359,7 @@ Aspect ratio: 9:16
 
 ### Babak 6
 
-**Adegan 14 · Narasi (2:06–2:16):** Bertahun-tahun kemudian, di atas tanah itu berdiri masjid raya. Kamu menghitung langkah dari gerbang lama, sampai kira-kira di tempat kamarmu dulu.
+**Narasi adegan 14 (2:06–2:16):** Bertahun-tahun kemudian, di atas tanah itu berdiri masjid raya. Kamu menghitung langkah dari gerbang lama, sampai kira-kira di tempat kamarmu dulu.
 
 ```
 Same character as the Sumiati reference image.
@@ -372,7 +372,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:16–2:25):** Kamu memilih saf paling belakang, lalu bersujud. Di tempat kamu dulu menerima tamu, kini keningmu menyentuh lantai.
+**Narasi adegan 15 (2:16–2:25):** Kamu memilih saf paling belakang, lalu bersujud. Di tempat kamu dulu menerima tamu, kini keningmu menyentuh lantai.
 
 ```
 Same character as the Sumiati reference image.
@@ -385,7 +385,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:25–2:35):** Beberapa saf di depanmu, seorang perempuan muda melipat mukenanya. Itu anakmu. Ia tak pernah tahu tempat apa ini dulunya.
+**Narasi adegan 16 (2:25–2:35):** Beberapa saf di depanmu, seorang perempuan muda melipat mukenanya. Itu anakmu. Ia tak pernah tahu tempat apa ini dulunya.
 
 ```
 Same character as the Sumiati reference image.
@@ -398,7 +398,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:35–2:42):** Doamu terkabul. Ia tak pernah tahu... Tapi menurutmu, doa siapa yang sebenarnya didengar?
+**Narasi adegan 17 (2:35–2:42):** Doamu terkabul. Ia tak pernah tahu... Tapi menurutmu, doa siapa yang sebenarnya didengar?
 
 ```
 Same character as the Sumiati reference image.
@@ -508,9 +508,9 @@ Tiga cue mengikuti perubahan suasana; sambung di editor dengan crossfade 1–2 d
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Sore terakhir | 1–2 | 0:50 | Sunyi, lelah, getir |
-| 2 · Dua tamu | 3–4 | 1:10 | Intim tapi hampa, lalu tegang |
-| 3 · Sujud | 5–6 | 1:05 | Hening, lalu haru dan terang |
+| 1: Sore terakhir | 1–2 | 0:50 | Sunyi, lelah, getir |
+| 2: Dua tamu | 3–4 | 1:10 | Intim tapi hampa, lalu tegang |
+| 3: Sujud | 5–6 | 1:05 | Hening, lalu haru dan terang |
 
 **Cue 1**
 

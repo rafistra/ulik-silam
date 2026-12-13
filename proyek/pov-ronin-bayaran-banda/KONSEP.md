@@ -1,6 +1,6 @@
 # Konsep Video POV: Ronin Bayaran VOC di Banda
 
-Oct 27, 2026 · @Rafi
+Oct 27, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -20,7 +20,7 @@ Seorang ronin fiktif yang disewa VOC ikut menaklukkan Banda pada 1621, menyaksik
 | Premis | Pedang sewaan yang datang demi upah, lalu dipaksa menanggung bagian paling kelam dari perebutan pala. |
 | Benang merah | Bau pala: tercium dari laut di adegan pertama, harum di telapak tangan sesudah eksekusi, dan tetap berlayar ke Eropa di akhir. |
 | Asumsi | "Kamu" fiktif; durasi 3:00; alur hitung mundur Februari sampai Mei 1621; jumlah tentara Jepang dan jumlah orang kaya yang dieksekusi tidak disebut angka pasti karena sumber berbeda. |
-| Versi | v1 · 2026-10-27 |
+| Versi | v1, 2026-10-27 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -149,7 +149,7 @@ Cara pakai: buat tiga lembar karakter dulu dan simpan dengan nama tokohnya. Ungg
 
 ### Lembar karakter
 
-**Lembar karakter · Ronin**
+**Lembar karakter: Ronin**
 
 ```
 Character reference sheet of Ronin. Ronin, a Japanese masterless samurai about thirty years old, hired as a VOC mercenary in 1621. Lean and wiry, medium height, sun-browned light skin, narrow face with sharp cheekbones, watchful dark eyes under straight heavy brows, thin lips, a few days of black stubble. Black hair in a rough topknot with the crown grown out unshaven and loose strands at the temples. A faded indigo cotton kosode with narrow sleeves and frayed cuffs, closed left over right, under a dark grey-brown hemp hakama tied at the waist with a plain black sash; shins wrapped in off-white cloth, straw waraji sandals. A katana and a shorter wakizashi in worn black lacquered scabbards thrust through the sash, plain round iron guards, dark cord-wrapped hilts. His hands are lean and sun-browned, knuckles scarred and palms callused from years of sword practice, short square nails with grime under them, a thin pale scar across the back of the right hand; forearms covered by the narrow sleeves of a faded indigo cotton kosode with frayed cuffs, no rings or jewelry. Carries himself quietly, weight often on his back foot, eyes always measuring the people around him.
@@ -161,7 +161,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Ronin Tua**
+**Lembar karakter: Ronin Tua**
 
 ```
 Character reference sheet of Ronin Tua. Ronin Tua, a Japanese masterless samurai about fifty-five years old, a veteran mercenary in VOC service in 1621. Short and stocky with broad shoulders, weathered tan skin, deep crow's-feet, a flattened nose, a grey beard trimmed close, a missing upper front tooth that shows when he smiles. Grey hair in a thin topknot, crown grown out. A mended brown hemp kosode with darker patches on the shoulders, sleeves tied back with a cord, olive-drab hakama, bare shins, worn straw waraji sandals. A long katana with a faded red-brown cord-wrapped scabbard and a small whetstone hanging from his sash in a cloth pouch. Relaxed, slouching posture of a man who has stopped asking questions, easy half-smile.
@@ -173,7 +173,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Orang Kaya Tua**
+**Lembar karakter: Orang Kaya Tua**
 
 ```
 Character reference sheet of Orang Kaya Tua. Orang Kaya Tua, an elderly Bandanese village leader (orang kaya) about sixty-five, a Muslim nutmeg trader-noble of the Banda Islands in 1621. Lean, dark brown skin, high cheekbones, deep-set calm black eyes, a short white beard and white moustache, lips faintly reddened by betel chewing. A plain white cotton head cloth wrapped close around the head. A loose long-sleeved off-white cotton tunic reaching mid-thigh, collarless with a short front slit; a wrapped ankle-length sarong of Indian trade cotton in a madder-red and indigo checked pattern; a dark cloth sash at the waist; barefoot. A single plain gold ring on the right hand and a string of dark wooden prayer beads. Sits and stands very upright, hands still, gaze steady and unhurried.
@@ -187,7 +187,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Laut yang berbau pala
 
-**Adegan 1 · Narasi (0:02–0:14):** Laut di depanmu berbau pala. Kamu ronin, samurai tanpa tuan, dan pedangmu kini dibayar VOC. Armada Gubernur Jenderal Coen sudah tiba di Banda.
+**Narasi adegan 1 (0:02–0:14):** Laut di depanmu berbau pala. Kamu ronin, samurai tanpa tuan, dan pedangmu kini dibayar VOC. Armada Gubernur Jenderal Coen sudah tiba di Banda.
 
 ```
 The viewer is Ronin: the hands and forearms in the foreground match the first-person panel of the Ronin reference image.
@@ -201,7 +201,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:14–0:25):** Di Jepang, perang sudah usai, dan orang sepertimu tak lagi dibutuhkan. Di Hirado, kamu menandatangani kontrak VOC: patuh pada perwira Belanda. Setidaknya mereka membayar.
+**Narasi adegan 2 (0:14–0:25):** Di Jepang, perang sudah usai, dan orang sepertimu tak lagi dibutuhkan. Di Hirado, kamu menandatangani kontrak VOC: patuh pada perwira Belanda. Setidaknya mereka membayar.
 
 ```
 Same character as the Ronin Tua reference image.
@@ -215,7 +215,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:25–0:34):** Pulau-pulau ini kecil. Tapi pala dan fulinya dicari sampai Eropa. Dan VOC ingin semuanya, hanya untuk mereka.
+**Narasi adegan 3 (0:25–0:34):** Pulau-pulau ini kecil. Tapi pala dan fulinya dicari sampai Eropa. Dan VOC ingin semuanya, hanya untuk mereka.
 
 ```
 Medium-wide shot from a slightly low angle on a steep green hillside nutmeg grove on Banda, the bay with distant anchored Dutch ships visible below between the trees, late afternoon.
@@ -230,7 +230,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Lonthor jatuh
 
-**Adegan 4 · Narasi (0:34–0:44):** Kalian mendarat di Lonthor, pulau terbesar. Orang Banda bertahan di benteng-benteng perbukitan. Kamu mendaki di barisan depan, pedang terhunus.
+**Narasi adegan 4 (0:34–0:44):** Kalian mendarat di Lonthor, pulau terbesar. Orang Banda bertahan di benteng-benteng perbukitan. Kamu mendaki di barisan depan, pedang terhunus.
 
 ```
 The viewer is Ronin: the hands and forearms in the foreground match the first-person panel of the Ronin reference image.
@@ -244,7 +244,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:44–0:52):** Dalam beberapa hari, pulau itu jatuh. Penduduk lari ke hutan dan perbukitan. Kampung-kampung dijadikan barak.
+**Narasi adegan 5 (0:44–0:52):** Dalam beberapa hari, pulau itu jatuh. Penduduk lari ke hutan dan perbukitan. Kampung-kampung dijadikan barak.
 
 ```
 Medium-wide shot at eye level of an abandoned coastal village on Lonthor in the afternoon: wooden stilt houses with steep sago-palm thatched roofs, a cooking fire still smoking, a dropped basket of nutmeg spilled on the path.
@@ -257,7 +257,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:52–1:00):** Para orang kaya datang dan menyerah. Mereka menerima syarat VOC: senjata diserahkan, pala dijual hanya kepada Belanda.
+**Narasi adegan 6 (0:52–1:00):** Para orang kaya datang dan menyerah. Mereka menerima syarat VOC: senjata diserahkan, pala dijual hanya kepada Belanda.
 
 ```
 Same character as the Orang Kaya Tua reference image.
@@ -273,7 +273,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Damai yang rapuh
 
-**Adegan 7 · Narasi (1:00–1:08):** Lalu tersiar tuduhan. Katanya, para orang kaya bersekongkol melawan Belanda. Satu per satu mereka ditahan.
+**Narasi adegan 7 (1:00–1:08):** Lalu tersiar tuduhan. Katanya, para orang kaya bersekongkol melawan Belanda. Satu per satu mereka ditahan.
 
 ```
 Medium shot at a slightly high angle inside the coral-stone courtyard of Fort Nassau at night, lit by torches on the walls.
@@ -286,7 +286,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:08–1:18):** Kamu berjaga di luar ruang tahanan. Pintu terbuka sesaat, dan kamu melihat bagaimana pengakuan itu didapat. Kamu tidak memalingkan muka.
+**Narasi adegan 8 (1:08–1:18):** Kamu berjaga di luar ruang tahanan. Pintu terbuka sesaat, dan kamu melihat bagaimana pengakuan itu didapat. Kamu tidak memalingkan muka.
 
 ```
 The viewer is Ronin: the hands and forearms in the foreground match the first-person panel of the Ronin reference image.
@@ -301,7 +301,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:18–1:28):** Seorang orang kaya tua menatapmu dari balik jeruji. Ia tidak memohon. Matanya hanya bertanya: kenapa kamu ada di sini?
+**Narasi adegan 9 (1:18–1:28):** Seorang orang kaya tua menatapmu dari balik jeruji. Ia tidak memohon. Matanya hanya bertanya: kenapa kamu ada di sini?
 
 ```
 Same character as the Orang Kaya Tua reference image.
@@ -318,7 +318,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Di luar Benteng Nassau
 
-**Adegan 10 · Narasi (1:28–1:36):** Di luar Benteng Nassau, perintah itu sampai kepadamu. Orang-orang Jepang yang akan menjadi algojo. Termasuk kamu.
+**Narasi adegan 10 (1:28–1:36):** Di luar Benteng Nassau, perintah itu sampai kepadamu. Orang-orang Jepang yang akan menjadi algojo. Termasuk kamu.
 
 ```
 Same character as the Ronin Tua reference image.
@@ -334,7 +334,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:36–1:45):** Puluhan orang kaya digiring ke dalam pagar bambu. Orang tua itu duduk paling depan, punggungnya tegak.
+**Narasi adegan 11 (1:36–1:45):** Puluhan orang kaya digiring ke dalam pagar bambu. Orang tua itu duduk paling depan, punggungnya tegak.
 
 ```
 Same character as the Orang Kaya Tua reference image.
@@ -348,7 +348,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:45–1:53):** Orang tua itu menatapmu sekali lagi. Kamu menarik napas... lalu mengangkat pedangmu.
+**Narasi adegan 12 (1:45–1:53):** Orang tua itu menatapmu sekali lagi. Kamu menarik napas... lalu mengangkat pedangmu.
 
 ```
 Same character as the Orang Kaya Tua reference image.
@@ -363,7 +363,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:53–2:02):** Sore itu, kamu membasuh pedang di tepi laut. Kamu menggosoknya lama sekali. Airnya tak juga terasa bersih.
+**Narasi adegan 13 (1:53–2:02):** Sore itu, kamu membasuh pedang di tepi laut. Kamu menggosoknya lama sekali. Airnya tak juga terasa bersih.
 
 ```
 The viewer is Ronin: the hands and forearms in the foreground match the first-person panel of the Ronin reference image.
@@ -378,7 +378,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Sesudahnya
 
-**Adegan 14 · Narasi (2:02–2:10):** Minggu-minggu berikutnya, kampung-kampung dibakar. Ada yang memilih kelaparan di hutan. Ada yang melompat dari tebing.
+**Narasi adegan 14 (2:02–2:10):** Minggu-minggu berikutnya, kampung-kampung dibakar. Ada yang memilih kelaparan di hutan. Ada yang melompat dari tebing.
 
 ```
 Medium-wide shot at eye level on a village path on the slope of Lonthor at dusk, a high sea cliff visible in the background.
@@ -391,7 +391,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:10–2:18):** Upahmu dibayar penuh, seperti janji orang Belanda. Di telapak tanganmu, sebutir pala masih harum. Harumnya tak berubah.
+**Narasi adegan 15 (2:10–2:18):** Upahmu dibayar penuh, seperti janji orang Belanda. Di telapak tanganmu, sebutir pala masih harum. Harumnya tak berubah.
 
 ```
 The viewer is Ronin: the hands and forearms in the foreground match the first-person panel of the Ronin reference image.
@@ -404,7 +404,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:18–2:30):** Dari sekitar lima belas ribu orang Banda, kira-kira seribu yang bertahan. Kebun pala jatuh ke tangan orang VOC, digarap budak dari negeri lain.
+**Narasi adegan 16 (2:18–2:30):** Dari sekitar lima belas ribu orang Banda, kira-kira seribu yang bertahan. Kebun pala jatuh ke tangan orang VOC, digarap budak dari negeri lain.
 
 ```
 Medium-wide shot at eye level of a fenced nutmeg grove on a Banda hillside in late afternoon, empty Bandanese stilt houses with sagging roofs in the background.
@@ -417,7 +417,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:30–2:38):** Pala Banda tetap berlayar ke Eropa, seharum dulu. Kamu hanya menjalankan perintah. Apakah itu cukup?
+**Narasi adegan 17 (2:30–2:38):** Pala Banda tetap berlayar ke Eropa, seharum dulu. Kamu hanya menjalankan perintah. Apakah itu cukup?
 
 ```
 The viewer is Ronin: the hands and forearms in the foreground match the first-person panel of the Ronin reference image.
@@ -519,9 +519,9 @@ Karakter: 587
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Angin pala | 1–2 | 1:05 | Laut senja yang getir, lalu pendakian tegang |
-| 2 · Pagar bambu | 3–4 | 1:10 | Gelap menekan, makin sunyi menuju eksekusi |
-| 3 · Harum yang sama | 5 | 0:45 | Duka hampa, terbuka di akhir |
+| 1: Angin pala | 1–2 | 1:05 | Laut senja yang getir, lalu pendakian tegang |
+| 2: Pagar bambu | 3–4 | 1:10 | Gelap menekan, makin sunyi menuju eksekusi |
+| 3: Harum yang sama | 5 | 0:45 | Duka hampa, terbuka di akhir |
 
 Pengaturan: Custom, Instrumental. Buat 2 sampai 4 variasi per cue, crossfade 1 sampai 2 detik di pergantian cue, dan cek lisensi paket Suno sebelum monetisasi.
 

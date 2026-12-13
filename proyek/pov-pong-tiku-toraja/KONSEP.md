@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Pong Tiku di Pegunungan Toraja |
 | Slug | pov-pong-tiku-toraja |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Pegunungan Toraja |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,11 +38,11 @@
 
 **Bidikan B (sorotan tokoh):** Pong Tiku tampil di adegan 2, 4, 6, 8, 11 (dari belakang, samping, atau jauh; wajah tidak dominan kecuali adegan 2 dan 8). Adegan 14 sampai 16 tanpa tokoh.
 
-**Deskripsi tokoh baku · Pong Tiku:** Pong Tiku, Torajan highland lord of Pangala' and Baruppu', about sixty years old, in the mountains of South Sulawesi in 1906. Wiry, sinewy build of medium height, weathered warm brown skin, a lean angular face with high cheekbones, deep-set dark brown eyes under heavy brows, a broad nose, thin firm lips, a sparse grey moustache and grey stubble, long greying black hair tied in a low knot at the nape. A dark indigo resist-dyed cotton headcloth with rows of small white dots, wrapped flat around the head with the end tucked in; a long-sleeved collarless jacket of dark indigo hand-woven cotton, worn and frayed at the cuffs; a knee-length plain dark brown hand-woven cotton hip-wrap; barefoot. A small woven betel bag (sepu') with a few rows of beads on a cord over the left shoulder; a la'bo' sword in a plain wooden sheath at the left hip, its horn grip carved like a stylised hornbill head. Holds himself very upright and still, eyes always scanning the ridgeline.
+**Deskripsi tokoh baku (Pong Tiku):** Pong Tiku, Torajan highland lord of Pangala' and Baruppu', about sixty years old, in the mountains of South Sulawesi in 1906. Wiry, sinewy build of medium height, weathered warm brown skin, a lean angular face with high cheekbones, deep-set dark brown eyes under heavy brows, a broad nose, thin firm lips, a sparse grey moustache and grey stubble, long greying black hair tied in a low knot at the nape. A dark indigo resist-dyed cotton headcloth with rows of small white dots, wrapped flat around the head with the end tucked in; a long-sleeved collarless jacket of dark indigo hand-woven cotton, worn and frayed at the cuffs; a knee-length plain dark brown hand-woven cotton hip-wrap; barefoot. A small woven betel bag (sepu') with a few rows of beads on a cord over the left shoulder; a la'bo' sword in a plain wooden sheath at the left hip, its horn grip carved like a stylised hornbill head. Holds himself very upright and still, eyes always scanning the ridgeline.
 
 Varian per adegan (ditulis di prompt adegan, bukan di deskripsi baku): adegan 2 memakai topi perang (kain gelap dengan dua bentuk tanduk kerbau kecil) menggantikan ikat kepala dan menyandang senapan lantak di punggung.
 
-**Tangan baku · Babak 1–5:** Hands and forearms of a Torajan man of about sixty: weathered warm brown skin with a few dark age spots, ropy veins and sinewy forearms, thick calluses across the palms and knuckles, short blunt nails, a pale old scar across the back of the right hand, long sleeves of a worn dark indigo hand-woven cotton jacket frayed at the cuffs and pushed back to mid-forearm, no rings, bracelets or tattoos.
+**Tangan baku babak 1–5:** Hands and forearms of a Torajan man of about sixty: weathered warm brown skin with a few dark age spots, ropy veins and sinewy forearms, thick calluses across the palms and knuckles, short blunt nails, a pale old scar across the back of the right hand, long sleeves of a worn dark indigo hand-woven cotton jacket frayed at the cuffs and pushed back to mid-forearm, no rings, bracelets or tattoos.
 
 **Figuran:** pengikut dan warga Toraja memakai kain polos tenunan tangan berwarna alami, cokelat, atau gelap, ikat kepala polos tanpa titik, tanpa tas sirih bermanik dan tanpa topi bertanduk; usia dan perawakan beragam. Serdadu kolonial berseragam katun biru gelap dengan karabin pendek dan klewang, campuran orang Indonesia dan Eropa, wajah tidak ditonjolkan dan tidak diberi ciri etnis yang menghakimi. Andi Guru (bangsawan Bugis, jas putih, sarung sutra kotak merah-hitam) dan Tandi Bunna' (lelaki Toraja berpakaian polos) wajah rekaan, hanya di adegan 4. Dua istri Pong Tiku wajah rekaan, hanya di adegan 11. Ibu Pong Tiku hanya tampil sebagai jasad terbungkus kain (adegan 1, 7, 10), wajah tidak terlihat.
 
@@ -116,7 +116,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Pong Tiku`. Bila m
 
 ### Lembar karakter
 
-**Lembar karakter · Pong Tiku**
+**Lembar karakter: Pong Tiku**
 
 ```
 Character reference sheet of Pong Tiku.
@@ -131,7 +131,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Benteng yang dikepung
 
-**Adegan 1 · Narasi (0:00–0:09):** Ibumu wafat di dalam benteng yang dikepung. Untuk menguburnya dengan layak... kamu harus berdamai dengan Belanda.
+**Narasi adegan 1 (0:00–0:09):** Ibumu wafat di dalam benteng yang dikepung. Untuk menguburnya dengan layak... kamu harus berdamai dengan Belanda.
 
 ```
 The viewer is Pong Tiku: the hands and forearms in the foreground match the first-person panel of the Pong Tiku reference image.
@@ -145,7 +145,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:21):** Kamu Pong Tiku, penguasa Pangala' dan Baruppu'. Kopimu mengalir ke pedagang Bugis di dataran rendah. Kekayaan itu kamu ubah menjadi benteng di puncak bukit.
+**Narasi adegan 2 (0:09–0:21):** Kamu Pong Tiku, penguasa Pangala' dan Baruppu'. Kopimu mengalir ke pedagang Bugis di dataran rendah. Kekayaan itu kamu ubah menjadi benteng di puncak bukit.
 
 ```
 Same character as the Pong Tiku reference image.
@@ -159,7 +159,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:21–0:32):** Sejak April, kamu bertahan dari benteng ke benteng. Lali' Londong jatuh. Bamba Puang dan Kotu menyusul. Lalu seorang utusan naik membawa tawaran.
+**Narasi adegan 3 (0:21–0:32):** Sejak April, kamu bertahan dari benteng ke benteng. Lali' Londong jatuh. Bamba Puang dan Kotu menyusul. Lalu seorang utusan naik membawa tawaran.
 
 ```
 The viewer is Pong Tiku: the hands and forearms in the foreground match the first-person panel of the Pong Tiku reference image.
@@ -175,7 +175,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Tawaran damai
 
-**Adegan 4 · Narasi (0:32–0:43):** Yang membawa tawaran itu dulu sekutumu sendiri. Andi Guru dari Sidenreng, dan Tandi Bunna', bekas anak buahmu. Kini keduanya bekerja untuk Belanda.
+**Narasi adegan 4 (0:32–0:43):** Yang membawa tawaran itu dulu sekutumu sendiri. Andi Guru dari Sidenreng, dan Tandi Bunna', bekas anak buahmu. Kini keduanya bekerja untuk Belanda.
 
 ```
 Same character as the Pong Tiku reference image.
@@ -189,7 +189,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:43–0:53):** Warga di dalam benteng mendesakmu. Ibumu harus diantar dengan upacara yang layak. Dua puluh enam Oktober, kamu menerima gencatan senjata.
+**Narasi adegan 5 (0:43–0:53):** Warga di dalam benteng mendesakmu. Ibumu harus diantar dengan upacara yang layak. Dua puluh enam Oktober, kamu menerima gencatan senjata.
 
 ```
 The viewer is Pong Tiku: the hands and forearms in the foreground match the first-person panel of the Pong Tiku reference image.
@@ -203,7 +203,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:53–1:03):** Malam tiga puluh Oktober, serdadu masuk ke benteng. Senjata dirampas, kamu ditawan. Tapi mereka tak tahu apa yang kamu rencanakan.
+**Narasi adegan 6 (0:53–1:03):** Malam tiga puluh Oktober, serdadu masuk ke benteng. Senjata dirampas, kamu ditawan. Tapi mereka tak tahu apa yang kamu rencanakan.
 
 ```
 Same character as the Pong Tiku reference image.
@@ -219,7 +219,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Upacara di bawah penjagaan
 
-**Adegan 7 · Narasi (1:03–1:15):** Di Tondon, kamu menyiapkan pemakaman ibumu... di bawah mata penjaga. Upacara bangsawan Toraja butuh persiapan berbulan-bulan. Selama itu, ibumu dianggap masih sakit.
+**Narasi adegan 7 (1:03–1:15):** Di Tondon, kamu menyiapkan pemakaman ibumu... di bawah mata penjaga. Upacara bangsawan Toraja butuh persiapan berbulan-bulan. Selama itu, ibumu dianggap masih sakit.
 
 ```
 The viewer is Pong Tiku: the hands and forearms in the foreground match the first-person panel of the Pong Tiku reference image.
@@ -233,7 +233,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:15–1:23):** Kerbau dikumpulkan dari kerabat. Lapangan upacara, rante, mulai disiapkan. Semua orang melihat seorang anak yang berbakti.
+**Narasi adegan 8 (1:15–1:23):** Kerbau dikumpulkan dari kerabat. Lapangan upacara, rante, mulai disiapkan. Semua orang melihat seorang anak yang berbakti.
 
 ```
 Same character as the Pong Tiku reference image.
@@ -247,7 +247,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:23–1:35):** Tapi di malam hari, senjata dikumpulkan diam-diam. Semuanya dikirim ke bentengmu di Alla' dan Ambeso. Dan upacara besar itu... tinggal satu malam lagi.
+**Narasi adegan 9 (1:23–1:35):** Tapi di malam hari, senjata dikumpulkan diam-diam. Semuanya dikirim ke bentengmu di Alla' dan Ambeso. Dan upacara besar itu... tinggal satu malam lagi.
 
 ```
 The viewer is Pong Tiku: the hands and forearms in the foreground match the first-person panel of the Pong Tiku reference image.
@@ -263,7 +263,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Malam sebelum pemakaman
 
-**Adegan 10 · Narasi (1:35–1:46):** Malam itu, kamu duduk di samping jasad ibumu... untuk terakhir kali. Besok upacaranya. Tapi kamu tak akan ada di sana.
+**Narasi adegan 10 (1:35–1:46):** Malam itu, kamu duduk di samping jasad ibumu... untuk terakhir kali. Besok upacaranya. Tapi kamu tak akan ada di sana.
 
 ```
 The viewer is Pong Tiku: the hands and forearms in the foreground match the first-person panel of the Pong Tiku reference image.
@@ -277,7 +277,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:46–1:57):** Bersama sekitar tiga ratus pengikut, kamu menyelinap dari Tondon. Di hutan, sebagian besar kamu suruh kembali. Segelintir tetap bersamamu, termasuk dua istrimu.
+**Narasi adegan 11 (1:46–1:57):** Bersama sekitar tiga ratus pengikut, kamu menyelinap dari Tondon. Di hutan, sebagian besar kamu suruh kembali. Segelintir tetap bersamamu, termasuk dua istrimu.
 
 ```
 Same character as the Pong Tiku reference image.
@@ -291,7 +291,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:57–2:08):** Ambeso jatuh beberapa hari setelah kamu tiba. Lalu Alla' dikepung infanteri dan marsose. Kamu lolos lagi... tapi kini tanpa benteng.
+**Narasi adegan 12 (1:57–2:08):** Ambeso jatuh beberapa hari setelah kamu tiba. Lalu Alla' dikepung infanteri dan marsose. Kamu lolos lagi... tapi kini tanpa benteng.
 
 ```
 The viewer is Pong Tiku: the hands and forearms in the foreground match the first-person panel of the Pong Tiku reference image.
@@ -307,7 +307,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Sungai Sa'dan
 
-**Adegan 13 · Narasi (2:08–2:17):** Kini kamu buronan terakhir yang belum tertangkap. Para pemimpin lain sudah menyerah. Tiga puluh Juni, persembunyianmu ditemukan.
+**Narasi adegan 13 (2:08–2:17):** Kini kamu buronan terakhir yang belum tertangkap. Para pemimpin lain sudah menyerah. Tiga puluh Juni, persembunyianmu ditemukan.
 
 ```
 The viewer is Pong Tiku: the hands and forearms in the foreground match the first-person panel of the Pong Tiku reference image.
@@ -321,7 +321,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:17–2:27):** Beberapa hari kemudian, di dekat Sungai Sa'dan, serdadu Belanda menembakmu. Menurut sebagian laporan, kamu sedang mandi.
+**Narasi adegan 14 (2:17–2:27):** Beberapa hari kemudian, di dekat Sungai Sa'dan, serdadu Belanda menembakmu. Menurut sebagian laporan, kamu sedang mandi.
 
 ```
 Wide shot at water level, the broad Sa'dan River at dawn, pale mist lying over the water and a wide pale sky above the far bank.
@@ -333,7 +333,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:27–2:35):** Belanda berharap namamu dilupakan. Sembilan puluh lima tahun kemudian, kamu ditetapkan sebagai Pahlawan Nasional.
+**Narasi adegan 15 (2:27–2:35):** Belanda berharap namamu dilupakan. Sembilan puluh lima tahun kemudian, kamu ditetapkan sebagai Pahlawan Nasional.
 
 ```
 Medium-wide shot at eye level, the present-day Toraja highlands at golden dusk, a wide warm sky over rice terraces.
@@ -345,7 +345,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:35–2:47):** Tapi di Baruppu', ada yang mengingatmu sebagai penakluk yang kejam. Demi ibumu, kamu pernah berdamai. Demi tanahmu... kamu pergi semalam sebelum ia diantar.
+**Narasi adegan 16 (2:35–2:47):** Tapi di Baruppu', ada yang mengingatmu sebagai penakluk yang kejam. Demi ibumu, kamu pernah berdamai. Demi tanahmu... kamu pergi semalam sebelum ia diantar.
 
 ```
 Medium shot at eye level, the bank of the Sa'dan River at present-day dusk, a deepening blue sky above the bamboo.
@@ -443,9 +443,9 @@ Karakter: 613
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Benteng dan tawaran | 1–2 | 1:10 | Berkabung, terkepung, lalu getir saat ditawan |
-| 2 · Upacara yang tertunda | 3–4 | 1:10 | Khidmat dan rahasia, lalu pelarian malam |
-| 3 · Sungai Sa'dan | 5 | 0:45 | Sunyi, berkabung, hangat di epilog |
+| 1: Benteng dan tawaran | 1–2 | 1:10 | Berkabung, terkepung, lalu getir saat ditawan |
+| 2: Upacara yang tertunda | 3–4 | 1:10 | Khidmat dan rahasia, lalu pelarian malam |
+| 3: Sungai Sa'dan | 5 | 0:45 | Sunyi, berkabung, hangat di epilog |
 
 **Cue 1**
 
@@ -691,6 +691,6 @@ Gambar di bawah belum dilihat; Rafi perlu membukanya dulu. Bila dipakai, unggah 
 
 ## Ide cadangan
 
-- sejarah · Perlawanan Pong Tiku · POV pengikut fiktif, pemuda pembuat tirik lada di benteng Rindingallo, yang ikut menyelundupkan senjata dari Tondon dan kabur bersama 300 orang lalu disuruh pulang. Hook: "Kamu mengisi tabung bambu dengan air cabai. Senjata ini harus membutakan serdadu yang membawa senapan." Ditolak untuk versi ini karena dilema intinya (ibu dan gencatan senjata) milik Pong Tiku, sehingga pengikut hanya menjadi saksi; tetap kuat bila Rafi ingin mengurangi dramatisasi tokoh nyata.
-- sejarah · Toraja 1906 · POV Andi Guru, penguasa Sidenreng yang dulu bersekutu dengan Pong Tiku lalu menjadi juru runding Belanda. Hook: "Kamu pernah merebut Tondon bersamanya dalam semalam. Hari ini kamu naik ke bentengnya membawa surat musuh." Ditolak karena sumber tentang Andi Guru hanya dua dan tipis, dan sudut "pengkhianat" berisiko menghakimi tokoh yang keturunannya masih ada.
-- sejarah · Baruppu' 1880 · POV warga Baruppu' (fiktif) saat wilayahnya ditaklukkan pasukan Pangala', sebagai ingatan tandingan atas pahlawan nasional. Hook: "Pahlawan yang kelak dipuja itu, hari ini membakar kampungmu." Ditolak sementara karena sumbernya baru satu (Wikipedia mengutip Bigalke) dan kekerasannya terhadap warga sipil perlu sumber lisan yang lebih kuat.
+- sejarah, Perlawanan Pong Tiku, POV pengikut fiktif, pemuda pembuat tirik lada di benteng Rindingallo, yang ikut menyelundupkan senjata dari Tondon dan kabur bersama 300 orang lalu disuruh pulang. Hook: "Kamu mengisi tabung bambu dengan air cabai. Senjata ini harus membutakan serdadu yang membawa senapan." Ditolak untuk versi ini karena dilema intinya (ibu dan gencatan senjata) milik Pong Tiku, sehingga pengikut hanya menjadi saksi; tetap kuat bila Rafi ingin mengurangi dramatisasi tokoh nyata.
+- sejarah, Toraja 1906, POV Andi Guru, penguasa Sidenreng yang dulu bersekutu dengan Pong Tiku lalu menjadi juru runding Belanda. Hook: "Kamu pernah merebut Tondon bersamanya dalam semalam. Hari ini kamu naik ke bentengnya membawa surat musuh." Ditolak karena sumber tentang Andi Guru hanya dua dan tipis, dan sudut "pengkhianat" berisiko menghakimi tokoh yang keturunannya masih ada.
+- sejarah, Baruppu' 1880, POV warga Baruppu' (fiktif) saat wilayahnya ditaklukkan pasukan Pangala', sebagai ingatan tandingan atas pahlawan nasional. Hook: "Pahlawan yang kelak dipuja itu, hari ini membakar kampungmu." Ditolak sementara karena sumbernya baru satu (Wikipedia mengutip Bigalke) dan kekerasannya terhadap warga sipil perlu sumber lisan yang lebih kuat.

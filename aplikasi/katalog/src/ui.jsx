@@ -29,6 +29,10 @@ export const tanggalLengkap = (iso) => (iso ? new Date(iso).toLocaleString('id-I
 /** Selisih hari dari tanggal YYYY-MM-DD ke hari ini. */
 export const hariSejak = (tgl, kini = Date.now()) => (tgl ? Math.floor((kini - new Date(`${tgl}T00:00:00`).getTime()) / 86400000) : null);
 /** Angka dengan pemisah ribuan titik ("12.480"). */
+/** Pemisah tipis antarinformasi dalam satu baris (garis tegak, bukan karakter). */
+export const Pisah = () => <span className="pisah" aria-hidden="true" />;
+/** Untuk flatMap: selipkan Pisah di antara butir larik. */
+export const selaPisah = (x, i) => (i ? [<Pisah key={`pisah-${i}`} />, x] : [x]);
 export const ribuan = (v) => (v == null ? '—' : Number(v).toLocaleString('id-ID'));
 
 /** Tombol salin: label "Tersalin" 2 detik; gagal → toast petunjuk salin manual. */

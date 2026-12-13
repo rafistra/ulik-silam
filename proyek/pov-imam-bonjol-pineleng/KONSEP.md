@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Tuanku Imam Bonjol di Pembuangan Minahasa |
 | Slug | pov-imam-bonjol-pineleng |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Lotta, Pineleng, Minahasa |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -34,17 +34,17 @@
 
 **Panduan bidikan 9:16:** utamakan bidikan sedang dan sedang-lebar, wajah dan benda kunci di sekitar tengah gambar dengan ruang di atas kepala. Adegan bertelas layar (1, 4, 6, 7, 10, 13, 15, 16) memakai langit berawan, atap rumbia, langit teluk, kabut bukit, atau langit sore sebagai isi bagian atas. Sudut kamera divariasikan: duduk sejajar mata (perundingan, menulis), dari belakang-bawah (jalur hutan, desa Bonjol), dari atas geladak (teluk Manado), setinggi lutut (batu salat), berbaring (momen hening).
 
-**Bidikan A (orang pertama):** hanya tangan dan lengan bawah "kamu" yang terlihat, masuk dari bawah bingkai setinggi dada. Benda berkesinambungan: tasbih kayu cokelat tua yang melilit pergelangan kiri di semua adegan; tongkat kayu (adegan 7); surat terlipat dan segenggam tanah (adegan 9); cangkul kecil (adegan 11). Adegan 1–12 memakai `Tangan baku · Babak 1–4`, adegan 14 memakai `Tangan baku · Babak 5`.
+**Bidikan A (orang pertama):** hanya tangan dan lengan bawah "kamu" yang terlihat, masuk dari bawah bingkai setinggi dada. Benda berkesinambungan: tasbih kayu cokelat tua yang melilit pergelangan kiri di semua adegan; tongkat kayu (adegan 7); surat terlipat dan segenggam tanah (adegan 9); cangkul kecil (adegan 11). Adegan 1–12 memakai `Tangan baku, Babak 1–4`, adegan 14 memakai `Tangan baku, Babak 5`.
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 6, 10, 13 (dari belakang, samping, atau tiga perempat; wajah tidak dominan kecuali adegan 13). Adegan 15 menyorot Sutan Saidi (figuran, tampil sekali), adegan 16 makam masa kini.
 
-**Deskripsi tokoh baku · Tuanku Imam Bonjol:** Tuanku Imam Bonjol, a Minangkabau Islamic scholar and Padri leader from Bonjol, West Sumatra, about 70 years old, a prisoner in Dutch exile in Minahasa, North Sulawesi, in the 1840s. Lean, slightly stooped frame of medium height, warm light-brown skin, a long oval face with high cheekbones and hollow cheeks, deep-set dark brown eyes under heavy grey brows, a straight prominent nose, thin lips, a full untrimmed white beard reaching the chest and a trimmed white moustache. A plain white cotton cloth turban wound in neat flat layers around a white skullcap; an ankle-length, long-sleeved plain off-white handwoven cotton robe closed at the neck, with no embroidery; loose plain white cotton trousers beneath; simple flat brown leather sandals. A string of dark brown wooden prayer beads looped twice around the left wrist, a faint ink stain on the right middle finger, no jewelry and no weapon. Moves slowly and deliberately, back held straight despite the stoop, eyes calm and watchful.
+**Deskripsi tokoh baku (Tuanku Imam Bonjol):** Tuanku Imam Bonjol, a Minangkabau Islamic scholar and Padri leader from Bonjol, West Sumatra, about 70 years old, a prisoner in Dutch exile in Minahasa, North Sulawesi, in the 1840s. Lean, slightly stooped frame of medium height, warm light-brown skin, a long oval face with high cheekbones and hollow cheeks, deep-set dark brown eyes under heavy grey brows, a straight prominent nose, thin lips, a full untrimmed white beard reaching the chest and a trimmed white moustache. A plain white cotton cloth turban wound in neat flat layers around a white skullcap; an ankle-length, long-sleeved plain off-white handwoven cotton robe closed at the neck, with no embroidery; loose plain white cotton trousers beneath; simple flat brown leather sandals. A string of dark brown wooden prayer beads looped twice around the left wrist, a faint ink stain on the right middle finger, no jewelry and no weapon. Moves slowly and deliberately, back held straight despite the stoop, eyes calm and watchful.
 
-**Deskripsi tokoh baku · Apolos Minggu:** Apolos Minggu, a young Minahasan soldier of the Dutch colonial army in the Netherlands Indies, about 25 years old, posted at Lotta near Manado around 1850 as a guard. Medium height with sturdy shoulders, light golden-brown skin, a broad rounded face with a firm jaw, narrow dark brown eyes, straight black eyebrows, a short flat nose, full lips, clean-shaven, short straight black hair under a tall plain black leather shako with a short peak. A dark navy-blue wool infantry jacket with a stiff closed high collar and a single row of brass buttons, the sleeves slightly too long; loose off-white cotton trousers; barefoot. A black leather cross-belt with a cartridge pouch; carries a long muzzle-loading musket with a fixed bayonet. Stands loosely at ease, head slightly tilted, with an open, attentive face.
+**Deskripsi tokoh baku (Apolos Minggu):** Apolos Minggu, a young Minahasan soldier of the Dutch colonial army in the Netherlands Indies, about 25 years old, posted at Lotta near Manado around 1850 as a guard. Medium height with sturdy shoulders, light golden-brown skin, a broad rounded face with a firm jaw, narrow dark brown eyes, straight black eyebrows, a short flat nose, full lips, clean-shaven, short straight black hair under a tall plain black leather shako with a short peak. A dark navy-blue wool infantry jacket with a stiff closed high collar and a single row of brass buttons, the sleeves slightly too long; loose off-white cotton trousers; barefoot. A black leather cross-belt with a cartridge pouch; carries a long muzzle-loading musket with a fixed bayonet. Stands loosely at ease, head slightly tilted, with an open, attentive face.
 
-**Tangan baku · Babak 1–4:** Hands and forearms of a Minangkabau man in his late sixties: warm light-brown skin loosening over the knuckles, raised veins, a few brown age spots on the backs of the hands, slender fingers with short clean nails, a faint dark ink stain on the right middle finger, the wide sleeves of a plain off-white handwoven cotton robe falling loosely to the wrists, a string of dark brown wooden prayer beads looped twice around the left wrist, no rings or bracelets.
+**Tangan baku babak 1–4:** Hands and forearms of a Minangkabau man in his late sixties: warm light-brown skin loosening over the knuckles, raised veins, a few brown age spots on the backs of the hands, slender fingers with short clean nails, a faint dark ink stain on the right middle finger, the wide sleeves of a plain off-white handwoven cotton robe falling loosely to the wrists, a string of dark brown wooden prayer beads looped twice around the left wrist, no rings or bracelets.
 
-**Tangan baku · Babak 5:** Hands and forearms of a Minangkabau man in his early nineties: thin warm light-brown skin creased like crumpled paper and loose over swollen knuckles, many brown age spots, trembling slender fingers with short pale nails, a faint dark ink stain on the right middle finger, the wide sleeves of a plain off-white handwoven cotton robe, now slightly yellowed, falling loosely to the wrists, a string of dark brown wooden prayer beads looped twice around the left wrist, no rings or bracelets.
+**Tangan baku babak 5:** Hands and forearms of a Minangkabau man in his early nineties: thin warm light-brown skin creased like crumpled paper and loose over swollen knuckles, many brown age spots, trembling slender fingers with short pale nails, a faint dark ink stain on the right middle finger, the wide sleeves of a plain off-white handwoven cotton robe, now slightly yellowed, falling loosely to the wrists, a string of dark brown wooden prayer beads looped twice around the left wrist, no rings or bracelets.
 
 **Figuran:** serdadu pribumi 1837 berseragam biru tua, celana putih kusam, shako hitam, bertelanjang kaki, usia dan perawakan berbeda; perwira Eropa 1837 berjas biru tua berepolet emas (adegan 1). Pengikut dan anak-anak Imam Bonjol memakai kemeja katun nila, cokelat, atau sarung gelap polos, kopiah gelap atau ikat kepala cokelat, janggut hitam pendek; tidak ada yang bersorban putih, berjubah putih, atau berjanggut putih panjang. Orang Minahasa memakai baju katun polos dan sarung atau celana gulung, tanpa sorban. Sutan Saidi (adegan 15) dan perempuan Minahasa (adegan 11) wajah rekaan, tampil sekali, tanpa lembar karakter.
 
@@ -118,7 +118,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Tuanku Imam Bo
 
 ### Lembar karakter
 
-**Lembar karakter · Tuanku Imam Bonjol**
+**Lembar karakter: Tuanku Imam Bonjol**
 
 ```
 Character reference sheet of Tuanku Imam Bonjol.
@@ -131,7 +131,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Apolos Minggu**
+**Lembar karakter: Apolos Minggu**
 
 ```
 Character reference sheet of Apolos Minggu.
@@ -146,7 +146,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Undangan berunding
 
-**Adegan 1 · Narasi (0:00–0:07):** Kamu diundang Belanda untuk berunding. Begitu tiba... kamu ditangkap.
+**Narasi adegan 1 (0:00–0:07):** Kamu diundang Belanda untuk berunding. Begitu tiba... kamu ditangkap.
 
 ```
 The viewer is Tuanku Imam Bonjol: the hands and forearms in the foreground match the first-person panel of the Tuanku Imam Bonjol reference image.
@@ -160,7 +160,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:07–0:17):** Agustus lalu, benteng Bonjol jatuh setelah dikepung berbulan-bulan. Kamu lolos bersama segelintir pengikut. Kini yang tersisa hanya sebuah undangan.
+**Narasi adegan 2 (0:07–0:17):** Agustus lalu, benteng Bonjol jatuh setelah dikepung berbulan-bulan. Kamu lolos bersama segelintir pengikut. Kini yang tersisa hanya sebuah undangan.
 
 ```
 Same character as the Tuanku Imam Bonjol reference image.
@@ -174,7 +174,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:30):** Perang ini berkobar tiga puluh empat tahun. Korbannya bukan hanya Belanda, tapi juga sesama Minang dan orang Batak. Kapal menunggu... dan ini bukan pelabuhan terakhirmu.
+**Narasi adegan 3 (0:17–0:30):** Perang ini berkobar tiga puluh empat tahun. Korbannya bukan hanya Belanda, tapi juga sesama Minang dan orang Batak. Kapal menunggu... dan ini bukan pelabuhan terakhirmu.
 
 ```
 The viewer is Tuanku Imam Bonjol: the hands and forearms in the foreground match the first-person panel of the Tuanku Imam Bonjol reference image.
@@ -190,7 +190,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Pulau demi pulau
 
-**Adegan 4 · Narasi (0:30–0:39):** Satu, Cianjur di tanah Jawa. Dua, Ambon di Maluku. Setiap kali dipindah, Bonjol makin jauh di belakangmu.
+**Narasi adegan 4 (0:30–0:39):** Satu, Cianjur di tanah Jawa. Dua, Ambon di Maluku. Setiap kali dipindah, Bonjol makin jauh di belakangmu.
 
 ```
 The viewer is Tuanku Imam Bonjol: the hands and forearms in the foreground match the first-person panel of the Tuanku Imam Bonjol reference image.
@@ -204,7 +204,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:51):** Di pembuangan, kisah hidupmu mulai dituliskan. Di dalamnya tercatat pertanyaanmu dulu kepada para penasihat: masih banyak hukum Kitabullah yang terlampaui, karena ulah kita sendiri.
+**Narasi adegan 5 (0:39–0:51):** Di pembuangan, kisah hidupmu mulai dituliskan. Di dalamnya tercatat pertanyaanmu dulu kepada para penasihat: masih banyak hukum Kitabullah yang terlampaui, karena ulah kita sendiri.
 
 ```
 The viewer is Tuanku Imam Bonjol: the hands and forearms in the foreground match the first-person panel of the Tuanku Imam Bonjol reference image.
@@ -218,7 +218,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:51–1:03):** Tahun 1841, kapal membawamu lebih jauh lagi, ke Manado. Anak-anakmu ikut. Usiamu hampir tujuh puluh. Dan di Manado, mereka tidak menempatkanmu di kota.
+**Narasi adegan 6 (0:51–1:03):** Tahun 1841, kapal membawamu lebih jauh lagi, ke Manado. Anak-anakmu ikut. Usiamu hampir tujuh puluh. Dan di Manado, mereka tidak menempatkanmu di kota.
 
 ```
 Same character as the Tuanku Imam Bonjol reference image.
@@ -234,7 +234,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Desa yang tak kamu pilih
 
-**Adegan 7 · Narasi (1:03–1:13):** Tiga hari kamu berjalan kaki, hanya untuk tiba di desa yang tak kamu pilih. Namanya Kombi, jauh di pedalaman Minahasa.
+**Narasi adegan 7 (1:03–1:13):** Tiga hari kamu berjalan kaki, hanya untuk tiba di desa yang tak kamu pilih. Namanya Kombi, jauh di pedalaman Minahasa.
 
 ```
 The viewer is Tuanku Imam Bonjol: the hands and forearms in the foreground match the first-person panel of the Tuanku Imam Bonjol reference image.
@@ -248,7 +248,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:13–1:23):** Di sini, kamu sulit beribadah dengan tenang. Imam dari Bonjol itu kini salat di tanah asing, tanpa jamaah yang dikenalnya.
+**Narasi adegan 8 (1:13–1:23):** Di sini, kamu sulit beribadah dengan tenang. Imam dari Bonjol itu kini salat di tanah asing, tanpa jamaah yang dikenalnya.
 
 ```
 The viewer is Tuanku Imam Bonjol: the hands and forearms in the foreground match the first-person panel of the Tuanku Imam Bonjol reference image.
@@ -262,7 +262,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:23–1:34):** Maka kamu meminta pindah. Di Pineleng, dekat Lotta, kamu membeli sepetak tanah. Tapi di tanah itu pun, seorang penjaga ditempatkan di dekatmu.
+**Narasi adegan 9 (1:23–1:34):** Maka kamu meminta pindah. Di Pineleng, dekat Lotta, kamu membeli sepetak tanah. Tapi di tanah itu pun, seorang penjaga ditempatkan di dekatmu.
 
 ```
 The viewer is Tuanku Imam Bonjol: the hands and forearms in the foreground match the first-person panel of the Tuanku Imam Bonjol reference image.
@@ -279,7 +279,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Penjaga di Lotta
 
-**Adegan 10 · Narasi (1:34–1:44):** Penjagamu ternyata tak seperti yang kamu kira. Namanya Apolos Minggu, serdadu KNIL. Menurut sejarawan, kalian akrab seperti ayah dan anak.
+**Narasi adegan 10 (1:34–1:44):** Penjagamu ternyata tak seperti yang kamu kira. Namanya Apolos Minggu, serdadu KNIL. Menurut sejarawan, kalian akrab seperti ayah dan anak.
 
 ```
 Same character as the Tuanku Imam Bonjol reference image.
@@ -293,7 +293,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:44–1:56):** Ia membantumu berkebun di tanahmu sendiri. Ia menikahi gadis setempat dari keluarga Parengkuan. Bonjol makin jauh, tapi di sini sebuah keluarga mulai tumbuh.
+**Narasi adegan 11 (1:44–1:56):** Ia membantumu berkebun di tanahmu sendiri. Ia menikahi gadis setempat dari keluarga Parengkuan. Bonjol makin jauh, tapi di sini sebuah keluarga mulai tumbuh.
 
 ```
 The viewer is Tuanku Imam Bonjol: the hands and forearms in the foreground match the first-person panel of the Tuanku Imam Bonjol reference image.
@@ -308,7 +308,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:56–2:07):** Konon, di sebuah batu besar kamu salat dan bertirakat. Tapi tubuhmu makin renta... dan tak ada kabar kamu boleh pulang.
+**Narasi adegan 12 (1:56–2:07):** Konon, di sebuah batu besar kamu salat dan bertirakat. Tapi tubuhmu makin renta... dan tak ada kabar kamu boleh pulang.
 
 ```
 The viewer is Tuanku Imam Bonjol: the hands and forearms in the foreground match the first-person panel of the Tuanku Imam Bonjol reference image.
@@ -324,7 +324,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Tanah tempat beristirahat
 
-**Adegan 13 · Narasi (2:07–2:17):** Dua puluh tujuh tahun sejak undangan berunding itu. Usiamu sudah lebih dari sembilan puluh. Kamu tak pernah melihat Bonjol lagi.
+**Narasi adegan 13 (2:07–2:17):** Dua puluh tujuh tahun sejak undangan berunding itu. Usiamu sudah lebih dari sembilan puluh. Kamu tak pernah melihat Bonjol lagi.
 
 ```
 Same character as the Tuanku Imam Bonjol reference image.
@@ -337,7 +337,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:17–2:24):** Lalu, di Lotta... kamu wafat di tanah pembuangan.
+**Narasi adegan 14 (2:17–2:24):** Lalu, di Lotta... kamu wafat di tanah pembuangan.
 
 ```
 The viewer is Tuanku Imam Bonjol: the hands and forearms in the foreground match the first-person panel of the Tuanku Imam Bonjol reference image.
@@ -351,7 +351,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:24–2:33):** Anakmu, Sutan Saidi, pulang ke Bonjol. Ia membawa naskah kisah hidupmu. Kelak, negeri ini mengangkatmu menjadi pahlawan nasional.
+**Narasi adegan 15 (2:24–2:33):** Anakmu, Sutan Saidi, pulang ke Bonjol. Ia membawa naskah kisah hidupmu. Kelak, negeri ini mengangkatmu menjadi pahlawan nasional.
 
 ```
 Medium-wide shot from a low angle, a dirt road at the edge of a Minangkabau village in the Bonjol valley in early morning, rumah gadang longhouses on wooden posts with sweeping horn-shaped gonjong roofs thatched in black sugar-palm fibre and small rice barns, forested mountains and a wide clear sky behind.
@@ -363,7 +363,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:33–2:45):** Hari ini, makammu di Lotta dinaungi atap bergonjong, seperti rumah gadang. Di tanah tempat kamu dulu mencari tenang untuk salat... kamu akhirnya beristirahat.
+**Narasi adegan 16 (2:33–2:45):** Hari ini, makammu di Lotta dinaungi atap bergonjong, seperti rumah gadang. Di tanah tempat kamu dulu mencari tenang untuk salat... kamu akhirnya beristirahat.
 
 ```
 Medium-wide shot at eye level, a small hillside grave complex at Lotta, Minahasa, in the present day in late-afternoon light: a modest open grave shelter whose roof is shaped like a Minangkabau rumah gadang with upswept horn-shaped gonjong ends tapering to points, sheltering a simple three-tiered grave with a plain headstone, tropical trees and green hills around, a soft golden sky above.
@@ -460,9 +460,9 @@ Karakter: 564
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Undangan dan laut | 1–2 | 1:10 | Tegang lalu sepi, suling bambu Minang di atas dengung rendah, ombak |
-| 2 · Tanah asing | 3–4 | 1:10 | Terasing di awal, lalu hangat dan akrab di Lotta |
-| 3 · Tempat beristirahat | 5 | 0:45 | Berduka, sunyi, hangat di epilog |
+| 1: Undangan dan laut | 1–2 | 1:10 | Tegang lalu sepi, suling bambu Minang di atas dengung rendah, ombak |
+| 2: Tanah asing | 3–4 | 1:10 | Terasing di awal, lalu hangat dan akrab di Lotta |
+| 3: Tempat beristirahat | 5 | 0:45 | Berduka, sunyi, hangat di epilog |
 
 **Cue 1**
 
@@ -701,6 +701,6 @@ Semua gambar di bawah belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gem
 
 ## Ide cadangan
 
-- sejarah · Pembuangan Imam Bonjol · POV Apolos Minggu, serdadu kolonial Minahasa yang ditugaskan menjaga tawanan tua di Lotta lalu menjadi seperti anaknya. Hook: "Tugasmu mengawasi seorang tawanan tua. Lama-lama, kamu memanggilnya ayah." Ditolak karena sumbernya hanya dua dan berbeda soal kapan ia mulai bertugas, batinnya hampir seluruhnya rekaan, dan keturunannya masih tinggal di Lotta.
-- sejarah · Minahasa, tanah pembuangan · POV pengikut Kiai Modjo di Tondano yang mendengar Imam Bonjol tiba di Minahasa tahun 1841, tetapi kedua pemimpin itu tak pernah dipertemukan. Hook: "Dua pemimpin perang dibuang ke tanah yang sama. Kalian tak pernah boleh bertemu." Ditolak dulu karena "sengaja dipisahkan" baru satu sumber (tirto); kuat bila ada sumber kedua.
-- sejarah · Naskah Tuanku Imam Bonjol · POV Sutan Saidi yang membawa pulang naskah ayahnya dari Lotta ke Bonjol, disambung jejak naskah itu: diserahkan 1983, hilang ±24 tahun, ditemukan 2014, tercatat Memory of the World 2024. Hook: "Ayahmu wafat di pembuangan. Yang bisa kamu bawa pulang hanya tumpukan kertas." Ditolak untuk sekarang karena perjalanan pulang Sutan Saidi belum terdokumentasi dan penulis naskah masih diperdebatkan (Imam Bonjol sendiri atau Naali Sutan Caniago).
+- sejarah, Pembuangan Imam Bonjol, POV Apolos Minggu, serdadu kolonial Minahasa yang ditugaskan menjaga tawanan tua di Lotta lalu menjadi seperti anaknya. Hook: "Tugasmu mengawasi seorang tawanan tua. Lama-lama, kamu memanggilnya ayah." Ditolak karena sumbernya hanya dua dan berbeda soal kapan ia mulai bertugas, batinnya hampir seluruhnya rekaan, dan keturunannya masih tinggal di Lotta.
+- sejarah, Minahasa, tanah pembuangan, POV pengikut Kiai Modjo di Tondano yang mendengar Imam Bonjol tiba di Minahasa tahun 1841, tetapi kedua pemimpin itu tak pernah dipertemukan. Hook: "Dua pemimpin perang dibuang ke tanah yang sama. Kalian tak pernah boleh bertemu." Ditolak dulu karena "sengaja dipisahkan" baru satu sumber (tirto); kuat bila ada sumber kedua.
+- sejarah, Naskah Tuanku Imam Bonjol, POV Sutan Saidi yang membawa pulang naskah ayahnya dari Lotta ke Bonjol, disambung jejak naskah itu: diserahkan 1983, hilang ±24 tahun, ditemukan 2014, tercatat Memory of the World 2024. Hook: "Ayahmu wafat di pembuangan. Yang bisa kamu bawa pulang hanya tumpukan kertas." Ditolak untuk sekarang karena perjalanan pulang Sutan Saidi belum terdokumentasi dan penulis naskah masih diperdebatkan (Imam Bonjol sendiri atau Naali Sutan Caniago).

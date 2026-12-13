@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useData, kirim, toast, toastGalat, dengar, dengarAlat } from '../data.jsx';
 import { useKanal } from '../kanal.jsx';
-import { KotakGalat, Kerangka, waktuRelatif } from '../ui.jsx';
+import { KotakGalat, Kerangka, waktuRelatif, Pisah } from '../ui.jsx';
 
 // Halaman Alat (PRD §12): alat umum dari server/alat.mjs; alat per proyek tampil di bagian Aset proyek.
 
@@ -69,7 +69,7 @@ export default function Alat({ fokus }) {
               {riwayat.map((t) => (
                 <li key={t.id}>
                   <span className="kecil">
-                    <b>{t.nama}</b> · {{ berjalan: 'Berjalan', menunggu: 'Menunggu', selesai: 'Selesai', gagal: 'Gagal', batal: 'Dibatalkan' }[t.status] || t.status} · {waktuRelatif(t.mulai)}
+                    <b>{t.nama}</b><Pisah />{{ berjalan: 'Berjalan', menunggu: 'Menunggu', selesai: 'Selesai', gagal: 'Gagal', batal: 'Dibatalkan' }[t.status] || t.status}<Pisah />{waktuRelatif(t.mulai)}
                   </span>
                   <span className="baris-chip">
                     <button type="button" className="kecil" onClick={() => lihatLog(t.id)}>
@@ -168,7 +168,7 @@ export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = 
                 <option value="">Pilih proyek</option>
                 {slugs.map((p) => (
                   <option key={p.slug} value={p.slug}>
-                    {p.slug} · {p.tahap}
+                    {p.slug}<Pisah />{p.tahap}
                   </option>
                 ))}
               </select>
@@ -216,7 +216,7 @@ export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = 
           {tugas.perintah && (
             <p className="kecil redup" style={{ wordBreak: 'break-all' }}>
               <code>{tugas.perintah}</code>
-              {tugas.tulis === false && alat.tulis ? ' · pratinjau, tidak ada yang ditulis' : ''}
+              {tugas.tulis === false && alat.tulis ? <><Pisah />pratinjau, tidak ada yang ditulis</> : ''}
             </p>
           )}
           <pre ref={keluar} className="prompt keluaran-alat" aria-live="polite">

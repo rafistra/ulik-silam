@@ -95,7 +95,7 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
 
   // ---------- bantuan Ulik Malam ----------
   const RE_BUNYI_KUNCI = /\*\*Bunyi kunci\.?\*\*[.;]?\s*/;
-  const RE_PENAMPAKAN = /\*\*Penampakan(?:\s*[:·(–-]?\s*(tanda|sekilas|jelas)\)?)?\.?\*\*(?:\s*(?:[:(·–-]\s*)?(tanda|sekilas|jelas)\)?)?[.;:]?\s*/i;
+  const RE_PENAMPAKAN = /\*\*Penampakan(?:\s*[:\u00B7(–-]?\s*(tanda|sekilas|jelas)\)?)?\.?\*\*(?:\s*(?:[:(\u00B7–-]\s*)?(tanda|sekilas|jelas)\)?)?[.;:]?\s*/i;
   // Dialog: kalimat tersendiri `Nama: "kalimat"` (nama 1–3 kata berhuruf kapital), di awal kolom atau setelah akhir kalimat.
   const adeganKutipanTengah = new Set(); // adegan dengan dialog/kutipan di tengah kalimat narator
   const RE_DIALOG = /((?:\[[a-z][a-z ]*\]\s*)?)(\p{Lu}[\p{L}'’.-]*(?:\s+\p{Lu}[\p{L}'’.-]*){0,2}):\s*["“]([^"”]*)["”]/gu;
@@ -397,9 +397,9 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     const b = bagian('Prompt ilustrasi untuk Gemini');
     if (b) {
       for (let i = 0; i < b.isi.length; i++) {
-        let m = b.isi[i].match(/^\*\*(?:Lembar karakter|0[A-Z]) · (.+?)\*\*\s*$/);
+        let m = b.isi[i].match(/^\*\*(?:Lembar karakter|0[A-Z])\s*[\u00B7:]\s*(.+?)\*\*\s*$/);
         if (m) {
-          if (/^\*\*0[A-Z] · /.test(b.isi[i])) penyesuaian.push(`Label lama lembar karakter "${b.isi[i]}" dibaca sebagai nama tokoh.`);
+          if (/^\*\*0[A-Z]\s*[\u00B7:]\s/.test(b.isi[i])) penyesuaian.push(`Label lama lembar karakter "${b.isi[i]}" dibaca sebagai nama tokoh.`);
           const k = blokKodeSetelah(b.isi, i);
           if (!k) masalah.push(`Lembar karakter ${m[1]} tanpa blok kode.`);
           else {
@@ -409,13 +409,13 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
           }
           continue;
         }
-        if (malam && /^\*\*Sampul · Adegan dasar:\*\*\s*$/.test(b.isi[i])) {
+        if (malam && /^\*\*Sampul\s*(?:\u00B7\s*)?adegan dasar:\*\*\s*$/i.test(b.isi[i])) {
           const k = blokKodeSetelah(b.isi, i);
-          if (!k) masalah.push('Prompt sampul (**Sampul · Adegan dasar:**) tanpa blok kode.');
+          if (!k) masalah.push('Prompt sampul (**Sampul adegan dasar:**) tanpa blok kode.');
           else promptSampul = k.isi.trim();
           continue;
         }
-        m = b.isi[i].match(/^\*\*Gerak klip · Adegan (\d+):\*\*\s*(.*)$/);
+        m = b.isi[i].match(/^\*\*Gerak klip\s*(?:\u00B7\s*)?adegan (\d+):\*\*\s*(.*)$/i);
         if (m) {
           const k = blokKodeSetelah(b.isi, i);
           if (!k) masalah.push(`Gerak klip adegan ${m[1]} tanpa blok kode.`);
@@ -425,7 +425,8 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
           }
           continue;
         }
-        m = b.isi[i].match(/^\*\*Adegan (\d+) · Narasi \(([^)]*)\):\*\*\s*(.*)$/);
+        m = b.isi[i].match(/^\*\*(?:Narasi adegan (\d+)|Adegan (\d+) \u00B7 Narasi) \(([^)]*)\):\*\*\s*(.*)$/);
+        if (m) m = [m[0], m[1] || m[2], m[3], m[4]];
         if (m) {
           const k = blokKodeSetelah(b.isi, i);
           if (!k) masalah.push(`Prompt adegan ${m[1]} tanpa blok kode.`);
@@ -452,7 +453,7 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
     if (promptSampul) cekPenutup('sampul', promptSampul);
   }
   if (malam && promptSampul == null && !masalah.some((x) => x.startsWith('Prompt sampul')))
-    masalah.push('Prompt sampul (**Sampul · Adegan dasar:** dengan blok kode) tidak ada.');
+    masalah.push('Prompt sampul (**Sampul adegan dasar:** dengan blok kode) tidak ada.');
   for (const n of Object.keys(promptGerak))
     if (!promptAdegan[n]) masalah.push(`Gerak klip adegan ${n} tidak punya prompt adegan.`);
   for (const [n, g] of Object.entries(promptGerak))
@@ -651,7 +652,7 @@ export function uraiKonsep(teksMentah, { sumber = 'KONSEP.md' } = {}) {
         if (!t) masalah.push('Tabel | Cue | Babak | Durasi target | Suasana | tidak ada.');
         else
           for (const [cue, bb, dur, sua] of t.rows) {
-            const cm = cue.match(/^(\d+)\s*·\s*(.+)$/);
+            const cm = cue.match(/^(\d+)\s*[\u00B7:]\s*(.+)$/);
             const bm = bb.match(/^(\d+)(?:[–-](\d+))?$/);
             if (!cm || !bm) masalah.push(`Baris cue "${cue} | ${bb}" tidak sah.`);
             const nomor = cm ? +cm[1] : null;
@@ -973,16 +974,16 @@ export function ringkas(hasil) {
     const s = hasil.seri || {};
     const kp = hasil.kartuPenutup;
     return [
-      `Slug ${hasil.slug} · ${hasil.versi} · ${namaKanal} · ${s.nama || '-'} episode ${s.episode ?? '?'} dari ${s.total ?? '?'} · ${hasil.jenisCerita || '-'} · kata kunci ${hasil.kataKunci || '-'}`,
+      `Slug ${hasil.slug}, ${hasil.versi}, ${namaKanal}, ${s.nama || '-'} episode ${s.episode ?? '?'} dari ${s.total ?? '?'}, ${hasil.jenisCerita || '-'}, kata kunci ${hasil.kataKunci || '-'}`,
       `${adegan.length} adegan (${statistik.jumlahBunyiKunci} bunyi kunci), ${statistik.jumlahBabak} babak, ${statistik.totalKata} kata narator, ${statistik.jumlahDialog} dialog (${statistik.kataDialog} kata), ${lembarKarakter.length} lembar karakter, ${cueMusik.length} cue, ${sfx.length} SFX`,
       `Perkiraan ${mmss(q1.narasi)}–${mmss(q2.narasi)}, dengan kartu penutup ${mmss(q1.denganMerek)}–${mmss(q2.denganMerek)} (maks. ${hasil.durasiMaksDetik == null ? '-' : mmss(hasil.durasiMaksDetik)}; kpm 130–125)`,
-      `Kartu penutup: ${kp ? `${kp.jenis || '-'}, ${(kp.teks.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) || []).length} kata` : '-'} · prompt sampul: ${hasil.promptSampul ? 'ada' : '-'}`,
+      `Kartu penutup: ${kp ? `${kp.jenis || '-'}, ${(kp.teks.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) || []).length} kata` : '-'}; prompt sampul: ${hasil.promptSampul ? 'ada' : '-'}`,
       ...daftarValidasi,
     ];
   }
   const p1 = statistik.perkiraanDetik135, p2 = statistik.perkiraanDetik130;
   return [
-    `Slug ${hasil.slug} · ${hasil.versi} · lapisan ${hasil.lapisan.join(', ')}`,
+    `Slug ${hasil.slug}, ${hasil.versi}, lapisan ${hasil.lapisan.join(', ')}`,
     `${adegan.length} adegan, ${statistik.jumlahBabak} babak, ${statistik.totalKata} kata, ${lembarKarakter.length} lembar karakter, ${cueMusik.length} cue, ${sfx.length} SFX`,
     `Perkiraan narasi ${mmss(p1.narasi)}–${mmss(p2.narasi)}, dengan merek ${mmss(p1.denganMerek)}–${mmss(p2.denganMerek)} (maks. ${mmss(hasil.durasiMaksDetik)})`,
     `Kartu Ulikan: ${ulikan ? ulikan.kata + ' kata' : '-'}`,

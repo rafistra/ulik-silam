@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Alfred Russel Wallace di Ternate 1858 |
 | Slug | pov-wallace-ternate |
-| Versi | v1 · 2026-11-07 |
+| Versi | v1, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Ternate dan Halmahera, Maluku Utara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,11 +39,11 @@
 
 **Bidikan B (sorotan tokoh):** Wallace tampil di adegan 2, 5, 9 (latar), 10 (dari belakang); Ali tampil di adegan 9; Darwin tampil sekali di adegan 13 dari belakang tanpa wajah; adegan 14 menyorot ruang Linnean Society.
 
-**Deskripsi tokoh baku · Wallace:** Wallace, the British naturalist and specimen collector Alfred Russel Wallace, 35 years old, living in the North Moluccas in 1858 and weakened by recurring fever. Very tall and lean with long limbs, fair skin tanned light brown on the face and hands, a long oval face with hollow cheeks, light grey-blue eyes, straight brows, a narrow straight nose, a full untrimmed medium-brown beard and moustache, slightly long, unkempt wavy medium-brown hair. A loose faded off-white cotton hunting shirt with two breast pockets, worn without waistcoat or cravat, long sleeves kept down; loose pale cotton drill trousers without belt loops, held up by plain cloth braces; grey worsted socks pulled over the trouser hems and laced brown leather boots; a battered wide-brimmed pale felt hat. A black japanned tin collecting box on a leather shoulder strap and a long-handled cloth bag-net. Moves slowly and stoops with fatigue, but his eyes stay quick and searching.
+**Deskripsi tokoh baku (Wallace):** Wallace, the British naturalist and specimen collector Alfred Russel Wallace, 35 years old, living in the North Moluccas in 1858 and weakened by recurring fever. Very tall and lean with long limbs, fair skin tanned light brown on the face and hands, a long oval face with hollow cheeks, light grey-blue eyes, straight brows, a narrow straight nose, a full untrimmed medium-brown beard and moustache, slightly long, unkempt wavy medium-brown hair. A loose faded off-white cotton hunting shirt with two breast pockets, worn without waistcoat or cravat, long sleeves kept down; loose pale cotton drill trousers without belt loops, held up by plain cloth braces; grey worsted socks pulled over the trouser hems and laced brown leather boots; a battered wide-brimmed pale felt hat. A black japanned tin collecting box on a leather shoulder strap and a long-handled cloth bag-net. Moves slowly and stoops with fatigue, but his eyes stay quick and searching.
 
-**Deskripsi tokoh baku · Ali:** Ali, a young Malay man from Sarawak, Borneo, about 18 years old, Muslim, Wallace's assistant, cook and bird collector in the Moluccas in 1858. Slim and wiry, of medium-short height, warm brown skin, a youthful oval face with high cheekbones, dark brown almond-shaped eyes, thick black brows, a broad soft nose, full lips, clean-shaven, straight black hair cut short. A plain dark indigo cotton headcloth folded and knotted around the head; a loose collarless long-sleeved shirt of plain faded white cotton, sleeves pushed to the elbows; a checked cotton sarong of faded red and dark blue squares tied at the waist and hitched to the knees over short plain cotton trousers; barefoot. A small knife in a plain wooden sheath tucked into the sarong, a leather shot pouch and a powder flask on cords, a long muzzle-loading double-barrelled shotgun. Alert, quick and quietly confident, his hands always busy.
+**Deskripsi tokoh baku (Ali):** Ali, a young Malay man from Sarawak, Borneo, about 18 years old, Muslim, Wallace's assistant, cook and bird collector in the Moluccas in 1858. Slim and wiry, of medium-short height, warm brown skin, a youthful oval face with high cheekbones, dark brown almond-shaped eyes, thick black brows, a broad soft nose, full lips, clean-shaven, straight black hair cut short. A plain dark indigo cotton headcloth folded and knotted around the head; a loose collarless long-sleeved shirt of plain faded white cotton, sleeves pushed to the elbows; a checked cotton sarong of faded red and dark blue squares tied at the waist and hitched to the knees over short plain cotton trousers; barefoot. A small knife in a plain wooden sheath tucked into the sarong, a leather shot pouch and a powder flask on cords, a long muzzle-loading double-barrelled shotgun. Alert, quick and quietly confident, his hands always busy.
 
-**Tangan baku · Babak 1–6:** Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets.
+**Tangan baku babak 1–6:** Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets.
 
 **Figuran:** warga Dodinga dan Ternate (lelaki dan perempuan Ternate) memakai baju katun longgar polos warna putih kusam, cokelat, atau abu, kain sarung polos atau lurik sederhana, ikat kepala polos cokelat atau putih, tanpa ikat kepala nila dan tanpa sarung kotak merah-biru milik Ali; usia dan perawakan beragam. Prajurit Jawa di benteng Dodinga hanya tampil kecil di kejauhan (jaket gelap, celana putih). Para lelaki Inggris di London memakai jas rok hitam dan dasi leher putih, tanpa janggut cokelat lebat dan tanpa kemeja berburu milik Wallace. Darwin tampil sekali, dari belakang, tanpa lembar karakter.
 
@@ -124,7 +124,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Wallace` dan `
 
 ### Lembar karakter
 
-**Lembar karakter · Wallace**
+**Lembar karakter: Wallace**
 
 ```
 Character reference sheet of Wallace.
@@ -137,7 +137,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Ali**
+**Lembar karakter: Ali**
 
 ```
 Character reference sheet of Ali.
@@ -152,7 +152,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Demam di Dodinga
 
-**Adegan 1 · Narasi (0:00–0:07):** Demam menggigilkanmu setiap siang. Di sela gigil itu, kamu sedang memecahkan teka-teki asal-usul spesies.
+**Narasi adegan 1 (0:00–0:07):** Demam menggigilkanmu setiap siang. Di sela gigil itu, kamu sedang memecahkan teka-teki asal-usul spesies.
 
 ```
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
@@ -166,7 +166,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:07–0:16):** Kamu Alfred Russel Wallace, naturalis Inggris, tiga puluh lima tahun. Hampir empat tahun kamu menjelajah Nusantara.
+**Narasi adegan 2 (0:07–0:16):** Kamu Alfred Russel Wallace, naturalis Inggris, tiga puluh lima tahun. Hampir empat tahun kamu menjelajah Nusantara.
 
 ```
 Same character as the Wallace reference image.
@@ -179,7 +179,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:16–0:26):** Kamu menyewa gubuk di kampung orang Ternate. Ali, asistenmu dari Sarawak, pulang membawa sepasang burung paok. Lalu gigil itu datang lagi.
+**Narasi adegan 3 (0:16–0:26):** Kamu menyewa gubuk di kampung orang Ternate. Ali, asistenmu dari Sarawak, pulang membawa sepasang burung paok. Lalu gigil itu datang lagi.
 
 ```
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
@@ -196,7 +196,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Gigil siang
 
-**Adegan 4 · Narasi (0:26–0:35):** Dua sampai tiga jam setiap siang, tubuhmu milik demam. Dingin menggigil, lalu panas membakar. Ali menyodorkan air.
+**Narasi adegan 4 (0:26–0:35):** Dua sampai tiga jam setiap siang, tubuhmu milik demam. Dingin menggigil, lalu panas membakar. Ali menyodorkan air.
 
 ```
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
@@ -211,7 +211,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:35–0:43):** Tak bisa bekerja, kamu berpikir. Kamu teringat Malthus: penyakit, kelaparan, dan perang menahan jumlah manusia.
+**Narasi adegan 5 (0:35–0:43):** Tak bisa bekerja, kamu berpikir. Kamu teringat Malthus: penyakit, kelaparan, dan perang menahan jumlah manusia.
 
 ```
 Same character as the Wallace reference image.
@@ -224,7 +224,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:43–0:52):** Lalu pikiranmu melompat. Hewan berbiak lebih cepat dari manusia, tapi jumlahnya tetap. Siapa yang selamat... dan kenapa?
+**Narasi adegan 6 (0:43–0:52):** Lalu pikiranmu melompat. Hewan berbiak lebih cepat dari manusia, tapi jumlahnya tetap. Siapa yang selamat... dan kenapa?
 
 ```
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
@@ -240,7 +240,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Tiga malam
 
-**Adegan 7 · Narasi (0:52–1:01):** Jawabannya menyambar: yang paling sesuai dengan keadaannya, dialah yang bertahan. Malam itu juga, kamu membuat garis besarnya.
+**Narasi adegan 7 (0:52–1:01):** Jawabannya menyambar: yang paling sesuai dengan keadaannya, dialah yang bertahan. Malam itu juga, kamu membuat garis besarnya.
 
 ```
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
@@ -253,7 +253,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:01–1:12):** Dua malam berikutnya, kamu menulisnya utuh. Yang mati, tulismu, adalah yang terlemah: yang sangat muda, tua, atau sakit... seperti kamu sekarang.
+**Narasi adegan 8 (1:01–1:12):** Dua malam berikutnya, kamu menulisnya utuh. Yang mati, tulismu, adalah yang terlemah: yang sangat muda, tua, atau sakit... seperti kamu sekarang.
 
 ```
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
@@ -266,7 +266,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:12–1:23):** Di beranda, Ali menguliti burung paok itu. Ikut sejak umur lima belas, kini dialah pengumpul burung terbaikmu. Tapi esaimu butuh pembaca...
+**Narasi adegan 9 (1:12–1:23):** Di beranda, Ali menguliti burung paok itu. Ikut sejak umur lima belas, kini dialah pengumpul burung terbaikmu. Tapi esaimu butuh pembaca...
 
 ```
 Same character as the Ali reference image.
@@ -282,7 +282,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Kota kapal pos
 
-**Adegan 10 · Narasi (1:23–1:32):** Pembacanya: Charles Darwin, yang pernah menyuratimu soal spesies. Satu Maret, kamu pulang ke Ternate, kota kapal pos.
+**Narasi adegan 10 (1:23–1:32):** Pembacanya: Charles Darwin, yang pernah menyuratimu soal spesies. Satu Maret, kamu pulang ke Ternate, kota kapal pos.
 
 ```
 Same character as the Wallace reference image.
@@ -295,7 +295,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:32–1:41):** Di rumah sewaanmu berdinding pelepah sagu, kamu menandai esai itu: Ternate, Februari 1858. Alamat posmu... bukan Dodinga.
+**Narasi adegan 11 (1:32–1:41):** Di rumah sewaanmu berdinding pelepah sagu, kamu menandai esai itu: Ternate, Februari 1858. Alamat posmu... bukan Dodinga.
 
 ```
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
@@ -309,7 +309,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:41–1:52):** Esai itu kamu titipkan ke kapal pos; Maret atau April, sejarawan masih berdebat. Lalu kamu berlayar ke Papua... tanpa tahu nasibnya.
+**Narasi adegan 12 (1:41–1:52):** Esai itu kamu titipkan ke kapal pos; Maret atau April, sejarawan masih berdebat. Lalu kamu berlayar ke Papua... tanpa tahu nasibnya.
 
 ```
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
@@ -325,7 +325,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Surat ke Inggris
 
-**Adegan 13 · Narasi (1:52–2:04):** Juni, Darwin membuka amplopmu. Kepada Lyell ia menulis, tak pernah ia melihat kebetulan semencolok ini. Sejak 1842, ia menyimpan sketsa teori yang sama.
+**Narasi adegan 13 (1:52–2:04):** Juni, Darwin membuka amplopmu. Kepada Lyell ia menulis, tak pernah ia melihat kebetulan semencolok ini. Sejak 1842, ia menyimpan sketsa teori yang sama.
 
 ```
 Medium shot at seated eye level from behind and slightly to the side, a book-lined study in an English country house at dusk in June, a dark wooden ceiling above and a tall sash window showing a grey-green English garden.
@@ -337,7 +337,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:04–2:12):** Lyell dan Hooker mencari jalan tengah, tanpa menunggu persetujuanmu. Esaimu dibacakan bersama tulisan Darwin di Linnean Society.
+**Narasi adegan 14 (2:04–2:12):** Lyell dan Hooker mencari jalan tengah, tanpa menunggu persetujuanmu. Esaimu dibacakan bersama tulisan Darwin di Linnean Society.
 
 ```
 Wide shot from a low angle at the back of the room, a high-ceilinged London society meeting room on a summer evening in 1858, dark wood panelling and tall bookcases rising into shadow above, warm lamplight.
@@ -349,7 +349,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:12–2:22):** Kalian berdua tak hadir. Darwin berduka atas putranya. Kamu di Dorey, Papua... belum tahu apa-apa.
+**Narasi adegan 15 (2:12–2:22):** Kalian berdua tak hadir. Darwin berduka atas putranya. Kamu di Dorey, Papua... belum tahu apa-apa.
 
 ```
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
@@ -365,7 +365,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Nama yang dicatat
 
-**Adegan 16 · Narasi (2:22–2:34):** Berbulan-bulan kemudian, kamu baru tahu esaimu sudah dibacakan di London. Kamu tidak marah. Kepada Hooker kamu menulis, kamu merasa pihak yang beruntung.
+**Narasi adegan 16 (2:22–2:34):** Berbulan-bulan kemudian, kamu baru tahu esaimu sudah dibacakan di London. Kamu tidak marah. Kepada Hooker kamu menulis, kamu merasa pihak yang beruntung.
 
 ```
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
@@ -378,7 +378,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:34–2:46):** Di Bacan, Ali lalu menembak cenderawasih yang belum dikenal ilmuwan Eropa. Kini burung itu memakai namamu. Tapi di bukumu, kamu menulis... Ali yang menemukannya.
+**Narasi adegan 17 (2:34–2:46):** Di Bacan, Ali lalu menembak cenderawasih yang belum dikenal ilmuwan Eropa. Kini burung itu memakai namamu. Tapi di bukumu, kamu menulis... Ali yang menemukannya.
 
 ```
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
@@ -488,9 +488,9 @@ Karakter: 382
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Gigil di Halmahera | 1–2 | 1:00 | Panas, lemah, berdenyut seperti demam, berakhir penasaran |
-| 2 · Tiga malam dan kapal pos | 3–4 | 1:05 | Bersemangat, rahasia, lalu tergesa dan cemas |
-| 3 · Surat dan nama | 5–6 | 1:00 | Resmi dan tegang, hening berduka, lalu hangat dan lapang |
+| 1: Gigil di Halmahera | 1–2 | 1:00 | Panas, lemah, berdenyut seperti demam, berakhir penasaran |
+| 2: Tiga malam dan kapal pos | 3–4 | 1:05 | Bersemangat, rahasia, lalu tergesa dan cemas |
+| 3: Surat dan nama | 5–6 | 1:00 | Resmi dan tegang, hening berduka, lalu hangat dan lapang |
 
 **Cue 1**
 
@@ -749,6 +749,6 @@ Saran referensi: unggah litografi domain publik *Gezicht op het eiland Ternate m
 
 ## Ide cadangan
 
-- sejarah · Wallace dan Ali · POV Ali, pemuda Sarawak yang menembak dan menguliti ribuan burung untuk Wallace, dari Sarawak 1855 sampai bertemu Thomas Barbour di Ternate 1907. Hook: "Kamu yang menembak burung itu. Tapi namanya memakai nama tuanmu." Ditunda karena suara Ali sendiri hampir tidak tercatat dan klaim Sarawak tentang identitasnya bertentangan; cocok sebagai video tersendiri dengan penanda dramatisasi yang lebih kuat.
-- sejarah · Ternate 1858 · POV tukang perahu Ternate yang menitipkan bungkusan Wallace ke kapal pos, alur satu hari di pelabuhan Ternate. Hook: "Bungkusan di tanganmu ini akan sampai ke Inggris. Kamu tidak bisa membaca satu huruf pun isinya." Ditolak karena tokohnya sepenuhnya rekaan dan tidak ada catatan tentang siapa yang membawa surat itu.
-- sejarah · Darwin dan Wallace · POV Joseph Hooker yang harus memutuskan bersama Lyell bagaimana membacakan dua tulisan sekaligus dalam 12 hari, 18 Juni–1 Juli 1858. Hook: "Dua orang menemukan hal yang sama. Kamu yang harus memutuskan siapa dibacakan lebih dulu." Ditolak untuk seri Ulik Silam karena seluruh latarnya di Inggris.
+- sejarah, Wallace dan Ali, POV Ali, pemuda Sarawak yang menembak dan menguliti ribuan burung untuk Wallace, dari Sarawak 1855 sampai bertemu Thomas Barbour di Ternate 1907. Hook: "Kamu yang menembak burung itu. Tapi namanya memakai nama tuanmu." Ditunda karena suara Ali sendiri hampir tidak tercatat dan klaim Sarawak tentang identitasnya bertentangan; cocok sebagai video tersendiri dengan penanda dramatisasi yang lebih kuat.
+- sejarah, Ternate 1858, POV tukang perahu Ternate yang menitipkan bungkusan Wallace ke kapal pos, alur satu hari di pelabuhan Ternate. Hook: "Bungkusan di tanganmu ini akan sampai ke Inggris. Kamu tidak bisa membaca satu huruf pun isinya." Ditolak karena tokohnya sepenuhnya rekaan dan tidak ada catatan tentang siapa yang membawa surat itu.
+- sejarah, Darwin dan Wallace, POV Joseph Hooker yang harus memutuskan bersama Lyell bagaimana membacakan dua tulisan sekaligus dalam 12 hari, 18 Juni–1 Juli 1858. Hook: "Dua orang menemukan hal yang sama. Kamu yang harus memutuskan siapa dibacakan lebih dulu." Ditolak untuk seri Ulik Silam karena seluruh latarnya di Inggris.

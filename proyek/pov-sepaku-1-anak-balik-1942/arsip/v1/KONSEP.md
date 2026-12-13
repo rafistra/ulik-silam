@@ -1,6 +1,6 @@
 # Konsep Video POV: Anak Suku Balik, 1942 (Sepaku Part 1)
 
-Nov 1, 2026 · @Rafi
+Nov 1, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -15,7 +15,7 @@ Saat Belanda membumihanguskan kilang Balikpapan menjelang serbuan Jepang, Januar
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Anak laki-laki Suku Balik (fiktif), 8 tahun, keluarga pembuat papan di pesisir Balikpapan |
 | Jumlah ilustrasi | 19 (16 adegan + 3 lembar karakter: Anak Balik, Ayah, Ibu) |
-| Versi | v1 · 2026-11-01 |
+| Versi | v1, 2026-11-01 |
 | Lapisan | Sejarah |
 | Latar | Balikpapan dan Sepaku |
 | Premis | Kilang Balikpapan dibakar Belanda sendiri, dan sebuah keluarga Balik memilih kembali ke hutan leluhurnya. |
@@ -165,7 +165,7 @@ Buat tiga lembar karakter lebih dulu, simpan dengan nama tokohnya, lalu unggah l
 
 ### Lembar karakter
 
-**Lembar karakter · Anak Balik**
+**Lembar karakter: Anak Balik**
 
 ```
 Character reference sheet of Anak Balik.
@@ -178,7 +178,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Ayah**
+**Lembar karakter: Ayah**
 
 ```
 Character reference sheet of Ayah.
@@ -191,7 +191,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Ibu**
+**Lembar karakter: Ibu**
 
 ```
 Character reference sheet of Ibu.
@@ -206,7 +206,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Langit Merah
 
-**Adegan 1 · Narasi (0:00–0:09):** Kamu delapan tahun. Langit di atas Balikpapan merah menyala, dan udaranya berbau minyak terbakar... Ayahmu belum tidur.
+**Narasi adegan 1 (0:00–0:09):** Kamu delapan tahun. Langit di atas Balikpapan merah menyala, dan udaranya berbau minyak terbakar... Ayahmu belum tidur.
 
 ```
 The viewer is Anak Balik: the hands and forearms in the foreground match the first-person panel of the Anak Balik reference image.
@@ -221,7 +221,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:19):** Beberapa hari sebelumnya, hidupmu masih sederhana. Ayahmu membelah batang kayu menjadi papan, seperti kakekmu, seperti leluhurmu dulu. Kamu memunguti serpihnya.
+**Narasi adegan 2 (0:09–0:19):** Beberapa hari sebelumnya, hidupmu masih sederhana. Ayahmu membelah batang kayu menjadi papan, seperti kakekmu, seperti leluhurmu dulu. Kamu memunguti serpihnya.
 
 ```
 Same character as the Anak Balik reference image.
@@ -235,7 +235,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:30):** Dari pantai, kamu melihat kapal-kapal besar dan cerobong kilang yang tak pernah tidur. Ribuan orang bekerja di sana, mengolah minyak untuk perusahaan Belanda.
+**Narasi adegan 3 (0:19–0:30):** Dari pantai, kamu melihat kapal-kapal besar dan cerobong kilang yang tak pernah tidur. Ribuan orang bekerja di sana, mengolah minyak untuk perusahaan Belanda.
 
 ```
 The viewer is Anak Balik: the hands and forearms in the foreground match the first-person panel of the Anak Balik reference image.
@@ -251,7 +251,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Kabar dari Utara
 
-**Adegan 4 · Narasi (0:30–0:41):** Lalu kabar datang dari utara. Tarakan sudah jatuh ke tangan Jepang. Orang-orang kota mulai berkemas, dan pesawat-pesawat mengangkut orang Belanda pergi.
+**Narasi adegan 4 (0:30–0:41):** Lalu kabar datang dari utara. Tarakan sudah jatuh ke tangan Jepang. Orang-orang kota mulai berkemas, dan pesawat-pesawat mengangkut orang Belanda pergi.
 
 ```
 Same character as the Ayah reference image.
@@ -264,7 +264,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:50):** Kata orang, Jepang sudah mengirim ancaman ke kota. Kalau kilang dihancurkan, semua akan dihukum, tentara maupun warga biasa.
+**Narasi adegan 5 (0:41–0:50):** Kata orang, Jepang sudah mengirim ancaman ke kota. Kalau kilang dihancurkan, semua akan dihukum, tentara maupun warga biasa.
 
 ```
 Same character as the Ayah reference image.
@@ -277,7 +277,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:50–1:00):** Tapi ledakan pertama justru datang dari dalam kilang. Yang meledakkannya bukan Jepang. Belanda sendiri, supaya minyaknya tak bisa dipakai musuh.
+**Narasi adegan 6 (0:50–1:00):** Tapi ledakan pertama justru datang dari dalam kilang. Yang meledakkannya bukan Jepang. Belanda sendiri, supaya minyaknya tak bisa dipakai musuh.
 
 ```
 The viewer is Anak Balik: the hands and forearms in the foreground match the first-person panel of the Anak Balik reference image.
@@ -291,7 +291,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:00–1:09):** Tangki demi tangki meledak. Kaca jendela pecah di seluruh kota. Kata orang, apinya terlihat dari seratus kilometer jauhnya.
+**Narasi adegan 7 (1:00–1:09):** Tangki demi tangki meledak. Kaca jendela pecah di seluruh kota. Kata orang, apinya terlihat dari seratus kilometer jauhnya.
 
 ```
 Wide shot from a low hill above the refinery town at nightfall.
@@ -305,7 +305,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Satu Barang
 
-**Adegan 8 · Narasi (1:09–1:20):** Ayahmu menatap api itu lama sekali, tanpa bicara. Lalu dia berkata pelan: besok subuh kita berangkat, ke hulu, ke hutan leluhur.
+**Narasi adegan 8 (1:09–1:20):** Ayahmu menatap api itu lama sekali, tanpa bicara. Lalu dia berkata pelan: besok subuh kita berangkat, ke hulu, ke hutan leluhur.
 
 ```
 Same character as the Ayah reference image.
@@ -318,7 +318,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:20–1:30):** Ibumu membungkus beras, garam, dan parang. Kamu hanya boleh membawa satu barang. Kamu memilih papan kecil pertama buatanmu sendiri.
+**Narasi adegan 9 (1:20–1:30):** Ibumu membungkus beras, garam, dan parang. Kamu hanya boleh membawa satu barang. Kamu memilih papan kecil pertama buatanmu sendiri.
 
 ```
 The viewer is Anak Balik: the hands and forearms in the foreground match the first-person panel of the Anak Balik reference image.
@@ -333,7 +333,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:30–1:38):** Kamu menoleh... sekali lagi. Rumahmu, pantaimu, semuanya tertinggal di bawah langit merah.
+**Narasi adegan 10 (1:30–1:38):** Kamu menoleh... sekali lagi. Rumahmu, pantaimu, semuanya tertinggal di bawah langit merah.
 
 ```
 The viewer is Anak Balik: the hands and forearms in the foreground match the first-person panel of the Anak Balik reference image.
@@ -349,7 +349,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Teluk Berasap
 
-**Adegan 11 · Narasi (1:38–1:48):** Perahu kalian menyusuri teluk di bawah asap hitam. Asapnya begitu tebal, siang terasa seperti senja, dan matahari tinggal bulatan jingga.
+**Narasi adegan 11 (1:38–1:48):** Perahu kalian menyusuri teluk di bawah asap hitam. Asapnya begitu tebal, siang terasa seperti senja, dan matahari tinggal bulatan jingga.
 
 ```
 Same character as the Anak Balik reference image.
@@ -364,7 +364,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:48–1:58):** Beberapa malam kemudian, laut di kejauhan berdentum dan menyala. Kapal-kapal terbakar di atas air. Ayahmu hanya berkata: mereka sudah datang.
+**Narasi adegan 12 (1:48–1:58):** Beberapa malam kemudian, laut di kejauhan berdentum dan menyala. Kapal-kapal terbakar di atas air. Ayahmu hanya berkata: mereka sudah datang.
 
 ```
 The viewer is Anak Balik: the hands and forearms in the foreground match the first-person panel of the Anak Balik reference image.
@@ -381,7 +381,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Hutan Leluhur
 
-**Adegan 13 · Narasi (1:58–2:08):** Di hulu sungai, hutan menyambutmu. Paku-pakuan tumbuh rapat, setinggi dadamu. Tak ada asap di sini, hanya suara serangga dan air.
+**Narasi adegan 13 (1:58–2:08):** Di hulu sungai, hutan menyambutmu. Paku-pakuan tumbuh rapat, setinggi dadamu. Tak ada asap di sini, hanya suara serangga dan air.
 
 ```
 Same character as the Anak Balik reference image.
@@ -396,7 +396,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:08–2:18):** Suatu pagi, kamu melihat barisan serdadu Belanda berjalan ke utara, lelah dan kotor. Mereka yang meledakkan kilang, kini ikut lari.
+**Narasi adegan 14 (2:08–2:18):** Suatu pagi, kamu melihat barisan serdadu Belanda berjalan ke utara, lelah dan kotor. Mereka yang meledakkan kilang, kini ikut lari.
 
 ```
 The viewer is Anak Balik: the hands and forearms in the foreground match the first-person panel of the Anak Balik reference image.
@@ -410,7 +410,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:18–2:28):** Ayahmu membangun pondok dari kayu dan daun. Malam turun. Di selatan, di balik pepohonan, langit masih sedikit merah.
+**Narasi adegan 15 (2:18–2:28):** Ayahmu membangun pondok dari kayu dan daun. Malam turun. Di selatan, di balik pepohonan, langit masih sedikit merah.
 
 ```
 Same character as the Ayah reference image.
@@ -424,7 +424,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:28–2:38):** Ayahmu memadamkan api kecil kalian, supaya asapnya tak terlihat. Lalu dia berbisik: di sini, tak ada yang akan mencari kita.
+**Narasi adegan 16 (2:28–2:38):** Ayahmu memadamkan api kecil kalian, supaya asapnya tak terlihat. Lalu dia berbisik: di sini, tak ada yang akan mencari kita.
 
 ```
 The viewer is Anak Balik: the hands and forearms in the foreground match the first-person panel of the Anak Balik reference image.
@@ -525,9 +525,9 @@ Karakter: 595
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Langit Merah | 1–2 | 1:15 | Tegang dan muram, hangat sebentar di kilas balik, memuncak di ledakan |
-| 2 · Satu Barang | 3–4 | 0:55 | Sunyi dan berat, lalu mencekam tertahan di teluk |
-| 3 · Hutan Leluhur | 5 | 0:45 | Teduh dan lega, memudar menjadi sunyi menggantung |
+| 1: Langit Merah | 1–2 | 1:15 | Tegang dan muram, hangat sebentar di kilas balik, memuncak di ledakan |
+| 2: Satu Barang | 3–4 | 0:55 | Sunyi dan berat, lalu mencekam tertahan di teluk |
+| 3: Hutan Leluhur | 5 | 0:45 | Teduh dan lega, memudar menjadi sunyi menggantung |
 
 **Cue 1**
 

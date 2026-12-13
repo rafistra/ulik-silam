@@ -37,7 +37,7 @@ export const KartuUlikan: React.FC<{
   const pudar = interpolate(f, [K.durasi - K.pudarAkhir, K.durasi], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   const adaSumber = sumber.trim() !== '' && sumber.trim() !== '-';
   // Gradasi bawah dipudarkan seiring peredup naik sehingga kegelapan di bagian bawah tetap
-  // (1 − a·g)(1 − p) = 1 − a; tanpa ini bagian bawah sempat terang sesaat di gambar terang.
+  // (1 − a × g)(1 − p) = 1 − a; tanpa ini bagian bawah sempat terang sesaat di gambar terang.
   const alfaBayang = parseInt(WARNA.bayang.slice(7, 9), 16) / 255;
   const p = K.peredup * redup;
   const gradasi = Math.min(1, Math.max(0, (1 - (1 - alfaBayang) / (1 - p)) / alfaBayang));

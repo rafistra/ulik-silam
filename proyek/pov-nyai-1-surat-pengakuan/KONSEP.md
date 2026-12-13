@@ -1,6 +1,6 @@
 # Konsep Video POV: Kamu Seorang Nyai (Part 1: Surat Pengakuan)
 
-Oct 24, 2026 · @Rafi
+Oct 24, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -22,7 +22,7 @@ Kamu yang membujuk tuan mengakui anakmu, dan tanda tangan itulah yang membuatnya
 | Seri | Part 1 dari 2; berakhir menggantung, dilanjutkan Part 2: Nama yang Tak Tercatat (pov-nyai-2-nama-yang-tak-tercatat) |
 | Dipilih karena | Dari brainstorming: hook personal dan menohok, tokoh berulang sedikit, sumber cukup (Reggie Baay dan kajian pergundikan), dan ironi pengakuan anak sebagai titik balik |
 | Asumsi | Latar Semarang 1880-an dipilih sebagai default; tanpa pembuka nyala, kartu Ulikan tetap 3,5 detik; "kamu" dewasa sejak adegan pertama; hubungan dengan tuan tersirat, tanpa adegan seksual atau ketelanjangan |
-| Versi | v2 · 2026-10-25 |
+| Versi | v2, 2026-10-25 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -67,13 +67,13 @@ Di adegan 7 anak masih bayi baru lahir dan dibungkus kain putih; tidak memakai l
 
 ### Tangan dan lengan "kamu" (bidikan A)
 
-**Tangan baku · Babak 1** (adegan 1 dan 3)
+**Tangan baku babak 1** (adegan 1 dan 3)
 
 ```
 Slim young hands with warm brown skin, short plain nails and light calluses on the palms from field work, no jewelry; forearms covered by the loose sleeves of a faded brown-and-cream striped lurik cotton kebaya.
 ```
 
-**Tangan baku · Babak 2–4** (adegan 4, 8, dan 11; juga panel tangan di lembar Nyai)
+**Tangan baku babak 2–4** (adegan 4, 8, dan 11; juga panel tangan di lembar Nyai)
 
 ```
 Slim hands with warm brown skin, smoother now, short clean nails; forearms covered by long white cotton kebaya sleeves edged at the cuff with fine white European lace; one thin plain gold bangle on the left wrist.
@@ -146,7 +146,7 @@ Buat tiga lembar karakter dulu dan simpan dengan nama tokohnya. Lembar Nyai diun
 
 ### Lembar karakter
 
-**Lembar karakter · Nyai**
+**Lembar karakter: Nyai**
 
 ```
 Character reference sheet of Nyai.
@@ -159,7 +159,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Tuan**
+**Lembar karakter: Tuan**
 
 ```
 Character reference sheet of Tuan.
@@ -172,7 +172,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Anak**
+**Lembar karakter: Anak**
 
 ```
 Character reference sheet of Anak.
@@ -187,7 +187,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Diserahkan
 
-**Adegan 1 · Narasi (0:00–0:10):** Ayahmu menukarmu dengan sekantong uang. Ia bahkan tidak menatapmu saat berbalik pulang. Sejak sore ini, kamu milik rumah orang Belanda itu.
+**Narasi adegan 1 (0:00–0:10):** Ayahmu menukarmu dengan sekantong uang. Ia bahkan tidak menatapmu saat berbalik pulang. Sejak sore ini, kamu milik rumah orang Belanda itu.
 
 ```
 The viewer is Nyai: the hands and forearms in the foreground match the first-person panel of the Nyai reference image, but with the Babak 1 sleeves and no bangle described below.
@@ -202,7 +202,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:20):** Tuan rumah ini pegawai kantor dagang Belanda, dua kali usiamu. Ia tidak akan menikahimu. Di rumah ini, kamu disebut nyai.
+**Narasi adegan 2 (0:10–0:20):** Tuan rumah ini pegawai kantor dagang Belanda, dua kali usiamu. Ia tidak akan menikahimu. Di rumah ini, kamu disebut nyai.
 
 ```
 Same character as the Nyai reference image, here in her Babak 1 village clothes.
@@ -216,7 +216,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:30):** Malam itu, pintu kamar ditutup dari dalam. Tak ada yang bertanya apakah kamu mau. Kamu belajar, menolak bukan pilihan.
+**Narasi adegan 3 (0:20–0:30):** Malam itu, pintu kamar ditutup dari dalam. Tak ada yang bertanya apakah kamu mau. Kamu belajar, menolak bukan pilihan.
 
 ```
 The viewer is Nyai: the hands and forearms in the foreground match the first-person panel of the Nyai reference image, but with the Babak 1 sleeves and no bangle described below.
@@ -232,7 +232,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Nyonya tanpa nama
 
-**Adegan 4 · Narasi (0:30–0:40):** Kini kamu memegang kunci semua lemari. Kamu mengatur dapur, pembantu, dan uang belanja. Tapi saat tamu Belanda datang, tempatmu di belakang.
+**Narasi adegan 4 (0:30–0:40):** Kini kamu memegang kunci semua lemari. Kamu mengatur dapur, pembantu, dan uang belanja. Tapi saat tamu Belanda datang, tempatmu di belakang.
 
 ```
 The viewer is Nyai: the hands and forearms in the foreground match the first-person panel of the Nyai reference image.
@@ -246,7 +246,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:40–0:51):** Di mata hukum, kamu tak punya hak apa pun. Tuan bisa menyuruhmu pergi kapan saja. Kamu tak bisa menuntut apa-apa.
+**Narasi adegan 5 (0:40–0:51):** Di mata hukum, kamu tak punya hak apa pun. Tuan bisa menyuruhmu pergi kapan saja. Kamu tak bisa menuntut apa-apa.
 
 ```
 Same character as the Nyai reference image.
@@ -260,7 +260,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:51–0:59):** Ia mengajarimu bahasa Belanda, kata demi kata. Kamu belajar cepat. Di rumah ini, kata-kata adalah satu-satunya pelindungmu.
+**Narasi adegan 6 (0:51–0:59):** Ia mengajarimu bahasa Belanda, kata demi kata. Kamu belajar cepat. Di rumah ini, kata-kata adalah satu-satunya pelindungmu.
 
 ```
 Same character as the Nyai reference image.
@@ -276,7 +276,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Anakmu
 
-**Adegan 7 · Narasi (0:59–1:10):** Lalu lahir satu-satunya yang benar-benar milikmu: seorang anak laki-laki. Kulitnya lebih terang dari kulitmu. Setiap malam, kamu menembangkan lagu Jawa untuknya.
+**Narasi adegan 7 (0:59–1:10):** Lalu lahir satu-satunya yang benar-benar milikmu: seorang anak laki-laki. Kulitnya lebih terang dari kulitmu. Setiap malam, kamu menembangkan lagu Jawa untuknya.
 
 ```
 Same character as the Nyai reference image.
@@ -289,7 +289,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:10–1:15):** Ayahnya memberinya nama Belanda. Tapi diam-diam, kamu memanggilnya Le.
+**Narasi adegan 8 (1:10–1:15):** Ayahnya memberinya nama Belanda. Tapi diam-diam, kamu memanggilnya Le.
 
 ```
 The viewer is Nyai: the hands and forearms in the foreground match the first-person panel of the Nyai reference image.
@@ -304,7 +304,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:15–1:25):** Kamu tahu nasib anak yang tak diakui ayahnya. Hidup di jalanan, atau di rumah yatim. Anakmu tidak boleh begitu.
+**Narasi adegan 9 (1:15–1:25):** Kamu tahu nasib anak yang tak diakui ayahnya. Hidup di jalanan, atau di rumah yatim. Anakmu tidak boleh begitu.
 
 ```
 Same character as the Nyai reference image.
@@ -320,7 +320,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Surat pengakuan
 
-**Adegan 10 · Narasi (1:25–1:34):** Malam itu, kamu bersimpuh di samping kursinya dan memohon. Akui dia. Beri dia namamu, supaya dia jadi orang Eropa.
+**Narasi adegan 10 (1:25–1:34):** Malam itu, kamu bersimpuh di samping kursinya dan memohon. Akui dia. Beri dia namamu, supaya dia jadi orang Eropa.
 
 ```
 Same character as the Nyai reference image.
@@ -334,7 +334,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:34–1:40):** Pena itu bergerak pelan... Kamu yang memintanya.
+**Narasi adegan 11 (1:34–1:40):** Pena itu bergerak pelan... Kamu yang memintanya.
 
 ```
 The viewer is Nyai: the hands and forearms in the foreground match the first-person panel of the Nyai reference image.
@@ -349,7 +349,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:40–1:51):** Anakmu kini bernama seperti ayahnya, berstatus seperti ayahnya. Di mata hukum, dia milik ayahnya. Mulai hari ini, dia bukan anakmu lagi.
+**Narasi adegan 12 (1:40–1:51):** Anakmu kini bernama seperti ayahnya, berstatus seperti ayahnya. Di mata hukum, dia milik ayahnya. Mulai hari ini, dia bukan anakmu lagi.
 
 ```
 Same character as the Nyai reference image.
@@ -435,9 +435,9 @@ Karakter: 377
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Rumah tuan | 1–2 | 1:05 | Muram, tegang, berjarak |
-| 2 · Tembang | 3 | 0:35 | Lembut, intim, sedikit sedih |
-| 3 · Tanda tangan | 4 | 0:35 | Kelam, tertahan, nyaris hening |
+| 1: Rumah tuan | 1–2 | 1:05 | Muram, tegang, berjarak |
+| 2: Tembang | 3 | 0:35 | Lembut, intim, sedikit sedih |
+| 3: Tanda tangan | 4 | 0:35 | Kelam, tertahan, nyaris hening |
 
 Pengaturan Suno: Custom, Instrumental. Buat 2–4 variasi per cue, crossfade 1–2 detik di pergantian babak, turunkan musik di adegan 11 lewat volume di editor. Cek lisensi paket Suno sebelum monetisasi.
 

@@ -1,6 +1,6 @@
 # Konsep Video POV: Pemuda Bertato di Masa Petrus
 
-Oct 27, 2026 · @Rafi
+Oct 27, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -8,7 +8,7 @@ Oct 27, 2026 · @Rafi
 | --- | --- |
 | Judul | POV: Kamu Pemuda Bertato di Masa Petrus |
 | Slug | pov-pemuda-bertato-petrus |
-| Versi | v2 · 2026-10-31 |
+| Versi | v2, 2026-10-31 |
 | Durasi | 3:00 maksimum, target ±2:50 (perkiraan naskah ±2:51 termasuk elemen merek; 17 adegan, 319 kata narasi) |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -60,7 +60,7 @@ Sahabat Montir (adegan 2 dan 10; di adegan 13 hanya ujung kausnya):
 Sahabat Montir, a Javanese young man about 23 years old, the mechanic's best friend, in Yogyakarta in 1983. Stocky, broad-shouldered build, warm dark-brown skin; round face, wide easy grin, slightly wavy black hair reaching the collar, a thin moustache. A faded blue-black tattoo of a coiled snake on the outer left upper arm. Wears a red-and-white horizontally striped cotton T-shirt with the sleeves cut off, faded blue jeans and black rubber flip-flops. Loose, cheerful posture.
 ```
 
-**Tangan baku · Babak 1–5** (pakaian lengan ditulis terpisah di tiap prompt):
+**Tangan baku babak 1–5** (pakaian lengan ditulis terpisah di tiap prompt):
 
 ```
 Warm brown hands and forearms of a 22-year-old Javanese motorcycle mechanic: wiry fingers with black engine-oil stains in the creases and under the short nails, a healed pale cut scar across the left thumb, raised veins on the backs of the hands; a faded blue-black tattoo of a small swallow above a simple anchor on the outer right arm just above the elbow; no rings, no watch
@@ -141,7 +141,7 @@ Buat tiga lembar karakter dulu dan simpan dengan nama tokohnya. Unggah lembar Mo
 
 ### Lembar karakter
 
-**Lembar karakter · Montir Bertato**
+**Lembar karakter: Montir Bertato**
 
 ```
 Character reference sheet of Montir Bertato.
@@ -154,7 +154,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Ibu Montir**
+**Lembar karakter: Ibu Montir**
 
 ```
 Character reference sheet of Ibu Montir.
@@ -167,7 +167,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Sahabat Montir**
+**Lembar karakter: Sahabat Montir**
 
 ```
 Character reference sheet of Sahabat Montir.
@@ -182,7 +182,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Bengkel Dekat Pasar
 
-**Adegan 1 · Narasi (0:00–0:09):** Tato di lenganmu cuma gambar iseng waktu SMA, buatan seorang kawan. Tahun 1983, tak ada yang peduli alasannya.
+**Narasi adegan 1 (0:00–0:09):** Tato di lenganmu cuma gambar iseng waktu SMA, buatan seorang kawan. Tahun 1983, tak ada yang peduli alasannya.
 
 ```
 The viewer is Montir Bertato: the hands and forearms in the foreground match the first-person panel of the Montir Bertato reference image.
@@ -196,7 +196,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:21):** Kamu montir di bengkel kecil dekat pasar. Lenganmu penuh oli, dan tatomu terlihat setiap kali kamu menggulung lengan kaus. Tak ada yang mempersoalkannya.
+**Narasi adegan 2 (0:09–0:21):** Kamu montir di bengkel kecil dekat pasar. Lenganmu penuh oli, dan tatomu terlihat setiap kali kamu menggulung lengan kaus. Tak ada yang mempersoalkannya.
 
 ```
 Same character as the Montir Bertato reference image.
@@ -211,7 +211,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:21–0:32):** Lalu kabar datang dari markas Kodim. Para gali, preman dan penjahat kambuhan, diminta melapor dan didata. Kamu tidak merasa termasuk di dalamnya.
+**Narasi adegan 3 (0:21–0:32):** Lalu kabar datang dari markas Kodim. Para gali, preman dan penjahat kambuhan, diminta melapor dan didata. Kamu tidak merasa termasuk di dalamnya.
 
 ```
 Same character as the Montir Bertato reference image.
@@ -227,7 +227,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Karung Pertama
 
-**Adegan 4 · Narasi (0:32–0:42):** Suatu pagi, warga berkerumun di tepi jalan. Di tengah mereka tergeletak sebuah karung. Bau anyir menusuk sampai ke ujung gang.
+**Narasi adegan 4 (0:32–0:42):** Suatu pagi, warga berkerumun di tepi jalan. Di tengah mereka tergeletak sebuah karung. Bau anyir menusuk sampai ke ujung gang.
 
 ```
 Same character as the Montir Bertato reference image.
@@ -241,7 +241,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:42–0:52):** Dari ujung karung, menyembul sebuah lengan. Lengan itu bertato... sama sepertimu. Kamu menarik turun lengan kausmu tanpa sadar.
+**Narasi adegan 5 (0:42–0:52):** Dari ujung karung, menyembul sebuah lengan. Lengan itu bertato... sama sepertimu. Kamu menarik turun lengan kausmu tanpa sadar.
 
 ```
 The viewer is Montir Bertato: the hands and forearms in the foreground match the first-person panel of the Montir Bertato reference image.
@@ -255,7 +255,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:52–1:02):** Sejak itu, hampir setiap hari koran memuat mayat baru. Orang menyebutnya petrus, penembak misterius. Tak ada yang tahu siapa mereka.
+**Narasi adegan 6 (0:52–1:02):** Sejak itu, hampir setiap hari koran memuat mayat baru. Orang menyebutnya petrus, penembak misterius. Tak ada yang tahu siapa mereka.
 
 ```
 Same character as the Montir Bertato reference image.
@@ -271,7 +271,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Lengan Panjang
 
-**Adegan 7 · Narasi (1:02–1:11):** Kamu mulai memakai baju lengan panjang, meski siang terik membakar. Setiap tatapan ke arah lenganmu terasa seperti tuduhan.
+**Narasi adegan 7 (1:02–1:11):** Kamu mulai memakai baju lengan panjang, meski siang terik membakar. Setiap tatapan ke arah lenganmu terasa seperti tuduhan.
 
 ```
 Same character as the Montir Bertato reference image.
@@ -285,7 +285,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:21):** Ada yang nekat menghapus tatonya dengan setrika panas. Lebih baik luka bakar daripada karung. Yang lain tak berani pulang berbulan-bulan.
+**Narasi adegan 8 (1:11–1:21):** Ada yang nekat menghapus tatonya dengan setrika panas. Lebih baik luka bakar daripada karung. Yang lain tak berani pulang berbulan-bulan.
 
 ```
 Same character as the Montir Bertato reference image.
@@ -299,7 +299,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:21–1:32):** Ibumu memohon agar kamu tidak keluar malam. Katanya, mereka datang dengan jip, setelah gelap. Tidak ada yang tahu siapa yang mereka cari.
+**Narasi adegan 9 (1:21–1:32):** Ibumu memohon agar kamu tidak keluar malam. Katanya, mereka datang dengan jip, setelah gelap. Tidak ada yang tahu siapa yang mereka cari.
 
 ```
 The viewer is Montir Bertato: the hands and forearms in the foreground match the first-person panel of the Montir Bertato reference image.
@@ -316,7 +316,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Sahabatmu
 
-**Adegan 10 · Narasi (1:32–1:43):** Sahabatmu tak pernah mau menyembunyikan tatonya. Kalian tertawa di warung kopi sampai larut, seperti biasa. Malam itu, ia pamit pulang lebih dulu.
+**Narasi adegan 10 (1:32–1:43):** Sahabatmu tak pernah mau menyembunyikan tatonya. Kalian tertawa di warung kopi sampai larut, seperti biasa. Malam itu, ia pamit pulang lebih dulu.
 
 ```
 Same character as the Montir Bertato reference image.
@@ -331,7 +331,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:43–1:51):** Esoknya ia tak muncul di bengkel. Lusanya pun tidak. Ibunya menggeleng setiap kali kamu mengetuk pintu.
+**Narasi adegan 11 (1:43–1:51):** Esoknya ia tak muncul di bengkel. Lusanya pun tidak. Ibunya menggeleng setiap kali kamu mengetuk pintu.
 
 ```
 Same character as the Montir Bertato reference image.
@@ -345,7 +345,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:51–2:02):** Hari ketiga, ia ditemukan di tepi kali... dalam karung. Warga hanya berdiri, tak ada yang berani mendekat.
+**Narasi adegan 12 (1:51–2:02):** Hari ketiga, ia ditemukan di tepi kali... dalam karung. Warga hanya berdiri, tak ada yang berani mendekat.
 
 ```
 Same character as the Montir Bertato reference image.
@@ -359,7 +359,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (2:02–2:11):** Kedua ibu jarinya terikat. Di sakunya ada uang... seolah ongkos pemakamannya sudah dibayar. Kamu mengenali kausnya.
+**Narasi adegan 13 (2:02–2:11):** Kedua ibu jarinya terikat. Di sakunya ada uang... seolah ongkos pemakamannya sudah dibayar. Kamu mengenali kausnya.
 
 ```
 The viewer is Montir Bertato: the hands and forearms in the foreground match the first-person panel of the Montir Bertato reference image.
@@ -375,7 +375,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Ketukan
 
-**Adegan 14 · Narasi (2:11–2:21):** Malam itu kamu tak bisa tidur. Setiap suara mesin di jalan membuat jantungmu berhenti. Ibumu juga terjaga di kamar sebelah.
+**Narasi adegan 14 (2:11–2:21):** Malam itu kamu tak bisa tidur. Setiap suara mesin di jalan membuat jantungmu berhenti. Ibumu juga terjaga di kamar sebelah.
 
 ```
 Same character as the Montir Bertato reference image.
@@ -388,7 +388,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:21–2:30):** Lalu sebuah mobil berhenti di depan rumahmu. Lampunya mati. Mesinnya tetap menyala. Dua sosok turun tanpa suara.
+**Narasi adegan 15 (2:21–2:30):** Lalu sebuah mobil berhenti di depan rumahmu. Lampunya mati. Mesinnya tetap menyala. Dua sosok turun tanpa suara.
 
 ```
 The viewer is Montir Bertato: the hands and forearms in the foreground match the first-person panel of the Montir Bertato reference image.
@@ -402,7 +402,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:30–2:38):** Kamu menarik lengan bajumu, menutupi tato itu sekali lagi. Seolah itu masih bisa menolongmu. Tanganmu gemetar.
+**Narasi adegan 16 (2:30–2:38):** Kamu menarik lengan bajumu, menutupi tato itu sekali lagi. Seolah itu masih bisa menolongmu. Tanganmu gemetar.
 
 ```
 The viewer is Montir Bertato: the hands and forearms in the foreground match the first-person panel of the Montir Bertato reference image.
@@ -416,7 +416,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:38–2:46):** Ibumu memelukmu dari belakang, erat, tanpa kata. Lalu terdengar ketukan di pintu... tiga kali.
+**Narasi adegan 17 (2:38–2:46):** Ibumu memelukmu dari belakang, erat, tanpa kata. Lalu terdengar ketukan di pintu... tiga kali.
 
 ```
 The viewer is Montir Bertato: the hands and forearms in the foreground match the first-person panel of the Montir Bertato reference image.
@@ -519,9 +519,9 @@ Karakter: 580
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Bengkel | 1–2 | 1:10 | Akrab dan sederhana, lalu dingin dan waswas |
-| 2 · Lengan Panjang | 3–4 | 1:15 | Gelisah, menekan, lalu runtuh menjadi duka sunyi |
-| 3 · Ketukan | 5 | 0:45 | Mencekam, nyaris diam, berhenti mendadak |
+| 1: Bengkel | 1–2 | 1:10 | Akrab dan sederhana, lalu dingin dan waswas |
+| 2: Lengan Panjang | 3–4 | 1:15 | Gelisah, menekan, lalu runtuh menjadi duka sunyi |
+| 3: Ketukan | 5 | 0:45 | Mencekam, nyaris diam, berhenti mendadak |
 
 **Cue 1**
 

@@ -6,7 +6,7 @@ import Pemutar from '../Pemutar.jsx';
 import KonsepCarousel from './Carousel.jsx';
 import RapikanAset from './RapikanAset.jsx';
 import AlatProyek from './AlatProyek.jsx';
-import { TombolSalin } from '../ui.jsx';
+import { TombolSalin, Pisah, selaPisah } from '../ui.jsx';
 import { useKanal } from '../kanal.jsx';
 import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, BATAS_SKALA } from '../../../../paket/video/src/pemutar';
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
@@ -162,7 +162,7 @@ function KonsepVideo({ slug, tab, data, info, muatUlang }) {
             {mode === 'pratinjau'
               ? `Komposisi bersama dengan aset yang ada.${render ? ' Video lama bisa sedikit berbeda dari render aslinya karena memakai komposisi terbaru.' : ''} Klik adegan di tab Naskah atau Aset untuk melompat.`
               : render
-                ? `${render.nama} · ${tanggal(render.tanggal)}. Klik adegan untuk melompat (perkiraan dari kolom Waktu).`
+                ? `${render.nama}, ${tanggal(render.tanggal)}. Klik adegan untuk melompat (perkiraan dari kolom Waktu).`
                 : 'Belum ada render video.'}
           </p>
           {dataVideo && Object.values(dataVideo.kurang).some((d) => d.length) && (
@@ -225,7 +225,7 @@ export function RingkasanKonsep({ data }) {
             <span className="label">Views TikTok</span>
             <b>{angka(mt.views)}</b>
             <span className="redup kecil">
-              {angka(mt.suka)} suka · {angka(mt.bagikan)} bagikan
+              {angka(mt.suka)} suka<Pisah />{angka(mt.bagikan)} bagikan
             </span>
           </div>
         )}
@@ -234,7 +234,7 @@ export function RingkasanKonsep({ data }) {
             <span className="label">Views Shorts</span>
             <b>{angka(ms.views)}</b>
             <span className="redup kecil">
-              {ms.persen_ditonton ?? '-'}% ditonton · +{angka(ms.subscriber)} sub
+              {ms.persen_ditonton ?? '-'}% ditonton<Pisah />+{angka(ms.subscriber)} sub
             </span>
           </div>
         )}
@@ -397,14 +397,14 @@ function Naskah({ data, aktif, lompat }) {
                   <div className="baris-chip">
                     <span className="pil">Adegan {a.nomor}</span>
                     <span className="pil">{a.waktu}</span>
-                    <span className="pil">{a.bidikan === 'A' ? 'A · orang pertama' : 'B · sorotan'}</span>
+                    <span className="pil">{a.bidikan === 'A' ? 'A: orang pertama' : 'B: sorotan'}</span>
                     {a.hening && <span className="pil pelita">Momen hening</span>}
                     {a.epilog && <span className="pil pelita">Epilog</span>}
                     {a.peta && <span className="pil pelita">Peta animasi</span>}
                     {gerak && <span className="pil pelita">Klip video</span>}
                     {a.bunyiKunci && <span className="pil pelita">Bunyi kunci</span>}
-                    {a.penampakan && <span className="pil pelita">Penampakan · {a.penampakan}</span>}
-                    {a.dialog?.length > 0 && <span className="pil pelita">Dialog · {a.dialog.length}</span>}
+                    {a.penampakan && <span className="pil pelita">Penampakan: {a.penampakan}</span>}
+                    {a.dialog?.length > 0 && <span className="pil pelita">Dialog: {a.dialog.length}</span>}
                     <span className="redup kecil">{a.kata} kata</span>
                   </div>
                   {a.dialog?.filter((d) => d.posisi === 'awal').map((d, i) => <BarisDialog key={`awal-${i}`} d={d} />)}
@@ -491,7 +491,7 @@ function PetaKail({ kail, adegan, lompat }) {
             type="button"
             className="kail"
             style={{ left: pct(x.detik) }}
-            title={`${x.teksDetik} · ${x.kail}: ${x.isi}`}
+            title={`${x.teksDetik}, ${x.kail}: ${x.isi}`}
             onClick={() => {
               const a = adeganDari(x.adegan);
               if (a) lompat(a);
@@ -508,7 +508,7 @@ function PetaKail({ kail, adegan, lompat }) {
       <ol className="daftar-kail kecil">
         {kail.map((x, i) => (
           <li key={i}>
-            <b>{x.teksDetik}</b> · {x.kail} <span className="redup">(adegan {x.adegan})</span>: {x.isi}
+            <b>{x.teksDetik}</b><Pisah />{x.kail} <span className="redup">(adegan {x.adegan})</span>: {x.isi}
           </li>
         ))}
       </ol>
@@ -557,7 +557,7 @@ function Lembar({ data }) {
           Berkas: <code>{l.berkas}</code> {l.gambar ? <span className="status-ada">ada</span> : <span className="status-kurang">belum ada</span>}
           {l.kartu && (
             <>
-              {' · '}Pustaka: <a href={`/pustaka?jenis=tokoh&kartu=${l.kartu.id}`}>{l.kartu.id}</a> <span className="pil">{l.kartu.status}</span>
+              <Pisah />Pustaka: <a href={`/pustaka?jenis=tokoh&kartu=${l.kartu.id}`}>{l.kartu.id}</a> <span className="pil">{l.kartu.status}</span>
             </>
           )}
         </p>
@@ -596,7 +596,7 @@ function FotoRujukan({ l }) {
             </div>
             <div className="kecil" style={{ minWidth: 0 }}>
               <div>{r.url ? <a href={r.url} target="_blank" rel="noreferrer">{r.judul}</a> : r.judul}</div>
-              {(r.lisensi || r.unsur) && <div className="redup">{[r.lisensi, r.unsur].filter(Boolean).join(' · ')}</div>}
+              {(r.lisensi || r.unsur) && <div className="redup">{[r.lisensi, r.unsur].filter(Boolean).flatMap(selaPisah)}</div>}
               <div className="redup">
                 Berkas: <code>{r.berkas}</code> {r.gambar ? <span className="status-ada">ada</span> : <span className="status-kurang">belum ada</span>}
               </div>
@@ -622,7 +622,7 @@ function Audio({ data }) {
       <div className="blok">
         <h2 className="label">Suara narator</h2>
         <p className="kecil">
-          Model {s.model || '-'} · Voice {s.voice || '-'} · Stability {s.stability || '-'}
+          Model {s.model || '-'}<Pisah />Voice {s.voice || '-'}<Pisah />Stability {s.stability || '-'}
         </p>
         {s.arahan && <p>{s.arahan}</p>}
       </div>
@@ -646,11 +646,11 @@ function Audio({ data }) {
           <div key={c.nomor} style={{ display: 'flex', flexDirection: 'column', gap: 6, paddingBottom: 12, borderBottom: '1px solid var(--garis)' }}>
             <p>
               <b>
-                Cue {c.nomor} · {c.nama}
+                Cue {c.nomor}: {c.nama}
               </b>{' '}
               <span className="redup kecil">
                 babak {c.babakAwal}
-                {c.babakAkhir !== c.babakAwal ? `–${c.babakAkhir}` : ''} · {c.durasiTarget} · {c.suasana}
+                {c.babakAkhir !== c.babakAwal ? `–${c.babakAkhir}` : ''}<Pisah />{c.durasiTarget}<Pisah />{c.suasana}
               </span>
             </p>
             {data.aset.musik[c.nomor] ? <audio controls preload="none" src={data.aset.musik[c.nomor]} /> : <p className="status-kurang kecil">Berkas cue belum ada</p>}
@@ -667,7 +667,7 @@ function Audio({ data }) {
         {varianEpisode(kanal) && (
           <p className="kecil">
             <b>Motif bunyi seri:</b> {k.ringkasan?.['Motif bunyi'] || '-'}
-            {k.adegan.some((a) => a.bunyiKunci) && <span className="redup"> · adegan bunyi kunci {k.adegan.filter((a) => a.bunyiKunci).map((a) => a.nomor).join(', ')}</span>}
+            {k.adegan.some((a) => a.bunyiKunci) && <span className="redup"><Pisah />adegan bunyi kunci {k.adegan.filter((a) => a.bunyiKunci).map((a) => a.nomor).join(', ')}</span>}
           </p>
         )}
       </div>
@@ -758,7 +758,7 @@ function DialogTokoh({ data }) {
             return (
               <tr key={`${d.adegan}-${d.ke}`}>
                 <td>
-                  {d.adegan} <span className="redup kecil">· {d.posisi}</span>
+                  {d.adegan}<Pisah /><span className="redup kecil">{d.posisi}</span>
                 </td>
                 <td>{d.tokoh}</td>
                 <td>“{d.teks}”</td>
@@ -785,7 +785,7 @@ function Ulikan({ k }) {
       <span className="label">Ulikan</span>
       <p className="teks">{k.ulikan.teks}</p>
       {k.ulikan.sumber && k.ulikan.sumber !== '-' && <p className="redup kecil">{k.ulikan.sumber}</p>}
-      <p className={`kecil ${k.ulikan.kata > 15 ? 'teks-bahaya' : 'redup'}`}>{k.ulikan.kata} kata · batas ±15</p>
+      <p className={`kecil ${k.ulikan.kata > 15 ? 'teks-bahaya' : 'redup'}`}>{k.ulikan.kata} kata<Pisah />batas ±15</p>
     </div>
   ) : (
     <p className="kosong">Kartu Ulikan belum diisi.</p>
@@ -808,7 +808,7 @@ function KartuPenutup({ data, kanal }) {
       {kp ? (
         <div className="kartu-penutup">
           <span className="garis-bara" aria-hidden="true" />
-          <span className="penanda">{kp.jenis === 'Bersambung' ? `BERSAMBUNG · EPISODE ${(ep || 0) + 1}` : 'JEJAK'}</span>
+          <span className="penanda">{kp.jenis === 'Bersambung' ? `BERSAMBUNG - EPISODE ${(ep || 0) + 1}` : 'JEJAK'}</span>
           <p className="teks">{kp.teks}</p>
           {kp.jenis === 'Jejak' && kp.sumber && kp.sumber !== '-' && <p className="redup kecil">{kp.sumber}</p>}
           <p className="nama-seri">{seri?.nama}</p>
@@ -1276,7 +1276,7 @@ function Render({ data, dataVideo }) {
           return (
             <section key={jenis} className="blok kartu-render" aria-label={nama}>
               <h2 className="label">{nama}</h2>
-              <p className="kecil">{x ? `${tanggal(x.tanggal)} · ${ukuran(x.ukuran)}` : 'Belum ada'}</p>
+              <p className="kecil">{x ? <>{tanggal(x.tanggal)}<Pisah />{ukuran(x.ukuran)}</> : 'Belum ada'}</p>
               {x && <p className="kecil redup nama-berkas">{x.nama}</p>}
               {tugasIni && (
                 <div className="form-tegak">
@@ -1325,8 +1325,8 @@ function Render({ data, dataVideo }) {
                   <b>{x.nama}</b>
                 </span>
                 <span className="redup kecil">
-                  {tanggal(x.tanggal)} · {ukuran(x.ukuran)}
-                  {x.mentah ? ' · mentah' : ''}
+                  {tanggal(x.tanggal)}<Pisah />{ukuran(x.ukuran)}
+                  {x.mentah ? <><Pisah />mentah</> : ''}
                 </span>
                 <a className="kecil" href={x.url} download>
                   Unduh

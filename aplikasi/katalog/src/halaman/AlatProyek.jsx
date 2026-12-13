@@ -1,6 +1,7 @@
 // Alat repo yang terikat satu proyek (FR-PRO-003), dijalankan dari bagian Aset dengan slug terisi.
 import React, { useState } from 'react';
 import { useAlat, KartuAlat } from './Alat.jsx';
+import { Pisah } from '../ui.jsx';
 
 const ALAT_PROYEK = [
   ['potong', 'Potong narasi'],
@@ -25,7 +26,7 @@ export default function AlatProyek({ data }) {
         {tampil.map(([id, nama]) => (
           <button key={id} type="button" className={buka === id ? 'utama' : ''} aria-expanded={buka === id} onClick={() => setBuka(buka === id ? null : id)}>
             {nama}
-            {tugas[id]?.status === 'jalan' ? ' · berjalan' : ''}
+            {tugas[id]?.status === 'jalan' ? <><Pisah />berjalan</> : ''}
           </button>
         ))}
       </div>

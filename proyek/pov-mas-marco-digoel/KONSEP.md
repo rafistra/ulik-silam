@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Mas Marco, Dibuang ke Boven Digoel |
 | Slug | pov-mas-marco-digoel |
-| Versi | v2 · 2026-11-07 |
+| Versi | v2, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Boven Digoel, Papua |
 | Durasi | 3:00 maksimum, target ±2:50 (perkiraan 2:52 termasuk ±5 dtk elemen merek, dihitung skrip @130 kpm) |
@@ -43,17 +43,17 @@ Gaya: detailed vector art, garis bersih, warna datar dengan bayangan halus, pale
 
 **Bidikan B (sorotan tokoh).** Mas Marco terlihat utuh atau setengah badan: adegan 2, 3, 5, 7, 8, 10, 13, 15. Adegan 12 dan 17 tanpa Marco.
 
-**Deskripsi tokoh baku · Mas Marco**
+**Deskripsi tokoh baku: Mas Marco**
 
 Mas Marco Kartodikromo, a Javanese journalist and novelist aged about 37, a political exile at the Boven-Digoel camp in Dutch New Guinea in the late 1920s. Slim, wiry build, medium-brown skin, oval face with high cheekbones and slightly hollow cheeks, dark alert eyes under straight thick brows, broad nose, full lips, short black side-parted 1920s Western haircut. He wears a worn off-white cotton drill jas tutup jacket with a low stand-up collar, five plain buttons and two breast pockets, frayed at the cuffs and smudged with red mud, over a white undershirt; loose dark grey cotton trousers of Western cut; scuffed brown leather lace-up shoes with grey socks; outdoors, a battered dark brown felt hat with a dented crown. A small battered notebook and a pencil stub sit in his left breast pocket. No jewelry. He carries himself with restless energy, leaning forward when he listens, chin lifted in defiance.
 
 Catatan: di adegan 5 (sekitar 1914) Marco tampil lebih muda (±24 tahun) dengan jas putih bersih; di adegan 7 dan 8 (1926) jasnya bersih tanpa lumpur; di adegan 15 ia lebih kurus dan hanya berkaus dalam. Topi laken hanya dipakai di luar ruangan (adegan 2, 3, 8, 13) dan dilepas di dalam ruangan. Wajah tetap sama.
 
-**Tangan baku · Babak 1, 4–6** (Digul, 1927–1932):
+**Tangan baku babak 1, 4–6** (Digul, 1927–1932):
 
 Medium-brown Javanese hands and forearms of a slim man in his late thirties, long slender fingers with ink stains on the right index and middle finger, short clipped nails, a faint writing callus on the right middle finger, visible veins on thin wrists; sleeves of a worn off-white cotton jas tutup jacket with plain buttoned cuffs, slightly frayed and smudged with red mud; no rings or jewelry.
 
-**Tangan baku · Babak 2** (kilas balik 1911–1918, lebih muda):
+**Tangan baku babak 2** (kilas balik 1911–1918, lebih muda):
 
 Smooth medium-brown Javanese hands and forearms of a slim man in his twenties, long slender fingers with fresh ink stains on the right index and middle finger, short clean nails; sleeves of a crisp white cotton European-style jacket with buttoned cuffs over white shirt cuffs; no rings or jewelry.
 
@@ -151,7 +151,7 @@ Cara pakai: buat lembar karakter dulu dan simpan sebagai "Mas Marco". Unggah lem
 
 ### Lembar karakter
 
-**Lembar karakter · Mas Marco**
+**Lembar karakter: Mas Marco**
 
 ```
 Character reference sheet of Mas Marco.
@@ -166,7 +166,7 @@ Aspect ratio: 9:16
 
 ### Prompt adegan
 
-**Adegan 1 · Narasi (0:00–0:08):** Kamu tiba di sebuah kamp tanpa pagar. Hutan, sungai, dan nyamuk sudah cukup menjadi penjagamu.
+**Narasi adegan 1 (0:00–0:08):** Kamu tiba di sebuah kamp tanpa pagar. Hutan, sungai, dan nyamuk sudah cukup menjadi penjagamu.
 
 ```
 The viewer is Mas Marco: the hands and forearms in the foreground match the first-person panel of the Mas Marco reference image.
@@ -180,7 +180,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:14):** Namamu Mas Marco Kartodikromo. Wartawan, penulis Student Hidjo. Dan kini, orang buangan.
+**Narasi adegan 2 (0:08–0:14):** Namamu Mas Marco Kartodikromo. Wartawan, penulis Student Hidjo. Dan kini, orang buangan.
 
 ```
 Same character as the Mas Marco reference image.
@@ -192,7 +192,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:14–0:23):** Kapal uap merapat di Sungai Digul, ratusan kilometer ke hulu. Bagaimana sebuah pena bisa membawamu sejauh ini?
+**Narasi adegan 3 (0:14–0:23):** Kapal uap merapat di Sungai Digul, ratusan kilometer ke hulu. Bagaimana sebuah pena bisa membawamu sejauh ini?
 
 ```
 Same character as the Mas Marco reference image.
@@ -204,7 +204,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:23–0:35):** Enam belas tahun sebelumnya, kamu keluar dari perusahaan kereta api: upah dibedakan menurut ras. Di Medan Prijaji, koran Tirto Adhi Soerjo, kamu belajar menjadi wartawan.
+**Narasi adegan 4 (0:23–0:35):** Enam belas tahun sebelumnya, kamu keluar dari perusahaan kereta api: upah dibedakan menurut ras. Di Medan Prijaji, koran Tirto Adhi Soerjo, kamu belajar menjadi wartawan.
 
 ```
 The viewer is Mas Marco: the hands and forearms in the foreground match the first-person panel of the Mas Marco reference image.
@@ -218,7 +218,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:35–0:42):** Tahun 1914, kamu memimpin Doenia Bergerak. Tulisanmu menyerang pemerintah kolonial. Hasilnya: penjara.
+**Narasi adegan 5 (0:35–0:42):** Tahun 1914, kamu memimpin Doenia Bergerak. Tulisanmu menyerang pemerintah kolonial. Hasilnya: penjara.
 
 ```
 Same character as the Mas Marco reference image.
@@ -230,7 +230,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:42–0:55):** Di balik jeruji, kamu menulis Student Hidjo. Lalu syair, novel, penjara lagi. Semboyanmu: sama rata, sama rasa. Pada 1926, kamu melangkah lebih jauh dari tulisan.
+**Narasi adegan 6 (0:42–0:55):** Di balik jeruji, kamu menulis Student Hidjo. Lalu syair, novel, penjara lagi. Semboyanmu: sama rata, sama rasa. Pada 1926, kamu melangkah lebih jauh dari tulisan.
 
 ```
 The viewer is Mas Marco: the hands and forearms in the foreground match the first-person panel of the Mas Marco reference image.
@@ -244,7 +244,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:55–1:07):** November 1926, perlawanan tak lagi lewat kata-kata. Pemberontakan yang dipimpin PKI pecah di Batavia dan Banten. Korban jatuh di dua pihak. Kamu ikut di dalamnya.
+**Narasi adegan 7 (0:55–1:07):** November 1926, perlawanan tak lagi lewat kata-kata. Pemberontakan yang dipimpin PKI pecah di Batavia dan Banten. Korban jatuh di dua pihak. Kamu ikut di dalamnya.
 
 ```
 Same character as the Mas Marco reference image.
@@ -256,7 +256,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:07–1:20):** Bagi para pelakunya, ini perlawanan. Bagi pemerintah kolonial, ini makar. Pemberontakan cepat ditumpas. Lebih dari seribu orang dibuang ke Digul. Di sana pun, kamu harus memilih.
+**Narasi adegan 8 (1:07–1:20):** Bagi para pelakunya, ini perlawanan. Bagi pemerintah kolonial, ini makar. Pemberontakan cepat ditumpas. Lebih dari seribu orang dibuang ke Digul. Di sana pun, kamu harus memilih.
 
 ```
 Same character as the Mas Marco reference image.
@@ -268,7 +268,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:20–1:30):** Di Digul, hanya ada dua jalan. Bekerja untuk pemerintah, empat puluh sen sehari. Atau menolak, dan hidup dari jatah beras.
+**Narasi adegan 9 (1:20–1:30):** Di Digul, hanya ada dua jalan. Bekerja untuk pemerintah, empat puluh sen sehari. Atau menolak, dan hidup dari jatah beras.
 
 ```
 The viewer is Mas Marco: the hands and forearms in the foreground match the first-person panel of the Mas Marco reference image.
@@ -282,7 +282,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:30–1:42):** Kamu dipilih memimpin dewan orang buangan. Sebulan kemudian, kamu mundur. Persatuan mulai retak. Tahun 1928, kamu ditangkap dan dibuang ke kamp rawa.
+**Narasi adegan 10 (1:30–1:42):** Kamu dipilih memimpin dewan orang buangan. Sebulan kemudian, kamu mundur. Persatuan mulai retak. Tahun 1928, kamu ditangkap dan dibuang ke kamp rawa.
 
 ```
 Same character as the Mas Marco reference image.
@@ -294,7 +294,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:42–1:53):** Dari perahu, orang Papua, tuan rumah hutan ini, memandangi kampmu. Mereka hidup dari sagu dan berburu. Bagi mereka, kalianlah orang asing.
+**Narasi adegan 11 (1:42–1:53):** Dari perahu, orang Papua, tuan rumah hutan ini, memandangi kampmu. Mereka hidup dari sagu dan berburu. Bagi mereka, kalianlah orang asing.
 
 ```
 The viewer is Mas Marco: the hands and forearms in the foreground match the first-person panel of the Mas Marco reference image.
@@ -308,7 +308,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:53–2:04):** Beberapa kawan nekat kabur menembus hutan dan rawa. Kebanyakan tertangkap, atau hilang selamanya. Dan kamu? Pemerintah menyiapkan tempat yang lebih jauh untukmu.
+**Narasi adegan 12 (1:53–2:04):** Beberapa kawan nekat kabur menembus hutan dan rawa. Kebanyakan tertangkap, atau hilang selamanya. Dan kamu? Pemerintah menyiapkan tempat yang lebih jauh untukmu.
 
 ```
 Medium-wide shot from a low angle inside a dark swamp forest at dusk, knee-deep black water among tangled aerial roots and sago palms. Two escaping exiles wade forward mid-stride, different people from Mas Marco: a thin young man in a torn singlet and rolled trousers clutching a small cloth bundle above the water, looking back over his shoulder with wide frightened eyes and parted lips; an older stocky man with a grey stubble beard pushing a branch aside, face strained and exhausted, eyes fixed on the darkness ahead. Clouds of mosquitoes hang in the last streaks of light; ripples spread behind them.
@@ -319,7 +319,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (2:04–2:12):** Tanah Tinggi: kamp bagi mereka yang menolak berdamai. Lebih sepi. Lebih jauh dari siapa pun.
+**Narasi adegan 13 (2:04–2:12):** Tanah Tinggi: kamp bagi mereka yang menolak berdamai. Lebih sepi. Lebih jauh dari siapa pun.
 
 ```
 Same character as the Mas Marco reference image.
@@ -331,7 +331,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:12–2:21):** Tahun 1931, tulisanmu dari Digul terbit di Pewarta Deli. Kamu menulis: renungkanlah, untuk apa kami telah berjuang dan menderita.
+**Narasi adegan 14 (2:12–2:21):** Tahun 1931, tulisanmu dari Digul terbit di Pewarta Deli. Kamu menulis: renungkanlah, untuk apa kami telah berjuang dan menderita.
 
 ```
 The viewer is Mas Marco: the hands and forearms in the foreground match the first-person panel of the Mas Marco reference image.
@@ -345,7 +345,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:21–2:30):** Tapi tubuhmu kian rapuh. Demam datang silih berganti. Batukmu tak juga reda. Berapa lama lagi kamu bertahan?
+**Narasi adegan 15 (2:21–2:30):** Tapi tubuhmu kian rapuh. Demam datang silih berganti. Batukmu tak juga reda. Berapa lama lagi kamu bertahan?
 
 ```
 Same character as the Mas Marco reference image.
@@ -357,7 +357,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:30–2:38):** Maret 1932, di hulu Digul, penamu berhenti. Tapi apakah kata-katamu ikut terkubur?
+**Narasi adegan 16 (2:30–2:38):** Maret 1932, di hulu Digul, penamu berhenti. Tapi apakah kata-katamu ikut terkubur?
 
 ```
 The viewer is Mas Marco: the hands and forearms in the foreground match the first-person panel of the Mas Marco reference image.
@@ -371,7 +371,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:38–2:49):** Konon, makammu hilang tertimbun longsor. Puluhan tahun kemudian, tulisanmu dibukukan. Tak ada pagar di kamp ini. Tapi kata-katamu menemukan jalan keluar.
+**Narasi adegan 17 (2:38–2:49):** Konon, makammu hilang tertimbun longsor. Puluhan tahun kemudian, tulisanmu dibukukan. Tak ada pagar di kamp ini. Tapi kata-katamu menemukan jalan keluar.
 
 ```
 Wide shot at eye level of the overgrown old exiles' graveyard on a high bank above the Digul at Tanah Merah on a misty morning. Part of the slope has slid away in a fresh scar of red earth, half burying a leaning, weathered wooden grave post among ferns and young saplings, with a few other weathered posts barely visible in the undergrowth; the brown river flows wide and calm below, and the first warm rays of sun break through the mist over the forest canopy. A single small yellow butterfly rests on the top of the grave post. No people.
@@ -476,9 +476,9 @@ Karakter: 298
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Hulu Digul | 1–2 | 1:00 | Lembap dan terasing, lalu kilas balik yang hangat dan bergerak |
-| 2 · Tanah tanpa pagar | 3–4 | 1:10 | Tegang, berat, lalu gerah dan waspada di kamp |
-| 3 · Pena yang berhenti | 5–6 | 0:50 | Sunyi dan rapuh, hening, lalu lega yang reflektif |
+| 1: Hulu Digul | 1–2 | 1:00 | Lembap dan terasing, lalu kilas balik yang hangat dan bergerak |
+| 2: Tanah tanpa pagar | 3–4 | 1:10 | Tegang, berat, lalu gerah dan waspada di kamp |
+| 3: Pena yang berhenti | 5–6 | 0:50 | Sunyi dan rapuh, hening, lalu lega yang reflektif |
 
 Pengaturan: Custom, Instrumental. Suno belum tentu menepati durasi; isi pengaturan durasi dengan angka yang sama bila tersedia, Extend cue yang terlalu pendek, pudarkan yang terlalu panjang. Buat 2 sampai 4 variasi per cue, crossfade 1 sampai 2 detik di pergantian babak 2–3 dan 4–5, dan turunkan volume di adegan 16. Cek lisensi paket Suno sebelum monetisasi.
 
@@ -763,6 +763,6 @@ Catatan: halaman Wikimedia Commons dan beberapa arsip (Commons, Schoonheyt 1936 
 
 ## Ide cadangan
 
-- sejarah · Boven Digoel · POV Thomas Najoan, "raja pelarian" Digul yang kabur sampai Pulau Thursday lalu dikembalikan. Hook: "Kamu sudah sampai Australia. Tapi kamu tak punya paspor."
-- sejarah · Boven Digoel · POV anak orang buangan yang lahir di Tanah Merah dan ikut dibawa ke Australia, Maret 1943. Hook: "Kamu lahir di kamp tanpa pagar, dan kota pertama yang kamu lihat ada di Australia."
-- sejarah · Boven Digoel · POV pemuda Papua di tepi Digul yang melihat kamp dibangun tahun 1927 (perlu riset etnografi dan, idealnya, narasumber setempat). Hook: "Kapal berasap datang ke sungaimu, membawa orang-orang yang katanya penjahat."
+- sejarah, Boven Digoel, POV Thomas Najoan, "raja pelarian" Digul yang kabur sampai Pulau Thursday lalu dikembalikan. Hook: "Kamu sudah sampai Australia. Tapi kamu tak punya paspor."
+- sejarah, Boven Digoel, POV anak orang buangan yang lahir di Tanah Merah dan ikut dibawa ke Australia, Maret 1943. Hook: "Kamu lahir di kamp tanpa pagar, dan kota pertama yang kamu lihat ada di Australia."
+- sejarah, Boven Digoel, POV pemuda Papua di tepi Digul yang melihat kamp dibangun tahun 1927 (perlu riset etnografi dan, idealnya, narasumber setempat). Hook: "Kapal berasap datang ke sungaimu, membawa orang-orang yang katanya penjahat."

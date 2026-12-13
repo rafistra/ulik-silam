@@ -1,6 +1,6 @@
 # Konsep Video POV: Ibu yang Anaknya Dihilangkan, 1998–2026 (Part 2)
 
-Nov 7, 2026 · @Rafi
+Nov 7, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Ibu dari mahasiswa di Part 1 menunggu 28 tahun: dari telepon yang tak pernah dat
 | --- | --- |
 | Judul | POV: Kamu Ibu yang Anaknya Dihilangkan, 1998–2026 (Part 2) |
 | Slug | pov-ibu-korban-1998-2 |
-| Versi | v2 · 2026-11-07 |
+| Versi | v2, 2026-11-07 |
 | Seri | Part 2 |
 | Durasi | 3:00 maksimum, target ±2:50 (perkiraan 2:45) |
 | Rasio | 9:16 |
@@ -66,19 +66,19 @@ Kawan Perempuan, a 22-year-old female Javanese student activist, Yogyakarta and 
 
 ### Tangan baku "kamu" (bidikan A)
 
-**Tangan baku · Babak 1–3 (1998–1999)**, dipakai adegan 2, 4, 6, 9:
+**Tangan baku babak 1–3 (1998–1999)**, dipakai adegan 2, 4, 6, 9:
 
 ```
 working hands of a 50-year-old Javanese farming woman, warm sun-browned skin, short square nails, calloused palms and slightly swollen knuckles, the cuff of a cream cotton kebaya sleeve printed with faded pink rose flowers at the wrist
 ```
 
-**Tangan baku · Babak 4–5 (2020-an)**, dipakai adegan 1, 11, 13, 16:
+**Tangan baku babak 4–5 (2020-an)**, dipakai adegan 1, 11, 13, 16:
 
 ```
 thin wrinkled hands of a 78-year-old Javanese woman, brown skin with age spots and raised veins, short square nails, knobbly knuckles, the cuff of a faded floral house-dress sleeve at the wrist
 ```
 
-**Tangan baku · Kamis**, dipakai adegan 13:
+**Tangan baku: Kamis**, dipakai adegan 13:
 
 ```
 thin wrinkled hands of a 78-year-old Javanese woman, brown skin with age spots and raised veins, short square nails, knobbly knuckles, here emerging from the sleeves of a plain black long-sleeved kebaya instead of the house dress
@@ -121,7 +121,7 @@ Aspect ratio: 9:16
 
 Lima babak dari 2026 kembali ke Maret 1998 lalu maju sampai sekarang; titik baliknya reformasi Mei 1998 yang datang tanpa anaknya.
 
-[embedded content: struktur alur Part 2 · 5 babak, 16 adegan]
+[embedded content: struktur alur Part 2: 5 babak, 16 adegan]
 
 ## Naskah adegan
 
@@ -174,7 +174,7 @@ Buat lembar Ibu 1998 dulu dengan mengunggah ilustrasi adegan 2 Part 1 sebagai ru
 
 ### Lembar karakter
 
-**Lembar karakter · Ibu 1998**
+**Lembar karakter: Ibu 1998**
 
 ```
 Character reference sheet of Ibu 1998.
@@ -187,7 +187,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Ibu 2026**
+**Lembar karakter: Ibu 2026**
 
 ```
 Character reference sheet of Ibu 2026.
@@ -201,7 +201,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Kawan Perempuan**
+**Lembar karakter: Kawan Perempuan**
 
 ```
 Character reference sheet of Kawan Perempuan.
@@ -216,7 +216,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Telepon yang tak datang
 
-**Adegan 1 · Narasi (0:00–0:07):** Sudah dua puluh delapan tahun kamu menyisakan sepiring nasi di meja. Anakmu belum pulang.
+**Narasi adegan 1 (0:00–0:07):** Sudah dua puluh delapan tahun kamu menyisakan sepiring nasi di meja. Anakmu belum pulang.
 
 ```
 The viewer is Ibu 2026: the hands and forearms in the foreground match the first-person panel of the Ibu 2026 reference image.
@@ -230,7 +230,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:07–0:16):** Maret 1998, telepon itu datang dari Jakarta. Suaranya lelah, tapi ia tertawa kecil. Katanya... sebentar lagi pulang.
+**Narasi adegan 2 (0:07–0:16):** Maret 1998, telepon itu datang dari Jakarta. Suaranya lelah, tapi ia tertawa kecil. Katanya... sebentar lagi pulang.
 
 ```
 The viewer is Ibu 1998: the hands and forearms in the foreground match the first-person panel of the Ibu 1998 reference image.
@@ -245,7 +245,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:16–0:27):** Padi di sawah dipanen tanpa dia. Setiap sore kamu duduk di dekat telepon... tapi telepon itu tak pernah berdering lagi.
+**Narasi adegan 3 (0:16–0:27):** Padi di sawah dipanen tanpa dia. Setiap sore kamu duduk di dekat telepon... tapi telepon itu tak pernah berdering lagi.
 
 ```
 Same character as the Ibu 1998 reference image.
@@ -262,7 +262,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Mei 1998
 
-**Adegan 4 · Narasi (0:27–0:37):** Lalu seorang kawannya datang, berbisik di depan pintu. Anakmu tak pernah kembali ke tempat persembunyiannya. Kamu naik bus malam ke Jakarta.
+**Narasi adegan 4 (0:27–0:37):** Lalu seorang kawannya datang, berbisik di depan pintu. Anakmu tak pernah kembali ke tempat persembunyiannya. Kamu naik bus malam ke Jakarta.
 
 ```
 Same character as the Kawan Perempuan reference image.
@@ -278,7 +278,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:37–0:50):** Dua puluh satu Mei, Soeharto mundur. Tetangga bersorak di depan televisi. Kamu hanya menatap pintu. Anakmu ikut memperjuangkan hari ini... tapi ia tidak ada.
+**Narasi adegan 5 (0:37–0:50):** Dua puluh satu Mei, Soeharto mundur. Tetangga bersorak di depan televisi. Kamu hanya menatap pintu. Anakmu ikut memperjuangkan hari ini... tapi ia tidak ada.
 
 ```
 Same character as the Ibu 1998 reference image.
@@ -292,7 +292,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:50–0:59):** Juni, beberapa aktivis yang diculik dibebaskan. Kamu mencari wajah anakmu di antara mereka. Wajah itu tidak ada.
+**Narasi adegan 6 (0:50–0:59):** Juni, beberapa aktivis yang diculik dibebaskan. Kamu mencari wajah anakmu di antara mereka. Wajah itu tidak ada.
 
 ```
 The viewer is Ibu 1998: the hands and forearms in the foreground match the first-person panel of the Ibu 1998 reference image.
@@ -309,7 +309,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Pintu demi pintu
 
-**Adegan 7 · Narasi (0:59–1:08):** Kamu mengetuk pintu demi pintu. Kantor tentara, kantor pemerintah, lembaga orang hilang. Kamu belajar istilah baru... penghilangan paksa.
+**Narasi adegan 7 (0:59–1:08):** Kamu mengetuk pintu demi pintu. Kantor tentara, kantor pemerintah, lembaga orang hilang. Kamu belajar istilah baru... penghilangan paksa.
 
 ```
 Same character as the Ibu 1998 reference image.
@@ -323,7 +323,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:08–1:20):** Kabar burung datang silih berganti. Katanya ia terlihat di sini, katanya di sana. Kamu bahkan mendatangi orang pintar... dan pulang dengan tangan kosong.
+**Narasi adegan 8 (1:08–1:20):** Kabar burung datang silih berganti. Katanya ia terlihat di sini, katanya di sana. Kamu bahkan mendatangi orang pintar... dan pulang dengan tangan kosong.
 
 ```
 Same character as the Ibu 1998 reference image.
@@ -337,7 +337,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:20–1:30):** Setahun kemudian, beberapa prajurit diadili. Tapi hanya untuk mereka yang kembali hidup. Untuk anakmu... tak ada sidang.
+**Narasi adegan 9 (1:20–1:30):** Setahun kemudian, beberapa prajurit diadili. Tapi hanya untuk mereka yang kembali hidup. Untuk anakmu... tak ada sidang.
 
 ```
 The viewer is Ibu 1998: the hands and forearms in the foreground match the first-person panel of the Ibu 1998 reference image.
@@ -353,7 +353,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Presiden berganti
 
-**Adegan 10 · Narasi (1:30–1:40):** Presiden demi presiden berganti. Komnas HAM menyimpulkan ada pelanggaran HAM berat. DPR meminta anak-anak itu dicari. Tak ada yang mencarinya.
+**Narasi adegan 10 (1:30–1:40):** Presiden demi presiden berganti. Komnas HAM menyimpulkan ada pelanggaran HAM berat. DPR meminta anak-anak itu dicari. Tak ada yang mencarinya.
 
 ```
 Same character as the Ibu 2026 reference image.
@@ -367,7 +367,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:40–1:49):** Kamar anakmu tetap seperti dulu. Kemeja flanelnya masih terlipat di lemari. Kamu tak pernah mencucinya lagi.
+**Narasi adegan 11 (1:40–1:49):** Kamar anakmu tetap seperti dulu. Kemeja flanelnya masih terlipat di lemari. Kamu tak pernah mencucinya lagi.
 
 ```
 The viewer is Ibu 2026: the hands and forearms in the foreground match the first-person panel of the Ibu 2026 reference image.
@@ -381,7 +381,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:49–2:01):** Tahun 2023, presiden mengakui peristiwa itu sebagai pelanggaran HAM berat. Ia bilang sangat menyesalkan. Tapi tak ada yang memberitahumu... di mana anakmu.
+**Narasi adegan 12 (1:49–2:01):** Tahun 2023, presiden mengakui peristiwa itu sebagai pelanggaran HAM berat. Ia bilang sangat menyesalkan. Tapi tak ada yang memberitahumu... di mana anakmu.
 
 ```
 Same character as the Ibu 2026 reference image.
@@ -397,7 +397,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Kamis
 
-**Adegan 13 · Narasi (2:01–2:11):** Kini, setiap Kamis sore, kamu mengenakan baju hitam. Kalau ongkos cukup, kamu berangkat ke Jakarta... membawa payung hitam.
+**Narasi adegan 13 (2:01–2:11):** Kini, setiap Kamis sore, kamu mengenakan baju hitam. Kalau ongkos cukup, kamu berangkat ke Jakarta... membawa payung hitam.
 
 ```
 The viewer is Ibu 2026: the hands and forearms in the foreground match the first-person panel of the Ibu 2026 reference image.
@@ -411,7 +411,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:11–2:22):** Di depan Istana, kalian berdiri diam satu jam. Ibu-ibu lain memegang foto anak mereka. Di fotomu, anakmu tetap dua puluh satu tahun.
+**Narasi adegan 14 (2:11–2:22):** Di depan Istana, kalian berdiri diam satu jam. Ibu-ibu lain memegang foto anak mereka. Di fotomu, anakmu tetap dua puluh satu tahun.
 
 ```
 Same character as the Ibu 2026 reference image.
@@ -425,7 +425,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:22–2:31):** Suamimu sudah lebih dulu pergi. Rambutmu memutih, langkahmu makin pelan. Tapi setiap Kamis... kamu masih berdiri di sana.
+**Narasi adegan 15 (2:22–2:31):** Suamimu sudah lebih dulu pergi. Rambutmu memutih, langkahmu makin pelan. Tapi setiap Kamis... kamu masih berdiri di sana.
 
 ```
 Same character as the Ibu 2026 reference image.
@@ -440,7 +440,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:31–2:40):** Malam ini, kamu menyisakan sepiring nasi lagi. Kalau anakmu yang hilang... sampai kapan kamu menunggu?
+**Narasi adegan 16 (2:31–2:40):** Malam ini, kamu menyisakan sepiring nasi lagi. Kalau anakmu yang hilang... sampai kapan kamu menunggu?
 
 ```
 The viewer is Ibu 2026: the hands and forearms in the foreground match the first-person panel of the Ibu 2026 reference image.
@@ -542,9 +542,9 @@ Karakter: 581
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Rumah yang menunggu | 1–2 | 1:05 | Sunyi, rindu, lalu ironi pahit |
-| 2 · Pintu demi pintu | 3–4 | 1:10 | Lelah, berulang, membeku |
-| 3 · Kamis | 5 | 0:45 | Teguh, khidmat, menggantung |
+| 1: Rumah yang menunggu | 1–2 | 1:05 | Sunyi, rindu, lalu ironi pahit |
+| 2: Pintu demi pintu | 3–4 | 1:10 | Lelah, berulang, membeku |
+| 3: Kamis | 5 | 0:45 | Teguh, khidmat, menggantung |
 
 **Cue 1**
 

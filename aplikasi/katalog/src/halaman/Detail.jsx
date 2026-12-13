@@ -11,7 +11,7 @@ import Pemutar from '../Pemutar.jsx';
 import IsiBagian, { RingkasanKonsep } from './Konsep.jsx';
 import PanelAgen from './Agen.jsx';
 import { RingkasanCarousel } from './Carousel.jsx';
-import { hariSejak, ribuan, usePindahTahap, MenuPindahTahap, TombolSalin, KotakGalat, Kosong, Kerangka, perintahSkill } from '../ui.jsx';
+import { hariSejak, ribuan, usePindahTahap, MenuPindahTahap, TombolSalin, KotakGalat, Kosong, Kerangka, perintahSkill, Pisah } from '../ui.jsx';
 
 const JEDA_METRIK = 7;
 const URL_OK = /^https:\/\/\S+$/;
@@ -161,7 +161,7 @@ function KepalaProyek({ data, kanal, seri, r, bagian, daftarBagian, judulRef, ag
         {m.seri && (
           <Tautan href={`/seri/${m.seri}`} className="kecil">
             {namaSeri}
-            {part != null ? ` · ${kanal?.sebutanBagian || 'Part'} ${part}` : ''}
+            {part != null ? <><Pisah />{kanal?.sebutanBagian || 'Part'} {part}</> : ''}
           </Tautan>
         )}
         {(m.latar || data.konsep?.latar) && <span className="kecil redup">{m.latar || data.konsep?.latar}</span>}
@@ -365,7 +365,7 @@ function DaftarBabak({ k }) {
               Babak {b.n}: {b.nama}
             </span>
             <span className="kecil redup">
-              {b.jumlah} adegan{b.durasi != null ? ` · ${mmss(b.durasi)}` : ''}
+              {b.jumlah} adegan{b.durasi != null ? <><Pisah />{mmss(b.durasi)}</> : ''}
             </span>
           </li>
         ))}
@@ -412,7 +412,7 @@ function Catatan({ data }) {
 function KotakKontrak({ data, kanal, r }) {
   const skill = skillProyek(kanal, data);
   const sumber = data.jenis === 'carousel' ? 'CAROUSEL.md' : 'KONSEP.md';
-  const teksMasalah = (x) => [x.pesan, x.baris || x.bagian ? `Lokasi: ${x.baris ? `baris ${x.baris}` : ''}${x.baris && x.bagian ? ' · ' : ''}${x.bagian || ''}` : null, `Saran: ${x.saran}`].filter(Boolean).join('\n');
+  const teksMasalah = (x) => [x.pesan, x.baris || x.bagian ? `Lokasi: ${x.baris ? `baris ${x.baris}` : ''}${x.baris && x.bagian ? ', ' : ''}${x.bagian || ''}` : null, `Saran: ${x.saran}`].filter(Boolean).join('\n');
   return (
     <section id="kontrak" className="blok kotak-kontrak" aria-labelledby="j-kontrak">
       <h2 id="j-kontrak" className="label">
@@ -435,7 +435,7 @@ function KotakKontrak({ data, kanal, r }) {
                   {(x.baris || x.bagian) && (
                     <p className="kecil redup">
                       {x.baris ? `Baris ${x.baris}` : ''}
-                      {x.baris && x.bagian ? ' · ' : ''}
+                      {x.baris && x.bagian ? <Pisah /> : ''}
                       {x.bagian || ''}
                     </p>
                   )}
@@ -519,15 +519,15 @@ function Caption({ data }) {
             <div>
               <p className="judul-caption">{judul}</p>
               <p className={`kecil ${bt.judul && judul.length > bt.judul ? 'teks-bahaya' : 'redup'}`}>
-                {judul.length} karakter{bt.judul ? ` · batas ${bt.judul}` : ''}
-                {!c.judul ? ' · Judul diambil dari ringkasan' : ''}
+                {judul.length} karakter{bt.judul ? <><Pisah />batas {bt.judul}</> : ''}
+                {!c.judul ? <><Pisah />Judul diambil dari ringkasan</> : ''}
               </p>
             </div>
             {alt && /alternatif/i.test(c.catatan || '') && <p className="kecil redup">Alternatif: {alt}</p>}
             {c.musik && <p className="kecil">Musik: {c.musik}</p>}
             <pre className="prompt">{isiCaption}</pre>
             <p className={`kecil ${bt.caption && isiCaption.length > bt.caption ? 'teks-bahaya' : 'redup'}`}>
-              {isiCaption.length.toLocaleString('id-ID')} karakter{bt.caption ? ` · batas ${bt.caption.toLocaleString('id-ID')}` : ''}
+              {isiCaption.length.toLocaleString('id-ID')} karakter{bt.caption ? <><Pisah />batas {bt.caption.toLocaleString('id-ID')}</> : ''}
             </p>
             {/\[diisi/.test(isiCaption) && <p className="kecil teks-peringatan">Masih ada isian [diisi ...] sebelum diunggah.</p>}
             <div className="baris-chip">

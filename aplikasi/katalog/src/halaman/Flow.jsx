@@ -2,7 +2,7 @@
 // Sesi pembuatan dan impor ada di FlowManual.jsx.
 import React, { useState } from 'react';
 import { useData, kirim, toast, toastGalat } from '../data.jsx';
-import { DialogKonfirmasi } from '../ui.jsx';
+import { DialogKonfirmasi, Pisah } from '../ui.jsx';
 
 const nn = (n) => String(n).padStart(2, '0');
 
@@ -67,7 +67,7 @@ export function DialogVariasi({ slug, a, onTutup }) {
                     <img src={v.url} alt={`Variasi ${v.berkas.match(/v(\d+)/)[1]}`} loading="lazy" />
                     <span className="kecil">
                       v{v.berkas.match(/v(\d+)/)[1]}
-                      {a.dipilih === v.berkas ? ' · dipakai' : ''}
+                      {a.dipilih === v.berkas ? <><Pisah />dipakai</> : ''}
                     </span>
                   </label>
                 ))}

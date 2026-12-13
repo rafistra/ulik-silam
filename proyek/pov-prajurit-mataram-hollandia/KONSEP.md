@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Prajurit Mataram di Benteng Hollandia |
 | Slug | pov-prajurit-mataram-hollandia |
-| Versi | v1 · 2026-11-07 |
+| Versi | v1, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Batavia, masa VOC |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,9 +38,9 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 7, 13 dari belakang atau samping, wajah tidak dominan. Bidikan B lain menyorot pembela VOC (5), perkemahan (8, 9), hukuman (11), dan pembakaran di Tegal (15).
 
-**Deskripsi tokoh baku · Prajurit Mataram:** Prajurit Mataram, a fictional Javanese foot soldier of Mataram, 22 years old, a farmer's son from inland Central Java, marching on VOC Batavia in 1628. Lean and wiry, medium height, warm medium-brown skin, oval face, high cheekbones, dark almond eyes, thick straight brows, broad flat nose, full lips, faint moustache, long black hair in a low knot at the nape under a plain indigo cotton headcloth tied flat around the head. Bare-chested. A knee-length kain of coarse handwoven lurik cotton in narrow dark-brown and indigo stripes, hitched up between the legs and held by a plain dark-red cotton sash. Barefoot. A keris in a plain wooden sheath tucked into the back of the sash, a long tombak spear with a wooden shaft and leaf-shaped iron blade, a small woven pandan rice pouch at the hip. A thin black cotton cord on the right wrist. Watchful, restless eyes, often glancing back.
+**Deskripsi tokoh baku (Prajurit Mataram):** Prajurit Mataram, a fictional Javanese foot soldier of Mataram, 22 years old, a farmer's son from inland Central Java, marching on VOC Batavia in 1628. Lean and wiry, medium height, warm medium-brown skin, oval face, high cheekbones, dark almond eyes, thick straight brows, broad flat nose, full lips, faint moustache, long black hair in a low knot at the nape under a plain indigo cotton headcloth tied flat around the head. Bare-chested. A knee-length kain of coarse handwoven lurik cotton in narrow dark-brown and indigo stripes, hitched up between the legs and held by a plain dark-red cotton sash. Barefoot. A keris in a plain wooden sheath tucked into the back of the sash, a long tombak spear with a wooden shaft and leaf-shaped iron blade, a small woven pandan rice pouch at the hip. A thin black cotton cord on the right wrist. Watchful, restless eyes, often glancing back.
 
-**Tangan baku · Babak 1–5:** Hands and forearms of a Javanese foot soldier in his early twenties: warm medium-brown skin, lean sinewy forearms bare to the shoulder, rough calluses across the palms from gripping a spear shaft, short broken nails with dark soil under them, a thin twisted black cotton cord tied around the right wrist, a small pale scar across the back of the left hand, no rings, no metal bracelets, no tattoos.
+**Tangan baku babak 1–5:** Hands and forearms of a Javanese foot soldier in his early twenties: warm medium-brown skin, lean sinewy forearms bare to the shoulder, rough calluses across the palms from gripping a spear shaft, short broken nails with dark soil under them, a thin twisted black cotton cord tied around the right wrist, a small pale scar across the back of the left hand, no rings, no metal bracelets, no tattoos.
 
 Pakaian "kamu" tidak berganti sepanjang video (prajurit bertelanjang dada, lalu petani bertelanjang dada), jadi satu varian tangan baku cukup; lumpur dan air sawah di adegan 14 dan 16 ditulis sebagai keadaan adegan, bukan varian baru.
 
@@ -118,7 +118,7 @@ Saran referensi: bila Rafi bisa mengunduh lukisan domain publik Andries Beeckman
 
 ### Lembar karakter
 
-**Lembar karakter · Prajurit Mataram**
+**Lembar karakter: Prajurit Mataram**
 
 ```
 Character reference sheet of Prajurit Mataram.
@@ -133,7 +133,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Jalan ke barat
 
-**Adegan 1 · Narasi (0:00–0:09):** Kamu berjalan ratusan kilometer untuk merebut benteng kecil ini. Yang menyambutmu dari atas tembok... bukan peluru.
+**Narasi adegan 1 (0:00–0:09):** Kamu berjalan ratusan kilometer untuk merebut benteng kecil ini. Yang menyambutmu dari atas tembok... bukan peluru.
 
 ```
 The viewer is Prajurit Mataram: the hands and forearms in the foreground match the first-person panel of the Prajurit Mataram reference image.
@@ -147,7 +147,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:20):** Kamu prajurit Mataram. Berminggu-minggu kamu berjalan dari pedalaman Jawa, memanggul tombak dan bekal beras. Sultan Agung ingin Kompeni terusir dari Batavia.
+**Narasi adegan 2 (0:09–0:20):** Kamu prajurit Mataram. Berminggu-minggu kamu berjalan dari pedalaman Jawa, memanggul tombak dan bekal beras. Sultan Agung ingin Kompeni terusir dari Batavia.
 
 ```
 Same character as the Prajurit Mataram reference image.
@@ -161,7 +161,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:31):** Akhir Agustus, pasukanmu tiba dengan panji-panji berkibar. Di muara kali, kastel Kompeni berdiri angkuh. Tapi sasaranmu... benteng kecil di ujung kota.
+**Narasi adegan 3 (0:20–0:31):** Akhir Agustus, pasukanmu tiba dengan panji-panji berkibar. Di muara kali, kastel Kompeni berdiri angkuh. Tapi sasaranmu... benteng kecil di ujung kota.
 
 ```
 The viewer is Prajurit Mataram: the hands and forearms in the foreground match the first-person panel of the Prajurit Mataram reference image.
@@ -177,7 +177,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Malam di bawah tembok
 
-**Adegan 4 · Narasi (0:31–0:40):** Dua puluh empat orang. Hanya itu penjaga Redoute Hollandia malam ini. Kamu menyandarkan tangga bambu ke dindingnya.
+**Narasi adegan 4 (0:31–0:40):** Dua puluh empat orang. Hanya itu penjaga Redoute Hollandia malam ini. Kamu menyandarkan tangga bambu ke dindingnya.
 
 ```
 The viewer is Prajurit Mataram: the hands and forearms in the foreground match the first-person panel of the Prajurit Mataram reference image.
@@ -191,7 +191,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:40–0:50):** Mereka menembak sampai mesiu habis. Komandannya, Madelijn, konon sersan Jerman berusia dua puluh tiga tahun. Sama jauhnya dari rumah sepertimu.
+**Narasi adegan 5 (0:40–0:50):** Mereka menembak sampai mesiu habis. Komandannya, Madelijn, konon sersan Jerman berusia dua puluh tiga tahun. Sama jauhnya dari rumah sepertimu.
 
 ```
 Medium shot from a slightly low angle, behind the timber palisade on top of a small earthwork redoubt at night, smoke drifting across a black sky.
@@ -204,7 +204,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:50–0:58):** Lalu tembakan berhenti. Konon, dari atas tembok, periuk-periuk dimiringkan ke arahmu. Baunya tiba lebih dulu.
+**Narasi adegan 6 (0:50–0:58):** Lalu tembakan berhenti. Konon, dari atas tembok, periuk-periuk dimiringkan ke arahmu. Baunya tiba lebih dulu.
 
 ```
 The viewer is Prajurit Mataram: the hands and forearms in the foreground match the first-person panel of the Prajurit Mataram reference image.
@@ -218,7 +218,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:58–1:10):** Menurut Babad, banyak prajurit muntah. Barisanmu pecah. Saat Kompeni mengejar, lebih dari seribu kawanmu gugur. Dan seseorang harus membawa kabar ini pulang...
+**Narasi adegan 7 (0:58–1:10):** Menurut Babad, banyak prajurit muntah. Barisanmu pecah. Saat Kompeni mengejar, lebih dari seribu kawanmu gugur. Dan seseorang harus membawa kabar ini pulang...
 
 ```
 Same character as the Prajurit Mataram reference image.
@@ -234,7 +234,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Lapar di depan Batavia
 
-**Adegan 8 · Narasi (1:10–1:18):** Sebulan kemudian, panglima armada Mataram sendiri gugur. Tumenggung Bahureksa tewas bersama dua putranya dalam serbuan Kompeni.
+**Narasi adegan 8 (1:10–1:18):** Sebulan kemudian, panglima armada Mataram sendiri gugur. Tumenggung Bahureksa tewas bersama dua putranya dalam serbuan Kompeni.
 
 ```
 Medium-wide shot at low eye level, the edge of a Mataram war camp after a battle in the early rainy season, heavy grey clouds over coconut palms and a broken bamboo stockade.
@@ -246,7 +246,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:18–1:28):** Lalu bala bantuan datang, sepuluh ribu prajurit berkemah di depan Batavia. Tapi beras yang dibawa tak cukup untuk semua.
+**Narasi adegan 9 (1:18–1:28):** Lalu bala bantuan datang, sepuluh ribu prajurit berkemah di depan Batavia. Tapi beras yang dibawa tak cukup untuk semua.
 
 ```
 High-angle medium-wide shot over a crowded Mataram war camp in light rain, rows of low thatched lean-to shelters stretching to a grey horizon.
@@ -258,7 +258,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:28–1:37):** Jatah berasmu tinggal segenggam. Konon Mandurareja memukul dadanya dan bertanya... apa yang akan kubawa pulang untuk junjunganku?
+**Narasi adegan 10 (1:28–1:37):** Jatah berasmu tinggal segenggam. Konon Mandurareja memukul dadanya dan bertanya... apa yang akan kubawa pulang untuk junjunganku?
 
 ```
 The viewer is Prajurit Mataram: the hands and forearms in the foreground match the first-person panel of the Prajurit Mataram reference image.
@@ -274,7 +274,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Jawaban dalam bentuk tali
 
-**Adegan 11 · Narasi (1:37–1:49):** Jawaban itu datang dalam bentuk tali. Tumenggung Sura Agul-Agul memerintahkan Mandurareja dan Upa Santa diikat bersama anak buahnya. Hukuman, katanya, karena Batavia tak direbut.
+**Narasi adegan 11 (1:37–1:49):** Jawaban itu datang dalam bentuk tali. Tumenggung Sura Agul-Agul memerintahkan Mandurareja dan Upa Santa diikat bersama anak buahnya. Hukuman, katanya, karena Batavia tak direbut.
 
 ```
 Medium-wide shot at eye level from behind a line of watching soldiers, an open patch of muddy ground in the Mataram camp at grey dawn, low mist and a pale cold sky above the palms.
@@ -286,7 +286,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:49–1:57):** Ada yang dipenggal. Kebanyakan ditikam tombak dan keris... milik kawan sendiri.
+**Narasi adegan 12 (1:49–1:57):** Ada yang dipenggal. Kebanyakan ditikam tombak dan keris... milik kawan sendiri.
 
 ```
 The viewer is Prajurit Mataram: the hands and forearms in the foreground match the first-person panel of the Prajurit Mataram reference image.
@@ -300,7 +300,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:57–2:09):** Dua hari kemudian, pasukan pergi. Kompeni menghitung tujuh ratus empat puluh empat jenazah tertinggal. Dan kamu tahu nasib prajurit yang pulang membawa kegagalan.
+**Narasi adegan 13 (1:57–2:09):** Dua hari kemudian, pasukan pergi. Kompeni menghitung tujuh ratus empat puluh empat jenazah tertinggal. Dan kamu tahu nasib prajurit yang pulang membawa kegagalan.
 
 ```
 Same character as the Prajurit Mataram reference image.
@@ -316,7 +316,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Jalan yang tak pulang
 
-**Adegan 14 · Narasi (2:09–2:20):** Di jalan pulang, kamu berbelok... dan tak pernah kembali ke barisan. Di sebuah desa pesisir, kamu menukar tombak dengan cangkul.
+**Narasi adegan 14 (2:09–2:20):** Di jalan pulang, kamu berbelok... dan tak pernah kembali ke barisan. Di sebuah desa pesisir, kamu menukar tombak dengan cangkul.
 
 ```
 The viewer is Prajurit Mataram: the hands and forearms in the foreground match the first-person panel of the Prajurit Mataram reference image.
@@ -330,7 +330,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:20–2:30):** Tahun berikutnya, Mataram datang lagi. Tapi lumbung padinya di Tegal dan Cirebon dibakar Kompeni lebih dulu. Serangan kedua pun gagal.
+**Narasi adegan 15 (2:20–2:30):** Tahun berikutnya, Mataram datang lagi. Tapi lumbung padinya di Tegal dan Cirebon dibakar Kompeni lebih dulu. Serangan kedua pun gagal.
 
 ```
 Wide shot from a low angle at night on a beach at Tegal on the north coast of Central Java, enormous flames rising into a black sky.
@@ -342,7 +342,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:30–2:42):** Bertahun-tahun, orang menyebut benteng itu kota tahi, lalu tertawa. Kamu tidak. Kamu ingat dua puluh empat orang tanpa mesiu... dan kawan-kawan yang tak pernah pulang.
+**Narasi adegan 16 (2:30–2:42):** Bertahun-tahun, orang menyebut benteng itu kota tahi, lalu tertawa. Kamu tidak. Kamu ingat dua puluh empat orang tanpa mesiu... dan kawan-kawan yang tak pernah pulang.
 
 ```
 The viewer is Prajurit Mataram: the hands and forearms in the foreground match the first-person panel of the Prajurit Mataram reference image.
@@ -442,9 +442,9 @@ Karakter: 505
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Panji ke barat | 1–2 | 1:15 | Langkah barisan yang berderap, lalu tegang dan kacau di bawah tembok |
-| 2 · Perkemahan lapar | 3–4 | 1:05 | Muram, basah, berat; sunyi dingin di babak hukuman |
-| 3 · Desa di pesisir | 5 | 0:40 | Rapuh, hangat, reflektif |
+| 1: Panji ke barat | 1–2 | 1:15 | Langkah barisan yang berderap, lalu tegang dan kacau di bawah tembok |
+| 2: Perkemahan lapar | 3–4 | 1:05 | Muram, basah, berat; sunyi dingin di babak hukuman |
+| 3: Desa di pesisir | 5 | 0:40 | Rapuh, hangat, reflektif |
 
 **Cue 1**
 
@@ -689,6 +689,6 @@ Catatan: artikel tirto.id "Saat Amunisi Tahi Menghalau Serbuan Mataram ke Batavi
 
 ## Ide cadangan
 
-- sejarah · Serangan Mataram ke Batavia 1628 · POV Madelijn, sersan Jerman 23 tahun di atas tembok Hollandia yang kehabisan mesiu dan harus memilih senjata terakhir. Hook: "Mesiumu habis. Di bawah, ribuan tangga. Di sudut benteng, hanya periuk jamban." Ditolak karena posisinya membuat penonton menertawakan penyerbu dari atas tembok, dan detail hidup Madelijn hanya bersumber populer.
-- sejarah · Serangan Mataram ke Batavia 1629 · POV juru simpan lumbung padi Mataram di Tegal yang melihat 200 perahu, 400 rumah, dan tumpukan padi dibakar Kompeni pada 4 Juli 1629, sebelum pasukan sempat lewat. Hook: "Kamu menjaga beras untuk sepuluh ribu orang. Malam ini, semuanya terbakar." Ditolak dulu karena puncak ceritanya terjadi jauh dari Batavia; cocok sebagai side story.
-- sejarah · Dipati Ukur · POV prajurit Sunda dalam pasukan Dipati Ukur, 1629, yang memilih memberontak kepada Mataram setelah gagal di Batavia. Hook: "Kalah dari Kompeni berarti mati di tangan rajamu sendiri. Jadi kamu memilih lari." Ditolak karena sumbernya (Ceritera Dipati Ukur, Ekadjati 1982) belum dibuka langsung dan versinya sangat beragam.
+- sejarah, Serangan Mataram ke Batavia 1628, POV Madelijn, sersan Jerman 23 tahun di atas tembok Hollandia yang kehabisan mesiu dan harus memilih senjata terakhir. Hook: "Mesiumu habis. Di bawah, ribuan tangga. Di sudut benteng, hanya periuk jamban." Ditolak karena posisinya membuat penonton menertawakan penyerbu dari atas tembok, dan detail hidup Madelijn hanya bersumber populer.
+- sejarah, Serangan Mataram ke Batavia 1629, POV juru simpan lumbung padi Mataram di Tegal yang melihat 200 perahu, 400 rumah, dan tumpukan padi dibakar Kompeni pada 4 Juli 1629, sebelum pasukan sempat lewat. Hook: "Kamu menjaga beras untuk sepuluh ribu orang. Malam ini, semuanya terbakar." Ditolak dulu karena puncak ceritanya terjadi jauh dari Batavia; cocok sebagai side story.
+- sejarah, Dipati Ukur, POV prajurit Sunda dalam pasukan Dipati Ukur, 1629, yang memilih memberontak kepada Mataram setelah gagal di Batavia. Hook: "Kalah dari Kompeni berarti mati di tangan rajamu sendiri. Jadi kamu memilih lari." Ditolak karena sumbernya (Ceritera Dipati Ukur, Ekadjati 1982) belum dibuka langsung dan versinya sangat beragam.

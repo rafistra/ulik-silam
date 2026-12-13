@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Ibnu Battutah di Samudera Pasai |
 | Slug | pov-ibnu-battutah-pasai |
-| Versi | v2 · 2026-11-16 |
+| Versi | v2, 2026-11-16 |
 | Lapisan | Sejarah |
 | Latar | Samudera Pasai, Aceh |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,11 +39,11 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 4, 10, 11, 15, 16 (tiga di antaranya dari belakang atau samping). Sultan tampil di adegan 8, 9, 10, 11, 12, 15, 16.
 
-**Deskripsi tokoh baku · Ibnu Battutah:** Ibnu Battutah, the Moroccan traveller and former qadi of Delhi and the Maldives, about 41 years old, an Arabised Berber from Tangier, in Sumatra in 1345. Medium height, lean and travel-hardened, sun-darkened light olive-tan skin, a long oval face with high cheekbones, deep-set dark brown eyes with fine crow's feet, thick dark eyebrows, a straight prominent nose, a full dark-brown beard trimmed to fist length with the first grey hairs at the chin. A white cotton turban wound over a small white skullcap, its short tail hanging behind the left shoulder; an ankle-length plain white cotton robe with long wide sleeves; over it an open knee-length cream woollen mantle; a brown cotton sash at the waist; worn brown leather slippers. A string of dark wooden prayer beads; no rings on any finger. Alert, curious eyes and a slightly tilted head, as if memorising every detail.
+**Deskripsi tokoh baku (Ibnu Battutah):** Ibnu Battutah, the Moroccan traveller and former qadi of Delhi and the Maldives, about 41 years old, an Arabised Berber from Tangier, in Sumatra in 1345. Medium height, lean and travel-hardened, sun-darkened light olive-tan skin, a long oval face with high cheekbones, deep-set dark brown eyes with fine crow's feet, thick dark eyebrows, a straight prominent nose, a full dark-brown beard trimmed to fist length with the first grey hairs at the chin. A white cotton turban wound over a small white skullcap, its short tail hanging behind the left shoulder; an ankle-length plain white cotton robe with long wide sleeves; over it an open knee-length cream woollen mantle; a brown cotton sash at the waist; worn brown leather slippers. A string of dark wooden prayer beads; no rings on any finger. Alert, curious eyes and a slightly tilted head, as if memorising every detail.
 
-**Deskripsi tokoh baku · Sultan Malik az-Zahir:** Sultan Malik az-Zahir, the Muslim ruler of Samudera Pasai on the north coast of Sumatra, a Malay jurist-king of about 45 in 1345. Sturdy medium build, warm medium-brown skin, a broad calm face with a high forehead, dark brown almond-shaped eyes, straight thick eyebrows, a short neat black beard and moustache, lips faintly reddened by betel. His Friday jurist dress: a plain white cotton turban, an ankle-length plain white cotton robe with long sleeves, an off-white cotton cloth wrapped around the hips beneath it instead of trousers, and simple leather sandals. His royal dress: a deep crimson silk tunic with a narrow gold border over a cream cotton under-tunic, a dark green silk hip-wrap with a gold border, and a white silk turban with a thin gold band. One plain gold ring on the right hand, no weapon. Calm and attentive, he leans slightly forward when he listens.
+**Deskripsi tokoh baku (Sultan Malik az-Zahir):** Sultan Malik az-Zahir, the Muslim ruler of Samudera Pasai on the north coast of Sumatra, a Malay jurist-king of about 45 in 1345. Sturdy medium build, warm medium-brown skin, a broad calm face with a high forehead, dark brown almond-shaped eyes, straight thick eyebrows, a short neat black beard and moustache, lips faintly reddened by betel. His Friday jurist dress: a plain white cotton turban, an ankle-length plain white cotton robe with long sleeves, an off-white cotton cloth wrapped around the hips beneath it instead of trousers, and simple leather sandals. His royal dress: a deep crimson silk tunic with a narrow gold border over a cream cotton under-tunic, a dark green silk hip-wrap with a gold border, and a white silk turban with a thin gold band. One plain gold ring on the right hand, no weapon. Calm and attentive, he leans slightly forward when he listens.
 
-**Tangan baku · Babak 1–6:** Hands and forearms of a Berber man in his early forties: sun-darkened light olive-tan skin, lean wrists with visible tendons, a few dark hairs on the forearms, long slender fingers with neatly trimmed nails and a faint ink stain on the right middle finger, no rings on any finger, long wide sleeves of a plain white cotton robe under the edge of an open cream woollen mantle.
+**Tangan baku babak 1–6:** Hands and forearms of a Berber man in his early forties: sun-darkened light olive-tan skin, lean wrists with visible tendons, a few dark hairs on the forearms, long slender fingers with neatly trimmed nails and a faint ink stain on the right middle finger, no rings on any finger, long wide sleeves of a plain white cotton robe under the edge of an open cream woollen mantle.
 
 **Tokoh tanpa lembar (deskripsi tetap):** Amir Daulasah, a different person from Ibnu Battutah and the Sultan: a Sumatran court noble in his fifties, stocky with a round face, a short grey-streaked beard, betel-reddened lips, a dark indigo cotton headcloth tied in a low wrap, a knee-length indigo cotton tunic over a brown-and-cream checked cotton hip-wrap, no weapon. Tampil di adegan 4 dan 7 saja. Kadi Amir Sayyid dari Syiraz (adegan 4, 9, 10): lelaki Persia tua, kurus, janggut putih panjang, sorban putih besar, jubah abu-abu muda. Wakil sultan 'Umdat al-Mulk (adegan 6): lelaki Melayu paruh baya, kurus, kumis tipis, ikat kepala katun cokelat, tunik katun krem.
 
@@ -126,7 +126,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Ibnu Battutah`
 
 ### Lembar karakter
 
-**Lembar karakter · Ibnu Battutah**
+**Lembar karakter: Ibnu Battutah**
 
 ```
 Character reference sheet of Ibnu Battutah.
@@ -139,7 +139,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Sultan Malik az-Zahir**
+**Lembar karakter: Sultan Malik az-Zahir**
 
 ```
 Character reference sheet of Sultan Malik az-Zahir.
@@ -154,7 +154,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Ujung timur
 
-**Adegan 1 · Narasi (0:00–0:09):** Kamu sudah melintasi separuh dunia, dan kehilangan hampir segalanya. Di negeri hijau ini, sultannya berjalan kaki ke masjid.
+**Narasi adegan 1 (0:00–0:09):** Kamu sudah melintasi separuh dunia, dan kehilangan hampir segalanya. Di negeri hijau ini, sultannya berjalan kaki ke masjid.
 
 ```
 The viewer is Ibnu Battutah: the hands and forearms in the foreground match the first-person panel of the Ibnu Battutah reference image.
@@ -168,7 +168,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:18):** Kamu Ibnu Battutah, kadi asal Maroko, utusan Sultan Delhi ke Tiongkok. Tapi jung pembawa hadiahnya karam di Kalikut.
+**Narasi adegan 2 (0:09–0:18):** Kamu Ibnu Battutah, kadi asal Maroko, utusan Sultan Delhi ke Tiongkok. Tapi jung pembawa hadiahnya karam di Kalikut.
 
 ```
 Same character as the Ibnu Battutah reference image.
@@ -182,7 +182,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:28):** Perahu-perahu kecil menyambut kapalmu dengan kelapa, pisang, dan ikan. Lalu wakil laksamana menulis surat kepada sultan... tentang dirimu.
+**Narasi adegan 3 (0:18–0:28):** Perahu-perahu kecil menyambut kapalmu dengan kelapa, pisang, dan ikan. Lalu wakil laksamana menulis surat kepada sultan... tentang dirimu.
 
 ```
 The viewer is Ibnu Battutah: the hands and forearms in the foreground match the first-person panel of the Ibnu Battutah reference image.
@@ -198,7 +198,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Kota berpagar kayu
 
-**Adegan 4 · Narasi (0:28–0:38):** Utusan sultan ternyata wajah yang kamu kenal. Amir Daulasah, bekas duta Pasai di Delhi, membawakanmu kuda dari kandang sultan.
+**Narasi adegan 4 (0:28–0:38):** Utusan sultan ternyata wajah yang kamu kenal. Amir Daulasah, bekas duta Pasai di Delhi, membawakanmu kuda dari kandang sultan.
 
 ```
 Same character as the Ibnu Battutah reference image.
@@ -211,7 +211,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:38–0:46):** Kota sultan berpagar dan bermenara kayu. Di depan istana, tombak-tombak tertancap: di sini, semua penunggang turun.
+**Narasi adegan 5 (0:38–0:46):** Kota sultan berpagar dan bermenara kayu. Di depan istana, tombak-tombak tertancap: di sini, semua penunggang turun.
 
 ```
 The viewer is Ibnu Battutah: the hands and forearms in the foreground match the first-person panel of the Ibnu Battutah reference image.
@@ -225,7 +225,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:46–0:57):** Wakil sultan menghadiahimu sutra, jubah wol, dan sorban. Lalu sirih disuguhkan, tanda tamu harus pamit... padahal sultan belum kamu lihat.
+**Narasi adegan 6 (0:46–0:57):** Wakil sultan menghadiahimu sutra, jubah wol, dan sorban. Lalu sirih disuguhkan, tanda tamu harus pamit... padahal sultan belum kamu lihat.
 
 ```
 The viewer is Ibnu Battutah: the hands and forearms in the foreground match the first-person panel of the Ibnu Battutah reference image.
@@ -241,7 +241,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Tiga hari menunggu
 
-**Adegan 7 · Narasi (0:57–1:07):** Hadiah berikutnya datang bersama pesan ganjil. Hadiah ini sesuai kemampuan sultan, bukan kemampuan Sultan Delhi. Tiga hari lagi, kamu boleh menghadap.
+**Narasi adegan 7 (0:57–1:07):** Hadiah berikutnya datang bersama pesan ganjil. Hadiah ini sesuai kemampuan sultan, bukan kemampuan Sultan Delhi. Tiga hari lagi, kamu boleh menghadap.
 
 ```
 The viewer is Ibnu Battutah: the hands and forearms in the foreground match the first-person panel of the Ibnu Battutah reference image.
@@ -255,7 +255,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:07–1:17):** Hari keempat, hari Jumat. Sultan datang ke masjid berjalan kaki, berjubah ahli fikih. Sore nanti, ia pulang dengan cara berbeda.
+**Narasi adegan 8 (1:07–1:17):** Hari keempat, hari Jumat. Sultan datang ke masjid berjalan kaki, berjubah ahli fikih. Sore nanti, ia pulang dengan cara berbeda.
 
 ```
 Same character as the Sultan Malik az-Zahir reference image.
@@ -272,7 +272,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Dua pakaian sultan
 
-**Adegan 9 · Narasi (1:17–1:27):** Di bilik berkisi masjid, sultan menjabat tanganmu... lalu menanyakan Sultan Delhi. Tuanmu, yang hadiahnya tenggelam di Kalikut.
+**Narasi adegan 9 (1:17–1:27):** Di bilik berkisi masjid, sultan menjabat tanganmu... lalu menanyakan Sultan Delhi. Tuanmu, yang hadiahnya tenggelam di Kalikut.
 
 ```
 Same character as the Sultan Malik az-Zahir reference image.
@@ -287,7 +287,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:27–1:36):** Lalu ia kembali berdebat fikih Syafi'i dengan para ulama sampai asar. Sesudahnya, jubah ahli fikih itu berganti sutra raja.
+**Narasi adegan 10 (1:27–1:36):** Lalu ia kembali berdebat fikih Syafi'i dengan para ulama sampai asar. Sesudahnya, jubah ahli fikih itu berganti sutra raja.
 
 ```
 Same character as the Sultan Malik az-Zahir reference image.
@@ -302,7 +302,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:36–1:46):** Di pintu masjid, gajah-gajah sudah menunggu. Sultan yang tadi berjalan kaki kini naik gajah, di bawah payung bertatah emas.
+**Narasi adegan 11 (1:36–1:46):** Di pintu masjid, gajah-gajah sudah menunggu. Sultan yang tadi berjalan kaki kini naik gajah, di bawah payung bertatah emas.
 
 ```
 Same character as the Sultan Malik az-Zahir reference image.
@@ -317,7 +317,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:46–1:55):** Di balairung, kuda-kuda berselubung sutra menari di hadapannya. Tapi musim berlayar ke Tiongkok... tak menunggu siapa pun.
+**Narasi adegan 12 (1:46–1:55):** Di balairung, kuda-kuda berselubung sutra menari di hadapannya. Tapi musim berlayar ke Tiongkok... tak menunggu siapa pun.
 
 ```
 Same character as the Sultan Malik az-Zahir reference image.
@@ -332,7 +332,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Ujung Dar al-Islam
 
-**Adegan 13 · Narasi (1:55–2:04):** Hari kelima belas, musim itu tiba. Sultan menyiapkan sebuah jung untukmu, lengkap dengan bekal dan hadiah.
+**Narasi adegan 13 (1:55–2:04):** Hari kelima belas, musim itu tiba. Sultan menyiapkan sebuah jung untukmu, lengkap dengan bekal dan hadiah.
 
 ```
 The viewer is Ibnu Battutah: the hands and forearms in the foreground match the first-person panel of the Ibnu Battutah reference image.
@@ -346,7 +346,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:04–2:15):** Pantai hijau itu mengecil. Di depan, tak ada lagi raja Muslim. Kelak, jung milik sultan yang sama... membawamu kembali.
+**Narasi adegan 14 (2:04–2:15):** Pantai hijau itu mengecil. Di depan, tak ada lagi raja Muslim. Kelak, jung milik sultan yang sama... membawamu kembali.
 
 ```
 The viewer is Ibnu Battutah: the hands and forearms in the foreground match the first-person panel of the Ibnu Battutah reference image.
@@ -362,7 +362,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Kembali ke Samudera
 
-**Adegan 15 · Narasi (2:15–2:24):** Sultan yang saleh itu baru pulang berperang saat kamu kembali. Dari banyak tawanannya, empat dikirim kepadamu sebagai hadiah.
+**Narasi adegan 15 (2:15–2:24):** Sultan yang saleh itu baru pulang berperang saat kamu kembali. Dari banyak tawanannya, empat dikirim kepadamu sebagai hadiah.
 
 ```
 Same character as the Sultan Malik az-Zahir reference image.
@@ -377,7 +377,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:24–2:33):** Kamu menyaksikan putranya menikah. Ia datang bermahkota di atas gajah, sementara koin emas dan perak ditabur.
+**Narasi adegan 16 (2:24–2:33):** Kamu menyaksikan putranya menikah. Ia datang bermahkota di atas gajah, sementara koin emas dan perak ditabur.
 
 ```
 Same character as the Sultan Malik az-Zahir reference image.
@@ -392,7 +392,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:33–2:44):** Sekitar sepuluh tahun kemudian, di Maroko, kamu mendiktekannya menjadi Rihla. Kota kayunya sudah lenyap. Yang bertahan, nisan para sultannya... dan catatanmu.
+**Narasi adegan 17 (2:33–2:44):** Sekitar sepuluh tahun kemudian, di Maroko, kamu mendiktekannya menjadi Rihla. Kota kayunya sudah lenyap. Yang bertahan, nisan para sultannya... dan catatanmu.
 
 ```
 Medium shot at eye level, present-day North Aceh at sunset, a wide amber sky fading to deep blue above coconut palms and green rice fields.
@@ -499,9 +499,9 @@ Karakter: 464
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Angin ke timur | 1–2 | 1:05 | Laut terbuka, letih, lalu takjub di kota kayu |
-| 2 · Dua pakaian sultan | 3–4 | 1:05 | Khidmat dan hangat, lalu megah dan bersukacita |
-| 3 · Ujung dan pulang | 5–6 | 0:55 | Sunyi di laut, getir, hangat reflektif di epilog |
+| 1: Angin ke timur | 1–2 | 1:05 | Laut terbuka, letih, lalu takjub di kota kayu |
+| 2: Dua pakaian sultan | 3–4 | 1:05 | Khidmat dan hangat, lalu megah dan bersukacita |
+| 3: Ujung dan pulang | 5–6 | 0:55 | Sunyi di laut, getir, hangat reflektif di epilog |
 
 **Cue 1**
 
@@ -769,6 +769,6 @@ Saran referensi: Rafi bisa mencari foto nisan Malik as-Saleh atau Sultanah Nahri
 
 ## Ide cadangan
 
-- sejarah · Samudera Pasai · POV Amir Daulasah, duta Pasai yang pernah ke Delhi, menjemput kawan lamanya di Sarha dan harus menyampaikan bahwa hadiah sultannya tak semewah Delhi. Hook: "Kamu pernah melihat emas Delhi. Hari ini kamu menyerahkan hadiah yang jauh lebih kecil." Ditolak karena perannya hanya tercatat di Rihla (1 sumber) dan hampir seluruh batinnya rekaan.
-- sejarah · Samudera Pasai · POV pengantin perempuan, sepupu putra sultan, yang sekali seumur hidup berjalan tanpa cadar di depan seluruh kota. Hook: "Seumur hidup, wajahmu tersembunyi. Hari ini seluruh kota boleh melihatnya." Ditolak karena episodenya hanya satu hari (1 sumber) dan terlalu sempit untuk 3 menit.
-- sejarah · Samudera Pasai · POV keponakan sultan yang memberontak saat kota belum berpagar, lalu lari ke Mul Jawa membawa perempuan yang dicintainya. Hook: "Kotanya belum berpagar. Pamanmu sedang berperang sebulan jauhnya." Ditolak karena hanya satu sumber dan lokasi Mul Jawa diperdebatkan.
+- sejarah, Samudera Pasai, POV Amir Daulasah, duta Pasai yang pernah ke Delhi, menjemput kawan lamanya di Sarha dan harus menyampaikan bahwa hadiah sultannya tak semewah Delhi. Hook: "Kamu pernah melihat emas Delhi. Hari ini kamu menyerahkan hadiah yang jauh lebih kecil." Ditolak karena perannya hanya tercatat di Rihla (1 sumber) dan hampir seluruh batinnya rekaan.
+- sejarah, Samudera Pasai, POV pengantin perempuan, sepupu putra sultan, yang sekali seumur hidup berjalan tanpa cadar di depan seluruh kota. Hook: "Seumur hidup, wajahmu tersembunyi. Hari ini seluruh kota boleh melihatnya." Ditolak karena episodenya hanya satu hari (1 sumber) dan terlalu sempit untuk 3 menit.
+- sejarah, Samudera Pasai, POV keponakan sultan yang memberontak saat kota belum berpagar, lalu lari ke Mul Jawa membawa perempuan yang dicintainya. Hook: "Kotanya belum berpagar. Pamanmu sedang berperang sebulan jauhnya." Ditolak karena hanya satu sumber dan lokasi Mul Jawa diperdebatkan.

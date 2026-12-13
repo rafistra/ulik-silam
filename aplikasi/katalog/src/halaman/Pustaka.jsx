@@ -4,7 +4,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
 import { useKanal, cocokKanal } from '../kanal.jsx';
 import { Tautan, useLokasi, ubahKueri } from '../rute.jsx';
-import { TombolSalin, DialogKonfirmasi, KotakGalat, Kosong, Kerangka } from '../ui.jsx';
+import { TombolSalin, DialogKonfirmasi, KotakGalat, Kosong, Kerangka, Pisah, selaPisah } from '../ui.jsx';
 
 const JENIS = [
   ['tokoh', 'Tokoh'],
@@ -184,8 +184,8 @@ function PanelKartu({ a, peta, asetDir, onTutup, muatUlang }) {
         </div>
       ))}
       <p className="kecil redup">
-        <code>{a.id}</code> · <span className={`pil-status ${status}`}>{status}</span>
-        {[a.era, a.wilayah].filter(Boolean).map((x) => ` · ${x}`)}
+        <code>{a.id}</code><Pisah /><span className={`pil-status ${status}`}>{status}</span>
+        {[a.era, a.wilayah].filter(Boolean).flatMap((x, i) => [<Pisah key={i} />, x])}
       </p>
       <div className="baris-chip">
         {status === 'draf' && (
@@ -217,14 +217,14 @@ function PanelKartu({ a, peta, asetDir, onTutup, muatUlang }) {
               <li key={i}>
                 <span>
                   <b>{x.unsur}</b>: {x.pilihan} {x.status && <span className="redup">({x.status})</span>}
-                  {x.sumber && <span className="redup"> · {x.sumber}</span>}
+                  {x.sumber && <span className="redup"><Pisah />{x.sumber}</span>}
                 </span>
               </li>
             ))}
           </ul>
         </section>
       )}
-      {(a.lisensi || a.alat) && <p className="kecil redup">{[a.alat, a.lisensi].filter(Boolean).join(' · ')}</p>}
+      {(a.lisensi || a.alat) && <p className="kecil redup">{[a.alat, a.lisensi].filter(Boolean).flatMap(selaPisah)}</p>}
       {a.catatan && <p className="kecil redup">{a.catatan}</p>}
       <section>
         <h3 className="label">Dipakai di</h3>

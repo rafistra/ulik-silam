@@ -708,9 +708,9 @@ export function uraiSeriMd(teks) {
   const t = teks.replace(/\r\n/g, '\n');
   const blokRencana = (bagianMentah(t, 'Rencana seri').match(/```[^\n]*\n([\s\S]*?)```/) || [])[1] || '';
   for (const b of blokRencana.split('\n')) {
-    const ep = b.match(/^\s*Episode\s+(\d+)\s*·\s*(.*)$/);
+    const ep = b.match(/^\s*Episode\s+(\d+)\s*[\u00B7:]\s*(.*)$/);
     if (ep) {
-      const bagian = ep[2].split(/\s+·\s+/);
+      const bagian = ep[2].split(/\s+\u00B7\s+|;\s+/);
       const e = { nomor: +ep[1], judul: bagian.shift() || '', kataKunci: '', isi: '', cliffhanger: '', detail: '', penampakan: '-' };
       for (const x of bagian) {
         if (/^kata kunci\s+/i.test(x)) e.kataKunci = x.replace(/^kata kunci\s+/i, '');
@@ -718,7 +718,7 @@ export function uraiSeriMd(teks) {
         else if (/^penutup\b/i.test(x)) e.cliffhanger = x;
         else if (/^detail tersembunyi\s+/i.test(x)) e.detail = x.replace(/^detail tersembunyi\s+/i, '');
         else if (/^penampakan\s+/i.test(x)) e.penampakan = TINGKAT_RENCANA(x.replace(/^penampakan\s+/i, ''));
-        else e.isi = e.isi ? `${e.isi} · ${x}` : x;
+        else e.isi = e.isi ? `${e.isi}; ${x}` : x;
       }
       hasil.petaEpisode.push(e);
       continue;

@@ -205,7 +205,7 @@ test('model dan effort: pilihan draf, lalu bawaan Pengaturan; bisa diganti di te
   assert.equal(a0[a0.indexOf('--effort') + 1], 'max');
   const k = u.ide.atur(st.id, { model: 'sonnet', effort: '' });
   assert.deepEqual(k.dipakai, { model: 'sonnet', effort: 'high' });
-  assert.equal(k.pesan.at(-1).teks, 'Putaran berikutnya memakai Sonnet · effort high');
+  assert.equal(k.pesan.at(-1).teks, 'Putaran berikutnya memakai Sonnet, effort high');
   u.ide.kirim(st.id, { teks: 'lanjut' });
   await u.tunggu();
   assert.deepEqual(u.panggilan[1].args.slice(-6), ['--model', 'sonnet', '--effort', 'high', '--resume', 's1']);

@@ -3,7 +3,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
 import { useKanal, cocokKanal, DaftarTaksonomi } from '../kanal.jsx';
 import { Tautan, pergi } from '../rute.jsx';
-import { TAHAP, BATAS_SLOT, idTahap, diSlot, waktuRelatif, tanggalLengkap, hariSejak, ribuan, usePindahTahap, KotakGalat, Kosong, Kerangka, Pegangan } from '../ui.jsx';
+import { TAHAP, BATAS_SLOT, idTahap, diSlot, waktuRelatif, tanggalLengkap, hariSejak, ribuan, usePindahTahap, KotakGalat, Kosong, Kerangka, Pegangan, Pisah } from '../ui.jsx';
 
 const JEDA_METRIK = 7;
 const JEDA_SERI = 14;
@@ -50,7 +50,7 @@ function SlotKerja({ proyek, cari }) {
   return (
     <section aria-labelledby="j-slot" className="seksi">
       <h2 id="j-slot" className="judul-seksi">
-        Slot kerja <span className="redup">· {slot.length} dari {BATAS_SLOT} terpakai</span>
+        Slot kerja<Pisah /><span className="redup">{slot.length} dari {BATAS_SLOT} terpakai</span>
       </h2>
       {slot.length > BATAS_SLOT && (
         <p className="peringatan" role="status">
@@ -134,7 +134,7 @@ function Antrean({ proyek, milik, aktif, cari }) {
     sibuk.current = true;
     try {
       const r = await kirim('/api/antrean', { urutan: baru, semua: aktif === 'semua' }, 'POST');
-      toastTulis(`Urutan antrean disimpan · ${r.jumlah} proyek.yaml`, r);
+      toastTulis(`Urutan antrean disimpan, ${r.jumlah} proyek.yaml`, r);
     } catch (e) {
       setUrutan(lama);
       toastGalat(e);
@@ -270,7 +270,7 @@ function Terlaris({ proyek }) {
               {i + 1}. {p.judul}
             </Tautan>
             <span className="kecil">
-              <b>{ribuan(p.views)}</b> <span className="redup">· TikTok {ribuan(p.metrikTiktok?.views || 0)} · Shorts {ribuan(p.metrikShorts?.views || 0)}</span>
+              <b>{ribuan(p.views)}</b><Pisah /><span className="redup">TikTok {ribuan(p.metrikTiktok?.views || 0)}<Pisah />Shorts {ribuan(p.metrikShorts?.views || 0)}</span>
             </span>
           </li>
         ))}

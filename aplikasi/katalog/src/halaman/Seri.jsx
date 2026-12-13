@@ -4,7 +4,7 @@ import { marked } from 'marked';
 import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
 import { useKanal, useTemaObjek, cocokKanal } from '../kanal.jsx';
 import { Tautan, pergi, useLokasi } from '../rute.jsx';
-import { idTahap, DialogKonfirmasi, KotakGalat, Kosong, Kerangka, Pegangan } from '../ui.jsx';
+import { idTahap, DialogKonfirmasi, KotakGalat, Kosong, Kerangka, Pegangan, Pisah } from '../ui.jsx';
 import SeriRencana from './SeriRencana.jsx';
 import PanelAgen from './Agen.jsx';
 import { MulaiIde, ObrolanIde, DokumenIde, useIde } from './Ide.jsx';
@@ -39,7 +39,7 @@ function statusVideoUtuh(s) {
   const v = s.videoUtuh;
   if (!v) return 'Tanpa video utuh';
   if (v.proyek) return v.usang.length ? 'Video utuh perlu render ulang' : 'Video utuh dibuat';
-  return `Video utuh: rencana · ${v.siap} dari ${v.total} render final`;
+  return `Video utuh: rencana, ${v.siap} dari ${v.total} render final`;
 }
 
 // ---------- daftar ----------
@@ -115,7 +115,7 @@ function DaftarSeri() {
                 {g.proyek.map((p) => (
                   <li key={p.slug}>
                     <span>
-                      <b>{cari(g.kanal)?.sebutanBagian || 'Part'} {p.nomor ?? '?'}</b> · <Tautan href={`/proyek/${p.slug}`}>{p.judul}</Tautan> <span className="pil-tahap">{p.tahap}</span>
+                      <b>{cari(g.kanal)?.sebutanBagian || 'Part'} {p.nomor ?? '?'}</b><Pisah /><Tautan href={`/proyek/${p.slug}`}>{p.judul}</Tautan> <span className="pil-tahap">{p.tahap}</span>
                     </span>
                   </li>
                 ))}
@@ -314,7 +314,7 @@ function FormSeri({ dari, idIde }) {
             {rencana.bagian.map((b) => (
               <li key={b.slug}>
                 <span className="kecil">
-                  {kanal?.sebutanBagian || 'Part'} {b.part} · <code>{b.slug}</code>
+                  {kanal?.sebutanBagian || 'Part'} {b.part}<Pisah /><code>{b.slug}</code>
                 </span>
               </li>
             ))}
@@ -570,7 +570,7 @@ function DetailSeri({ slug, agen }) {
             ) : (
               <>
                 <p className="kecil">
-                  Rencana · {v.siap} dari {v.total} {s.sebutanBagian} sudah render final
+                  Rencana<Pisah />{v.siap} dari {v.total} {s.sebutanBagian} sudah render final
                 </p>
                 <div>
                   <button type="button" className="utama" disabled={belumFinal > 0} onClick={async () => {

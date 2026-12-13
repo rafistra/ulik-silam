@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Penebang Tebu di Gerhana Total 1983 |
 | Slug | pov-penebang-tebu-gerhana-1983 |
-| Versi | v1 · 2026-11-07 |
+| Versi | v1, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Cepiring, Kendal |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,9 +39,9 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2 (tiga perempat dari belakang), 5 (dari belakang), 12 (siluet dari belakang), dan 15 (samping tiga perempat), sehingga wajahnya tidak pernah dominan. Adegan 8, 16, dan 17 tanpa "kamu".
 
-**Deskripsi tokoh baku · Penebang Tebu:** Penebang Tebu, a fictional Javanese sugarcane cutter of about 32 who works the fields of the Cepiring sugar mill in Kendal, on the north coast of Central Java, in June 1983. Lean, wiry build of medium height, deep sun-darkened brown skin, angular face with high cheekbones, dark brown narrow eyes with fine squint lines, straight black eyebrows, broad nose, a thin black moustache, short black hair cut close at the sides and flattened by his hat. A wide conical woven-bamboo caping hat with a cotton chin cord; a faded olive-khaki long-sleeved cotton work shirt with a pointed collar and two chest pockets, sleeves rolled to mid-forearm, over a worn off-white cotton singlet; a small faded red-and-white checked cotton towel draped around the neck; loose plain black cotton trousers cut just below the knee and held by a cloth cord; barefoot, with thick cracked soles. A heavy single-edged golok cane knife in a plain wooden sheath tied at the left hip with a cord. Calloused hands with small pale cane-leaf scratches, no jewelry. Quiet, watchful eyes and slightly stooped shoulders from long hours bent over the cane.
+**Deskripsi tokoh baku (Penebang Tebu):** Penebang Tebu, a fictional Javanese sugarcane cutter of about 32 who works the fields of the Cepiring sugar mill in Kendal, on the north coast of Central Java, in June 1983. Lean, wiry build of medium height, deep sun-darkened brown skin, angular face with high cheekbones, dark brown narrow eyes with fine squint lines, straight black eyebrows, broad nose, a thin black moustache, short black hair cut close at the sides and flattened by his hat. A wide conical woven-bamboo caping hat with a cotton chin cord; a faded olive-khaki long-sleeved cotton work shirt with a pointed collar and two chest pockets, sleeves rolled to mid-forearm, over a worn off-white cotton singlet; a small faded red-and-white checked cotton towel draped around the neck; loose plain black cotton trousers cut just below the knee and held by a cloth cord; barefoot, with thick cracked soles. A heavy single-edged golok cane knife in a plain wooden sheath tied at the left hip with a cord. Calloused hands with small pale cane-leaf scratches, no jewelry. Quiet, watchful eyes and slightly stooped shoulders from long hours bent over the cane.
 
-**Tangan baku · Babak 1–6:** Hands and forearms of a Javanese man in his early thirties: deep sun-darkened brown skin, lean ropy forearms, thick calluses across the palms and at the base of the fingers, several small pale healed nicks and scratches from sharp sugarcane leaves on the backs of the hands, short blunt nails with soil at the edges, long sleeves of a faded olive-khaki cotton work shirt rolled to mid-forearm with frayed cuffs, no rings, watch, bracelets or tattoos.
+**Tangan baku babak 1–6:** Hands and forearms of a Javanese man in his early thirties: deep sun-darkened brown skin, lean ropy forearms, thick calluses across the palms and at the base of the fingers, several small pale healed nicks and scratches from sharp sugarcane leaves on the backs of the hands, short blunt nails with soil at the edges, long sleeves of a faded olive-khaki cotton work shirt rolled to mid-forearm with frayed cuffs, no rings, watch, bracelets or tattoos.
 
 **Figuran:** mandor (adegan 3, kemeja khaki lengan pendek, peci, buku catatan), bapak "kamu" (adegan 6 dan 10, deskripsi yang sama disalin di kedua prompt: peci beludru hitam, baju hitam tanpa kerah, sarung kotak cokelat-hitam), istri dan ibu "kamu" (adegan 5), tetangga (adegan 4), petugas patroli dan warga (adegan 8), penebang lain (adegan 2, 3, 14, 15). Semua figuran beda usia dan perawakan, dan tidak memakai kemeja khaki-zaitun lengan panjang atau handuk kotak merah-putih milik "kamu". Bapak hanya tampil di dua adegan, jadi tidak diberi lembar karakter; deskripsinya disalin persis agar konsisten.
 
@@ -122,7 +122,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Penebang Tebu`. Ke
 
 ### Lembar karakter
 
-**Lembar karakter · Penebang Tebu**
+**Lembar karakter: Penebang Tebu**
 
 ```
 Character reference sheet of Penebang Tebu.
@@ -137,7 +137,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Kebun yang diliburkan
 
-**Adegan 1 · Narasi (0:00–0:10):** Kamu penebang tebu, dan hari ini pabrik gula meliburkanmu. Kata radio, sekali saja melirik langit... matamu bisa buta.
+**Narasi adegan 1 (0:00–0:10):** Kamu penebang tebu, dan hari ini pabrik gula meliburkanmu. Kata radio, sekali saja melirik langit... matamu bisa buta.
 
 ```
 The viewer is Penebang Tebu: the hands and forearms in the foreground match the first-person panel of the Penebang Tebu reference image.
@@ -151,7 +151,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:20):** Biasanya, pagi begini golokmu sudah menebas tebu. Lori menunggu di rel kecil. Hari ini, seribu tiga ratus penebang disuruh pulang.
+**Narasi adegan 2 (0:10–0:20):** Biasanya, pagi begini golokmu sudah menebas tebu. Lori menunggu di rel kecil. Hari ini, seribu tiga ratus penebang disuruh pulang.
 
 ```
 Same character as the Penebang Tebu reference image.
@@ -165,7 +165,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:30):** Kata mandor, pabrik rugi lima ratus ribu rupiah tiap jam. Tapi siapa berani membantah radio? Mulai jam sepuluh, langit menjadi larangan.
+**Narasi adegan 3 (0:20–0:30):** Kata mandor, pabrik rugi lima ratus ribu rupiah tiap jam. Tapi siapa berani membantah radio? Mulai jam sepuluh, langit menjadi larangan.
 
 ```
 The viewer is Penebang Tebu: the hands and forearms in the foreground match the first-person panel of the Penebang Tebu reference image.
@@ -182,7 +182,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Rumah yang disumpal
 
-**Adegan 4 · Narasi (0:30–0:40):** Kamu menyumpal genteng kaca dengan karung, seakan cahaya pun kini musuh. Radio terus mengulang dua kata: sinar tajam.
+**Narasi adegan 4 (0:30–0:40):** Kamu menyumpal genteng kaca dengan karung, seakan cahaya pun kini musuh. Radio terus mengulang dua kata: sinar tajam.
 
 ```
 The viewer is Penebang Tebu: the hands and forearms in the foreground match the first-person panel of the Penebang Tebu reference image.
@@ -196,7 +196,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:40–0:49):** Istrimu hamil tujuh bulan. Kata orang tua, ia harus bersembunyi di kolong amben, agar kandungannya luput dari Batara Kala.
+**Narasi adegan 5 (0:40–0:49):** Istrimu hamil tujuh bulan. Kata orang tua, ia harus bersembunyi di kolong amben, agar kandungannya luput dari Batara Kala.
 
 ```
 Same character as the Penebang Tebu reference image.
@@ -211,7 +211,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:49–0:59):** Bapakmu menyiapkan lesung dan alu. Ia tidak takut buta. Ia takut matahari ditelan... dan tak dimuntahkan lagi.
+**Narasi adegan 6 (0:49–0:59):** Bapakmu menyiapkan lesung dan alu. Ia tidak takut buta. Ia takut matahari ditelan... dan tak dimuntahkan lagi.
 
 ```
 The viewer is Penebang Tebu: the hands and forearms in the foreground match the first-person panel of the Penebang Tebu reference image.
@@ -227,7 +227,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Siang yang tergigit
 
-**Adegan 7 · Narasi (0:59–1:08):** Menjelang jam sepuluh, cahaya di lantai berubah bentuk. Bulatan sinar dari celah gedhek menjadi sabit-sabit kecil. Matahari mulai tergigit.
+**Narasi adegan 7 (0:59–1:08):** Menjelang jam sepuluh, cahaya di lantai berubah bentuk. Bulatan sinar dari celah gedhek menjadi sabit-sabit kecil. Matahari mulai tergigit.
 
 ```
 The viewer is Penebang Tebu: the hands and forearms in the foreground match the first-person panel of the Penebang Tebu reference image.
@@ -241,7 +241,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:08–1:16):** Di jalan desa, hanya patroli yang lewat. Seorang bocah yang mengintip ditarik ibunya masuk.
+**Narasi adegan 8 (1:08–1:16):** Di jalan desa, hanya patroli yang lewat. Seorang bocah yang mengintip ditarik ibunya masuk.
 
 ```
 Wide shot at eye level down an empty dusty village lane between bamboo fences and tiled houses in strangely pale late-morning light, a wide washed-out sky above the coconut palms.
@@ -254,7 +254,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:16–1:23):** Siang makin pucat. Udara mendadak diam. Lalu, menjelang setengah dua belas... siang padam.
+**Narasi adegan 9 (1:16–1:23):** Siang makin pucat. Udara mendadak diam. Lalu, menjelang setengah dua belas... siang padam.
 
 ```
 The viewer is Penebang Tebu: the hands and forearms in the foreground match the first-person panel of the Penebang Tebu reference image.
@@ -270,7 +270,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Tiga menit
 
-**Adegan 10 · Narasi (1:23–1:33):** Dalam hitungan detik, siang menjadi senja. Bapakmu menghantam lesung, kentongan menyahut dari rumah lain. Desa memaksa Batara Kala memuntahkan matahari.
+**Narasi adegan 10 (1:23–1:33):** Dalam hitungan detik, siang menjadi senja. Bapakmu menghantam lesung, kentongan menyahut dari rumah lain. Desa memaksa Batara Kala memuntahkan matahari.
 
 ```
 The viewer is Penebang Tebu: the hands and forearms in the foreground match the first-person panel of the Penebang Tebu reference image.
@@ -284,7 +284,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:33–1:42):** Radio bilang jangan. Tapi gelap di luar bukan gelap malam. Kamu membuka pintu sejengkal... dan menengadah.
+**Narasi adegan 11 (1:33–1:42):** Radio bilang jangan. Tapi gelap di luar bukan gelap malam. Kamu membuka pintu sejengkal... dan menengadah.
 
 ```
 The viewer is Penebang Tebu: the hands and forearms in the foreground match the first-person panel of the Penebang Tebu reference image.
@@ -298,7 +298,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:42–1:53):** Matahari menjadi bola hitam berbingkai cahaya putih. Langit merah di segala penjuru, dan Bintang Kejora menyala di siang hari.
+**Narasi adegan 12 (1:42–1:53):** Matahari menjadi bola hitam berbingkai cahaya putih. Langit merah di segala penjuru, dan Bintang Kejora menyala di siang hari.
 
 ```
 Same character as the Penebang Tebu reference image.
@@ -311,7 +311,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:53–2:03):** Sekitar tiga menit. Lalu sebutir cahaya menyala di tepinya, setajam berlian. Kamu memalingkan wajah... tapi apakah sudah terlambat?
+**Narasi adegan 13 (1:53–2:03):** Sekitar tiga menit. Lalu sebutir cahaya menyala di tepinya, setajam berlian. Kamu memalingkan wajah... tapi apakah sudah terlambat?
 
 ```
 The viewer is Penebang Tebu: the hands and forearms in the foreground match the first-person panel of the Penebang Tebu reference image.
@@ -327,7 +327,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Kabar buta
 
-**Adegan 14 · Narasi (2:03–2:11):** Esok paginya, kamu membuka mata pelan-pelan. Lori kembali berderak di kebun. Dan kamu masih bisa melihatnya.
+**Narasi adegan 14 (2:03–2:11):** Esok paginya, kamu membuka mata pelan-pelan. Lori kembali berderak di kebun. Dan kamu masih bisa melihatnya.
 
 ```
 The viewer is Penebang Tebu: the hands and forearms in the foreground match the first-person panel of the Penebang Tebu reference image.
@@ -341,7 +341,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:11–2:23):** Lalu kabar berembus: ratusan orang buta di Semarang. Belakangan, yang ke klinik mata kebanyakan cuma ketakutan. Jadi, siapa yang benar: radio, atau bapakmu?
+**Narasi adegan 15 (2:11–2:23):** Lalu kabar berembus: ratusan orang buta di Semarang. Belakangan, yang ke klinik mata kebanyakan cuma ketakutan. Jadi, siapa yang benar: radio, atau bapakmu?
 
 ```
 Same character as the Penebang Tebu reference image.
@@ -357,7 +357,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Mahkota matahari
 
-**Adegan 16 · Narasi (2:23–2:34):** Belakangan, astronom menegaskan: tiga menit yang paling ditakuti itu justru aman. Bahayanya sebelum dan sesudahnya: menatap sepotong matahari tanpa pelindung bisa merusak mata.
+**Narasi adegan 16 (2:23–2:34):** Belakangan, astronom menegaskan: tiga menit yang paling ditakuti itu justru aman. Bahayanya sebelum dan sesudahnya: menatap sepotong matahari tanpa pelindung bisa merusak mata.
 
 ```
 Wide shot at low eye level over the tops of a sugarcane field, a calm stylised sequence of the eclipse arching across a wide sky from left to right like a multiple-exposure photograph: several thin, blinding white crescent suns on each side with a harsh glare around them, and at the centre one black disc with a soft pearly white streamered corona glowing gently. No people.
@@ -368,7 +368,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:34–2:47):** Ada yang menyebut larangan itu kehati-hatian, ada yang menyebutnya ketakutan berlebihan. Kamu hanya ingat tiga menit... saat desamu memukul lesung, dan kamu melihat mahkota matahari.
+**Narasi adegan 17 (2:34–2:47):** Ada yang menyebut larangan itu kehati-hatian, ada yang menyebutnya ketakutan berlebihan. Kamu hanya ingat tiga menit... saat desamu memukul lesung, dan kamu melihat mahkota matahari.
 
 ```
 Medium shot at eye level, a quiet village yard at dusk many years later, a deepening blue sky above.
@@ -475,9 +475,9 @@ Karakter: 404
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Kebun yang berhenti | 1–2 | 1:05 | Pagi pesisir yang tertahan, ritme kerja yang terhenti, khidmat dan was-was |
-| 2 · Siang dimakan | 3–4 | 1:10 | Ganjil, menegang, gemuruh lesung, lalu hening takjub |
-| 3 · Mahkota matahari | 5–6 | 0:50 | Lega yang rapuh, reflektif, hangat di penutup |
+| 1: Kebun yang berhenti | 1–2 | 1:05 | Pagi pesisir yang tertahan, ritme kerja yang terhenti, khidmat dan was-was |
+| 2: Siang dimakan | 3–4 | 1:10 | Ganjil, menegang, gemuruh lesung, lalu hening takjub |
+| 3: Mahkota matahari | 5–6 | 0:50 | Lega yang rapuh, reflektif, hangat di penutup |
 
 **Cue 1**
 
@@ -722,6 +722,6 @@ Saran referensi: unggah foto World Railways no. 276 (lokomotif O&K di Cepiring, 
 
 ## Ide cadangan
 
-- sejarah · Gerhana 1983 · POV kamerawan TVRI yang menyiarkan gerhana secara langsung, satu-satunya orang yang disuruh menatap matahari, lewat lensa. Hook: "Seluruh negeri dilarang menengadah. Hanya kamu yang disuruh mengarahkan kamera ke matahari." Ditolak dulu karena kesaksian kru siaran 1983 belum ditemukan.
-- sejarah · Gerhana 1983 · POV dalang di desa Jawa Tengah yang memajukan pentas wayang semalam suntuk agar selesai sebelum gerhana, lalu menafsirkannya di depan penonton. Hook: "Wayangmu harus tamat sebelum matahari ditelan." Ditolak karena rinciannya hanya dari satu sumber (Keeler).
-- sejarah · Gerhana 1983 · POV mahasiswa astronomi yang kacamata gerhana buatannya disita polisi di jalan. Hook: "Kamu membuat kacamata agar orang bisa melihat dengan aman. Polisi menyitanya sebagai barang berbahaya." Ditolak karena penyitaan perorangan belum ditemukan rinciannya; berita penyitaan teropong (Suara Karya, lewat Antara) bisa menjadi titik awal.
+- sejarah, Gerhana 1983, POV kamerawan TVRI yang menyiarkan gerhana secara langsung, satu-satunya orang yang disuruh menatap matahari, lewat lensa. Hook: "Seluruh negeri dilarang menengadah. Hanya kamu yang disuruh mengarahkan kamera ke matahari." Ditolak dulu karena kesaksian kru siaran 1983 belum ditemukan.
+- sejarah, Gerhana 1983, POV dalang di desa Jawa Tengah yang memajukan pentas wayang semalam suntuk agar selesai sebelum gerhana, lalu menafsirkannya di depan penonton. Hook: "Wayangmu harus tamat sebelum matahari ditelan." Ditolak karena rinciannya hanya dari satu sumber (Keeler).
+- sejarah, Gerhana 1983, POV mahasiswa astronomi yang kacamata gerhana buatannya disita polisi di jalan. Hook: "Kamu membuat kacamata agar orang bisa melihat dengan aman. Polisi menyitanya sebagai barang berbahaya." Ditolak karena penyitaan perorangan belum ditemukan rinciannya; berita penyitaan teropong (Suara Karya, lewat Antara) bisa menjadi titik awal.

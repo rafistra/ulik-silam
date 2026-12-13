@@ -58,8 +58,8 @@ test('rencanaBagian: posisi dan label', () => {
 test('teksPenanda', () => {
   assert.equal(teksPenanda('Bagian', 'bab', 2, 5), 'Bagian 2 dari 5');
   assert.equal(teksPenanda('Episode', 'bab', 2, 3), 'Episode 2 dari 3');
-  assert.equal(teksPenanda('Bagian', 'sampul', 0, 5), 'Seri lengkap · 5 bagian');
-  assert.equal(teksPenanda('Episode', 'sampul', 0, 3), 'Seri lengkap · 3 episode');
+  assert.equal(teksPenanda('Bagian', 'sampul', 0, 5), 'Seri lengkap, 5 bagian');
+  assert.equal(teksPenanda('Episode', 'sampul', 0, 3), 'Seri lengkap, 3 episode');
 });
 
 test('periksaGabungan', () => {

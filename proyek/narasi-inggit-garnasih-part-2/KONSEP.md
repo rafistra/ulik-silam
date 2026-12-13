@@ -13,13 +13,13 @@
 | Jumlah ilustrasi | 21 (18 adegan + 3 lembar baru: Inggit Garnasih (1930-an), lembar rujukan Rumah Pengasingan Ende dan Rumah Pengasingan Bengkulu); lembar Soekarno (1920-an) dipakai ulang dari Part 1 |
 | Lapisan | Sejarah |
 | Latar | Ende dan Bengkulu, masa Hindia Belanda |
-| Format | Narasi · pencerita · Part 2 dari 3 |
+| Format | Narasi, pencerita, Part 2 dari 3 |
 | Kadar dramatis | Bebas (tanpa dialog karangan; kutipan hanya yang tercatat) |
 | Premis | Ikut suaminya ke pembuangan, Inggit kehilangan ibunya di Ende, lalu di Bengkulu menyaksikan rumah tangganya mulai retak. |
 | Sudut cerita | Dari sudut Inggit: apa saja yang ia korbankan karena memilih ikut ke pembuangan, dibuktikan lewat kenangan Soekarno sendiri dan kajian sejarah |
 | Dipilih karena | Peta seri dari brief yang disetujui; Rafi memilih opsi 1(a): Fatmawati tampil sebagai fakta datar dari kenangan Soekarno, termasuk pamitan 1942, dan hanya digambar dari jauh |
 | Asumsi | Klaim yang hanya bersumber dari otobiografi Soekarno dipakai dengan penanda "kenang Soekarno" (seperti Part 1). "Toneel" dibaca "tonil" di narasi; ejaan aslinya dipasang di subtitle (2B). Tanggal tiba di Ende dan pindah ke Bengkulu berbeda antarsumber, jadi hanya tahun yang disebut |
-| Versi | v2.1 · 2026-12-13 (v1.1: kartu Ulikan dan teks "Bersambung" menyambung ke pembuka Part 3; v2: diperpanjang ke ±2:50 sesuai keputusan seri, 18 adegan: Ende yang menjauhi mereka, lima hari tidur Ibu Amsi, kaki Inggit di pelarian; v2.1: Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 9, 10, 11, 12, 14, 16, 18)) |
+| Versi | v2.1, 2026-12-13 (v1.1: kartu Ulikan dan teks "Bersambung" menyambung ke pembuka Part 3; v2: diperpanjang ke ±2:50 sesuai keputusan seri, 18 adegan: Ende yang menjauhi mereka, lima hari tidur Ibu Amsi, kaki Inggit di pelarian; v2.1: Kata ganti "ia" dan "-nya" yang rujukannya ambigu diganti nama tokoh (adegan 9, 10, 11, 12, 14, 16, 18)) |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -94,14 +94,14 @@ Perkiraan durasi (v2): 288 kata, 18 adegan; pembaca KONSEP memperkirakan narasi 
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0:00–0:11 | B. Close-up dari samping, sedikit dari atas; pekuburan kampung di Ende, Flores, Oktober 1935, sore mendung; dua tangan lelaki memahat dan mengasah sebongkah batu kali pipih menjadi nisan; gerak pelan dan tekun, buku jari memutih; tidak ada orang lain di bingkai; pahat besi, palu kayu, batu kali kelabu yang pipih, tanpa tulisan di batu; latar depan serpih batu, tengah tangan dan batu, belakang gundukan tanah merah dan semak hutan, cahaya kelabu dari kiri, debu batu beterbangan | [sad] Dengan tangannya sendiri, Soekarno memahat nisan dari batu kali. [whispers] Untuk seorang ibu yang ikut ke pembuangan... dan tak pernah pulang. | Part 2 · Makam di Ende | Narator pelan dan berat |
+| 1 | 0:00–0:11 | B. Close-up dari samping, sedikit dari atas; pekuburan kampung di Ende, Flores, Oktober 1935, sore mendung; dua tangan lelaki memahat dan mengasah sebongkah batu kali pipih menjadi nisan; gerak pelan dan tekun, buku jari memutih; tidak ada orang lain di bingkai; pahat besi, palu kayu, batu kali kelabu yang pipih, tanpa tulisan di batu; latar depan serpih batu, tengah tangan dan batu, belakang gundukan tanah merah dan semak hutan, cahaya kelabu dari kiri, debu batu beterbangan | [sad] Dengan tangannya sendiri, Soekarno memahat nisan dari batu kali. [whispers] Untuk seorang ibu yang ikut ke pembuangan... dan tak pernah pulang. | Part 2: Makam di Ende | Narator pelan dan berat |
 | 2 | 0:11–0:21 | B. Sedang dari belakang, setinggi mata; makam baru di pekuburan kampung Ende, 1935, sore; Inggit bersimpuh di samping makam berdinding bata, satu tangan menyentuh nisan batu; bahu turun tapi punggung tetap tegak, wajah tidak terlihat; beberapa pelayat kampung berdiri agak jauh, menunduk; makam berdinding bata rendah dengan nisan batu kali, pelayat berkebaya dan bersarung polos; latar depan rumput liar, tengah Inggit dan makam, belakang jalan setapak sempit di tengah hutan, cahaya senja redup menembus pepohonan, daun kering tertiup angin | [serious] Begitu Soekarno mengenangnya. [calm] Ibu itu Ibu Amsi... ibunda Inggit Garnasih, istri yang dulu menyambut Soekarno keluar dari Sukamiskin. | - | Menyebut nama dengan lembut |
 
 ### Babak 2: Ujung Dunia
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 3 | 0:21–0:29 | B. Lebar, sudut tinggi dari laut; pelabuhan Ende, Flores, 1934, siang terik; sebuah sekoci membawa rombongan kecil dari kapal uap yang membuang sauh ke dermaga; Soekarno berdiri di haluan, Inggit duduk tegak memegang tangan seorang gadis kecil, seorang perempuan tua di sampingnya; dua reserse berpakaian sipil dan para pendayung lokal; kapal uap penumpang kecil bercerobong satu, dermaga kayu sederhana; latar depan air biru-hijau dan buih dayung, tengah sekoci, belakang dermaga, rumah-rumah beratap rendah, dan bukit hijau, cahaya matahari keras dari atas, camar melintas | [calm] Tahun 1934, Soekarno dibuang ke Ende, Flores. [serious] Inggit ikut... bersama ibunya dan anak angkat mereka. | Ende, Flores · 1934 | Datar, sedikit getir |
+| 3 | 0:21–0:29 | B. Lebar, sudut tinggi dari laut; pelabuhan Ende, Flores, 1934, siang terik; sebuah sekoci membawa rombongan kecil dari kapal uap yang membuang sauh ke dermaga; Soekarno berdiri di haluan, Inggit duduk tegak memegang tangan seorang gadis kecil, seorang perempuan tua di sampingnya; dua reserse berpakaian sipil dan para pendayung lokal; kapal uap penumpang kecil bercerobong satu, dermaga kayu sederhana; latar depan air biru-hijau dan buih dayung, tengah sekoci, belakang dermaga, rumah-rumah beratap rendah, dan bukit hijau, cahaya matahari keras dari atas, camar melintas | [calm] Tahun 1934, Soekarno dibuang ke Ende, Flores. [serious] Inggit ikut... bersama ibunya dan anak angkat mereka. | Ende, Flores, 1934 | Datar, sedikit getir |
 | 4 | 0:29–0:36 | B. Sedang, setinggi mata; dalam rumah pengasingan di Ende, 1934, malam pertama; Inggit berdiri di tengah ruang yang kosong dan gelap, mengangkat lampu minyak, menatap sekeliling; alis berkerut, bibir setengah terbuka seperti bertanya; Soekarno di belakangnya membuka keranjang berisi buku; dinding bata berplester pucat, lantai semen, tiang kayu, nyaris tanpa perabot (lembar rujukan Rumah Pengasingan Ende); latar depan keranjang buku, tengah Inggit dengan lampu, belakang Soekarno dan dinding polos, satu-satunya cahaya dari lampu minyak, bayangan memanjang | [calm] Kampung nelayan, kenang Soekarno, tanpa listrik. [curious] Malam pertama, Inggit bertanya: "Kenapa di sini?" | - | Kutipan dibaca pelan, heran |
 | 5 | 0:36–0:45 | B. Close-up tiga perempat; beranda kecil rumah pengasingan Ende, 1934, sore; Inggit menjahit sehelai kebaya di pangkuan lalu mengangkat pandangan ke arah suaminya di luar bingkai; mata sendu tapi bibir tertahan, tanpa air mata; tidak ada orang lain; jarum, benang, dan kain kebaya polos setengah jadi, tiang kayu beranda; latar depan kain di pangkuan, tengah wajah Inggit, belakang halaman kering dan pohon pisang, cahaya sore hangat dari samping, benang tipis berkilat | [sad] Inggit tak pernah mengeluh, tulis Soekarno. [whispers] "Setiap kali Inggit memandangku... setetes darah menitik dari uratnya." | - | Kutipan berbisik |
 | 6 | 0:45–0:54 | B. Sedang-lebar, setinggi mata; jalan kampung di Ende, 1934, siang terik; Inggit dan Soekarno berjalan berdampingan di jalan tanah; Inggit melirik ke pintu yang sedang ditutup, alis sedikit berkerut, bibir terkatup, tangan meremas ujung selendang; seorang perempuan kampung menutup pintu sambil memalingkan wajah, dua lelaki di bangku warung menoleh ke arah lain, satu bangkit pergi; rumah-rumah rendah, pagar bambu, pohon kelapa, warung kayu sederhana; latar depan pagar bambu dan pintu yang menutup, tengah Inggit dan Soekarno, belakang warung dan rumah-rumah, cahaya siang keras, debu terangkat di kaki mereka | [serious] Di Ende, kenang Soekarno, orang-orang menjauhi mereka. [whispers] Kata Inggit lirih: "Rakyat biasa pun menyingkir dari kita." | - | Datar, lalu lirih |
@@ -113,7 +113,7 @@ Perkiraan durasi (v2): 288 kata, 18 adegan; pembaca KONSEP memperkirakan narasi 
 | 7 | 0:54–1:02 | B. Lebar, sedikit dari bawah; halaman di Ende, pertengahan 1930-an, malam terang bulan; sekelompok pemain sandiwara lelaki berlatih di bawah pohon besar, satu mengangkat tangan berdeklamasi; Soekarno memberi aba-aba sambil memegang naskah; para pemain bersemangat, beberapa tertawa; Inggit dan seorang perempuan tua di tepi bingkai menata kostum dan nampan makanan, wajah kecil dan jauh; pemain berkemeja, bersarung, dan berikat kepala sederhana, kostum kain terlipat dan naskah tulisan tangan; latar depan akar pohon dan kostum terlipat, tengah para pemain, belakang rumah-rumah kampung, cahaya bulan kebiruan dan satu lentera | [curious] Di sana Soekarno mendirikan sandiwara, Tonil Kelimutu. [calm] Menurut sejarawan Flores, Inggit dan ibunya ikut membantu. | Toneel Kelimutu | Sedikit hidup, lalu hangat |
 | 8 | 1:02–1:09 | B. Sedang, sedikit dari atas; kamar rumah pengasingan Ende, Oktober 1935, malam; Ibu Amsi, perempuan tua bertubuh kecil berambut putih, terbaring tertidur di dipan dengan kepala di pangkuan Soekarno; wajahnya tenang, mata terpejam; Soekarno menunduk menatapnya dengan cemas, Inggit duduk di sisi dipan menggenggam tangan ibunya dengan dua tangan, mata merah; meja kecil dengan lampu minyak dan cangkir air yang tak tersentuh, kelambu tersingkap (lembar rujukan Rumah Pengasingan Ende); latar depan meja dan lampu, tengah ketiganya, belakang dinding berplester pucat, satu lampu minyak, nyala bergetar | [sad] Kenang Soekarno, suatu malam Ibu Amsi tertidur... dan lima hari tak bangun lagi. | - | Pelan, berat |
 | 9 | 1:09–1:16 | B. Lebar dari belakang, setinggi mata; jalan setapak sempit menembus hutan menuju pekuburan kampung Ende, Oktober 1935, siang mendung; beberapa lelaki mengusung keranda, Soekarno di depan memikul ujungnya; Inggit berjalan di belakang keranda, wajah tidak terlihat, kepala tertunduk; segelintir warga kampung mengikuti; keranda kayu sederhana berselubung kain polos, pengusung bersarung dan berkopiah; latar depan semak dan akar, tengah iring-iringan, belakang pepohonan rapat dan langit kelabu, cahaya pucat menembus daun, ujung kain penutup keranda bergerak | [sad] Pagi 12 Oktober 1935, Ibu Amsi wafat di pangkuan Soekarno. [whispers] Inggit kehilangan ibunya... di tanah buangan. | - | Berat, hampir berbisik |
-| 10 | 1:16–1:24 | B. Sedang dari atas; kamar rumah pengasingan Ende, 1938, siang; Soekarno terbaring lemah di dipan berkelambu, menggigil di balik selimut; mata setengah terpejam, bibir pucat; Inggit duduk di sisinya memeras kain kompres di baskom, menatap wajahnya dengan cemas; kelambu putih, baskom logam, dipan kayu (lembar rujukan Rumah Pengasingan Ende); latar depan baskom dan kain, tengah Soekarno dan Inggit, belakang jendela kayu setengah tertutup, cahaya siang redup lewat celah, kelambu bergerak pelan | [tense] Lalu malaria nyaris merenggut nyawa Soekarno. [serious] Thamrin memprotes, dan tahun 1938 Soekarno dipindah ke Bengkulu. | Bengkulu · 1938 | Tegang lalu lega tipis |
+| 10 | 1:16–1:24 | B. Sedang dari atas; kamar rumah pengasingan Ende, 1938, siang; Soekarno terbaring lemah di dipan berkelambu, menggigil di balik selimut; mata setengah terpejam, bibir pucat; Inggit duduk di sisinya memeras kain kompres di baskom, menatap wajahnya dengan cemas; kelambu putih, baskom logam, dipan kayu (lembar rujukan Rumah Pengasingan Ende); latar depan baskom dan kain, tengah Soekarno dan Inggit, belakang jendela kayu setengah tertutup, cahaya siang redup lewat celah, kelambu bergerak pelan | [tense] Lalu malaria nyaris merenggut nyawa Soekarno. [serious] Thamrin memprotes, dan tahun 1938 Soekarno dipindah ke Bengkulu. | Bengkulu, 1938 | Tegang lalu lega tipis |
 
 ### Babak 4: Rumah di Bengkulu
 
@@ -139,7 +139,7 @@ Cara pakai: pakai lagi gambar lembar **Soekarno (1920-an)** dari Part 1. Buat ti
 
 ### Lembar karakter
 
-**Lembar karakter · Inggit Garnasih (1930-an)**
+**Lembar karakter: Inggit Garnasih (1930-an)**
 
 ```
 Character reference sheet of Inggit Garnasih (1930-an).
@@ -154,9 +154,9 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-Foto rujukan: [Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)](https://commons.wikimedia.org/wiki/File:Koleksi_Foto_Inggit_Garnasih_(umur_25_%26_70_tahun).jpg) · domain publik (Disparbud Jawa Barat) · bentuk wajah dan tatanan rambut
+Foto rujukan: [Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)](https://commons.wikimedia.org/wiki/File:Koleksi_Foto_Inggit_Garnasih_(umur_25_%26_70_tahun).jpg); domain publik (Disparbud Jawa Barat); bentuk wajah dan tatanan rambut
 
-**Lembar karakter · Rumah Pengasingan Ende**
+**Lembar karakter: Rumah Pengasingan Ende**
 
 ```
 Reference sheet of Rumah Pengasingan Ende.
@@ -169,7 +169,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Rumah Pengasingan Bengkulu**
+**Lembar karakter: Rumah Pengasingan Bengkulu**
 
 ```
 Reference sheet of Rumah Pengasingan Bengkulu.
@@ -182,7 +182,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Soekarno (1920-an)**: pakai gambar lembar dari Part 1. Prompt lengkapnya ada di `proyek/narasi-inggit-garnasih-part-1/KONSEP.md` dan tidak perlu dibuat ulang.
+**Lembar karakter: Soekarno (1920-an)**: pakai gambar lembar dari Part 1. Prompt lengkapnya ada di `proyek/narasi-inggit-garnasih-part-1/KONSEP.md` dan tidak perlu dibuat ulang.
 
 ```
 Character reference sheet of Soekarno (1920-an).
@@ -197,7 +197,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Nisan dari Batu Kali
 
-**Adegan 1 · Narasi (0:00–0:11):** Dengan tangannya sendiri, Soekarno memahat nisan dari batu kali. Untuk seorang ibu yang ikut ke pembuangan... dan tak pernah pulang.
+**Narasi adegan 1 (0:00–0:11):** Dengan tangannya sendiri, Soekarno memahat nisan dari batu kali. Untuk seorang ibu yang ikut ke pembuangan... dan tak pernah pulang.
 
 ```
 Close-up from the side and slightly above, in a small village cemetery in Ende, Flores, in October 1935, on an overcast afternoon. Foreground: chips and grey dust of river stone scattered on red earth. Middle ground: a man's two hands, light-brown and sinewy, holding an iron chisel and a wooden mallet, slowly carving and smoothing a flat grey river stone into a simple headstone; the knuckles pale with effort, the movement patient and careful; only his hands and the rolled cuffs of a plain white shirt are visible, no face. The stone carries no letters or symbols. Background: a mound of fresh red earth and dark green forest undergrowth. No other people. Grey light falls from the left, and fine stone dust drifts upward.
@@ -208,7 +208,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 1:** Hook: gerak pahat menarik mata di detik pertama. Durasi: adegan ±10,9 dtk, klip 8 dtk; frame terakhir ditahan ±2,9 dtk.
+**Gerak klip adegan 1:** Hook: gerak pahat menarik mata di detik pertama. Durasi: adegan ±10,9 dtk, klip 8 dtk; frame terakhir ditahan ±2,9 dtk.
 
 ```
 The mallet taps the chisel twice and a small puff of grey stone dust lifts and drifts away; the hands pause, then smooth the stone surface with a thumb. Static camera with a very slight push-in toward the stone.
@@ -216,7 +216,7 @@ An 8-second clip: slow, continuous motion, with the key movement in the first 2 
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 2 · Narasi (0:11–0:21):** Begitu Soekarno mengenangnya. Ibu itu Ibu Amsi... ibunda Inggit Garnasih, istri yang dulu menyambut Soekarno keluar dari Sukamiskin.
+**Narasi adegan 2 (0:11–0:21):** Begitu Soekarno mengenangnya. Ibu itu Ibu Amsi... ibunda Inggit Garnasih, istri yang dulu menyambut Soekarno keluar dari Sukamiskin.
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
@@ -230,7 +230,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Ujung Dunia
 
-**Adegan 3 · Narasi (0:21–0:29):** Tahun 1934, Soekarno dibuang ke Ende, Flores. Inggit ikut... bersama ibunya dan anak angkat mereka.
+**Narasi adegan 3 (0:21–0:29):** Tahun 1934, Soekarno dibuang ke Ende, Flores. Inggit ikut... bersama ibunya dan anak angkat mereka.
 
 ```
 Same character as the Soekarno (1920-an) reference image, now in his early thirties.
@@ -243,7 +243,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:29–0:36):** Kampung nelayan, kenang Soekarno, tanpa listrik. Malam pertama, Inggit bertanya: "Kenapa di sini?"
+**Narasi adegan 4 (0:29–0:36):** Kampung nelayan, kenang Soekarno, tanpa listrik. Malam pertama, Inggit bertanya: "Kenapa di sini?"
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
@@ -257,7 +257,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:36–0:45):** Inggit tak pernah mengeluh, tulis Soekarno. "Setiap kali Inggit memandangku... setetes darah menitik dari uratnya."
+**Narasi adegan 5 (0:36–0:45):** Inggit tak pernah mengeluh, tulis Soekarno. "Setiap kali Inggit memandangku... setetes darah menitik dari uratnya."
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
@@ -270,7 +270,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:45–0:54):** Di Ende, kenang Soekarno, orang-orang menjauhi mereka. Kata Inggit lirih: "Rakyat biasa pun menyingkir dari kita."
+**Narasi adegan 6 (0:45–0:54):** Di Ende, kenang Soekarno, orang-orang menjauhi mereka. Kata Inggit lirih: "Rakyat biasa pun menyingkir dari kita."
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
@@ -285,7 +285,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Panggung dan Makam
 
-**Adegan 7 · Narasi (0:54–1:02):** Di sana Soekarno mendirikan sandiwara, Tonil Kelimutu. Menurut sejarawan Flores, Inggit dan ibunya ikut membantu.
+**Narasi adegan 7 (0:54–1:02):** Di sana Soekarno mendirikan sandiwara, Tonil Kelimutu. Menurut sejarawan Flores, Inggit dan ibunya ikut membantu.
 
 ```
 Same character as the Soekarno (1920-an) reference image, now in his early thirties, in a plain white shirt and black velvet peci.
@@ -298,7 +298,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:02–1:09):** Kenang Soekarno, suatu malam Ibu Amsi tertidur... dan lima hari tak bangun lagi.
+**Narasi adegan 8 (1:02–1:09):** Kenang Soekarno, suatu malam Ibu Amsi tertidur... dan lima hari tak bangun lagi.
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
@@ -312,7 +312,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:09–1:16):** Pagi 12 Oktober 1935, Ibu Amsi wafat di pangkuan Soekarno. Inggit kehilangan ibunya... di tanah buangan.
+**Narasi adegan 9 (1:09–1:16):** Pagi 12 Oktober 1935, Ibu Amsi wafat di pangkuan Soekarno. Inggit kehilangan ibunya... di tanah buangan.
 
 ```
 Same character as the Soekarno (1920-an) reference image, now in his early thirties, in a plain white shirt, sarong and black velvet peci.
@@ -325,7 +325,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:16–1:24):** Lalu malaria nyaris merenggut nyawa Soekarno. Thamrin memprotes, dan tahun 1938 Soekarno dipindah ke Bengkulu.
+**Narasi adegan 10 (1:16–1:24):** Lalu malaria nyaris merenggut nyawa Soekarno. Thamrin memprotes, dan tahun 1938 Soekarno dipindah ke Bengkulu.
 
 ```
 Same character as the Soekarno (1920-an) reference image, now in his mid-thirties, without peci, in a plain white undershirt.
@@ -341,7 +341,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Rumah di Bengkulu
 
-**Adegan 11 · Narasi (1:24–1:32):** Di Bengkulu, tokoh Muhammadiyah Hassan Din meminta Soekarno mengajar. Salah satu muridnya: putri Hassan Din, Fatmawati.
+**Narasi adegan 11 (1:24–1:32):** Di Bengkulu, tokoh Muhammadiyah Hassan Din meminta Soekarno mengajar. Salah satu muridnya: putri Hassan Din, Fatmawati.
 
 ```
 Same character as the Soekarno (1920-an) reference image, now in his late thirties, in a white jacket without tie and black velvet peci.
@@ -353,7 +353,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:32–1:41):** Fatmawati yang masih remaja tinggal di rumah mereka untuk bersekolah. Bagi Soekarno, kenangnya, Fatmawati seperti anak sendiri.
+**Narasi adegan 12 (1:32–1:41):** Fatmawati yang masih remaja tinggal di rumah mereka untuk bersekolah. Bagi Soekarno, kenangnya, Fatmawati seperti anak sendiri.
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
@@ -366,7 +366,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:41–1:52):** Tapi Inggit melihat yang lain. Kenang Soekarno, Inggit berkata terus terang: ada cinta tumbuh di rumah ini.
+**Narasi adegan 13 (1:41–1:52):** Tapi Inggit melihat yang lain. Kenang Soekarno, Inggit berkata terus terang: ada cinta tumbuh di rumah ini.
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
@@ -379,7 +379,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 13:** Momen hening dan puncak emosi; gerak kecil menahan penonton di adegan paling sunyi. Durasi: adegan ±10,6 dtk, klip 8 dtk; frame terakhir ditahan ±2,6 dtk.
+**Gerak klip adegan 13:** Momen hening dan puncak emosi; gerak kecil menahan penonton di adegan paling sunyi. Durasi: adegan ±10,6 dtk, klip 8 dtk; frame terakhir ditahan ±2,6 dtk.
 
 ```
 The yellow light from the next room flickers softly across her face; her fingers tighten slowly on the door frame and her eyes glisten as she draws one slow breath. Very slow camera push-in toward her face.
@@ -387,7 +387,7 @@ An 8-second clip: slow, even motion throughout, with the key movement in the fir
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 14 · Narasi (1:52–2:02):** Soekarno ingin anak... dan Inggit tak bisa melahirkan. Padahal Soekarno sendiri berkata: "Selama ini kau jadi tulang punggungku."
+**Narasi adegan 14 (1:52–2:02):** Soekarno ingin anak... dan Inggit tak bisa melahirkan. Padahal Soekarno sendiri berkata: "Selama ini kau jadi tulang punggungku."
 
 ```
 Same character as the Soekarno (1920-an) reference image, now in his late thirties, in a plain white shirt without peci.
@@ -403,7 +403,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Malam Pelarian
 
-**Adegan 15 · Narasi (2:02–2:11):** Tahun 1942, Jepang mendarat di Sumatra. Belanda membakar persediaan bensin... dan mengungsikan Soekarno dan Inggit ke arah Padang.
+**Narasi adegan 15 (2:02–2:11):** Tahun 1942, Jepang mendarat di Sumatra. Belanda membakar persediaan bensin... dan mengungsikan Soekarno dan Inggit ke arah Padang.
 
 ```
 Same character as the Soekarno (1920-an) reference image, now in his early forties, in a white shirt and black velvet peci.
@@ -416,7 +416,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:11–2:18):** Dari Muko-Muko, perjalanan berlanjut dengan gerobak sapi. Inggit tetap di sisi Soekarno.
+**Narasi adegan 16 (2:11–2:18):** Dari Muko-Muko, perjalanan berlanjut dengan gerobak sapi. Inggit tetap di sisi Soekarno.
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
@@ -429,7 +429,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:18–2:29):** Inggit hanya bersandal terbuka, kenang Soekarno... kakinya lecet dan bengkak. Malam itu di pondok tengah hutan, ia tidur berbantal paha suaminya.
+**Narasi adegan 17 (2:18–2:29):** Inggit hanya bersandal terbuka, kenang Soekarno... kakinya lecet dan bengkak. Malam itu di pondok tengah hutan, ia tidur berbantal paha suaminya.
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image.
@@ -442,7 +442,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 18 · Narasi (2:29–2:38):** Soekarno mengenang, sebelum berangkat ia sempat pamit lima menit... kepada Fatmawati, yang tetap tinggal di Bengkulu.
+**Narasi adegan 18 (2:29–2:38):** Soekarno mengenang, sebelum berangkat ia sempat pamit lima menit... kepada Fatmawati, yang tetap tinggal di Bengkulu.
 
 ```
 Same character as the Soekarno (1920-an) reference image, now in his early forties, in a white shirt and black velvet peci.
@@ -454,7 +454,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 18:** Penutup yang menggantung; gerak lambat berlanjut di bawah kartu Ulikan. Durasi: adegan ±12,5 dtk (termasuk 3,5 dtk kartu), klip 8 dtk; frame terakhir ditahan ±4,5 dtk.
+**Gerak klip adegan 18:** Penutup yang menggantung; gerak lambat berlanjut di bawah kartu Ulikan. Durasi: adegan ±12,5 dtk (termasuk 3,5 dtk kartu), klip 8 dtk; frame terakhir ditahan ±4,5 dtk.
 
 ```
 The hanging lamp sways gently and its yellow light shifts across the steps; the silhouettes inside stay still while his outstretched hand lowers slowly. Very slow camera push-in toward the doorway.
@@ -553,9 +553,9 @@ Karakter: 567
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Nisan dan Ujung Dunia | 1–2 | 1:00 | Duka yang sunyi, lalu asing dan sendu |
-| 2 · Panggung dan Rumah | 3–4 | 1:15 | Hidup sebentar, berduka, lalu hangat yang pelan-pelan retak; nyaris hening di adegan 13 |
-| 3 · Malam Pelarian | 5 | 0:45 | Genting dan terburu, lalu menggantung dan terputus |
+| 1: Nisan dan Ujung Dunia | 1–2 | 1:00 | Duka yang sunyi, lalu asing dan sendu |
+| 2: Panggung dan Rumah | 3–4 | 1:15 | Hidup sebentar, berduka, lalu hangat yang pelan-pelan retak; nyaris hening di adegan 13 |
+| 3: Malam Pelarian | 5 | 0:45 | Genting dan terburu, lalu menggantung dan terputus |
 
 Durasi target (dihitung skrip, v2): babak 1–2 = 54 dtk + 5 → 1:00; babak 3–4 = 68 dtk + 5 → 1:15; babak 5 = 36 dtk + 3,5 dtk kartu + 5 → 0:45; dibulatkan ke atas ke kelipatan 5 dtk.
 
@@ -614,7 +614,7 @@ Volume SFX di bawah narasi. Ledakan di adegan 15 jauh dan teredam; tidak ada bun
 - Narasi membaca "Tonil" agar lafalnya benar; subtitle dan teks layar adegan 7 memakai ejaan asli "Toneel Kelimutu".
 - Teks layar ditulis dengan EYD sekarang; kutipan di narasi juga memakai ejaan modern (aslinya "Kenapa, ja? Kenapa disini?" dan "menitik dari uratnja" di Adams).
 - Kata kunci subtitle: Inggit Garnasih, Ibu Amsi, Ende, Flores, Tonil Kelimutu, malaria, Thamrin, Bengkulu, Hassan Din, Fatmawati, 1942, Muko-Muko.
-- Teks layar adegan 1 "Part 2 · Makam di Ende" tampil di awal sebagai penanda seri; teks layar adegan 18 "Bersambung ke Part 3" tampil di detik terakhir sebelum kartu Ulikan.
+- Teks layar adegan 1 "Part 2: Makam di Ende" tampil di awal sebagai penanda seri; teks layar adegan 18 "Bersambung ke Part 3" tampil di detik terakhir sebelum kartu Ulikan.
 
 ## Kartu Ulikan
 
@@ -709,7 +709,7 @@ Sumber utama yang dibuka:
 | 32 | Inggit tetap di sisinya | 16 | Terverifikasi | Adams hlm. 86 (A): Inggit di rombongan; ia kaget saat diminta berjalan kaki | Hasjim Ning (A lewat media): Inggit ikut sampai Bukittinggi | - | - |
 | 33 | Sebelum berangkat Soekarno sempat pamit lima menit kepada Fatmawati | 18 | 1 sumber | Adams hlm. 86 (A): "dalam waktu lima menit aku menjelundup kerumah paman Fatmawati" | Jakarta Post 2014 (D): ia menggenggam tangan Fatmawati saat pamit | - | Penanda "Soekarno mengenang" (v2.1) |
 | 34 | Fatmawati tetap tinggal di Bengkulu | 18 | Terverifikasi | Adams hlm. 86 (A) | Safitri & Musa hlm. 112–113 (B): keluarga Fatmawati menyimpan 8 peti buku Soekarno di Bengkulu; menikah lewat wakil Juni 1943 | - | Merdeka 2020 (D): Fatmawati diantar ke Jakarta 1 Juni 1943 |
-| 35 | Teks layar "Ende, Flores · 1934", "Bengkulu · 1938", "1942", "Muko-Muko", "Toneel Kelimutu" | 3, 7, 10, 15, 16 | Terverifikasi | Lihat #6, 12, 17, 28, 31 | - | - | - |
+| 35 | Teks layar "Ende, Flores, 1934", "Bengkulu, 1938", "1942", "Muko-Muko", "Toneel Kelimutu" | 3, 7, 10, 15, 16 | Terverifikasi | Lihat #6, 12, 17, 28, 31 | - | - | - |
 | 36 | Tanggal tiba di Bengkulu (9 Mei 1938) dan tanggal meninggalkan Ende (18 Oktober 1938) | (tidak dipakai) | Diperdebatkan | Naredi dkk. hlm. 96 (B, ANRI): 9 Mei 1938 | Warta Ekonomi/VOI (D, pidato Puan Maharani): 14 Januari 1934–18 Oktober 1938 | - | Saling bertentangan; Adams: kabar Februari 1938 |
 | 37 | Permintaan Soekarno untuk beristri kedua dan jawaban Inggit "Aku minta cerai" | (disimpan untuk Part 3) | 1 sumber | Adams hlm. 82 (A) | Tirto 2020 (D): menempatkan permintaan itu di Jakarta, 1942–1943 | - | Waktunya diperdebatkan (Bengkulu menurut Adams, Jakarta menurut Tirto). Inti Part 3 |
 | 38 | Soekarno berjualan kain kiriman Bandung untuk komisi 10% | (tidak dipakai) | 1 sumber | Adams hlm. 74 (A) | VOI (D, pidato Puan) | - | Menarik, tetapi bukan tentang Inggit |
@@ -788,9 +788,9 @@ Foto Inggit dan Soekarno masa 1930-an yang bisa dibuka hitam-putih, jadi semua w
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1 · Telur Berlubang Jarum | 1921–1933 | Bagaimana seorang ibu kos menjaga Soekarno dan gerakannya tetap hidup saat ia dikurung? | Soekarno bebas 31 Desember 1931; Agustus 1933 ditangkap lagi, Inggit ikut ke pembuangan | disetujui (v3.1 · 2026-12-13) |
-| 2 · Makam di Ende | 1934–1942 | Berapa harga yang ia bayar untuk ikut ke pembuangan? | Jepang datang; mereka meninggalkan Bengkulu, Fatmawati tetap di sana | disetujui (v2 · 2026-12-13) |
-| 3 · Gerbang yang Tak Ia Masuki | 1942–1984, epilog 2026 | Mengapa ia memilih pergi tepat sebelum kemerdekaan? | Inggit wafat 1984; gelar pahlawan nasional masih tertunda | disetujui (v3 · 2026-12-13) |
+| 1: Telur Berlubang Jarum | 1921–1933 | Bagaimana seorang ibu kos menjaga Soekarno dan gerakannya tetap hidup saat ia dikurung? | Soekarno bebas 31 Desember 1931; Agustus 1933 ditangkap lagi, Inggit ikut ke pembuangan | disetujui (v3.1, 2026-12-13) |
+| 2: Makam di Ende | 1934–1942 | Berapa harga yang ia bayar untuk ikut ke pembuangan? | Jepang datang; mereka meninggalkan Bengkulu, Fatmawati tetap di sana | disetujui (v2, 2026-12-13) |
+| 3: Gerbang yang Tak Ia Masuki | 1942–1984, epilog 2026 | Mengapa ia memilih pergi tepat sebelum kemerdekaan? | Inggit wafat 1984; gelar pahlawan nasional masih tertunda | disetujui (v3, 2026-12-13) |
 
 ## Alur produksi dan checklist
 
@@ -864,5 +864,5 @@ Diakses 12 Desember 2026.
 
 ## Ide cadangan
 
-- 2026-12-12 · narasi sejarah · Soekarno di Ende · Tonil Kelimutu: dua belas naskah, pemain nelayan dan sopir, gudang gereja jadi gedung pertunjukan.
-- 2026-12-12 · narasi sejarah · Bengkulu 1942 · Delapan peti buku Soekarno yang diselamatkan keluarga Fatmawati saat Belanda membumihanguskan kota.
+- 2026-12-12, narasi sejarah, Soekarno di Ende, Tonil Kelimutu: dua belas naskah, pemain nelayan dan sopir, gudang gereja jadi gedung pertunjukan.
+- 2026-12-12, narasi sejarah, Bengkulu 1942, Delapan peti buku Soekarno yang diselamatkan keluarga Fatmawati saat Belanda membumihanguskan kota.

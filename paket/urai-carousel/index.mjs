@@ -77,7 +77,7 @@ const blokKode = (teks) => [...(teks || '').matchAll(/```[^\n]*\n([\s\S]*?)```/g
 export function uraiVisual(v) {
   const [latar, fotoMentah] = (v || '').split(/\s\+\+\s+Foto:\s*/);
   const tigaBagian = (t) => {
-    const p = t.split(' · ').map((x) => x.trim());
+    const p = t.split(/\s+\u00B7\s+|;\s+/).map((x) => x.trim());
     return { deskripsi: p[0] || '', koleksi: p[1] || '', lisensi: p[2] || '' };
   };
   let sumber = { jenis: 'lain', teks: latar.trim() };
@@ -99,7 +99,7 @@ function uraiSlide(r) {
   s.blok = s.teks ? s.teks.split(/\s\/\/\s/).map((x) => x.trim()) : [];
   Object.assign(s, uraiVisual(visual));
   if (jenis === 'Entri') {
-    const m = s.judul.match(/^(#?\d+)\s*·\s*(.+)$/);
+    const m = s.judul.match(/^(#?\d+)\s*[\u00B7:.,]?\s+(.+)$/);
     s.angka = m ? m[1] : '';
     s.nama = m ? m[2] : s.judul;
     s.keterangan = s.blok.length > 1 ? s.blok[0] : '';
@@ -121,7 +121,7 @@ function uraiSlide(r) {
 function uraiPrompt(teks) {
   const lembar = [];
   const ilustrasi = [];
-  const re = /\*\*(Lembar karakter · (.+?)|Ilustrasi (\d+) · Slide (\d+))\*\*\s*\n+```[^\n]*\n([\s\S]*?)```/g;
+  const re = /\*\*(Lembar karakter\s*[\u00B7:]\s*(.+?)|Ilustrasi (\d+)\s*[\u00B7,]\s*[Ss]lide (\d+))\*\*\s*\n+```[^\n]*\n([\s\S]*?)```/g;
   let m;
   while ((m = re.exec(teks || ''))) {
     const isi = m[5].replace(/\n$/, '');

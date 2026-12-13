@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Prajurit Sabu di Pertempuran Penfui 1749 |
 | Slug | pov-prajurit-sabu-penfui |
-| Versi | v2 · 2026-11-07 |
+| Versi | v2, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Kupang dan bukit Penfui, Timor, masa VOC |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -63,7 +63,7 @@ Christoffel Lipp (wajah rekaan):
 Christoffel Lipp, an ensign (vaandrig) of the Dutch East India Company garrison at Kupang, West Timor, in 1749; European, about 30, with an invented face because no portrait is known. Tall and lean, sunburned fair skin with freckles, narrow face with sunken cheeks, light brown eyes, thin straight nose, clean-shaven, light brown hair tied back in a short queue. A black felt tricorne hat; a faded dark blue wool coat with turned-back cuffs and plain brass buttons, worn open over a sweat-stained off-white linen shirt with a plain white neckcloth and a buff waistcoat; dark knee breeches, grey stockings and buckled black leather shoes. A short straight sword at the left hip and a flintlock pistol tucked into his belt. Holds himself stiffly upright and alert, quick decisive gestures, often scanning the ground ahead.
 ```
 
-**Tangan baku · Babak 1–5** (disalin persis ke setiap prompt bidikan A; pakaian "kamu" tidak berganti sepanjang video):
+**Tangan baku babak 1–5** (disalin persis ke setiap prompt bidikan A; pakaian "kamu" tidak berganti sepanjang video):
 
 ```
 Lean dark brown forearms and broad hands with calloused palms, short rough nails and a pale old scar across the back of the left hand, no rings or bracelets, bare arms, the hanging end of the blurred indigo-and-white ikat shoulder cloth just visible at the lower left of the frame.
@@ -152,7 +152,7 @@ Cara pakai: buat ketiga lembar karakter dulu dalam satu percakapan Gemini dan si
 
 ### Lembar karakter
 
-**Lembar karakter · Prajurit Sabu**
+**Lembar karakter: Prajurit Sabu**
 
 ```
 Character reference sheet of Prajurit Sabu. Prajurit Sabu, a fictional Savunese man of about 24 from Savu island, an auxiliary musketeer of the Dutch East India Company at Kupang, West Timor, in 1749. Medium height, wiry, dark brown skin, oval face with high cheekbones, deep-set dark eyes under thick straight brows, broad nose, beardless with plucked facial hair, lips faintly reddened from betel, small plain holes in both earlobes. Straight black hair fastened on top of the head with a simple wooden comb, bound by a small fillet-like turban of fine plain cotton with thin dark red and black stripes. Bare chest; two hand-woven cotton cloths dyed indigo in the yarn, unevenly shaded into blurred blue clouds and waves on off-white, in a few narrow warp-ikat bands between plain stripes: one wrapped tightly around the hips, ending just below the groin with the thighs bare, its loose upper edge rolled into a belt; the second passed through the belt at the back, both ends brought over the shoulders, hanging down the chest and tucked into the belt in front. Bare arms, legs and feet. A heavy straight-edged chopping knife like a straightened billhook in the belt, a small dark wooden cartridge box on a cord over the right shoulder, a long plain flintlock musket with a dark wooden stock. Carries himself watchfully, shoulders slightly hunched, eyes always checking the horizon.
@@ -164,7 +164,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Gaspar da Costa**
+**Lembar karakter: Gaspar da Costa**
 
 ```
 Character reference sheet of Gaspar da Costa. Gaspar da Costa, lieutenant general (tenente geral) of the Topasses, the Portuguese-speaking Eurasian 'Black Portuguese' community of Timor, in 1749; middle-aged, around 45, with an invented face because no portrait survives. Sturdy and broad-shouldered, medium brown skin, square face with heavy dark brows, short black beard and moustache flecked with grey, dark tired eyes, shoulder-length wavy black hair. A wide-brimmed black felt hat with a low round crown; a loose long-sleeved white linen shirt open at the neck under a plain dark red-brown long coat without decoration; a hand-woven local warp-ikat cloth in deep red and indigo bands wrapped around the waist over knee-length dark breeches; low brown leather boots. A small silver Catholic cross on a dark cord at his neck and a plain European straight sword on a leather baldric at his left hip. Moves with the restless authority of a man used to command, chin raised, one hand often resting on the sword hilt.
@@ -176,7 +176,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Christoffel Lipp**
+**Lembar karakter: Christoffel Lipp**
 
 ```
 Character reference sheet of Christoffel Lipp. Christoffel Lipp, an ensign (vaandrig) of the Dutch East India Company garrison at Kupang, West Timor, in 1749; European, about 30, with an invented face because no portrait is known. Tall and lean, sunburned fair skin with freckles, narrow face with sunken cheeks, light brown eyes, thin straight nose, clean-shaven, light brown hair tied back in a short queue. A black felt tricorne hat; a faded dark blue wool coat with turned-back cuffs and plain brass buttons, worn open over a sweat-stained off-white linen shirt with a plain white neckcloth and a buff waistcoat; dark knee breeches, grey stockings and buckled black leather shoes. A short straight sword at the left hip and a flintlock pistol tucked into his belt. Holds himself stiffly upright and alert, quick decisive gestures, often scanning the ground ahead.
@@ -190,7 +190,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Perahu di dasar laut
 
-**Adegan 1 · Narasi (0:00–0:07):** Kamu ingin pulang ke Sabu. Tapi meriam Kompeni sudah menenggelamkan perahumu.
+**Narasi adegan 1 (0:00–0:07):** Kamu ingin pulang ke Sabu. Tapi meriam Kompeni sudah menenggelamkan perahumu.
 
 ```
 The viewer is Prajurit Sabu: the hands and forearms in the foreground match the first-person panel of the Prajurit Sabu reference image.
@@ -205,7 +205,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:07–0:17):** Kamu satu dari ratusan orang Sabu di barisan Kompeni. Banyak penduduk Kupang sudah mengungsi. Kamu tak bisa lari.
+**Narasi adegan 2 (0:07–0:17):** Kamu satu dari ratusan orang Sabu di barisan Kompeni. Banyak penduduk Kupang sudah mengungsi. Kamu tak bisa lari.
 
 ```
 Same character as the Prajurit Sabu reference image.
@@ -220,7 +220,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:27):** Orang Rote di sebelahmu sama gelisahnya. Kompeni membujuk dengan janji. Di bukit Penfui, pasukan besar menunggu di balik benteng batu.
+**Narasi adegan 3 (0:17–0:27):** Orang Rote di sebelahmu sama gelisahnya. Kompeni membujuk dengan janji. Di bukit Penfui, pasukan besar menunggu di balik benteng batu.
 
 ```
 The viewer is Prajurit Sabu: the hands and forearms in the foreground match the first-person panel of the Prajurit Sabu reference image.
@@ -238,7 +238,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Di balik tembok batu
 
-**Adegan 4 · Narasi (0:27–0:37):** Siapa yang menunggu di sana? Gaspar da Costa, pemimpin orang Topas, Portugis Hitam berdarah campuran. Ia menguasai banyak wilayah Timor.
+**Narasi adegan 4 (0:27–0:37):** Siapa yang menunggu di sana? Gaspar da Costa, pemimpin orang Topas, Portugis Hitam berdarah campuran. Ia menguasai banyak wilayah Timor.
 
 ```
 Same character as the Gaspar da Costa reference image.
@@ -253,7 +253,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:37–0:48):** Tahun lalu, beberapa kerajaan Timor bawahannya memberontak. Pengungsinya lari ke Kupang, juga raja Sonbai. Da Costa ingin mereka kembali, dan Kompeni lenyap.
+**Narasi adegan 5 (0:37–0:48):** Tahun lalu, beberapa kerajaan Timor bawahannya memberontak. Pengungsinya lari ke Kupang, juga raja Sonbai. Da Costa ingin mereka kembali, dan Kompeni lenyap.
 
 ```
 Wide shot at eye level, late afternoon on a dry hillside above the river mouth at Kupang.
@@ -267,7 +267,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:59):** Kabarnya puluhan ribu orang, mungkin dilebih-lebihkan. Banyak yang dipaksa ikut, sama sepertimu. Dan orang yang dipaksa... tidak selalu mau mati untuk tuannya.
+**Narasi adegan 6 (0:48–0:59):** Kabarnya puluhan ribu orang, mungkin dilebih-lebihkan. Banyak yang dipaksa ikut, sama sepertimu. Dan orang yang dipaksa... tidak selalu mau mati untuk tuannya.
 
 ```
 Medium shot at eye level, night inside the Penfui camp behind the stone-and-earth wall.
@@ -283,7 +283,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Minggu pagi
 
-**Adegan 7 · Narasi (0:59–1:07):** Minggu pagi, Kompeni tidak menunggu diserang. Sekitar lima ratus orang berangkat dari Kupang menuju Penfui.
+**Narasi adegan 7 (0:59–1:07):** Minggu pagi, Kompeni tidak menunggu diserang. Sekitar lima ratus orang berangkat dari Kupang menuju Penfui.
 
 ```
 The viewer is Prajurit Sabu: the hands and forearms in the foreground match the first-person panel of the Prajurit Sabu reference image.
@@ -298,7 +298,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:07–1:19):** Dua puluh tiga orang Eropa. Seratus tiga puluh Mardijker. Enam puluh orang Solor, tiga puluh orang Rote. Dan dua ratus empat puluh orang Sabu.
+**Narasi adegan 8 (1:07–1:19):** Dua puluh tiga orang Eropa. Seratus tiga puluh Mardijker. Enam puluh orang Solor, tiga puluh orang Rote. Dan dua ratus empat puluh orang Sabu.
 
 ```
 Same character as the Christoffel Lipp reference image.
@@ -314,7 +314,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:19–1:29):** Di depan, perwira Christoffel Lipp memimpin. Di tanganmu, senapan Kompeni, bukan tombak ayahmu. Lalu dari benteng terdepan, seorang utusan datang.
+**Narasi adegan 9 (1:19–1:29):** Di depan, perwira Christoffel Lipp memimpin. Di tanganmu, senapan Kompeni, bukan tombak ayahmu. Lalu dari benteng terdepan, seorang utusan datang.
 
 ```
 Same character as the Christoffel Lipp reference image.
@@ -333,7 +333,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Utusan dari Amarasi
 
-**Adegan 10 · Narasi (1:29–1:38):** Utusan itu tidak membawa tantangan. Ia membawa salam persahabatan dari Amarasi. Lalu mereka mundur dari benteng terdepan.
+**Narasi adegan 10 (1:29–1:38):** Utusan itu tidak membawa tantangan. Ia membawa salam persahabatan dari Amarasi. Lalu mereka mundur dari benteng terdepan.
 
 ```
 Same character as the Christoffel Lipp reference image.
@@ -348,7 +348,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:38–1:47):** Satu per satu, kontingen Timor lain ikut meninggalkan tembok. Mereka pulang. Kamu tidak bisa.
+**Narasi adegan 11 (1:38–1:47):** Satu per satu, kontingen Timor lain ikut meninggalkan tembok. Mereka pulang. Kamu tidak bisa.
 
 ```
 The viewer is Prajurit Sabu: the hands and forearms in the foreground match the first-person panel of the Prajurit Sabu reference image.
@@ -363,7 +363,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:47–1:58):** Benteng demi benteng jatuh. Benteng terakhir diserbu orang Eropa, Mardijker, dan kalian. Orang Topas lari... dan seseorang naik ke punggung kuda.
+**Narasi adegan 12 (1:47–1:58):** Benteng demi benteng jatuh. Benteng terakhir diserbu orang Eropa, Mardijker, dan kalian. Orang Topas lari... dan seseorang naik ke punggung kuda.
 
 ```
 Same character as the Gaspar da Costa reference image.
@@ -381,7 +381,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Lelaki di atas kuda
 
-**Adegan 13 · Narasi (1:58–2:08):** Lelaki di atas kuda itu Gaspar da Costa sendiri. Belum jauh, sebatang tombak prajurit Timor menjatuhkannya. Ia tewas di Penfui.
+**Narasi adegan 13 (1:58–2:08):** Lelaki di atas kuda itu Gaspar da Costa sendiri. Belum jauh, sebatang tombak prajurit Timor menjatuhkannya. Ia tewas di Penfui.
 
 ```
 Same character as the Gaspar da Costa reference image.
@@ -396,7 +396,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:08–2:18):** Sekitar dua ribu orang di pihaknya tewas. Di pihakmu, tercatat dua puluh dua. Sembilan belas orang Timor, tak satu pun Sabu.
+**Narasi adegan 14 (2:08–2:18):** Sekitar dua ribu orang di pihaknya tewas. Di pihakmu, tercatat dua puluh dua. Sembilan belas orang Timor, tak satu pun Sabu.
 
 ```
 The viewer is Prajurit Sabu: the hands and forearms in the foreground match the first-person panel of the Prajurit Sabu reference image.
@@ -411,7 +411,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:18–2:29):** Orang Timor mati di kedua sisi. Kamu menang... tapi perahumu tetap di dasar laut. Siapa yang akan mengingat namamu?
+**Narasi adegan 15 (2:18–2:29):** Orang Timor mati di kedua sisi. Kamu menang... tapi perahumu tetap di dasar laut. Siapa yang akan mengingat namamu?
 
 ```
 The viewer is Prajurit Sabu: the hands and forearms in the foreground match the first-person panel of the Prajurit Sabu reference image.
@@ -428,7 +428,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Garis di tanah
 
-**Adegan 16 · Narasi (2:29–2:39):** Hari itu ikut menggambar garis yang kini membelah Timor. Timor barat berangsur berpaling ke Kompeni. Pusat Portugis kelak pindah ke Dili.
+**Narasi adegan 16 (2:29–2:39):** Hari itu ikut menggambar garis yang kini membelah Timor. Timor barat berangsur berpaling ke Kompeni. Pusat Portugis kelak pindah ke Dili.
 
 ```
 Medium-wide shot from a low angle, late afternoon on the slope below the small stone company fort above the river mouth at Kupang, some years after 1749.
@@ -442,7 +442,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:39–2:49):** Hari ini, medan perangmu menjadi Bandara El Tari. Dalam catatan sejarah, kalian tinggal satu angka... dua ratus empat puluh.
+**Narasi adegan 17 (2:39–2:49):** Hari ini, medan perangmu menjadi Bandara El Tari. Dalam catatan sejarah, kalian tinggal satu angka... dua ratus empat puluh.
 
 ```
 Wide shot at eye level, sunset at El Tari airport, Kupang, present day.
@@ -552,9 +552,9 @@ Pengaturan: Custom, Instrumental. Buat 2–4 variasi per cue; crossfade 1–2 de
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Pantai yang tertutup | 1–2 | 1:05 | Gelisah, sunyi pantai malam, ancaman di kejauhan |
-| 2 · Barisan dan tembok yang kosong | 3–4 | 1:05 | Derap barisan yang tegang, lalu kosong dan heran, lalu ledakan singkat |
-| 3 · Kemenangan tanpa pulang | 5–6 | 1:00 | Getir, sunyi sesudah perang, reflektif dan lapang |
+| 1: Pantai yang tertutup | 1–2 | 1:05 | Gelisah, sunyi pantai malam, ancaman di kejauhan |
+| 2: Barisan dan tembok yang kosong | 3–4 | 1:05 | Derap barisan yang tegang, lalu kosong dan heran, lalu ledakan singkat |
+| 3: Kemenangan tanpa pulang | 5–6 | 1:00 | Getir, sunyi sesudah perang, reflektif dan lapang |
 
 **Cue 1**
 
@@ -842,6 +842,6 @@ Halaman yang benar-benar dibuka (v1 dan v2):
 
 ## Ide cadangan
 
-- sejarah · Penfui 1749 · POV prajurit Amarasi di benteng terdepan yang harus memutuskan tetap bersama da Costa atau menyatakan bersahabat dengan Kompeni, lalu menghadapi hukuman 1752. Hook: "Kamu menjaga benteng paling depan. Dan kamulah yang pertama harus memilih, untuk siapa kamu mati." (Ditolak untuk versi ini: pilihan Amarasi berujung tragedi 1752 yang butuh rentang waktu lebih panjang dari 3 menit.)
-- sejarah · Topas, Timor 1749 · POV Gaspar da Costa (tokoh nyata) di malam terakhir di Penfui, melihat kontingen bawahannya mulai goyah. Hook: "Kamu menguasai hampir seluruh Timor. Besok pagi, pasukanmu memilih pulang." (Ditolak: menuntut banyak dramatisasi pikiran tokoh nyata yang keturunannya masih ada.)
-- sejarah · Timor dan Prancis 1750 · POV Pascal-Jean-Balthazar, pemuda yang mengaku putra da Costa dan terlantar di Prancis sementara ayahnya tewas di Penfui. Hook: "Kamu pangeran Timor di negeri raja Louis. Tapi tidak ada yang percaya, dan ayahmu baru saja tewas." (Ditolak: sumbernya perlu diriset lebih jauh, Lombard-Jourdain dan Hägerdal 2012 belum terbaca utuh.)
+- sejarah, Penfui 1749, POV prajurit Amarasi di benteng terdepan yang harus memutuskan tetap bersama da Costa atau menyatakan bersahabat dengan Kompeni, lalu menghadapi hukuman 1752. Hook: "Kamu menjaga benteng paling depan. Dan kamulah yang pertama harus memilih, untuk siapa kamu mati." (Ditolak untuk versi ini: pilihan Amarasi berujung tragedi 1752 yang butuh rentang waktu lebih panjang dari 3 menit.)
+- sejarah, Topas, Timor 1749, POV Gaspar da Costa (tokoh nyata) di malam terakhir di Penfui, melihat kontingen bawahannya mulai goyah. Hook: "Kamu menguasai hampir seluruh Timor. Besok pagi, pasukanmu memilih pulang." (Ditolak: menuntut banyak dramatisasi pikiran tokoh nyata yang keturunannya masih ada.)
+- sejarah, Timor dan Prancis 1750, POV Pascal-Jean-Balthazar, pemuda yang mengaku putra da Costa dan terlantar di Prancis sementara ayahnya tewas di Penfui. Hook: "Kamu pangeran Timor di negeri raja Louis. Tapi tidak ada yang percaya, dan ayahmu baru saja tewas." (Ditolak: sumbernya perlu diriset lebih jauh, Lombard-Jourdain dan Hägerdal 2012 belum terbaca utuh.)

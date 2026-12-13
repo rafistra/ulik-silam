@@ -1,6 +1,6 @@
 # Konsep Video POV: Jan O'Herne di Kamp Ambarawa
 
-Oct 16, 2026 · @Rafi
+Oct 16, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -22,7 +22,7 @@ Video 18 adegan (±2:46) tentang Jan O'Herne, interniran Belanda yang dibawa pak
 | Dipilih karena | Rafi memilih Jan (tokoh nyata) daripada tokoh fiktif; arc-nya berakhir pada kesaksian, bukan pada penderitaan. |
 | Asumsi | Durasi 3:00, nada kelam-bermartabat, kekerasan seksual disebut lugas di narasi tanpa detail grafis, visual tetap simbolis, alur 5 babak dari Februari 1944 sampai Desember 1992. |
 | Hindari | Penggambaran visual kekerasan seksual, deskripsi grafis di narasi, ketelanjangan, pose atau pakaian sensual, perempuan yang tampak di bawah umur dalam konteks rumah itu, karikatur atau wajah jelas tentara Jepang, darah |
-| Versi | v2 · 2026-10-18 |
+| Versi | v2, 2026-10-18 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -133,7 +133,7 @@ Dua babak pertama terjadi dalam beberapa hari di Februari 1944, babak ketiga men
 
 ### Lembar karakter
 
-**Lembar karakter · Jan O'Herne**
+**Lembar karakter: Jan O'Herne**
 
 ```
 Character reference sheet of Jan O'Herne, a 21-year-old Dutch woman interned in Java in 1944: slim and undernourished, oval face with hollow cheeks, dark expressive eyebrows, dark brown wavy shoulder-length hair pinned back, wearing a faded, mended light-blue short-sleeved cotton dress in 1940s cut, worn leather sandals, a small silver crucifix on a thin chain; modest, dignified, clearly adult. Show her full body from the front, from the side, and from the back, standing calmly with a neutral, quiet expression, on a plain warm off-white background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: faded khaki, muted earth browns, soft light blue. Historically accurate 1940s Dutch East Indies civilian clothing. Vertical 9:16 aspect ratio. Avoid nudity, sensual poses or clothing, blood, modern objects, readable text, watermarks.
@@ -142,7 +142,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Josephine O'Herne**
+**Lembar karakter: Josephine O'Herne**
 
 ```
 Character reference sheet of Josephine O'Herne, a thin Dutch mother in her late forties interned in Java in 1944: tired gentle eyes, greying brown hair in a low bun, faded floral cotton dress with a patched cardigan, worn flat shoes. Show her full body from the front, from the side, and from the back, standing with a worried but composed expression, on a plain warm off-white background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: faded khaki, muted earth browns, dusty rose. Historically accurate 1940s Dutch East Indies civilian clothing. Vertical 9:16 aspect ratio. Avoid blood, modern objects, readable text, watermarks.
@@ -153,7 +153,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Kamp Ambarawa
 
-**Adegan 1 · Narasi (0:00–0:07):** Bertahun-tahun, kamu menolak diberi bunga di hari ulang tahunmu. Tak seorang pun tahu kenapa.
+**Narasi adegan 1 (0:00–0:07):** Bertahun-tahun, kamu menolak diberi bunga di hari ulang tahunmu. Tak seorang pun tahu kenapa.
 
 ```
 First-person view looking down at a wooden kitchen table at night in a 1970s Australian family home. A middle-aged woman's hands with a simple wedding ring push a bouquet of fresh flowers in paper wrapping away across the table; the hands sit at the lower edge of the middle third, the bouquet in the middle third. A single warm table lamp lights the table; the rest of the room falls into soft darkness, a dim wall with a framed family photo in the top third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: muted earth browns, warm amber lamp glow, deep soft shadows. Historically accurate 1970s Australian domestic interior. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -162,7 +162,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:07–0:17):** Hampir dua tahun kamu terkurung di kamp Ambarawa. Bersama ibu dan dua adikmu... di antara ribuan perempuan dan anak Belanda.
+**Narasi adegan 2 (0:07–0:17):** Hampir dua tahun kamu terkurung di kamp Ambarawa. Bersama ibu dan dua adikmu... di antara ribuan perempuan dan anak Belanda.
 
 ```
 Same character as the Jan O'Herne reference image. Same character as the Josephine O'Herne reference image. A disused colonial army barracks in Ambarawa, Central Java, in 1944, with peeling whitewashed walls, a rusted tin roof and a barbed-wire fence. Jan sits on a woven mat in front of the barracks beside her mother Josephine and her two younger sisters, two thin modestly dressed girls; all look tired and underfed. Faint figures of other Dutch women and children fill the background. Their faces are in the middle third; the roofline and hazy sky fill the top third; the dusty ground fills the bottom third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: muted earth browns, faded khaki, dusty olive, warm ochre accents, lit by low warm afternoon sun through dusty haze. Historically accurate Japanese civilian internment camp in Java, 1944. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -171,7 +171,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:24):** Perutmu selalu lapar. Tapi kamu masih bermimpi menjadi biarawati, seperti suster-suster yang mengajarmu.
+**Narasi adegan 3 (0:17–0:24):** Perutmu selalu lapar. Tapi kamu masih bermimpi menjadi biarawati, seperti suster-suster yang mengajarmu.
 
 ```
 First-person view: thin young woman's hands hold a small chipped enamel bowl of watery rice porridge, a wooden rosary wrapped around one wrist; the hands sit at the lower edge of the middle third. Behind them, a dusty barren camp yard with long barracks and a barbed-wire fence; pale hazy sky in the top third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: muted earth browns, faded khaki, dusty olive, warm ochre accents, lit by low warm afternoon sun through dusty haze. Historically accurate Japanese civilian internment camp in Java, 1944. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -182,7 +182,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Barisan di halaman
 
-**Adegan 4 · Narasi (0:24–0:34):** Suatu pagi, tentara Jepang datang. Semua perempuan lajang, tujuh belas sampai dua puluh delapan tahun... disuruh berbaris.
+**Narasi adegan 4 (0:24–0:34):** Suatu pagi, tentara Jepang datang. Semua perempuan lajang, tujuh belas sampai dua puluh delapan tahun... disuruh berbaris.
 
 ```
 A dusty internment camp courtyard in the morning: a long line of thin Dutch women in faded 1940s cotton dresses stands facing forward, all clearly adult women in their twenties, their faces tense, in the middle third. In the near foreground on the left, a Japanese army officer seen only from behind, khaki-green field uniform, peaked cloth field cap, ankle boots with puttees, sword at the hip; his face is never visible. Barracks roofs and open pale sky fill the top third; long shadows stretch across the ground in the bottom third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: faded khaki, ash grey, dull white, warm ochre, lit by pale warm morning light with long shadows. Historically accurate Japanese civilian internment camp in Java, February 1944. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -191,7 +191,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:34–0:41):** Ibumu menatapmu, ketakutan. Seleksi demi seleksi, sampai tersisa sepuluh orang. Kamu salah satunya.
+**Narasi adegan 5 (0:34–0:41):** Ibumu menatapmu, ketakutan. Seleksi demi seleksi, sampai tersisa sepuluh orang. Kamu salah satunya.
 
 ```
 Same character as the Josephine O'Herne reference image. First-person view from inside a line of women in a camp courtyard: across the yard, among a crowd of worried women at the edge, Josephine's frightened face looks straight at the viewer, placed in the middle third. In the near foreground on the left side, only the gloved hand and khaki-green sleeve of a Japanese officer, pointing; no face visible. Barracks wall and pale sky in the top third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: faded khaki, ash grey, dull white, warm ochre, lit by pale warm morning light with long shadows. Historically accurate Japanese civilian internment camp in Java, February 1944. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -200,7 +200,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:41–0:49):** Setengah jam untuk berkemas. Kamu memasukkan alkitab, buku misa, salib, dan rosario. Hanya itu yang terasa penting.
+**Narasi adegan 6 (0:41–0:49):** Setengah jam untuk berkemas. Kamu memasukkan alkitab, buku misa, salib, dan rosario. Hanya itu yang terasa penting.
 
 ```
 First-person view inside a dim barracks: a young woman's hands place a worn Bible, a small missal, a little wooden crucifix and a wooden rosary into an open cloth bag on a narrow plank bunk; the hands and objects sit in the middle third. Warm light falls through an open doorway; dark wooden beams in the top third; the plank bunk edge in the bottom third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: faded khaki, ash grey, dull white, warm ochre, lit by pale warm morning light through a doorway. Historically accurate Japanese civilian internment camp barracks in Java, February 1944. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -209,7 +209,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:49–0:58):** Di gerbang, para perempuan menjerit, mencoba menghalangi. Seseorang menyelipkan saputangan putih ke tanganmu. Pastor kamp memberkatimu.
+**Narasi adegan 7 (0:49–0:58):** Di gerbang, para perempuan menjerit, mencoba menghalangi. Seseorang menyelipkan saputangan putih ke tanganmu. Pastor kamp memberkatimu.
 
 ```
 Same character as the Jan O'Herne reference image. At a wooden internment camp gate, Jan walks toward the viewer carrying a small cloth bag; on both sides a crowd of distressed women reach out their hands, one pressing a small white handkerchief into Jan's hand; an elderly Catholic priest in a worn white cassock raises his hand in blessing. Jan's face and the handkerchief are in the middle third; gate posts and open sky in the top third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: faded khaki, ash grey, dull white, warm ochre, lit by warm daylight through dust. Historically accurate Japanese civilian internment camp in Java, February 1944. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -220,7 +220,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Rumah di Semarang
 
-**Adegan 8 · Narasi (0:58–1:07):** Truk terbuka membawamu ke sebuah rumah besar di Semarang, berpagar kawat berduri. Penjaga bilang, kabur tak ada gunanya.
+**Narasi adegan 8 (0:58–1:07):** Truk terbuka membawamu ke sebuah rumah besar di Semarang, berpagar kawat berduri. Penjaga bilang, kabur tak ada gunanya.
 
 ```
 An open military truck stops at dusk in front of a large white Dutch colonial villa in Semarang with a deep columned front veranda, surrounded by a barbed-wire fence; a Japanese guard stands at the gate, seen only from behind, rifle on his shoulder. The villa and the gate sit in the middle third; tall trees and a darkening sky fill the top third; the gravel driveway fills the bottom third. A few windows glow faintly amber. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep umber, dark wine red, near-black shadows, dim amber, lit by fading dusk and faint lamp glow. Historically accurate Japanese-occupied Semarang, Java, 1944. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -229,7 +229,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:07–1:15):** Esok paginya, wajahmu dipotret. Fotomu dipajang di ruang depan, dengan nama baru di bawahnya. Nama bunga.
+**Narasi adegan 9 (1:07–1:15):** Esok paginya, wajahmu dipotret. Fotomu dipajang di ruang depan, dengan nama baru di bawahnya. Nama bunga.
 
 ```
 First-person view in the front hall of an old colonial villa: a wooden board on the wall is pinned with a row of small, indistinct black-and-white portrait photos of adult women, each with a small blank paper label; on a side table below stands a vase of fresh flowers. The board sits in the middle third; dark wall and ceiling in the top third; the side table base and tiled floor in the bottom third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep umber, dark wine red, near-black shadows, dim amber, lit by morning light through closed shutters. Historically accurate 1940s Dutch colonial villa interior in Java. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -238,7 +238,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:15–1:25):** Malam itu, seorang perwira membayar mahal untukmu. Kamu menendang, memukul... tapi ia tetap memerkosamu.
+**Narasi adegan 10 (1:15–1:25):** Malam itu, seorang perwira membayar mahal untukmu. Kamu menendang, memukul... tapi ia tetap memerkosamu.
 
 ```
 A dim corridor inside an old colonial villa at night, with no people: a closed dark wooden bedroom door in the middle third; on a small side table beside it lie a vase of flowers and a Japanese army officer's peaked cloth field cap. A single dim oil lamp casts long shadows; darkness fills the top third; worn floor tiles fill the bottom third. Quiet, heavy, restrained mood. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep umber, dark wine red, near-black shadows, dim amber, lit by a single dim oil lamp. Historically accurate 1940s Dutch colonial villa interior in Java. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid people, nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -247,7 +247,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:25–1:36):** Malam demi malam, berulang. Lalu seorang dokter datang memeriksa kalian. Kamu memohon pertolongannya. Ia pun memerkosamu... dengan pintu dan jendela terbuka.
+**Narasi adegan 11 (1:25–1:36):** Malam demi malam, berulang. Lalu seorang dokter datang memeriksa kalian. Kamu memohon pertolongannya. Ia pun memerkosamu... dengan pintu dan jendela terbuka.
 
 ```
 First-person view into a bare examination room in an old colonial villa whose door and window frames stand empty, with no doors or shutters; an empty examination table, a doctor's leather bag and a stethoscope on a small side table sit in the middle third. In the empty doorway, blurred silhouettes of soldiers seen only from behind, no faces. Pale light from the window cuts into the dim room; darkness in the top third; bare floor in the bottom third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep umber, dark wine red, near-black shadows, dim amber, lit by pale window light. Historically accurate 1940s Dutch colonial villa interior in Java. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -256,7 +256,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:36–1:44):** Kamu melawan, setiap kali. Kamu memotong habis rambutmu agar tak menarik. Justru kamu jadi tontonan.
+**Narasi adegan 12 (1:36–1:44):** Kamu melawan, setiap kali. Kamu memotong habis rambutmu agar tak menarik. Justru kamu jadi tontonan.
 
 ```
 First-person view: a young woman's hands hold an old pair of scissors; long strands of dark brown wavy hair fall onto a wooden floor. A dull, spotted mirror on the wall in the middle third shows only a blurred reflection of a figure with uneven cropped hair. Dark wall above in the top third; fallen hair on the floor in the bottom third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep umber, dark wine red, near-black shadows, dim amber, lit by a single dim oil lamp. Historically accurate 1940s Dutch colonial villa interior in Java. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -265,7 +265,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:44–1:53):** Lalu kamu hamil. Penjaga memaksamu menelan pil sampai keguguran. Mereka boleh merampas segalanya darimu... tapi tidak imanmu.
+**Narasi adegan 13 (1:44–1:53):** Lalu kamu hamil. Penjaga memaksamu menelan pil sampai keguguran. Mereka boleh merampas segalanya darimu... tapi tidak imanmu.
 
 ```
 Same character as the Jan O'Herne reference image, now with her hair crudely cropped very short and uneven, fully dressed in her faded light-blue cotton dress. She kneels in the corner of a small bare room with her eyes closed in prayer, one hand holding a wooden rosary, the other resting on her belly; her face and hands are in the middle third. Muted moonlight, not saturated blue, falls through a barred window above her in the top third; a low oil lamp adds a faint amber glow; bare floor in the bottom third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep umber, dark wine red, near-black shadows, dim amber, lit by muted moonlight and a low oil lamp. Historically accurate 1940s Dutch colonial villa interior in Java. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -276,7 +276,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Diam yang dipaksakan
 
-**Adegan 14 · Narasi (1:53–2:01):** Lebih dari tiga bulan kemudian, kalian dipindah ke Bogor. Ancamannya jelas: bercerita berarti mati, bersama keluargamu.
+**Narasi adegan 14 (1:53–2:01):** Lebih dari tiga bulan kemudian, kalian dipindah ke Bogor. Ancamannya jelas: bercerita berarti mati, bersama keluargamu.
 
 ```
 A group of thin adult Dutch women, several with cropped hair, climb down from an open military truck into a new internment camp near Bogor, with green hills and tall trees behind. A Japanese guard stands in profile at the side, his face in shadow, pointing at them threateningly. The women's tense faces are in the middle third; hills and a cloudy dusk sky in the top third; muddy ground in the bottom third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm greys, soft browns, deep olive, lit by muted dusk light. Historically accurate Japanese civilian internment camp in West Java, 1944. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -285,7 +285,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:01–2:11):** Ibumu datang. Kamu tertidur di pelukannya, sementara ia mengusap kepalamu yang gundul. Esoknya kamu bercerita. Lalu kamu diam.
+**Narasi adegan 15 (2:01–2:11):** Ibumu datang. Kamu tertidur di pelukannya, sementara ia mengusap kepalamu yang gundul. Esoknya kamu bercerita. Lalu kamu diam.
 
 ```
 Same character as the Jan O'Herne reference image, with her hair cropped very short. Same character as the Josephine O'Herne reference image. Night inside a crowded camp barracks: Jan sleeps curled up with her head in her mother's lap; Josephine sits against the wall and gently strokes her daughter's cropped head, eyes wet but calm. Their faces are in the middle third; dark wooden beams above in the top third; a straw mat and Josephine's skirt in the bottom third. A small oil lamp glows warm beside them. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm greys, soft browns, deep olive, lit by a small warm oil lamp. Historically accurate Japanese civilian internment camp barracks in West Java, 1944. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, women who look underage in the house scenes, modern objects, readable text, watermarks.
@@ -294,7 +294,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:11–2:20):** Perang usai. Kamu menikahi prajurit Inggris dan pindah ke Australia. Dua putri lahir. Mereka tak tahu apa-apa.
+**Narasi adegan 16 (2:11–2:20):** Perang usai. Kamu menikahi prajurit Inggris dan pindah ke Australia. Dua putri lahir. Mereka tak tahu apa-apa.
 
 ```
 Same character as the Jan O'Herne reference image, now in her late thirties, healthy, her dark brown hair grown back in a soft early-1960s wave, wearing a simple floral summer dress. She stands on the veranda of a modest suburban house in Adelaide, Australia, smiling faintly, watching two little girls play in the garden. Through the open window behind her hangs a framed wedding photo of a young couple, the man in a British army uniform. Jan's face is in the middle third; the veranda roof and blue-gold sky in the top third; the garden lawn in the bottom third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm greys, soft browns, deep olive, warm gold, lit by warm late afternoon sun. Historically accurate early 1960s Australian suburban home. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, modern objects, readable text, watermarks.
@@ -305,7 +305,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Memecah diam
 
-**Adegan 17 · Narasi (2:20–2:29):** Awal 1990-an, perempuan Korea mulai bersaksi. Radio mengabarkan perkosaan di Bosnia. Sudah waktunya. Kamu menulis surat untuk kedua putrimu.
+**Narasi adegan 17 (2:20–2:29):** Awal 1990-an, perempuan Korea mulai bersaksi. Radio mengabarkan perkosaan di Bosnia. Sudah waktunya. Kamu menulis surat untuk kedua putrimu.
 
 ```
 First-person view at night: an older woman's hands with a wedding ring write a letter with a fountain pen at a wooden desk; the hands and letter sit in the middle third. Beside the paper, an early-1990s portable radio glows faintly; a folded white handkerchief embroidered with small coloured signatures lies near the letter. A warm desk lamp lights the scene; a dark wall in the top third; the desk edge in the bottom third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: amber, warm wood brown, cream, lit by a warm desk lamp. Historically accurate early 1990s Australian home interior. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, modern objects, readable text, watermarks.
@@ -314,7 +314,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 18 · Narasi (2:29–2:41):** Putrimu memelukmu. Kini ia mengerti kenapa kamu tak pernah mau diberi bunga. Di Tokyo, setelah lima puluh tahun diam... kamu bersuara.
+**Narasi adegan 18 (2:29–2:41):** Putrimu memelukmu. Kini ia mengerti kenapa kamu tak pernah mau diberi bunga. Di Tokyo, setelah lima puluh tahun diam... kamu bersuara.
 
 ```
 Jan Ruff-O'Herne at 69, the same dark expressive eyebrows as the Jan O'Herne reference image, short greying hair, glasses, wearing a smart dark jacket, stands at a wooden podium with a microphone in a conference hall in Tokyo, December 1992. Her calm, determined face is in the middle third, lit by warm podium light; a dark backdrop fills the top third; the audience below is lost in darkness in the bottom third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: amber, warm wood brown, cream, near-black background, lit by a single warm podium light. Historically accurate early 1990s international public hearing in Tokyo. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid nudity, sensual poses or clothing, any depiction of sexual violence, blood, gore, clearly visible or caricatured Japanese soldiers' faces, modern objects, readable text, watermarks.
@@ -418,9 +418,9 @@ Karakter: 368
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Kamp | 1–2 | ±60 dtk | Muram, rapuh, ketegangan pelan naik |
-| 2 · Rumah | 3 | ±55 dtk | Gelap, menekan, nyaris hening |
-| 3 · Suara | 4–5 | ±55 dtk | Rapuh lalu teguh, harapan yang tertahan |
+| 1: Kamp | 1–2 | ±60 dtk | Muram, rapuh, ketegangan pelan naik |
+| 2: Rumah | 3 | ±55 dtk | Gelap, menekan, nyaris hening |
+| 3: Suara | 4–5 | ±55 dtk | Rapuh lalu teguh, harapan yang tertahan |
 
 **Cue 1**
 

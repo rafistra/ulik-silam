@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Prajurit KNIL di Manado 1946 |
 | Slug | pov-prajurit-knil-merah-putih-manado |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Manado, Minahasa |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,9 +38,9 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 4, 7 (dari belakang), 8, dan 12; adegan B lain (10, 11, 14, 16) tanpa "kamu".
 
-**Deskripsi tokoh baku · Prajurit KNIL:** Prajurit KNIL, a fictional Minahasan private of the Royal Netherlands East Indies Army (KNIL), about 25 years old, Manado, 1946. Lean, upright build of medium height, light golden-brown skin, oval face with a firm jaw, dark brown almond-shaped eyes, straight black eyebrows, clean-shaven, short black hair cut close at the sides and side-parted on top. A faded jungle-green cotton beret pulled to the right with a small embroidered Dutch lion badge; a faded jungle-green cotton army shirt with two buttoned chest pockets, sleeves rolled to just below the elbows, a small black pocket hymnbook showing in the left chest pocket; matching trousers; a khaki canvas web belt with two ammunition pouches; khaki canvas anklets over brown leather ankle boots. A plain steel wristwatch with a frayed olive canvas strap on the left wrist, a thin pale scar across the back of the right hand. Carries a Lee-Enfield rifle on a canvas sling. Stands straight out of habit, but his eyes keep drifting away, as if weighing something unsaid.
+**Deskripsi tokoh baku (Prajurit KNIL):** Prajurit KNIL, a fictional Minahasan private of the Royal Netherlands East Indies Army (KNIL), about 25 years old, Manado, 1946. Lean, upright build of medium height, light golden-brown skin, oval face with a firm jaw, dark brown almond-shaped eyes, straight black eyebrows, clean-shaven, short black hair cut close at the sides and side-parted on top. A faded jungle-green cotton beret pulled to the right with a small embroidered Dutch lion badge; a faded jungle-green cotton army shirt with two buttoned chest pockets, sleeves rolled to just below the elbows, a small black pocket hymnbook showing in the left chest pocket; matching trousers; a khaki canvas web belt with two ammunition pouches; khaki canvas anklets over brown leather ankle boots. A plain steel wristwatch with a frayed olive canvas strap on the left wrist, a thin pale scar across the back of the right hand. Carries a Lee-Enfield rifle on a canvas sling. Stands straight out of habit, but his eyes keep drifting away, as if weighing something unsaid.
 
-**Tangan baku · Babak 1–5:** Hands and forearms of a Minahasan man in his mid-twenties: light golden-brown skin, lean forearms with faint veins, firm calluses across the palms and on the right index finger from rifle drill, short clean-trimmed nails, a thin pale scar across the back of the right hand, sleeves of a faded jungle-green cotton army shirt rolled to just below the elbows, a plain steel wristwatch with a frayed olive canvas strap on the left wrist, no rings or tattoos.
+**Tangan baku babak 1–5:** Hands and forearms of a Minahasan man in his mid-twenties: light golden-brown skin, lean forearms with faint veins, firm calluses across the palms and on the right index finger from rifle drill, short clean-trimmed nails, a thin pale scar across the back of the right hand, sleeves of a faded jungle-green cotton army shirt rolled to just below the elbows, a plain steel wristwatch with a frayed olive canvas strap on the left wrist, no rings or tattoos.
 
 **Figuran:** sesama prajurit KNIL memakai seragam jungle green yang sama (ini bagian cerita), tetapi dibedakan lewat usia, perawakan, wajah, dan kelengkapan: banyak yang tanpa baret atau tanpa lencana, tidak ada yang memakai jam tangan atau membawa buku nyanyian di saku. Pemuda sipil memakai kemeja putih dan celana polos. Perwira dan pejabat Belanda (de Vries, Coomans de Ruyter) wajah rekaan, tidak bersenjata, dikawal tanpa kekerasan. Taulu (adegan 3, 7), Runtukahu (5, 7), Kaseger (10), dan Lapian (11) wajah rekaan; masing-masing tampil paling banyak di dua adegan, jadi tidak diberi lembar karakter. Di adegan 4, penangkapan hanya dihadirkan lewat polisi militer yang melintas, tanpa menggambar Taulu dan Wuisan. Tokoh nyata tidak digambar karikatural.
 
@@ -114,7 +114,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Prajurit KNIL`. Ke
 
 ### Lembar karakter
 
-**Lembar karakter · Prajurit KNIL**
+**Lembar karakter: Prajurit KNIL**
 
 ```
 Character reference sheet of Prajurit KNIL.
@@ -129,7 +129,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Sumpah dan seragam
 
-**Adegan 1 · Narasi (0:00–0:06):** Seragammu masih seragam Belanda. Malam ini, kamu akan merobek warna birunya.
+**Narasi adegan 1 (0:00–0:06):** Seragammu masih seragam Belanda. Malam ini, kamu akan merobek warna birunya.
 
 ```
 The viewer is Prajurit KNIL: the hands and forearms in the foreground match the first-person panel of the Prajurit KNIL reference image.
@@ -143,7 +143,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:06–0:17):** Kamu anak Minahasa, prajurit KNIL seperti ayahmu. Kamu pernah bersumpah setia pada Ratu Belanda. Ada yang menyebut tanahmu provinsi kedua belas Belanda.
+**Narasi adegan 2 (0:06–0:17):** Kamu anak Minahasa, prajurit KNIL seperti ayahmu. Kamu pernah bersumpah setia pada Ratu Belanda. Ada yang menyebut tanahmu provinsi kedua belas Belanda.
 
 ```
 Same character as the Prajurit KNIL reference image.
@@ -157,7 +157,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:29):** Gaji dan jatah rokokmu kalah dari serdadu Belanda. Kini katanya, merdeka hanya untuk Jawa dan Sumatra. Lalu Sersan Taulu berbisik... tentang satu malam.
+**Narasi adegan 3 (0:17–0:29):** Gaji dan jatah rokokmu kalah dari serdadu Belanda. Kini katanya, merdeka hanya untuk Jawa dan Sumatra. Lalu Sersan Taulu berbisik... tentang satu malam.
 
 ```
 The viewer is Prajurit KNIL: the hands and forearms in the foreground match the first-person panel of the Prajurit KNIL reference image.
@@ -173,7 +173,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Malam yang hampir gagal
 
-**Adegan 4 · Narasi (0:29–0:39):** Pemimpinmu ditangkap sebelum malam itu tiba. Sersan Taulu dan Sersan Wuisan ditahan polisi militer Belanda. Kamu menunggu namamu ikut dipanggil.
+**Narasi adegan 4 (0:29–0:39):** Pemimpinmu ditangkap sebelum malam itu tiba. Sersan Taulu dan Sersan Wuisan ditahan polisi militer Belanda. Kamu menunggu namamu ikut dipanggil.
 
 ```
 Same character as the Prajurit KNIL reference image.
@@ -187,7 +187,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:48):** Tapi rencana itu tidak mati. Kopral Mambi Runtukahu mengambil alih. Kamu masuk regunya, jantungmu berdegup di balik seragam.
+**Narasi adegan 5 (0:39–0:48):** Tapi rencana itu tidak mati. Kopral Mambi Runtukahu mengambil alih. Kamu masuk regunya, jantungmu berdegup di balik seragam.
 
 ```
 The viewer is Prajurit KNIL: the hands and forearms in the foreground match the first-person panel of the Prajurit KNIL reference image.
@@ -201,7 +201,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:59):** Dini hari, kalian menyelinap ke gudang senjata. Konon senapan kalian kosong, tapi penjaga berhasil dikelabui. Sel tahanan tinggal beberapa langkah lagi.
+**Narasi adegan 6 (0:48–0:59):** Dini hari, kalian menyelinap ke gudang senjata. Konon senapan kalian kosong, tapi penjaga berhasil dikelabui. Sel tahanan tinggal beberapa langkah lagi.
 
 ```
 The viewer is Prajurit KNIL: the hands and forearms in the foreground match the first-person panel of the Prajurit KNIL reference image.
@@ -217,7 +217,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Biru yang dirobek
 
-**Adegan 7 · Narasi (0:59–1:07):** Pintu sel terbuka, dan sersan yang dikurung itu kini memimpinmu. Runtukahu menyerahkan komando kembali kepada Taulu.
+**Narasi adegan 7 (0:59–1:07):** Pintu sel terbuka, dan sersan yang dikurung itu kini memimpinmu. Runtukahu menyerahkan komando kembali kepada Taulu.
 
 ```
 Same character as the Prajurit KNIL reference image.
@@ -231,7 +231,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:07–1:18):** Para pejabat Belanda ditahan, termasuk Residen Coomans de Ruyter dan Letnan Kolonel de Vries. Kemarin, kamu masih memberi hormat pada mereka.
+**Narasi adegan 8 (1:07–1:18):** Para pejabat Belanda ditahan, termasuk Residen Coomans de Ruyter dan Letnan Kolonel de Vries. Kemarin, kamu masih memberi hormat pada mereka.
 
 ```
 Same character as the Prajurit KNIL reference image.
@@ -245,7 +245,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:18–1:27):** Bendera Belanda diturunkan. Tanganmu sendiri merobek jalur birunya, dan merah putih naik. Tapi tidak semua orang Minahasa bersorak.
+**Narasi adegan 9 (1:18–1:27):** Bendera Belanda diturunkan. Tanganmu sendiri merobek jalur birunya, dan merah putih naik. Tapi tidak semua orang Minahasa bersorak.
 
 ```
 The viewer is Prajurit KNIL: the hands and forearms in the foreground match the first-person panel of the Prajurit KNIL reference image.
@@ -261,7 +261,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Sumpah yang terbelah
 
-**Adegan 10 · Narasi (1:27–1:37):** Yang paling ragu justru kaptenmu sendiri. Kapten Jan Kaseger merasa masih terikat sumpah pada Ratu. Ia ikut, dengan setengah hati.
+**Narasi adegan 10 (1:27–1:37):** Yang paling ragu justru kaptenmu sendiri. Kapten Jan Kaseger merasa masih terikat sumpah pada Ratu. Ia ikut, dengan setengah hati.
 
 ```
 Medium shot at eye level, a small whitewashed company office in the barracks by day, a tall louvred window throwing soft light across a wooden desk, a high ceiling with a slow ceiling fan above.
@@ -273,7 +273,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:37–1:46):** Dua hari kemudian, Bernard Wilhelm Lapian diangkat menjadi residen. Kabarnya dikirim ke Yogyakarta, bahkan tertangkap radio di Australia.
+**Narasi adegan 11 (1:37–1:46):** Dua hari kemudian, Bernard Wilhelm Lapian diangkat menjadi residen. Kabarnya dikirim ke Yogyakarta, bahkan tertangkap radio di Australia.
 
 ```
 Medium shot from a three-quarter rear angle, a whitewashed government office in Manado by day, tall shuttered windows and a high wooden ceiling, papers pinned to the wall.
@@ -285,7 +285,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:46–1:58):** Di gereja, ibumu bertanya: bagaimana sumpahmu? Padahal Lapian ikut mendirikan gereja Minahasa yang lepas dari gereja kolonial. Awal Maret, sebuah kapal perang Belanda datang.
+**Narasi adegan 12 (1:46–1:58):** Di gereja, ibumu bertanya: bagaimana sumpahmu? Padahal Lapian ikut mendirikan gereja Minahasa yang lepas dari gereja kolonial. Awal Maret, sebuah kapal perang Belanda datang.
 
 ```
 Same character as the Prajurit KNIL reference image.
@@ -301,7 +301,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Seragam yang sama
 
-**Adegan 13 · Narasi (1:58–2:10):** Yang menyambut kapal itu memakai seragam yang sama denganmu. Mereka KNIL yang tetap setia pada Belanda. Di Teling, para pemuda disergap saat memuat senjata.
+**Narasi adegan 13 (1:58–2:10):** Yang menyambut kapal itu memakai seragam yang sama denganmu. Mereka KNIL yang tetap setia pada Belanda. Di Teling, para pemuda disergap saat memuat senjata.
 
 ```
 The viewer is Prajurit KNIL: the hands and forearms in the foreground match the first-person panel of the Prajurit KNIL reference image.
@@ -315,7 +315,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:10–2:20):** Belanda kembali menguasai Manado. Lapian, Taulu, dan para pemimpin lain ditangkap. Merah putih di Teling berkibar kurang dari sebulan.
+**Narasi adegan 14 (2:10–2:20):** Belanda kembali menguasai Manado. Lapian, Taulu, dan para pemimpin lain ditangkap. Merah putih di Teling berkibar kurang dari sebulan.
 
 ```
 Wide shot from a low angle across the gravel parade ground of the hilltop barracks on an overcast day, the tall white flagpole rising into a grey sky.
@@ -327,7 +327,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:20–2:29):** Kamu ditahan di tangsi yang sama. Di sakumu, masih ada sobekan kain biru itu.
+**Narasi adegan 15 (2:20–2:29):** Kamu ditahan di tangsi yang sama. Di sakumu, masih ada sobekan kain biru itu.
 
 ```
 The viewer is Prajurit KNIL: the hands and forearms in the foreground match the first-person panel of the Prajurit KNIL reference image.
@@ -341,7 +341,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:29–2:39):** Hari ini, tugu Lapian dan Taulu berdiri di Kawangkoan. Malam itu, seragammu milik Belanda... tapi pilihannya milikmu sendiri.
+**Narasi adegan 16 (2:29–2:39):** Hari ini, tugu Lapian dan Taulu berdiri di Kawangkoan. Malam itu, seragammu milik Belanda... tapi pilihannya milikmu sendiri.
 
 ```
 Wide shot at eye level, present-day dusk on a roadside in the green hills of Kawangkoan, Minahasa, a deep amber and violet sky above.
@@ -439,9 +439,9 @@ Karakter: 598
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Barak malam | 1–2 | 1:05 | Sunyi barak, bisik rencana, cemas menuju dini hari |
-| 2 · Fajar merah putih | 3–4 | 1:05 | Ledakan lega di fajar, lalu hangat dan ragu, ditutup firasat |
-| 3 · Seragam yang sama | 5 | 0:50 | Getir, berkabung, hangat di epilog |
+| 1: Barak malam | 1–2 | 1:05 | Sunyi barak, bisik rencana, cemas menuju dini hari |
+| 2: Fajar merah putih | 3–4 | 1:05 | Ledakan lega di fajar, lalu hangat dan ragu, ditutup firasat |
+| 3: Seragam yang sama | 5 | 0:50 | Getir, berkabung, hangat di epilog |
 
 **Cue 1**
 
@@ -689,6 +689,6 @@ Semua gambar di bawah belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gem
 
 ## Ide cadangan
 
-- sejarah · Peristiwa Merah Putih Manado · POV Kopral Mambi Runtukahu (tokoh nyata) yang harus memimpin serbuan setelah para sersannya ditangkap, dengan senapan yang konon kosong. Hook: "Atasanmu dipenjara. Senapanmu kosong. Dan kamu cuma kopral." Ditolak karena detail serbuannya baru satu sumber (tirto) dan pikirannya harus banyak direka.
-- sejarah · Peristiwa Merah Putih Manado · POV Kapten Jan Kaseger (tokoh nyata) yang ditodong ikut gerakan, lalu tiga minggu kemudian memimpin KNIL yang setia. Hook: "Kamu masih terikat sumpah pada Ratu. Malam ini, anak buahmu sendiri memintamu melanggarnya." Ditolak karena hanya satu sumber, keturunannya masih hidup, dan sudut ini mudah terbaca menghakimi.
-- sejarah · Peristiwa Merah Putih Manado · POV operator radio kapal kargo Australia SS Luna yang menangkap siaran Radio Brisbane tentang Manado. Hook: "Di tengah laut, radiomu menangkap nama kota yang belum pernah kamu dengar." Ditolak karena perannya hanya satu sumber (BeritaManado) dan terlalu jauh dari peristiwa untuk tiga menit.
+- sejarah, Peristiwa Merah Putih Manado, POV Kopral Mambi Runtukahu (tokoh nyata) yang harus memimpin serbuan setelah para sersannya ditangkap, dengan senapan yang konon kosong. Hook: "Atasanmu dipenjara. Senapanmu kosong. Dan kamu cuma kopral." Ditolak karena detail serbuannya baru satu sumber (tirto) dan pikirannya harus banyak direka.
+- sejarah, Peristiwa Merah Putih Manado, POV Kapten Jan Kaseger (tokoh nyata) yang ditodong ikut gerakan, lalu tiga minggu kemudian memimpin KNIL yang setia. Hook: "Kamu masih terikat sumpah pada Ratu. Malam ini, anak buahmu sendiri memintamu melanggarnya." Ditolak karena hanya satu sumber, keturunannya masih hidup, dan sudut ini mudah terbaca menghakimi.
+- sejarah, Peristiwa Merah Putih Manado, POV operator radio kapal kargo Australia SS Luna yang menangkap siaran Radio Brisbane tentang Manado. Hook: "Di tengah laut, radiomu menangkap nama kota yang belum pernah kamu dengar." Ditolak karena perannya hanya satu sumber (BeritaManado) dan terlalu jauh dari peristiwa untuk tiga menit.

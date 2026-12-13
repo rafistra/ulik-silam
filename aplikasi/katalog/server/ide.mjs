@@ -455,7 +455,7 @@ export function buatIde({ akar, aset, cariKanal, seri, data, pindahTahap, siarka
       Object.assign(st, ubah);
       const baru = dipakai(st);
       if (lama.model !== baru.model || lama.effort !== baru.effort)
-        catat(st, 'sistem', `Putaran berikutnya memakai ${baru.model ? NAMA_MODEL[baru.model] : 'model bawaan Claude Code'} · effort ${baru.effort || 'bawaan Claude Code'}`);
+        catat(st, 'sistem', `Putaran berikutnya memakai ${baru.model ? NAMA_MODEL[baru.model] : 'model bawaan Claude Code'}, effort ${baru.effort || 'bawaan Claude Code'}`);
       simpan(st);
       kabar(st);
       return publik(st);

@@ -1,6 +1,6 @@
 # Konsep Video POV: Kiai Sadrach
 
-Nov 6, 2026 · @Rafi
+Nov 6, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Santri yang menjadi kiai Kristen, ditolak dua pihak, ditangkap pada 1882, dan me
 | --- | --- |
 | Judul | POV: Kamu Kiai Sadrach, Santri yang Dicurigai Semua Pihak |
 | Slug | pov-kiai-sadrach |
-| Versi | v3 · 2026-11-11 |
+| Versi | v3, 2026-11-11 |
 | Durasi | 3:00 maksimum, target ±2:50 (perkiraan 2:48) |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -65,13 +65,13 @@ Zendeling Bieger, a Dutch Reformed missionary in his thirties to forties, Purwor
 
 ### Tangan baku "kamu" (bidikan A)
 
-**Tangan baku · Babak 1–2 (Radin)**, dipakai adegan 1 dan 5:
+**Tangan baku babak 1–2 (Radin)**, dipakai adegan 1 dan 5:
 
 ```
 slim young warm medium-brown hands with calloused palms and short plain nails, emerging from loose long sleeves of faded indigo cotton with a plain wide cuff, no rings or bracelets
 ```
 
-**Tangan baku · Babak 3–5 (Kiai Sadrach)**, dipakai adegan 9, 11, dan 13:
+**Tangan baku babak 3–5 (Kiai Sadrach)**, dipakai adegan 9, 11, dan 13:
 
 ```
 warm medium-brown hands of a man in his forties, broad palms, visible knuckles, short clean nails, emerging from long sleeves of plain black cloth with a narrow fitted cuff, no rings or bracelets
@@ -111,7 +111,7 @@ Aspect ratio: 9:16
 
 Enam babak, hitung mundur menuju penangkapan 1882; titik baliknya penolakan Sadrach di babak 4.
 
-[embedded content: struktur alur · 6 babak, 17 adegan]
+[embedded content: struktur alur, 6 babak, 17 adegan]
 
 ## Naskah adegan
 
@@ -172,7 +172,7 @@ Referensi wajah: sejak v3, wajah, iket, dan baju Kiai Sadrach (dan bentuk wajah 
 
 ### Lembar karakter
 
-**Lembar karakter · Radin**
+**Lembar karakter: Radin**
 
 ```
 Character reference sheet of Radin.
@@ -185,7 +185,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Kiai Sadrach**
+**Lembar karakter: Kiai Sadrach**
 
 ```
 Character reference sheet of Kiai Sadrach.
@@ -198,7 +198,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Zendeling Bieger**
+**Lembar karakter: Zendeling Bieger**
 
 ```
 Character reference sheet of Zendeling Bieger.
@@ -213,7 +213,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Santri pengembara
 
-**Adegan 1 · Narasi (0:00–0:08):** Namamu Radin. Seorang santri pengembara. Sebentar lagi, kamu memilih jalan... yang tak akan dimaafkan banyak orang.
+**Narasi adegan 1 (0:00–0:08):** Namamu Radin. Seorang santri pengembara. Sebentar lagi, kamu memilih jalan... yang tak akan dimaafkan banyak orang.
 
 ```
 The viewer is Radin: the hands and forearms in the foreground match the first-person panel of the Radin reference image.
@@ -228,7 +228,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:19):** Kamu lahir dari keluarga petani miskin. Demi ngelmu, kamu berpindah dari satu guru ke guru lain... sampai Jombang dan Ponorogo.
+**Narasi adegan 2 (0:08–0:19):** Kamu lahir dari keluarga petani miskin. Demi ngelmu, kamu berpindah dari satu guru ke guru lain... sampai Jombang dan Ponorogo.
 
 ```
 Same character as the Radin reference image.
@@ -243,7 +243,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:31):** Di Kauman, Semarang, kamu menambahkan nama Abas. Di kota itu pula kamu bertemu Kiai Tunggul Wulung... guru Jawa yang lebih dulu memeluk Kristen.
+**Narasi adegan 3 (0:19–0:31):** Di Kauman, Semarang, kamu menambahkan nama Abas. Di kota itu pula kamu bertemu Kiai Tunggul Wulung... guru Jawa yang lebih dulu memeluk Kristen.
 
 ```
 Same character as the Radin reference image.
@@ -260,7 +260,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Nama baru
 
-**Adegan 4 · Narasi (0:31–0:42):** Di sebuah gereja tua di Batavia, kamu dibaptis. Nama barumu Sadrach... tokoh Kitab Daniel yang menolak tunduk pada raja Babilonia.
+**Narasi adegan 4 (0:31–0:42):** Di sebuah gereja tua di Batavia, kamu dibaptis. Nama barumu Sadrach... tokoh Kitab Daniel yang menolak tunduk pada raja Babilonia.
 
 ```
 Same character as the Radin reference image.
@@ -275,7 +275,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:42–0:50):** Kamu sempat membagikan selebaran Kristen dari rumah ke rumah. Tapi kamu tak pernah berhenti menjadi orang Jawa.
+**Narasi adegan 5 (0:42–0:50):** Kamu sempat membagikan selebaran Kristen dari rumah ke rumah. Tapi kamu tak pernah berhenti menjadi orang Jawa.
 
 ```
 The viewer is Radin: the hands and forearms in the foreground match the first-person panel of the Radin reference image.
@@ -292,7 +292,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Kiai dari Karangjasa
 
-**Adegan 6 · Narasi (0:50–0:59):** Kamu menetap di Karangjasa, dekat Kutoarjo. Orang desa memanggilmu Kiai... dan meminta doamu sebelum membuka hutan.
+**Narasi adegan 6 (0:50–0:59):** Kamu menetap di Karangjasa, dekat Kutoarjo. Orang desa memanggilmu Kiai... dan meminta doamu sebelum membuka hutan.
 
 ```
 Same character as the Kiai Sadrach reference image.
@@ -307,7 +307,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:59–1:08):** Jemaatmu tumbuh menjadi ribuan orang. Rumah ibadahmu dibangun bergaya Jawa, tanpa salib... sampai orang menyebutnya masjid.
+**Narasi adegan 7 (0:59–1:08):** Jemaatmu tumbuh menjadi ribuan orang. Rumah ibadahmu dibangun bergaya Jawa, tanpa salib... sampai orang menyebutnya masjid.
 
 ```
 Same character as the Kiai Sadrach reference image.
@@ -322,7 +322,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:08–1:18):** Jemaatmu tetap hidup rukun dengan tetangga. Upacara hidup mereka nyaris sama dengan upacara tetangga Muslimnya. Mereka bahkan ikut merayakan Lebaran.
+**Narasi adegan 8 (1:08–1:18):** Jemaatmu tetap hidup rukun dengan tetangga. Upacara hidup mereka nyaris sama dengan upacara tetangga Muslimnya. Mereka bahkan ikut merayakan Lebaran.
 
 ```
 Same character as the Kiai Sadrach reference image.
@@ -339,7 +339,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Dari dua arah
 
-**Adegan 9 · Narasi (1:18–1:27):** Tapi sebagian orang mencibir jemaatmu. Londo wurung, Jowo tanggung... jadi Belanda tidak, jadi Jawa pun setengah.
+**Narasi adegan 9 (1:18–1:27):** Tapi sebagian orang mencibir jemaatmu. Londo wurung, Jowo tanggung... jadi Belanda tidak, jadi Jawa pun setengah.
 
 ```
 The viewer is Kiai Sadrach: the hands and forearms in the foreground match the first-person panel of the Kiai Sadrach reference image.
@@ -354,7 +354,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:27–1:37):** Di pihak lain, para zendeling Belanda gusar. Ajaranmu, kata mereka, terlalu Jawa... dan menyimpang dari ajaran yang benar.
+**Narasi adegan 10 (1:27–1:37):** Di pihak lain, para zendeling Belanda gusar. Ajaranmu, kata mereka, terlalu Jawa... dan menyimpang dari ajaran yang benar.
 
 ```
 Same character as the Zendeling Bieger reference image.
@@ -369,7 +369,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:37–1:45):** Mereka ingin jemaatmu berada di bawah pimpinan Belanda. Kamu menolak. Dan penolakan itu... ada harganya.
+**Narasi adegan 11 (1:37–1:45):** Mereka ingin jemaatmu berada di bawah pimpinan Belanda. Kamu menolak. Dan penolakan itu... ada harganya.
 
 ```
 Same character as the Zendeling Bieger reference image.
@@ -387,7 +387,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Penjara Kutoarjo
 
-**Adegan 12 · Narasi (1:45–1:56):** Pejabat kolonial menuduhmu menghalangi vaksinasi cacar. Kamu memang ragu, bekas cacar bagimu adalah cela di tubuh. Tapi pemerintah lebih takut pada pengaruhmu.
+**Narasi adegan 12 (1:45–1:56):** Pejabat kolonial menuduhmu menghalangi vaksinasi cacar. Kamu memang ragu, bekas cacar bagimu adalah cela di tubuh. Tapi pemerintah lebih takut pada pengaruhmu.
 
 ```
 Same character as the Kiai Sadrach reference image.
@@ -402,7 +402,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:56–2:02):** Tiga minggu kamu dikurung di penjara Kutoarjo. Tanpa kepastian.
+**Narasi adegan 13 (1:56–2:02):** Tiga minggu kamu dikurung di penjara Kutoarjo. Tanpa kepastian.
 
 ```
 The viewer is Kiai Sadrach: the hands and forearms in the foreground match the first-person panel of the Kiai Sadrach reference image.
@@ -416,7 +416,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:02–2:14):** Lalu kamu jadi tahanan rumah... di rumah zendeling yang ditunjuk menggantikanmu memimpin jemaat. Tiga bulan kemudian, kamu dibebaskan. Buktinya tak cukup.
+**Narasi adegan 14 (2:02–2:14):** Lalu kamu jadi tahanan rumah... di rumah zendeling yang ditunjuk menggantikanmu memimpin jemaat. Tiga bulan kemudian, kamu dibebaskan. Buktinya tak cukup.
 
 ```
 Same character as the Kiai Sadrach reference image.
@@ -432,7 +432,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:14–2:23):** Hanya sedikit orang Belanda yang membelamu. Zendeling bernama Wilhelm menyebut penangkapanmu kesalahan besar... lalu duduk sejajar di sampingmu.
+**Narasi adegan 15 (2:14–2:23):** Hanya sedikit orang Belanda yang membelamu. Zendeling bernama Wilhelm menyebut penangkapanmu kesalahan besar... lalu duduk sejajar di sampingmu.
 
 ```
 Same character as the Kiai Sadrach reference image.
@@ -448,7 +448,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Berdiri sendiri
 
-**Adegan 16 · Narasi (2:23–2:32):** Kamu tak pernah mau tunduk pada zending. Saat kamu wafat, jemaatmu sekitar dua puluh ribu orang.
+**Narasi adegan 16 (2:23–2:32):** Kamu tak pernah mau tunduk pada zending. Saat kamu wafat, jemaatmu sekitar dua puluh ribu orang.
 
 ```
 Same character as the Kiai Sadrach reference image.
@@ -463,7 +463,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:32–2:43):** Murtad, kata sebagian tetangga. Sesat, kata zending. Kalau kamu Sadrach... kamu tunduk supaya aman, atau berdiri sendiri dan dicurigai semua orang?
+**Narasi adegan 17 (2:32–2:43):** Murtad, kata sebagian tetangga. Sesat, kata zending. Kalau kamu Sadrach... kamu tunduk supaya aman, atau berdiri sendiri dan dicurigai semua orang?
 
 ```
 Wide shot at eye level from the end of an empty village path, the silhouette of the square Javanese prayer house of Karangjasa at night: a steep three-tiered thatched pyramidal roof crowned with a crossed cakra wheel and wayang arrow ornament, woven bamboo walls, a single small oil lamp burning on the front step, its glow the only warm light.
@@ -573,9 +573,9 @@ Karakter: 295
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Jalan santri | 1–3 | 1:25 | Misterius lalu hangat dan tumbuh |
-| 2 · Dua arah | 4–5 | 1:10 | Tegang, menggelap, hening di penjara |
-| 3 · Berdiri sendiri | 6 | 0:25 | Reflektif, satu nada yang menggantung |
+| 1: Jalan santri | 1–3 | 1:25 | Misterius lalu hangat dan tumbuh |
+| 2: Dua arah | 4–5 | 1:10 | Tegang, menggelap, hening di penjara |
+| 3: Berdiri sendiri | 6 | 0:25 | Reflektif, satu nada yang menggantung |
 
 **Cue 1**
 
@@ -771,7 +771,7 @@ Tahap 2B (riset visual):
 
 ## Ide cadangan
 
-- **2026-11-06 · sejarah · Kiai Sadrach** — Petani Karangjasa (fiktif), 1870-an–1882, yang ikut jemaat Sadrach dan menyaksikan penangkapannya. Hook: "Kamu petani di Bagelen. Hari ini, seorang kiai datang ke desamu. Ia tidak membawa Al-Qur'an."
-- **2026-11-06 · sejarah · Kiai Sadrach** — Zendeling muda Belanda (fiktif) yang dikirim membina jemaat Sadrach dan mendapati mereka tak mau tunduk. Hook: "Kamu datang untuk memimpin mereka. Ternyata mereka sudah punya pemimpin." Bisa memakai sosok J. Wilhelm (tokoh nyata, wafat 1892).
-- **2026-11-06 · sejarah · Kiai Sadrach** — Juru tulis pribumi kantor kontrolir (fiktif), 1882, yang menyalin berkas tuduhan vaksinasi cacar. Hook: "Kamu hanya juru tulis. Tapi tanda tanganmu ada di surat penangkapan seorang kiai."
-- **2026-11-06 · sejarah · Kiai Sadrach** — 1893: anggota jemaat dipaksa memilih antara gereja Sadrach dan gereja kolonial; dari 6.374 anggota, sekitar 150 memihak misionaris Eropa (CRCS UGM, 1 sumber).
+- **2026-11-06, sejarah, Kiai Sadrach** — Petani Karangjasa (fiktif), 1870-an–1882, yang ikut jemaat Sadrach dan menyaksikan penangkapannya. Hook: "Kamu petani di Bagelen. Hari ini, seorang kiai datang ke desamu. Ia tidak membawa Al-Qur'an."
+- **2026-11-06, sejarah, Kiai Sadrach** — Zendeling muda Belanda (fiktif) yang dikirim membina jemaat Sadrach dan mendapati mereka tak mau tunduk. Hook: "Kamu datang untuk memimpin mereka. Ternyata mereka sudah punya pemimpin." Bisa memakai sosok J. Wilhelm (tokoh nyata, wafat 1892).
+- **2026-11-06, sejarah, Kiai Sadrach** — Juru tulis pribumi kantor kontrolir (fiktif), 1882, yang menyalin berkas tuduhan vaksinasi cacar. Hook: "Kamu hanya juru tulis. Tapi tanda tanganmu ada di surat penangkapan seorang kiai."
+- **2026-11-06, sejarah, Kiai Sadrach** — 1893: anggota jemaat dipaksa memilih antara gereja Sadrach dan gereja kolonial; dari 6.374 anggota, sekitar 150 memihak misionaris Eropa (CRCS UGM, 1 sumber).

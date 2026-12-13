@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Prajurit Portugis di Benteng Ternate |
 | Slug | pov-prajurit-portugis-gamlamo |
-| Versi | v1 · 2026-11-07 |
+| Versi | v1, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Ternate, Maluku Utara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,13 +38,13 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 4, 8 (dari belakang, samping, atau tidak fokus; wajah tidak dominan). Istri Ternate tampil di 2, 7, 8, 15. Adegan B lain menyorot Hiri, aula, halaman, istana, dan reruntuhan.
 
-**Deskripsi tokoh baku · Prajurit Portugis:** Prajurit Portugis, a fictional Portuguese soldier of the garrison of the fortress of São João Baptista on Ternate, Moluccas, about 30 years old, in 1570. Lean and wiry, of medium height, sun-browned olive skin, a narrow weathered face with hollow cheeks, dark brown eyes under heavy dark eyebrows, an aquiline nose, thin lips, short dark brown hair and a short untrimmed dark beard. A plain, slightly rusted steel pointed morion helmet (cabasset) with a narrow brim and a small backward-turned point at the top, tied with a leather chin strap; a faded off-white linen shirt with sleeves rolled to mid-forearm under a sleeveless dull ochre cotton jerkin quilted in vertical lines; a plain dented steel breastplate strapped over the jerkin; loose knee-length dark brown breeches; bare calves; worn flat brown leather shoes. A plain leather belt carrying a cross-hilted sword in a scuffed scabbard, a cow-horn powder flask and a coiled slow-match cord. Carries a matchlock arquebus with a dark wooden stock and an iron barrel. A thin plain silver ring on the left ring finger. Guarded posture, shoulders slightly forward, eyes always drifting toward the gate.
+**Deskripsi tokoh baku (Prajurit Portugis):** Prajurit Portugis, a fictional Portuguese soldier of the garrison of the fortress of São João Baptista on Ternate, Moluccas, about 30 years old, in 1570. Lean and wiry, of medium height, sun-browned olive skin, a narrow weathered face with hollow cheeks, dark brown eyes under heavy dark eyebrows, an aquiline nose, thin lips, short dark brown hair and a short untrimmed dark beard. A plain, slightly rusted steel pointed morion helmet (cabasset) with a narrow brim and a small backward-turned point at the top, tied with a leather chin strap; a faded off-white linen shirt with sleeves rolled to mid-forearm under a sleeveless dull ochre cotton jerkin quilted in vertical lines; a plain dented steel breastplate strapped over the jerkin; loose knee-length dark brown breeches; bare calves; worn flat brown leather shoes. A plain leather belt carrying a cross-hilted sword in a scuffed scabbard, a cow-horn powder flask and a coiled slow-match cord. Carries a matchlock arquebus with a dark wooden stock and an iron barrel. A thin plain silver ring on the left ring finger. Guarded posture, shoulders slightly forward, eyes always drifting toward the gate.
 
-**Tangan baku · Babak 1–2:** Hands and forearms of a Portuguese man about thirty: sun-browned olive skin with dark hair on the forearms, broad knuckles, calluses on the palms, short dirt-rimmed nails, a thin plain silver ring on the left ring finger, sleeves of a faded off-white linen shirt rolled to mid-forearm under the edge of a dull ochre quilted cotton jerkin.
+**Tangan baku babak 1–2:** Hands and forearms of a Portuguese man about thirty: sun-browned olive skin with dark hair on the forearms, broad knuckles, calluses on the palms, short dirt-rimmed nails, a thin plain silver ring on the left ring finger, sleeves of a faded off-white linen shirt rolled to mid-forearm under the edge of a dull ochre quilted cotton jerkin.
 
-**Tangan baku · Babak 3–5:** Hands and forearms of a Portuguese man about thirty, gaunt from years of hunger: sun-browned olive skin over bony wrists and raised tendons, dark hair on the forearms, cracked calluses, broken dirt-rimmed nails, the same thin plain silver ring loose on the left ring finger, frayed and patched sleeves of a yellowed linen shirt rolled to the elbow.
+**Tangan baku babak 3–5:** Hands and forearms of a Portuguese man about thirty, gaunt from years of hunger: sun-browned olive skin over bony wrists and raised tendons, dark hair on the forearms, cracked calluses, broken dirt-rimmed nails, the same thin plain silver ring loose on the left ring finger, frayed and patched sleeves of a yellowed linen shirt rolled to the elbow.
 
-**Deskripsi tokoh baku · Istri Ternate:** Istri Ternate, a fictional Ternatan woman about 25 years old, wife of a Portuguese soldier, living in the walled settlement beside the Portuguese fortress on Ternate in 1570. Slender and upright, warm medium-brown skin, a round face with broad cheekbones, dark almond-shaped eyes, thick straight eyebrows, a small broad nose, full lips tinted dark red from chewing betel, long straight black hair gathered in a low knot at the nape. A loose, long-sleeved, hip-length plain off-white cotton upper garment; an ankle-length wrapped skirt cloth of imported Indian cotton woven in a small red-and-indigo check, tucked at the waist; a plain indigo cotton shoulder cloth; barefoot. Small plain gold stud earrings and no other jewelry. Often carries a small woven pandanus basket. Calm, watchful eyes and a steady, upright way of standing, her hands rarely still.
+**Deskripsi tokoh baku (Istri Ternate):** Istri Ternate, a fictional Ternatan woman about 25 years old, wife of a Portuguese soldier, living in the walled settlement beside the Portuguese fortress on Ternate in 1570. Slender and upright, warm medium-brown skin, a round face with broad cheekbones, dark almond-shaped eyes, thick straight eyebrows, a small broad nose, full lips tinted dark red from chewing betel, long straight black hair gathered in a low knot at the nape. A loose, long-sleeved, hip-length plain off-white cotton upper garment; an ankle-length wrapped skirt cloth of imported Indian cotton woven in a small red-and-indigo check, tucked at the waist; a plain indigo cotton shoulder cloth; barefoot. Small plain gold stud earrings and no other jewelry. Often carries a small woven pandanus basket. Calm, watchful eyes and a steady, upright way of standing, her hands rarely still.
 
 **Figuran:** prajurit dan pengawal Ternate bertelanjang dada atau berompi katun berlapis, kain lilit selutut, ikat kepala kain, tombak panjang, perisai kayu sempit bertatah kerang, pedang berjumbai bulu; usia dan perawakan beragam, tanpa morion dan tanpa rompi oker milik "kamu". Perempuan dan kerabat Ternate memakai kain polos atau kotak dengan warna berbeda dari kain kotak merah-nila milik Istri Ternate. Prajurit Portugis lain memakai doublet pudar, topi kain, atau tanpa helm, tidak memakai rompi oker. Sultan Khairun (adegan 3), Baabullah (6, 16), kapten pengganti Mesquita (11), Nuno Pereira de Lacerda (14), dan utusan Ternate (13) berwajah rekaan dan tampil kurang dari tiga adegan, jadi tanpa lembar karakter; Baabullah digambar dari catatan Drake (1579).
 
@@ -119,7 +119,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Prajurit Portu
 
 ### Lembar karakter
 
-**Lembar karakter · Prajurit Portugis**
+**Lembar karakter: Prajurit Portugis**
 
 ```
 Character reference sheet of Prajurit Portugis.
@@ -133,7 +133,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Istri Ternate**
+**Lembar karakter: Istri Ternate**
 
 ```
 Character reference sheet of Istri Ternate.
@@ -148,7 +148,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Undangan berdamai
 
-**Adegan 1 · Narasi (0:00–0:10):** Kamu prajurit Portugis di benteng Ternate. Bangsamu membunuh sultan mereka. Kini putranya mengepung bentengmu... dan dia tidak terburu-buru.
+**Narasi adegan 1 (0:00–0:10):** Kamu prajurit Portugis di benteng Ternate. Bangsamu membunuh sultan mereka. Kini putranya mengepung bentengmu... dan dia tidak terburu-buru.
 
 ```
 The viewer is Prajurit Portugis: the hands and forearms in the foreground match the first-person panel of the Prajurit Portugis reference image.
@@ -162,7 +162,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:19):** Benteng ini dibangun bangsamu demi cengkih Ternate. Di sini kamu menikahi perempuan Ternate. Pulau ini hampir terasa seperti rumah.
+**Narasi adegan 2 (0:10–0:19):** Benteng ini dibangun bangsamu demi cengkih Ternate. Di sini kamu menikahi perempuan Ternate. Pulau ini hampir terasa seperti rumah.
 
 ```
 Same character as the Prajurit Portugis reference image.
@@ -177,7 +177,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:31):** Kamu berjaga di gerbang. Sultan Khairun datang atas undangan kaptenmu, Mesquita, untuk berdamai. Pengawalnya ditahan di luar. Saat dia pulang... belati terhunus.
+**Narasi adegan 3 (0:19–0:31):** Kamu berjaga di gerbang. Sultan Khairun datang atas undangan kaptenmu, Mesquita, untuk berdamai. Pengawalnya ditahan di luar. Saat dia pulang... belati terhunus.
 
 ```
 The viewer is Prajurit Portugis: the hands and forearms in the foreground match the first-person panel of the Prajurit Portugis reference image.
@@ -194,7 +194,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Sumpah dari Hiri
 
-**Adegan 4 · Narasi (0:31–0:40):** Sultan Khairun roboh, tiga langkah darimu. Yang menikamnya keponakan kaptenmu sendiri. Dan kamu hanya berdiri, tidak bergerak.
+**Narasi adegan 4 (0:31–0:40):** Sultan Khairun roboh, tiga langkah darimu. Yang menikamnya keponakan kaptenmu sendiri. Dan kamu hanya berdiri, tidak bergerak.
 
 ```
 Same character as the Prajurit Portugis reference image.
@@ -208,7 +208,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:40–0:48):** Orang Ternate meminta jenazah sultannya dikembalikan. Kaptenmu menolak. Konon, jenazah itu dipotong-potong, lalu dibuang ke laut.
+**Narasi adegan 5 (0:40–0:48):** Orang Ternate meminta jenazah sultannya dikembalikan. Kaptenmu menolak. Konon, jenazah itu dipotong-potong, lalu dibuang ke laut.
 
 ```
 The viewer is Prajurit Portugis: the hands and forearms in the foreground match the first-person panel of the Prajurit Portugis reference image.
@@ -222,7 +222,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:59):** Kabarnya, di Pulau Hiri, putranya dinobatkan sebagai Sultan Baabullah. Dia bersumpah membalas kematian ayahnya. Tak lama, laut di depan bentengmu penuh kora-kora.
+**Narasi adegan 6 (0:48–0:59):** Kabarnya, di Pulau Hiri, putranya dinobatkan sebagai Sultan Baabullah. Dia bersumpah membalas kematian ayahnya. Tak lama, laut di depan bentengmu penuh kora-kora.
 
 ```
 Wide-medium shot from a low angle on the beach of the small island of Hiri at late afternoon, a wide sky over the strait and the cone of Gamalama on Ternate across the water.
@@ -237,7 +237,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Dikepung keluarga sendiri
 
-**Adegan 7 · Narasi (0:59–1:09):** Anehnya, mereka tak pernah menyerbu masuk. Perahu berjaga di laut, jalan darat ditutup. Yang boleh masuk hanya sedikit sagu.
+**Narasi adegan 7 (0:59–1:09):** Anehnya, mereka tak pernah menyerbu masuk. Perahu berjaga di laut, jalan darat ditutup. Yang boleh masuk hanya sedikit sagu.
 
 ```
 The viewer is Prajurit Portugis: the hands and forearms in the foreground match the first-person panel of the Prajurit Portugis reference image.
@@ -252,7 +252,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:09–1:18):** Banyak penghuni benteng beristri perempuan Ternate, seperti kamu. Kadang istrimu berbisik dengan kakaknya lewat celah gerbang. Kakaknya ikut mengepungmu.
+**Narasi adegan 8 (1:09–1:18):** Banyak penghuni benteng beristri perempuan Ternate, seperti kamu. Kadang istrimu berbisik dengan kakaknya lewat celah gerbang. Kakaknya ikut mengepungmu.
 
 ```
 Same character as the Prajurit Portugis reference image.
@@ -267,7 +267,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:18–1:27):** Bulan berganti tahun. Tanganmu makin kurus memegang jatah sagu. Dan kapal bantuan dari Malaka tak pernah muncul.
+**Narasi adegan 9 (1:18–1:27):** Bulan berganti tahun. Tanganmu makin kurus memegang jatah sagu. Dan kapal bantuan dari Malaka tak pernah muncul.
 
 ```
 The viewer is Prajurit Portugis: the hands and forearms in the foreground match the first-person panel of the Prajurit Portugis reference image.
@@ -283,7 +283,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Benteng yang terlupakan
 
-**Adegan 10 · Narasi (1:27–1:35):** Kapal itu tidak akan pernah datang. Malaka sendiri sedang diserang Aceh dan Jepara. Bentengmu sudah terlupakan.
+**Narasi adegan 10 (1:27–1:35):** Kapal itu tidak akan pernah datang. Malaka sendiri sedang diserang Aceh dan Jepara. Bentengmu sudah terlupakan.
 
 ```
 The viewer is Prajurit Portugis: the hands and forearms in the foreground match the first-person panel of the Prajurit Portugis reference image.
@@ -297,7 +297,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:35–1:44):** Mesquita sudah dicopot, diganti kapten lain. Tapi Baabullah menuntut lebih. Pembunuh ayahnya harus diserahkan dan diadili.
+**Narasi adegan 11 (1:35–1:44):** Mesquita sudah dicopot, diganti kapten lain. Tapi Baabullah menuntut lebih. Pembunuh ayahnya harus diserahkan dan diadili.
 
 ```
 Medium-wide shot at eye level inside the dim vaulted ground-floor hall of the stone keep at midday, light falling in one shaft from a high narrow window.
@@ -310,7 +310,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:44–1:53):** Lima tahun. Goresan di dindingmu sudah tak terhitung. Lalu suatu pagi, utusan sultan berdiri di gerbang.
+**Narasi adegan 12 (1:44–1:53):** Lima tahun. Goresan di dindingmu sudah tak terhitung. Lalu suatu pagi, utusan sultan berdiri di gerbang.
 
 ```
 The viewer is Prajurit Portugis: the hands and forearms in the foreground match the first-person panel of the Prajurit Portugis reference image.
@@ -326,7 +326,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Dua puluh empat jam
 
-**Adegan 13 · Narasi (1:53–2:02):** Dua puluh empat jam. Hanya itu waktu yang diberikan Sultan Baabullah agar kalian semua pergi dari Ternate.
+**Narasi adegan 13 (1:53–2:02):** Dua puluh empat jam. Hanya itu waktu yang diberikan Sultan Baabullah agar kalian semua pergi dari Ternate.
 
 ```
 The viewer is Prajurit Portugis: the hands and forearms in the foreground match the first-person panel of the Prajurit Portugis reference image.
@@ -340,7 +340,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:02–2:12):** Kaptenmu, Nuno Pereira de Lacerda, menerima. Tak seorang pun dilukai. Kalian boleh pergi ke Ambon, membawa istri dan anak.
+**Narasi adegan 14 (2:02–2:12):** Kaptenmu, Nuno Pereira de Lacerda, menerima. Tak seorang pun dilukai. Kalian boleh pergi ke Ambon, membawa istri dan anak.
 
 ```
 Wide shot from a slightly high angle over the courtyard of the fortress at midday, the stone keep on one side and the open gate on the other, bright sky above.
@@ -352,7 +352,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:12–2:23):** Orang kelahiran Ternate boleh tinggal, asal tunduk pada sultan. Istrimu menatap gerbang yang terbuka. Kamu tak berani bertanya, ke mana dia melangkah.
+**Narasi adegan 15 (2:12–2:23):** Orang kelahiran Ternate boleh tinggal, asal tunduk pada sultan. Istrimu menatap gerbang yang terbuka. Kamu tak berani bertanya, ke mana dia melangkah.
 
 ```
 The viewer is Prajurit Portugis: the hands and forearms in the foreground match the first-person panel of the Prajurit Portugis reference image.
@@ -367,7 +367,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:23–2:33):** Benteng itu lalu menjadi istana Sultan Baabullah. Satu setengah abad kemudian, penulis Belanda Valentijn mencatat julukannya: Penguasa 72 Pulau.
+**Narasi adegan 16 (2:23–2:33):** Benteng itu lalu menjadi istana Sultan Baabullah. Satu setengah abad kemudian, penulis Belanda Valentijn mencatat julukannya: Penguasa 72 Pulau.
 
 ```
 Medium-wide shot from a low angle in the courtyard of the former Portuguese fortress, now a royal court, in late afternoon, the stone keep hung with woven mats and cloth and a warm sky above.
@@ -379,7 +379,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:33–2:45):** Kini, sisa temboknya berdiri di kaki Gamalama. Bangsamu datang menguasai pulau ini. Kamu pergi hidup-hidup... karena putra sultan yang dibunuh bangsamu menepati janji.
+**Narasi adegan 17 (2:33–2:45):** Kini, sisa temboknya berdiri di kaki Gamalama. Bangsamu datang menguasai pulau ini. Kamu pergi hidup-hidup... karena putra sultan yang dibunuh bangsamu menepati janji.
 
 ```
 Medium-wide shot at eye level, present-day dusk on the southwest coast of Ternate, broken fragments of old grey stone fortress walls and a rounded bastion overgrown with grass and vines, the near-conical volcano Gamalama rising behind under a deep blue and amber sky.
@@ -477,9 +477,9 @@ Karakter: 818
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Gerbang dan sumpah | 1–2 | 1:05 | Gelap dan menahan napas, satu pukulan tajam di pembunuhan, duka dan sumpah yang membesar |
-| 2 · Benteng yang lapar | 3–4 | 1:00 | Intim, sesak, menunggu; makin tipis dan sunyi menuju momen hening |
-| 3 · Gerbang terbuka | 5 | 1:00 | Tegang singkat, lalu lega yang getir dan reflektif sampai penutup |
+| 1: Gerbang dan sumpah | 1–2 | 1:05 | Gelap dan menahan napas, satu pukulan tajam di pembunuhan, duka dan sumpah yang membesar |
+| 2: Benteng yang lapar | 3–4 | 1:00 | Intim, sesak, menunggu; makin tipis dan sunyi menuju momen hening |
+| 3: Gerbang terbuka | 5 | 1:00 | Tegang singkat, lalu lega yang getir dan reflektif sampai penutup |
 
 **Cue 1**
 
@@ -743,6 +743,6 @@ Saran referensi: unggah foto *Pointed Morion* (Met Museum, domain publik) bersam
 
 ## Ide cadangan
 
-- sejarah · Pengepungan Benteng Gamlamo · POV Istri Ternate di dalam benteng, terjepit antara suami Portugis dan kakak di barisan pengepung, sampai harus memilih di gerbang 1575. Hook: "Suamimu di dalam benteng. Kakakmu di luar, memegang tombak." Ditolak sebagai posisi utama karena perempuan seperti ini nyaris tak tercatat namanya dan ironi "pengepung yang terkepung" lebih tajam dari sisi Portugis; disimpan sebagai sekuel yang menjawab pertanyaan penutup.
-- sejarah · Pengepungan Benteng Gamlamo · POV pendayung kora-kora Ternate yang lima tahun mengitari benteng yang tak boleh diserbu. Hook: "Lima tahun kamu mendayung mengelilingi benteng yang dilarang kamu serbu." Ditolak karena visualnya berulang di laut dan posisinya tidak bisa menyaksikan pembunuhan di gerbang.
-- sejarah · Ternate 1579 · POV juru dayung kora-kora sultan yang menyambut kapal Francis Drake, empat tahun setelah Portugis terusir. Hook: "Kapal asing datang lagi. Kali ini sultanmu yang menentukan syaratnya." Ditolak untuk video ini karena berada di luar rentang pengepungan; cocok sebagai lanjutan kartu Ulikan.
+- sejarah, Pengepungan Benteng Gamlamo, POV Istri Ternate di dalam benteng, terjepit antara suami Portugis dan kakak di barisan pengepung, sampai harus memilih di gerbang 1575. Hook: "Suamimu di dalam benteng. Kakakmu di luar, memegang tombak." Ditolak sebagai posisi utama karena perempuan seperti ini nyaris tak tercatat namanya dan ironi "pengepung yang terkepung" lebih tajam dari sisi Portugis; disimpan sebagai sekuel yang menjawab pertanyaan penutup.
+- sejarah, Pengepungan Benteng Gamlamo, POV pendayung kora-kora Ternate yang lima tahun mengitari benteng yang tak boleh diserbu. Hook: "Lima tahun kamu mendayung mengelilingi benteng yang dilarang kamu serbu." Ditolak karena visualnya berulang di laut dan posisinya tidak bisa menyaksikan pembunuhan di gerbang.
+- sejarah, Ternate 1579, POV juru dayung kora-kora sultan yang menyambut kapal Francis Drake, empat tahun setelah Portugis terusir. Hook: "Kapal asing datang lagi. Kali ini sultanmu yang menentukan syaratnya." Ditolak untuk video ini karena berada di luar rentang pengepungan; cocok sebagai lanjutan kartu Ulikan.

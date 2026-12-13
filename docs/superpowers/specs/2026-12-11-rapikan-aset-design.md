@@ -1,6 +1,6 @@
 # Rapikan aset di katalog
 
-Tanggal: 11 Desember 2026. Mockup: https://claude.ai/artifact/MRxeq7sqK1HFvkWSvzX4RC (artboard "Versi 2 · Rapikan folder aset").
+Tanggal: 11 Desember 2026. Mockup: https://claude.ai/artifact/MRxeq7sqK1HFvkWSvzX4RC (artboard "Versi 2, Rapikan folder aset").
 
 ## Maksud
 

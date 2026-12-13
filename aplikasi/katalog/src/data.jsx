@@ -148,7 +148,7 @@ export function useToast() {
   return d;
 }
 
-/** Toast standar setelah penulisan: "<aksi> · berkas1, berkas2" plus status STATUS.md. */
+/** Toast standar setelah penulisan: pesan aksi, daftar berkas yang ditulis, plus status STATUS.md. */
 export function toastTulis(aksi, hasil = {}) {
   const berkas = [...(hasil.berkas || [])];
   const baris = [];

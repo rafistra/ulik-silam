@@ -1,6 +1,6 @@
 # Sampul per platform (TikTok dan YouTube) dengan posisi gambar yang bisa diseret
 
-Tanggal: 2026-11-23 · Disetujui Rafi di percakapan.
+Tanggal: 2026-11-23, Disetujui Rafi di percakapan.
 
 ## Mengapa
 

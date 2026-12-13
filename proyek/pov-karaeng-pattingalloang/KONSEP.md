@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Karaeng Pattingalloang di Makassar 1644 |
 | Slug | pov-karaeng-pattingalloang |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Makassar, Kerajaan Gowa |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,9 +38,9 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 5, 7, 12, 13 (adegan 12 dan 13 dengan uban lebih banyak: ±51 dan ±53 tahun). Adegan 8, 11, 14, 15, 16 tanpa "kamu".
 
-**Deskripsi tokoh baku · Karaeng Pattingalloang:** Karaeng Pattingalloang, Makassarese nobleman of about 45, chancellor (mangkubumi) of the Sultanate of Gowa, Makassar, 1644. Slim, upright, medium height, warm medium-brown skin, oval face with a high forehead, alert dark brown eyes under thin arched brows, narrow straight nose, trimmed black moustache and short chin beard with first grey strands, hair tied in a small knot at the nape. Deep red cotton headcloth with fine black checks, wrapped close with one corner folded into a short peak above the forehead; collarless, long-sleeved, hip-length fitted jacket of deep indigo fine cotton with narrow gold-thread edging; loose knee-length white cotton trousers; large-checked maroon, ochre and black silk sarong folded at the waist to below the knees, held by a narrow cream sash; barefoot. Keris with a plain dark wooden hilt tucked upright at the front of the sash; silver ring with a dark red stone on the left ring finger; faint ink stains on the right fingertips. Holds himself upright, head tilted slightly forward, as if about to ask another question.
+**Deskripsi tokoh baku (Karaeng Pattingalloang):** Karaeng Pattingalloang, Makassarese nobleman of about 45, chancellor (mangkubumi) of the Sultanate of Gowa, Makassar, 1644. Slim, upright, medium height, warm medium-brown skin, oval face with a high forehead, alert dark brown eyes under thin arched brows, narrow straight nose, trimmed black moustache and short chin beard with first grey strands, hair tied in a small knot at the nape. Deep red cotton headcloth with fine black checks, wrapped close with one corner folded into a short peak above the forehead; collarless, long-sleeved, hip-length fitted jacket of deep indigo fine cotton with narrow gold-thread edging; loose knee-length white cotton trousers; large-checked maroon, ochre and black silk sarong folded at the waist to below the knees, held by a narrow cream sash; barefoot. Keris with a plain dark wooden hilt tucked upright at the front of the sash; silver ring with a dark red stone on the left ring finger; faint ink stains on the right fingertips. Holds himself upright, head tilted slightly forward, as if about to ask another question.
 
-**Tangan baku · Babak 1–5:** Hands and forearms of a Makassarese nobleman in his mid-forties: warm medium-brown skin, slender long fingers with neatly trimmed nails, faint ink stains on the right index and middle fingertips, a silver ring set with a dark red stone on the left ring finger, long fitted sleeves of a deep indigo fine cotton jacket ending at the wrists with narrow gold-thread edging, no tattoos.
+**Tangan baku babak 1–5:** Hands and forearms of a Makassarese nobleman in his mid-forties: warm medium-brown skin, slender long fingers with neatly trimmed nails, faint ink stains on the right index and middle fingertips, a silver ring set with a dark red stone on the left ring finger, long fitted sleeves of a deep indigo fine cotton jacket ending at the wrists with narrow gold-thread edging, no tattoos.
 
 **Figuran:** kuli dan prajurit Makassar bertelanjang dada dengan kain katun polos cokelat atau nila dan ikat kepala polos pudar; sandera dan pasukan Bugis dengan kain kotak pudar atau jaket gelap polos; pedagang dan utusan Kompeni dengan doublet wol gelap, kerah linen putih jatuh (falling band), celana selutut, topi laken hitam bertepi lebar. Tidak ada figuran yang memakai ikat kepala merah berkotak hitam, jaket nila bertepi benang emas, atau sarung sutra kotak marun-oker milik Pattingalloang. Alexandre de Rhodes (adegan 4–5), Arung Palakka kecil (adegan 8–9), dan Vondel (adegan 11) tampil kurang dari tiga adegan, jadi tanpa lembar karakter; deskripsinya disalin sama di setiap prompt.
 
@@ -114,7 +114,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Karaeng Pattingall
 
 ### Lembar karakter
 
-**Lembar karakter · Karaeng Pattingalloang**
+**Lembar karakter: Karaeng Pattingalloang**
 
 ```
 Character reference sheet of Karaeng Pattingalloang.
@@ -129,7 +129,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Cendana untuk dunia
 
-**Adegan 1 · Narasi (0:00–0:08):** Kamu memesan seluruh dunia dari Amsterdam. Bayarannya: muatan kayu cendana.
+**Narasi adegan 1 (0:00–0:08):** Kamu memesan seluruh dunia dari Amsterdam. Bayarannya: muatan kayu cendana.
 
 ```
 The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground match the first-person panel of the Karaeng Pattingalloang reference image.
@@ -143,7 +143,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:18):** Kamu Karaeng Pattingalloang, mangkubumi Kerajaan Gowa. Bahasa Portugismu sefasih orang Lisboa. Di tanganmu selalu ada buku Eropa, terutama matematika.
+**Narasi adegan 2 (0:08–0:18):** Kamu Karaeng Pattingalloang, mangkubumi Kerajaan Gowa. Bahasa Portugismu sefasih orang Lisboa. Di tanganmu selalu ada buku Eropa, terutama matematika.
 
 ```
 Same character as the Karaeng Pattingalloang reference image.
@@ -156,7 +156,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:30):** Pesananmu: bola dunia raksasa, peta dunia, atlas, dan teropong. Keterangannya harus berbahasa Spanyol, Portugis, atau Latin. Bukan Belanda... padahal Kompeni Belanda yang akan mengantarnya.
+**Narasi adegan 3 (0:18–0:30):** Pesananmu: bola dunia raksasa, peta dunia, atlas, dan teropong. Keterangannya harus berbahasa Spanyol, Portugis, atau Latin. Bukan Belanda... padahal Kompeni Belanda yang akan mengantarnya.
 
 ```
 The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground match the first-person panel of the Karaeng Pattingalloang reference image.
@@ -172,7 +172,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Tamu dari Barat
 
-**Adegan 4 · Narasi (0:30–0:41):** Bola duniamu belum tiba, tapi seorang pastor Prancis sudah duduk di hadapanmu. Kamu menghujani Alexandre de Rhodes dengan pertanyaan matematika dan astronomi.
+**Narasi adegan 4 (0:30–0:41):** Bola duniamu belum tiba, tapi seorang pastor Prancis sudah duduk di hadapanmu. Kamu menghujani Alexandre de Rhodes dengan pertanyaan matematika dan astronomi.
 
 ```
 The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground match the first-person panel of the Karaeng Pattingalloang reference image.
@@ -186,7 +186,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:52):** Kelak ia menulis, kamu sangat bijak dan masuk akal. Kekuranganmu, katanya, hanya satu: agamamu. Kamu tetap Muslim... dan tetap haus ilmu.
+**Narasi adegan 5 (0:41–0:52):** Kelak ia menulis, kamu sangat bijak dan masuk akal. Kekuranganmu, katanya, hanya satu: agamamu. Kamu tetap Muslim... dan tetap haus ilmu.
 
 ```
 Same character as the Karaeng Pattingalloang reference image.
@@ -199,7 +199,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:52–1:02):** Malamnya, kamu mengintip bulan lewat teropong model Galileo yang kamu beli dari Inggris. Tapi ancaman terdekat tidak datang dari langit.
+**Narasi adegan 6 (0:52–1:02):** Malamnya, kamu mengintip bulan lewat teropong model Galileo yang kamu beli dari Inggris. Tapi ancaman terdekat tidak datang dari langit.
 
 ```
 The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground match the first-person panel of the Karaeng Pattingalloang reference image.
@@ -215,7 +215,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Pelabuhan dan sandera
 
-**Adegan 7 · Narasi (1:02–1:11):** Kompeni menuntut monopoli rempah di pelabuhanmu. Kamu menolak. Makassar terbuka untuk semua bangsa, dari Portugis sampai Inggris.
+**Narasi adegan 7 (1:02–1:11):** Kompeni menuntut monopoli rempah di pelabuhanmu. Kamu menolak. Makassar terbuka untuk semua bangsa, dari Portugis sampai Inggris.
 
 ```
 Same character as the Karaeng Pattingalloang reference image.
@@ -228,7 +228,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:19):** Lalu Gowa menaklukkan Bone. Di antara sandera yang dibawa ke Makassar, ada seorang anak sebelas tahun.
+**Narasi adegan 8 (1:11–1:19):** Lalu Gowa menaklukkan Bone. Di antara sandera yang dibawa ke Makassar, ada seorang anak sebelas tahun.
 
 ```
 Medium-wide shot at eye level, the arched gateway in the red-brick walls of Somba Opu under a heavy grey sky, dust in the air.
@@ -240,7 +240,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:19–1:29):** Keluarganya mengabdi di rumahmu. Kamu menyukai anak itu, dan mendidiknya layaknya pangeran. Namanya Arung Palakka... ingat nama itu.
+**Narasi adegan 9 (1:19–1:29):** Keluarganya mengabdi di rumahmu. Kamu menyukai anak itu, dan mendidiknya layaknya pangeran. Namanya Arung Palakka... ingat nama itu.
 
 ```
 The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground match the first-person panel of the Karaeng Pattingalloang reference image.
@@ -256,7 +256,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Dunia dari tembaga
 
-**Adegan 10 · Narasi (1:29–1:40):** Hampir tujuh tahun setelah pesanan, dunia itu tiba. Bola tembaga raksasa, begitu besar hingga, kata penyairnya, seorang perempuan bisa duduk memintal di dalamnya.
+**Narasi adegan 10 (1:29–1:40):** Hampir tujuh tahun setelah pesanan, dunia itu tiba. Bola tembaga raksasa, begitu besar hingga, kata penyairnya, seorang perempuan bisa duduk memintal di dalamnya.
 
 ```
 The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground match the first-person panel of the Karaeng Pattingalloang reference image.
@@ -270,7 +270,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:40–1:52):** Di Amsterdam, penyair besar Joost van den Vondel menulis syair untuk bolamu. Ia memuji otakmu yang tak henti menyelidik, yang merasa seluruh dunia terlalu kecil.
+**Narasi adegan 11 (1:40–1:52):** Di Amsterdam, penyair besar Joost van den Vondel menulis syair untuk bolamu. Ia memuji otakmu yang tak henti menyelidik, yang merasa seluruh dunia terlalu kecil.
 
 ```
 Medium shot at eye level, a modest wood-panelled room in a seventeenth-century Amsterdam canal house on a grey afternoon, a tall leaded-glass window above the desk showing rain and stepped brick gables.
@@ -282,7 +282,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:52–2:04):** Syair itu ditutup dengan janji: tembaga ini akan aus lebih dulu daripada persahabatan kalian. Mana yang lebih dulu aus... kamu tak sempat melihatnya.
+**Narasi adegan 12 (1:52–2:04):** Syair itu ditutup dengan janji: tembaga ini akan aus lebih dulu daripada persahabatan kalian. Mana yang lebih dulu aus... kamu tak sempat melihatnya.
 
 ```
 Same character as the Karaeng Pattingalloang reference image.
@@ -297,7 +297,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Lebih dulu aus
 
-**Adegan 13 · Narasi (2:04–2:14):** Raja yang hanya mau bertakhta bila kamu di sisinya... wafat pada 1653. Begitulah lontara Gowa mencatat Sultan Malikussaid.
+**Narasi adegan 13 (2:04–2:14):** Raja yang hanya mau bertakhta bila kamu di sisinya... wafat pada 1653. Begitulah lontara Gowa mencatat Sultan Malikussaid.
 
 ```
 Same character as the Karaeng Pattingalloang reference image.
@@ -310,7 +310,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:14–2:22):** Setahun kemudian, kamu menyusulnya. Rak bukumu kehilangan pembacanya.
+**Narasi adegan 14 (2:14–2:22):** Setahun kemudian, kamu menyusulnya. Rak bukumu kehilangan pembacanya.
 
 ```
 Medium shot at seated eye level, the empty timber reading room at night, deep shadow filling the rafters above.
@@ -322,7 +322,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:22–2:34):** Dua belas tahun kemudian, Kompeni menyerbu. Di sisi Speelman berdiri Arung Palakka, anak Bone yang dulu kamu didik. Bagi Bone, itu pembebasan. Bagi Gowa, kekalahan.
+**Narasi adegan 15 (2:22–2:34):** Dua belas tahun kemudian, Kompeni menyerbu. Di sisi Speelman berdiri Arung Palakka, anak Bone yang dulu kamu didik. Bagi Bone, itu pembebasan. Bagi Gowa, kekalahan.
 
 ```
 Wide shot from a low angle on the beach, the coast near Somba Opu under a smoke-darkened sky, the long red-brick walls far in the distance.
@@ -334,7 +334,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:34–2:46):** Juni 1669, Somba Opu jatuh. Vondel, penyair yang dulu memuji otakmu, pun menulis syair untuk Speelman. Ternyata bukan tembaga... yang lebih dulu aus.
+**Narasi adegan 16 (2:34–2:46):** Juni 1669, Somba Opu jatuh. Vondel, penyair yang dulu memuji otakmu, pun menulis syair untuk Speelman. Ternyata bukan tembaga... yang lebih dulu aus.
 
 ```
 Medium shot at ground level, a wide breach torn in the thick red-brick wall of Somba Opu at smoky dusk, a dim red sky above the broken wall and drifting ash.
@@ -432,9 +432,9 @@ Karakter: 611
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Cendana dan bintang | 1–2 | 1:10 | Hangat, penasaran, berirama pelabuhan; menegang di akhir babak 2 |
-| 2 · Pelabuhan dan tembaga | 3–4 | 1:10 | Tegas, muram di adegan sandera, lalu megah dan berkilau saat bola dunia tiba |
-| 3 · Lebih dulu aus | 5 | 0:50 | Duka, dentum perang jauh, menutup sunyi |
+| 1: Cendana dan bintang | 1–2 | 1:10 | Hangat, penasaran, berirama pelabuhan; menegang di akhir babak 2 |
+| 2: Pelabuhan dan tembaga | 3–4 | 1:10 | Tegas, muram di adegan sandera, lalu megah dan berkilau saat bola dunia tiba |
+| 3: Lebih dulu aus | 5 | 0:50 | Duka, dentum perang jauh, menutup sunyi |
 
 **Cue 1**
 
@@ -712,6 +712,6 @@ Semua gambar di bawah belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gem
 
 ## Ide cadangan
 
-- sejarah · Gowa dan Bone (1646–1660) · POV Arung Palakka muda, sandera di rumah tangga Karaeng Pattingalloang, dari umur 11 sampai kabur setelah kerja paksa 1660. Hook: "Kamu sandera di rumah orang paling pintar di Makassar. Ia mengajarimu banyak hal... kecuali cara melupakan Bone." Ditolak: batin Palakka hampir seluruhnya rekaan, "disukai dan dididik layaknya pangeran" baru 1 sumber, dan topiknya sangat peka bagi pembaca Bugis dan Makassar. Lebih aman bila ada akses ke Andaya (1981).
-- sejarah · Amsterdam (1644–1650) · POV pengukir di bengkel Blaeu yang mengerjakan bola dunia tembaga untuk "Pantagoule, Prince van Makazar". Hook: "Kamu mengukir seluruh dunia di atas tembaga, untuk pangeran yang tak akan pernah kamu lihat." Ditolak: tokoh dan bengkelnya rekaan, dan rincian pembuatan bola tembaga itu tidak ditemukan di sumber yang terbuka.
-- sejarah · Makassar (1657–1658) · POV Domingo Navarrete, pastor Spanyol yang singgah dan mengagumi perpustakaan serta jam berdentang milik Pattingalloang tiga tahun setelah ia wafat. Hook: "Pemiliknya sudah tiga tahun wafat. Tapi jam di perpustakaannya masih berdentang." Ditolak: dua sumbernya satu jalur (Jalur Rempah dan GNFI), dan tokoh utamanya hanya hadir sebagai bayangan.
+- sejarah, Gowa dan Bone (1646–1660), POV Arung Palakka muda, sandera di rumah tangga Karaeng Pattingalloang, dari umur 11 sampai kabur setelah kerja paksa 1660. Hook: "Kamu sandera di rumah orang paling pintar di Makassar. Ia mengajarimu banyak hal... kecuali cara melupakan Bone." Ditolak: batin Palakka hampir seluruhnya rekaan, "disukai dan dididik layaknya pangeran" baru 1 sumber, dan topiknya sangat peka bagi pembaca Bugis dan Makassar. Lebih aman bila ada akses ke Andaya (1981).
+- sejarah, Amsterdam (1644–1650), POV pengukir di bengkel Blaeu yang mengerjakan bola dunia tembaga untuk "Pantagoule, Prince van Makazar". Hook: "Kamu mengukir seluruh dunia di atas tembaga, untuk pangeran yang tak akan pernah kamu lihat." Ditolak: tokoh dan bengkelnya rekaan, dan rincian pembuatan bola tembaga itu tidak ditemukan di sumber yang terbuka.
+- sejarah, Makassar (1657–1658), POV Domingo Navarrete, pastor Spanyol yang singgah dan mengagumi perpustakaan serta jam berdentang milik Pattingalloang tiga tahun setelah ia wafat. Hook: "Pemiliknya sudah tiga tahun wafat. Tapi jam di perpustakaannya masih berdentang." Ditolak: dua sumbernya satu jalur (Jalur Rempah dan GNFI), dan tokoh utamanya hanya hadir sebagai bayangan.

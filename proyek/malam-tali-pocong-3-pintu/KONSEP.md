@@ -1,6 +1,6 @@
 # Konsep Ulik Malam: Tali Pocong - Episode 3
 
-Nov 30, 2026 · @Rafi
+Nov 30, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Di malam ke-39, tali pocong Pak Warno kembali ke rumahnya sendiri. Tengah malam,
 | --- | --- |
 | Judul | Pintu Rumah Sendiri |
 | Slug | malam-tali-pocong-3-pintu |
-| Versi | v1 · 2026-11-30 |
+| Versi | v1, 2026-11-30 |
 | Durasi | 1:15 maksimum, target ±1:10 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -23,14 +23,14 @@ Di malam ke-39, tali pocong Pak Warno kembali ke rumahnya sendiri. Tengah malam,
 | Kata kunci | Pintu |
 | Warna seri | Biru kelabu cahaya bulan di atas kabut tanah |
 | Motif bunyi | Lolong anjing bersahutan yang berpindah dari rumah ke rumah |
-| Template | F · Benda berpindah |
+| Template | F: Benda berpindah |
 | Latar | Desa rekaan di tepi hutan jati, Jawa Tengah, akhir 1990-an |
 
 **Premis:** Tali yang dicuri akhirnya pulang ke rumah pemiliknya, dan yang mencarinya ikut pulang; keluarganya sendiri yang harus mengembalikannya.
 
 Asumsi:
 
-- Episode terakhir (Template F · Benda berpindah): pemilik ketiga tali adalah keluarga almarhum sendiri; penutupnya tali dikembalikan dan simpulnya dilepas.
+- Episode terakhir (Template F: Benda berpindah): pemilik ketiga tali adalah keluarga almarhum sendiri; penutupnya tali dikembalikan dan simpulnya dilepas.
 - Malam ke-39; jarak dari malam kesembilan di episode 2 dijembatani kail pembuka ("Tiga puluh malam, Darman tidak berani tidur.").
 - Bu Warsi menjadi tokoh tetap seri (Tahap R kecil, disetujui 30 Nov 2026). Bayu menginap menemani keluarga almarhum.
 - Penampakan jelas: sosok putih berdiri diam di jalan desa, jauh, menghadap ke makam; tidak mengejar, tanpa wajah terlihat, tanpa jumpscare.
@@ -127,7 +127,7 @@ Aspect ratio: 9:16
 
 ### Lembar karakter
 
-**Lembar karakter · Lastri**
+**Lembar karakter: Lastri**
 
 ```
 Character reference sheet of Lastri.
@@ -140,7 +140,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Bu Warsi**
+**Lembar karakter: Bu Warsi**
 
 ```
 Character reference sheet of Bu Warsi.
@@ -155,7 +155,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Teras
 
-**Adegan 1 · Narasi (0:00–0:08):** Tiga puluh malam, Darman tidak berani tidur. Malam ketiga puluh sembilan, ia menyerah.
+**Narasi adegan 1 (0:00–0:08):** Tiga puluh malam, Darman tidak berani tidur. Malam ketiga puluh sembilan, ia menyerah.
 
 ```
 Front view of a small wooden village house in rural Central Java at night, ground mist on the dirt yard, a single bare pale bulb above the closed front door. Beside the door, a low bamboo shoe rack holds a pair of old worn men's leather sandals turned to face outward, toward the road. Far down the road behind, the faint headlight of a motorbike. No people near the house.
@@ -166,7 +166,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:15):** Ia meninggalkan bungkusan itu di teras rumah almarhum.
+**Narasi adegan 2 (0:08–0:15):** Ia meninggalkan bungkusan itu di teras rumah almarhum.
 
 ```
 Same character as the Darman reference image.
@@ -180,7 +180,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Ketukan
 
-**Adegan 3 · Narasi (0:15–0:22):** Lastri membawanya masuk. Tengah malam, anjing di ujung desa melolong.
+**Narasi adegan 3 (0:15–0:22):** Lastri membawanya masuk. Tengah malam, anjing di ujung desa melolong.
 
 ```
 First-person view inside the dim front room of a wooden village house at night: a kerosene lamp on a rough wooden table gives a weak pale yellow glow; a brown cloth bundle lies on the table. On the plank wall, a round wall clock reads almost twelve. Through a small window, the dark misty village road outside.
@@ -191,7 +191,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:22–0:25):** -
+**Narasi adegan 4 (0:22–0:25):** -
 
 ```
 View through the small wooden window of the front room at night: an empty village dirt road under a single pale street lamp on a wooden pole, low mist drifting along the bamboo fences toward the house. No people and no animals visible.
@@ -202,7 +202,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:25–0:31):** Lolongnya berhenti... di depan rumah mereka.
+**Narasi adegan 5 (0:25–0:31):** Lolongnya berhenti... di depan rumah mereka.
 
 ```
 Same character as the Lastri reference image.
@@ -215,7 +215,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:31–0:34):** -
+**Narasi adegan 6 (0:31–0:34):** -
 
 ```
 First-person view of the inside of a plain wooden front door at night, a heavy wooden bar laid across it in iron brackets, a thin line of cold moonlight under the door. The rest of the room in deep shadow. Nothing else visible.
@@ -226,7 +226,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:34–0:41):** Bu Warsi: "Itu cara bapakmu mengetuk." Di meja, simpul kain putih menyembul dari bungkusan.
+**Narasi adegan 7 (0:34–0:41):** Bu Warsi: "Itu cara bapakmu mengetuk." Di meja, simpul kain putih menyembul dari bungkusan.
 
 ```
 Same character as the Bu Warsi reference image.
@@ -239,7 +239,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (0:41–0:47):** Bayu: "Jangan dibuka. Kita lewat belakang." Malam itu Bayu menginap. Kali ini, ia tidak tidur.
+**Narasi adegan 8 (0:41–0:47):** Bayu: "Jangan dibuka. Kita lewat belakang." Malam itu Bayu menginap. Kali ini, ia tidak tidur.
 
 ```
 Same character as the Bayu reference image.
@@ -253,7 +253,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Makam
 
-**Adegan 9 · Narasi (0:47–0:55):** Di jalan desa, ada yang berdiri... menghadap ke makam.
+**Narasi adegan 9 (0:47–0:55):** Di jalan desa, ada yang berdiri... menghadap ke makam.
 
 ```
 First-person view at night from a narrow footpath behind the house, between banana trunks and a bamboo fence: far down the misty village road, under cold moonlight, a white shrouded figure wrapped in cloth and tied at the top of the head stands perfectly still, its back to the viewer, facing the direction of the village cemetery. Full figure visible at medium or long distance, no close-up of the face.
@@ -264,7 +264,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (0:55–1:02):** Lastri melepas simpulnya, lalu meletakkan tali itu di kepala makam. Azan subuh terdengar.
+**Narasi adegan 10 (0:55–1:02):** Lastri melepas simpulnya, lalu meletakkan tali itu di kepala makam. Azan subuh terdengar.
 
 ```
 Same character as the Lastri reference image.
@@ -277,7 +277,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:02–1:08):** Paginya, tali itu sudah tidak ada. Tanahnya rapat... seperti tidak pernah dibuka.
+**Narasi adegan 11 (1:02–1:08):** Paginya, tali itu sudah tidak ada. Tanahnya rapat... seperti tidak pernah dibuka.
 
 ```
 First-person view of the fresh grave of Pak Warno on a grey early morning: the earth smooth and closed, fresh flower petals scattered over it, the plain wooden marker upright. There is no cloth anywhere. Thin mist lifting between old grave markers and teak trunks.
@@ -288,7 +288,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Sampul · Adegan dasar:**
+**Sampul adegan dasar:**
 
 ```
 The closed wooden front door of a small village house at night, seen from a low angle under a single bare pale bulb, mist drifting across the porch. On the porch floor in front of the door lies a half-open brown cloth bundle, a strip of white cotton cloth tied in a simple knot spilling out of it and catching the cold light. No people and no creature in the image.
@@ -367,8 +367,8 @@ Pakai voice yang sama dengan episode 1 untuk Bu Warsi dan Bayu.
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Ketukan | 1–2 | 0:47 | Penantian yang menipis, turun ke nol sebelum lolong (adegan 4) dan sebelum ketukan (adegan 6) |
-| 2 · Makam | 3 | 0:21 | Nol saat penampakan, masuk sangat tipis saat Lastri melepas simpul, mundur di bawah azan, lalu lega yang tetap dingin |
+| 1: Ketukan | 1–2 | 0:47 | Penantian yang menipis, turun ke nol sebelum lolong (adegan 4) dan sebelum ketukan (adegan 6) |
+| 2: Makam | 3 | 0:21 | Nol saat penampakan, masuk sangat tipis saat Lastri melepas simpul, mundur di bawah azan, lalu lega yang tetap dingin |
 
 Pengaturan: Custom, Instrumental. Musik turun ke nol satu detik sebelum adegan 4, adegan 6, dan adegan 9. Di adegan 10, musik di bawah azan subuh nyaris tak terdengar.
 
@@ -458,16 +458,16 @@ Episode 1 dan 2 di playlist Tali Pocong.
 ```
 Nama seri: Tali Pocong
 Jenis cerita: Legenda | Pernyataan jenis: "Legenda Jawa: kepercayaan rakyat, bukan ajaran agama."
-Template: F · Benda berpindah | Jumlah episode: 3
+Template: F: Benda berpindah | Jumlah episode: 3
 Sudut pandang: Narator
 Latar: desa rekaan di tepi hutan jati, Jawa Tengah, akhir 1990-an
 Tokoh tetap: Bayu, Lastri, Pak Jono, Darman, Bu Warsi
 Aturan inti: setiap malam sesuatu berkeliling desa dan berhenti di rumah siapa pun yang memegang tali itu; tali harus kembali ke makam sebelum malam ke-40
 Warna suasana: biru kelabu cahaya bulan di atas kabut tanah | Benda pusat: seutas tali kain putih bersimpul | Motif bunyi: lolong anjing bersahutan yang berpindah dari rumah ke rumah
 Peta episode:
-  Episode 1 · Yang Hilang dari Makam · kata kunci Makam · tali diambil saat Bayu tertidur · cliffhanger Jono pergi membawa bungkusan · detail tersembunyi laki-laki bersarung kotak-kotak di pemakaman · penampakan tanda
-  Episode 2 · Bungkusan Titipan · kata kunci Bungkusan · bungkusan dititipkan ke Darman · cliffhanger isi bungkusan · detail tersembunyi noda putih di spion · penampakan sekilas
-  Episode 3 · Pintu Rumah Sendiri · kata kunci Pintu · tali kembali ke rumah almarhum · penutup tali kembali ke makam · detail tersembunyi sandal almarhum menghadap keluar · penampakan jelas
+  Episode 1: Yang Hilang dari Makam; kata kunci Makam; tali diambil saat Bayu tertidur; cliffhanger Jono pergi membawa bungkusan; detail tersembunyi laki-laki bersarung kotak-kotak di pemakaman; penampakan tanda
+  Episode 2: Bungkusan Titipan; kata kunci Bungkusan; bungkusan dititipkan ke Darman; cliffhanger isi bungkusan; detail tersembunyi noda putih di spion; penampakan sekilas
+  Episode 3: Pintu Rumah Sendiri; kata kunci Pintu; tali kembali ke rumah almarhum; penutup tali kembali ke makam; detail tersembunyi sandal almarhum menghadap keluar; penampakan jelas
 Hindari: penggalian kubur yang diperlihatkan, jenazah dan wajah pocong dari dekat, mantra atau tata cara pesugihan, motif pencurian yang menuduh profesi atau kelompok, pocong melompat atau lucu, nama desa atau makam nyata, kaitan dengan isu viral pocong keliling 2026, motif batik parang
 ```
 

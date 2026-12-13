@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Pendayung Hongi di Hoamoal 1654 |
 | Slug | pov-pendayung-hongi-hoamoal |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Hoamoal, Seram Barat, masa VOC |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,9 +38,9 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2 dan 14, selalu dari belakang atau samping-belakang sehingga wajahnya tidak dominan. Bidikan B lain menyorot armada, pegawai VOC, warga Hoamoal, Majira dan sekutu Makassar, pengepungan Asahudi, dan lanskap epilog.
 
-**Deskripsi tokoh baku · Pendayung Ambon:** Pendayung Ambon, a fictional young Ambonese rower about twenty years old from a village on Ambon Island, serving as a conscripted oarsman in a Dutch East India Company hongi fleet in 1654. Lean and wiry with strong rowing shoulders, dark brown skin, oval face with a broad nose, full lips, dark brown eyes under thick straight brows, a faint wispy moustache; thick black curly hair pulled back and wrapped in a plain dark-indigo cotton headcloth knotted at the nape. Bare-chested; a knee-length plain undyed off-white cotton cloth wrapped around the hips and hitched up between the legs, held by a twisted bark-fibre cord; barefoot. A thin bark-fibre cord on the left wrist and a pale scar across the back of the right hand. A small woven pandan-leaf pouch hangs at the waist. Carries a long wooden paddle with a leaf-shaped blade, and at times a plain iron felling axe with a wooden haft. Tired, careful shoulders and eyes that often drop to the water.
+**Deskripsi tokoh baku (Pendayung Ambon):** Pendayung Ambon, a fictional young Ambonese rower about twenty years old from a village on Ambon Island, serving as a conscripted oarsman in a Dutch East India Company hongi fleet in 1654. Lean and wiry with strong rowing shoulders, dark brown skin, oval face with a broad nose, full lips, dark brown eyes under thick straight brows, a faint wispy moustache; thick black curly hair pulled back and wrapped in a plain dark-indigo cotton headcloth knotted at the nape. Bare-chested; a knee-length plain undyed off-white cotton cloth wrapped around the hips and hitched up between the legs, held by a twisted bark-fibre cord; barefoot. A thin bark-fibre cord on the left wrist and a pale scar across the back of the right hand. A small woven pandan-leaf pouch hangs at the waist. Carries a long wooden paddle with a leaf-shaped blade, and at times a plain iron felling axe with a wooden haft. Tired, careful shoulders and eyes that often drop to the water.
 
-**Tangan baku · Babak 1–5:** Hands and forearms of a young Ambonese man about twenty years old: dark brown skin, lean sinewy bare forearms with no sleeves, broad palms with fresh raw blisters over old calluses at the base of the fingers, short chipped nails, a pale healed scar across the back of the right hand, a thin twisted bark-fibre cord tied around the left wrist, no rings or metal bracelets.
+**Tangan baku babak 1–5:** Hands and forearms of a young Ambonese man about twenty years old: dark brown skin, lean sinewy bare forearms with no sleeves, broad palms with fresh raw blisters over old calluses at the base of the fingers, short chipped nails, a pale healed scar across the back of the right hand, a thin twisted bark-fibre cord tied around the left wrist, no rings or metal bracelets.
 
 **Figuran:** pendayung lain beragam usia dan perawakan, berikat kepala merah pudar, cokelat, atau tanpa ikat kepala, berkain pinggang oker atau cokelat; tidak ada yang memakai ikat kepala nila gelap milik "kamu". Penabuh genderang lelaki tua berjanggut kelabu. Kepala negeri (adegan 3) lelaki ±55 tahun berikat kepala merah-cokelat dan berjaket katun gelap lengan panjang. Serdadu VOC bertopi laken bertepi lebar, berkemeja linen, celana selutut, bandelir botol mesiu, senapan sundut; wajahnya tidak ditonjolkan dan tidak dikarikaturkan. Warga Hoamoal berbaju katun polos pudar dan sarung tenun bergaris. Majira (adegan 8) wajah rekaan, tampil sekali. Anak perempuan Hoamoal (adegan 13 dan 14) dideskripsikan dengan kalimat yang sama di kedua prompt: "a thin girl about eight years old with loose black curly hair and a plain faded rust-brown cotton cloth tied under her arms". Senjata khas Maluku disebut "machete/cleaver-like blade" di prompt agar Gemini tidak membacanya sebagai motif batik.
 
@@ -114,7 +114,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Pendayung Ambon`. 
 
 ### Lembar karakter
 
-**Lembar karakter · Pendayung Ambon**
+**Lembar karakter: Pendayung Ambon**
 
 ```
 Character reference sheet of Pendayung Ambon.
@@ -129,7 +129,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Genderang hongi
 
-**Adegan 1 · Narasi (0:00–0:07):** Kamu mendayung mengikuti genderang. Di pulau seberang, tugasmu menebang pohon cengkih milik orang lain.
+**Narasi adegan 1 (0:00–0:07):** Kamu mendayung mengikuti genderang. Di pulau seberang, tugasmu menebang pohon cengkih milik orang lain.
 
 ```
 The viewer is Pendayung Ambon: the hands and forearms in the foreground match the first-person panel of the Pendayung Ambon reference image.
@@ -143,7 +143,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:07–0:17):** Kamu pemuda Ambon. Negerimu wajib menyerahkan kora-kora dan pendayung untuk armada hongi Kompeni. Yang terbesar memuat hingga dua ratus orang.
+**Narasi adegan 2 (0:07–0:17):** Kamu pemuda Ambon. Negerimu wajib menyerahkan kora-kora dan pendayung untuk armada hongi Kompeni. Yang terbesar memuat hingga dua ratus orang.
 
 ```
 Same character as the Pendayung Ambon reference image.
@@ -157,7 +157,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:30):** Bekal kamu bawa sendiri, upahnya hampir tak ada. Menolak ikut berarti dihukum kepala negerimu sendiri. Kali ini, yang diburu bukan kapal... tapi pohon.
+**Narasi adegan 3 (0:17–0:30):** Bekal kamu bawa sendiri, upahnya hampir tak ada. Menolak ikut berarti dihukum kepala negerimu sendiri. Kali ini, yang diburu bukan kapal... tapi pohon.
 
 ```
 The viewer is Pendayung Ambon: the hands and forearms in the foreground match the first-person panel of the Pendayung Ambon reference image.
@@ -173,7 +173,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Pohon yang dilarang
 
-**Adegan 4 · Narasi (0:30–0:42):** Bagi Kompeni, pohon di tempat salah adalah musuh. Cengkih hanya boleh tumbuh di Ambon, agar harganya tinggi. Sultan Ternate pun dibayar tiap tahun untuk memusnahkan cengkihnya.
+**Narasi adegan 4 (0:30–0:42):** Bagi Kompeni, pohon di tempat salah adalah musuh. Cengkih hanya boleh tumbuh di Ambon, agar harganya tinggi. Sultan Ternate pun dibayar tiap tahun untuk memusnahkan cengkihnya.
 
 ```
 Medium-wide shot from a low angle on the raised deck of a large kora-kora close to the shore of Hoamoal in morning light, a bright sky above a green hillside.
@@ -186,7 +186,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:42–0:54):** Kalian mendarat di Hoamoal, Seram Barat. Dua puluh tahun lalu, Gubernur Gijsels menebang cengkih di sini, juga tanaman pangannya. Tapi pohonnya tumbuh lagi.
+**Narasi adegan 5 (0:42–0:54):** Kalian mendarat di Hoamoal, Seram Barat. Dua puluh tahun lalu, Gubernur Gijsels menebang cengkih di sini, juga tanaman pangannya. Tapi pohonnya tumbuh lagi.
 
 ```
 The viewer is Pendayung Ambon: the hands and forearms in the foreground match the first-person panel of the Pendayung Ambon reference image.
@@ -200,7 +200,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:54–1:03):** Kapakmu menempel di batang tua. Pohon ini mungkin ditanam kakek seseorang. Dan dari balik semak, seseorang sedang melihatmu.
+**Narasi adegan 6 (0:54–1:03):** Kapakmu menempel di batang tua. Pohon ini mungkin ditanam kakek seseorang. Dan dari balik semak, seseorang sedang melihatmu.
 
 ```
 The viewer is Pendayung Ambon: the hands and forearms in the foreground match the first-person panel of the Pendayung Ambon reference image.
@@ -216,7 +216,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Kebun di seberang
 
-**Adegan 7 · Narasi (1:03–1:14):** Di mata orang Hoamoal, kamulah perampoknya. Mereka menjual cengkih ke pedagang mana pun, bukan hanya ke Kompeni. Ini kebun mereka sendiri.
+**Narasi adegan 7 (1:03–1:14):** Di mata orang Hoamoal, kamulah perampoknya. Mereka menjual cengkih ke pedagang mana pun, bukan hanya ke Kompeni. Ini kebun mereka sendiri.
 
 ```
 Medium shot at crouching eye level from inside a thicket of ferns at the edge of a clove garden in afternoon shade, tall forest trunks rising above.
@@ -229,7 +229,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:14–1:24):** Pemimpin mereka, Kimelaha Majira, wakil Ternate di Hoamoal, memilih melawan Kompeni. Ia meminta bantuan Makassar, yang lalu membangun benteng di Asahudi.
+**Narasi adegan 8 (1:14–1:24):** Pemimpin mereka, Kimelaha Majira, wakil Ternate di Hoamoal, memilih melawan Kompeni. Ia meminta bantuan Makassar, yang lalu membangun benteng di Asahudi.
 
 ```
 Medium-wide shot from a low angle up at an earth-and-timber stockade on a hillside above a bay at dusk, a wide orange sky behind.
@@ -242,7 +242,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:24–1:36):** Malam itu, api unggun mereka menyala di seberang teluk. Mereka orang Maluku, sama sepertimu. Lalu perintah baru datang: bukan cengkih lagi yang ditebang.
+**Narasi adegan 9 (1:24–1:36):** Malam itu, api unggun mereka menyala di seberang teluk. Mereka orang Maluku, sama sepertimu. Lalu perintah baru datang: bukan cengkih lagi yang ditebang.
 
 ```
 The viewer is Pendayung Ambon: the hands and forearms in the foreground match the first-person panel of the Pendayung Ambon reference image.
@@ -258,7 +258,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Hutan sagu
 
-**Adegan 10 · Narasi (1:36–1:48):** Kali ini yang harus kamu tebang adalah makanan mereka. Arnold de Vlaming, panglima Kompeni, menyasar hutan sagu. Tiap batang yang tumbang, satu keluarga kelaparan.
+**Narasi adegan 10 (1:36–1:48):** Kali ini yang harus kamu tebang adalah makanan mereka. Arnold de Vlaming, panglima Kompeni, menyasar hutan sagu. Tiap batang yang tumbang, satu keluarga kelaparan.
 
 ```
 The viewer is Pendayung Ambon: the hands and forearms in the foreground match the first-person panel of the Pendayung Ambon reference image.
@@ -272,7 +272,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:48–1:57):** Juli 1655, Asahudi jatuh. Benteng itu tak hanya kalah oleh senapan... tapi oleh lapar yang panjang.
+**Narasi adegan 11 (1:48–1:57):** Juli 1655, Asahudi jatuh. Benteng itu tak hanya kalah oleh senapan... tapi oleh lapar yang panjang.
 
 ```
 Wide shot from a low angle on the shore below a hill at midday, thick grey smoke rising from a hilltop earth-and-timber stockade into a hazy sky.
@@ -285,7 +285,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:57–2:06):** Di rumah kosong, ada sebakul kuncup cengkih yang belum kering. Ke mana perginya orang-orang yang tersisa?
+**Narasi adegan 12 (1:57–2:06):** Di rumah kosong, ada sebakul kuncup cengkih yang belum kering. Ke mana perginya orang-orang yang tersisa?
 
 ```
 The viewer is Pendayung Ambon: the hands and forearms in the foreground match the first-person panel of the Pendayung Ambon reference image.
@@ -301,7 +301,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Nama yang hilang
 
-**Adegan 13 · Narasi (2:06–2:19):** Kini kora-koramu membawa muatan baru: sisa orang Hoamoal. Mereka disebar ke rumah-rumah di pulau lain. Tujuannya, tulis pejabat Kompeni, agar mereka makin kehilangan nama sendiri.
+**Narasi adegan 13 (2:06–2:19):** Kini kora-koramu membawa muatan baru: sisa orang Hoamoal. Mereka disebar ke rumah-rumah di pulau lain. Tujuannya, tulis pejabat Kompeni, agar mereka makin kehilangan nama sendiri.
 
 ```
 The viewer is Pendayung Ambon: the hands and forearms in the foreground match the first-person panel of the Pendayung Ambon reference image.
@@ -315,7 +315,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:19–2:26):** Seorang anak Hoamoal dititipkan di rumahmu. Ibumu menanyakan namanya. Anak itu hanya diam.
+**Narasi adegan 14 (2:19–2:26):** Seorang anak Hoamoal dititipkan di rumahmu. Ibumu menanyakan namanya. Anak itu hanya diam.
 
 ```
 Same character as the Pendayung Ambon reference image.
@@ -329,7 +329,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:26–2:36):** Kamu tak pernah menembak siapa pun. Kamu hanya mendayung, mengikuti genderang. Tapi tiap kayuhmu mengantar kapak ke negeri orang.
+**Narasi adegan 15 (2:26–2:36):** Kamu tak pernah menembak siapa pun. Kamu hanya mendayung, mengikuti genderang. Tapi tiap kayuhmu mengantar kapak ke negeri orang.
 
 ```
 The viewer is Pendayung Ambon: the hands and forearms in the foreground match the first-person panel of the Pendayung Ambon reference image.
@@ -343,7 +343,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:36–2:45):** Tahun 1656, Kompeni menguasai Kepulauan Ambon. Hoamoal dikosongkan. Kini sejarawan Tristan Mostert menilai, penghancuran itu bisa disebut genosida.
+**Narasi adegan 16 (2:36–2:45):** Tahun 1656, Kompeni menguasai Kepulauan Ambon. Hoamoal dikosongkan. Kini sejarawan Tristan Mostert menilai, penghancuran itu bisa disebut genosida.
 
 ```
 Wide shot from a gentle high angle over the quiet coast of the Hoamoal peninsula in western Seram today, at golden late afternoon, forested green hills rolling down to a calm bay under a soft sky.
@@ -441,9 +441,9 @@ Karakter: 665
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Genderang di laut | 1–2 | 1:10 | Ostinato genderang kayu yang menjadi irama kayuh, tegang, lalu menipis menjadi ragu saat kapak menempel di batang |
-| 2 · Benteng Asahudi | 3–4 | 1:10 | Teduh dan adil untuk pihak Hoamoal, perlahan murung, berat dan berasap saat Asahudi dilaparkan, nyaris hening di akhir |
-| 3 · Nama yang hilang | 5 | 0:45 | Sunyi, getir, satu suling, hangat dan tenang di epilog |
+| 1: Genderang di laut | 1–2 | 1:10 | Ostinato genderang kayu yang menjadi irama kayuh, tegang, lalu menipis menjadi ragu saat kapak menempel di batang |
+| 2: Benteng Asahudi | 3–4 | 1:10 | Teduh dan adil untuk pihak Hoamoal, perlahan murung, berat dan berasap saat Asahudi dilaparkan, nyaris hening di akhir |
+| 3: Nama yang hilang | 5 | 0:45 | Sunyi, getir, satu suling, hangat dan tenang di epilog |
 
 **Cue 1**
 
@@ -708,6 +708,6 @@ Semua gambar di bawah belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gem
 
 ## Ide cadangan
 
-- sejarah · Perang Besar Ambon · POV pengikut Kimelaha Majira di benteng Asahudi yang bertahan sambil melihat hutan sagunya ditebang dari seberang teluk, sampai Juli 1655. Hook: "Musuhmu tidak menyerbu bentengmu. Mereka menebang makananmu." Ditolak karena dilema pelaku hilang dan Majira sebagai tokoh nyata harus banyak direka; cocok sebagai video pasangan (sisi seberang dari konsep ini).
-- sejarah · Penyebaran penduduk Hoamoal 1655 · POV anak perempuan Hoamoal yang dititipkan di rumah keluarga asing di Ambon, alur sebelum-sesudah (kebun cengkih keluarga, lalu rumah orang lain dan bahasa yang berbeda). Hook: "Kamu tinggal di rumah orang yang perahunya membawamu pergi." Ditolak untuk konsep ini karena hampir seluruhnya rekaan (tidak ada catatan pribadi penyintas) dan risiko menjadi terlalu sentimental; kuat sebagai sekuel.
-- sejarah · Hongi dan penanaman ulang 1656 · POV penabuh genderang kora-kora yang, setelah perang, diperintah ikut menanam ratusan ribu pohon cengkih di Ambon. Hook: "Kemarin kamu memberi irama untuk menebang. Hari ini, untuk menanam." Ditolak karena angka 120.000 pohon (1656) baru satu sumber (Wikisource *Sultan Hasanudin menentang VOC*); bisa dipakai bila Knaap, *Kruidnagelen en Christenen* (2004), atau sumber lain mengonfirmasinya.
+- sejarah, Perang Besar Ambon, POV pengikut Kimelaha Majira di benteng Asahudi yang bertahan sambil melihat hutan sagunya ditebang dari seberang teluk, sampai Juli 1655. Hook: "Musuhmu tidak menyerbu bentengmu. Mereka menebang makananmu." Ditolak karena dilema pelaku hilang dan Majira sebagai tokoh nyata harus banyak direka; cocok sebagai video pasangan (sisi seberang dari konsep ini).
+- sejarah, Penyebaran penduduk Hoamoal 1655, POV anak perempuan Hoamoal yang dititipkan di rumah keluarga asing di Ambon, alur sebelum-sesudah (kebun cengkih keluarga, lalu rumah orang lain dan bahasa yang berbeda). Hook: "Kamu tinggal di rumah orang yang perahunya membawamu pergi." Ditolak untuk konsep ini karena hampir seluruhnya rekaan (tidak ada catatan pribadi penyintas) dan risiko menjadi terlalu sentimental; kuat sebagai sekuel.
+- sejarah, Hongi dan penanaman ulang 1656, POV penabuh genderang kora-kora yang, setelah perang, diperintah ikut menanam ratusan ribu pohon cengkih di Ambon. Hook: "Kemarin kamu memberi irama untuk menebang. Hari ini, untuk menanam." Ditolak karena angka 120.000 pohon (1656) baru satu sumber (Wikisource *Sultan Hasanudin menentang VOC*); bisa dipakai bila Knaap, *Kruidnagelen en Christenen* (2004), atau sumber lain mengonfirmasinya.

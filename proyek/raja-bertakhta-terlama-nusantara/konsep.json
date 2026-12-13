@@ -4,7 +4,7 @@
   "judulDokumen": "5 Raja Bertakhta Terlama di Nusantara",
   "judul": "5 Raja Bertakhta Terlama di Nusantara",
   "slug": "raja-bertakhta-terlama-nusantara",
-  "versi": "v4 · 2026-10-24",
+  "versi": "v4, 2026-10-24",
   "lapisan": [
     "Sejarah",
     "Legenda"
@@ -25,14 +25,14 @@
     "Jumlah ilustrasi": "17 adegan + 2 lembar (Pakubuwono XII, Prasasti Kawali I)",
     "Lapisan": "Sejarah, Legenda",
     "Latar": "Sunda, Cirebon, Sumatra Timur, Surakarta, Sambas",
-    "Format": "Daftar · peringkat hitung mundur",
+    "Format": "Daftar, peringkat hitung mundur",
     "Jumlah entri": "5",
     "Kriteria": "raja tertinggi kerajaannya (bukan adipati atau penguasa bawahan) di wilayah Indonesia sekarang, dari zaman mana pun, yang namanya tercatat di prasasti atau catatan sezaman; diurutkan menurut lama bertakhta, dari naik takhta sampai wafat, turun takhta, atau kekuasaannya berakhir. Angka lama takhta boleh dari naskah dengan penanda di narasi, asal tercatat di minimal dua sumber akademik atau resmi.",
     "Premis": "Raja dengan takhta terlama di Nusantara bertakhta 104 tahun menurut naskahnya; empat lainnya tercatat dalam catatan Belanda, piagam, dan berita, dari Cirebon abad ke-17 sampai Surakarta abad ke-21.",
     "Hook per entri": "Setiap raja dibuka dengan hook sendiri di adegan pertama entrinya (permintaan Rafi)",
     "Dipilih karena": "Rafi ingin cakupan seluruh zaman, dengan aturan: nama raja harus tercatat di prasasti atau catatan sezaman (keputusan Rafi)",
     "Asumsi": "Nada berwibawa dan reflektif; akhir berupa pertanyaan tentang angka naskah; durasi 3:00; adipati tidak masuk; angka Naskah Wangsakerta tidak dipakai",
-    "Versi": "v4 · 2026-10-24"
+    "Versi": "v4, 2026-10-24"
   },
   "palet": [
     {
@@ -115,7 +115,7 @@
       "narasiSuara": "[calm] Ini lima raja dengan masa takhta terpanjang. [serious] Syaratnya: namanya tercatat di prasasti atau catatan sezaman.",
       "narasi": "Ini lima raja dengan masa takhta terpanjang. Syaratnya: namanya tercatat di prasasti atau catatan sezaman.",
       "teksLayar": [
-        "Lama takhta · Prasasti · Catatan sezaman"
+        "Lama takhta, Prasasti, Catatan sezaman"
       ],
       "suara": "Obor menyala, gema langkah",
       "hening": false,
@@ -133,7 +133,7 @@
       "narasiSuara": "[curious] Ia naik takhta Sambas pada 1866, dan bertakhta lebih dari setengah abad. [serious] Kesultanannya berada di bawah pengawasan Hindia Belanda. [calm] Dialah Sultan Muhammad Syafiuddin II.",
       "narasi": "Ia naik takhta Sambas pada 1866, dan bertakhta lebih dari setengah abad. Kesultanannya berada di bawah pengawasan Hindia Belanda. Dialah Sultan Muhammad Syafiuddin II.",
       "teksLayar": [
-        "#5 · Sultan Muhammad Syafiuddin II"
+        "#5 Sultan Muhammad Syafiuddin II"
       ],
       "suara": "Gendang Melayu pelan, kipas angin tangan",
       "hening": false,
@@ -185,7 +185,7 @@
       "narasiSuara": "[serious] Ia dinobatkan saat Jawa masih diduduki Jepang. [tense] Setahun kemudian, kerajaannya kehilangan kekuasaan politiknya. [calm] Dialah Pakubuwono XII, Susuhunan Surakarta.",
       "narasi": "Ia dinobatkan saat Jawa masih diduduki Jepang. Setahun kemudian, kerajaannya kehilangan kekuasaan politiknya. Dialah Pakubuwono XII, Susuhunan Surakarta.",
       "teksLayar": [
-        "#4 · Susuhunan Pakubuwono XII"
+        "#4 Susuhunan Pakubuwono XII"
       ],
       "suara": "Gamelan sayup, lalu senyap",
       "hening": false,
@@ -237,7 +237,7 @@
       "narasiSuara": "[curious] Ia naik takhta saat remaja. [serious] Enam puluh lima tahun kemudian, ia masih bertakhta, ketika Indonesia merdeka. [calm] Dialah Sultan Sulaiman dari Serdang.",
       "narasi": "Ia naik takhta saat remaja. Enam puluh lima tahun kemudian, ia masih bertakhta, ketika Indonesia merdeka. Dialah Sultan Sulaiman dari Serdang.",
       "teksLayar": [
-        "#3 · Sultan Sulaiman Syariful Alam Shah"
+        "#3 Sultan Sulaiman Syariful Alam Shah"
       ],
       "suara": "Nobat atau gendang Melayu pelan",
       "hening": false,
@@ -289,7 +289,7 @@
       "narasiSuara": "[serious] Ia memegang takhta Cirebon hampir delapan puluh tahun. [curious] Penggantinya bukan anaknya, melainkan cucunya. [calm] Dialah Panembahan Ratu, raja Cirebon.",
       "narasi": "Ia memegang takhta Cirebon hampir delapan puluh tahun. Penggantinya bukan anaknya, melainkan cucunya. Dialah Panembahan Ratu, raja Cirebon.",
       "teksLayar": [
-        "#2 · Panembahan Ratu I"
+        "#2 Panembahan Ratu I"
       ],
       "suara": "Gamelan sayup, burung siang",
       "hening": false,
@@ -341,7 +341,7 @@
       "narasiSuara": "[serious] Tahun 1357, raja Sunda gugur di Bubat, Majapahit. [sad] Putranya masih kecil, sehingga pemerintahan dijalankan Hyang Bunisora. [calm] Anak itulah Niskala Wastu Kancana.",
       "narasi": "Tahun 1357, raja Sunda gugur di Bubat, Majapahit. Putranya masih kecil, sehingga pemerintahan dijalankan Hyang Bunisora. Anak itulah Niskala Wastu Kancana.",
       "teksLayar": [
-        "#1 · Niskala Wastu Kancana"
+        "#1 Niskala Wastu Kancana"
       ],
       "suara": "Obor, tangis tertahan",
       "hening": false,
@@ -359,7 +359,7 @@
       "narasiSuara": "[calm] Dari Kawali, ia memperindah keratonnya dan menggali parit keliling kota. [serious] Prasastinya berpesan kepada penerus: berbuat baiklah, agar jaya lama di dunia.",
       "narasi": "Dari Kawali, ia memperindah keratonnya dan menggali parit keliling kota. Prasastinya berpesan kepada penerus: berbuat baiklah, agar jaya lama di dunia.",
       "teksLayar": [
-        "104 tahun · menurut Carita Parahyangan"
+        "104 tahun, menurut Carita Parahyangan"
       ],
       "suara": "Pahat pada batu, angin",
       "hening": false,

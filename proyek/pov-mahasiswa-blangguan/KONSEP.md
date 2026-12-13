@@ -1,6 +1,6 @@
 # Konsep Video POV: Peristiwa Blangguan
 
-Nov 6, 2026 · @Rafi
+Nov 6, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -22,7 +22,7 @@ Satu malam menjelang aksi tanam jagung 23 Januari 1993, dari mata mahasiswa yang
 | Alur | Hitung mundur satu malam (alur A), akhir: senter menyorot wajah saat menanam (akhir 2) |
 | Dipilih karena | Paling dekat dengan penonton film *Laut Bercerita* (tayang 29 Oktober 2026), tetapi memakai peristiwa nyatanya, bukan versi novel |
 | Asumsi | Kota asal Yogyakarta; waktu malam disusun dari sumber yang tidak sepakat soal jam (lihat Catatan genre); "kamu" ikut kelompok sekitar 40 orang yang tetap menanam (dramatisasi); nama Pak Sahri dan Yudi rekaan |
-| Versi | v3 · 2026-11-06 |
+| Versi | v3, 2026-11-06 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -59,13 +59,13 @@ Tokoh tanpa lembar (tampil kurang dari 3 adegan), ditulis persis sama di setiap 
 
 ### Tangan baku "kamu"
 
-**Tangan baku · Babak 1–4**
+**Tangan baku babak 1–4**
 
 ```
 Young man's hands and forearms with warm light-brown skin, slender fingers and short clean nails; the sleeves of a faded red-and-black checked flannel shirt rolled up to mid-forearm; a thin black cotton string bracelet and a cheap black plastic analog wristwatch on the left wrist.
 ```
 
-**Tangan baku · Babak 5** (setelah menyeberangi sawah)
+**Tangan baku babak 5** (setelah menyeberangi sawah)
 
 ```
 Young man's hands and forearms with warm light-brown skin, slender fingers and short clean nails; the sleeves of a faded red-and-black checked flannel shirt rolled up to mid-forearm; a thin black cotton string bracelet and a cheap black plastic analog wristwatch on the left wrist. Both hands and the rolled sleeves are wet and streaked with dark mud.
@@ -104,7 +104,7 @@ Aspect ratio: 9:16
 
 Ketegangan naik dari terminal sampai fajar; titik balik ada di adegan 10 (kawan tak kembali) dan adegan 12 (jeritan), lalu keputusan mundur.
 
-&#91;embedded content: struktur alur · 5 babak, 16 adegan]
+&#91;embedded content: struktur alur, 5 babak, 16 adegan]
 
 ## Naskah adegan
 
@@ -157,7 +157,7 @@ Buat lembar karakter dulu dan simpan dengan nama Mahasiswa, lalu unggah lembar i
 
 ### Lembar karakter
 
-**Lembar karakter · Mahasiswa**
+**Lembar karakter: Mahasiswa**
 
 ```
 Character reference sheet of Mahasiswa.
@@ -173,7 +173,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Terminal yang mengawasi
 
-**Adegan 1 · Narasi (0:02–0:10):** Kamu datang dari Yogyakarta membawa segenggam biji jagung. Tapi di terminal ini... seseorang sudah mencatat wajahmu.
+**Narasi adegan 1 (0:02–0:10):** Kamu datang dari Yogyakarta membawa segenggam biji jagung. Tapi di terminal ini... seseorang sudah mencatat wajahmu.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -188,7 +188,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:22):** Bukan cuma satu orang. Di bangku warung, di dekat loket, mereka pura-pura membaca koran... lalu menulis di buku kecil setiap kali kalian lewat.
+**Narasi adegan 2 (0:10–0:22):** Bukan cuma satu orang. Di bangku warung, di dekat loket, mereka pura-pura membaca koran... lalu menulis di buku kecil setiap kali kalian lewat.
 
 ```
 Same character as the Mahasiswa reference image, seen only from behind as a dark shoulder and the back of his head at the left edge of the frame.
@@ -202,7 +202,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:22–0:30):** Bus kalian bergerak ke timur. Kamu menoleh ke belakang. Kendaraan itu masih di sana, membuntuti.
+**Narasi adegan 3 (0:22–0:30):** Bus kalian bergerak ke timur. Kamu menoleh ke belakang. Kendaraan itu masih di sana, membuntuti.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -219,7 +219,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Desa yang dijaga
 
-**Adegan 4 · Narasi (0:30–0:42):** Pintu masuk desa dijaga tentara bersenjata. Jip lewat pelan, lalu lewat lagi, seperti sedang menghitung kepala. Kalian masuk lewat jalan setapak, satu per satu.
+**Narasi adegan 4 (0:30–0:42):** Pintu masuk desa dijaga tentara bersenjata. Jip lewat pelan, lalu lewat lagi, seperti sedang menghitung kepala. Kalian masuk lewat jalan setapak, satu per satu.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -234,7 +234,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:42–0:54):** Bulan lalu, tank melindas ladang jagung ini dan menabrak rumah-rumah. Pagar roboh. Beberapa rumah tinggal rangka... gentengnya dibongkar dan diangkut ke markas.
+**Narasi adegan 5 (0:42–0:54):** Bulan lalu, tank melindas ladang jagung ini dan menabrak rumah-rumah. Pagar roboh. Beberapa rumah tinggal rangka... gentengnya dibongkar dan diangkut ke markas.
 
 ```
 Same character as the Mahasiswa reference image, seen small from behind at the field's edge.
@@ -249,7 +249,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:54–1:05):** Pak Sahri, pemilik rumah tempatmu menginap, menuang kopi. Tanahnya hanya ditawar dua ratus rupiah per meter. Kalau menanam lagi, katanya, jagungnya akan dicabut.
+**Narasi adegan 6 (0:54–1:05):** Pak Sahri, pemilik rumah tempatmu menginap, menuang kopi. Tanahnya hanya ditawar dua ratus rupiah per meter. Kalau menanam lagi, katanya, jagungnya akan dicabut.
 
 ```
 Same character as the Mahasiswa reference image, sitting cross-legged on the mat at the right, listening.
@@ -263,7 +263,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:05–1:18):** Besok pagi, kalian akan menanam bersama di ladang yang sudah dikuasai tentara. Para petani menyiapkan bibit. Spanduk sepuluh meter sudah digulung. Kamu membacanya sekali lagi.
+**Narasi adegan 7 (1:05–1:18):** Besok pagi, kalian akan menanam bersama di ladang yang sudah dikuasai tentara. Para petani menyiapkan bibit. Spanduk sepuluh meter sudah digulung. Kamu membacanya sekali lagi.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -280,7 +280,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Pintu yang tak terbuka
 
-**Adegan 8 · Narasi (1:18–1:28):** Malam turun. Kalian berkumpul di sebuah rumah di tepi desa, berdesakan, lampu teplok dikecilkan. Tak ada yang berani bicara keras.
+**Narasi adegan 8 (1:18–1:28):** Malam turun. Kalian berkumpul di sebuah rumah di tepi desa, berdesakan, lampu teplok dikecilkan. Tak ada yang berani bicara keras.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -295,7 +295,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:28–1:36):** Yudi, kawan sekampusmu, keluar bersama seorang warga untuk mencari kabar. Katanya, sebentar saja. Jaga bibitmu.
+**Narasi adegan 9 (1:28–1:36):** Yudi, kawan sekampusmu, keluar bersama seorang warga untuk mencari kabar. Katanya, sebentar saja. Jaga bibitmu.
 
 ```
 Same character as the Mahasiswa reference image, a dark shape in the lower left foreground watching from inside.
@@ -309,7 +309,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:36–1:45):** Satu jam. Dua jam. Kamu menatap pintu belakang itu sampai matamu perih. Pintu itu tidak pernah terbuka lagi.
+**Narasi adegan 10 (1:36–1:45):** Satu jam. Dua jam. Kamu menatap pintu belakang itu sampai matamu perih. Pintu itu tidak pernah terbuka lagi.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -326,7 +326,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Rumah demi rumah
 
-**Adegan 11 · Narasi (1:45–1:55):** Lalu terdengar ketukan. Bukan di pintu ini... di rumah sebelah. Senter menyapu dinding bambu. Mereka memeriksa rumah satu per satu.
+**Narasi adegan 11 (1:45–1:55):** Lalu terdengar ketukan. Bukan di pintu ini... di rumah sebelah. Senter menyapu dinding bambu. Mereka memeriksa rumah satu per satu.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -341,7 +341,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:55–2:01):** Dari kejauhan... jeritan seorang perempuan.
+**Narasi adegan 12 (1:55–2:01):** Dari kejauhan... jeritan seorang perempuan.
 
 ```
 Same character as the Mahasiswa reference image, his face partly visible at the right edge, eyes wide.
@@ -355,7 +355,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (2:01–2:09):** Kalian sadar. Setiap menit kalian bertahan di sini, warga yang menanggungnya. Tanpa suara, kalian memutuskan pergi.
+**Narasi adegan 13 (2:01–2:09):** Kalian sadar. Setiap menit kalian bertahan di sini, warga yang menanggungnya. Tanpa suara, kalian memutuskan pergi.
 
 ```
 Same character as the Mahasiswa reference image, kneeling in the whispering circle, nodding grimly.
@@ -371,7 +371,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Fajar di ladang
 
-**Adegan 14 · Narasi (2:09–2:18):** Kalian menyeberangi sawah yang tergenang. Air sampai lutut, lumpur menarik kakimu. Di belakang, sepertinya ada yang ikut melangkah.
+**Narasi adegan 14 (2:09–2:18):** Kalian menyeberangi sawah yang tergenang. Air sampai lutut, lumpur menarik kakimu. Di belakang, sepertinya ada yang ikut melangkah.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -386,7 +386,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:18–2:29):** Tapi sebagian dari kalian tetap tinggal. Sekitar empat puluh mahasiswa dan petani berkumpul di tepi ladang. Bibit dibagikan dari tangan ke tangan.
+**Narasi adegan 15 (2:18–2:29):** Tapi sebagian dari kalian tetap tinggal. Sekitar empat puluh mahasiswa dan petani berkumpul di tepi ladang. Bibit dibagikan dari tangan ke tangan.
 
 ```
 Same character as the Mahasiswa reference image, crouching among the group in the middle ground, receiving a cloth bag.
@@ -400,7 +400,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:29–2:38):** Kamu berlutut. Satu biji jagung kamu tekan ke tanah basah, dalam-dalam. Lalu cahaya senter... tepat di wajahmu.
+**Narasi adegan 16 (2:29–2:38):** Kamu berlutut. Satu biji jagung kamu tekan ke tanah basah, dalam-dalam. Lalu cahaya senter... tepat di wajahmu.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -505,9 +505,9 @@ Tiga cue tanpa melodi yang menenangkan: denyut seperti detak jantung yang makin 
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Diawasi | 1–2 | 1:25 | Waspada dan terancam, denyut pelan yang mulai mengetat |
-| 2 · Malam | 3–4 | 1:00 | Mencekik, dentum jauh seperti langkah, jatuh ke hampir hening di adegan 12 |
-| 3 · Fajar | 5 | 0:35 | Napas memburu, tremolo naik, putus mendadak saat senter menyala |
+| 1: Diawasi | 1–2 | 1:25 | Waspada dan terancam, denyut pelan yang mulai mengetat |
+| 2: Malam | 3–4 | 1:00 | Mencekik, dentum jauh seperti langkah, jatuh ke hampir hening di adegan 12 |
+| 3: Fajar | 5 | 0:35 | Napas memburu, tremolo naik, putus mendadak saat senter menyala |
 
 **Cue 1**
 

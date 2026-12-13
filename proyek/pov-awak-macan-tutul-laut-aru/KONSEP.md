@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Awak Kapal Macan Tutul di Laut Aru |
 | Slug | pov-awak-macan-tutul-laut-aru |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Laut Aru, Irian Barat |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,9 +39,9 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 13 (dari samping) dan 15 (dari belakang); adegan B lain menyorot kapal, anjungan, dan upacara.
 
-**Deskripsi tokoh baku · Kelasi Macan Tutul:** Kelasi Macan Tutul, a fictional young Indonesian Navy (ALRI) able seaman, about 20 years old, ammunition loader on the bow 40 mm gun of the fast attack boat RI Matjan Tutul in January 1962. Lean, wiry build of medium height, warm medium-brown skin, oval youthful face with a soft jaw, dark brown wide-set eyes, straight thick eyebrows, broad nose, full lips, clean-shaven, short black hair in a neat military crew cut. A faded khaki cotton navy work shirt with short sleeves rolled once above the elbows and two flat buttoned chest pockets, with no insignia, badges or name tapes; matching faded khaki cotton trousers held by a plain dark webbing belt with a plain brass buckle; worn black leather ankle boots. A small pale scar on the left thumb, rope calluses on the palms, no jewelry. Carries a four-round clip of 40 mm gun shells. Quick, alert movements and a habit of glancing up at the bridge, eager but frightened.
+**Deskripsi tokoh baku (Kelasi Macan Tutul):** Kelasi Macan Tutul, a fictional young Indonesian Navy (ALRI) able seaman, about 20 years old, ammunition loader on the bow 40 mm gun of the fast attack boat RI Matjan Tutul in January 1962. Lean, wiry build of medium height, warm medium-brown skin, oval youthful face with a soft jaw, dark brown wide-set eyes, straight thick eyebrows, broad nose, full lips, clean-shaven, short black hair in a neat military crew cut. A faded khaki cotton navy work shirt with short sleeves rolled once above the elbows and two flat buttoned chest pockets, with no insignia, badges or name tapes; matching faded khaki cotton trousers held by a plain dark webbing belt with a plain brass buckle; worn black leather ankle boots. A small pale scar on the left thumb, rope calluses on the palms, no jewelry. Carries a four-round clip of 40 mm gun shells. Quick, alert movements and a habit of glancing up at the bridge, eager but frightened.
 
-**Tangan baku · Babak 1–5:** Hands and forearms of a young Indonesian sailor about twenty years old: warm medium-brown skin, lean sinewy forearms, rope calluses across the palms, short nails with a thin dark line of gun grease, a small pale scar on the left thumb, short sleeves of a faded khaki cotton navy work shirt rolled once above the elbows, no rings, watch or bracelets.
+**Tangan baku babak 1–5:** Hands and forearms of a young Indonesian sailor about twenty years old: warm medium-brown skin, lean sinewy forearms, rope calluses across the palms, short nails with a thin dark line of gun grease, a small pale scar on the left thumb, short sleeves of a faded khaki cotton navy work shirt rolled once above the elbows, no rings, watch or bracelets.
 
 Perubahan khusus adegan ditulis setelah kalimat tangan baku (misalnya lengan basah di babak 4, selimut di babak 5), bukan dengan mengubah kalimatnya.
 
@@ -124,7 +124,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Kelasi Macan Tutul
 
 ### Lembar karakter
 
-**Lembar karakter · Kelasi Macan Tutul**
+**Lembar karakter: Kelasi Macan Tutul**
 
 ```
 Character reference sheet of Kelasi Macan Tutul.
@@ -139,7 +139,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Kapal tanpa torpedo
 
-**Adegan 1 · Narasi (0:00–0:08):** Kamu berdiri di dek kapal yang terbakar. Dari radio, sebuah suara berteriak: Kobarkan semangat pertempuran!
+**Narasi adegan 1 (0:00–0:08):** Kamu berdiri di dek kapal yang terbakar. Dari radio, sebuah suara berteriak: Kobarkan semangat pertempuran!
 
 ```
 The viewer is Kelasi Macan Tutul: the hands and forearms in the foreground match the first-person panel of the Kelasi Macan Tutul reference image.
@@ -153,7 +153,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:18):** Tiga kapal cepat berangkat dari Kepulauan Aru: Macan Tutul, Macan Kumbang, dan Harimau. Tujuannya Kaimana, Irian Barat yang dikuasai Belanda.
+**Narasi adegan 2 (0:08–0:18):** Tiga kapal cepat berangkat dari Kepulauan Aru: Macan Tutul, Macan Kumbang, dan Harimau. Tujuannya Kaimana, Irian Barat yang dikuasai Belanda.
 
 ```
 Wide shot from a slightly high angle over the sea at dusk, a broad copper and violet sky above low flat islands fringed with dark mangroves and coconut palms.
@@ -165,7 +165,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:30):** Kamu kelasi di kapal torpedo buatan Jerman Barat. Tapi torpedonya belum tiba; deknya penuh pasukan penyusup. Kalau ketahuan... kalian hanya punya dua meriam.
+**Narasi adegan 3 (0:18–0:30):** Kamu kelasi di kapal torpedo buatan Jerman Barat. Tapi torpedonya belum tiba; deknya penuh pasukan penyusup. Kalau ketahuan... kalian hanya punya dua meriam.
 
 ```
 The viewer is Kelasi Macan Tutul: the hands and forearms in the foreground match the first-person panel of the Kelasi Macan Tutul reference image.
@@ -181,7 +181,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Cahaya dari langit
 
-**Adegan 4 · Narasi (0:30–0:39):** Kapal sekecil ini membawa seorang komodor. Komodor Yos Sudarso, deputi kepala staf Angkatan Laut, ada di anjunganmu.
+**Narasi adegan 4 (0:30–0:39):** Kapal sekecil ini membawa seorang komodor. Komodor Yos Sudarso, deputi kepala staf Angkatan Laut, ada di anjunganmu.
 
 ```
 Medium shot from behind and slightly to the side, inside a cramped dark bridge of a small fast attack boat at night, black sky and black sea through the forward windows.
@@ -193,7 +193,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:48):** Lalu pesawat patroli Neptune Belanda menukik dan menjatuhkan suar. Dari salah satu kapal kalian, meriam menyalak ke arahnya.
+**Narasi adegan 5 (0:39–0:48):** Lalu pesawat patroli Neptune Belanda menukik dan menjatuhkan suar. Dari salah satu kapal kalian, meriam menyalak ke arahnya.
 
 ```
 The viewer is Kelasi Macan Tutul: the hands and forearms in the foreground match the first-person panel of the Kelasi Macan Tutul reference image.
@@ -207,7 +207,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:58):** Kapal perang Belanda, Evertsen, mulai menembak. Buritan kapalmu kena, dan api menyala. Dua kapal lain berbalik arah... kapalmu tidak.
+**Narasi adegan 6 (0:48–0:58):** Kapal perang Belanda, Evertsen, mulai menembak. Buritan kapalmu kena, dan api menyala. Dua kapal lain berbalik arah... kapalmu tidak.
 
 ```
 Wide shot from just above the waterline at night, dark rolling sea and a vast black sky streaked with smoke.
@@ -221,7 +221,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Umpan
 
-**Adegan 7 · Narasi (0:58–1:09):** Kapal yang terbakar seharusnya menjauh, tapi kapalmu justru melaju ke arah musuh. Perintahnya: tarik semua tembakan, biar dua kapal lain selamat.
+**Narasi adegan 7 (0:58–1:09):** Kapal yang terbakar seharusnya menjauh, tapi kapalmu justru melaju ke arah musuh. Perintahnya: tarik semua tembakan, biar dua kapal lain selamat.
 
 ```
 High-angle wide shot from above and behind, a small burning fast attack boat charging across a black sea at night toward a large dark warship.
@@ -233,7 +233,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:09–1:16):** Kamu menyuapkan peluru ke meriam haluan. Dua meriam kecil melawan kapal sepuluh kali lebih berat.
+**Narasi adegan 8 (1:09–1:16):** Kamu menyuapkan peluru ke meriam haluan. Dua meriam kecil melawan kapal sepuluh kali lebih berat.
 
 ```
 The viewer is Kelasi Macan Tutul: the hands and forearms in the foreground match the first-person panel of the Kelasi Macan Tutul reference image.
@@ -247,7 +247,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:16–1:26):** Dari radio di anjungan, suara itu terdengar. Kobarkan semangat pertempuran! Lalu anjungan dihantam peluru... dan suara itu hilang.
+**Narasi adegan 9 (1:16–1:26):** Dari radio di anjungan, suara itu terdengar. Kobarkan semangat pertempuran! Lalu anjungan dihantam peluru... dan suara itu hilang.
 
 ```
 The viewer is Kelasi Macan Tutul: the hands and forearms in the foreground match the first-person panel of the Kelasi Macan Tutul reference image.
@@ -263,7 +263,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Laut yang gelap
 
-**Adegan 10 · Narasi (1:26–1:33):** Peluru tadi menghantam buritan, tempat amunisi disimpan. Kamu melompat ke laut yang hitam.
+**Narasi adegan 10 (1:26–1:33):** Peluru tadi menghantam buritan, tempat amunisi disimpan. Kamu melompat ke laut yang hitam.
 
 ```
 The viewer is Kelasi Macan Tutul: the hands and forearms in the foreground match the first-person panel of the Kelasi Macan Tutul reference image.
@@ -277,7 +277,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:33–1:43):** Kapalmu terbakar lama di atas air. Lalu Macan Tutul tenggelam... bersama mereka yang tak sempat melompat.
+**Narasi adegan 11 (1:33–1:43):** Kapalmu terbakar lama di atas air. Lalu Macan Tutul tenggelam... bersama mereka yang tak sempat melompat.
 
 ```
 The viewer is Kelasi Macan Tutul: the hands and forearms in the foreground match the first-person panel of the Kelasi Macan Tutul reference image.
@@ -291,7 +291,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:43–1:52):** Dalam gelap, kapal yang menenggelamkan kalian kembali mencari penyintas. Tangan yang menarikmu dari laut... tangan musuhmu.
+**Narasi adegan 12 (1:43–1:52):** Dalam gelap, kapal yang menenggelamkan kalian kembali mencari penyintas. Tangan yang menarikmu dari laut... tangan musuhmu.
 
 ```
 The viewer is Kelasi Macan Tutul: the hands and forearms in the foreground match the first-person panel of the Kelasi Macan Tutul reference image.
@@ -307,7 +307,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Tawanan
 
-**Adegan 13 · Narasi (1:52–2:01):** Kamu selamat, tapi bukan lagi pelaut, melainkan tawanan. Di dek helikopter Evertsen, dokter kapal Belanda merawat yang terluka.
+**Narasi adegan 13 (1:52–2:01):** Kamu selamat, tapi bukan lagi pelaut, melainkan tawanan. Di dek helikopter Evertsen, dokter kapal Belanda merawat yang terluka.
 
 ```
 Same character as the Kelasi Macan Tutul reference image.
@@ -320,7 +320,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:01–2:10):** Kamu menghitung wajah di dek, sekitar lima puluh orang. Komodor tidak ada. Kapten Wiratno juga tidak.
+**Narasi adegan 14 (2:01–2:10):** Kamu menghitung wajah di dek, sekitar lima puluh orang. Komodor tidak ada. Kapten Wiratno juga tidak.
 
 ```
 The viewer is Kelasi Macan Tutul: the hands and forearms in the foreground match the first-person panel of the Kelasi Macan Tutul reference image.
@@ -334,7 +334,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:10–2:20):** Pagi harinya, kalian akhirnya tiba di Kaimana. Bukan sebagai penyusup, tapi sebagai tawanan. Dari malam itu, kamu hanya membawa satu kalimat.
+**Narasi adegan 15 (2:10–2:20):** Pagi harinya, kalian akhirnya tiba di Kaimana. Bukan sebagai penyusup, tapi sebagai tawanan. Dari malam itu, kamu hanya membawa satu kalimat.
 
 ```
 Same character as the Kelasi Macan Tutul reference image.
@@ -349,7 +349,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Epilog
 
-**Adegan 16 · Narasi (2:20–2:32):** Kalimat itu tidak ikut tenggelam. Ia dikenang sebagai pesan terakhir Komodor Yos Sudarso. Tiap 15 Januari, bunga ditabur di laut: Hari Dharma Samudera.
+**Narasi adegan 16 (2:20–2:32):** Kalimat itu tidak ikut tenggelam. Ia dikenang sebagai pesan terakhir Komodor Yos Sudarso. Tiap 15 Januari, bunga ditabur di laut: Hari Dharma Samudera.
 
 ```
 Medium-wide shot from a low angle on the deck of a modern grey Indonesian Navy warship anchored in a calm bay in late afternoon, a wide warm sky with soft clouds above.
@@ -361,7 +361,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:32–2:45):** Namanya kini menjadi nama pulau dan kapal perang. Dari haluan, kamu tak pernah melihat siapa yang memegang radio itu. Tapi tiap laut gelap... kamu masih mendengarnya.
+**Narasi adegan 17 (2:32–2:45):** Namanya kini menjadi nama pulau dan kapal perang. Dari haluan, kamu tak pernah melihat siapa yang memegang radio itu. Tapi tiap laut gelap... kamu masih mendengarnya.
 
 ```
 Wide shot at water level at dusk, a calm darkening sea stretching to the horizon under a deep indigo sky with one last band of warm amber sunlight.
@@ -468,9 +468,9 @@ Karakter: 373
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Pelayaran rahasia | 1–2 | 1:05 | Ledakan singkat di hook, lalu deru mesin yang rahasia dan tegang, memuncak saat suar dan tembakan pertama |
-| 2 · Umpan di Laut Aru | 3–4 | 1:00 | Nekat dan membara, lalu runtuh menjadi sunyi di laut gelap |
-| 3 · Satu kalimat | 5–6 | 1:00 | Lelah dan getir, hangat dan khidmat di epilog |
+| 1: Pelayaran rahasia | 1–2 | 1:05 | Ledakan singkat di hook, lalu deru mesin yang rahasia dan tegang, memuncak saat suar dan tembakan pertama |
+| 2: Umpan di Laut Aru | 3–4 | 1:00 | Nekat dan membara, lalu runtuh menjadi sunyi di laut gelap |
+| 3: Satu kalimat | 5–6 | 1:00 | Lelah dan getir, hangat dan khidmat di epilog |
 
 **Cue 1**
 
@@ -717,6 +717,6 @@ Saran referensi untuk diunggah Rafi (belum dilihat; buka dulu dan pastikan izinn
 
 ## Ide cadangan
 
-- sejarah · Laut Aru · POV juru radio fiktif di kapal Harimau yang menerima pesan "Kobarkan semangat pertempuran!" sementara kapalnya berbalik mundur. Hook: "Kamu mendengar pesan terakhir itu... dari kapal yang sedang berbalik pulang." Ditolak karena menyentuh kontroversi Sudomo di kapal yang sama, dan posisi mundur mudah terbaca sebagai penghakiman.
-- sejarah · Laut Aru · POV pelaut fiktif Belanda di Evertsen (terinspirasi kesaksian Van der Feltz di Andere Tijden) yang menembak, lalu memungut dan merawat penyintas. Hook: "Tembakan pertamamu kena. Satu jam kemudian, kamu menarik awaknya dari laut." Ditolak untuk video utama karena akun Ulik Silam berpusat pada penonton Indonesia, tetapi kuat sebagai part 2 yang adil bagi kedua pihak.
-- sejarah · Operasi Trikora · POV prajurit penyusup yang dilatih untuk mendarat di Kaimana dan akhirnya sampai di sana sebagai tawanan. Hook: "Kamu dilatih untuk mendarat diam-diam di Kaimana. Kamu memang sampai di sana... dengan tangan kosong." Ditolak karena identitas pasukan penyusup (infanteri AL, sukarelawan Irian, atau prajurit AD) berbeda antarsumber, dan pendaratan di Kaimana baru satu sumber.
+- sejarah, Laut Aru, POV juru radio fiktif di kapal Harimau yang menerima pesan "Kobarkan semangat pertempuran!" sementara kapalnya berbalik mundur. Hook: "Kamu mendengar pesan terakhir itu... dari kapal yang sedang berbalik pulang." Ditolak karena menyentuh kontroversi Sudomo di kapal yang sama, dan posisi mundur mudah terbaca sebagai penghakiman.
+- sejarah, Laut Aru, POV pelaut fiktif Belanda di Evertsen (terinspirasi kesaksian Van der Feltz di Andere Tijden) yang menembak, lalu memungut dan merawat penyintas. Hook: "Tembakan pertamamu kena. Satu jam kemudian, kamu menarik awaknya dari laut." Ditolak untuk video utama karena akun Ulik Silam berpusat pada penonton Indonesia, tetapi kuat sebagai part 2 yang adil bagi kedua pihak.
+- sejarah, Operasi Trikora, POV prajurit penyusup yang dilatih untuk mendarat di Kaimana dan akhirnya sampai di sana sebagai tawanan. Hook: "Kamu dilatih untuk mendarat diam-diam di Kaimana. Kamu memang sampai di sana... dengan tangan kosong." Ditolak karena identitas pasukan penyusup (infanteri AL, sukarelawan Irian, atau prajurit AD) berbeda antarsumber, dan pendaratan di Kaimana baru satu sumber.

@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Buruh Minyak di Sangasanga 1947 |
 | Slug | pov-buruh-minyak-sangasanga |
-| Versi | v6 · 2026-11-29 |
+| Versi | v6, 2026-11-29 |
 | Lapisan | Sejarah |
 | Latar | Sangasanga, Kutai Kartanegara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,9 +38,9 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 8, 10 (dari belakang/samping, wajah tidak dominan); adegan lain bidikan B menyorot kerumunan, kapal, dan monumen.
 
-**Deskripsi tokoh baku · Buruh Minyak:** Buruh Minyak, a fictional Javanese migrant oil-field laborer, about 25 years old, working the pumping wells of the Dutch oil company BPM at Sangasanga, East Kalimantan, in January 1947. Lean, wiry build of medium height, warm medium-brown skin, oval face with high cheekbones, dark brown deep-set eyes, thick straight eyebrows, broad flat nose, full lips, a few days of black stubble, short black hair cut close at the sides under a worn black felt peci cap. A faded off-white sleeveless cotton singlet under an open, short-sleeved, faded khaki drill work shirt streaked with crude oil; knee-length plain dark-brown cotton shorts held by a frayed canvas belt; a folded plain dark-green and black checked cotton sarong slung over the left shoulder; barefoot, soles cracked and darkened with oil. A thin pale scar across the left knuckles, calloused oil-stained hands, no jewelry. Carries a long iron pipe wrench. Restless, watchful eyes and slightly hunched shoulders, as if always listening for footsteps.
+**Deskripsi tokoh baku (Buruh Minyak):** Buruh Minyak, a fictional Javanese migrant oil-field laborer, about 25 years old, working the pumping wells of the Dutch oil company BPM at Sangasanga, East Kalimantan, in January 1947. Lean, wiry build of medium height, warm medium-brown skin, oval face with high cheekbones, dark brown deep-set eyes, thick straight eyebrows, broad flat nose, full lips, a few days of black stubble, short black hair cut close at the sides under a worn black felt peci cap. A faded off-white sleeveless cotton singlet under an open, short-sleeved, faded khaki drill work shirt streaked with crude oil; knee-length plain dark-brown cotton shorts held by a frayed canvas belt; a folded plain dark-green and black checked cotton sarong slung over the left shoulder; barefoot, soles cracked and darkened with oil. A thin pale scar across the left knuckles, calloused oil-stained hands, no jewelry. Carries a long iron pipe wrench. Restless, watchful eyes and slightly hunched shoulders, as if always listening for footsteps.
 
-**Tangan baku · Babak 1–5:** Hands and forearms of a Javanese man in his mid-twenties: warm medium-brown skin, sinewy forearms with raised veins, thick calluses across the palms and finger pads, short nails rimmed with black crude oil, a thin pale scar across the left knuckles, short sleeves of a faded oil-stained khaki drill work shirt ending just above the elbows, no rings, bracelets or tattoos.
+**Tangan baku babak 1–5:** Hands and forearms of a Javanese man in his mid-twenties: warm medium-brown skin, sinewy forearms with raised veins, thick calluses across the palms and finger pads, short nails rimmed with black crude oil, a thin pale scar across the left knuckles, short sleeves of a faded oil-stained khaki drill work shirt ending just above the elbows, no rings, bracelets or tattoos.
 
 **Figuran:** pejuang dan warga memakai pakaian sipil beragam (singlet putih, kemeja cokelat atau biru pudar, sarung polos abu, cokelat, atau marun, songkok atau kopiah putih, baju katun ala Tionghoa), usia dan perawakan berbeda, tanpa peci hitam dan tanpa sarung kotak hijau milik "kamu". Tentara Belanda berseragam jungle-green model Inggris, baret hijau, webbing, senapan Lee-Enfield; tidak digambarkan dengan ciri etnis tertentu dan wajahnya tidak ditonjolkan. Budiono (adegan 3) dan Soekasmo (adegan 7) wajah rekaan, masing-masing tampil satu kali, tanpa lembar karakter.
 
@@ -114,7 +114,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Buruh Minyak`. Ker
 
 ### Lembar karakter
 
-**Lembar karakter · Buruh Minyak**
+**Lembar karakter: Buruh Minyak**
 
 ```
 Character reference sheet of Buruh Minyak.
@@ -129,7 +129,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Malam sebelum serbuan
 
-**Adegan 1 · Narasi (0:00–0:08):** Kamu buruh sumur minyak Belanda di Sangasanga. Malam ini, kamu akan menyerbu tangsi mereka.
+**Narasi adegan 1 (0:00–0:08):** Kamu buruh sumur minyak Belanda di Sangasanga. Malam ini, kamu akan menyerbu tangsi mereka.
 
 ```
 The viewer is Buruh Minyak: the hands and forearms in the foreground match the first-person panel of the Buruh Minyak reference image.
@@ -143,14 +143,14 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 1:** hook; balok pompa mengangguk dan nyala lentera mengecil saat diredupkan
+**Gerak klip adegan 1:** hook; balok pompa mengangguk dan nyala lentera mengecil saat diredupkan
 
 ```
 The ironwood walking beam of the pumping unit nods slowly up and down and the canvas belt keeps turning; the left hand turns the lantern wick down and the amber flame shrinks and flickers. Far ahead the pale barracks lights shimmer faintly through the tree trunks. Very slow camera push-in toward the barracks.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 2 · Narasi (0:08–0:19):** Kamu perantau dari Jawa. Tiap hari kamu merawat pompa yang mengangguk siang malam. Tapi tiap tetes minyaknya milik perusahaan Belanda.
+**Narasi adegan 2 (0:08–0:19):** Kamu perantau dari Jawa. Tiap hari kamu merawat pompa yang mengangguk siang malam. Tapi tiap tetes minyaknya milik perusahaan Belanda.
 
 ```
 Same character as the Buruh Minyak reference image.
@@ -164,7 +164,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:31):** Di pondok Sastromiharjo, rapat rahasia selesai. Budiono, bekas tentara KNIL yang membelot, akan memimpin serbuan. Kalau satu orang bocor... namamu masuk daftar mereka.
+**Narasi adegan 3 (0:19–0:31):** Di pondok Sastromiharjo, rapat rahasia selesai. Budiono, bekas tentara KNIL yang membelot, akan memimpin serbuan. Kalau satu orang bocor... namamu masuk daftar mereka.
 
 ```
 The viewer is Buruh Minyak: the hands and forearms in the foreground match the first-person panel of the Buruh Minyak reference image.
@@ -180,7 +180,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Fajar perebutan
 
-**Adegan 4 · Narasi (0:31–0:40):** Senapan pertama dalam hidupmu, kamu rampas dari gudang senjata mereka. Tangsi Belanda jatuh ke tangan kalian.
+**Narasi adegan 4 (0:31–0:40):** Senapan pertama dalam hidupmu, kamu rampas dari gudang senjata mereka. Tangsi Belanda jatuh ke tangan kalian.
 
 ```
 The viewer is Buruh Minyak: the hands and forearms in the foreground match the first-person panel of the Buruh Minyak reference image.
@@ -194,7 +194,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:40–0:49):** Lalu bendera Belanda diturunkan. Jalur birunya dirobek dan dibuang. Yang tersisa, merah dan putih, naik ke tiang.
+**Narasi adegan 5 (0:40–0:49):** Lalu bendera Belanda diturunkan. Jalur birunya dirobek dan dibuang. Yang tersisa, merah dan putih, naik ke tiang.
 
 ```
 Medium-wide shot from a low angle, the front yard of a raised timber colonial customs office (douane) with a corrugated iron roof beside the river mouth at dawn, a pale gold sky wide above a tall white flagpole.
@@ -206,14 +206,14 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 5:** puncak babak 1; kain bendera berkibar di angin pagi
+**Gerak klip adegan 5:** puncak babak 1; kain bendera berkibar di angin pagi
 
 ```
 The torn blue strip twists and flutters in the morning wind while the red-over-white cloth lifts and billows as the two older men pull the halyard a little; in the crowd a few raised fists pump once and heads tilt upward. Static camera with a very slow tilt up toward the pole top.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 6 · Narasi (0:49–1:01):** Beberapa jam kemudian, kapal Belanda pertama datang. Tembakan pecah di muara, dan mereka mundur. Tapi kapal yang mundur biasanya kembali... tidak sendirian.
+**Narasi adegan 6 (0:49–1:01):** Beberapa jam kemudian, kapal Belanda pertama datang. Tembakan pecah di muara, dan mereka mundur. Tapi kapal yang mundur biasanya kembali... tidak sendirian.
 
 ```
 Wide shot from behind a wooden jetty at water level, a broad brown river mouth in hazy morning light with a wide pale sky above.
@@ -227,7 +227,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Kota milik kalian
 
-**Adegan 7 · Narasi (1:01–1:13):** Kota minyak ini milik kalian sekarang, tapi untuk berapa hari? Sukasmo, ketua BPRI, meminta semua bertahan. Di pos jaga, kamu mendengar logat Jawa, Bugis, dan Banjar.
+**Narasi adegan 7 (1:01–1:13):** Kota minyak ini milik kalian sekarang, tapi untuk berapa hari? Sukasmo, ketua BPRI, meminta semua bertahan. Di pos jaga, kamu mendengar logat Jawa, Bugis, dan Banjar.
 
 ```
 The viewer is Buruh Minyak: the hands and forearms in the foreground match the first-person panel of the Buruh Minyak reference image.
@@ -241,7 +241,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:13–1:25):** Kamu kembali ke sumurmu. Pompa tua itu masih mengangguk, seolah tak ada yang berubah. Untuk pertama kalinya, kamu tak tahu minyak ini milik siapa.
+**Narasi adegan 8 (1:13–1:25):** Kamu kembali ke sumurmu. Pompa tua itu masih mengangguk, seolah tak ada yang berubah. Untuk pertama kalinya, kamu tak tahu minyak ini milik siapa.
 
 ```
 Same character as the Buruh Minyak reference image.
@@ -254,7 +254,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:25–1:35):** Kabarnya, Belanda menghimpun pasukan di Balikpapan. Lalu dari arah sungai, sebuah kapal muncul. Di tiangnya... berkibar merah putih.
+**Narasi adegan 9 (1:25–1:35):** Kabarnya, Belanda menghimpun pasukan di Balikpapan. Lalu dari arah sungai, sebuah kapal muncul. Di tiangnya... berkibar merah putih.
 
 ```
 The viewer is Buruh Minyak: the hands and forearms in the foreground match the first-person panel of the Buruh Minyak reference image.
@@ -268,7 +268,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 9:** momen tegang; kabut bergerak dan kapal meluncur pelan di sungai
+**Gerak klip adegan 9:** momen tegang; kabut bergerak dan kapal meluncur pelan di sungai
 
 ```
 Fog drifts slowly across the river and droplets fall from the nipa fronds as the hands hold them apart, the fronds trembling slightly. Far out on the water the grey landing ship glides forward very slowly, its thin bow wave spreading and the red-over-white flag fluttering on the mast. Static camera, almost no camera movement.
@@ -277,7 +277,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ### Babak 4: Bendera di tiang kapal
 
-**Adegan 10 · Narasi (1:35–1:47):** Bendera di kapal itu bohong. Warga berlari ke dermaga, mengira bantuan Republik datang. Kamu pun sempat melambai... sampai moncong meriamnya berputar ke arahmu.
+**Narasi adegan 10 (1:35–1:47):** Bendera di kapal itu bohong. Warga berlari ke dermaga, mengira bantuan Republik datang. Kamu pun sempat melambai... sampai moncong meriamnya berputar ke arahmu.
 
 ```
 Same character as the Buruh Minyak reference image.
@@ -290,7 +290,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:47–1:57):** Lalu tembakan dari kapal menghujani dermaga. Sekitar dua ratus pejuang melawan tiga ratus lima puluh tentara bersenjata lengkap.
+**Narasi adegan 11 (1:47–1:57):** Lalu tembakan dari kapal menghujani dermaga. Sekitar dua ratus pejuang melawan tiga ratus lima puluh tentara bersenjata lengkap.
 
 ```
 Wide shot from a low angle on the shore, the end of the ironwood jetty under fire in hazy morning light, smoke rising into a wide pale sky.
@@ -302,7 +302,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:57–2:08):** Aba-aba mundur terdengar. Kamu berlari ke hutan, melewati pipa dan sumur yang dulu kamu rawat. Di belakangmu, mereka mulai membuka daftar.
+**Narasi adegan 12 (1:57–2:08):** Aba-aba mundur terdengar. Kamu berlari ke hutan, melewati pipa dan sumur yang dulu kamu rawat. Di belakangmu, mereka mulai membuka daftar.
 
 ```
 The viewer is Buruh Minyak: the hands and forearms in the foreground match the first-person panel of the Buruh Minyak reference image.
@@ -318,7 +318,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Nama-nama yang diburu
 
-**Adegan 13 · Narasi (2:08–2:19):** Sekarang yang mereka buru bukan senapan, tapi nama. Rumah digeledah, orang ditangkap dan disiksa. Kamu bersembunyi di kolong bangsal kayu.
+**Narasi adegan 13 (2:08–2:19):** Sekarang yang mereka buru bukan senapan, tapi nama. Rumah digeledah, orang ditangkap dan disiksa. Kamu bersembunyi di kolong bangsal kayu.
 
 ```
 The viewer is Buruh Minyak: the hands and forearms in the foreground match the first-person panel of the Buruh Minyak reference image.
@@ -332,7 +332,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:19–2:27):** Tujuh belas Maret. Budiono dieksekusi regu tembak.
+**Narasi adegan 14 (2:19–2:27):** Tujuh belas Maret. Budiono dieksekusi regu tembak.
 
 ```
 The viewer is Buruh Minyak: the hands and forearms in the foreground match the first-person panel of the Buruh Minyak reference image.
@@ -346,7 +346,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:27–2:37):** Hari ini, tujuh puluh tiga nama pejuang terukir di kaki tugu depan museum. Bendera robekan itu disimpan sebagai pusaka.
+**Narasi adegan 15 (2:27–2:37):** Hari ini, tujuh puluh tiga nama pejuang terukir di kaki tugu depan museum. Bendera robekan itu disimpan sebagai pusaka.
 
 ```
 Medium-wide shot from a low angle, present-day Sangasanga at sunset, a wide warm sky above a monument in front of a modest museum building.
@@ -358,7 +358,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:37–2:48):** Orang menyebutnya Kota Juang. Namamu tak pernah terukir di sana. Kamu hanya buruh sumur... yang tiga hari ikut memiliki kotanya.
+**Narasi adegan 16 (2:37–2:48):** Orang menyebutnya Kota Juang. Namamu tak pernah terukir di sana. Kamu hanya buruh sumur... yang tiga hari ikut memiliki kotanya.
 
 ```
 Medium shot at eye level, present-day dusk in an old company housing area, a single warm street lamp glowing beside a fenced patch of grass under a deepening sky.
@@ -456,9 +456,9 @@ Karakter: 530
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Ladang malam | 1–2 | 1:10 | Ritme pompa yang berderit, tegang, meledak di fajar perebutan |
-| 2 · Kapal di muara | 3–4 | 1:15 | Lega yang rapuh lalu tipuan dan pertempuran |
-| 3 · Nama tanpa tugu | 5 | 0:45 | Sunyi, berkabung, hangat di epilog |
+| 1: Ladang malam | 1–2 | 1:10 | Ritme pompa yang berderit, tegang, meledak di fajar perebutan |
+| 2: Kapal di muara | 3–4 | 1:15 | Lega yang rapuh lalu tipuan dan pertempuran |
+| 3: Nama tanpa tugu | 5 | 0:45 | Sunyi, berkabung, hangat di epilog |
 
 **Cue 1**
 
@@ -735,6 +735,6 @@ Semua gambar di bawah belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gem
 
 ## Ide cadangan
 
-- sejarah · Merah Putih Sangasanga · POV La Hasan (tokoh nyata, hanya satu sumber) yang merobek jalur biru bendera Belanda; alurnya hanya satu fajar. Hook: "Kamu memegang bendera musuh. Satu tarikan lagi, dan warnanya berubah." Ditolak karena perannya hanya satu sumber dan rentang waktunya terlalu sempit untuk 3 menit.
-- sejarah · Merah Putih Sangasanga · POV pemain ludruk perantau yang pentas semalam suntuk pada 26 Januari untuk mengalihkan mata-mata NICA sambil meneruskan sandi "Hari Mantu". Hook: "Malam ini kamu harus membuat penonton tertawa... supaya tidak ada yang melihat senapan lewat." Ditolak dulu karena sandi dan nama pentas ludruk baru satu sumber (beritakaltim); pengalihan lewat keramaian kesenian pada 26 Januari sudah didukung detikKalimantan, Diskominfo Kaltim, dan Wikipedia ID (v2). Bisa dipakai bila sumber kedua untuk sandinya ditemukan, misalnya risalah *Palagan Perebutan Kota Minyak Sanga-Sanga* (1982) atau *Hari-hari Berdarah di Sanga-Sanga* (1982).
-- sejarah · Sangasanga · POV Sri, saksi yang melihat pamannya Njono digiring hampir 4 km ke lokasi Tugu Pembantaian. Hook: "Pamanmu berjalan di depanmu. Kamu menghitung langkahnya sampai empat kilometer." Ditolak karena kekerasannya sangat dekat dengan keluarga yang masih hidup dan butuh izin atau wawancara langsung.
+- sejarah, Merah Putih Sangasanga, POV La Hasan (tokoh nyata, hanya satu sumber) yang merobek jalur biru bendera Belanda; alurnya hanya satu fajar. Hook: "Kamu memegang bendera musuh. Satu tarikan lagi, dan warnanya berubah." Ditolak karena perannya hanya satu sumber dan rentang waktunya terlalu sempit untuk 3 menit.
+- sejarah, Merah Putih Sangasanga, POV pemain ludruk perantau yang pentas semalam suntuk pada 26 Januari untuk mengalihkan mata-mata NICA sambil meneruskan sandi "Hari Mantu". Hook: "Malam ini kamu harus membuat penonton tertawa... supaya tidak ada yang melihat senapan lewat." Ditolak dulu karena sandi dan nama pentas ludruk baru satu sumber (beritakaltim); pengalihan lewat keramaian kesenian pada 26 Januari sudah didukung detikKalimantan, Diskominfo Kaltim, dan Wikipedia ID (v2). Bisa dipakai bila sumber kedua untuk sandinya ditemukan, misalnya risalah *Palagan Perebutan Kota Minyak Sanga-Sanga* (1982) atau *Hari-hari Berdarah di Sanga-Sanga* (1982).
+- sejarah, Sangasanga, POV Sri, saksi yang melihat pamannya Njono digiring hampir 4 km ke lokasi Tugu Pembantaian. Hook: "Pamanmu berjalan di depanmu. Kamu menghitung langkahnya sampai empat kilometer." Ditolak karena kekerasannya sangat dekat dengan keluarga yang masih hidup dan butuh izin atau wawancara langsung.

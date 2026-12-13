@@ -107,7 +107,7 @@ def main():
             hasil.append((slug, f"proyek.yaml tidak dibuat: Akun tidak dikenal ({ambil(md, 'Akun')})"))
             continue
         lapisan = [x.strip() for x in ambil(md, "Lapisan").split(",") if x.strip()]
-        lembar = re.findall(r"\*\*Lembar karakter · (.+?)\*\*", md)
+        lembar = re.findall(r"\*\*Lembar karakter\s*[\u00b7:]\s*(.+?)\*\*", md)
         adegan = len(re.findall(r"^\|\s*\d+\s*\|\s*\d+:\d\d", md, re.M))
         render, tgl = render_final(folder)
         judul = ambil(md, "Judul") or re.sub(r"^# (" + "|".join(re.escape(j) + " " for j in kanal.judul_konsep()) + ")?", "", (re.search(r"^# .*$", md, re.M) or [""])[0])

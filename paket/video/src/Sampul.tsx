@@ -108,9 +108,8 @@ const TeksSampulSilam: React.FC<{ platform: PlatformSampul }> = ({ platform }) =
     <LabelLapisan lapisan={LAPISAN} atas={platform === 'tiktok' ? POTONG_TIKTOK.labelAtas : undefined} />
     <div style={{ position: 'absolute', left: ZONA.kiri, right: ZONA.kanan, bottom: 520, display: 'flex', flexDirection: 'column', gap: 16 }}>
       {BAGIAN_SERI || LATAR ? (
-        <div style={{ display: 'flex', alignItems: 'baseline', gap: 16, flexWrap: 'wrap' }}>
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 8 }}>
           {BAGIAN_SERI ? <span style={{ ...TIPE.label, color: WARNA.pelita }}>{BAGIAN_SERI}</span> : null}
-          {BAGIAN_SERI && LATAR ? <span style={{ ...TIPE.keterangan, color: WARNA.tintaRedup }}>·</span> : null}
           {LATAR ? <span style={{ ...TIPE.keterangan, color: WARNA.tintaRedup }}>{LATAR}</span> : null}
         </div>
       ) : null}

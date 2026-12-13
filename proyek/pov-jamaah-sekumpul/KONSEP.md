@@ -1,6 +1,6 @@
 # Konsep Video POV: Jamaah Abah Guru Sekumpul
 
-24 Oktober 2026 · Rafi
+24 Oktober 2026, Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Seorang pedagang kecil Martapura menua bersama pengajian Abah Guru Sekumpul: dar
 | --- | --- |
 | Judul | POV: Kamu Jamaah Abah Guru Sekumpul, dari Teras Rumah sampai Lautan Manusia |
 | Slug | pov-jamaah-sekumpul |
-| Versi | v8 · 2026-10-24 |
+| Versi | v8, 2026-10-24 |
 | Durasi | 3:00 maksimum, target ±2:50 (perkiraan naskah 2:49) |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -60,19 +60,19 @@ Jamaah, a fictional Banjar market trader from Martapura; shown at three ages (ea
 
 ### Tangan baku "kamu" (bidikan A)
 
-**Tangan baku · Babak 1** (muda):
+**Tangan baku babak 1** (muda):
 
 ```
 The viewer's hands are those of a young Banjar man in his early twenties: medium-brown skin, lean fingers with short clean nails and light calluses on the palms from carrying market goods, bare forearms below the rolled sleeves of a plain cream cotton shirt, a thin woven-rattan bracelet on the left wrist, no rings.
 ```
 
-**Tangan baku · Babak 2–3** (paruh baya):
+**Tangan baku babak 2–3** (paruh baya):
 
 ```
 The viewer's hands are those of a Banjar man in his forties: medium-brown skin, slightly thicker fingers with faint creases on the knuckles and short nails, forearms in the long sleeves of a plain white koko shirt with a narrow cuff, a thin woven-rattan bracelet on the left wrist, a plain silver ring on the right ring finger.
 ```
 
-**Tangan baku · Babak 4–6** (tua):
+**Tangan baku babak 4–6** (tua):
 
 ```
 The viewer's hands are those of an elderly Banjar man in his seventies: medium-brown skin with loose wrinkled skin, prominent veins and a few age spots, thin fingers with slightly ridged nails, long white sleeves of a koko shirt with a narrow cuff, a thin woven-rattan bracelet on the left wrist, a plain silver ring on the right ring finger.
@@ -170,7 +170,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama tokohnya (wajib
 
 ### Lembar karakter
 
-**Lembar karakter · Abah Guru Sekumpul**
+**Lembar karakter: Abah Guru Sekumpul**
 
 ```
 Character reference sheet of Abah Guru Sekumpul.
@@ -182,7 +182,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Jamaah**
+**Lembar karakter: Jamaah**
 
 ```
 Character reference sheet of Jamaah.
@@ -196,7 +196,7 @@ Aspect ratio: 9:16
 
 ### Babak: Teras rumah di Keraton
 
-**Adegan 1 · Narasi (0:01–0:13):** Kamu pedagang muda di Martapura, sekitar 1970. Di sebuah teras, belasan orang duduk di tikar. Kelak, jutaan orang datang karena guru di teras itu.
+**Narasi adegan 1 (0:01–0:13):** Kamu pedagang muda di Martapura, sekitar 1970. Di sebuah teras, belasan orang duduk di tikar. Kelak, jutaan orang datang karena guru di teras itu.
 
 ```
 The viewer is Jamaah: the hands and forearms in the foreground match the first-person panel of the Jamaah reference image.
@@ -208,7 +208,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:13–0:23):** Yang mengajar seorang guru muda, usianya belum tiga puluh. Suaranya pelan, dan senyumnya tidak pernah lepas. Orang-orang memanggilnya Guru Ijai.
+**Narasi adegan 2 (0:13–0:23):** Yang mengajar seorang guru muda, usianya belum tiga puluh. Suaranya pelan, dan senyumnya tidak pernah lepas. Orang-orang memanggilnya Guru Ijai.
 
 ```
 Same character as the Abah Guru Sekumpul reference image.
@@ -220,7 +220,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:23–0:30):** Kamu ikut duduk di tepi tikar. Pekan depan kamu datang lagi. Begitu seterusnya, bertahun-tahun.
+**Narasi adegan 3 (0:23–0:30):** Kamu ikut duduk di tepi tikar. Pekan depan kamu datang lagi. Begitu seterusnya, bertahun-tahun.
 
 ```
 The viewer is Jamaah: the hands and forearms in the foreground match the first-person panel of the Jamaah reference image.
@@ -234,7 +234,7 @@ Aspect ratio: 9:16
 
 ### Babak: Musholla Darul Aman
 
-**Adegan 4 · Narasi (0:30–0:41):** Suatu malam, kamu tak kebagian tempat di tikar. Pengajian pindah ke Musholla Darul Aman, masih di Keraton. Jamaahnya kini ratusan.
+**Narasi adegan 4 (0:30–0:41):** Suatu malam, kamu tak kebagian tempat di tikar. Pengajian pindah ke Musholla Darul Aman, masih di Keraton. Jamaahnya kini ratusan.
 
 ```
 Wide shot at eye level, night in the 1980s, Musholla Darul Aman on Jalan Sasaran, Keraton, Martapura: a modest wooden prayer house with shuttered windows and a tin roof, lit by a petromax lantern and a yellow neon tube. Hundreds of worshippers overflow from inside across the yard and onto the dirt road, seated on mats laid end to end, some standing at the edge under a tree; children asleep on laps, an old man fanning himself. Dark night sky above the roof. On the front porch the small white-clad figure of Abah Guru Sekumpul faces the crowd. The crowd are different people from Abah Guru Sekumpul and from Jamaah: varied ages, faces and builds, in plain shirts, koko shirts, checked sarongs and black or white peci, none wearing a turban or a long white robe.
@@ -245,7 +245,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:48):** Kamu datang membawa anakmu yang masih kecil. Ia tertidur di pangkuanmu sebelum pengajian selesai.
+**Narasi adegan 5 (0:41–0:48):** Kamu datang membawa anakmu yang masih kecil. Ia tertidur di pangkuanmu sebelum pengajian selesai.
 
 ```
 The viewer is Jamaah: the hands and forearms in the foreground match the first-person panel of the Jamaah reference image.
@@ -257,7 +257,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–1:01):** Lalu kabar dari mulut ke mulut: Guru akan pindah ke Sekumpul. Tanah sepi di pinggir kota, penuh semak dan karamunting. Siapa yang mau datang ke sana?
+**Narasi adegan 6 (0:48–1:01):** Lalu kabar dari mulut ke mulut: Guru akan pindah ke Sekumpul. Tanah sepi di pinggir kota, penuh semak dan karamunting. Siapa yang mau datang ke sana?
 
 ```
 Medium-wide shot at eye level, midday inside the busy Martapura market, 1988. Two middle-aged Banjar traders talk behind stacked sacks and baskets of vegetables: one, heavy-set with a grey stubble and a faded blue shirt, points out past the market roof with his thumb, brows raised; the other, thin with a white peci and a towel on his shoulder, frowns and scratches his chin, eyes following the gesture. Through a gap in the market roof, a sunlit empty field at the town edge with shrubs and purple-flowered karamunting bushes. Shoppers pass behind them. The two traders are different people from Jamaah and from Abah Guru Sekumpul, with no turban or white robe. The crowd are different people from Abah Guru Sekumpul and from Jamaah: varied ages, faces and builds, in plain shirts, koko shirts, checked sarongs and black or white peci, none wearing a turban or a long white robe.
@@ -270,7 +270,7 @@ Aspect ratio: 9:16
 
 ### Babak: Ar-Raudhah, Sekumpul
 
-**Adegan 7 · Narasi (1:01–1:11):** Ternyata semua orang. Dua belas Januari 1990, Musholla Ar-Raudhah diresmikan. Namanya diambil dari taman di dekat makam Nabi, di Madinah.
+**Narasi adegan 7 (1:01–1:11):** Ternyata semua orang. Dua belas Januari 1990, Musholla Ar-Raudhah diresmikan. Namanya diambil dari taman di dekat makam Nabi, di Madinah.
 
 ```
 Same character as the Abah Guru Sekumpul reference image.
@@ -282,7 +282,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:22):** Ribuan orang memenuhi halaman. Ada yang datang dari Kalimantan Timur dan Tengah. Sebagian pindah rumah ke Sekumpul, agar lebih dekat dengan Guru.
+**Narasi adegan 8 (1:11–1:22):** Ribuan orang memenuhi halaman. Ada yang datang dari Kalimantan Timur dan Tengah. Sebagian pindah rumah ke Sekumpul, agar lebih dekat dengan Guru.
 
 ```
 Medium-wide shot from above the yard, night, the paved yard of Musholla Ar-Raudhah in Sekumpul, early 1990s, thousands of seated worshippers under yellow lamps. At the edge of the yard a truck and a van with out-of-town plates: a family unloads bundles, a rolled mattress and cooking pots; a mother carrying a toddler stands still, looking up at the musholla, lips parted; a teenage boy drags a sack. The dark sky fills the upper frame. The crowd are different people from Abah Guru Sekumpul and from Jamaah: varied ages, faces and builds, in plain shirts, koko shirts, checked sarongs and black or white peci, none wearing a turban or a long white robe.
@@ -293,7 +293,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:22–1:33):** Rambutmu mulai memutih. Anakmu kini duduk sendiri, tak lagi di pangkuanmu. Dan Guru masih di tempat yang sama, dengan senyum yang sama.
+**Narasi adegan 9 (1:22–1:33):** Rambutmu mulai memutih. Anakmu kini duduk sendiri, tak lagi di pangkuanmu. Dan Guru masih di tempat yang sama, dengan senyum yang sama.
 
 ```
 The viewer is Jamaah: the hands and forearms in the foreground match the first-person panel of the Jamaah reference image.
@@ -307,7 +307,7 @@ Aspect ratio: 9:16
 
 ### Babak: Guru yang sakit
 
-**Adegan 10 · Narasi (1:33–1:43):** Kamu mendengar sesuatu yang tak ingin kamu percaya. Guru sakit, bertahun-tahun. Ginjalnya bermasalah; kabarnya, setiap pekan beliau harus cuci darah.
+**Narasi adegan 10 (1:33–1:43):** Kamu mendengar sesuatu yang tak ingin kamu percaya. Guru sakit, bertahun-tahun. Ginjalnya bermasalah; kabarnya, setiap pekan beliau harus cuci darah.
 
 ```
 The viewer is Jamaah: the hands and forearms in the foreground match the first-person panel of the Jamaah reference image.
@@ -319,7 +319,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:43–1:54):** Tapi setiap pengajian, beliau tetap ada. Kadang duduk, kadang sambil berbaring. Kamu menatapnya dari jauh, dan tak berani berpikir sampai kapan.
+**Narasi adegan 11 (1:43–1:54):** Tapi setiap pengajian, beliau tetap ada. Kadang duduk, kadang sambil berbaring. Kamu menatapnya dari jauh, dan tak berani berpikir sampai kapan.
 
 ```
 Same character as the Abah Guru Sekumpul reference image.
@@ -333,7 +333,7 @@ Aspect ratio: 9:16
 
 ### Babak: Subuh 10 Agustus 2005
 
-**Adegan 12 · Narasi (1:54–2:02):** Subuh itu, pengeras suara langgar di kampungmu menyebut sebuah nama. Kamu sudah tahu sebelum kalimatnya selesai.
+**Narasi adegan 12 (1:54–2:02):** Subuh itu, pengeras suara langgar di kampungmu menyebut sebuah nama. Kamu sudah tahu sebelum kalimatnya selesai.
 
 ```
 The viewer is Jamaah: the hands and forearms in the foreground match the first-person panel of the Jamaah reference image.
@@ -345,7 +345,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (2:02–2:10):** Kamu keluar rumah. Tetanggamu juga. Kantor tutup, sekolah libur, pedagang menutup lapak, tanpa ada yang memerintah.
+**Narasi adegan 13 (2:02–2:10):** Kamu keluar rumah. Tetanggamu juga. Kantor tutup, sekolah libur, pedagang menutup lapak, tanpa ada yang memerintah.
 
 ```
 Medium-wide shot at eye level, early morning on the main street of Martapura, 10 August 2005, pale overcast light. A shopkeeper pulls down a rolling steel shutter with both hands; a schoolteacher in a batik uniform locks the gate of an empty school; a market woman drapes a tarpaulin over her stall. All three are already turning to walk toward the right of the frame, faces drawn, no one speaking; more people in the distance walk the same way. The crowd are different people from Abah Guru Sekumpul and from Jamaah: varied ages, faces and builds, in plain shirts, koko shirts, checked sarongs and black or white peci, none wearing a turban or a long white robe.
@@ -356,7 +356,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:10–2:23):** Tanpa dikomando, semua berjalan ke Sekumpul. Jalan-jalan macet oleh lautan manusia. Kamu berdiri di antara mereka... dan tak mengatakan apa-apa.
+**Narasi adegan 14 (2:10–2:23):** Tanpa dikomando, semua berjalan ke Sekumpul. Jalan-jalan macet oleh lautan manusia. Kamu berdiri di antara mereka... dan tak mengatakan apa-apa.
 
 ```
 Same character as the Jamaah reference image, aged to his seventies as in the age-72 face study: white hair under a black velvet peci, a white koko shirt, a dark green and brown checked sarong, rubber sandals, a thin woven-rattan bracelet on the left wrist.
@@ -370,7 +370,7 @@ Aspect ratio: 9:16
 
 ### Babak: Haul (epilog)
 
-**Adegan 15 · Narasi (2:23–2:34):** Lima belas tahun kemudian, cucumu menuntunmu kembali ke Sekumpul. Kamu hampir tak mengenali jalan itu. Lebih dari dua juta orang datang hari ini.
+**Narasi adegan 15 (2:23–2:34):** Lima belas tahun kemudian, cucumu menuntunmu kembali ke Sekumpul. Kamu hampir tak mengenali jalan itu. Lebih dari dua juta orang datang hari ini.
 
 ```
 The viewer is Jamaah: the hands and forearms in the foreground match the first-person panel of the Jamaah reference image.
@@ -382,7 +382,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:34–2:45):** Cucumu bertanya, dulu berapa yang mengaji di teras itu. Kamu menjawab, belasan... lalu sadar, kini kamu tak bisa lagi menghitungnya.
+**Narasi adegan 16 (2:34–2:45):** Cucumu bertanya, dulu berapa yang mengaji di teras itu. Kamu menjawab, belasan... lalu sadar, kini kamu tak bisa lagi menghitungnya.
 
 ```
 The viewer is Jamaah: the hands and forearms in the foreground match the first-person panel of the Jamaah reference image.
@@ -489,9 +489,9 @@ Tiga cue mengikuti perubahan suasana; Suno tidak menepati timestamp, jadi cue di
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Teras dan musholla | 1–3 | 1:40 | Hangat, sederhana, tumbuh perlahan dari satu alat ke beberapa; salawat tersirat tanpa vokal |
-| 2 · Sakit dan subuh | 4–5 | 0:55 | Sunyi, berat, nyaris hening; nada panjang dan jeda |
-| 3 · Haul | 6 | 0:30 | Haru dan hangat, mengambang, berakhir tenang |
+| 1: Teras dan musholla | 1–3 | 1:40 | Hangat, sederhana, tumbuh perlahan dari satu alat ke beberapa; salawat tersirat tanpa vokal |
+| 2: Sakit dan subuh | 4–5 | 0:55 | Sunyi, berat, nyaris hening; nada panjang dan jeda |
+| 3: Haul | 6 | 0:30 | Haru dan hangat, mengambang, berakhir tenang |
 
 **Cue 1**
 

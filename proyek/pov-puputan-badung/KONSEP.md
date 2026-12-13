@@ -1,6 +1,6 @@
 # Konsep Video POV: Puputan Badung
 
-Oct 16, 2026 · @Rafi
+Oct 16, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Seorang abdi Puri Denpasar menerima air suci orang mati, berjalan di belakang ra
 | --- | --- |
 | Judul | POV: Kamu Abdi Raja Badung di Hari Puputan 1906 |
 | Slug | pov-puputan-badung |
-| Versi | v2 · 2026-10-18 |
+| Versi | v2, 2026-10-18 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -134,7 +134,7 @@ Buat dua lembar karakter dulu dan simpan dengan nama tokohnya, lalu unggah lemba
 
 ### Lembar karakter
 
-**Lembar karakter · Raja Badung**
+**Lembar karakter: Raja Badung**
 
 ```
 Character reference sheet of a young Balinese king around 30 years old, slim and composed, long black hair tied in a knot under a red head cloth (udeng), calm dignified face, plain white kamben cloth wrapped at the waist with a white sash, gold armbands, an ornate kris worn at the back. Shown in three full-body views: front, side and back, standing on a plain light neutral background, identical proportions and clothing in every view. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate Bali 1906. Avoid text labels, watermarks, caricatured faces, modern objects.
@@ -143,7 +143,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Wayan**
+**Lembar karakter: Wayan**
 
 ```
 Character reference sheet of a young Balinese commoner man around 20 years old, lean, warm brown skin, long black hair tied in a knot under a plain white head cloth, bare-chested, white kamben cloth tied up at the waist for movement, quiet steady expression. Shown in three full-body views: front, side and back, standing on a plain light neutral background, identical proportions and clothing in every view. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate Bali 1906. Avoid text labels, watermarks, caricatured faces, modern objects.
@@ -154,7 +154,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Kain putih
 
-**Adegan 1 · Narasi (0:00–0:08):** Semalam seorang pedanda memercikkan air suci orang mati ke kepalamu. Pagi ini... kamu masih bernapas.
+**Narasi adegan 1 (0:00–0:08):** Semalam seorang pedanda memercikkan air suci orang mati ke kepalamu. Pagi ini... kamu masih bernapas.
 
 ```
 First-person point of view of a young Balinese man sitting on the stone floor of a palace courtyard before dawn; his own warm brown hands smooth a plain white cloth across his chest at the lower edge of the middle third, a folded white head cloth rests in his lap. A single small clay oil lamp glows amber on the floor beside him; behind, red brick walls and a thatched pavilion roof fade into deep indigo darkness. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of deep indigo, ivory white and warm lamp amber, one warm light source in the dark. Historically accurate Bali 1906, Balinese palace architecture of red brick and carved paras stone. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, caricatured faces, text, watermarks, modern objects.
@@ -163,7 +163,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:18):** Di sekelilingmu, ratusan orang memakai putih yang sama. Sahabatmu, Wayan, mengikat kainnya tanpa bicara. Semalam, tak ada yang tidur.
+**Narasi adegan 2 (0:08–0:18):** Di sekelilingmu, ratusan orang memakai putih yang sama. Sahabatmu, Wayan, mengikat kainnya tanpa bicara. Semalam, tak ada yang tidur.
 
 ```
 Same character as the Wayan reference image. Inner courtyard of a Balinese palace at blue dawn: dozens of men and women dressed entirely in white sit cross-legged in silence on the ground; in the middle third, Wayan ties a white cloth around his waist with a calm face. Red brick walls, a carved stone gate and thatched pavilions behind, pale sky above. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of dawn blue, ivory white and terracotta brick, soft first light. Historically accurate Bali 1906, Balinese palace architecture of red brick, paras stone and alang-alang thatch. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, caricatured faces, text, watermarks, modern objects.
@@ -174,7 +174,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Pilihan
 
-**Adegan 3 · Narasi (0:18–0:29):** Kemarin, raja berbicara di depan kalian. Pasukan Belanda makin dekat. Ia tidak memaksa siapa pun. Kalian bebas memilih: ikut bertempur, atau tidak.
+**Narasi adegan 3 (0:18–0:29):** Kemarin, raja berbicara di depan kalian. Pasukan Belanda makin dekat. Ia tidak memaksa siapa pun. Kalian bebas memilih: ikut bertempur, atau tidak.
 
 ```
 Same character as the Raja Badung reference image. Midday at a Balinese palace: the Raja Badung stands on the raised floor of an open pavilion with a thick thatched roof, wearing a plain white kamben and a red head cloth, speaking calmly to his people, who sit cross-legged on the ground before him and are seen from behind at the lower part of the frame. A thin haze of smoke drifts across the sky above the palace walls. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of terracotta brick, faded leaf green and smoky grey, muted hazy sunlight. Historically accurate Bali 1906, open Balinese bale pavilion on a carved stone base. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, caricatured faces, text, watermarks, modern objects.
@@ -183,7 +183,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:29–0:39):** Sebagian perempuan dan anak-anak puri sudah mengungsi beberapa hari lalu. Kamu memandangi jalan keluar itu lama... lalu kamu tetap tinggal.
+**Narasi adegan 4 (0:29–0:39):** Sebagian perempuan dan anak-anak puri sudah mengungsi beberapa hari lalu. Kamu memandangi jalan keluar itu lama... lalu kamu tetap tinggal.
 
 ```
 First-person point of view looking toward the back corner of a Balinese palace compound: a bamboo ladder still leans against a tall red brick wall, an empty dirt path beyond it, a few fallen leaves on the ground; the viewer's own warm brown hand grips the edge of a white cloth at the lower edge of the middle third. Quiet and deserted. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of terracotta brick, faded green and dusty grey, hazy afternoon light. Historically accurate Bali 1906, red brick palace wall with carved stone coping. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, caricatured faces, text, watermarks, modern objects.
@@ -194,7 +194,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Malam air suci
 
-**Adegan 5 · Narasi (0:39–0:49):** Malam itu raja membakar jenazah kakaknya, raja sebelumnya. Tanpa menara, tanpa arak-arakan. Gamelan dan mahkota-mahkota emas ikut dilempar ke api.
+**Narasi adegan 5 (0:39–0:49):** Malam itu raja membakar jenazah kakaknya, raja sebelumnya. Tanpa menara, tanpa arak-arakan. Gamelan dan mahkota-mahkota emas ikut dilempar ke api.
 
 ```
 Same character as the Raja Badung reference image. Night in the inner courtyard of a Balinese palace: a small, simple cremation fire of bundled thatch burns on the ground, with no cremation tower and no visible remains; hands throw golden dance crowns and bronze gamelan keys into the flames; the Raja Badung stands to one side watching in silence, his face lit orange, wearing a white kamben and a red head cloth. Sparks rise into a black sky. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of brown-black darkness, fire orange, gold and white, firelight as the only light. Historically accurate Bali 1906, gold gambuh dance crowns and bronze gamelan keys. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, a visible corpse, people in the fire, caricatured faces, text, watermarks, modern objects.
@@ -203,7 +203,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:49–0:59):** Udara dingin menusuk tulang. Kamu merapat ke api bersama yang lain. Wayan berbisik: tak ada yang boleh tersisa untuk Belanda.
+**Narasi adegan 6 (0:49–0:59):** Udara dingin menusuk tulang. Kamu merapat ke api bersama yang lain. Wayan berbisik: tak ada yang boleh tersisa untuk Belanda.
 
 ```
 Same character as the Wayan reference image. First-person point of view crouching close to a small night fire in a palace courtyard; the viewer's own warm brown hands reach toward the warmth at the lower edge of the middle third; Wayan crouches beside him, half his face lit by the fire, leaning in to whisper. Other white-clad figures sit around the fire in the dark background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of brown-black darkness, fire orange and white, cold blue night at the edges. Historically accurate Bali 1906, white head cloths and kamben. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, caricatured faces, text, watermarks, modern objects.
@@ -212,7 +212,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:59–1:11):** Lalu seorang pedanda memercikkan tirta pengentas ke tangan-tangan yang terangkat. Air itu biasanya hanya untuk orang mati. Malam ini, kalian sudah puput. Selesai.
+**Narasi adegan 7 (0:59–1:11):** Lalu seorang pedanda memercikkan tirta pengentas ke tangan-tangan yang terangkat. Air itu biasanya hanya untuk orang mati. Malam ini, kalian sudah puput. Selesai.
 
 ```
 Night in a Balinese palace courtyard: an elderly Balinese Hindu high priest (pedanda) dressed in white, his long white hair tied in a topknot, dips a small bundle of flowers into a silver bowl and sprinkles holy water over a row of raised open palms; the people in the row wear white and are seen from behind and from the side, their faces not shown in detail. Torchlight and the glow of a dying fire. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of brown-black darkness, warm torch orange, white and silver. Historically accurate Bali 1906, silver bokor offering bowl and frangipani flowers. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, caricatured faces, text, watermarks, modern objects.
@@ -221,7 +221,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:23):** Kalian bersembahyang di Pura Satria, lalu di Pura Tambangan Badung. Setiap orang menerima sebutir ketupat. Kamu memakannya pelan... seolah itu yang terakhir.
+**Narasi adegan 8 (1:11–1:23):** Kalian bersembahyang di Pura Satria, lalu di Pura Tambangan Badung. Setiap orang menerima sebutir ketupat. Kamu memakannya pelan... seolah itu yang terakhir.
 
 ```
 Night at a Balinese temple: a red brick split gate (candi bentar) lit by flaming torches; people dressed in white kneel and pray with palms pressed together; in the middle third, small woven coconut-leaf rice packets (ketupat) are passed from hand to hand. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of brown-black darkness, torch orange, terracotta brick and white. Historically accurate Bali 1906, carved red brick temple gate and woven janur ketupat. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, caricatured faces, text, watermarks, modern objects.
@@ -232,7 +232,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Senjata dan iring-iringan
 
-**Adegan 9 · Narasi (1:23–1:32):** Subuh. Bedug di depan puri berbunyi sekali, tanda jam pertama. Ayam-ayam aduan raja tetap berkokok, seperti hari biasa.
+**Narasi adegan 9 (1:23–1:32):** Subuh. Bedug di depan puri berbunyi sekali, tanda jam pertama. Ayam-ayam aduan raja tetap berkokok, seperti hari biasa.
 
 ```
 First-person point of view at golden dawn in front of a Balinese palace: a large wooden bedug drum hangs in a long open pavilion, its drumstick just lowered; beneath it a bamboo cage holds a fighting rooster crowing with its head raised. Warm low sunlight, long shadows, morning mist. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of golden dawn, ivory white and terracotta brick, low warm sun. Historically accurate Bali 1906, long thatched pavilion and woven bamboo rooster cage. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, caricatured faces, text, watermarks, modern objects.
@@ -241,7 +241,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:32–1:40):** Keris dibagikan kepada setiap orang. Kamu menerima tombak yang gagangnya baru ditebang pagi ini. Kayunya masih basah.
+**Narasi adegan 10 (1:32–1:40):** Keris dibagikan kepada setiap orang. Kamu menerima tombak yang gagangnya baru ditebang pagi ini. Kayunya masih basah.
 
 ```
 First-person point of view: the viewer's own warm brown hands receive a spear with an iron blade and a pale, freshly cut wooden shaft with bark marks still visible, held diagonally across the middle third; a kris with a carved wooden hilt is tucked into the white cloth at his waist. Other white-clad men receiving kris stand softly blurred in the background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of golden morning light, ivory white and pale raw wood. Historically accurate Bali 1906, Balinese kris and a simple iron-bladed spear. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, caricatured faces, text, watermarks, modern objects.
@@ -250,7 +250,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:40–1:50):** Para perempuan menerima koin emas, untuk dilemparkan ke serdadu Belanda. Kamu tidak tahu apakah itu kutukan... atau bayaran.
+**Narasi adegan 11 (1:40–1:50):** Para perempuan menerima koin emas, untuk dilemparkan ke serdadu Belanda. Kamu tidak tahu apakah itu kutukan... atau bayaran.
 
 ```
 Morning in a Balinese palace courtyard: a row of women dressed in white, hair loose down their backs, white cloth wrapped up to the chest with white sashes, hold out cupped hands; an elderly man in white pours gold coins from a cloth pouch into their palms, the coins glinting in the middle third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of golden morning light, ivory white, gold and terracotta brick. Historically accurate Bali 1906, Balinese women's kamben and sash. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, nudity, caricatured faces, text, watermarks, modern objects.
@@ -259,7 +259,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:50–2:01):** Menjelang siang, iring-iringan keluar dari gerbang. Seorang pemangku berjalan di depan membawa pedupaan. Di belakangnya, rajamu. Di belakang raja... kamu.
+**Narasi adegan 12 (1:50–2:01):** Menjelang siang, iring-iringan keluar dari gerbang. Seorang pemangku berjalan di depan membawa pedupaan. Di belakangnya, rajamu. Di belakang raja... kamu.
 
 ```
 Same character as the Raja Badung reference image. Seen from behind: a long procession dressed entirely in white leaves a red brick palace gate onto a dirt road under late-morning light; at the front a woman temple priest carries a smoking incense burner; behind her the Raja Badung, in white garments with gold jewelry, is carried on an open palanquin by four bearers; men holding spears and kris follow; thick smoke rises from inside the palace walls behind them. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of golden-white late morning, ivory white, terracotta brick and grey smoke. Historically accurate Bali 1906, Balinese palace gate and a simple open wooden palanquin. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, caricatured faces, text, watermarks, modern objects.
@@ -270,7 +270,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Selesai, tapi tidak selesai
 
-**Adegan 13 · Narasi (2:01–2:12):** Lalu bunyi itu pecah. Kamu tidak tahu dari mana suara pertama datang. Orang-orang di depanmu berjatuhan... dan Wayan tidak lagi di sampingmu.
+**Narasi adegan 13 (2:01–2:12):** Lalu bunyi itu pecah. Kamu tidak tahu dari mana suara pertama datang. Orang-orang di depanmu berjatuhan... dan Wayan tidak lagi di sampingmu.
 
 ```
 First-person point of view from the middle of a white-clad procession on a straight dirt road: the backs of white-dressed people ahead; far down the road a small line of colonial soldiers in dark uniforms is half hidden in drifting white gunsmoke; the iron tip of the viewer's spear rises at the edge of the middle third. Harsh midday light, dust in the air. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of pale white, dusty brown-grey and dark uniform blue. Historically accurate Bali 1906, Dutch colonial infantry of the expedition in the far distance. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, falling bodies in close-up, caricatured faces, text, watermarks, modern objects.
@@ -279,7 +279,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:12–2:21):** Kamu jatuh. Tubuh seseorang rebah menindihmu. Bunyi senapan terus datang... lalu perlahan, satu per satu, berhenti.
+**Narasi adegan 14 (2:12–2:21):** Kamu jatuh. Tubuh seseorang rebah menindihmu. Bunyi senapan terus datang... lalu perlahan, satu per satu, berhenti.
 
 ```
 First-person point of view lying on the ground, looking up at a pale, dusty midday sky with drifting smoke; at the lower edge of the middle third only the hem of a white cloth and a kris lying on the dirt are visible. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of pale white sky, dusty brown-grey and faint smoke. Historically accurate Bali 1906. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, any visible bodies, caricatured faces, text, watermarks, modern objects.
@@ -288,7 +288,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:21–2:30):** Sunyi. Serdadu berjalan di antara tubuh-tubuh, memeriksa mata satu per satu. Kamu berkedip.
+**Narasi adegan 15 (2:21–2:30):** Sunyi. Serdadu berjalan di antara tubuh-tubuh, memeriksa mata satu per satu. Kamu berkedip.
 
 ```
 First-person point of view lying on the ground: the silhouette of a colonial soldier in a dark uniform bends over and looks down toward the viewer, his face in shadow, framed against a bright white sky in the middle third; empty space above him. Still and silent. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of bright white, dark uniform blue and dusty brown. Historically accurate Bali 1906, Dutch colonial infantry uniform. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, a pointed weapon, caricatured faces, text, watermarks, modern objects.
@@ -297,7 +297,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:30–2:39):** Semalam, air suci itu menyatakanmu sudah puput. Selesai. Tapi siang ini, di antara mereka semua... kamu tidak selesai.
+**Narasi adegan 16 (2:30–2:39):** Semalam, air suci itu menyatakanmu sudah puput. Selesai. Tapi siang ini, di antara mereka semua... kamu tidak selesai.
 
 ```
 First-person point of view: the viewer's own warm brown hand grips dry earth and a dusty white cloth at the lower edge of the middle third; in the distance, smoke rises from a Balinese palace into a sky slowly warming to dim orange, a single warm glow low on the horizon. Quiet aftermath. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of dusty grey-brown, white and dim warm orange, one warm light source. Historically accurate Bali 1906, the silhouette of palace roofs and gates in the distance. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid blood, gore, wounds, visible stabbing or self-harm, piles of bodies, any visible bodies, caricatured faces, text, watermarks, modern objects.
@@ -397,9 +397,9 @@ Karakter: 587
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Subuh dan pilihan | 1–2 | ±40 dtk | Hening, khidmat, ragu |
-| 2 · Malam air suci | 3 | ±45 dtk | Sakral, getir, hangat api |
-| 3 · Iring-iringan | 4–5 | ±80 dtk | Langkah teratur, menegang ke puncak, lalu sunyi dan satu frasa rapuh |
+| 1: Subuh dan pilihan | 1–2 | ±40 dtk | Hening, khidmat, ragu |
+| 2: Malam air suci | 3 | ±45 dtk | Sakral, getir, hangat api |
+| 3: Iring-iringan | 4–5 | ±80 dtk | Langkah teratur, menegang ke puncak, lalu sunyi dan satu frasa rapuh |
 
 Pengaturan untuk semua cue: Custom, Instrumental, 2 sampai 4 variasi per cue, Extend bila terlalu pendek. Cek lisensi paket Suno sebelum monetisasi.
 

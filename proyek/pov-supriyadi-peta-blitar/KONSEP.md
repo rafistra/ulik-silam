@@ -1,6 +1,6 @@
 # Konsep Video POV: Shodancho Supriyadi
 
-Oct 18, 2026 · @Rafi
+Oct 18, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -22,7 +22,7 @@ Video 3 menit yang menempatkan penonton sebagai Shodancho Supriyadi pada malam p
 | Dipilih karena | Dari brainstorming: hook paling langsung, tokoh berulang sedikit, dan akhir misteri memancing komentar (alur A, akhir 1). |
 | Asumsi | Durasi default 3:00. Epilog memuat satu kalimat tentang kawan yang diadili. Nasib Supriyadi dibiarkan terbuka. |
 | Alat | Gemini, Suno, ElevenLabs v3, Remotion |
-| Versi | v2 · 2026-10-19 |
+| Versi | v2, 2026-10-19 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -150,7 +150,7 @@ Cara pakai:
 
 ### Lembar karakter
 
-**Lembar karakter · Supriyadi**
+**Lembar karakter: Supriyadi**
 
 ```
 Character reference sheet of Supriyadi, a 21-year-old Javanese man, slim build, oval face, short neatly cropped black hair, clean-shaven, calm and serious dark eyes, wearing a plain 1940s Indonesian PETA volunteer army officer uniform: khaki field tunic with stand collar and two buttoned chest pockets, matching trousers, brown leather belt, khaki field cap with a short visor, black leather boots, a Japanese-style officer sword in a dark scabbard at his left hip. Three full-body views side by side: front, side and back, standing in a neutral pose on a plain warm light-grey background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate 1945 Indonesian PETA officer appearance. Avoid caricature, text, labels, letters, watermarks, modern objects, batik parang motif.
@@ -159,7 +159,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Muradi**
+**Lembar karakter: Muradi**
 
 ```
 Character reference sheet of Muradi, a Javanese man in his early 20s, medium build, slightly broader face with a square jaw, short black hair, clean-shaven, steady determined eyes, wearing a plain 1940s Indonesian PETA volunteer army officer uniform: khaki field tunic with stand collar and two buttoned chest pockets, matching trousers, brown leather belt, khaki field cap with a short visor, black leather boots, a Japanese-style officer sword at his left hip. Three full-body views side by side: front, side and back, standing in a neutral pose on a plain warm light-grey background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate 1945 Indonesian PETA officer appearance. Avoid caricature, text, labels, letters, watermarks, modern objects, batik parang motif.
@@ -170,7 +170,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Rapat terakhir
 
-**Adegan 1 · Narasi (0:00–0:10):** Kamu perwira PETA, 21 tahun. Tapi serdadu Jepang terendah pun wajib kamu hormati. Malam ini, kamu akan menembaki mereka.
+**Narasi adegan 1 (0:00–0:10):** Kamu perwira PETA, 21 tahun. Tapi serdadu Jepang terendah pun wajib kamu hormati. Malam ini, kamu akan menembaki mereka.
 
 ```
 First-person view looking down at a rough wooden table in a dark room at night. Your own hands, in khaki PETA uniform sleeves, press flat a hand-drawn paper map of a small Javanese town, lit by a single small clay oil lamp on the table. Across the table, the dimly lit faces and dark silhouettes of several young Indonesian officers in khaki uniforms lean in, silent and tense. Hands and map at the lower edge of the middle third, faces in the middle third, darkness above. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep earth browns, ochre, near-black shadows, one warm amber lamp glow. Historically accurate 1945 East Java setting, plain wooden furniture, paper and ink map. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -179,7 +179,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:21):** Ini rapat rahasia keenam sejak September. Kempeitai mulai mencium rencana kalian. Malam ini juga, kalian putuskan menyerang kota dalam empat kelompok.
+**Narasi adegan 2 (0:10–0:21):** Ini rapat rahasia keenam sejak September. Kempeitai mulai mencium rencana kalian. Malam ini juga, kalian putuskan menyerang kota dalam empat kelompok.
 
 ```
 Same character as the Supriyadi reference image. Same character as the Muradi reference image. Night, inside the communal kitchen of a 1940s military barracks: Supriyadi sits at the center of a tight circle of young Indonesian PETA officers on wooden benches, speaking quietly with a firm expression, his face lit by an oil lamp; Muradi sits beside him, listening intently. Clay stoves, stacked firewood and hanging pots fade into the shadows. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep earth browns, ochre, near-black shadows, one warm amber lamp glow. Historically accurate 1945 East Java setting, simple barracks kitchen, plain khaki PETA uniforms. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -188,7 +188,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:21–0:30):** Kamu pernah mengawasi romusha di pantai selatan. Kamu melihat mereka bekerja sampai tumbang. Itulah yang membawamu ke ruangan ini.
+**Narasi adegan 3 (0:21–0:30):** Kamu pernah mengawasi romusha di pantai selatan. Kamu melihat mereka bekerja sampai tumbang. Itulah yang membawamu ke ruangan ini.
 
 ```
 Same character as the Supriyadi reference image. A memory in harsh daylight, with soft hazy edges: Supriyadi stands on a windswept southern Java beach in three-quarter view, his face troubled, watching a long line of emaciated Indonesian forced laborers in torn shorts carrying rocks in baskets along the shore; one laborer has collapsed to his knees, others keep walking. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: sun-bleached sand, faded ochre, dusty blue sea, warm low sun, slightly desaturated like a memory. Historically accurate 1944 Java romusha forced labor scene, bamboo baskets, bare feet. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -199,7 +199,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Menunggu pukul tiga
 
-**Adegan 4 · Narasi (0:30–0:40):** Senapan, granat, dan mortir dibagikan dalam diam. Perintahmu jelas: bunuh setiap serdadu Jepang. Tapi jangan lukai sesama PETA.
+**Narasi adegan 4 (0:30–0:40):** Senapan, granat, dan mortir dibagikan dalam diam. Perintahmu jelas: bunuh setiap serdadu Jepang. Tapi jangan lukai sesama PETA.
 
 ```
 First-person view inside a dim barracks armory at night: your hands, in khaki PETA uniform sleeves, pass a bolt-action rifle to a young Indonesian PETA soldier whose face is tense and solemn; open wooden crates of hand grenades and a mortar tube rest on the floor, lit by one small lantern. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: olive khaki, dark brown, faded night blue, small warm lantern light. Historically accurate 1945 East Java setting, 1940s bolt-action rifles, wooden ammunition crates. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -208,7 +208,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:40–0:49):** Muradi, kawanmu sejak pendidikan perwira di Bogor, berdiri di sampingmu. Kalian menatap jarum jam yang sama. Sebentar lagi...
+**Narasi adegan 5 (0:40–0:49):** Muradi, kawanmu sejak pendidikan perwira di Bogor, berdiri di sampingmu. Kalian menatap jarum jam yang sama. Sebentar lagi...
 
 ```
 Same character as the Supriyadi reference image. Same character as the Muradi reference image. Night: Supriyadi and Muradi stand shoulder to shoulder in the shadow of a whitewashed barracks wall, both looking down at a brass pocket watch in Supriyadi's open palm; faint lantern glow on their faces, dark night sky above. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: olive khaki, dark brown, faded night blue, small warm lantern light. Historically accurate 1945 East Java setting, colonial-era barracks wall, plain khaki PETA uniforms. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -219,7 +219,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Gedung kosong
 
-**Adegan 6 · Narasi (0:49–0:58):** Pukul tiga! Mortir meluncur ke Hotel Sakura, tempat para perwira Jepang menginap. Senapan mesin menyalak ke markas Kempeitai.
+**Narasi adegan 6 (0:49–0:58):** Pukul tiga! Mortir meluncur ke Hotel Sakura, tempat para perwira Jepang menginap. Senapan mesin menyalak ke markas Kempeitai.
 
 ```
 First-person view from a dark barracks yard at three in the morning: your raised hand, in a khaki PETA uniform sleeve, signals forward; a bright mortar streak arcs over the rooftops toward a two-storey Dutch colonial-style hotel building in the distance, orange flashes lighting the night sky above the town. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: fiery orange, brick red, ash-grey smoke, deep night shadows. Historically accurate 1945 East Java small town, tiled roofs, colonial buildings. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -228,7 +228,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:58–1:09):** Di lapangan depan markas, Partohardjono mengibarkan merah putih. Kainnya disembunyikan dari mata Jepang sampai malam ini. Untuk sesaat, Blitar terasa merdeka.
+**Narasi adegan 7 (0:58–1:09):** Di lapangan depan markas, Partohardjono mengibarkan merah putih. Kainnya disembunyikan dari mata Jepang sampai malam ini. Untuk sesaat, Blitar terasa merdeka.
 
 ```
 Same character as the Supriyadi reference image. Night, in the open field in front of the PETA barracks: a young Javanese PETA officer in a plain khaki uniform and field cap hoists a simple red-and-white Indonesian flag, red stripe on top and white below, up a wooden flagpole, his silhouette lit by distant orange firelight; Supriyadi watches from a short distance, half turned toward the flag, his face quietly moved. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: fiery orange, brick red, the red and white of the flag, ash-grey smoke, deep night shadows. Historically accurate 1945 East Java barracks field, plain homemade cloth flag. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid any other flag, gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -237,7 +237,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:09–1:17):** Tapi dari Hotel Sakura, tak terdengar satu teriakan pun. Gedung itu kosong. Mereka sudah tahu...
+**Narasi adegan 8 (1:09–1:17):** Tapi dari Hotel Sakura, tak terdengar satu teriakan pun. Gedung itu kosong. Mereka sudah tahu...
 
 ```
 First-person view walking down a silent colonial hotel corridor at night: your hand, in a khaki PETA uniform sleeve, holds up a small lantern that lights open doors onto empty rooms with neatly made, untouched beds; no one is there, dust floating in the lamplight. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: dark wood, cream plaster walls, one warm lantern glow, deep shadows. Historically accurate 1940s Dutch colonial hotel interior, wooden doors, tiled floor. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -248,7 +248,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Saudara di seberang laras
 
-**Adegan 9 · Narasi (1:17–1:27):** Kalian keluar kota untuk menyusun kekuatan dan menyerang lagi. Tapi Jepang bergerak lebih cepat. Jalan-jalan keluar Blitar dijaga.
+**Narasi adegan 9 (1:17–1:27):** Kalian keluar kota untuk menyusun kekuatan dan menyerang lagi. Tapi Jepang bergerak lebih cepat. Jalan-jalan keluar Blitar dijaga.
 
 ```
 Same character as the Supriyadi reference image. Before dawn, a column of armed Indonesian PETA rebels in plain khaki uniforms marches out of town along a dirt village road between rice fields, Supriyadi at the front with a determined face; grey pre-dawn sky, low mist over the paddies, coconut palms on the horizon. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: muted rice-field green, khaki, pale grey dawn, a faint warm glow at the horizon. Historically accurate 1945 East Java countryside, bolt-action rifles carried on shoulders. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -257,7 +257,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:27–1:36):** Lalu sebuah barisan muncul di ujung jalan. Seragamnya sama dengan seragammu. Jepang mengirim sesama PETA untuk menghadang kalian.
+**Narasi adegan 10 (1:27–1:36):** Lalu sebuah barisan muncul di ujung jalan. Seragamnya sama dengan seragammu. Jepang mengirim sesama PETA untuk menghadang kalian.
 
 ```
 First-person view peeking over the low earthen dike of a rice field at dawn: your hands, in khaki PETA uniform sleeves, grip the grassy edge; at the end of the dirt road ahead, a line of Indonesian soldiers in the very same plain khaki PETA uniforms raise their rifles, small in the distance. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: muted rice-field green, khaki, pale grey dawn, a faint warm glow at the horizon. Historically accurate 1945 East Java countryside, rice paddies, dirt road. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -266,7 +266,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:36–1:44):** Kamu sendiri yang memerintahkannya: jangan lukai sesama PETA... Jarimu diam di pelatuk.
+**Narasi adegan 11 (1:36–1:44):** Kamu sendiri yang memerintahkannya: jangan lukai sesama PETA... Jarimu diam di pelatuk.
 
 ```
 First-person view along the barrel of a bolt-action rifle held in your hands, in khaki PETA uniform sleeves, your finger resting still on the trigger guard; at the far end of the sights, the face of a young Indonesian PETA soldier your age, also hesitating, his rifle half-raised, soft pale morning light, everything still and silent. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: muted rice-field green, khaki, pale grey dawn, a faint warm glow at the horizon. Historically accurate 1945 East Java countryside, plain khaki PETA uniforms on both sides. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -275,7 +275,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:44–1:53):** Pasukan kalian tercerai-berai. Muradi membawa sebagian anak buah ke arah lain. Kalian berpisah tanpa sempat berjanji bertemu lagi.
+**Narasi adegan 12 (1:44–1:53):** Pasukan kalian tercerai-berai. Muradi membawa sebagian anak buah ke arah lain. Kalian berpisah tanpa sempat berjanji bertemu lagi.
 
 ```
 Same character as the Supriyadi reference image. Same character as the Muradi reference image. At a crossroads of dirt paths at the edge of rice fields, Supriyadi and Muradi face each other in a silent farewell, eyes locked; behind them the rebel soldiers split into two small groups walking away in different directions, morning haze over the fields. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: muted rice-field green, khaki, pale grey dawn, a faint warm glow at the horizon. Historically accurate 1945 East Java countryside, plain khaki PETA uniforms, bolt-action rifles. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -286,7 +286,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Kabut
 
-**Adegan 13 · Narasi (1:53–2:03):** Kamu berjalan menjauh dari kota yang semalam kalian guncang. Di belakangmu, Blitar kembali dikuasai Jepang. Kamu tidak menoleh lagi.
+**Narasi adegan 13 (1:53–2:03):** Kamu berjalan menjauh dari kota yang semalam kalian guncang. Di belakangmu, Blitar kembali dikuasai Jepang. Kamu tidak menoleh lagi.
 
 ```
 Same character as the Supriyadi reference image. Seen from behind: Supriyadi walks away alone along a misty footpath between tall teak trees, his officer sword at his hip, shoulders heavy; far behind him, beyond the fields, thin smoke rises over the small town of Blitar. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: misty white, deep green, earth brown, soft diffused low morning sun. Historically accurate 1945 East Java teak forest edge. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -295,7 +295,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:03–2:12):** Kabut menelan langkahmu... Sejak hari itu, jejakmu hilang. Namamu tak muncul di daftar tangkapan mana pun.
+**Narasi adegan 14 (2:03–2:12):** Kabut menelan langkahmu... Sejak hari itu, jejakmu hilang. Namamu tak muncul di daftar tangkapan mana pun.
 
 ```
 Close view of a line of boot prints pressed into wet earth on a forest footpath, the prints fading one by one into thick white mist; no person visible, fallen teak leaves on the ground. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: misty white, deep green, earth brown, soft diffused low morning sun. Historically accurate 1945 East Java forest floor. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid people, gore, blood, graphic violence, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -306,7 +306,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Kursi kosong
 
-**Adegan 15 · Narasi (2:12–2:21):** Puluhan kawanmu diadili di pengadilan militer Jepang. Enam dihukum mati di Ancol. Muradi, kawanmu sejak Bogor, salah satunya.
+**Narasi adegan 15 (2:12–2:21):** Puluhan kawanmu diadili di pengadilan militer Jepang. Enam dihukum mati di Ancol. Muradi, kawanmu sejak Bogor, salah satunya.
 
 ```
 Same character as the Muradi reference image. Inside a 1945 military courtroom in Jakarta: rows of Indonesian PETA officers as defendants, in plain khaki uniforms without caps or swords, sit on wooden benches facing a raised judges' table where uniformed Japanese officers sit in shadow; Muradi sits in the front row, back straight, head held high, calm. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: dark wood brown, cream walls, black shadows, one warm lamp glow. Historically accurate 1945 colonial-era courtroom, wooden benches, ceiling fan. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, blood, graphic violence, caricatured faces, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -315,7 +315,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:21–2:30):** Agustus itu, Indonesia merdeka. Di kabinet pertama, namamu tercantum sebagai Menteri Keamanan Rakyat. Semua menunggu kamu datang.
+**Narasi adegan 16 (2:21–2:30):** Agustus itu, Indonesia merdeka. Di kabinet pertama, namamu tercantum sebagai Menteri Keamanan Rakyat. Semua menunggu kamu datang.
 
 ```
 A modest 1945 Indonesian government meeting room: a long wooden table, a row of chairs occupied by dark silhouettes of ministers in suits and black peci caps, and one empty chair in the middle with a small blank nameplate in front of it, lit by a warm desk lamp; a simple red-and-white flag hangs on the wall behind, red on top. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: dark wood brown, cream walls, black shadows, one warm lamp glow. Historically accurate 1945 Jakarta government room, plain furniture. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid identifiable faces, gore, blood, graphic violence, batik parang motif, text, letters on the nameplate, watermarks, modern objects, neon or cold saturated colors.
@@ -324,7 +324,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:30–2:40):** 20 Oktober, kursi itu diserahkan kepada orang lain. Supriyadi tak pernah ditemukan, hidup atau mati. Menurutmu, ke mana dia pergi?
+**Narasi adegan 17 (2:30–2:40):** 20 Oktober, kursi itu diserahkan kepada orang lain. Supriyadi tak pernah ditemukan, hidup atau mati. Menurutmu, ke mana dia pergi?
 
 ```
 Close view of a single empty wooden chair at a long wooden table, a small clay oil lamp beside it with its flame dimming, everything around it sinking into darkness. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: dark wood brown, cream walls, black shadows, one warm lamp glow. Historically accurate 1945 Indonesian furniture. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid people, gore, blood, graphic violence, batik parang motif, text, letters, watermarks, modern objects, neon or cold saturated colors.
@@ -430,9 +430,9 @@ Karakter: 467
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Rapat dan penantian | 1–2 | ±0:50 | Senyap, tegang, menahan napas |
-| 2 · Pukul tiga | 3–4 | ±1:05 | Meledak, lalu hampa dan getir |
-| 3 · Kabut dan kursi kosong | 5–6 | ±0:55 | Sunyi, melankolis, menggantung |
+| 1: Rapat dan penantian | 1–2 | ±0:50 | Senyap, tegang, menahan napas |
+| 2: Pukul tiga | 3–4 | ±1:05 | Meledak, lalu hampa dan getir |
+| 3: Kabut dan kursi kosong | 5–6 | ±0:55 | Sunyi, melankolis, menggantung |
 
 **Cue 1**
 

@@ -4,6 +4,7 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { marked } from 'marked';
 import { Salin, tanggal, kirim, toast, useRender } from '../komponen.jsx';
 import { Slide as SlideBersama, ZonaAman, PLATFORM } from '../../../../paket/carousel/src/Slide.jsx';
+import { Pisah, selaPisah } from '../ui.jsx';
 
 const TAB = [
   ['ringkasan', 'Ringkasan'],
@@ -85,7 +86,7 @@ export default function KonsepCarousel({ slug, tab: tabMasuk, data, info, muatUl
                 ←
               </button>
               <span className="kecil">
-                Slide {s.nomor} / {slide.length} · <span className="redup">{s.jenis}</span>
+                Slide {s.nomor} / {slide.length}<Pisah /><span className="redup">{s.jenis}</span>
               </span>
               <button type="button" onClick={() => pilih(aktif + 1)} disabled={aktif >= slide.length} aria-label="Slide berikutnya">
                 →
@@ -214,7 +215,7 @@ export function RingkasanCarousel({ data }) {
           <span className="redup kecil">
             {Object.entries(st.statusFakta)
               .map(([a, b]) => `${b} ${a.toLowerCase()}`)
-              .join(' · ')}
+              .flatMap(selaPisah)}
           </span>
         </div>
       </div>
@@ -263,8 +264,8 @@ function DaftarSlide({ c, aset, aktif, pilih }) {
                 )}
                 {s.kata.isi > 0 && (
                   <>
-                    {' '}
-                    · teks <Kata n={s.kata.isi} batas={s.batas.isi} />
+                    <Pisah />
+                    teks <Kata n={s.kata.isi} batas={s.batas.isi} />
                   </>
                 )}
               </span>
@@ -287,16 +288,16 @@ function DaftarSlide({ c, aset, aktif, pilih }) {
               <b>Visual:</b> {s.sumber.jenis === 'tanpa' ? 'tanpa gambar' : s.sumber.deskripsi || s.sumber.teks || s.visual}
               {a.berkasIlustrasi && (
                 <>
-                  {' '}
-                  · <span className={a.ilustrasi ? 'status-ada' : 'status-kurang'}>{a.berkasIlustrasi}</span>
+                  <Pisah />
+                  <span className={a.ilustrasi ? 'status-ada' : 'status-kurang'}>{a.berkasIlustrasi}</span>
                 </>
               )}
-              {s.fokus !== '-' && ` · fokus ${s.fokus}`}
+              {s.fokus !== '-' && <><Pisah />fokus {s.fokus}</>}
             </p>
             {s.foto && (
               <p className="kecil">
-                <b>Foto:</b> {s.foto.deskripsi} · {s.foto.koleksi} ·{' '}
-                <span className={s.foto.lisensi === 'Belum dicek' ? 'status-kurang' : 'status-ada'}>{s.foto.lisensi}</span> ·{' '}
+                <b>Foto:</b> {s.foto.deskripsi}<Pisah />{s.foto.koleksi}<Pisah />
+                <span className={s.foto.lisensi === 'Belum dicek' ? 'status-kurang' : 'status-ada'}>{s.foto.lisensi}</span><Pisah />
                 <span className={a.arsip ? 'status-ada' : 'status-kurang'}>{a.berkasArsip}</span>
               </p>
             )}
@@ -326,14 +327,14 @@ function Prompt({ c, aset, pilih }) {
       )}
       {lembar.map((l) => (
         <div key={l.nama} className="blok">
-          <h2 className="label">Lembar karakter · {l.nama}</h2>
+          <h2 className="label">Lembar karakter: {l.nama}</h2>
           {l.rujukan?.length > 0 && (
             <div className="rujukan kecil">
               <b>Foto rujukan</b> (unggah bersama prompt lembar ini; acuan wajah dan busana saja):
               {l.rujukan.map((r, i) => (
                 <div key={i}>
                   {r.url ? <a href={r.url} target="_blank" rel="noreferrer">{r.judul}</a> : r.judul}
-                  {(r.lisensi || r.unsur) && <span className="redup"> · {[r.lisensi, r.unsur].filter(Boolean).join(' · ')}</span>}
+                  {(r.lisensi || r.unsur) && <span className="redup"><Pisah />{[r.lisensi, r.unsur].filter(Boolean).flatMap(selaPisah)}</span>}
                 </div>
               ))}
             </div>
@@ -351,7 +352,7 @@ function Prompt({ c, aset, pilih }) {
           <div key={p.nomor} className="blok">
             <div style={{ display: 'flex', gap: 12, alignItems: 'baseline', flexWrap: 'wrap' }}>
               <h2 className="label">
-                Ilustrasi {dua(p.nomor)} · Slide {p.slide}
+                Ilustrasi {dua(p.nomor)}<Pisah />Slide {p.slide}
               </h2>
               <span className={`kecil ${a.ilustrasi ? 'status-ada' : 'status-kurang'}`}>
                 {a.berkasIlustrasi} {a.ilustrasi ? 'ada' : 'belum ada'}
@@ -546,7 +547,7 @@ function Render({ c, aset, pilih, setMode, slug }) {
       c.slide.some((s) => aset.slide[s.nomor]?.[kunci][p]) ? (
         <div key={`${kunci}-${p}`} className="blok">
           <h2 className="label">
-            {judul} · {PLATFORM[p].nama}
+            {judul}<Pisah />{PLATFORM[p].nama}
           </h2>
           <div className="galeri-render">
             {c.slide.map((s) => {

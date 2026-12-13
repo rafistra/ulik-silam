@@ -268,7 +268,7 @@ export function rencana(k, meta, jenis, nomor, ganti = {}) {
         count: 1,
         prefix: `cue-${c.nomor}`,
       },
-      keluaran: [{ rel: `musik/cue-${c.nomor}-${kebab(c.nama)}`, label: `Cue ${c.nomor} · ${c.nama}` }],
+      keluaran: [{ rel: `musik/cue-${c.nomor}-${kebab(c.nama)}`, label: `Cue ${c.nomor}: ${c.nama}` }],
       detik: lama,
     };
   }
@@ -284,7 +284,7 @@ export function rencana(k, meta, jenis, nomor, ganti = {}) {
       alat: 'generate_sound_effect',
       judul: `SFX ${x.nomor}`,
       args: { prompt: x.prompt.trim().slice(0, 1000), duration_seconds: lama, loop: suasana, count: 1, prefix: `sfx-${dua(x.nomor)}` },
-      keluaran: [{ rel: `sfx/${namaBerkasSfx(pertama)}`, label: `SFX ${x.nomor} · ${x.bunyi}` }],
+      keluaran: [{ rel: `sfx/${namaBerkasSfx(pertama)}`, label: `SFX ${x.nomor}: ${x.bunyi}` }],
       detik: lama,
       loop: suasana,
     };
@@ -354,7 +354,7 @@ export function uraiSuara(o) {
       id,
       nama: x.name || x.voice_name || id,
       grup,
-      keterangan: [x.gender, x.age, x.accent, x.use_case?.replace(/_/g, ' ')].filter((v) => typeof v === 'string' && v).join(' · '),
+      keterangan: [x.gender, x.age, x.accent, x.use_case?.replace(/_/g, ' ')].filter((v) => typeof v === 'string' && v).join(', '),
       deskripsi: typeof x.description === 'string' ? x.description.trim().slice(0, 240) : '',
       contoh: x.preview_url || null,
     });

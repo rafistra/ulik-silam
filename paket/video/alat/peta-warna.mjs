@@ -172,7 +172,7 @@ for (const n of Object.keys(k.peta || {}).map(Number)) {
   const data = sumber.flatMap((f) => piksel(f));
   const palet = kmeans(data);
   hasil[n] = { ...warnaDariPalet(palet), sumber: sumber.map((f) => f.slice(p('public').length + 1).replace(/\\/g, '/')), bawaan: false };
-  console.log(`adegan ${n}: warna dari ${hasil[n].sumber.join(', ')} · palet ${hasil[n].palet.join(' ')} · air ${hasil[n].ronaAir}°`);
+  console.log(`adegan ${n}: warna dari ${hasil[n].sumber.join(', ')}; palet ${hasil[n].palet.join(' ')}; air ${hasil[n].ronaAir}°`);
 }
 fs.writeFileSync(p('src/data/peta-warna.json'), JSON.stringify(hasil, null, 2) + '\n');
 console.log('Ditulis src/data/peta-warna.json');

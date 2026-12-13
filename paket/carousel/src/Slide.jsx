@@ -209,7 +209,7 @@ export function Slide({ s, c, a = {}, pl, total, media, draf = false }) {
         <div className="cs-isi" style={{ ...dalam, justifyContent: 'flex-end', gap: 20 }}>
           {sebelumArsip && (
             <p className="cs-label-kecil" style={huruf(P, 'keterangan')}>
-              Rekonstruksi · ilustrasi
+              Rekonstruksi, ilustrasi
             </p>
           )}
           {s.judul && (

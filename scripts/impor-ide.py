@@ -47,7 +47,7 @@ tebak_akun = kanal.akun_dari_konsep
 def tebak_format(slug, md):
     f = ambil(md, "Format")
     if f:
-        f = f.split("·")[0].strip()
+        f = re.split(r"[\u00b7,]", f)[0].strip()
         if f.lower().startswith("daftar"):
             return "Daftar"
         if f.lower().startswith("narasi"):
@@ -104,7 +104,7 @@ def main():
             rencana.append((None, berkas, f"dilewati: Akun tidak dikenal ({ambil(md, 'Akun')})"))
             continue
         lapisan = [x.strip() for x in ambil(md, "Lapisan").split(",") if x.strip()]
-        lembar = re.findall(r"\*\*Lembar karakter · (.+?)\*\*", md)
+        lembar = re.findall(r"\*\*Lembar karakter\s*[\u00b7:]\s*(.+?)\*\*", md)
         adegan = len(re.findall(r"^\|\s*\d+\s*\|\s*\d+:\d\d", md, re.M))
         judul = ambil(md, "Judul") or re.sub(r"^# (" + "|".join(re.escape(j) + " " for j in kanal.judul_konsep()) + ")?", "", (re.search(r"^# .*$", md, re.M) or [""])[0])
         pr = prioritas.index(slug) + 1 if slug in prioritas else None

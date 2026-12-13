@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Wolter Monginsidi di Makassar 1947 |
 | Slug | pov-monginsidi-makassar |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Makassar |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,11 +39,11 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 4, 6, 12 (dari belakang atau samping, wajah tidak dominan). Adegan 7, 8, 15, 16, 17 menyorot warga, tempat, dan benda tanpa "kamu".
 
-**Deskripsi tokoh baku · Robert Wolter Monginsidi:** Robert Wolter Monginsidi, a 22-year-old Minahasan independence fighter from Malalayang, Manado, held as a political prisoner by the Dutch in Makassar, South Sulawesi, in 1947. Slim, wiry build of medium height, light golden-brown skin, a narrow oval face with high cheekbones and a firm jaw, dark brown eyes under thick straight black eyebrows, a straight nose, thin lips, clean-shaven with a faint shadow of stubble, thick wavy black hair combed back from the forehead and grown slightly long at the nape. A grimy, frayed off-white plain cotton shirt with a soft open collar and sleeves rolled to mid-forearm, tucked into loose, worn plain khaki cotton drill trousers held by a plain brown leather belt; barefoot. No head covering, no jewelry, no insignia; thin red chafe marks around both wrists. Holds himself straight-backed and calm, chin slightly raised, eyes steady and watchful, as if listening for footsteps.
+**Deskripsi tokoh baku (Robert Wolter Monginsidi):** Robert Wolter Monginsidi, a 22-year-old Minahasan independence fighter from Malalayang, Manado, held as a political prisoner by the Dutch in Makassar, South Sulawesi, in 1947. Slim, wiry build of medium height, light golden-brown skin, a narrow oval face with high cheekbones and a firm jaw, dark brown eyes under thick straight black eyebrows, a straight nose, thin lips, clean-shaven with a faint shadow of stubble, thick wavy black hair combed back from the forehead and grown slightly long at the nape. A grimy, frayed off-white plain cotton shirt with a soft open collar and sleeves rolled to mid-forearm, tucked into loose, worn plain khaki cotton drill trousers held by a plain brown leather belt; barefoot. No head covering, no jewelry, no insignia; thin red chafe marks around both wrists. Holds himself straight-backed and calm, chin slightly raised, eyes steady and watchful, as if listening for footsteps.
 
-**Tangan baku · Babak 1, 3–5:** Hands and forearms of a slim young Minahasan man of twenty-two: light golden-brown skin, long slender fingers, short bitten nails, a faint pale callus on the right middle finger from years of holding chalk, thin red chafe marks around both wrists, sleeves of a grimy, frayed off-white cotton shirt rolled to mid-forearm, no rings, bracelets or tattoos.
+**Tangan baku babak 1, 3–5:** Hands and forearms of a slim young Minahasan man of twenty-two: light golden-brown skin, long slender fingers, short bitten nails, a faint pale callus on the right middle finger from years of holding chalk, thin red chafe marks around both wrists, sleeves of a grimy, frayed off-white cotton shirt rolled to mid-forearm, no rings, bracelets or tattoos.
 
-**Tangan baku · Babak 2:** Hands and forearms of a slim young Minahasan man of about twenty: light golden-brown skin, long slender fingers dusted with white chalk, neatly trimmed nails, a faint pale callus on the right middle finger, buttoned cuffs of a clean, pressed plain white long-sleeved cotton shirt, no rings, bracelets or tattoos.
+**Tangan baku babak 2:** Hands and forearms of a slim young Minahasan man of about twenty: light golden-brown skin, long slender fingers dusted with white chalk, neatly trimmed nails, a faint pale callus on the right middle finger, buttoned cuffs of a clean, pressed plain white long-sleeved cotton shirt, no rings, bracelets or tattoos.
 
 **Figuran:** tentara KNIL dan pasukan khusus memakai baret hijau dan seragam lapangan jungle-green polos dengan webbing, senapan bolt-action Lee-Enfield (SMLE); wajah mereka tidak ditonjolkan dan tidak diberi ciri etnis tertentu. Perwira dan pejabat Belanda (adegan 9, 11, 13) berwajah rekaan, berbeda di setiap adegan. Warga Sulawesi Selatan memakai sarung kotak polos, kebaya atau baju polos pudar, songkok atau kopiah, tanpa motif batik. Semua figuran tanpa kemeja putih-kusam berkerah terbuka dan tanpa rambut ikal tersisir ke belakang milik "kamu". Ranggong Daeng Romo (adegan 6) wajah rekaan, tampil satu kali, tanpa lembar karakter.
 
@@ -124,7 +124,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Robert Wolter Mong
 
 ### Lembar karakter
 
-**Lembar karakter · Robert Wolter Monginsidi**
+**Lembar karakter: Robert Wolter Monginsidi**
 
 ```
 Character reference sheet of Robert Wolter Monginsidi.
@@ -140,7 +140,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Roti dari luar
 
-**Adegan 1 · Narasi (0:00–0:06):** Dulu kamu guru bahasa Jepang. Malam ini, kamu kabur dari penjara Belanda.
+**Narasi adegan 1 (0:00–0:06):** Dulu kamu guru bahasa Jepang. Malam ini, kamu kabur dari penjara Belanda.
 
 ```
 The viewer is Robert Wolter Monginsidi: the hands and forearms in the foreground match the first-person panel of the Robert Wolter Monginsidi reference image.
@@ -154,7 +154,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:06–0:15):** Roti kiriman kawan terasa terlalu berat. Di dalamnya, dua granat. Delapan bulan kamu menunggu malam ini.
+**Narasi adegan 2 (0:06–0:15):** Roti kiriman kawan terasa terlalu berat. Di dalamnya, dua granat. Delapan bulan kamu menunggu malam ini.
 
 ```
 The viewer is Robert Wolter Monginsidi: the hands and forearms in the foreground match the first-person panel of the Robert Wolter Monginsidi reference image.
@@ -168,7 +168,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:15–0:24):** Ledakan mengguncang penjara. Bersama tiga kawan, kamu memanjat cerobong dapur. Kamu bebas... tapi untuk berapa lama?
+**Narasi adegan 3 (0:15–0:24):** Ledakan mengguncang penjara. Bersama tiga kawan, kamu memanjat cerobong dapur. Kamu bebas... tapi untuk berapa lama?
 
 ```
 The viewer is Robert Wolter Monginsidi: the hands and forearms in the foreground match the first-person panel of the Robert Wolter Monginsidi reference image.
@@ -184,7 +184,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Kapur dan senapan
 
-**Adegan 4 · Narasi (0:24–0:32):** Anehnya, senjata pertamamu hanya sebatang kapur. Kamu, anak Malalayang, dilatih menjadi guru bahasa Jepang di Tomohon.
+**Narasi adegan 4 (0:24–0:32):** Anehnya, senjata pertamamu hanya sebatang kapur. Kamu, anak Malalayang, dilatih menjadi guru bahasa Jepang di Tomohon.
 
 ```
 Same character as the Robert Wolter Monginsidi reference image.
@@ -197,7 +197,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:32–0:41):** Kamu mengajar di Liwutung, Luwuk, lalu Makassar. Di sanalah kabar proklamasi sampai. Lalu Belanda kembali lewat NICA.
+**Narasi adegan 5 (0:32–0:41):** Kamu mengajar di Liwutung, Luwuk, lalu Makassar. Di sanalah kabar proklamasi sampai. Lalu Belanda kembali lewat NICA.
 
 ```
 The viewer is Robert Wolter Monginsidi: the hands and forearms in the foreground match the first-person panel of the Robert Wolter Monginsidi reference image.
@@ -211,7 +211,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:41–0:53):** Tujuh belas Juli 1946, kamu ikut membentuk LAPRIS bersama Ranggong Daeng Romo. Kalian menyerang pos-pos Belanda. Akhir tahun itu, datang pasukan khusus... pimpinan Kapten Westerling.
+**Narasi adegan 6 (0:41–0:53):** Tujuh belas Juli 1946, kamu ikut membentuk LAPRIS bersama Ranggong Daeng Romo. Kalian menyerang pos-pos Belanda. Akhir tahun itu, datang pasukan khusus... pimpinan Kapten Westerling.
 
 ```
 Same character as the Robert Wolter Monginsidi reference image.
@@ -226,7 +226,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Kampung yang dikepung
 
-**Adegan 7 · Narasi (0:53–1:04):** Kabar dari kampung-kampung selalu sama: dikepung malam hari. Lelaki dipisahkan dari perempuan dan anak. Yang ditunjuk sebagai pejuang, ditembak tanpa pengadilan.
+**Narasi adegan 7 (0:53–1:04):** Kabar dari kampung-kampung selalu sama: dikepung malam hari. Lelaki dipisahkan dari perempuan dan anak. Yang ditunjuk sebagai pejuang, ditembak tanpa pengadilan.
 
 ```
 Wide shot from a high angle, the bare earth square of a South Sulawesi village before dawn, wooden stilt houses with steep palm-thatch roofs and crossed gable ends around it, a pale strip of light low on the horizon.
@@ -238,7 +238,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:04–1:15):** Dua puluh delapan Januari 1947, di Suppa, sekitar dua ratus orang ditembak. Bagi Westerling, tembak di tempat justru mencegah lebih banyak korban.
+**Narasi adegan 8 (1:04–1:15):** Dua puluh delapan Januari 1947, di Suppa, sekitar dua ratus orang ditembak. Bagi Westerling, tembak di tempat justru mencegah lebih banyak korban.
 
 ```
 Wide shot at eye level, an empty dusty field near the coast at Suppa in the morning, a pale washed-out sky and coconut palms bent by the sea wind.
@@ -250,7 +250,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:15–1:26):** Dua puluh delapan Februari 1947, kamu sendiri tertangkap. Kamu dirantai dan dibujuk bekerja sama. Kamu menolak... dan diam-diam menyusun rencana kabur.
+**Narasi adegan 9 (1:15–1:26):** Dua puluh delapan Februari 1947, kamu sendiri tertangkap. Kamu dirantai dan dibujuk bekerja sama. Kamu menolak... dan diam-diam menyusun rencana kabur.
 
 ```
 The viewer is Robert Wolter Monginsidi: the hands and forearms in the foreground match the first-person panel of the Robert Wolter Monginsidi reference image.
@@ -266,7 +266,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Buronan di kampung padat
 
-**Adegan 10 · Narasi (1:26–1:36):** Kini kamu buronan di kota yang dikuasai Belanda. Kawan-kawan menyembunyikanmu di kampung yang padat. Sampai suatu hari, gang itu dikepung.
+**Narasi adegan 10 (1:26–1:36):** Kini kamu buronan di kota yang dikuasai Belanda. Kawan-kawan menyembunyikanmu di kampung yang padat. Sampai suatu hari, gang itu dikepung.
 
 ```
 The viewer is Robert Wolter Monginsidi: the hands and forearms in the foreground match the first-person panel of the Robert Wolter Monginsidi reference image.
@@ -280,7 +280,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:36–1:47):** Di tanganmu masih ada granat. Tapi rumah-rumah di sekitarmu penuh warga. Kamu memilih menyerah. Kali ini, mereka tak akan membiarkanmu lolos.
+**Narasi adegan 11 (1:36–1:47):** Di tanganmu masih ada granat. Tapi rumah-rumah di sekitarmu penuh warga. Kamu memilih menyerah. Kali ini, mereka tak akan membiarkanmu lolos.
 
 ```
 The viewer is Robert Wolter Monginsidi: the hands and forearms in the foreground match the first-person panel of the Robert Wolter Monginsidi reference image.
@@ -296,7 +296,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Vonis
 
-**Adegan 12 · Narasi (1:47–1:57):** Dua puluh enam Maret 1949, hakim menjatuhkan hukuman mati. Kamu tidak menyangkal memimpin perlawanan. Bagimu, itu perjuangan, bukan kejahatan.
+**Narasi adegan 12 (1:47–1:57):** Dua puluh enam Maret 1949, hakim menjatuhkan hukuman mati. Kamu tidak menyangkal memimpin perlawanan. Bagimu, itu perjuangan, bukan kejahatan.
 
 ```
 Same character as the Robert Wolter Monginsidi reference image.
@@ -309,7 +309,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:57–2:05):** Pejabat Belanda menyarankanmu meminta grasi. Kamu menolak. Kepada keluarga, kamu menulis bahwa kamu siap menerima hukuman.
+**Narasi adegan 13 (1:57–2:05):** Pejabat Belanda menyarankanmu meminta grasi. Kamu menolak. Kepada keluarga, kamu menulis bahwa kamu siap menerima hukuman.
 
 ```
 The viewer is Robert Wolter Monginsidi: the hands and forearms in the foreground match the first-person panel of the Robert Wolter Monginsidi reference image.
@@ -323,7 +323,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:05–2:16):** Lima September 1949, menjelang fajar. Umurmu dua puluh empat tahun. Di tanganmu, sebuah Alkitab dengan secarik kertas terselip.
+**Narasi adegan 14 (2:05–2:16):** Lima September 1949, menjelang fajar. Umurmu dua puluh empat tahun. Di tanganmu, sebuah Alkitab dengan secarik kertas terselip.
 
 ```
 The viewer is Robert Wolter Monginsidi: the hands and forearms in the foreground match the first-person panel of the Robert Wolter Monginsidi reference image.
@@ -339,7 +339,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Setia hingga akhir
 
-**Adegan 15 · Narasi (2:16–2:23):** Setelah tembakan pagi itu, kertas itu dibaca orang. Tulisannya: setia hingga akhir di dalam keyakinan.
+**Narasi adegan 15 (2:16–2:23):** Setelah tembakan pagi itu, kertas itu dibaca orang. Tulisannya: setia hingga akhir di dalam keyakinan.
 
 ```
 Close shot from slightly above, an old open Bible lying on a weathered wooden table in soft morning light, a high dark wall behind.
@@ -351,7 +351,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:23–2:35):** Republik menyebut empat puluh ribu korban di Sulawesi Selatan. Sejarawan Belanda menghitung beberapa ribu. Penyelidik Belanda sendiri menyebut tembak di tempat itu melanggar hukum.
+**Narasi adegan 16 (2:23–2:35):** Republik menyebut empat puluh ribu korban di Sulawesi Selatan. Sejarawan Belanda menghitung beberapa ribu. Penyelidik Belanda sendiri menyebut tembak di tempat itu melanggar hukum.
 
 ```
 Wide shot at eye level, a quiet rural field in South Sulawesi at dusk, coconut palms against a wide amber sky.
@@ -363,7 +363,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:35–2:44):** Tahun 1973, kamu diangkat menjadi Pahlawan Nasional. Guru muda dari Malalayang itu... dimakamkan jauh dari kampungnya.
+**Narasi adegan 17 (2:35–2:44):** Tahun 1973, kamu diangkat menjadi Pahlawan Nasional. Guru muda dari Malalayang itu... dimakamkan jauh dari kampungnya.
 
 ```
 Medium-wide shot at eye level, a heroes' cemetery in Makassar at dusk, rows of simple white grave markers on short grass under frangipani trees, a warm lamp glowing by the path.
@@ -470,9 +470,9 @@ Karakter: 471
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Roti dan kapur | 1–2 | 1:00 | Ketegangan sel penjara, ledakan, lalu kilas balik hangat yang perlahan waspada |
-| 2 · Kampung dan gang | 3–4 | 1:00 | Kelam dan berduka, lalu tegang di gang yang terkepung |
-| 3 · Setia hingga akhir | 5–6 | 1:05 | Berat, sunyi, lalu hangat dan reflektif |
+| 1: Roti dan kapur | 1–2 | 1:00 | Ketegangan sel penjara, ledakan, lalu kilas balik hangat yang perlahan waspada |
+| 2: Kampung dan gang | 3–4 | 1:00 | Kelam dan berduka, lalu tegang di gang yang terkepung |
+| 3: Setia hingga akhir | 5–6 | 1:05 | Berat, sunyi, lalu hangat dan reflektif |
 
 **Cue 1**
 
@@ -726,6 +726,6 @@ Semua gambar di bawah belum dilihat dari sesi ini; Rafi perlu membuka dan mengun
 
 ## Ide cadangan
 
-- sejarah · Pelarian 27 Oktober 1947 · POV kawan fiktif di luar tembok yang memanggang roti berisi dua granat dan menunggu tanda dari penjara. Hook: "Kamu tukang roti. Malam ini, adonanmu menyembunyikan dua granat." Ditolak karena pengirim roti tidak tercatat namanya, dan pilihan moral Monginsidi sendiri (granat di gang, grasi) hilang dari sudut ini.
-- sejarah · LAPRIS dan Harimau Indonesia · POV Emmy Saelan, pejuang perempuan Harimau Indonesia, kakak Maulwi Saelan, yang gugur di Kassi-Kassi. Hook: "Kamu perawat. Tapi malam ini, yang kamu genggam bukan perban." Ditolak untuk sekarang karena tanggal gugurnya di sumber yang terbuka keliru tulis (tercetak 1924) dan perlu riset tersendiri.
-- sejarah · Operasi Westerling 1946–1947 · POV prajurit KNIL pribumi (fiktif) di pasukan yang mengepung sebuah kampung, untuk memperlihatkan sisi pelaku secara jujur. Hook: "Kamu memakai seragam Belanda. Pagi ini, kampung yang kamu kepung mirip kampungmu sendiri." Ditolak karena alurnya menuntut adegan eksekusi dari mata pelaku dan keluarga korban masih menempuh jalur hukum.
+- sejarah, Pelarian 27 Oktober 1947, POV kawan fiktif di luar tembok yang memanggang roti berisi dua granat dan menunggu tanda dari penjara. Hook: "Kamu tukang roti. Malam ini, adonanmu menyembunyikan dua granat." Ditolak karena pengirim roti tidak tercatat namanya, dan pilihan moral Monginsidi sendiri (granat di gang, grasi) hilang dari sudut ini.
+- sejarah, LAPRIS dan Harimau Indonesia, POV Emmy Saelan, pejuang perempuan Harimau Indonesia, kakak Maulwi Saelan, yang gugur di Kassi-Kassi. Hook: "Kamu perawat. Tapi malam ini, yang kamu genggam bukan perban." Ditolak untuk sekarang karena tanggal gugurnya di sumber yang terbuka keliru tulis (tercetak 1924) dan perlu riset tersendiri.
+- sejarah, Operasi Westerling 1946–1947, POV prajurit KNIL pribumi (fiktif) di pasukan yang mengepung sebuah kampung, untuk memperlihatkan sisi pelaku secara jujur. Hook: "Kamu memakai seragam Belanda. Pagi ini, kampung yang kamu kepung mirip kampungmu sendiri." Ditolak karena alurnya menuntut adegan eksekusi dari mata pelaku dan keluarga korban masih menempuh jalur hukum.

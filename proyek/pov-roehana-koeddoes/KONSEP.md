@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Roehana Koeddoes di Koto Gadang, 1912 |
 | Slug | pov-roehana-koeddoes |
-| Versi | v7 · 2026-11-23 |
+| Versi | v7, 2026-11-23 |
 | Lapisan | Sejarah |
 | Latar | Koto Gadang dan Padang, Sumatra Barat |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -42,7 +42,7 @@ Ilustrasi vektor rinci dengan palet tanah yang hangat dan satu sumber cahaya han
 
 **Bidikan B (sorotan tokoh):** Roehana terlihat utuh di Adegan 2, 8, 9, 13, 16, 17. Adegan 14 bidikan B tanpa Roehana (percetakan di Padang).
 
-**Deskripsi tokoh baku · Roehana Koeddoes** (disalin persis ke lembar karakter):
+**Deskripsi tokoh baku: Roehana Koeddoes** (disalin persis ke lembar karakter):
 
 ```
 Roehana Koeddoes, a 27-year-old Minangkabau woman from Koto Gadang, West Sumatra, in 1912, teacher and newspaper editor. Slender and of medium height, warm light-brown skin, oval face with high cheekbones, calm dark brown eyes under straight thick brows, small rounded nose, full lips pressed in a thoughtful line. Black hair parted in the middle and gathered in a low bun, mostly hidden. A long plain off-white cotton selendang worn as a loose tengkuluk over the head and shoulders, framing the face, not pinned. A loose unadorned dark indigo cotton baju kurung, collarless with a small chest slit, long wide open sleeves, reaching just above the knees. An ankle-length wrapped kain of soft brown hand-drawn batik with small scattered flower-and-leaf sprigs on a cream ground. Bare feet indoors. A thin plain silver bangle on the left wrist. Carries herself upright and still, head slightly tilted when listening, restless fingers that fidget with a pencil or a needle.
@@ -50,13 +50,13 @@ Roehana Koeddoes, a 27-year-old Minangkabau woman from Koto Gadang, West Sumatra
 
 Variasi usia di prompt adegan: Adegan 8 "younger here, about twenty-four"; Adegan 16 "now in her early thirties". Masa kecil (Babak 2) hanya tampil lewat tangan (bidikan A), jadi cukup panel tangan kedua di lembar yang sama.
 
-**Tangan baku · Babak 1, 3–6 (dewasa):**
+**Tangan baku babak 1, 3–6 (dewasa):**
 
 ```
 Her hands: slender light-brown hands of a young Minangkabau woman, fingertips slightly roughened by needlework, short clean nails, a faint dark ink stain on the right index finger, a thin plain silver bangle on the left wrist, long wide open sleeves of a plain dark indigo cotton baju kurung falling loosely around the wrists.
 ```
 
-**Tangan baku · Babak 2 (masa kecil):**
+**Tangan baku babak 2 (masa kecil):**
 
 ```
 Her hands: small light-brown hands of a six-year-old Minangkabau girl, soft skin, short nails, long loose sleeves of a faded rust-red cotton baju kurung reaching the wrists, no jewelry.
@@ -143,7 +143,7 @@ Cara pakai: buat lembar karakter dulu dan simpan sebagai "Roehana Koeddoes". Bil
 
 ### Lembar karakter
 
-**Lembar karakter · Roehana Koeddoes**
+**Lembar karakter: Roehana Koeddoes**
 
 ```
 Character reference sheet of Roehana Koeddoes.
@@ -159,7 +159,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Koran pertama
 
-**Adegan 1 · Narasi (0:00–0:09):** Kata orang di kampungmu, anak gadis cukup bisa menyulam, tak perlu pandai membaca. Pekan ini, koran perempuan yang kamu pimpin terbit untuk pertama kali.
+**Narasi adegan 1 (0:00–0:09):** Kata orang di kampungmu, anak gadis cukup bisa menyulam, tak perlu pandai membaca. Pekan ini, koran perempuan yang kamu pimpin terbit untuk pertama kali.
 
 ```
 The viewer is Roehana Koeddoes: the hands and forearms in the foreground match the first-person panel of the Roehana Koeddoes reference image.
@@ -173,7 +173,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:17):** Namanya Sunting Melayu, dicetak di Padang. Padahal dulu, ada yang meminta sekolahmu ditutup.
+**Narasi adegan 2 (0:09–0:17):** Namanya Sunting Melayu, dicetak di Padang. Padahal dulu, ada yang meminta sekolahmu ditutup.
 
 ```
 Same character as the Roehana Koeddoes reference image.
@@ -189,7 +189,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Huruf pertama
 
-**Adegan 3 · Narasi (0:17–0:26):** Kamu tidak pernah duduk di bangku sekolah. Ayahmu pegawai kejaksaan, dan tugasnya membawa kalian ke Alahan Panjang.
+**Narasi adegan 3 (0:17–0:26):** Kamu tidak pernah duduk di bangku sekolah. Ayahmu pegawai kejaksaan, dan tugasnya membawa kalian ke Alahan Panjang.
 
 ```
 The viewer is Roehana Koeddoes: the hands and forearms in the foreground match the first-person panel of the Roehana Koeddoes reference image.
@@ -203,7 +203,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:26–0:35):** Tetanggamu, seorang jaksa dan istrinya, mengajarimu membaca, menulis, dan merajut. Pelan-pelan, koran langganan ayahmu bisa kamu baca sendiri.
+**Narasi adegan 4 (0:26–0:35):** Tetanggamu, seorang jaksa dan istrinya, mengajarimu membaca, menulis, dan merajut. Pelan-pelan, koran langganan ayahmu bisa kamu baca sendiri.
 
 ```
 The viewer is Roehana Koeddoes: the hands and forearms in the foreground match the first-person panel of the Roehana Koeddoes reference image.
@@ -217,7 +217,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:35–0:47):** Kamu membacakannya keras-keras, teman-temanmu ikut belajar huruf. Ada yang mengejek. Lalu ibumu wafat, dan kamu pulang ke kampung yang belum siap untuk gadis sepertimu.
+**Narasi adegan 5 (0:35–0:47):** Kamu membacakannya keras-keras, teman-temanmu ikut belajar huruf. Ada yang mengejek. Lalu ibumu wafat, dan kamu pulang ke kampung yang belum siap untuk gadis sepertimu.
 
 ```
 The viewer is Roehana Koeddoes: the hands and forearms in the foreground match the first-person panel of the Roehana Koeddoes reference image.
@@ -233,7 +233,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Sekolah di rumah nenek
 
-**Adegan 6 · Narasi (0:47–0:57):** Kamu pulang membawa sesuatu yang dicurigai sebagian orang: huruf. Di Koto Gadang, kamu mengajari gadis-gadis membaca, menulis, dan menjahit.
+**Narasi adegan 6 (0:47–0:57):** Kamu pulang membawa sesuatu yang dicurigai sebagian orang: huruf. Di Koto Gadang, kamu mengajari gadis-gadis membaca, menulis, dan menjahit.
 
 ```
 The viewer is Roehana Koeddoes: the hands and forearms in the foreground match the first-person panel of the Roehana Koeddoes reference image.
@@ -247,7 +247,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:57–1:05):** Tidak semua orang tua senang. Ada yang cemas anak gadisnya lalai mengurus rumah, atau melawan adat.
+**Narasi adegan 7 (0:57–1:05):** Tidak semua orang tua senang. Ada yang cemas anak gadisnya lalai mengurus rumah, atau melawan adat.
 
 ```
 The viewer is Roehana Koeddoes: the hands and forearms in the foreground match the first-person panel of the Roehana Koeddoes reference image.
@@ -261,7 +261,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:05–1:15):** Akhirnya, ada yang meminta sekolahmu ditutup. Bersama suamimu, Abdoel Koeddoes, kamu pindah ke Maninjau. Kamu pergi... tapi belum selesai.
+**Narasi adegan 8 (1:05–1:15):** Akhirnya, ada yang meminta sekolahmu ditutup. Bersama suamimu, Abdoel Koeddoes, kamu pindah ke Maninjau. Kamu pergi... tapi belum selesai.
 
 ```
 Same character as the Roehana Koeddoes reference image.
@@ -276,7 +276,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Amai Setia
 
-**Adegan 9 · Narasi (1:15–1:26):** Kamu kembali, kali ini dengan sekitar enam puluh perempuan di belakangmu. Mereka mendirikan Kerajinan Amai Setia, dan kamu dipilih menjadi ketuanya.
+**Narasi adegan 9 (1:15–1:26):** Kamu kembali, kali ini dengan sekitar enam puluh perempuan di belakangmu. Mereka mendirikan Kerajinan Amai Setia, dan kamu dipilih menjadi ketuanya.
 
 ```
 Same character as the Roehana Koeddoes reference image.
@@ -289,7 +289,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:26–1:38):** Perempuan belajar menyulam, membaca huruf Arab dan Latin, juga mengatur uang. Ada yang menuduhmu merusak budi pekerti anak gadis; kamu tetap mengajar.
+**Narasi adegan 10 (1:26–1:38):** Perempuan belajar menyulam, membaca huruf Arab dan Latin, juga mengatur uang. Ada yang menuduhmu merusak budi pekerti anak gadis; kamu tetap mengajar.
 
 ```
 The viewer is Roehana Koeddoes: the hands and forearms in the foreground match the first-person panel of the Roehana Koeddoes reference image.
@@ -303,7 +303,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:38–1:46):** Tapi satu sekolah hanya menjangkau satu kampung. Kamu butuh cara agar suaramu sampai lebih jauh.
+**Narasi adegan 11 (1:38–1:46):** Tapi satu sekolah hanya menjangkau satu kampung. Kamu butuh cara agar suaramu sampai lebih jauh.
 
 ```
 The viewer is Roehana Koeddoes: the hands and forearms in the foreground match the first-person panel of the Roehana Koeddoes reference image.
@@ -319,7 +319,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Surat ke Padang
 
-**Adegan 12 · Narasi (1:46–1:56):** Kamu menyurati lelaki yang gigih membela adat: Datuk Sutan Maharadja, pemimpin Utusan Melayu di Padang. Permintaanmu: surat kabar untuk perempuan.
+**Narasi adegan 12 (1:46–1:56):** Kamu menyurati lelaki yang gigih membela adat: Datuk Sutan Maharadja, pemimpin Utusan Melayu di Padang. Permintaanmu: surat kabar untuk perempuan.
 
 ```
 The viewer is Roehana Koeddoes: the hands and forearms in the foreground match the first-person panel of the Roehana Koeddoes reference image.
@@ -333,7 +333,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:56–2:06):** Ia setuju. Kamu menjadi pemimpin redaksi, dibantu putrinya, Zoebaidah Ratna Djoewita. Pembela adat itu justru membuka halaman bagi perempuan.
+**Narasi adegan 13 (1:56–2:06):** Ia setuju. Kamu menjadi pemimpin redaksi, dibantu putrinya, Zoebaidah Ratna Djoewita. Pembela adat itu justru membuka halaman bagi perempuan.
 
 ```
 Same character as the Roehana Koeddoes reference image.
@@ -346,7 +346,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:06–2:17):** Sepuluh Juli 1912, mesin cetak di Padang berputar. Edisi pertama itu kini menempuh jalan pulang... ke kampung yang dulu meragukanmu.
+**Narasi adegan 14 (2:06–2:17):** Sepuluh Juli 1912, mesin cetak di Padang berputar. Edisi pertama itu kini menempuh jalan pulang... ke kampung yang dulu meragukanmu.
 
 ```
 Medium-wide shot from a low angle, inside a small printing house in Padang in July 1912, dusty daylight, urgent and proud.
@@ -360,7 +360,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Tinta di jari
 
-**Adegan 15 · Narasi (2:17–2:26):** Gadis yang tak pernah bersekolah kini memegang korannya sendiri. Bau tintanya masih tajam...
+**Narasi adegan 15 (2:17–2:26):** Gadis yang tak pernah bersekolah kini memegang korannya sendiri. Bau tintanya masih tajam...
 
 ```
 The viewer is Roehana Koeddoes: the hands and forearms in the foreground match the first-person panel of the Roehana Koeddoes reference image.
@@ -374,7 +374,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:26–2:38):** Hampir sembilan tahun kamu memimpin Sunting Melayu. Kelak kamu dituduh menyelewengkan uang Amai Setia; tuduhan itu tidak terbukti. Tahun 2019, kamu ditetapkan sebagai Pahlawan Nasional.
+**Narasi adegan 16 (2:26–2:38):** Hampir sembilan tahun kamu memimpin Sunting Melayu. Kelak kamu dituduh menyelewengkan uang Amai Setia; tuduhan itu tidak terbukti. Tahun 2019, kamu ditetapkan sebagai Pahlawan Nasional.
 
 ```
 Same character as the Roehana Koeddoes reference image.
@@ -387,7 +387,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:38–2:47):** Dulu, kata orang, anak gadis cukup bisa menyulam. Kamu memang menyulam. Hanya saja, benangmu adalah kata-kata.
+**Narasi adegan 17 (2:38–2:47):** Dulu, kata orang, anak gadis cukup bisa menyulam. Kamu memang menyulam. Hanya saja, benangmu adalah kata-kata.
 
 ```
 Same character as the Roehana Koeddoes reference image.
@@ -496,9 +496,9 @@ Pengaturan: Custom, Instrumental. Buat 2 sampai 4 variasi per cue, crossfade 1 s
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Huruf pertama | 1–2 | 0:55 | Sunyi tegang lalu nostalgik; saluang tunggal |
-| 2 · Sekolah yang ditolak | 3–4 | 1:05 | Muram lalu bangkit penuh harap; rabab dan talempong lembut |
-| 3 · Halaman untuk perempuan | 5–6 | 1:10 | Gugup, bangga, lalu hening reflektif; talempong dan gandang pelan, berakhir lembut |
+| 1: Huruf pertama | 1–2 | 0:55 | Sunyi tegang lalu nostalgik; saluang tunggal |
+| 2: Sekolah yang ditolak | 3–4 | 1:05 | Muram lalu bangkit penuh harap; rabab dan talempong lembut |
+| 3: Halaman untuk perempuan | 5–6 | 1:10 | Gugup, bangga, lalu hening reflektif; talempong dan gandang pelan, berakhir lembut |
 
 **Cue 1**
 
@@ -782,6 +782,6 @@ Gambar di tabel ini belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gemin
 
 ## Ide cadangan
 
-- sejarah · Roehana Koeddoes · POV murid Amai Setia yang belajar membaca dari Roehana lalu menyaksikan gurunya dijatuhkan dari jabatan (Koto Gadang–Bukittinggi, 1914–1916). Hook: "Gurumu yang mengajarimu membaca kini dituduh mengambil uang sekolahmu."
-- sejarah · Soenting Melajoe · POV Zoebaidah Ratna Djoewita, putri Datuk Sutan Maharadja, redaktur di Padang yang menerima kiriman tulisan perempuan dari berbagai daerah (1912–1917). Hook: "Ayahmu pembela adat paling keras di Padang. Hari ini ia menyuruhmu menyunting koran perempuan."
-- sejarah · pendidikan perempuan Minangkabau · POV seorang ibu di Koto Gadang yang menarik putrinya dari sekolah Roehana, lalu diam-diam membaca Soenting Melajoe (1908–1912). Hook: "Kamu ingin putrimu pandai. Tapi kamu takut ia tak lagi pulang ke adatnya."
+- sejarah, Roehana Koeddoes, POV murid Amai Setia yang belajar membaca dari Roehana lalu menyaksikan gurunya dijatuhkan dari jabatan (Koto Gadang–Bukittinggi, 1914–1916). Hook: "Gurumu yang mengajarimu membaca kini dituduh mengambil uang sekolahmu."
+- sejarah, Soenting Melajoe, POV Zoebaidah Ratna Djoewita, putri Datuk Sutan Maharadja, redaktur di Padang yang menerima kiriman tulisan perempuan dari berbagai daerah (1912–1917). Hook: "Ayahmu pembela adat paling keras di Padang. Hari ini ia menyuruhmu menyunting koran perempuan."
+- sejarah, pendidikan perempuan Minangkabau, POV seorang ibu di Koto Gadang yang menarik putrinya dari sekolah Roehana, lalu diam-diam membaca Soenting Melajoe (1908–1912). Hook: "Kamu ingin putrimu pandai. Tapi kamu takut ia tak lagi pulang ke adatnya."

@@ -1,6 +1,6 @@
 # Konsep Video POV: 3600 Detik
 
-Nov 25, 2026 · @Rafi
+Nov 25, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -24,7 +24,7 @@ Seorang ibu muda dari Lamongan melewati satu jam, pukul dua sampai pukul tiga di
 | Benang merah | Hitung mundur 3600 → 0 detik. Waktu terasa tanpa ujung saat badan menggigil; doa yang tidak minta rumah dijawab oleh sehelai sarung dari orang asing. |
 | Dipilih karena | Alur B (satu jam dengan kilas balik) memberi variasi visual dan alasan emosional; akhir "secercah cahaya" membedakannya dari konsep doa Kramat Tunggak. |
 | Asumsi | Malam cerita: Desember 1978 (musim hujan), hujan baru reda. "Kamu" lahir ±1953, menikah 1975, Kasan berangkat 1977, kamu menyusul awal 1978 dalam keadaan hamil tua, bayi lahir di Surabaya. Nasib Kasan dibiarkan tak terjawab. |
-| Versi | v6 · 2026-12-05 |
+| Versi | v6, 2026-12-05 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -43,25 +43,25 @@ Ilustrasi vektor detail. Masa kini (babak 1, adegan 11–17) berlangsung di empe
 
 **Tokoh berlembar karakter.** Sumirah ("kamu" di masa kini, Desember 1978; nama hanya untuk lembar dan prompt, tidak disebut di narasi) tampil di adegan 1–3 dan 11–17. Sumirah Muda (orang yang sama di kilas balik 1975–1978: kebaya utuh berlengan panjang, sanggul rapi, tanpa uban, cincin kawin) tampil di adegan 4–10; usia, kehamilan, dan kebaya yang mulai lusuh ditulis di prompt. Lembar dipisah karena satu lembar berkebaya robek membuat Gemini membawa sobekan, gendongan, dan wajah lelah ke kilas balik. Kasan tampil di adegan 4–6, dan Penjual Angsle di adegan 15–16 (di adegan 17 hanya siluet kecil). Bayi tidak diberi lembar; deskripsinya baku di setiap prompt.
 
-**Deskripsi baku · Sumirah**
+**Deskripsi baku: Sumirah**
 
 ```
 Sumirah, a 25-year-old Javanese village woman from Lamongan, East Java, homeless in Surabaya in December 1978, worn out and looking older than her age. Small and thin, sun-darkened light-brown skin, a narrow hollow-cheeked oval face with faint early lines around the eyes and mouth, tired dark-brown eyes with shadows beneath, thick straight eyebrows, a small flat nose, dry cracked lips. Black hair with a few loose strands falling across her face, pulled back into a messy low bun. She wears an old, faded, stained indigo-blue cotton kebaya kutubaru (a short front-opening blouse with a rectangular centre panel and small cloth-covered buttons): both sleeves are torn off raggedly just below the elbows, leaving both forearms bare; the left shoulder seam is split so the cloth slips off her left shoulder; a few long rips cross the back; the front stays buttoned and fully covers her chest. A faded brown batik jarik wrapped as an ankle-length skirt, patterned with cream birds, leaves and orchids over a dotted fill in the Lamongan Sendang coastal style. A long worn cream cotton selendang slung over her right shoulder and knotted at the chest as a baby sling. Worn dark rubber flip-flops, the left one with a broken strap. No jewelry. She carries herself with her shoulders hunched forward protectively and moves slowly, as if saving her strength.
 ```
 
-**Deskripsi baku · Sumirah Muda**
+**Deskripsi baku: Sumirah Muda**
 
 ```
 Sumirah Muda, a Javanese village woman from Lamongan, East Java, between 1975 and 1978, aged 22 to 25, before she became homeless. Small and slim, sun-darkened light-brown skin, a narrow oval face with fuller cheeks, bright dark-brown eyes, thick straight eyebrows, a small flat nose, soft lips, no grey hair. Black hair combed smoothly back into a neat low sanggul bun. She wears a clean, intact indigo-blue cotton kebaya kutubaru (a short front-opening blouse with a rectangular centre panel and small cloth-covered buttons) with long sleeves reaching the wrists with neat cuffs, a brown batik jarik wrapped as an ankle-length skirt, patterned with cream birds, leaves and orchids over a dotted fill in the Lamongan Sendang coastal style, and dark rubber flip-flops. A thin plain gold wedding ring on her right ring finger; no other jewelry, no sling. She carries herself quietly and modestly, often with her hands folded in front of her.
 ```
 
-**Deskripsi baku · Kasan**
+**Deskripsi baku: Kasan**
 
 ```
 Kasan, a 26-year-old Javanese farmer from a village in Lamongan, East Java, in the mid-1970s. Lean and wiry, sun-darkened brown skin, a square face with high cheekbones, a shy crooked smile, kind narrow eyes, short neat black hair with a side part and a thin moustache. He wears a faded white short-sleeved cotton shirt open over a white singlet, dark-grey cotton trousers rolled up to the shins, and rubber sandals; a faded blue-and-brown checked woven sarong is slung over one shoulder. He carries himself restlessly, weight on his toes, often glancing toward the horizon.
 ```
 
-**Deskripsi baku · Penjual Angsle**
+**Deskripsi baku: Penjual Angsle**
 
 ```
 Penjual Angsle, an elderly Javanese street vendor in late-1970s Surabaya, in his late sixties. Thin and slightly stooped, deeply wrinkled dark-brown skin, grey stubble, a gentle face with drooping eyelids and a few missing teeth, short white hair under a faded black peci (a brimless velvet cap). He wears a loose white singlet under an open, worn grey short-sleeved shirt, a maroon-and-green checked woven sarong tied at the waist over knee-length black shorts, and dark rubber flip-flops. His wares hang from a bamboo shoulder pole (pikulan): at one end a steaming aluminium pot on a small clay charcoal stove, at the other a small wooden cabinet with stacked white enamel bowls and spoons. He moves slowly and quietly, with an unhurried, kindly patience.
@@ -154,7 +154,7 @@ Cara pakai: buat empat lembar karakter dulu dan simpan dengan namanya: `Sumirah`
 
 ### Lembar karakter
 
-**Lembar karakter · Sumirah**
+**Lembar karakter: Sumirah**
 
 ```
 Character reference sheet of Sumirah.
@@ -167,7 +167,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Sumirah Muda**
+**Lembar karakter: Sumirah Muda**
 
 ```
 Character reference sheet of Sumirah Muda.
@@ -181,7 +181,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Kasan**
+**Lembar karakter: Kasan**
 
 ```
 Character reference sheet of Kasan.
@@ -194,7 +194,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Penjual Angsle**
+**Lembar karakter: Penjual Angsle**
 
 ```
 Character reference sheet of Penjual Angsle.
@@ -209,7 +209,7 @@ Aspect ratio: 9:16
 
 ### Babak 1
 
-**Adegan 1 · Narasi (0:00–0:10):** Satu jam itu tiga ribu enam ratus detik. Malam ini, di emper toko yang basah, kamu akan merasakan setiap detiknya.
+**Narasi adegan 1 (0:00–0:10):** Satu jam itu tiga ribu enam ratus detik. Malam ini, di emper toko yang basah, kamu akan merasakan setiap detiknya.
 
 ```
 Same character as the Sumirah reference image.
@@ -223,7 +223,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 1:** Hook; tetes air, pantulan lampu, dan tangis bayi membuat malam basah terasa hidup sejak detik pertama. Durasi: adegan ±10 dtk, klip 8 dtk; frame terakhir ditahan ±2 dtk.
+**Gerak klip adegan 1:** Hook; tetes air, pantulan lampu, dan tangis bayi membuat malam basah terasa hidup sejak detik pertama. Durasi: adegan ±10 dtk, klip 8 dtk; frame terakhir ditahan ±2 dtk.
 
 ```
 Raindrops drip steadily from the edge of the awning and ripple the puddles; the yellow street-lamp reflection shimmers on the wet tiles. Sumirah rocks the baby gently and pulls the cloth a little tighter, bowing her head lower; loose strands of her hair stir in the wind. Static camera with a very slow push-in.
@@ -231,7 +231,7 @@ An 8-second clip: slow, continuous motion, with the key movement in the first 2 
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 2 · Narasi (0:10–0:20):** Umurmu dua puluh lima. Tapi setiap orang yang lewat melihat perempuan tua. Ada yang memanggilmu "Mbok", lalu berlalu tanpa menoleh.
+**Narasi adegan 2 (0:10–0:20):** Umurmu dua puluh lima. Tapi setiap orang yang lewat melihat perempuan tua. Ada yang memanggilmu "Mbok", lalu berlalu tanpa menoleh.
 
 ```
 Same character as the Sumirah reference image.
@@ -245,7 +245,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:30):** Baju di badanmu satu-satunya. Sandalmu tinggal separuh. Di ujung jalan, seekor anjing melolong... dan angin selepas hujan menembus kainmu.
+**Narasi adegan 3 (0:20–0:30):** Baju di badanmu satu-satunya. Sandalmu tinggal separuh. Di ujung jalan, seekor anjing melolong... dan angin selepas hujan menembus kainmu.
 
 ```
 Same character as the Sumirah reference image.
@@ -259,7 +259,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 3:** Momen suasana; anjing melolong di kejauhan dan angin yang menembus kain. Durasi: adegan ±10 dtk, klip 8 dtk; frame terakhir ditahan ±2 dtk.
+**Gerak klip adegan 3:** Momen suasana; anjing melolong di kejauhan dan angin yang menembus kain. Durasi: adegan ±10 dtk, klip 8 dtk; frame terakhir ditahan ±2 dtk.
 
 ```
 Far down the street, the stray dog raises its head a little higher as it howls, and a scrap of paper tumbles along the gutter in the wind. Sumirah's right hand slowly finishes tucking the cream cloth around the bundle, and the frayed sleeve and loose strands of her hair stir in the wind. Static camera.
@@ -269,7 +269,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ### Babak 2
 
-**Adegan 4 · Narasi (0:30–0:41):** Pukul dua lewat seperempat, dingin membawamu pulang. Lamongan, tiga tahun lalu. Kamu menikah dengan Kasan, di halaman rumah berdinding bambu.
+**Narasi adegan 4 (0:30–0:41):** Pukul dua lewat seperempat, dingin membawamu pulang. Lamongan, tiga tahun lalu. Kamu menikah dengan Kasan, di halaman rumah berdinding bambu.
 
 ```
 Same character as the Sumirah Muda reference image.
@@ -284,7 +284,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:51):** Sawah di desamu kering saat kemarau, tenggelam saat hujan. Kasan bilang, di pelabuhan Surabaya ada pekerjaan. Ia berjanji akan menjemputmu.
+**Narasi adegan 5 (0:41–0:51):** Sawah di desamu kering saat kemarau, tenggelam saat hujan. Kasan bilang, di pelabuhan Surabaya ada pekerjaan. Ia berjanji akan menjemputmu.
 
 ```
 Same character as the Kasan reference image.
@@ -300,7 +300,7 @@ Aspect ratio: 9:16
 
 ### Babak 3
 
-**Adegan 6 · Narasi (0:51–1:01):** Pukul setengah tiga, bayimu merengek. Kamu ingat pagi Kasan menumpang truk ke kota. Saat itu, di perutmu sudah ada anak kalian.
+**Narasi adegan 6 (0:51–1:01):** Pukul setengah tiga, bayimu merengek. Kamu ingat pagi Kasan menumpang truk ke kota. Saat itu, di perutmu sudah ada anak kalian.
 
 ```
 Same character as the Kasan reference image.
@@ -315,7 +315,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:01–1:10):** Mula-mula ada kabar, dititipkan orang sekampung. Lalu datang satu surat pendek, tulisannya miring-miring. Lalu tidak ada apa-apa lagi.
+**Narasi adegan 7 (1:01–1:10):** Mula-mula ada kabar, dititipkan orang sekampung. Lalu datang satu surat pendek, tulisannya miring-miring. Lalu tidak ada apa-apa lagi.
 
 ```
 Same character as the Sumirah Muda reference image.
@@ -328,7 +328,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:10–1:21):** Kamu menyusul ke Surabaya dengan perut besar. Di pelabuhan, kamu bertanya pada setiap kuli. Tak seorang pun kenal nama Kasan.
+**Narasi adegan 8 (1:10–1:21):** Kamu menyusul ke Surabaya dengan perut besar. Di pelabuhan, kamu bertanya pada setiap kuli. Tak seorang pun kenal nama Kasan.
 
 ```
 Same character as the Sumirah Muda reference image.
@@ -344,7 +344,7 @@ Aspect ratio: 9:16
 
 ### Babak 4
 
-**Adegan 9 · Narasi (1:21–1:30):** Pukul tiga kurang seperempat. Anakmu lahir di kamar sewaan, di sebuah kampung. Kamu mencuci baju orang untuk membayarnya.
+**Narasi adegan 9 (1:21–1:30):** Pukul tiga kurang seperempat. Anakmu lahir di kamar sewaan, di sebuah kampung. Kamu mencuci baju orang untuk membayarnya.
 
 ```
 Same character as the Sumirah Muda reference image.
@@ -357,7 +357,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:30–1:39):** Tapi cucian makin sepi, sewa makin menunggak. Sebulan lalu, kamu keluar membawa satu buntelan... dan bayimu.
+**Narasi adegan 10 (1:30–1:39):** Tapi cucian makin sepi, sewa makin menunggak. Sebulan lalu, kamu keluar membawa satu buntelan... dan bayimu.
 
 ```
 Same character as the Sumirah Muda reference image.
@@ -370,7 +370,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:39–1:50):** Kini kamu di emper ini. Di balik kaca, baju bayi merah jambu. Kacanya setipis jari... tapi baju itu lebih jauh dari bulan.
+**Narasi adegan 11 (1:39–1:50):** Kini kamu di emper ini. Di balik kaca, baju bayi merah jambu. Kacanya setipis jari... tapi baju itu lebih jauh dari bulan.
 
 ```
 Same character as the Sumirah reference image.
@@ -385,7 +385,7 @@ Aspect ratio: 9:16
 
 ### Babak 5
 
-**Adegan 12 · Narasi (1:50–1:59):** Lalu kamu sadar: tangis di dadamu sudah lama berhenti. Kamu menepuk pipinya yang dingin. Sekali. Dua kali.
+**Narasi adegan 12 (1:50–1:59):** Lalu kamu sadar: tangis di dadamu sudah lama berhenti. Kamu menepuk pipinya yang dingin. Sekali. Dua kali.
 
 ```
 Same character as the Sumirah reference image.
@@ -398,7 +398,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:59–2:08):** Ia menggeliat... lalu menangis lagi. Belum pernah kamu sebahagia itu mendengar anakmu menangis.
+**Narasi adegan 13 (1:59–2:08):** Ia menggeliat... lalu menangis lagi. Belum pernah kamu sebahagia itu mendengar anakmu menangis.
 
 ```
 Same character as the Sumirah reference image.
@@ -411,7 +411,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:08–2:16):** Kamu menengadah. Gusti, aku tidak minta rumah. Cukup jangan biarkan anak ini kedinginan... seperti ibunya.
+**Narasi adegan 14 (2:08–2:16):** Kamu menengadah. Gusti, aku tidak minta rumah. Cukup jangan biarkan anak ini kedinginan... seperti ibunya.
 
 ```
 Same character as the Sumirah reference image.
@@ -426,7 +426,7 @@ Aspect ratio: 9:16
 
 ### Babak 6
 
-**Adegan 15 · Narasi (2:16–2:25):** Lalu terdengar pikulan berderit, dan uap hangat dari panci. Lelaki tua penjual angsle, pulang larut, berhenti di depanmu.
+**Narasi adegan 15 (2:16–2:25):** Lalu terdengar pikulan berderit, dan uap hangat dari panci. Lelaki tua penjual angsle, pulang larut, berhenti di depanmu.
 
 ```
 Same character as the Penjual Angsle reference image.
@@ -440,7 +440,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 15:** Titik balik ke kehangatan; uap panci dan bara tungku adalah cahaya hangat pertama sesudah babak yang gelap. Durasi: adegan ±9 dtk, klip 8 dtk; frame terakhir ditahan ±1 dtk.
+**Gerak klip adegan 15:** Titik balik ke kehangatan; uap panci dan bara tungku adalah cahaya hangat pertama sesudah babak yang gelap. Durasi: adegan ±9 dtk, klip 8 dtk; frame terakhir ditahan ±1 dtk.
 
 ```
 Steam curls up from the pot and the charcoal stove glows and flickers. The old vendor slowly lowers the shoulder pole the last few centimetres and tilts his head toward the baby, while Sumirah draws the baby slightly closer to her chest. Very slow camera push-in.
@@ -448,7 +448,7 @@ An 8-second clip: slow, continuous motion, with the key movement in the first 2 
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 16 · Narasi (2:25–2:35):** Tanpa bertanya, ia melepas sarungnya dan menyelimutkannya ke tubuh anakmu. Lalu semangkuk angsle hangat... dan ia pergi.
+**Narasi adegan 16 (2:25–2:35):** Tanpa bertanya, ia melepas sarungnya dan menyelimutkannya ke tubuh anakmu. Lalu semangkuk angsle hangat... dan ia pergi.
 
 ```
 Same character as the Sumirah reference image.
@@ -462,7 +462,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:35–2:44):** Tiga ribu enam ratus detik sudah lewat. Kamu memang tidak minta rumah. Malam itu, doamu dijawab dengan sehelai sarung.
+**Narasi adegan 17 (2:35–2:44):** Tiga ribu enam ratus detik sudah lewat. Kamu memang tidak minta rumah. Malam itu, doamu dijawab dengan sehelai sarung.
 
 ```
 Same character as the Sumirah reference image.
@@ -475,7 +475,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 17:** Penutup; uap tipis dan siluet yang menjauh memberi akhir yang tenang, berlanjut di bawah kartu Ulikan. Durasi: adegan ±12,5 dtk (9 dtk + 3,5 dtk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±4,5 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
+**Gerak klip adegan 17:** Penutup; uap tipis dan siluet yang menjauh memberi akhir yang tenang, berlanjut di bawah kartu Ulikan. Durasi: adegan ±12,5 dtk (9 dtk + 3,5 dtk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±4,5 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
 
 ```
 A thin curl of steam rises slowly from the bowl, the lamp reflections tremble softly in the puddles, and a light breeze stirs a few loose strands of her hair. Far down the street, the small silhouette of the vendor drifts slightly further into the dark. Very slow, steady camera pull-back.
@@ -580,9 +580,9 @@ Tiga cue mengikuti perubahan suasana; sambung di editor dengan crossfade 1–2 d
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Emper toko | 1 | 0:35 | Dingin, sepi, getir |
-| 2 · Kenangan | 2–4 | 1:25 | Hangat lalu memudar, sedih |
-| 3 · Sehelai sarung | 5–6 | 1:00 | Tegang, hening, lalu hangat kecil |
+| 1: Emper toko | 1 | 0:35 | Dingin, sepi, getir |
+| 2: Kenangan | 2–4 | 1:25 | Hangat lalu memudar, sedih |
+| 3: Sehelai sarung | 5–6 | 1:00 | Tegang, hening, lalu hangat kecil |
 
 **Cue 1**
 

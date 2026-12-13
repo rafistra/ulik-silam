@@ -2,7 +2,7 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-13 · 94 proyek
+Diperbarui: 2026-12-13, 94 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
@@ -20,8 +20,8 @@ Diperbarui: 2026-12-13 · 94 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| narasi-inggit-garnasih-part-2 | Harga yang Inggit Bayar karena Ikut Soekarno Dibuang (Part 2) | Narasi · pencerita · Part 2 dari 3 | Sejarah | - | - | - |
-| narasi-inggit-garnasih-part-3 | Surat Bertanda Tangan Hatta untuk Inggit dan Soekarno (Part 3) | Narasi · pencerita · Part 3 dari 3 | Sejarah | - | - | - |
+| narasi-inggit-garnasih-part-2 | Harga yang Inggit Bayar karena Ikut Soekarno Dibuang (Part 2) | Narasi, pencerita, Part 2 dari 3 | Sejarah | - | - | - |
+| narasi-inggit-garnasih-part-3 | Surat Bertanda Tangan Hatta untuk Inggit dan Soekarno (Part 3) | Narasi, pencerita, Part 3 dari 3 | Sejarah | - | - | - |
 | pov-awak-benares-tambora | POV: Kamu Awak Kapal Inggris saat Tambora Meletus 1815 | POV | Sejarah | - | - | - |
 | pov-awak-jung-pati-unus | POV: Kamu Awak Jung Pati Unus di Malaka 1513 | POV | Sejarah | - | - | - |
 | pov-awak-macan-tutul-laut-aru | POV: Kamu Awak Kapal Macan Tutul di Laut Aru | POV | Sejarah | - | - | - |
@@ -55,8 +55,8 @@ Diperbarui: 2026-12-13 · 94 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan · 5 bagian | 2026-12-10 | - | - |
-| narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi · pencerita · Part 1 dari 3 | Sejarah | - | - | - |
+| gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
+| narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi, pencerita, Part 1 dari 3 | Sejarah | - | - | - |
 
 ### Tayang
 
@@ -127,19 +127,19 @@ Diperbarui: 2026-12-13 · 94 proyek
 
 | Seri | Jenis | Template | Episode berproyek | Status |
 | --- | --- | --- | --- | --- |
-| Kos Putri (`seri/kos-putri`) | Urban Legend | A · Aturan | 1 dari 3 | berjalan |
-| Tali Pocong (`seri/tali-pocong`) | Legenda | F · Benda berpindah | 1, 2, 3 dari 3 | berjalan |
+| Kos Putri (`seri/kos-putri`) | Urban Legend | A: Aturan | 1 dari 3 | berjalan |
+| Tali Pocong (`seri/tali-pocong`) | Legenda | F: Benda berpindah | 1, 2, 3 dari 3 | berjalan |
 
 ### Bank ide
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| malam-kos-putri-1-kamar | Kamar Nomor Tujuh | Narasi | Kos Putri · Ep 1/3 | - | - | - |
+| malam-kos-putri-1-kamar | Kamar Nomor Tujuh | Narasi | Kos Putri: Ep 1/3 | - | - | - |
 
 ### Tayang
 
 | Proyek | Judul | Format | Seri | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| malam-tali-pocong-1-makam | Yang Hilang dari Makam | Narasi | Tali Pocong · Ep 1/3 | 2026-12-01 | - | - |
-| malam-tali-pocong-2-bungkusan | Bungkusan Titipan | Narasi | Tali Pocong · Ep 2/3 | - | - | - |
-| malam-tali-pocong-3-pintu | Pintu Rumah Sendiri | Narasi | Tali Pocong · Ep 3/3 | - | - | - |
+| malam-tali-pocong-1-makam | Yang Hilang dari Makam | Narasi | Tali Pocong: Ep 1/3 | 2026-12-01 | - | - |
+| malam-tali-pocong-2-bungkusan | Bungkusan Titipan | Narasi | Tali Pocong: Ep 2/3 | - | - | - |
+| malam-tali-pocong-3-pintu | Pintu Rumah Sendiri | Narasi | Tali Pocong: Ep 3/3 | - | - | - |

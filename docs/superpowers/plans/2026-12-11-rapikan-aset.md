@@ -77,7 +77,7 @@ Satu modul berkas, `rapikan.mjs`, mengurus pindai, rencana, terapkan, urungkan, 
   - `JENIS_GAMBAR`, `JENIS_KLIP`, `JENIS_AUDIO` (RegExp ekstensi, tidak peka huruf besar-kecil).
 
 - [ ] **Step 1: Tulis uji `daftarSlot` dengan konsep pov-7-hari yang diurai langsung** (`uraiKonsep(fs.readFileSync('proyek/pov-7-hari/KONSEP.md'))`, path dari akar repo):
-  - ada 17 slot adegan, `adegan-09` berlabel "Adegan 9 · …" dengan `teks` berisi visual;
+  - ada 17 slot adegan, `adegan-09` berlabel "Adegan 9, …" dengan `teks` berisi visual;
   - `cue-2` punya `dasarNama === 'cue-2-becak-bercat-baru'` dan `durasiPerkiraan === 85`;
   - `sfx-06` punya `dasarNama === 'sfx-06-tangis-bayi-lemah'` dan `teks` memuat `'A baby crying weakly'`;
   - ada slot `lembar-sumirah` dan `sampul`;

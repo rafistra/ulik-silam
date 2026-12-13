@@ -1,6 +1,6 @@
 # Konsep Video POV: Pemukul Kentongan Gagatan
 
-Nov 2, 2026 · @Rafi
+Nov 2, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -20,7 +20,7 @@ Nov 2, 2026 · @Rafi
 | Dipilih karena | Dari brainstorming: Wonosegoro, Jaragan, Repaking, dan Pengkol hampir tak punya catatan sejarah, sedangkan riset Karanggede menemukan Gagatan (Wonosegoro) dan Prawirodigdoyo. Alur A (tiga pukulan) dan akhir epilog patung disetujui Rafi. |
 | Asumsi | "Kamu" pemukul kentongan (supaya pola pukulan datang dari tangan "kamu"); durasi default 3:00; Diponegoro tidak tampil (kehadirannya saat wafat hanya tutur); perempuan perawat tidak dinamai di layar. |
 | Catatan sumber | Kisah Prawirodigdoyo bersumber dari tutur Trah Gagatan dan buku lokal Suwarno Adinoto, Sawung Gagatan (1985), lewat Solopos dan blog; belum ditemukan di sumber akademik. Bagian tutur ditandai di narasi. |
-| Versi | v1 · 2026-11-02 |
+| Versi | v1, 2026-11-02 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -59,13 +59,13 @@ Prawirodigdoyo is Raden Tumenggung Prawirodigdoyo, the Javanese district chief (
 
 ### Tangan baku "kamu" (bidikan A)
 
-**Tangan baku · Babak 1–3**
+**Tangan baku babak 1–3**
 
 ```
 Young farmer's hands with warm brown skin, thick calluses across the palms, short blunt nails with soil in the cracks, forearms bare where the sleeves of a faded dark indigo cotton jacket are rolled to the elbow, no rings or bracelets.
 ```
 
-**Tangan baku · Babak 4–6**
+**Tangan baku babak 4–6**
 
 ```
 Young farmer's hands with warm brown skin, thick calluses across the palms, short broken nails, knuckles scraped and smudged with soot and dried mud, forearms bare where the torn, dirt-stained sleeves of a faded dark indigo cotton jacket are rolled to the elbow, no rings or bracelets.
@@ -179,7 +179,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama tokohnya. Ungga
 
 ### Lembar karakter
 
-**Lembar karakter · Pemukul Kentongan**
+**Lembar karakter: Pemukul Kentongan**
 
 ```
 Character reference sheet of Pemukul Kentongan.
@@ -193,7 +193,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Prawirodigdoyo**
+**Lembar karakter: Prawirodigdoyo**
 
 ```
 Character reference sheet of Prawirodigdoyo.
@@ -209,7 +209,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Pukulan pertama
 
-**Adegan 1 · Narasi (0:00–0:09):** Di tanganmu ada pemukul kentongan paling keramat di Gagatan. Satu pukulan saja, dan semua orang tahu artinya.
+**Narasi adegan 1 (0:00–0:09):** Di tanganmu ada pemukul kentongan paling keramat di Gagatan. Satu pukulan saja, dan semua orang tahu artinya.
 
 ```
 The viewer is Pemukul Kentongan: the hands and forearms in the foreground match the first-person panel of the Pemukul Kentongan reference image.
@@ -223,7 +223,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:18):** Kabar itu datang bersama debu dari arah selatan. Di Tegalrejo, Pangeran Diponegoro mengangkat senjata melawan Belanda. Perang telah pecah.
+**Narasi adegan 2 (0:09–0:18):** Kabar itu datang bersama debu dari arah selatan. Di Tegalrejo, Pangeran Diponegoro mengangkat senjata melawan Belanda. Perang telah pecah.
 
 ```
 Same character as the Pemukul Kentongan reference image.
@@ -237,7 +237,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:29):** Kamu memukulnya sekali. Konon, kentongan ini pemberian Kyai Gunung Merbabu, dan suaranya terdengar sampai ke dukuh-dukuh terjauh. Satu pukulan berarti siaga.
+**Narasi adegan 3 (0:18–0:29):** Kamu memukulnya sekali. Konon, kentongan ini pemberian Kyai Gunung Merbabu, dan suaranya terdengar sampai ke dukuh-dukuh terjauh. Satu pukulan berarti siaga.
 
 ```
 The viewer is Pemukul Kentongan: the hands and forearms in the foreground match the first-person panel of the Pemukul Kentongan reference image.
@@ -253,7 +253,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Pukulan kedua
 
-**Adegan 4 · Narasi (0:29–0:38):** Junjunganmu, Raden Tumenggung Prawirodigdoyo, adalah wedana Gagatan di bawah Keraton Surakarta. Dan Surakarta terikat perjanjian dengan Belanda.
+**Narasi adegan 4 (0:29–0:38):** Junjunganmu, Raden Tumenggung Prawirodigdoyo, adalah wedana Gagatan di bawah Keraton Surakarta. Dan Surakarta terikat perjanjian dengan Belanda.
 
 ```
 Same character as the Prawirodigdoyo reference image.
@@ -267,7 +267,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:38–0:46):** Tapi kabarnya, Sunan sendiri diam-diam merestui Diponegoro. Malam itu, junjunganmu memilih. Gagatan berdiri di pihak sang Pangeran.
+**Narasi adegan 5 (0:38–0:46):** Tapi kabarnya, Sunan sendiri diam-diam merestui Diponegoro. Malam itu, junjunganmu memilih. Gagatan berdiri di pihak sang Pangeran.
 
 ```
 Same character as the Prawirodigdoyo reference image.
@@ -282,7 +282,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:46–0:57):** Kamu memukul kentongan dua kali. Semua orang dibangunkan. Pelita menyala di setiap rumah, dan malam itu tak ada yang tidur.
+**Narasi adegan 6 (0:46–0:57):** Kamu memukul kentongan dua kali. Semua orang dibangunkan. Pelita menyala di setiap rumah, dan malam itu tak ada yang tidur.
 
 ```
 The viewer is Pemukul Kentongan: the hands and forearms in the foreground match the first-person panel of the Pemukul Kentongan reference image.
@@ -298,7 +298,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Pukulan ketiga
 
-**Adegan 7 · Narasi (0:57–1:06):** Lalu tiga pukulan, keras dan cepat. Semua lelaki datang ke Gagatan dengan senjata di tangan: tombak, pedang, dan bandil.
+**Narasi adegan 7 (0:57–1:06):** Lalu tiga pukulan, keras dan cepat. Semua lelaki datang ke Gagatan dengan senjata di tangan: tombak, pedang, dan bandil.
 
 ```
 The viewer is Pemukul Kentongan: the hands and forearms in the foreground match the first-person panel of the Pemukul Kentongan reference image.
@@ -312,7 +312,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:06–1:15):** Menurut tutur Gagatan, pasukannya ribuan orang, dengan empat pucuk meriam. Dan junjunganmu memimpin mereka dari atas kudanya.
+**Narasi adegan 8 (1:06–1:15):** Menurut tutur Gagatan, pasukannya ribuan orang, dengan empat pucuk meriam. Dan junjunganmu memimpin mereka dari atas kudanya.
 
 ```
 Same character as the Prawirodigdoyo reference image.
@@ -326,7 +326,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:15–1:24):** Kamu menitipkan pemukul kentongan pada lelaki tua penjaga gardu. Kali ini, tanganmu tidak memukul kentongan. Tanganmu menggenggam tombak.
+**Narasi adegan 9 (1:15–1:24):** Kamu menitipkan pemukul kentongan pada lelaki tua penjaga gardu. Kali ini, tanganmu tidak memukul kentongan. Tanganmu menggenggam tombak.
 
 ```
 The viewer is Pemukul Kentongan: the hands and forearms in the foreground match the first-person panel of the Pemukul Kentongan reference image.
@@ -342,7 +342,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Klengkong
 
-**Adegan 10 · Narasi (1:24–1:35):** Dua tahun perang berlalu, dan banyak kawanmu tak pulang. Menurut tutur, di Klengkong, pasukan Gagatan bertemu pasukan Belanda. Lalu meriam menyalak!
+**Narasi adegan 10 (1:24–1:35):** Dua tahun perang berlalu, dan banyak kawanmu tak pulang. Menurut tutur, di Klengkong, pasukan Gagatan bertemu pasukan Belanda. Lalu meriam menyalak!
 
 ```
 Same character as the Prawirodigdoyo reference image.
@@ -356,7 +356,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:35–1:45):** Peluru meriam menghantam di dekat junjunganmu. Ia terlempar dari kudanya. Tubuhnya utuh, tapi ia tak bisa bangkit lagi.
+**Narasi adegan 11 (1:35–1:45):** Peluru meriam menghantam di dekat junjunganmu. Ia terlempar dari kudanya. Tubuhnya utuh, tapi ia tak bisa bangkit lagi.
 
 ```
 The viewer is Pemukul Kentongan: the hands and forearms in the foreground match the first-person panel of the Pemukul Kentongan reference image.
@@ -372,7 +372,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Lima belas hari
 
-**Adegan 12 · Narasi (1:45–1:54):** Kalian menggotongnya ke Kedung Gubah, jauh dari medan perang. Seorang perempuan merawatnya siang dan malam. Lima belas hari lamanya.
+**Narasi adegan 12 (1:45–1:54):** Kalian menggotongnya ke Kedung Gubah, jauh dari medan perang. Seorang perempuan merawatnya siang dan malam. Lima belas hari lamanya.
 
 ```
 Same character as the Prawirodigdoyo reference image.
@@ -387,7 +387,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:54–2:03):** Suatu malam, ia meminta dimakamkan di dekat gurunya, di Blunyah Gede. Kamu mengangguk pelan, tak sanggup berkata apa-apa.
+**Narasi adegan 13 (1:54–2:03):** Suatu malam, ia meminta dimakamkan di dekat gurunya, di Blunyah Gede. Kamu mengangguk pelan, tak sanggup berkata apa-apa.
 
 ```
 The viewer is Pemukul Kentongan: the hands and forearms in the foreground match the first-person panel of the Pemukul Kentongan reference image.
@@ -401,7 +401,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:03–2:12):** Menurut tutur Gagatan, ia wafat 30 November 1827. Pelita di sisinya padam pelan...
+**Narasi adegan 14 (2:03–2:12):** Menurut tutur Gagatan, ia wafat 30 November 1827. Pelita di sisinya padam pelan...
 
 ```
 Same character as the Prawirodigdoyo reference image.
@@ -418,7 +418,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Kentongan terakhir
 
-**Adegan 15 · Narasi (2:12–2:21):** Kamu pulang ke Gagatan. Untuk terakhir kalinya, kamu memukul kentongan itu. Sekali saja. Bukan untuk perang.
+**Narasi adegan 15 (2:12–2:21):** Kamu pulang ke Gagatan. Untuk terakhir kalinya, kamu memukul kentongan itu. Sekali saja. Bukan untuk perang.
 
 ```
 The viewer is Pemukul Kentongan: the hands and forearms in the foreground match the first-person panel of the Pemukul Kentongan reference image.
@@ -432,7 +432,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:21–2:30):** Hampir dua abad kemudian, patung penunggang kuda bersorban berdiri di perempatan Karanggede. Banyak yang lewat mengira itu Diponegoro.
+**Narasi adegan 16 (2:21–2:30):** Hampir dua abad kemudian, patung penunggang kuda bersorban berdiri di perempatan Karanggede. Banyak yang lewat mengira itu Diponegoro.
 
 ```
 Wide shot at eye level of a small roundabout at a present-day four-way crossroads in Karanggede, a small market town in Boyolali, Central Java, on a bright afternoon under a blue sky with drifting white clouds and many power lines strung overhead.
@@ -446,7 +446,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:30–2:40):** Padahal itu junjunganmu. Raden Tumenggung Prawirodigdoyo, dari Gagatan. Lelaki yang dulu kamu ikuti ke medan perang, dengan tiga pukulan kentongan.
+**Narasi adegan 17 (2:30–2:40):** Padahal itu junjunganmu. Raden Tumenggung Prawirodigdoyo, dari Gagatan. Lelaki yang dulu kamu ikuti ke medan perang, dengan tiga pukulan kentongan.
 
 ```
 Low-angle medium shot looking up at the same statue at the Karanggede roundabout against a hazy late-afternoon sky criss-crossed by power lines, the low sun behind it rimming the white turban, the billowing white shawl and the raised wavy kris with gold.
@@ -555,9 +555,9 @@ Karakter: 473
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Gagatan | 1–3 | 1:30 | Gamelan desa yang menunggu, lalu makin mendesak menjelang berangkat |
-| 2 · Klengkong | 4 | 0:30 | Tabuhan perang yang kacau, dentum rendah |
-| 3 · Kentongan terakhir | 5–6 | 1:00 | Duka sunyi, lalu hangat dan reflektif di epilog |
+| 1: Gagatan | 1–3 | 1:30 | Gamelan desa yang menunggu, lalu makin mendesak menjelang berangkat |
+| 2: Klengkong | 4 | 0:30 | Tabuhan perang yang kacau, dentum rendah |
+| 3: Kentongan terakhir | 5–6 | 1:00 | Duka sunyi, lalu hangat dan reflektif di epilog |
 
 **Cue 1**
 

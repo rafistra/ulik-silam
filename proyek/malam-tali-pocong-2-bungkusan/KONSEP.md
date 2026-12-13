@@ -1,6 +1,6 @@
 # Konsep Ulik Malam: Tali Pocong - Episode 2
 
-Nov 30, 2026 · @Rafi
+Nov 30, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Pak Jono menitipkan bungkusan kain kepada Darman, pengojek pangkalan, untuk dian
 | --- | --- |
 | Judul | Bungkusan Titipan |
 | Slug | malam-tali-pocong-2-bungkusan |
-| Versi | v1 · 2026-11-30 |
+| Versi | v1, 2026-11-30 |
 | Durasi | 1:15 maksimum, target ±1:10 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -23,14 +23,14 @@ Pak Jono menitipkan bungkusan kain kepada Darman, pengojek pangkalan, untuk dian
 | Kata kunci | Bungkusan |
 | Warna seri | Biru kelabu cahaya bulan di atas kabut tanah |
 | Motif bunyi | Lolong anjing bersahutan yang berpindah dari rumah ke rumah |
-| Template | F · Benda berpindah |
+| Template | F: Benda berpindah |
 | Latar | Desa rekaan di tepi hutan jati, Jawa Tengah, akhir 1990-an |
 
 **Premis:** Tali yang dicuri berpindah tangan untuk kedua kalinya, kepada orang yang tidak tahu apa yang ia bawa, dan yang mencarinya ikut pindah.
 
 Asumsi:
 
-- Episode 2 dari 3 (Template F · Benda berpindah): pemilik kedua tali adalah Darman, yang tidak tahu isi bungkusan sampai adegan terakhir.
+- Episode 2 dari 3 (Template F: Benda berpindah): pemilik kedua tali adalah Darman, yang tidak tahu isi bungkusan sampai adegan terakhir.
 - Malam kesembilan, dua malam setelah episode 1. Jarak ke malam ke-39 di episode 3 dijembatani di episode 3.
 - Penampakan sekilas: sosok putih jauh di jalan belakang, hanya terlihat di spion dan terpotong bingkai spion. Sunyi, tanpa jumpscare.
 - Mbok Jum (penumpang, penjual sayur pulang dari pasar) adalah figuran berdialog.
@@ -113,7 +113,7 @@ Aspect ratio: 9:16
 
 ### Lembar karakter
 
-**Lembar karakter · Darman**
+**Lembar karakter: Darman**
 
 ```
 Character reference sheet of Darman.
@@ -128,7 +128,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Titipan
 
-**Adegan 1 · Narasi (0:00–0:08):** Darman tidak pernah menolak titipan. Bayarannya selalu lebih besar... kalau isinya tidak boleh ditanya.
+**Narasi adegan 1 (0:00–0:08):** Darman tidak pernah menolak titipan. Bayarannya selalu lebih besar... kalau isinya tidak boleh ditanya.
 
 ```
 First-person view at a village motorcycle-taxi stand just before dawn in rural Central Java: a small bamboo shelter with a tin roof and a wooden bench, lit by a single bare pale bulb hanging from the roof. An old dark-blue underbone motorbike with no visible brand is parked in front; on its round left side mirror there is a small faint white smudge in one corner, like the mark of a cloth brushing past. Misty dirt road fading into darkness beyond.
@@ -139,7 +139,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:14):** Pak Jono: "Jangan dibuka. Antar besok pagi." Ia datang sebelum subuh, tanpa sarung, napasnya pendek.
+**Narasi adegan 2 (0:08–0:14):** Pak Jono: "Jangan dibuka. Antar besok pagi." Ia datang sebelum subuh, tanpa sarung, napasnya pendek.
 
 ```
 Same character as the Darman reference image.
@@ -151,7 +151,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:14–0:21):** Darman: "Isinya apa, Pak?" Pak Jono tidak menjawab. Ia sudah berjalan pergi, tanpa menoleh lagi.
+**Narasi adegan 3 (0:14–0:21):** Darman: "Isinya apa, Pak?" Pak Jono tidak menjawab. Ia sudah berjalan pergi, tanpa menoleh lagi.
 
 ```
 First-person view from the wooden bench of the bamboo shelter before dawn: in the foreground, Darman's right hand with dark tanned skin and a faded olive-green canvas sleeve holds a few folded banknotes. Beyond, the back of a stocky middle-aged man in a faded brown shirt walks quickly away down the misty dirt road, leaving the pale circle of the bulb's light.
@@ -164,7 +164,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Jalan jati
 
-**Adegan 4 · Narasi (0:21–0:27):** Malamnya, Darman mengantar penumpang terakhir lewat hutan jati.
+**Narasi adegan 4 (0:21–0:27):** Malamnya, Darman mengantar penumpang terakhir lewat hutan jati.
 
 ```
 First-person view at night from the seat of a moving old underbone motorbike: the headlight throws a pale yellowish beam down a narrow dirt road between tall dark teak trunks. A tightly tied brown cloth bundle hangs from the hook below the handlebars, swinging near the rider's knee in a faded olive-green canvas jacket.
@@ -175,7 +175,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:27–0:30):** -
+**Narasi adegan 5 (0:27–0:30):** -
 
 ```
 View looking back down a narrow dirt road through a teak forest at night, behind a motorbike: almost total darkness, only the faint dim pale glow of the motorbike's tail light touching the dust and the nearest teak trunks. No people and no creatures visible.
@@ -186,7 +186,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:30–0:37):** Lolongnya mengikuti, dari kampung ke kampung. Mbok Jum: "Mas, tadi ada yang ikut di belakang."
+**Narasi adegan 6 (0:30–0:37):** Lolongnya mengikuti, dari kampung ke kampung. Mbok Jum: "Mas, tadi ada yang ikut di belakang."
 
 ```
 Same character as the Darman reference image.
@@ -200,7 +200,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Spion
 
-**Adegan 7 · Narasi (0:37–0:40):** -
+**Narasi adegan 7 (0:37–0:40):** -
 
 ```
 A dark dirt road in the middle of a teak forest at night: an old underbone motorbike stands still, its headlight fading to darkness. Only cold moonlight falls between the large teak leaves onto drifting ground mist. No people visible other than the shape of the motorbike.
@@ -211,7 +211,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (0:40–0:50):** Darman tidak menoleh. Ia melirik spion... Ada yang berdiri jauh di belakang. Putih. Diam.
+**Narasi adegan 8 (0:40–0:50):** Darman tidak menoleh. Ia melirik spion... Ada yang berdiri jauh di belakang. Putih. Diam.
 
 ```
 Close-up of the round left side mirror of an old motorbike at night, a small faint white smudge in one corner of the glass. In the reflection, far down the dark road behind, a small pale white figure wrapped in cloth and tied at the top of the head stands perfectly still in a patch of moonlight between teak trunks, partly cut off by the edge of the mirror; creature only partially visible or in silhouette.
@@ -222,7 +222,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (0:50–0:56):** Mesinnya hidup di engkolan ketujuh. Darman pulang tanpa berhenti.
+**Narasi adegan 9 (0:50–0:56):** Mesinnya hidup di engkolan ketujuh. Darman pulang tanpa berhenti.
 
 ```
 Same character as the Darman reference image.
@@ -234,7 +234,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (0:56–1:09):** Lolong terakhir berhenti di depan rumahnya. Darman membuka bungkusan itu... Seutas tali kain putih. Masih berbau tanah.
+**Narasi adegan 10 (0:56–1:09):** Lolong terakhir berhenti di depan rumahnya. Darman membuka bungkusan itu... Seutas tali kain putih. Masih berbau tanah.
 
 ```
 First-person view inside a small wooden village house at night, looking down at a rough wooden table under a single bare bulb: a brown cloth bundle lies untied and open. Inside it rests one long strip of white cotton cloth tied in a simple knot, its ends stained with dark dry earth. Darman's hands with a faded olive-green canvas sleeve rest at the edge of the cloth.
@@ -245,7 +245,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Sampul · Adegan dasar:**
+**Sampul adegan dasar:**
 
 ```
 A rough wooden table in a dark village house at night under a single bare bulb, seen from a slightly low angle: a brown cloth bundle lies half open, and from inside it a single strip of white cotton cloth tied in a simple knot catches the cold light, its ends stained with dark earth. Behind the table, an open window shows a misty teak forest under moonlight. No people and no creature in the image.
@@ -323,8 +323,8 @@ Voice khusus Ulik Malam: perempuan atau pria dewasa bernada rendah dan tenang, t
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Titipan | 1–2 | 0:37 | Gelisah dan berjalan, turun ke nol sebelum lolong (adegan 5), masuk lagi tipis sampai Mbok Jum turun |
-| 2 · Spion | 3 | 0:32 | Diam sejak mesin mati, masuk sangat tipis setelah spion, berhenti mati saat bungkusan dibuka |
+| 1: Titipan | 1–2 | 0:37 | Gelisah dan berjalan, turun ke nol sebelum lolong (adegan 5), masuk lagi tipis sampai Mbok Jum turun |
+| 2: Spion | 3 | 0:32 | Diam sejak mesin mati, masuk sangat tipis setelah spion, berhenti mati saat bungkusan dibuka |
 
 Pengaturan: Custom, Instrumental. Musik turun ke nol satu detik sebelum adegan 5 dan adegan 7, tetap nol selama adegan 8 (spion), lalu masuk lagi pelan di adegan 9.
 
@@ -413,16 +413,16 @@ Episode 1 di playlist Tali Pocong.
 ```
 Nama seri: Tali Pocong
 Jenis cerita: Legenda | Pernyataan jenis: "Legenda Jawa: kepercayaan rakyat, bukan ajaran agama."
-Template: F · Benda berpindah | Jumlah episode: 3
+Template: F: Benda berpindah | Jumlah episode: 3
 Sudut pandang: Narator
 Latar: desa rekaan di tepi hutan jati, Jawa Tengah, akhir 1990-an
 Tokoh tetap: Bayu, Lastri, Pak Jono, Darman
 Aturan inti: setiap malam sesuatu berkeliling desa dan berhenti di rumah siapa pun yang memegang tali itu; tali harus kembali ke makam sebelum malam ke-40
 Warna suasana: biru kelabu cahaya bulan di atas kabut tanah | Benda pusat: seutas tali kain putih bersimpul | Motif bunyi: lolong anjing bersahutan yang berpindah dari rumah ke rumah
 Peta episode:
-  Episode 1 · Malam Ketujuh · kata kunci Makam · tali diambil saat Bayu tertidur · cliffhanger Jono pergi membawa bungkusan · detail tersembunyi laki-laki bersarung kotak-kotak di pemakaman · penampakan tanda
-  Episode 2 · Bungkusan Titipan · kata kunci Bungkusan · bungkusan dititipkan ke Darman · cliffhanger isi bungkusan · detail tersembunyi noda putih di spion · penampakan sekilas
-  Episode 3 · Ketukan di Rumah Sendiri · kata kunci Pintu · tali kembali ke rumah almarhum · penutup tali kembali ke makam · detail tersembunyi sandal almarhum menghadap keluar · penampakan jelas
+  Episode 1: Malam Ketujuh; kata kunci Makam; tali diambil saat Bayu tertidur; cliffhanger Jono pergi membawa bungkusan; detail tersembunyi laki-laki bersarung kotak-kotak di pemakaman; penampakan tanda
+  Episode 2: Bungkusan Titipan; kata kunci Bungkusan; bungkusan dititipkan ke Darman; cliffhanger isi bungkusan; detail tersembunyi noda putih di spion; penampakan sekilas
+  Episode 3: Ketukan di Rumah Sendiri; kata kunci Pintu; tali kembali ke rumah almarhum; penutup tali kembali ke makam; detail tersembunyi sandal almarhum menghadap keluar; penampakan jelas
 Hindari: penggalian kubur yang diperlihatkan, jenazah dan wajah pocong dari dekat, mantra atau tata cara pesugihan, motif pencurian yang menuduh profesi atau kelompok, pocong melompat atau lucu, nama desa atau makam nyata, kaitan dengan isu viral pocong keliling 2026, motif batik parang
 ```
 

@@ -1,6 +1,6 @@
 # Konsep Video POV: Mohammad Yamin di Kongres Pemuda II
 
-Oct 27, 2026 · @Rafi
+Oct 27, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -19,7 +19,7 @@ Oct 27, 2026 · @Rafi
 | Benang merah | Secarik kertas: kosong di adegan 1, penuh tanda setuju di adegan 7, dan menjadi pertanyaan untuk penonton di adegan 9 |
 | Dipilih karena | Satu momen, satu benda, cocok untuk video di bawah 2 menit; momentum 28 Oktober |
 | Asumsi | Waktu tiap sesi (siang atau malam) tidak disebut di narasi karena sumber tidak seragam; Supratman dan rapat di Oost-Java Bioscoop tidak ditampilkan agar muat di bawah 1:30 dan tidak tumpang tindih dengan pov-supratman-sumpah-pemuda; pembuka Ulik Silam dilewati saat produksi, jadi Waktu dimulai dari 0:00 |
-| Versi | v3 · 2026-10-27 |
+| Versi | v3, 2026-10-27 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -107,7 +107,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama tokohnya. Ungga
 
 ### Lembar karakter
 
-**Lembar karakter · Mohammad Yamin**
+**Lembar karakter: Mohammad Yamin**
 
 ```
 Character reference sheet of Mohammad Yamin. Mohammad Yamin, a young Minangkabau law student about twenty-five years old, secretary of the Second Youth Congress in Batavia, 1928. Slim build, medium height, light-brown skin, a full rounded face, thick dark eyebrows, alert dark eyes, clean-shaven, thick wavy black hair combed back from the forehead. Bareheaded. A single-breasted dark charcoal wool lounge jacket over a white collared shirt and a plain dark tie, dark trousers, black leather shoes; a fountain pen clipped in the breast pocket and a folded slip of paper peeking out of it. His hands are slender and smooth, light-brown skin, neatly trimmed nails, a small ink stain on the right middle finger, no rings or watch; forearms covered by the sleeves of a dark charcoal wool lounge jacket, about one centimetre of white shirt cuff showing at each wrist. Leans forward eagerly when he listens, quick restless hands.
@@ -119,7 +119,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Soegondo**
+**Lembar karakter: Soegondo**
 
 ```
 Character reference sheet of Soegondo. Soegondo Djojopoespito, a Javanese law student in his early twenties and chairman of the Second Youth Congress, Batavia, 1928. Medium height with a compact, upright build; light brown skin; a broad face with a square jaw, straight nose and full lips; calm dark eyes under thick straight brows; clean-shaven, no glasses. Short black hair neatly trimmed, mostly hidden under a plain black velvet peci. A white cotton jas tutup with a high stand-up collar, five small brass buttons down the front and two lower patch pockets, over long dark trousers and black leather shoes. No jewelry; often holds a few folded sheets of paper or a pencil. Stands squarely and moves deliberately, as if weighing every word before he speaks.
@@ -133,7 +133,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Kertas kosong
 
-**Adegan 1 · Narasi (0:00–0:09):** Kamu Mohammad Yamin, dua puluh lima tahun, sekretaris Kongres Pemuda Kedua. Di sakumu, secarik kertas masih kosong.
+**Narasi adegan 1 (0:00–0:09):** Kamu Mohammad Yamin, dua puluh lima tahun, sekretaris Kongres Pemuda Kedua. Di sakumu, secarik kertas masih kosong.
 
 ```
 The viewer is Mohammad Yamin: the hands and forearms in the foreground match the first-person panel of the Mohammad Yamin reference image.
@@ -147,7 +147,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:17):** Di gedung Katholieke Jongenlingen Bond, kamu berpidato soal persatuan. Ironisnya, rapat-rapat ini kebanyakan masih berbahasa Belanda.
+**Narasi adegan 2 (0:09–0:17):** Di gedung Katholieke Jongenlingen Bond, kamu berpidato soal persatuan. Ironisnya, rapat-rapat ini kebanyakan masih berbahasa Belanda.
 
 ```
 Same character as the Mohammad Yamin reference image.
@@ -161,7 +161,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:25):** Polisi rahasia Belanda mencatat setiap kata. Saat seorang pembicara menyebut kemerdekaan, Soegondo memintanya memakai kata lain.
+**Narasi adegan 3 (0:17–0:25):** Polisi rahasia Belanda mencatat setiap kata. Saat seorang pembicara menyebut kemerdekaan, Soegondo memintanya memakai kata lain.
 
 ```
 Same character as the Soegondo reference image.
@@ -177,7 +177,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Secarik kertas
 
-**Adegan 4 · Narasi (0:25–0:34):** Esoknya, sesi terakhir digelar di Kramat 106. Sunario sedang berpidato. Kamu mengeluarkan kertas itu dan mulai menulis.
+**Narasi adegan 4 (0:25–0:34):** Esoknya, sesi terakhir digelar di Kramat 106. Sunario sedang berpidato. Kamu mengeluarkan kertas itu dan mulai menulis.
 
 ```
 The viewer is Mohammad Yamin: the hands and forearms in the foreground match the first-person panel of the Mohammad Yamin reference image.
@@ -192,7 +192,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:34–0:43):** Kamu menyodorkannya ke Soegondo, sambil berbisik bahwa kamu punya rumusan yang lebih elegan. Ia membaca, lalu menatapmu.
+**Narasi adegan 5 (0:34–0:43):** Kamu menyodorkannya ke Soegondo, sambil berbisik bahwa kamu punya rumusan yang lebih elegan. Ia membaca, lalu menatapmu.
 
 ```
 Same character as the Soegondo reference image.
@@ -207,7 +207,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:43–0:50):** Soegondo menulis: setuju. Amir Sjarifuddin juga. Kertas itu berpindah dari wakil ke wakil organisasi.
+**Narasi adegan 6 (0:43–0:50):** Soegondo menulis: setuju. Amir Sjarifuddin juga. Kertas itu berpindah dari wakil ke wakil organisasi.
 
 ```
 Same character as the Soegondo reference image.
@@ -221,7 +221,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:50–0:57):** Kertas itu kembali ke tanganmu... penuh tanda setuju.
+**Narasi adegan 7 (0:50–0:57):** Kertas itu kembali ke tanganmu... penuh tanda setuju.
 
 ```
 The viewer is Mohammad Yamin: the hands and forearms in the foreground match the first-person panel of the Mohammad Yamin reference image.
@@ -236,7 +236,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Bahasa persatuan
 
-**Adegan 8 · Narasi (0:57–1:06):** Soegondo membacakan putusan itu: satu tanah air, satu bangsa, dan bahasa persatuan, bahasa Indonesia. Lalu kamu menjelaskannya panjang lebar.
+**Narasi adegan 8 (0:57–1:06):** Soegondo membacakan putusan itu: satu tanah air, satu bangsa, dan bahasa persatuan, bahasa Indonesia. Lalu kamu menjelaskannya panjang lebar.
 
 ```
 Same character as the Soegondo reference image.
@@ -251,7 +251,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:06–1:19):** Malam itu, namanya masih putusan kongres. Hampir seabad kemudian, anak sekolah menghafalnya sebagai Sumpah Pemuda. Kalau kertas itu di tanganmu hari ini, apa yang kamu tulis?
+**Narasi adegan 9 (1:06–1:19):** Malam itu, namanya masih putusan kongres. Hampir seabad kemudian, anak sekolah menghafalnya sebagai Sumpah Pemuda. Kalau kertas itu di tanganmu hari ini, apa yang kamu tulis?
 
 ```
 The viewer is Mohammad Yamin: the hands and forearms in the foreground match the first-person panel of the Mohammad Yamin reference image.
@@ -322,9 +322,9 @@ Karakter: 366
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Aula yang diawasi | 1 | 0:30 | Ramai tertahan, waspada |
-| 2 · Secarik kertas | 2 | 0:40 | Sunyi dan intim, ketegangan kecil |
-| 3 · Putusan | 3 | 0:30 | Khidmat, hangat, terbuka di akhir |
+| 1: Aula yang diawasi | 1 | 0:30 | Ramai tertahan, waspada |
+| 2: Secarik kertas | 2 | 0:40 | Sunyi dan intim, ketegangan kecil |
+| 3: Putusan | 3 | 0:30 | Khidmat, hangat, terbuka di akhir |
 
 Pengaturan: Custom, Instrumental. Buat 2 sampai 4 variasi per cue, crossfade 1 sampai 2 detik, dan cek lisensi paket Suno sebelum monetisasi. Jangan memakai melodi Indonesia Raya.
 
@@ -472,8 +472,8 @@ Dramatisasi berdasarkan catatan sejarah. Sumber utama: Hukumonline; Wikipedia (Y
 
 ### Riwayat revisi
 
-- **v2 · 2026-10-27:** Soegondo disamakan dengan konsep pov-supratman-sumpah-pemuda (jas tutup putih, peci beludru, tanpa kumis); Yamin disamakan dengan cameo-nya di konsep itu (tanpa peci, jas gelap berdasi), jadi tangan baku dan semua prompt bidikan A ikut berubah; peserta tidak lagi berjas tutup putih. Naskah, durasi, dan nomor adegan tidak berubah.
-- **v3 · 2026-10-27:** Baris "Judul di layar sampul" ditambahkan di YouTube Shorts ("POV: Kamu Mohammad Yamin di Kongres Pemuda"), karena judul lengkap terpotong di sampul (maks. tiga baris); Batavia tetap tampil di baris latar sampul. Judul video, caption, dan narasi tidak berubah (permintaan Rafi saat produksi). Hanya sampul yang terpengaruh.
+- **v2, 2026-10-27:** Soegondo disamakan dengan konsep pov-supratman-sumpah-pemuda (jas tutup putih, peci beludru, tanpa kumis); Yamin disamakan dengan cameo-nya di konsep itu (tanpa peci, jas gelap berdasi), jadi tangan baku dan semua prompt bidikan A ikut berubah; peserta tidak lagi berjas tutup putih. Naskah, durasi, dan nomor adegan tidak berubah.
+- **v3, 2026-10-27:** Baris "Judul di layar sampul" ditambahkan di YouTube Shorts ("POV: Kamu Mohammad Yamin di Kongres Pemuda"), karena judul lengkap terpotong di sampul (maks. tiga baris); Batavia tetap tampil di baris latar sampul. Judul video, caption, dan narasi tidak berubah (permintaan Rafi saat produksi). Hanya sampul yang terpengaruh.
 
 ## Sumber
 

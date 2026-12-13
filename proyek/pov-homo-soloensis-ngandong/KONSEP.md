@@ -1,6 +1,6 @@
 # Konsep Video POV: Homo Soloensis di Tepi Bengawan Solo
 
-Nov 1, 2026 · @Rafi
+Nov 1, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -15,7 +15,7 @@ Seorang perempuan Homo erectus hidup bersama kawanan kecilnya di tepi Bengawan S
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Perempuan Homo erectus soloensis dewasa (fiktif), ±25 tahun, anggota kawanan kecil di tepi Bengawan Solo |
 | Jumlah ilustrasi | 18 (16 adegan + 2 lembar karakter: Perempuan Soloensis, Anak Soloensis) |
-| Versi | v1 · 2026-11-01 |
+| Versi | v1, 2026-11-01 |
 | Lapisan | Sejarah |
 | Latar | Ngandong, tepi Bengawan Solo |
 | Premis | Jenis manusia yang bertahan lebih dari sejuta tahun di Jawa meninggalkan jejak terakhirnya di satu tikungan sungai, dan "kamu" ada di sana tanpa tahu apa artinya. |
@@ -160,7 +160,7 @@ Buat dua lembar karakter lebih dulu dan simpan dengan nama tokohnya. Unggah lemb
 
 ### Lembar karakter
 
-**Lembar karakter · Perempuan Soloensis**
+**Lembar karakter: Perempuan Soloensis**
 
 ```
 Character reference sheet of Perempuan Soloensis.
@@ -173,7 +173,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Anak Soloensis**
+**Lembar karakter: Anak Soloensis**
 
 ```
 Character reference sheet of Anak Soloensis.
@@ -188,7 +188,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Padang
 
-**Adegan 1 · Narasi (0:00–0:08):** Lebih dari seratus ribu tahun lalu, di tepi Bengawan Solo... kamu memukul sebutir batu sampai tajam.
+**Narasi adegan 1 (0:00–0:08):** Lebih dari seratus ribu tahun lalu, di tepi Bengawan Solo... kamu memukul sebutir batu sampai tajam.
 
 ```
 The viewer is Perempuan Soloensis: the hands and forearms in the foreground match the first-person panel of the Perempuan Soloensis reference image.
@@ -202,7 +202,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:17):** Kawananmu kecil. Di seberang sungai, gajah purba merumput, dan kuda nil berendam di air yang keruh.
+**Narasi adegan 2 (0:08–0:17):** Kawananmu kecil. Di seberang sungai, gajah purba merumput, dan kuda nil berendam di air yang keruh.
 
 ```
 Same character as the Perempuan Soloensis reference image.
@@ -215,7 +215,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:28):** Anak kecil di kawananmu meniru caramu, memukul serpih batu yang tak lebih besar dari ibu jari. Jarinya terluka, tapi ia terus mencoba.
+**Narasi adegan 3 (0:17–0:28):** Anak kecil di kawananmu meniru caramu, memukul serpih batu yang tak lebih besar dari ibu jari. Jarinya terluka, tapi ia terus mencoba.
 
 ```
 The viewer is Perempuan Soloensis: the hands and forearms in the foreground match the first-person panel of the Perempuan Soloensis reference image.
@@ -232,7 +232,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Hutan
 
-**Adegan 4 · Narasi (0:28–0:37):** Hutan di sekeliling kalian makin rapat dan basah. Padang terbuka tempat kawananmu mencari makan, kini tinggal sepetak demi sepetak.
+**Narasi adegan 4 (0:28–0:37):** Hutan di sekeliling kalian makin rapat dan basah. Padang terbuka tempat kawananmu mencari makan, kini tinggal sepetak demi sepetak.
 
 ```
 Same character as the Perempuan Soloensis reference image.
@@ -245,7 +245,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:37–0:47):** Di lumpur tepi sungai, kamu menemukan jejak kaki yang besar dan dalam. Harimau... dan jejaknya masih baru.
+**Narasi adegan 5 (0:37–0:47):** Di lumpur tepi sungai, kamu menemukan jejak kaki yang besar dan dalam. Harimau... dan jejaknya masih baru.
 
 ```
 The viewer is Perempuan Soloensis: the hands and forearms in the foreground match the first-person panel of the Perempuan Soloensis reference image.
@@ -259,7 +259,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:47–0:56):** Kalian bertahan di tepi sungai. Di sini masih ada air, kerbau purba bertanduk lebar, dan rusa yang datang minum.
+**Narasi adegan 6 (0:47–0:56):** Kalian bertahan di tepi sungai. Di sini masih ada air, kerbau purba bertanduk lebar, dan rusa yang datang minum.
 
 ```
 Same character as the Perempuan Soloensis reference image.
@@ -274,7 +274,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Kemarau
 
-**Adegan 7 · Narasi (0:56–1:05):** Lalu datang kemarau panjang. Sungai menyusut, lumpur retak, dan binatang-binatang mulai mati satu per satu di tepian.
+**Narasi adegan 7 (0:56–1:05):** Lalu datang kemarau panjang. Sungai menyusut, lumpur retak, dan binatang-binatang mulai mati satu per satu di tepian.
 
 ```
 Same character as the Perempuan Soloensis reference image.
@@ -287,7 +287,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:05–1:15):** Kamu menggali lumpur dengan tangan, mencari air yang tersisa. Anak itu terus menempel di sisimu, terlalu lemah untuk menangis.
+**Narasi adegan 8 (1:05–1:15):** Kamu menggali lumpur dengan tangan, mencari air yang tersisa. Anak itu terus menempel di sisimu, terlalu lemah untuk menangis.
 
 ```
 The viewer is Perempuan Soloensis: the hands and forearms in the foreground match the first-person panel of the Perempuan Soloensis reference image.
@@ -302,7 +302,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:15–1:23):** Malam itu, kamu memeluk anak itu erat-erat. Jauh di hulu, langit mulai bergemuruh.
+**Narasi adegan 9 (1:15–1:23):** Malam itu, kamu memeluk anak itu erat-erat. Jauh di hulu, langit mulai bergemuruh.
 
 ```
 The viewer is Perempuan Soloensis: the hands and forearms in the foreground match the first-person panel of the Perempuan Soloensis reference image.
@@ -319,7 +319,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Banjir
 
-**Adegan 10 · Narasi (1:23–1:31):** Akhirnya hujan turun. Tapi bukan hujan biasa... deras, berhari-hari, tanpa henti, dari hulu yang jauh.
+**Narasi adegan 10 (1:23–1:31):** Akhirnya hujan turun. Tapi bukan hujan biasa... deras, berhari-hari, tanpa henti, dari hulu yang jauh.
 
 ```
 Same character as the Perempuan Soloensis reference image.
@@ -332,7 +332,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:31–1:40):** Air cokelat datang menggulung, membawa batang pohon, lumpur, dan bangkai. Tepian tempat kalian berlindung lenyap dalam sekejap.
+**Narasi adegan 11 (1:31–1:40):** Air cokelat datang menggulung, membawa batang pohon, lumpur, dan bangkai. Tepian tempat kalian berlindung lenyap dalam sekejap.
 
 ```
 Same character as the Perempuan Soloensis reference image.
@@ -346,7 +346,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:40–1:49):** Ketika air akhirnya surut, tikungan sungai itu sunyi. Lumpur dan pasir dari hulu menutup semuanya, lapis demi lapis.
+**Narasi adegan 12 (1:40–1:49):** Ketika air akhirnya surut, tikungan sungai itu sunyi. Lumpur dan pasir dari hulu menutup semuanya, lapis demi lapis.
 
 ```
 Medium-wide shot at eye level over the same river bend on a pale, still morning after the flood.
@@ -360,7 +360,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Epilog
 
-**Adegan 13 · Narasi (1:49–2:00):** Ribuan tahun berlalu. Bengawan Solo terus bergeser, dan endapan di tikungan itu kini tertinggal tinggi, sekitar dua puluh meter di atas air.
+**Narasi adegan 13 (1:49–2:00):** Ribuan tahun berlalu. Bengawan Solo terus bergeser, dan endapan di tikungan itu kini tertinggal tinggi, sekitar dua puluh meter di atas air.
 
 ```
 Wide shot from a low angle up a high, forested river terrace, its exposed edge showing layered bands of sand, gravel and clay, with the Solo River flowing far below.
@@ -372,7 +372,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:00–2:10):** Tahun 1931, seorang penggali bernama Samsi menemukan pecahan tengkorak di teras itu. Ia mencatatnya sebagai pecahan kepala harimau.
+**Narasi adegan 14 (2:00–2:10):** Tahun 1931, seorang penggali bernama Samsi menemukan pecahan tengkorak di teras itu. Ia mencatatnya sebagai pecahan kepala harimau.
 
 ```
 Medium shot at eye level inside a square excavation pit on a river terrace in a teak forest, midday light filtering through broad teak leaves.
@@ -384,7 +384,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:10–2:20):** Hampir sembilan puluh tahun kemudian, para ilmuwan menghitung umurnya... antara seratus delapan ribu dan seratus tujuh belas ribu tahun.
+**Narasi adegan 15 (2:10–2:20):** Hampir sembilan puluh tahun kemudian, para ilmuwan menghitung umurnya... antara seratus delapan ribu dan seratus tujuh belas ribu tahun.
 
 ```
 Medium close shot at eye level in a modern geochronology laboratory.
@@ -396,7 +396,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:20–2:31):** Jenismu menjelajah Jawa selama lebih dari satu juta tahun. Dan sampai hari ini... tak ada jejaknya yang lebih muda dari tepian ini.
+**Narasi adegan 16 (2:20–2:31):** Jenismu menjelajah Jawa selama lebih dari satu juta tahun. Dan sampai hari ini... tak ada jejaknya yang lebih muda dari tepian ini.
 
 ```
 Medium shot at eye level at dusk on top of the quiet Ngandong river terrace.
@@ -494,9 +494,9 @@ Karakter: 623
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Padang | 1–2 | 1:05 | Lapang dan purba, lalu menekan dan waspada |
-| 2 · Kemarau dan Banjir | 3–4 | 1:00 | Kering dan sunyi, berbisik, lalu dahsyat dan hampa |
-| 3 · Teras | 5 | 0:50 | Tenang, berjarak, lalu sedih dan menggantung |
+| 1: Padang | 1–2 | 1:05 | Lapang dan purba, lalu menekan dan waspada |
+| 2: Kemarau dan Banjir | 3–4 | 1:00 | Kering dan sunyi, berbisik, lalu dahsyat dan hampa |
+| 3: Teras | 5 | 0:50 | Tenang, berjarak, lalu sedih dan menggantung |
 
 **Cue 1**
 

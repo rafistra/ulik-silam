@@ -1,6 +1,6 @@
 # Konsep Video POV: Perpindahan Kayan Uma' Lekan dari Apau Kayan ke Miau Baru (Part 1)
 
-Nov 21, 2026 · @Rafi
+Nov 21, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -15,10 +15,10 @@ Part 1 dari 2: tahun 1960–1965, dari perdebatan di Apau Kayan, sumpah taring h
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
 | Jumlah ilustrasi | 13 ilustrasi Gemini + 1 adegan peta animasi (adegan 10, dengan prompt cadangan) + 2 lembar karakter (Amai Laway Ngau, Bo' Delinda') |
-| Versi | v3 · 2026-11-21 |
+| Versi | v3, 2026-11-21 |
 | Lapisan | Sejarah |
 | Latar | Apau Kayan, Kalimantan Timur |
-| Format | Narasi · pencerita · Part 1 dari 2 |
+| Format | Narasi, pencerita, Part 1 dari 2 |
 | Kadar dramatis | Terjaga (korban jiwa di sepanjang jalan; keturunan para perantau masih tinggal di Miau Baru) |
 | Premis | Sebuah semboyan menyebut perpindahan seberat langit dan bumi; orang Kayan Uma' Lekan tetap memikulnya, dan kehilangan orang di hampir setiap pemondokan. |
 | Adegan khusus | Adegan 10 = peta animasi (rute Apau Kayan ke Sungai Kelai). Datanya di bagian Peta animasi (kontrak v1.5); cadangan: ilustrasi dari prompt adegan 10 |
@@ -113,7 +113,7 @@ Narasi orang ketiga, satu tag emosi di awal setiap kalimat. Detail visual yang b
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0:00–0:12 | B. Sangat lebar, dari ketinggian; dataran tinggi Apau Kayan, 1964, fajar berkabut; barisan panjang orang memikul keranjang menyusuri punggung bukit, tampak sebagai siluet kecil; berat tetapi teguh; puluhan figuran beragam usia, anak-anak digendong; keranjang punggung rotan bertali bahu, tikar gulung, topi matahari daun palem lebar, parang di pinggang; latar depan rumput tinggi basah embun, tengah barisan siluet, belakang pegunungan berlapis kabut, cahaya fajar keemasan dari kiri, kabut bergerak di lembah. | \[serious\] Di Apau Kayan ada semboyan turun-temurun: seberat langit dan bumi dipikul, seberat itulah sebuah perpindahan. \[calm\] Tahun 1964, 852 orang Kayan Uma' Lekan memikulnya. | Part 1 · Seberat Langit dan Bumi | Narator tenang, berwibawa |
+| 1 | 0:00–0:12 | B. Sangat lebar, dari ketinggian; dataran tinggi Apau Kayan, 1964, fajar berkabut; barisan panjang orang memikul keranjang menyusuri punggung bukit, tampak sebagai siluet kecil; berat tetapi teguh; puluhan figuran beragam usia, anak-anak digendong; keranjang punggung rotan bertali bahu, tikar gulung, topi matahari daun palem lebar, parang di pinggang; latar depan rumput tinggi basah embun, tengah barisan siluet, belakang pegunungan berlapis kabut, cahaya fajar keemasan dari kiri, kabut bergerak di lembah. | \[serious\] Di Apau Kayan ada semboyan turun-temurun: seberat langit dan bumi dipikul, seberat itulah sebuah perpindahan. \[calm\] Tahun 1964, 852 orang Kayan Uma' Lekan memikulnya. | Part 1: Seberat Langit dan Bumi | Narator tenang, berwibawa |
 | 2 | 0:12–0:21 | B. Lebar; tepi Sungai Miau, anak Sungai Wahau, 1963, siang mendung; lembah sungai sempit dikepung bukit-bukit curam berhutan, tanpa rumah; sunyi dan tertutup; tanpa orang, hanya jejak setapak di tepi sungai; hutan dataran rendah bertiang tinggi, rotan, semak rapat di tepian; latar depan batu sungai, tengah aliran berkelok, belakang lereng-lereng curam, cahaya kelabu merata, kabut tipis di lereng. | \[curious\] Tujuan awal mereka sebuah sungai bernama Miau... \[serious\] tapi kampung mereka kelak tidak berdiri di sana. | Sungai Miau | Narator; air sungai pelan |
 
 ### Babak 2: Larangan dan izin
@@ -129,23 +129,23 @@ Narasi orang ketiga, satu tag emosi di awal setiap kalimat. Detail visual yang b
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 6 | 0:49–0:59 | B. Lebar, dari samping; jalan setapak di hutan hulu Sungai Kelai, 1963, pagi; rombongan kecil tim survei berjalan beriringan membawa parang dan bekal; letih tetapi tekun; empat sampai enam lelaki beragam usia; parang bersarung kayu, keranjang punggung rotan, tabung air bambu, kemeja lusuh atau bertelanjang dada, celana pendek, tanpa alas kaki; latar depan akar dan pakis, tengah barisan lelaki, belakang hutan rapat, sinar matahari menembus kanopi, embun menetes dari daun. | \[calm\] Tim survei berjalan kaki berminggu-minggu mencari jalur. \[serious\] Tujuan pun digeser dari Sungai Miau yang berbukit ke tepi Sungai Wahau. | 1963 | Narator; langkah di hutan |
-| 7 | 0:59–1:09 | B. Sedang, sedikit dari bawah; balai upacara di Muara Wahau, 1963, sore; Bo' Delinda' dan Laway Ngau duduk berhadapan, di antara mereka Aji Demang Kedaton memegang sebatang taring harimau; khidmat dan tegang; para saksi Wehea dan Kayan duduk melingkar; Bo' Delinda' berkemeja nila gelap, Laway Ngau berkemeja gading, Aji Demang Kedaton berbaju berkerah tegak gaya takwo dan peci hitam; balai papan ulin; latar depan benda upacara, tengah tiga tokoh, belakang dinding kayu dan pintu terbuka, cahaya sore hangat dari pintu. | \[serious\] Tahun 1963, di Muara Wahau, sumpah adat diikat. \[calm\] Bo' Delinda' mewakili orang Wehea, Laway Ngau mewakili orang Kayan. | Muara Wahau · 1963 | Narator khidmat |
+| 7 | 0:59–1:09 | B. Sedang, sedikit dari bawah; balai upacara di Muara Wahau, 1963, sore; Bo' Delinda' dan Laway Ngau duduk berhadapan, di antara mereka Aji Demang Kedaton memegang sebatang taring harimau; khidmat dan tegang; para saksi Wehea dan Kayan duduk melingkar; Bo' Delinda' berkemeja nila gelap, Laway Ngau berkemeja gading, Aji Demang Kedaton berbaju berkerah tegak gaya takwo dan peci hitam; balai papan ulin; latar depan benda upacara, tengah tiga tokoh, belakang dinding kayu dan pintu terbuka, cahaya sore hangat dari pintu. | \[serious\] Tahun 1963, di Muara Wahau, sumpah adat diikat. \[calm\] Bo' Delinda' mewakili orang Wehea, Laway Ngau mewakili orang Kayan. | Muara Wahau, 1963 | Narator khidmat |
 | 8 | 1:09–1:20 | B. Dekat; balai upacara yang sama; tangan Aji Demang Kedaton menyodorkan taring harimau dengan noda darah tipis ke depan wajah Laway Ngau yang memejamkan mata; khidmat dan berat, rahang menegang; Bo' Delinda' menunggu giliran di sisi kanan, buram; taring alami melengkung ±7 cm, gading kekuningan, noda darah tipis di ujung tanpa tetesan; latar depan taring, tengah wajah Laway Ngau, belakang sosok Bo' Delinda' kabur, cahaya lampu minyak dari samping, asap tipis bergerak. | \[whispers\] Darah kedua pemimpin dioleskan pada taring harimau, lalu taring itu dimasukkan ke mulut mereka bergantian. \[serious\] Ingkar janji, diyakini, mendatangkan kutukan besar. | - | Narator berbisik; hening ruangan |
 
 ### Babak 4: Berangkat
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 9 | 1:20–1:28 | B. Lebar; tepi Sungai Kayan di Long Belerang, April 1964, pagi; keluarga-keluarga memuat barang ke perahu dan memikul keranjang, rumah panjang di belakang mulai kosong; haru, beberapa orang menoleh ke kampung; banyak figuran beragam usia; perahu lesung didayung tanpa mesin, keranjang punggung rotan, tikar gulung, topi daun palem, gendongan bayi rotan berpanel manik motif sulur; latar depan perahu tertambat, tengah warga, belakang rumah panjang, cahaya pagi pucat, kabut di permukaan sungai. | \[calm\] Menurut catatan penelitian, April 1964 selepas pesta panen, mereka mulai berangkat bergelombang dari delapan uma'. | April 1964 · 852 jiwa | Narator; riak air, suara orang samar |
+| 9 | 1:20–1:28 | B. Lebar; tepi Sungai Kayan di Long Belerang, April 1964, pagi; keluarga-keluarga memuat barang ke perahu dan memikul keranjang, rumah panjang di belakang mulai kosong; haru, beberapa orang menoleh ke kampung; banyak figuran beragam usia; perahu lesung didayung tanpa mesin, keranjang punggung rotan, tikar gulung, topi daun palem, gendongan bayi rotan berpanel manik motif sulur; latar depan perahu tertambat, tengah warga, belakang rumah panjang, cahaya pagi pucat, kabut di permukaan sungai. | \[calm\] Menurut catatan penelitian, April 1964 selepas pesta panen, mereka mulai berangkat bergelombang dari delapan uma'. | April 1964, 852 jiwa | Narator; riak air, suara orang samar |
 | 10 | 1:28–1:38 | B. **Peta animasi**; peta bergaya Pelita & Bayang, warna diambil dari ilustrasi adegan 9 dan 11, sungai biru, pohon hijau, rute amber; rute merambat dari Apau Kayan ke wilayah Sungai Kelai, titik-titik kecil menyala sebagai pemondokan tanpa label lokasi pasti; kesan perjalanan berat; tanpa tokoh; garis pantai, batas negara, Sungai Kayan dan sungai utama dari data geografis; rute diberi keterangan perkiraan. Dibuat sebagai peta vektor, bukan Gemini; datanya di bagian Peta animasi; cadangan: ilustrasi dari prompt adegan 10. | \[calm\] Merintis jalan, membangun pemondokan, berladang... lalu bergerak lagi. \[sad\] Di Long Penawan, pemondokan pertama, tujuh belas orang meninggal. | Apau Kayan → Sungai Kelai | Narator; langkah dan hutan samar |
-| 11 | 1:38–1:45 | B. Lebar, rendah; pemondokan Gunung Ap Kayan, Maret 1965, subuh; pondok darurat di lereng gunung, satu keluarga berkerumun di dekat api, napas mereka beruap; menggigil dan letih; seorang ibu menyelimuti anaknya dengan kain; kain katun usang dan pondok sandar dari tiang, kulit kayu, dan atap daun; latar depan api kecil, tengah keluarga, belakang lereng berkabut tebal, cahaya biru dingin subuh bercampur oranye api. | \[tense\] Maret 1965, mereka tiba di pemondokan Gunung Ap Kayan. \[serious\] Udaranya sangat dingin. | Gunung Ap Kayan · 1965 | Narator; angin dingin |
+| 11 | 1:38–1:45 | B. Lebar, rendah; pemondokan Gunung Ap Kayan, Maret 1965, subuh; pondok darurat di lereng gunung, satu keluarga berkerumun di dekat api, napas mereka beruap; menggigil dan letih; seorang ibu menyelimuti anaknya dengan kain; kain katun usang dan pondok sandar dari tiang, kulit kayu, dan atap daun; latar depan api kecil, tengah keluarga, belakang lereng berkabut tebal, cahaya biru dingin subuh bercampur oranye api. | \[tense\] Maret 1965, mereka tiba di pemondokan Gunung Ap Kayan. \[serious\] Udaranya sangat dingin. | Gunung Ap Kayan, 1965 | Narator; angin dingin |
 
 ### Babak 5: Sungai Kelai
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 12 | 1:45–1:56 | B. **Momen hening**; lebar, sejajar mata; tepi Sungai Bulu', 1965, senja selepas hujan; lereng longsor dan pohon besar tumbang di atas reruntuhan pondok, tanpa tubuh yang terlihat; duka yang diam; beberapa warga berdiri jauh dengan kepala tertunduk; pohon hutan besar berbanir di atas pondok tiang dan kulit kayu; latar depan tanah basah dan akar, tengah pohon tumbang, belakang lereng gundul dan hutan gelap, satu cahaya senja rendah, gerimis turun. | \[sad\] Di Sungai Bulu', tanah longsor menumbangkan pohon besar ke atas dua perkemahan. \[sad\] \[whispers\] Seorang ayah, ibu, dan anak meninggal. | Sungai Bulu' | Narator berbisik di kalimat terakhir; musik turun |
-| 13 | 1:56–2:06 | B. Sedang-lebar; pemondokan Long Lakiyai di Sungai Kelai, 1965, siang; ladang padi hijau yang belum berbuah, seorang ibu membuka keranjang beras yang kosong; cemas, bibir terkatup; anak-anak duduk lemas di dekatnya, seorang lelaki pulang memikul ikatan rotan; padi ladang hijau belum berbuah, keranjang beras rotan silinder, ikatan rotan; latar depan keranjang kosong, tengah ibu dan anak, belakang ladang dan pondok, cahaya siang keras, debu tipis. | \[serious\] Juni 1965 mereka sampai di Sungai Kelai dan berpencar ke dua pemondokan. \[tense\] Padi belum bisa dipanen... bekal habis. | Sungai Kelai · Juni 1965 | Narator, tegang tertahan |
+| 13 | 1:56–2:06 | B. Sedang-lebar; pemondokan Long Lakiyai di Sungai Kelai, 1965, siang; ladang padi hijau yang belum berbuah, seorang ibu membuka keranjang beras yang kosong; cemas, bibir terkatup; anak-anak duduk lemas di dekatnya, seorang lelaki pulang memikul ikatan rotan; padi ladang hijau belum berbuah, keranjang beras rotan silinder, ikatan rotan; latar depan keranjang kosong, tengah ibu dan anak, belakang ladang dan pondok, cahaya siang keras, debu tipis. | \[serious\] Juni 1965 mereka sampai di Sungai Kelai dan berpencar ke dua pemondokan. \[tense\] Padi belum bisa dipanen... bekal habis. | Sungai Kelai, Juni 1965 | Narator, tegang tertahan |
 | 14 | 2:06–2:17 | B. Lebar; tepi Sungai Kelai, 1966, senja; dua utusan mendayung perahu ke hilir, sementara warga di tepian memandang kepergian mereka; lelah tetapi berharap; warga beragam usia berdiri berjajar; perahu lesung didayung tanpa mesin, kemeja katun pudar; latar depan punggung warga, tengah perahu menjauh, belakang sungai panjang menghilang di balik hutan, cahaya senja jingga rendah, riak air berkilau. | \[serious\] Mereka meminta beras kepada Bupati Berau. \[sad\] Tiga puluh orang meninggal di sana. \[calm\] Padahal Sungai Wahau... masih empat tahun lagi. | Tiba di Sungai Wahau: Juni 1969 | Narator; musik naik pelan lalu menggantung |
 
 ## Prompt ilustrasi untuk Gemini
@@ -154,7 +154,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama tokohnya. Ungga
 
 ### Lembar karakter
 
-**Lembar karakter · Amai Laway Ngau**
+**Lembar karakter: Amai Laway Ngau**
 
 ```
 Character reference sheet of Amai Laway Ngau.
@@ -168,7 +168,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Bo' Delinda'**
+**Lembar karakter: Bo' Delinda'**
 
 ```
 Character reference sheet of Bo' Delinda'.
@@ -184,7 +184,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Seberat langit dan bumi
 
-**Adegan 1 · Narasi (0:00–0:12):** Di Apau Kayan ada semboyan turun-temurun: seberat langit dan bumi dipikul, seberat itulah sebuah perpindahan. Tahun 1964, 852 orang Kayan Uma' Lekan memikulnya.
+**Narasi adegan 1 (0:00–0:12):** Di Apau Kayan ada semboyan turun-temurun: seberat langit dan bumi dipikul, seberat itulah sebuah perpindahan. Tahun 1964, 852 orang Kayan Uma' Lekan memikulnya.
 
 ```
 Very wide high-angle shot over the Apau Kayan highlands of interior Borneo, April 1964, a misty dawn. Foreground: tall wet grass and fern fronds glistening with dew along a ridge path; middle ground: a long single-file line of small figures walking away along the ridge crest, seen mostly in silhouette; background: layer upon layer of forested mountain ridges fading into blue mist, a pale gold sky above them. The walkers lean forward under heavy loads, steady and unhurried, heads slightly bowed, looking down the path ahead. Dozens of Kayan villagers of all ages, men, women, elders and children, each a different height and build; several women carry babies on their backs; no one looks back at the viewer. Loads: tall cylindrical woven rattan back baskets with shoulder straps, rolled sleeping mats, wide flat palm-leaf sun hats, a parang at many hips. Low golden dawn light from the left rims the figures; mist drifts slowly through the valleys below.
@@ -196,7 +196,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:12–0:21):** Tujuan awal mereka sebuah sungai bernama Miau... tapi kampung mereka kelak tidak berdiri di sana.
+**Narasi adegan 2 (0:12–0:21):** Tujuan awal mereka sebuah sungai bernama Miau... tapi kampung mereka kelak tidak berdiri di sana.
 
 ```
 Wide shot of the Miau River valley, a tributary of the Wahau River in East Kalimantan, 1963, an overcast midday. Foreground: rounded grey river stones and a thin footpath trodden into the mud at the water's edge; middle ground: a narrow, winding brown-green river squeezed between banks; background: steep, densely forested hills rising on both sides, their upper slopes veiled in thin drifting cloud, a heavy grey sky above. No houses, no boats, no people: only the faint footpath hints that someone has walked here to look. The mood is closed-in, silent and uncertain, the valley giving little flat land. Lowland dipterocarp rainforest with tall straight trunks, rattan palms and tangled undergrowth along the banks. Flat grey diffused light with no strong shadows; mist creeps slowly along the slopes and the water ripples softly around the stones.
@@ -210,7 +210,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Larangan dan izin
 
-**Adegan 3 · Narasi (0:21–0:31):** Kampung mereka, Long Hiban dan Long Belerang, ada di Apau Kayan, dataran tinggi terpencil di hulu Sungai Kayan.
+**Narasi adegan 3 (0:21–0:31):** Kampung mereka, Long Hiban dan Long Belerang, ada di Apau Kayan, dataran tinggi terpencil di hulu Sungai Kayan.
 
 ```
 Very wide shot of Long Hiban on a bend of the upper Kayan River, Apau Kayan, around 1960, a calm morning. Foreground: a misty forested hillside and the tops of trees; middle ground: a long raised Kayan longhouse of weathered wooden planks on tall wooden posts beside the river, a continuous open veranda running its full length, a notched-log ladder at the front, a roof of grey wooden shingles, with a few small rice granaries on posts nearby; background: ranges of bluish mountains fading into haze. Tiny villagers in the distance tie up narrow dugout canoes at the riverbank and spread rice to dry on mats in front of the house; a child runs along the veranda. Different small figures, men and women of varied ages in faded cotton clothes. Morning gold light from the left; thin grey cooking smoke rises slowly from the roof and drifts over the river.
@@ -222,7 +222,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:31–0:39):** Tidak semua warga setuju pindah. Sebagian meyakini Sungai Kayan adalah warisan leluhur, untuk selamanya.
+**Narasi adegan 4 (0:31–0:39):** Tidak semua warga setuju pindah. Sebagian meyakini Sungai Kayan adalah warisan leluhur, untuk selamanya.
 
 ```
 Medium shot at eye level inside a Kayan longhouse in Apau Kayan, around 1960, at night during an adat meeting. Foreground: the glowing embers of a low hearth on a clay-lined fire box; middle ground: a circle of elders sitting cross-legged on rattan mats on the plank floor; background: rough wooden posts, plank walls and smoke-darkened rafters vanishing into darkness. One old elder, a thin grey-haired man with a deeply lined face, shakes his head slowly and presses one palm flat on the floor, brows drawn together, mouth turned down, eyes fixed on the man across from him. Across the circle a younger elder leans forward with an open hand, mid-argument. Villagers listen behind them, some whispering; one older woman has long stretched earlobes with heavy brass rings and faint line tattoos on her forearms; younger people have no tattoos. All are different people in faded cotton shirts, blouses and sarongs. Orange firelight from below lights the faces; thin smoke curls upward.
@@ -234,7 +234,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:49):** Larangan pemerintah juga menghadang. Mei 1961, Amai Laway Ngau meminta izin kepada Panglima Suharyo... dan izin itu diberikan.
+**Narasi adegan 5 (0:39–0:49):** Larangan pemerintah juga menghadang. Mei 1961, Amai Laway Ngau meminta izin kepada Panglima Suharyo... dan izin itu diberikan.
 
 ```
 Same character as the Amai Laway Ngau reference image.
@@ -249,7 +249,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Sumpah taring harimau
 
-**Adegan 6 · Narasi (0:49–0:59):** Tim survei berjalan kaki berminggu-minggu mencari jalur. Tujuan pun digeser dari Sungai Miau yang berbukit ke tepi Sungai Wahau.
+**Narasi adegan 6 (0:49–0:59):** Tim survei berjalan kaki berminggu-minggu mencari jalur. Tujuan pun digeser dari Sungai Miau yang berbukit ke tepi Sungai Wahau.
 
 ```
 Wide side-view shot on a jungle footpath near the headwaters of the Kelai River, East Kalimantan, 1963, a humid morning. Foreground: buttress roots, ferns and dripping leaves; middle ground: a small survey team of five Kayan men walking in single file along a muddy slope; background: dense rainforest with tall trunks and hanging rattan vines. The lead man parts the undergrowth with his parang, eyes searching the ground ahead; the others follow with tired, steady faces, mouths closed, shoulders hunched under their loads, one wiping sweat from his brow while looking up at the canopy. They are different men: a grey-haired elder, two wiry youths, a stocky man and a tall thin man, in faded cotton shirts or bare-chested, dark shorts, barefoot. They carry woven rattan back baskets with shoulder straps, rolled mats and bamboo water tubes; parang machetes in wooden sheaths hang at their hips. Sunlight shafts break through the canopy from upper right; water drips from the leaves.
@@ -261,7 +261,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:59–1:09):** Tahun 1963, di Muara Wahau, sumpah adat diikat. Bo' Delinda' mewakili orang Wehea, Laway Ngau mewakili orang Kayan.
+**Narasi adegan 7 (0:59–1:09):** Tahun 1963, di Muara Wahau, sumpah adat diikat. Bo' Delinda' mewakili orang Wehea, Laway Ngau mewakili orang Kayan.
 
 ```
 Same character as the Amai Laway Ngau reference image. Same character as the Bo' Delinda' reference image.
@@ -275,7 +275,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:09–1:20):** Darah kedua pemimpin dioleskan pada taring harimau, lalu taring itu dimasukkan ke mulut mereka bergantian. Ingkar janji, diyakini, mendatangkan kutukan besar.
+**Narasi adegan 8 (1:09–1:20):** Darah kedua pemimpin dioleskan pada taring harimau, lalu taring itu dimasukkan ke mulut mereka bergantian. Ingkar janji, diyakini, mendatangkan kutukan besar.
 
 ```
 Same character as the Amai Laway Ngau reference image. Same character as the Bo' Delinda' reference image.
@@ -290,7 +290,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Berangkat
 
-**Adegan 9 · Narasi (1:20–1:28):** Menurut catatan penelitian, April 1964 selepas pesta panen, mereka mulai berangkat bergelombang dari delapan uma'.
+**Narasi adegan 9 (1:20–1:28):** Menurut catatan penelitian, April 1964 selepas pesta panen, mereka mulai berangkat bergelombang dari delapan uma'.
 
 ```
 Wide shot on the riverbank of the Kayan River at Long Belerang, Apau Kayan, April 1964, a pale morning. Foreground: narrow wooden dugout canoes tied to stakes in the shallows, half-loaded with baskets and rolled mats; middle ground: families carrying bundles down the bank, a man lifting a tall rattan back basket onto a woman's shoulders, an old woman pausing to look back up at the village with tight lips and wet eyes, a boy carrying a rooster; background: the long raised wooden longhouse on its posts, its veranda already half empty, with forested hills behind. Many different villagers of all ages in faded cotton clothes, some in wide flat palm-leaf sun hats; a mother carries her baby on her back in a rattan baby carrier with a wooden seat and a beaded panel of curling tendril motifs. Pale morning light from the left; low mist hangs over the water and drifts slowly downstream.
@@ -302,7 +302,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:28–1:38):** Merintis jalan, membangun pemondokan, berladang... lalu bergerak lagi. Di Long Penawan, pemondokan pertama, tujuh belas orang meninggal.
+**Narasi adegan 10 (1:28–1:38):** Merintis jalan, membangun pemondokan, berladang... lalu bergerak lagi. Di Long Penawan, pemondokan pertama, tujuh belas orang meninggal.
 
 ```
 Backup illustration (the video uses the animated map for this scene). Wide shot from a slightly high angle on a forested slope between Apau Kayan and the Kelai River, East Kalimantan, 1964, a hazy afternoon. Foreground: freshly cut saplings and a path being opened through the undergrowth; middle ground: a temporary camp of simple pole huts with bark walls and leaf-thatch roofs, beside a small newly cleared hill-rice field with young green shoots; background: an unbroken sea of forested ridges stretching away to the east. Men swing parang to clear brush, eyes on their work; women carry bundles of leaves for thatch; an elder points down the valley toward the next stretch of the journey; children carry water in bamboo tubes. Many different villagers of varied ages, faded cotton clothes, barefoot, tired but determined. Soft hazy afternoon light from the right; smoke from a cooking fire drifts over the huts.
@@ -314,7 +314,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:38–1:45):** Maret 1965, mereka tiba di pemondokan Gunung Ap Kayan. Udaranya sangat dingin.
+**Narasi adegan 11 (1:38–1:45):** Maret 1965, mereka tiba di pemondokan Gunung Ap Kayan. Udaranya sangat dingin.
 
 ```
 Wide low-angle shot at the Gunung Ap Kayan camp in the mountains of interior East Kalimantan, March 1965, a cold dawn. Foreground: a small crackling fire on bare stones; middle ground: one family huddled close to the fire beside a lean-to hut of poles, bark and leaf thatch built against the slope, their breath visible as faint steam; background: steep slopes of mossy montane forest disappearing into thick fog. A mother wraps a plain worn cotton cloth around her shivering child, brows knitted, eyes on the child's face; the father crouches, hands held out to the flames, shoulders hunched, staring into the fire; an older girl hugs her knees. They are ordinary villagers in faded thin cotton clothing, barefoot. Cold blue dawn light from above mixes with the small orange glow of the fire; fog rolls slowly between the trees.
@@ -328,7 +328,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Sungai Kelai
 
-**Adegan 12 · Narasi (1:45–1:56):** Di Sungai Bulu', tanah longsor menumbangkan pohon besar ke atas dua perkemahan. Seorang ayah, ibu, dan anak meninggal.
+**Narasi adegan 12 (1:45–1:56):** Di Sungai Bulu', tanah longsor menumbangkan pohon besar ke atas dua perkemahan. Seorang ayah, ibu, dan anak meninggal.
 
 ```
 Wide shot at eye level on the bank of the Bulu' River in interior East Kalimantan, 1965, dusk after rain; a silent, mournful moment. Foreground: wet churned earth, exposed roots and scattered leaf thatch; middle ground: a huge buttressed rainforest tree lying fallen across the flattened remains of two pole-and-bark camp huts, a raw scar of landslide soil on the slope above it; background: a stripped hillside and dark forest beyond. No bodies are visible. A few villagers stand far off at the edge of the clearing with heads bowed, one woman covering her mouth with her hand, a man holding his parang loosely at his side, all still and silent, different people of varied ages in damp faded clothes. A single low band of grey-gold dusk light comes from the right; a fine drizzle falls and water drips from the leaves.
@@ -340,7 +340,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:56–2:06):** Juni 1965 mereka sampai di Sungai Kelai dan berpencar ke dua pemondokan. Padi belum bisa dipanen... bekal habis.
+**Narasi adegan 13 (1:56–2:06):** Juni 1965 mereka sampai di Sungai Kelai dan berpencar ke dua pemondokan. Padi belum bisa dipanen... bekal habis.
 
 ```
 Medium-wide shot at the Long Lakiyai camp on the Kelai River, East Kalimantan, mid-1965, a harsh midday. Foreground: an empty tall cylindrical woven rattan rice basket tipped toward the viewer; middle ground: a mother kneeling beside it, its lid in her hand, lips pressed tightly together, brows raised and drawn together, staring at the empty bottom; two thin children sit listlessly beside her, one leaning against her arm; behind them a man returns carrying a bundle of coiled rattan canes on his shoulder, eyes on the mother; background: a hill-rice field of green, unripe plants and simple pole huts with leaf-thatch roofs, forest beyond. Different people in faded, patched cotton clothes, barefoot. Harsh high sunlight casts hard short shadows; fine dust drifts in the hot air.
@@ -352,7 +352,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:06–2:17):** Mereka meminta beras kepada Bupati Berau. Tiga puluh orang meninggal di sana. Padahal Sungai Wahau... masih empat tahun lagi.
+**Narasi adegan 14 (2:06–2:17):** Mereka meminta beras kepada Bupati Berau. Tiga puluh orang meninggal di sana. Padahal Sungai Wahau... masih empat tahun lagi.
 
 ```
 Wide shot on the bank of the Kelai River, East Kalimantan, 1966, dusk. Foreground: the backs and shoulders of villagers standing on the bank, dark against the water; middle ground: two envoys paddling a narrow wooden dugout canoe downstream, one at the bow and one at the stern, bodies leaning into the stroke, faces turned forward toward the bend; background: the long river winding away and disappearing behind forest, a dull orange sky low over the trees. The watchers are different people of varied ages, a grey-haired woman with a hand raised at her brow, a man with his arm around a boy, all looking after the canoe, tired but hopeful. The envoys wear faded cotton shirts and carry one rolled mat and a small rattan basket. Low dusk light from behind the canoe glints on the ripples; the paddles leave small swirls in the water.
@@ -476,9 +476,9 @@ Karakter: 429
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Langit dan bumi | 1–2 | 0:55 | Sape' tunggal yang luas dan berat, menegang tipis di adegan 5 |
-| 2 · Sumpah | 3 | 0:40 | Khidmat, denyut gong rendah, ruang sunyi |
-| 3 · Jalan panjang | 4–5 | 1:10 | Sendu dan dingin, makin sepi menjelang hening, redup sampai kartu Ulikan |
+| 1: Langit dan bumi | 1–2 | 0:55 | Sape' tunggal yang luas dan berat, menegang tipis di adegan 5 |
+| 2: Sumpah | 3 | 0:40 | Khidmat, denyut gong rendah, ruang sunyi |
+| 3: Jalan panjang | 4–5 | 1:10 | Sendu dan dingin, makin sepi menjelang hening, redup sampai kartu Ulikan |
 
 **Cue 1**
 

@@ -44,7 +44,7 @@ def gabungan(p):
 
 def label_gabungan(p):
     n = len(p.get("bagian") or [])
-    return f"Gabungan · {n} " + kanal.satuan_gabungan(akun(p))
+    return f"Gabungan, {n} " + kanal.satuan_gabungan(akun(p))
 
 
 def baca(path):
@@ -98,14 +98,14 @@ def kanal_seri(s, proyek):
 
 
 def label_seri(p, seri):
-    """`Nama Seri · Ep n/N` untuk tabel kanal berkontrak episode."""
+    """`Nama Seri: Ep n/N` untuk tabel kanal berkontrak episode."""
     s = cari_seri(seri, p.get("seri"))
     nama = s["nama"] if s else (p.get("seri") or "")
     if not nama:
         return "-"
     ep = p.get("episode")
     jumlah = s.get("jumlah") if s else None
-    return f"{nama} · Ep {ep if ep is not None else '?'}" + (f"/{jumlah}" if jumlah else "")
+    return f"{nama}: Ep {ep if ep is not None else '?'}" + (f"/{jumlah}" if jumlah else "")
 
 
 def main():
@@ -117,7 +117,7 @@ def main():
         "",
         "Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.",
         "",
-        f"Diperbarui: {datetime.date.today().isoformat()} · {len(proyek)} proyek",
+        f"Diperbarui: {datetime.date.today().isoformat()}, {len(proyek)} proyek",
         "",
         "| Tahap | Jumlah | Batas |",
         "| --- | --- | --- |",
@@ -150,7 +150,7 @@ def main():
             isi.sort(key=lambda p: p.get("prioritas") if isinstance(p.get("prioritas"), int) else 99)
             if episode(a):
                 # per seri, lalu nomor episode
-                isi.sort(key=lambda p: (label_seri(p, seri).split(" · ")[0], p.get("episode") if isinstance(p.get("episode"), int) else 99))
+                isi.sort(key=lambda p: (label_seri(p, seri).split(": Ep ")[0], p.get("episode") if isinstance(p.get("episode"), int) else 99))
             out += ["", f"### {t}", "", f"| Proyek | Judul | Format | {kolom} | Render | Views TikTok | Views Shorts |", "| --- | --- | --- | --- | --- | --- | --- |"]
             for p in isi:
                 lap = label_gabungan(p) if gabungan(p) else label_seri(p, seri) if episode(a) else ", ".join(p.get("lapisan") or [])

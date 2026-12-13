@@ -4,6 +4,7 @@ import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 're
 import { kirim, toastTulis, toastGalat } from '../data.jsx';
 import { Salin } from '../komponen.jsx';
 import { TombolJjcore } from './Jjcore.jsx';
+import { Pisah } from '../ui.jsx';
 
 // Tag audio Eleven v3 yang lazim; tag yang sudah dipakai di konsep ditampilkan lebih dulu.
 const TAG_UMUM = ['whispers', 'sighs', 'exhales', 'laughs', 'sad', 'tense', 'calm', 'serious', 'curious', 'excited', 'nervous', 'short pause', 'long pause'];
@@ -48,8 +49,8 @@ export function StatusRekamanBabak({ data, babak }) {
         ) : (
           <span className="redup">Babak tanpa narasi narator</span>
         )}
-        {nUsang > 0 && <span className="teks-peringatan"> · {nUsang} adegan direkam dari teks lama</span>}
-        {!lengkap && fileBabak && <span className="redup"> · ada rekaman babak utuh, belum dipotong per adegan</span>}
+        {nUsang > 0 && <span className="teks-peringatan"><Pisah />{nUsang} adegan direkam dari teks lama</span>}
+        {!lengkap && fileBabak && <span className="redup"><Pisah />ada rekaman babak utuh, belum dipotong per adegan</span>}
       </p>
       {fileBabak && <audio controls preload="none" src={fileBabak} />}
     </>
@@ -120,9 +121,9 @@ export function NarasiBabak({ data, babak, jj }) {
   return (
     <details open={adaGanti || adegan.some((a) => usang(data, a)) || undefined}>
       <summary>
-        Teks ElevenLabs · {teks.length.toLocaleString('id-ID')} karakter
-        {adaGanti ? ` · ${adegan.filter((a) => ganti[a.nomor]).length} adegan diubah` : ''}
-        {teks.length > 3000 ? ` · lebih dari 3.000, bagi dua di batas adegan (babak-${babak}-a dan -b)` : ''}
+        Teks ElevenLabs<Pisah />{teks.length.toLocaleString('id-ID')} karakter
+        {adaGanti ? <><Pisah />{adegan.filter((a) => ganti[a.nomor]).length} adegan diubah</> : ''}
+        {teks.length > 3000 ? <><Pisah />lebih dari 3.000, bagi dua di batas adegan (babak-{babak}-a dan -b)</> : ''}
       </summary>
       <div className="editor-narasi">
         <div className="bilah-tag" role="toolbar" aria-label="Sisipkan tag suara">
@@ -142,7 +143,7 @@ export function NarasiBabak({ data, babak, jj }) {
             <div key={a.nomor} className={`adegan-narasi${diubah ? ' diubah' : ''}`}>
               <label htmlFor={`narasi-${a.nomor}`} className="kecil">
                 <b>Adegan {a.nomor}</b>
-                <span className="redup"> · {v.length.toLocaleString('id-ID')} karakter</span>
+                <span className="redup"><Pisah />{v.length.toLocaleString('id-ID')} karakter</span>
                 {diubah && <span className="pil-diubah">diubah</span>}
               </label>
               <textarea

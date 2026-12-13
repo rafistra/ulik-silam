@@ -8,7 +8,7 @@ Kamu adalah Kiai Demang Lehman, panglima Perang Banjar yang lima tahun diburu Be
 | --- | --- |
 | Judul | POV: Kamu Demang Lehman di Hari-Hari Terakhirmu, 1864 |
 | Slug | pov-demang-lehman-batulicin |
-| Versi | v2 · 2026-11-24 |
+| Versi | v2, 2026-11-24 |
 | Durasi | 3:00 maksimum, target ±2:30 (perkiraan naskah ±2:21 termasuk kartu Ulikan; ruang ±9 dtk untuk tempo narator) |
 | Rasio | 9:16 |
 | Platform | TikTok + YouTube Shorts |
@@ -38,13 +38,13 @@ Ilustrasi vektor rinci dengan palet tanah yang muram dan satu sumber cahaya hang
 
 **Bidikan A** (orang pertama, adegan 1, 2, 4, 6, 8): penonton adalah Demang Lehman 1864; yang terlihat hanya tangan dan lengan. **Bidikan B** (sorotan tokoh, adegan 3, 5, 7, 9–14): Demang Lehman tampil utuh, dari lembar 1859 untuk kilas balik (3, 5) dan lembar 1864 untuk masa kini.
 
-**Deskripsi tokoh baku · Demang Lehman 1864**
+**Deskripsi tokoh baku: Demang Lehman 1864**
 
 Kiai Demang Lehman (born Idis), a Banjar war leader in his early thirties, South Kalimantan, 1864, after months hiding in the forest; his face follows the only known photograph of him (23 February 1864). Lean and wiry, noticeably thin, of medium height with narrow shoulders, warm brown skin; a narrow face with prominent cheekbones and hollow cheeks, large wide-set dark eyes under straight dark brows, a broad flat nose, full lips held firmly closed, clean-shaven with faint stubble, no beard and no moustache; short black hair with loose strands falling to the neck below the headcloth. Head: a faded dark green cotton headcloth with a small pale print, wrapped around the head with one loose end hanging at the side. Body: a loose, long-sleeved, collarless off-white cotton shirt, slightly open at the chest, stained and frayed at the cuffs; a thin plain cord around the neck. Legs: loose ankle-length cotton trousers with a small faded dotted print, worn at the knees. Barefoot, no weapons. Calm, still and watchful; moves with economy and never hurries, even when exhausted.
 
-**Deskripsi tokoh baku · Demang Lehman 1859:** dipakai persis dari kartu pustaka `tokoh/demang-lehman-1859` (proyek pov-pengikut-demang-lehman-tabanio); gambarnya sudah ada di `aset/pustaka/tokoh/demang-lehman-1859/lembar-karakter.jpg` dan tidak perlu dibuat ulang.
+**Deskripsi tokoh baku (Demang Lehman 1859):** dipakai persis dari kartu pustaka `tokoh/demang-lehman-1859` (proyek pov-pengikut-demang-lehman-tabanio); gambarnya sudah ada di `aset/pustaka/tokoh/demang-lehman-1859/lembar-karakter.jpg` dan tidak perlu dibuat ulang.
 
-**Tangan baku · Demang Lehman 1864** (semua bidikan A)
+**Tangan baku: Demang Lehman 1864** (semua bidikan A)
 
 ```
 His hands: lean, sinewy warm-brown hands of a man in his early thirties, scarred knuckles, short chipped nails, prominent veins, loose long sleeves of a faded off-white collarless cotton shirt with frayed cuffs falling to the wrists, no rings.
@@ -128,7 +128,7 @@ Garis batas: narasi dan jeda ±2:18, kartu Ulikan 3,5 dtk, total ±2:21 dari bat
 
 ### Lembar karakter
 
-**Lembar karakter · Demang Lehman 1859**
+**Lembar karakter: Demang Lehman 1859**
 
 ```
 Character reference sheet of Demang Lehman. Kiai Demang Lehman (born Idis), a Banjar war leader of about 27, South Kalimantan, 1859, trusted aide and commander for Prince Hidayatullah; his face follows the only known photograph of him (1864), drawn about five years younger. Lean, wiry build of medium height with narrow shoulders, warm brown skin; a narrow face with prominent cheekbones and slightly hollow cheeks, large wide-set dark eyes under straight dark brows drawn slightly together, a broad flat nose, full lips held firmly closed, clean-shaven with no beard and no moustache; short black hair with a few loose strands falling to the neck below the headcloth. Head: a dark green cotton headcloth with a small faded pale print, wrapped around the head with one loose end hanging at the side. Body: a plain white collarless long-sleeved cotton shirt under a collarless dark green cotton jacket fastened down the front with a row of small round buttons; a thin plain cord around the neck. Waist: a wide undyed cotton sash holding a kris in a plain dark wooden sheath, over loose ankle-length cotton trousers with a small dotted print. Barefoot. Carries a long spear with a dark wooden shaft and a slim iron blade bound with a red cloth tassel. Calm, still and commanding, moves with economy and never hurries.
@@ -143,7 +143,7 @@ Aspect ratio: 9:16
 
 Sudah ada di pustaka (`tokoh/demang-lehman-1859`); pakai gambarnya, tidak perlu dibuat ulang. Dipakai di adegan 3 dan 5.
 
-**Lembar karakter · Demang Lehman 1864**
+**Lembar karakter: Demang Lehman 1864**
 
 ```
 Character reference sheet of Demang Lehman 1864.
@@ -162,7 +162,7 @@ Unggah foto KITLV 1864 [S26] bersama prompt ini. Dipakai di semua adegan lain, t
 
 ### Babak 1: Salat yang terputus
 
-**Adegan 1 · Narasi (0:00–0:10):** Kamu baru saja memulai salat ketika pintu itu didobrak. Tanganmu meraba pinggang, mencari keris... Tidak ada apa-apa di sana.
+**Narasi adegan 1 (0:00–0:10):** Kamu baru saja memulai salat ketika pintu itu didobrak. Tanganmu meraba pinggang, mencari keris... Tidak ada apa-apa di sana.
 
 ```
 The viewer is Demang Lehman 1864: the hands and forearms in the foreground match the first-person panel of the Demang Lehman 1864 reference image.
@@ -176,7 +176,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:20):** Wajah-wajah itu kamu kenal. Semalam, merekalah yang menjamumu makan dan memberimu tempat tidur. Saat kamu terlelap, senjatamu mereka ambil diam-diam.
+**Narasi adegan 2 (0:10–0:20):** Wajah-wajah itu kamu kenal. Semalam, merekalah yang menjamumu makan dan memberimu tempat tidur. Saat kamu terlelap, senjatamu mereka ambil diam-diam.
 
 ```
 The viewer is Demang Lehman 1864: the hands and forearms in the foreground match the first-person panel of the Demang Lehman 1864 reference image.
@@ -192,7 +192,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Lima tahun
 
-**Adegan 3 · Narasi (0:20–0:31):** Kamu bukan bangsawan, hanya orang biasa dari Martapura. Tapi lima tahun sebelumnya, di Tabanio, kamu menahan kapal-kapal Belanda dari balik tembok bata.
+**Narasi adegan 3 (0:20–0:31):** Kamu bukan bangsawan, hanya orang biasa dari Martapura. Tapi lima tahun sebelumnya, di Tabanio, kamu menahan kapal-kapal Belanda dari balik tembok bata.
 
 ```
 Same character as the Demang Lehman 1859 reference image.
@@ -205,7 +205,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:31–0:40):** Kamu membawa pusaka Kesultanan Banjar: Keris Singkir dan tombak Kaliblah. Rakyat percaya, selama keduanya bersamamu, kamu kebal.
+**Narasi adegan 4 (0:31–0:40):** Kamu membawa pusaka Kesultanan Banjar: Keris Singkir dan tombak Kaliblah. Rakyat percaya, selama keduanya bersamamu, kamu kebal.
 
 ```
 The viewer is Demang Lehman 1864: the hands and forearms in the foreground match the first-person panel of the Demang Lehman 1864 reference image.
@@ -219,7 +219,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:40–0:53):** Belanda menghargai kepalamu dua ribu gulden. Sekali, kamu menggagalkan rencana mereka membuang tuanmu, Pangeran Hidayatullah. Sebulan kemudian, ia tetap dibawa kapal ke Jawa. Kamu terus melawan.
+**Narasi adegan 5 (0:40–0:53):** Belanda menghargai kepalamu dua ribu gulden. Sekali, kamu menggagalkan rencana mereka membuang tuanmu, Pangeran Hidayatullah. Sebulan kemudian, ia tetap dibawa kapal ke Jawa. Kamu terus melawan.
 
 ```
 Same character as the Demang Lehman 1859 reference image.
@@ -234,7 +234,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Gua di puncak bukit
 
-**Adegan 6 · Narasi (0:53–1:01):** Kini kamu bersembunyi di sebuah gua di puncak bukit. Berhari-hari, kamu hanya makan daun dan akar.
+**Narasi adegan 6 (0:53–1:01):** Kini kamu bersembunyi di sebuah gua di puncak bukit. Berhari-hari, kamu hanya makan daun dan akar.
 
 ```
 The viewer is Demang Lehman 1864: the hands and forearms in the foreground match the first-person panel of the Demang Lehman 1864 reference image.
@@ -248,7 +248,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:01–1:11):** Lalu datang orang-orang buangan, pelarian dari kerja paksa Belanda. Mereka mengajakmu turun, ke rumah salah seorang dari mereka, untuk makan.
+**Narasi adegan 7 (1:01–1:11):** Lalu datang orang-orang buangan, pelarian dari kerja paksa Belanda. Mereka mengajakmu turun, ke rumah salah seorang dari mereka, untuk makan.
 
 ```
 Same character as the Demang Lehman 1864 reference image.
@@ -261,7 +261,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:18):** Kamu percaya. Kamu tidak tahu, mereka sudah dijanjikan ampunan... asal kamu diserahkan.
+**Narasi adegan 8 (1:11–1:18):** Kamu percaya. Kamu tidak tahu, mereka sudah dijanjikan ampunan... asal kamu diserahkan.
 
 ```
 The viewer is Demang Lehman 1864: the hands and forearms in the foreground match the first-person panel of the Demang Lehman 1864 reference image.
@@ -277,7 +277,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Tanpa senjata
 
-**Adegan 9 · Narasi (1:18–1:25):** Dengan tangan kosong, kamu melawan mati-matian. Satu orang melawan dua puluh lebih.
+**Narasi adegan 9 (1:18–1:25):** Dengan tangan kosong, kamu melawan mati-matian. Satu orang melawan dua puluh lebih.
 
 ```
 Same character as the Demang Lehman 1864 reference image.
@@ -290,7 +290,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:25–1:32):** Akhirnya tali mengikat tanganmu. Kamu memohon dibunuh saja di tempat itu... daripada diserahkan.
+**Narasi adegan 10 (1:25–1:32):** Akhirnya tali mengikat tanganmu. Kamu memohon dibunuh saja di tempat itu... daripada diserahkan.
 
 ```
 Same character as the Demang Lehman 1864 reference image.
@@ -303,7 +303,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:32–1:39):** Kepala Batulicin, Pangeran Syarif Hamid, menyerahkanmu kepada Belanda. Kapal membawamu ke Banjarmasin.
+**Narasi adegan 11 (1:32–1:39):** Kepala Batulicin, Pangeran Syarif Hamid, menyerahkanmu kepada Belanda. Kapal membawamu ke Banjarmasin.
 
 ```
 Same character as the Demang Lehman 1864 reference image.
@@ -318,7 +318,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Martapura
 
-**Adegan 12 · Narasi (1:39–1:46):** Pengadilan militer Belanda bersidang hanya dua hari. Putusannya bulat: kamu dihukum mati di tiang gantungan.
+**Narasi adegan 12 (1:39–1:46):** Pengadilan militer Belanda bersidang hanya dua hari. Putusannya bulat: kamu dihukum mati di tiang gantungan.
 
 ```
 Same character as the Demang Lehman 1864 reference image.
@@ -331,7 +331,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:46–1:57):** Hari itu, ribuan orang memenuhi lapangan bekas keraton Martapura. Tak seorang pun keluargamu datang. Permintaan terakhirmu sederhana: sedikit air wangi.
+**Narasi adegan 13 (1:46–1:57):** Hari itu, ribuan orang memenuhi lapangan bekas keraton Martapura. Tak seorang pun keluargamu datang. Permintaan terakhirmu sederhana: sedikit air wangi.
 
 ```
 Same character as the Demang Lehman 1864 reference image.
@@ -344,7 +344,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (1:57–2:03):** Kamu melangkah dengan tenang... tanpa melawan lagi.
+**Narasi adegan 14 (1:57–2:03):** Kamu melangkah dengan tenang... tanpa melawan lagi.
 
 ```
 Same character as the Demang Lehman 1864 reference image.
@@ -359,7 +359,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Kepala yang belum pulang
 
-**Adegan 15 · Narasi (2:03–2:09):** Jenazahmu tak diminta siapa pun. Sampai kini, makammu belum diketahui pasti.
+**Narasi adegan 15 (2:03–2:09):** Jenazahmu tak diminta siapa pun. Sampai kini, makammu belum diketahui pasti.
 
 ```
 Wide shot at eye level of an empty patch of land at the edge of Martapura at dusk, quiet.
@@ -371,7 +371,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:09–2:18):** Kepalamu dibawa ke Belanda. Tengkorakmu tercatat di koleksi sebuah museum anatomi di Leiden... dan belum pernah pulang.
+**Narasi adegan 16 (2:09–2:18):** Kepalamu dibawa ke Belanda. Tengkorakmu tercatat di koleksi sebuah museum anatomi di Leiden... dan belum pernah pulang.
 
 ```
 Medium shot looking down a dim storage corridor of an old anatomy museum in Leiden, the Netherlands, still and cold.
@@ -480,9 +480,9 @@ Pustaka sudah punya tiga cue dari video Tabanio (`sungai-dan-tombak-…`, `kapal
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Salat yang terputus | 1–2 | 1:00 | Hening tegang yang pecah, lalu kenangan gagah yang getir; petikan panting dan gendang pelan |
-| 2 · Tangan kosong | 3–4 | 0:55 | Sunyi hutan yang letih, kehangatan palsu, lalu derap gendang cepat yang patah |
-| 3 · Lapangan Martapura | 5–6 | 0:45 | Khidmat dan dingin, gong rendah, hening, berakhir sendu menggantung |
+| 1: Salat yang terputus | 1–2 | 1:00 | Hening tegang yang pecah, lalu kenangan gagah yang getir; petikan panting dan gendang pelan |
+| 2: Tangan kosong | 3–4 | 0:55 | Sunyi hutan yang letih, kehangatan palsu, lalu derap gendang cepat yang patah |
+| 3: Lapangan Martapura | 5–6 | 0:45 | Khidmat dan dingin, gong rendah, hening, berakhir sendu menggantung |
 
 **Cue 1**
 

@@ -1,6 +1,6 @@
 # Konsep Video POV: Satu Musim
 
-Dec 7, 2026 · @Rafi
+Dec 7, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -24,7 +24,7 @@ Bagian 4 seri Sehelai Sarung. Tiga tahun setelah meninggalkan Kremil, Sumirah hi
 | Benang merah | Mangkuk enamel yang dibawa dari Kremil akhirnya dikembalikan, lalu berganti menjadi pikulan yang diwariskan. Sarung tetap menyelimuti Ningsih dari gubuk sampai emper toko. Kasan, yang di bagian 2 memalingkan muka, kini yang menunggu jawaban. |
 | Dipilih karena | Brief Tahap 1 disetujui Rafi 2026-12-07, mengikuti peta bagian 4 di SERI.md: jatuh lagi karena penertiban, bangkit dengan memikul angsle bersama lelaki tua itu, Kasan kembali tua dan sakit lalu meminta maaf, akhir terbuka. |
 | Asumsi | Tahun 1983, satu musim hujan. Bagian 4 tetap terpisah dari bagian 5 (metrik bagian 3 belum ada saat konsep ini ditulis). Utang kepada mami ditutup dengan satu kalimat (anak buah mami tak pernah menemukan Sumirah). Penertiban ditulis umum tanpa nama tempat, dinas, atau tanggal. Lelaki tua penjual angsle tetap tanpa nama dan pulang ke desanya di akhir musim. Kasan ±34 tahun, kini tukang becak sewaan. Ningsih ±5 tahun, di narasi disebut "anakmu". Semua bidikan B, sama dengan bagian 1–3. |
-| Versi | v1 · 2026-12-07 |
+| Versi | v1, 2026-12-07 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -43,7 +43,7 @@ Ilustrasi vektor detail, menyambung bagian 1–3 tetapi berpindah dari kampung d
 
 **Tokoh berlembar karakter.** `Sumirah 1980` dari pustaka dipakai ulang di semua adegan yang menampilkan Sumirah: tiga tahun kemudian wajah dan busananya tidak berubah jauh, jadi perbedaannya cukup ditulis di prompt (sedikit lebih kurus, kebaya lebih pudar dengan tambalan di siku, selendang menjadi alas bahu saat memikul). Tas pandan tidak dibawa. `Penjual Angsle` dari pustaka dipakai di adegan 7–12, dengan dua perubahan di prompt: sarungnya cokelat polos (sarung kotak-kotak sudah ia berikan di bagian 1), dan ia lebih tua, lebih bungkuk, dan sering terbatuk. `Kasan 1983` lembar baru, dibuat dengan mengunggah lembar `Kasan 1979` dari pustaka sebagai acuan wajah; tampil di adegan 13–17.
 
-**Deskripsi baku · Kasan 1983**
+**Deskripsi baku: Kasan 1983**
 
 ```
 Kasan 1983, a 34-year-old Javanese man from Lamongan, East Java, now a poor rented-becak driver in Surabaya in 1983. Gaunt and slightly bent, thinner than his frame should be, sun-darkened brown skin, a square face with high cheekbones, hollow cheeks and deep lines that make him look far older than his age, tired narrow eyes with dark shadows, short uncombed black hair going grey at the temples, a ragged moustache and a few days of grey-flecked stubble. He wears a faded, stretched-out brown cotton T-shirt with a small tear at the collar over a greyed singlet, patched dark-grey cotton trousers rolled up to mid-calf, and worn-down black rubber sandals; a frayed, greyish towel hangs around his neck. No watch and no ring. He keeps one hand near his chest as if holding back a cough, his shoulders hunched and his eyes lowered, quick to look away.
@@ -143,7 +143,7 @@ Cara pakai: buat satu lembar baru dulu, `Kasan 1983`, dengan mengunggah lembar `
 
 ### Lembar karakter
 
-**Lembar karakter · Kasan 1983**
+**Lembar karakter: Kasan 1983**
 
 Buat baru dengan mengunggah lembar `Kasan 1979` dari pustaka (`aset/pustaka/tokoh/kasan-1979/kasan-1979.jpg`) sebagai acuan wajah.
 
@@ -159,7 +159,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Sumirah 1980**
+**Lembar karakter: Sumirah 1980**
 
 Sudah ada di pustaka (`sumirah-1980`, berkas `aset/pustaka/tokoh/sumirah-1980/sumirah 1980.jpg`); jangan dibuat ulang. Tiga tahun kemudian perubahannya kecil, jadi ditulis di setiap prompt adegan: sedikit lebih kurus, kebaya lebih pudar dengan tambalan di siku, dan tanpa tas pandan. Prompt di bawah disalin dari bagian 3 untuk rujukan.
 
@@ -175,7 +175,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Penjual Angsle**
+**Lembar karakter: Penjual Angsle**
 
 Sudah ada di pustaka (`penjual-angsle-jalan-tunjungan`, berkas `aset/pustaka/tokoh/penjual-angsle-jalan-tunjungan/lembar-karakter.png`); jangan dibuat ulang. Di lembar itu ia masih bersarung kotak-kotak marun-hijau, jadi setiap prompt adegannya menuliskan sarung cokelat polos, tubuh yang lebih bungkuk, dan batuk. Prompt di bawah disalin dari bagian 1 untuk rujukan.
 
@@ -192,7 +192,7 @@ Aspect ratio: 9:16
 
 ### Babak 1
 
-**Adegan 1 · Narasi (0:00–0:12):** Tiga tahun sudah kamu meninggalkan Kremil. Kini kamu tinggal di gubuk di tepi Kalimas, dan anakmu tidur berselimut sarung lelaki tua itu.
+**Narasi adegan 1 (0:00–0:12):** Tiga tahun sudah kamu meninggalkan Kremil. Kini kamu tinggal di gubuk di tepi Kalimas, dan anakmu tidur berselimut sarung lelaki tua itu.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -206,7 +206,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 1:** Hook; kipas, asap anglo, jemuran, dan air kali membuat detik pertama hidup, sementara Sumirah menoleh ke anaknya yang tidur. Durasi: adegan ±12,4 dtk, klip 8 dtk; frame terakhir ditahan ±4 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
+**Gerak klip adegan 1:** Hook; kipas, asap anglo, jemuran, dan air kali membuat detik pertama hidup, sementara Sumirah menoleh ke anaknya yang tidur. Durasi: adegan ±12,4 dtk, klip 8 dtk; frame terakhir ditahan ±4 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
 
 ```
 The bamboo fan flaps softly and the charcoal glows brighter with each stroke, thin smoke curling up from the stove; the laundry on the line stirs in a light breeze and the brown river ripples slowly behind; Sumirah's shoulders rise with a slow breath as she keeps looking back at the sleeping child. Very slow camera push-in toward Sumirah.
@@ -214,7 +214,7 @@ An 8-second clip: slow, even, continuous motion from the first second to the las
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 2 · Narasi (0:12–0:23):** Setiap pagi kamu menjual kopi di pinggir jalan. Mangkuk angsle itu masih kamu simpan. Pemiliknya tak pernah kamu temui lagi.
+**Narasi adegan 2 (0:12–0:23):** Setiap pagi kamu menjual kopi di pinggir jalan. Mangkuk angsle itu masih kamu simpan. Pemiliknya tak pernah kamu temui lagi.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -228,7 +228,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:23–0:33):** Anak buah mami tak pernah menemukanmu. Tapi setiap ada langkah berat di malam hari, kamu masih terbangun.
+**Narasi adegan 3 (0:23–0:33):** Anak buah mami tak pernah menemukanmu. Tapi setiap ada langkah berat di malam hari, kamu masih terbangun.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -244,7 +244,7 @@ Aspect ratio: 9:16
 
 ### Babak 2
 
-**Adegan 4 · Narasi (0:33–0:41):** Suatu pagi, petugas datang membongkar gubuk-gubuk di sepanjang tepi kali. Kata mereka, bangunan liar.
+**Narasi adegan 4 (0:33–0:41):** Suatu pagi, petugas datang membongkar gubuk-gubuk di sepanjang tepi kali. Kata mereka, bangunan liar.
 
 ```
 Wide shot from a distance along the riverbank on a pale morning, dust hanging in the air.
@@ -256,7 +256,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:52):** Kamu hanya sempat menyelamatkan anakmu, sarung itu, dan sebuah mangkuk. Di catatan petugas, kalian hanya dua kata: tuna wisma.
+**Narasi adegan 5 (0:41–0:52):** Kamu hanya sempat menyelamatkan anakmu, sarung itu, dan sebuah mangkuk. Di catatan petugas, kalian hanya dua kata: tuna wisma.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -270,7 +270,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:52–1:01):** Malam itu hujan turun. Kamu kembali tidur di emper toko bersama anakmu, seperti lima tahun lalu.
+**Narasi adegan 6 (0:52–1:01):** Malam itu hujan turun. Kamu kembali tidur di emper toko bersama anakmu, seperti lima tahun lalu.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -286,7 +286,7 @@ Aspect ratio: 9:16
 
 ### Babak 3
 
-**Adegan 7 · Narasi (1:01–1:11):** Tengah malam, denting mangkuk itu terdengar lagi. Lelaki tua itu berjalan lebih pelan sekarang, berhenti setiap kali terbatuk.
+**Narasi adegan 7 (1:01–1:11):** Tengah malam, denting mangkuk itu terdengar lagi. Lelaki tua itu berjalan lebih pelan sekarang, berhenti setiap kali terbatuk.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -302,7 +302,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:23):** Kamu menyodorkan mangkuk itu kepadanya, tiga tahun terlambat. Ia hanya tersenyum... lalu menatap pikulannya yang terlalu berat.
+**Narasi adegan 8 (1:11–1:23):** Kamu menyodorkan mangkuk itu kepadanya, tiga tahun terlambat. Ia hanya tersenyum... lalu menatap pikulannya yang terlalu berat.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -318,7 +318,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 8:** Momen hening; uap, rintik terakhir, dan senyum lelaki tua mengisi sunyi. Durasi: adegan ±11,8 dtk, klip 8 dtk; frame terakhir ditahan ±4 dtk.
+**Gerak klip adegan 8:** Momen hening; uap, rintik terakhir, dan senyum lelaki tua mengisi sunyi. Durasi: adegan ±11,8 dtk, klip 8 dtk; frame terakhir ditahan ±4 dtk.
 
 ```
 Thin steam rises and drifts from the pot, the charcoal glows and dims softly, and the last raindrops fall into the puddles with small ripples; the old man's faint smile deepens a little as his eyes lower toward the shoulder pole, and Sumirah's hands tremble slightly around the bowl. Very slow camera push-in toward the two of them.
@@ -326,7 +326,7 @@ An 8-second clip: slow, continuous motion, with the key movement in the first 2 
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 9 · Narasi (1:23–1:33):** Sejak malam itu, kamulah yang memikulnya, dan ia berjalan di sampingmu. Bahumu perih, tapi langkahmu tidak berhenti.
+**Narasi adegan 9 (1:23–1:33):** Sejak malam itu, kamulah yang memikulnya, dan ia berjalan di sampingmu. Bahumu perih, tapi langkahmu tidak berhenti.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -344,7 +344,7 @@ Aspect ratio: 9:16
 
 ### Babak 4
 
-**Adegan 10 · Narasi (1:33–1:42):** Sepanjang musim hujan, ia mengajarimu merebus santan dan daun pandan, mengukus ketan, dan memotong roti.
+**Narasi adegan 10 (1:33–1:42):** Sepanjang musim hujan, ia mengajarimu merebus santan dan daun pandan, mengukus ketan, dan memotong roti.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -360,7 +360,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:42–1:51):** Kamu belajar membunyikan mangkuk di depan pintu-pintu. Ada yang membeli, ada yang mengenali wajahmu lalu menutup pintunya.
+**Narasi adegan 11 (1:42–1:51):** Kamu belajar membunyikan mangkuk di depan pintu-pintu. Ada yang membeli, ada yang mengenali wajahmu lalu menutup pintunya.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -376,7 +376,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:51–2:00):** Di akhir musim hujan, ia pulang ke desanya. Pikulan itu ia tinggalkan di bahumu.
+**Narasi adegan 12 (1:51–2:00):** Di akhir musim hujan, ia pulang ke desanya. Pikulan itu ia tinggalkan di bahumu.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -394,7 +394,7 @@ Aspect ratio: 9:16
 
 ### Babak 5
 
-**Adegan 13 · Narasi (2:00–2:09):** Suatu malam, seorang tukang becak memarkir becaknya dan memesan semangkuk. Tangannya gemetar saat menerima mangkuk darimu.
+**Narasi adegan 13 (2:00–2:09):** Suatu malam, seorang tukang becak memarkir becaknya dan memesan semangkuk. Tangannya gemetar saat menerima mangkuk darimu.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -410,7 +410,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:09–2:18):** Kasan. Kurus, tua, terbatuk-batuk. Katanya, juragan becak itu bangkrut, dan istri barunya pulang ke orang tuanya.
+**Narasi adegan 14 (2:09–2:18):** Kasan. Kurus, tua, terbatuk-batuk. Katanya, juragan becak itu bangkrut, dan istri barunya pulang ke orang tuanya.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -426,7 +426,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:18–2:26):** Dulu, ia bilang tidak mengenalmu. Malam ini, ia menyebut namamu... dan meminta maaf.
+**Narasi adegan 15 (2:18–2:26):** Dulu, ia bilang tidak mengenalmu. Malam ini, ia menyebut namamu... dan meminta maaf.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -444,7 +444,7 @@ Aspect ratio: 9:16
 
 ### Babak 6
 
-**Adegan 16 · Narasi (2:26–2:35):** Anakmu terbangun di dingklik, lalu menarik ujung kainmu. Ia menatap lelaki asing itu. "Siapa, Mak?"
+**Narasi adegan 16 (2:26–2:35):** Anakmu terbangun di dingklik, lalu menarik ujung kainmu. Ia menatap lelaki asing itu. "Siapa, Mak?"
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -460,7 +460,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:35–2:46):** Kasan menunggu, mangkuknya masih di tangan. Kamu menatap lelaki yang dulu memalingkan muka darimu. Kali ini, kamulah yang memilih.
+**Narasi adegan 17 (2:35–2:46):** Kasan menunggu, mangkuknya masih di tangan. Kamu menatap lelaki yang dulu memalingkan muka darimu. Kali ini, kamulah yang memilih.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -476,7 +476,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 17:** Penutup; uap dan cahaya bohlam bergerak pelan di antara Sumirah dan Kasan, berlanjut di bawah kartu Ulikan. Durasi: adegan ±14,3 dtk (10,8 dtk + 3,5 dtk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±6 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
+**Gerak klip adegan 17:** Penutup; uap dan cahaya bohlam bergerak pelan di antara Sumirah dan Kasan, berlanjut di bawah kartu Ulikan. Durasi: adegan ±14,3 dtk (10,8 dtk + 3,5 dtk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±6 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
 
 ```
 Steam drifts slowly upward between them and the bare bulb's light flickers very faintly; the charcoal glows and dims; Kasan's fingers tighten a little around the bowl while Sumirah stays still, only her breath moving. Very slow, steady camera push-in toward Sumirah.
@@ -584,9 +584,9 @@ Tiga cue mengikuti perubahan suasana; sambung di editor dengan crossfade 1–2 d
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Tepi kali | 1–2 | 1:10 | Sederhana dan waspada, lalu berat dan sedih |
-| 2 · Satu musim | 3–4 | 1:05 | Haru, lalu hangat dan bertekad |
-| 3 · Pilihan | 5–6 | 0:55 | Tertahan, getir, menggantung (tema seri); berlanjut di bawah kartu Ulikan |
+| 1: Tepi kali | 1–2 | 1:10 | Sederhana dan waspada, lalu berat dan sedih |
+| 2: Satu musim | 3–4 | 1:05 | Haru, lalu hangat dan bertekad |
+| 3: Pilihan | 5–6 | 0:55 | Tertahan, getir, menggantung (tema seri); berlanjut di bawah kartu Ulikan |
 
 **Cue 1**
 
@@ -785,5 +785,5 @@ Perubahan kolom visual di Tahap 2B (narasi tidak berubah): di adegan 13 wajah Ka
 
 ## Ide cadangan
 
-- Rekaan · Sehelai Sarung · **Tri Tuna**: Sumirah terjaring operasi penertiban dan dibawa ke penampungan, lalu harus membuktikan bahwa ia bukan "tuna susila" lagi. Lebih tegang, tetapi berisiko menampilkan anak dalam razia.
-- Rekaan · Sehelai Sarung · **Transmigran**: Kasan memilih ikut transmigrasi tuna wisma ke luar Jawa dan meminta Sumirah ikut. Bisa menjadi jawaban terbuka bagian 4 yang dibawa ke bagian 5.
+- Rekaan, Sehelai Sarung, **Tri Tuna**: Sumirah terjaring operasi penertiban dan dibawa ke penampungan, lalu harus membuktikan bahwa ia bukan "tuna susila" lagi. Lebih tegang, tetapi berisiko menampilkan anak dalam razia.
+- Rekaan, Sehelai Sarung, **Transmigran**: Kasan memilih ikut transmigrasi tuna wisma ke luar Jawa dan meminta Sumirah ikut. Bisa menjadi jawaban terbuka bagian 4 yang dibawa ke bagian 5.

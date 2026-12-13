@@ -1,4 +1,4 @@
-# Seri: Sampai ke Gerbang · Inggit Garnasih
+# Seri: Sampai ke Gerbang, Inggit Garnasih
 
 Rencana seri narasi sejarah (skill narasi-sejarah), 3 Part. Ketiga konsep disetujui 2026-12-12 (v1), lalu direvisi untuk retensi antar-Part dan perpanjangan Part 1 dan 2, dan klaimnya diverifikasi ulang 2026-12-13. Versi terakhir: Part 1 v3.1, Part 2 v2, Part 3 v3; judul tayang tiap Part tercatat di peta seri. Nama seri "Sampai ke Gerbang" dipakai sebagai nama kerja di katalog.
 
@@ -6,7 +6,7 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 3 Part. Ketiga konsep disetu
 
 | Keputusan | Isi |
 | --- | --- |
-| Format | Narasi · pencerita · bersambung, 3 Part |
+| Format | Narasi, pencerita, bersambung, 3 Part |
 | Sudut cerita | Dari sudut Inggit Garnasih: jasanya dibuktikan lewat pengakuan Soekarno sendiri (otobiografi, Cindy Adams) dan kesaksian Inggit; tanpa menjelekkan Soekarno atau Fatmawati |
 | Lapisan | Sejarah |
 | Kadar dramatis | Bebas (tanpa dialog karangan) |
@@ -31,9 +31,9 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 3 Part. Ketiga konsep disetu
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1 · Telur Berlubang Jarum | 1921–1933 | Bagaimana seorang ibu kos menjaga Soekarno dan gerakannya tetap hidup saat ia dikurung? | Soekarno bebas 31 Desember 1931; Agustus 1933 ditangkap lagi, Inggit ikut ke pembuangan | disetujui (v3.1 · 2026-12-13; judul tayang "Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1)") |
-| 2 · Makam di Ende | 1934–1942 | Berapa harga yang ia bayar untuk ikut ke pembuangan? | Jepang datang; mereka meninggalkan Bengkulu, Fatmawati tetap di sana | disetujui (v2 · 2026-12-13; judul tayang "Harga yang Inggit Bayar karena Ikut Soekarno Dibuang (Part 2)") |
-| 3 · Gerbang yang Tak Ia Masuki | 1942–1984, epilog 2026 | Mengapa ia memilih pergi tepat sebelum kemerdekaan? | Inggit wafat 1984; gelar pahlawan nasional masih tertunda | disetujui (v3 · 2026-12-13; judul tayang "Surat Bertanda Tangan Hatta untuk Inggit dan Soekarno (Part 3)") |
+| 1: Telur Berlubang Jarum | 1921–1933 | Bagaimana seorang ibu kos menjaga Soekarno dan gerakannya tetap hidup saat ia dikurung? | Soekarno bebas 31 Desember 1931; Agustus 1933 ditangkap lagi, Inggit ikut ke pembuangan | disetujui (v3.1, 2026-12-13; judul tayang "Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1)") |
+| 2: Makam di Ende | 1934–1942 | Berapa harga yang ia bayar untuk ikut ke pembuangan? | Jepang datang; mereka meninggalkan Bengkulu, Fatmawati tetap di sana | disetujui (v2, 2026-12-13; judul tayang "Harga yang Inggit Bayar karena Ikut Soekarno Dibuang (Part 2)") |
+| 3: Gerbang yang Tak Ia Masuki | 1942–1984, epilog 2026 | Mengapa ia memilih pergi tepat sebelum kemerdekaan? | Inggit wafat 1984; gelar pahlawan nasional masih tertunda | disetujui (v3, 2026-12-13; judul tayang "Surat Bertanda Tangan Hatta untuk Inggit dan Soekarno (Part 3)") |
 
 ## Ide cadangan seri
 

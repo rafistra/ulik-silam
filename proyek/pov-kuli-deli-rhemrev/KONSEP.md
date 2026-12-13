@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Kuli Kontrak di Kebun Tembakau Deli |
 | Slug | pov-kuli-deli-rhemrev |
-| Versi | v1 · 2026-11-07 |
+| Versi | v1, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Deli, Sumatra Timur |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,9 +39,9 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 5, 9 dari belakang atau samping-belakang, wajah tidak dominan; adegan B lain menyorot kawan sebangsal, van den Brand, Rhemrev (dari belakang), tangan Idenburg, bangsal kosong, dan meja arsip.
 
-**Deskripsi tokoh baku · Kuli Tembakau:** Kuli Tembakau, a fictional Teochew Chinese contract coolie, about 23, from the coast near Swatow, working a tobacco field on a Deli estate, East Sumatra, June 1903. Lean and wiry, medium height, light golden-tan sunburnt skin, narrow oval face with high cheekbones, dark brown single-lidded eyes, straight black brows, low broad nose, thin lips; front of the scalp shaved and growing back as short stubble, the rest of the black hair in one long braided queue to mid-back. Faded indigo-blue plain cotton work jacket with a low stand collar and a diagonal side closure of cloth knot buttons, sleeves rolled to the elbows; loose plain black cotton trousers rolled to mid-calf, tied with a plain cloth sash; barefoot; a wide conical woven-bamboo hat hanging on his back by a cord. Tobacco-stained fingertips, a small healed pale scar on the back of the left hand, no jewelry. Carries a tjangkol, a heavy short-handled hoe with a broad iron blade. Guarded posture, shoulders drawn in, eyes quick to glance toward whoever holds power.
+**Deskripsi tokoh baku (Kuli Tembakau):** Kuli Tembakau, a fictional Teochew Chinese contract coolie, about 23, from the coast near Swatow, working a tobacco field on a Deli estate, East Sumatra, June 1903. Lean and wiry, medium height, light golden-tan sunburnt skin, narrow oval face with high cheekbones, dark brown single-lidded eyes, straight black brows, low broad nose, thin lips; front of the scalp shaved and growing back as short stubble, the rest of the black hair in one long braided queue to mid-back. Faded indigo-blue plain cotton work jacket with a low stand collar and a diagonal side closure of cloth knot buttons, sleeves rolled to the elbows; loose plain black cotton trousers rolled to mid-calf, tied with a plain cloth sash; barefoot; a wide conical woven-bamboo hat hanging on his back by a cord. Tobacco-stained fingertips, a small healed pale scar on the back of the left hand, no jewelry. Carries a tjangkol, a heavy short-handled hoe with a broad iron blade. Guarded posture, shoulders drawn in, eyes quick to glance toward whoever holds power.
 
-**Tangan baku · Babak 1–6:** Hands and forearms of a young Teochew Chinese man in his early twenties: light golden-tan sunburnt skin, lean sinewy forearms, thick calluses across the palms and finger pads, short broken nails and fingertips stained dark brownish-green with tobacco sap, a small healed pale scar across the back of the left hand, loose sleeves of a faded indigo-blue plain cotton work jacket rolled to just below the elbows, no rings, bracelets or tattoos.
+**Tangan baku babak 1–6:** Hands and forearms of a young Teochew Chinese man in his early twenties: light golden-tan sunburnt skin, lean sinewy forearms, thick calluses across the palms and finger pads, short broken nails and fingertips stained dark brownish-green with tobacco sap, a small healed pale scar across the back of the left hand, loose sleeves of a faded indigo-blue plain cotton work jacket rolled to just below the elbows, no rings, bracelets or tattoos.
 
 **Figuran:** kuli lain memakai jaket katun abu-abu, cokelat, atau hitam pudar, sebagian bertelanjang dada atau berompi, ikat kepala kain atau topi jerami usang, usia dan perawakan beragam, tanpa jaket indigo milik "kamu". Tandil (adegan 5, 6, 11) lelaki Tionghoa paruh baya bertubuh berat, kumis tipis menjuntai, kuncir beruban, jaket katun hitam yang lebih baik dikancing sampai leher, sepatu kain hitam, tongkat rotan; tampil tiga kali tanpa lembar karakter, jadi ciri ini disalin di setiap prompt. Asisten dan tuan kebun Belanda berjas tutup putih, celana putih, helm gabus berbalut kain putih, tongkat rotan. Rhemrev (adegan 12, 13) dan van den Brand (adegan 10) berwajah rekaan dan masing-masing tampil paling banyak dua kali; Idenburg (adegan 14) hanya tangannya.
 
@@ -123,7 +123,7 @@ Saran referensi: unggah foto domain publik KITLV 5487 ("Het rijgen van de tabak 
 
 ### Lembar karakter
 
-**Lembar karakter · Kuli Tembakau**
+**Lembar karakter: Kuli Tembakau**
 
 ```
 Character reference sheet of Kuli Tembakau.
@@ -138,7 +138,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Kontrak tiga tahun
 
-**Adegan 1 · Narasi (0:00–0:09):** Kontrakmu tiga tahun. Kalau kabur, kamu bisa ditangkap dan dihukum. Bulan ini, seorang jaksa dari Batavia datang bertanya.
+**Narasi adegan 1 (0:00–0:09):** Kontrakmu tiga tahun. Kalau kabur, kamu bisa ditangkap dan dihukum. Bulan ini, seorang jaksa dari Batavia datang bertanya.
 
 ```
 The viewer is Kuli Tembakau: the hands and forearms in the foreground match the first-person panel of the Kuli Tembakau reference image.
@@ -152,7 +152,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:17):** Kamu datang dari pesisir dekat Swatow, di selatan Tiongkok. Uang muka kontrakmu langsung menjadi utang pertamamu.
+**Narasi adegan 2 (0:09–0:17):** Kamu datang dari pesisir dekat Swatow, di selatan Tiongkok. Uang muka kontrakmu langsung menjadi utang pertamamu.
 
 ```
 Same character as the Kuli Tembakau reference image.
@@ -166,7 +166,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:28):** Tugasmu satu ladang tembakau. Daunnya kelak membungkus cerutu di Eropa. Upahmu dihitung per seribu batang. Tapi uangnya... jarang kamu pegang.
+**Narasi adegan 3 (0:17–0:28):** Tugasmu satu ladang tembakau. Daunnya kelak membungkus cerutu di Eropa. Upahmu dihitung per seribu batang. Tapi uangnya... jarang kamu pegang.
 
 ```
 The viewer is Kuli Tembakau: the hands and forearms in the foreground match the first-person panel of the Kuli Tembakau reference image.
@@ -182,7 +182,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Uang yang bukan uang
 
-**Adegan 4 · Narasi (0:28–0:37):** Sebagian upahmu dibayar dengan logam yang cuma laku di satu tempat. Kedai kebun. Di sana pula, utangmu dicatat.
+**Narasi adegan 4 (0:28–0:37):** Sebagian upahmu dibayar dengan logam yang cuma laku di satu tempat. Kedai kebun. Di sana pula, utangmu dicatat.
 
 ```
 The viewer is Kuli Tembakau: the hands and forearms in the foreground match the first-person panel of the Kuli Tembakau reference image.
@@ -196,7 +196,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:37–0:48):** Di malam gajian akhir musim, meja dadu dibuka. Tabungan setahun bisa habis semalam. Lalu kontrak baru disodorkan, dengan uang muka baru.
+**Narasi adegan 5 (0:37–0:48):** Di malam gajian akhir musim, meja dadu dibuka. Tabungan setahun bisa habis semalam. Lalu kontrak baru disodorkan, dengan uang muka baru.
 
 ```
 Same character as the Kuli Tembakau reference image.
@@ -209,7 +209,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:59):** Tandilmu orang Tionghoa juga. Ia mendapat bagian dari kerja regumu. Dan di belakang bangsal, ada tiang yang bukan untuk menjemur daun.
+**Narasi adegan 6 (0:48–0:59):** Tandilmu orang Tionghoa juga. Ia mendapat bagian dari kerja regumu. Dan di belakang bangsal, ada tiang yang bukan untuk menjemur daun.
 
 ```
 The viewer is Kuli Tembakau: the hands and forearms in the foreground match the first-person panel of the Kuli Tembakau reference image.
@@ -225,7 +225,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Tiang di belakang bangsal
 
-**Adegan 7 · Narasi (0:59–1:08):** Tiga malam lalu, kawan sebangsalmu kabur. Tanpa surat jalan, kuli dilarang keluar kebun. Ia tertangkap sebelum sampai pelabuhan.
+**Narasi adegan 7 (0:59–1:08):** Tiga malam lalu, kawan sebangsalmu kabur. Tanpa surat jalan, kuli dilarang keluar kebun. Ia tertangkap sebelum sampai pelabuhan.
 
 ```
 Medium shot at sleeping-bench height, inside a long dark coolie barracks at night, woven-bamboo walls and a high atap roof lost in darkness, moonlight leaking through the gaps.
@@ -237,7 +237,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:08–1:17):** Ia diikat di tiang itu. Kamu hanya melihat bayangannya... dan mendengar rantainya sampai subuh.
+**Narasi adegan 8 (1:08–1:17):** Ia diikat di tiang itu. Kamu hanya melihat bayangannya... dan mendengar rantainya sampai subuh.
 
 ```
 The viewer is Kuli Tembakau: the hands and forearms in the foreground match the first-person panel of the Kuli Tembakau reference image.
@@ -251,7 +251,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:17–1:27):** Bagi tuan kebun, ini soal disiplin. Tanpa ancaman hukuman, kata mereka, kuli akan kabur. Tapi seseorang di Medan sudah menuliskannya.
+**Narasi adegan 9 (1:17–1:27):** Bagi tuan kebun, ini soal disiplin. Tanpa ancaman hukuman, kata mereka, kuli akan kabur. Tapi seseorang di Medan sudah menuliskannya.
 
 ```
 Same character as the Kuli Tembakau reference image.
@@ -267,7 +267,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Brosur dari Medan
 
-**Adegan 10 · Narasi (1:27–1:39):** Kabarnya, penulisnya orang Belanda sendiri: pengacara Medan, van den Brand. Tahun lalu, terbit brosurnya, Jutaan dari Deli. Menurutnya, aturan kuli itu semacam perbudakan.
+**Narasi adegan 10 (1:27–1:39):** Kabarnya, penulisnya orang Belanda sendiri: pengacara Medan, van den Brand. Tahun lalu, terbit brosurnya, Jutaan dari Deli. Menurutnya, aturan kuli itu semacam perbudakan.
 
 ```
 Medium shot at eye level, a lawyer's office in Medan in 1902, high whitewashed walls, a cloth punkah fan hanging from the ceiling, tall louvred shutters open onto a dusty street with a passing horse cart.
@@ -279,7 +279,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:39–1:50):** Tuduhannya sampai dibahas parlemen Belanda. Bulan Juni, jaksa Rhemrev tiba di Medan, lalu mendatangi kebun-kebun. Semalam, tandilmu berbisik: kalau ditanya, bilang semuanya baik.
+**Narasi adegan 11 (1:39–1:50):** Tuduhannya sampai dibahas parlemen Belanda. Bulan Juni, jaksa Rhemrev tiba di Medan, lalu mendatangi kebun-kebun. Semalam, tandilmu berbisik: kalau ditanya, bilang semuanya baik.
 
 ```
 The viewer is Kuli Tembakau: the hands and forearms in the foreground match the first-person panel of the Kuli Tembakau reference image.
@@ -295,7 +295,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Pertanyaan sang jaksa
 
-**Adegan 12 · Narasi (1:50–1:59):** Jaksa itu menatapmu, dan tuan kebun berdiri di belakangnya. Kamu tak berkata apa-apa. Kamu hanya menggulung lengan bajumu.
+**Narasi adegan 12 (1:50–1:59):** Jaksa itu menatapmu, dan tuan kebun berdiri di belakangnya. Kamu tak berkata apa-apa. Kamu hanya menggulung lengan bajumu.
 
 ```
 The viewer is Kuli Tembakau: the hands and forearms in the foreground match the first-person panel of the Kuli Tembakau reference image.
@@ -309,7 +309,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:59–2:12):** Rhemrev menilai sebagian tulisan itu berlebihan. Tapi intinya benar: penyalahgunaan kuasa, penganiayaan, penahanan tanpa hak. Laporannya selesai awal 1904... tapi siapa yang boleh membacanya?
+**Narasi adegan 13 (1:59–2:12):** Rhemrev menilai sebagian tulisan itu berlebihan. Tapi intinya benar: penyalahgunaan kuasa, penganiayaan, penahanan tanpa hak. Laporannya selesai awal 1904... tapi siapa yang boleh membacanya?
 
 ```
 Medium shot from behind and to the side, a study in Batavia at night in late 1903, a tall dark window streaked with tropical rain.
@@ -323,7 +323,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Laporan di dalam laci
 
-**Adegan 14 · Narasi (2:12–2:25):** Menteri Jajahan Idenburg menulis di pinggirnya: kisah sedih tentang penderitaan dan ketidakadilan. Lalu laporan itu disimpan, tak diumumkan. Pengawas kerja dibentuk, tapi hukuman kontrak tetap berlaku.
+**Narasi adegan 14 (2:12–2:25):** Menteri Jajahan Idenburg menulis di pinggirnya: kisah sedih tentang penderitaan dan ketidakadilan. Lalu laporan itu disimpan, tak diumumkan. Pengawas kerja dibentuk, tapi hukuman kontrak tetap berlaku.
 
 ```
 Close shot from above, a heavy dark oak desk in a ministry office in The Hague in winter 1904, grey daylight from a tall window and one warm brass oil lamp.
@@ -335,7 +335,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:25–2:35):** Di kebun tembakau Deli, hukuman itu baru dihapus tahun 1931. Saat itu, Amerika mengancam menolak tembakau buatan kuli kontrak.
+**Narasi adegan 15 (2:25–2:35):** Di kebun tembakau Deli, hukuman itu baru dihapus tahun 1931. Saat itu, Amerika mengancam menolak tembakau buatan kuli kontrak.
 
 ```
 Medium-wide shot at eye level, inside an old empty tobacco drying shed at dusk, its tall atap roof sagging, rows of bare drying sticks with no leaves, amber light slanting through broken shutters; through the open end of the shed a weathered wooden post stands alone in tall grass, a rusted chain half buried at its foot. No people.
@@ -346,7 +346,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:35–2:46):** Laporan Rhemrev baru terbit utuh tahun 1987, dalam buku sejarawan Jan Breman. Di halamannya, ada jawaban yang dulu tak berani kamu ucapkan.
+**Narasi adegan 16 (2:35–2:46):** Laporan Rhemrev baru terbit utuh tahun 1987, dalam buku sejarawan Jan Breman. Di halamannya, ada jawaban yang dulu tak berani kamu ucapkan.
 
 ```
 Close-medium shot at table height, an archive reading room at night, darkness all around and above a single warm reading lamp.
@@ -451,9 +451,9 @@ Karakter: 537
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Daun dan utang | 1–2 | 1:05 | Ritme kerja yang pelan dan menekan, ruang judi yang pengap, berakhir menggantung |
-| 2 · Tiang dan brosur | 3–4 | 1:00 | Sunyi mencekam, turun hampir hening, lalu denyut tegang kabar dari Medan |
-| 3 · Laporan di laci | 5–6 | 1:05 | Tegang di beranda, lalu berkabung, dingin, dan reflektif |
+| 1: Daun dan utang | 1–2 | 1:05 | Ritme kerja yang pelan dan menekan, ruang judi yang pengap, berakhir menggantung |
+| 2: Tiang dan brosur | 3–4 | 1:00 | Sunyi mencekam, turun hampir hening, lalu denyut tegang kabar dari Medan |
+| 3: Laporan di laci | 5–6 | 1:05 | Tegang di beranda, lalu berkabung, dingin, dan reflektif |
 
 **Cue 1**
 
@@ -715,6 +715,6 @@ Dramatisasi berdasarkan catatan sejarah. Sumber utama: Stories from Deli; ulasan
 
 ## Ide cadangan
 
-- sejarah · Kuli Deli · POV kuli perempuan Jawa penyortir daun di gudang fermentasi, 1903. Hook: "Daun yang kamu sortir dihargai lebih tinggi daripada dirimu." Ditolak karena sumber utama tentang perempuan kuli berpusat pada kekerasan seksual (Teeuwen; Wikipedia NL), yang terlalu peka untuk format POV pendek.
-- sejarah · Laporan Rhemrev · POV jaksa J.L.T. Rhemrev sendiri, Juni 1903 sampai awal 1904. Hook: "Kamu jaksa dari Batavia. Setiap kebun yang kamu datangi sudah tahu kamu akan datang." Ditolak karena biografinya tipis, tanpa potret, dan hampir semua pikirannya harus direka; bisa dipakai bila isi laporan (buku Breman 1987) bisa dibaca langsung.
-- sejarah · Kuli Deli · POV tandil yang dibayar komisi dari hasil regunya. Hook: "Kamu memukul supaya regumu tidak dipukul orang lain." Ditolak sementara karena berisiko terbaca membenarkan kekerasan; cocok sebagai part 2 dengan sumber yang lebih rinci tentang tandil.
+- sejarah, Kuli Deli, POV kuli perempuan Jawa penyortir daun di gudang fermentasi, 1903. Hook: "Daun yang kamu sortir dihargai lebih tinggi daripada dirimu." Ditolak karena sumber utama tentang perempuan kuli berpusat pada kekerasan seksual (Teeuwen; Wikipedia NL), yang terlalu peka untuk format POV pendek.
+- sejarah, Laporan Rhemrev, POV jaksa J.L.T. Rhemrev sendiri, Juni 1903 sampai awal 1904. Hook: "Kamu jaksa dari Batavia. Setiap kebun yang kamu datangi sudah tahu kamu akan datang." Ditolak karena biografinya tipis, tanpa potret, dan hampir semua pikirannya harus direka; bisa dipakai bila isi laporan (buku Breman 1987) bisa dibaca langsung.
+- sejarah, Kuli Deli, POV tandil yang dibayar komisi dari hasil regunya. Hook: "Kamu memukul supaya regumu tidak dipukul orang lain." Ditolak sementara karena berisiko terbaca membenarkan kekerasan; cocok sebagai part 2 dengan sumber yang lebih rinci tentang tandil.

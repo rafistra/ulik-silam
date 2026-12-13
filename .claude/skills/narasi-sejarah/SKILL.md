@@ -164,7 +164,7 @@ Buat dokumen berjudul "Konsep Video POV: <topik>" (artifact Docs, atau `KONSEP.m
   - `Jumlah ilustrasi`: jumlah adegan + perkiraan lembar karakter (diperbarui di 2B).
   - `Lapisan`: `Sejarah` (atau `Sejarah, Legenda`).
   - `Latar`: wilayah tanpa tahun, misalnya `Mataram Islam` atau `Batavia, masa VOC`.
-  - Baris tambahan: `Format` (`Narasi · pencerita` atau `Narasi · pencerita · Part n dari N`), `Kadar dramatis`, premis satu kalimat, Asumsi, dan "Dipilih karena ..." bila dari brainstorming.
+  - Baris tambahan: `Format` (`Narasi, pencerita` atau `Narasi, pencerita, Part n dari N`), `Kadar dramatis`, premis satu kalimat, Asumsi, dan "Dipilih karena ..." bila dari brainstorming.
 - **Struktur alur:** diagram atau tabel babak dengan fungsi dramatis tiap babak, rentang waktu kisah, dan batas durasi.
 - **Naskah adegan:** sesuai kontrak dan 2A.2.
 - **Catatan genre:** subjudul `### Verifikasi fakta` (2A.4), `### Pemeriksaan silang` (2A.4a), dan untuk seri `### Peta seri`.
@@ -231,9 +231,9 @@ dengan M = durasi elemen merek yang dipasang pov-produksi (saat ini 3,5 detik: k
 
 **Teks layar**
 
-- Adegan pertama babak latar membawa penanda tempat dan masa, misalnya `Plered · 1677`.
+- Adegan pertama babak latar membawa penanda tempat dan masa, misalnya `Plered, 1677`.
 - Teks layar lain hanya untuk tahun, nama, atau angka yang membantu penonton mengikuti kisah; tidak mengulang narasi. Setiap teks layar ikut diverifikasi.
-- Untuk seri, adegan pertama memuat penanda part, misalnya `Part 2 · Jatuhnya Plered`.
+- Untuk seri, adegan pertama memuat penanda part, misalnya `Part 2: Jatuhnya Plered`.
 
 **Aturan lain**
 
@@ -264,7 +264,7 @@ Narasi dibacakan narator AI di ElevenLabs dengan model Eleven v3 dan digenerate 
 - Pencerita lebih ekspresif daripada dokumenter: emosi boleh bergerak mengikuti alur (tenang di latar, tegang di ketegangan, berbisik atau sedih di puncak, tenang di akhir), tetapi perubahan tag tetap beralasan. Kadar dramatis Tenang memakai rentang emosi yang sempit (`[calm]`, `[serious]`, `[sad]`).
 - Tag bunyi (`[sighs]`, `[exhales]`) paling banyak satu per adegan dan diperhitungkan dalam durasi.
 - Jeda: elipsis `...` di dalam narasi. `...` penutup paragraf hanya ditambahkan di `### Narasi lengkap (ElevenLabs)`.
-- Tag hanya di kolom Narasi dan `### Narasi lengkap (ElevenLabs)`; tidak di teks layar, kartu Ulikan, judul, caption, atau baris `**Adegan <n> · Narasi ...:**` di bagian prompt.
+- Tag hanya di kolom Narasi dan `### Narasi lengkap (ElevenLabs)`; tidak di teks layar, kartu Ulikan, judul, caption, atau baris `**Narasi adegan <n> (...):**` di bagian prompt.
 - **Pelafalan nama berejaan lama.** ElevenLabs membaca ejaan van Ophuijsen dan ejaan Belanda huruf demi huruf ("Soenting Melajoe" menjadi "suntung melaju"). Di kolom Narasi dan `### Narasi lengkap (ElevenLabs)`, tulis nama koran, organisasi, tempat, dan istilah berejaan lama **sesuai cara bacanya** ("Sunting Melayu", "Utusan Melayu"). Agar subtitle tetap menampilkan ejaan aslinya, catat pasangannya di `### Teks dan subtitle` dengan baris `**Ejaan di subtitle:** Sunting Melayu → Soenting Melajoe, ...`; pov-produksi memasangnya sebagai `SAMARKAN_SUBTITLE` di `setelan.json`. Kata kunci subtitle untuk nama itu ditulis dalam ejaan yang tampil (ejaan lama). Nama orang yang sudah lazim dibaca benar tidak perlu diubah; bila ragu, sebutkan di arahan suara agar Rafi mendengarkan bagian itu.
 
 ### 2A.3 Peta seri (khusus seri bersambung)
@@ -375,8 +375,8 @@ Isi `## Gaya visual dan konsistensi tokoh` dengan: tabel palet dan cahaya per ba
 **Lembar karakter**
 
 - Tokoh yang wajahnya tampil di 2 adegan atau lebih mendapat satu lembar karakter. Tokoh yang wajahnya hanya tampil di 1 adegan tidak perlu lembar; deskripsi tokoh bakunya ditulis lengkap di prompt adegan itu.
-- Bila kisah melintasi masa yang jauh dan penampilan tokoh berubah nyata (usia, jabatan, busana), buat lembar terpisah per masa dengan nama berbeda, misalnya `**Lembar karakter · Sultan Agung (muda)**` dan `**Lembar karakter · Sultan Agung (tua)**`.
-- Bangunan atau benda kunci yang tampil di 2 adegan atau lebih mendapat **lembar rujukan**. Labelnya tetap `**Lembar karakter · <Nama bangunan atau benda>**` agar pov-produksi bisa membacanya tanpa perubahan; namanya ditulis persis sama di semua prompt yang merujuknya.
+- Bila kisah melintasi masa yang jauh dan penampilan tokoh berubah nyata (usia, jabatan, busana), buat lembar terpisah per masa dengan nama berbeda, misalnya `**Lembar karakter: Sultan Agung (muda)**` dan `**Lembar karakter: Sultan Agung (tua)**`.
+- Bangunan atau benda kunci yang tampil di 2 adegan atau lebih mendapat **lembar rujukan**. Labelnya tetap `**Lembar karakter: <Nama bangunan atau benda>**` agar pov-produksi bisa membacanya tanpa perubahan; namanya ditulis persis sama di semua prompt yang merujuknya.
 - **Seri bersambung:** lembar karakter, lembar rujukan, dan deskripsi baku dari part sebelumnya disalin persis dengan nama yang sama, supaya Rafi bisa memakai ulang gambar lembar yang sudah ada. Lembar baru hanya untuk tokoh baru atau perubahan penampilan.
 
 **Riset budaya dan pakaian**
@@ -396,7 +396,7 @@ Riset setiap tokoh berlembar karakter dan setiap kelompok figuran yang sering ta
 - Motif batik parang tidak dipakai di prompt mana pun; batik lain boleh bila sesuai era dan bersumber.
 - Contoh lain: beskap dan blangkon bentuk modern perlu dicek dulu sebelum dipakai untuk tokoh abad ke-17.
 
-**Referensi visual.** Catat 1 sampai 3 referensi per tokoh (link halaman koleksi museum, Wikimedia Commons, arsip foto, atau jurnal) beserta unsur yang diambil darinya. **Tokoh nyata wajib punya foto rujukan** bila ada foto, lukisan, atau potret sezaman yang domain publik atau boleh dipakai: tulis tepat di bawah blok kode lembar karakternya, satu baris per gambar, `Foto rujukan: [<judul gambar>](<url halaman sumber>) · <lisensi> · <unsur yang diambil>`. Tautannya menuju halaman yang menyebut lisensinya (misalnya halaman berkas Wikimedia Commons), bukan hasil pencarian atau tautan gambar langsung. Kalimat pembatas langsung ditulis di prompt lembar itu, tepat sebelum kalimat "Avoid ...", misalnya "Use the uploaded photograph only as a reference for her face shape, brows and hairstyle, not for the pose or photographic style."; Rafi tidak perlu menyisipkannya sendiri. Bila tidak ada potret yang bisa dipakai, tulis `Foto rujukan: tidak ada (wajah rekaan)` dan tandai wajahnya Rekaan di catatan akurasi visual. Rafi menyimpan gambarnya di folder aset proyek sebagai `ilustrasi/rujukan-<nama-tokoh>.<jpg|png|webp>` (gambar kedua dan seterusnya `rujukan-<nama-tokoh>-2.jpg`, dan seterusnya), lalu mengunggahnya ke Gemini atau Flow bersama prompt lembar. Tokoh rekaan dan figur legenda tanpa potret tidak perlu baris ini; rujukan busananya cukup di catatan akurasi visual. Referensi dipakai untuk wajah dan detail busana, bukan untuk meniru pose, gaya foto, atau satu karya seni utuh.
+**Referensi visual.** Catat 1 sampai 3 referensi per tokoh (link halaman koleksi museum, Wikimedia Commons, arsip foto, atau jurnal) beserta unsur yang diambil darinya. **Tokoh nyata wajib punya foto rujukan** bila ada foto, lukisan, atau potret sezaman yang domain publik atau boleh dipakai: tulis tepat di bawah blok kode lembar karakternya, satu baris per gambar, `Foto rujukan: [<judul gambar>](<url halaman sumber>); <lisensi>; <unsur yang diambil>`. Tautannya menuju halaman yang menyebut lisensinya (misalnya halaman berkas Wikimedia Commons), bukan hasil pencarian atau tautan gambar langsung. Kalimat pembatas langsung ditulis di prompt lembar itu, tepat sebelum kalimat "Avoid ...", misalnya "Use the uploaded photograph only as a reference for her face shape, brows and hairstyle, not for the pose or photographic style."; Rafi tidak perlu menyisipkannya sendiri. Bila tidak ada potret yang bisa dipakai, tulis `Foto rujukan: tidak ada (wajah rekaan)` dan tandai wajahnya Rekaan di catatan akurasi visual. Rafi menyimpan gambarnya di folder aset proyek sebagai `ilustrasi/rujukan-<nama-tokoh>.<jpg|png|webp>` (gambar kedua dan seterusnya `rujukan-<nama-tokoh>-2.jpg`, dan seterusnya), lalu mengunggahnya ke Gemini atau Flow bersama prompt lembar. Tokoh rekaan dan figur legenda tanpa potret tidak perlu baris ini; rujukan busananya cukup di catatan akurasi visual. Referensi dipakai untuk wajah dan detail busana, bukan untuk meniru pose, gaya foto, atau satu karya seni utuh.
 
 **Riset latar dan properti per adegan.** Setiap adegan diriset, bukan hanya tokohnya: arsitektur, perabot, senjata dan perlengkapan perang, kapal dan kendaraan, bendera dan panji, alat tulis, wadah, hewan, tanaman, dan lanskap. Mulailah dari detail kunci di kolom `Bidikan dan visual`, lalu lengkapi unsur lain yang akan muncul di prompt. Detail yang ditetapkan di sini ditulis kembali di kolom visual adegan itu bila sebelumnya masih netral.
 
@@ -476,7 +476,7 @@ Palet mengikuti identitas Ulik Silam "Pelita & Bayang": dasar gelap, warna tanah
 
 ### 2B.2 Prompt ilustrasi
 
-- Lembar karakter berlabel `**Lembar karakter · <Nama tokoh>**`, nama persis sama di semua prompt yang merujuknya.
+- Lembar karakter berlabel `**Lembar karakter: <Nama tokoh>**`, nama persis sama di semua prompt yang merujuknya.
 - **Lembar terpisah untuk penampilan yang berubah besar.** Bila penampilan tokoh berubah jauh di tengah cerita (kilas balik bertahun-tahun, sebelum dan sesudah jatuh miskin, luka berat, penyamaran), buat lembar kedua bernama berbeda (misalnya `Sumirah` untuk masa kini dan `Sumirah Muda` untuk kilas balik), lalu unggah hanya lembar yang sesuai di setiap adegan. Menulis perubahan di prompt saja tidak cukup: Gemini mengikuti gambar acuan, sehingga sobekan, uban, atau gendongan terbawa ke masa lalu. Lembar kedua boleh dibuat dengan mengunggah lembar pertama sebagai acuan wajah ("Use the <Nama> reference image only for her face shape and body ...").
 - Isi prompt lembar karakter: "Character reference sheet of <Nama tokoh>.", deskripsi tokoh baku (persis), tampak depan, samping, dan belakang seluruh badan dalam sikap santai, satu potret wajah tiga perempat, satu panel detail motif kain dan perhiasan, latar polos terang, "Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading", "historically accurate ..." dengan rincian dari riset, kalimat referensi visual bila ada, kalimat "Avoid ..." (anakronisme, teks, label, watermark), satu baris kosong, lalu dua baris Aturan tetap 1.
 - Urutan isi setiap prompt adegan:
@@ -515,7 +515,7 @@ Isi contoh ini (busana, arsitektur, pakaian figuran) tetap harus diriset ulang u
 Sebagian adegan boleh dijadikan klip video pendek dari ilustrasinya sendiri (image-to-video: Google Flow, Frames to Video, ilustrasi adegan sebagai frame awal). Wajah, busana, dan latar sudah terkunci di frame awal, jadi konsistensi tetap terjaga; prompt hanya menambah gerak.
 
 - Pilih paling banyak 4 adegan per video, hanya bila gerak menambah sesuatu: adegan 1 (hook), puncak atau kejutan, dan satu momen suasana. Adegan dengan banyak tokoh, tokoh yang harus berjalan jauh atau menoleh penuh, gerak tangan rumit, teks di gambar, atau peta animasi tetap gambar.
-- Tulis tepat di bawah blok prompt adegan itu: baris `**Gerak klip · Adegan <n>:** <alasan singkat dalam Bahasa Indonesia>. Durasi: adegan ±<d> dtk, klip <k> dtk<; frame terakhir ditahan ±<h> dtk>.` diikuti satu blok kode prompt gerak. Cara menghitung durasinya ada di butir **Estimasi durasi klip** di bawah.
+- Tulis tepat di bawah blok prompt adegan itu: baris `**Gerak klip adegan <n>:** <alasan singkat dalam Bahasa Indonesia>. Durasi: adegan ±<d> dtk, klip <k> dtk<; frame terakhir ditahan ±<h> dtk>.` diikuti satu blok kode prompt gerak. Cara menghitung durasinya ada di butir **Estimasi durasi klip** di bawah.
 - Prompt gerak dalam bahasa Inggris, 2 sampai 4 kalimat, dan hanya menjelaskan gerak, bukan isi gambar (menjelaskan ulang isi gambar membuat generator menggambar ulang dan detail bergeser). Urutannya:
   1. Gerak unsur kecil: api, asap, kabut, kain, rambut, air, daun, hujan, debu, kedip mata, napas, bibir yang bergerak pelan.
   2. Gerak tokoh yang kecil dan sesuai naskah (menunduk, mengangkat tangan sedikit, menoleh sedikit); bidikan A: tangan "kamu" bergerak pelan di tempatnya.
@@ -652,7 +652,7 @@ Alternatif judul: ... / ...
 - [ ] Naskah tidak berubah sejak disetujui di 2A, atau setiap perubahan sudah disetujui dan diperiksa ulang dengan 2A.5.
 - [ ] Setiap adegan punya visual, narasi, dan prompt Gemini; jumlahnya sama di semua bagian.
 - [ ] Setiap prompt (termasuk lembar karakter) diakhiri "Style: detailed vector art" dan "Aspect ratio: 9:16".
-- [ ] Setiap tokoh yang wajahnya tampil di 2 adegan atau lebih punya lembar karakter berlabel `**Lembar karakter · <Nama tokoh>**`; setiap rujukan "Same character as the <Nama tokoh> reference image." merujuk nama yang ada; tokoh yang tampil sekali punya deskripsi baku lengkap di promptnya.
+- [ ] Setiap tokoh yang wajahnya tampil di 2 adegan atau lebih punya lembar karakter berlabel `**Lembar karakter: <Nama tokoh>**`; setiap rujukan "Same character as the <Nama tokoh> reference image." merujuk nama yang ada; tokoh yang tampil sekali punya deskripsi baku lengkap di promptnya.
 - [ ] Setiap bangunan atau benda kunci yang tampil di 2 adegan atau lebih punya lembar rujukan dengan figur skala; setiap "Same building/object as the <Nama> reference image." merujuk nama yang ada.
 - [ ] Untuk seri: lembar dan deskripsi baku dari part sebelumnya disalin persis dengan nama yang sama.
 - [ ] Busana dan bangunan diriset untuk eranya sendiri dan tercatat di `### Catatan akurasi visual`; tidak ada unsur anakronistis; tidak ada motif parang.
@@ -679,7 +679,7 @@ Serahkan dengan satu baris ringkasan, 3 pilihan judul, 2 pilihan isi kartu Ulika
 
 Setelah Rafi menyetujui konsep:
 
-1. Isi baris `Versi` dengan `v1 · <tanggal>`.
+1. Isi baris `Versi` dengan `v1, <tanggal>`.
 2. Ekspor dokumen ke `KONSEP.md` dan kirim sebagai file.
 3. Untuk seri: perbarui status part ini di dokumen peta seri menjadi "disetujui".
 4. Sampaikan dalam dua kalimat: produksi dilanjutkan dengan skill pov-produksi, paling nyaman di Claude Code di laptop Rafi, dengan prompt pembuka seperti "Kerjakan produksi video dari KONSEP.md ini dengan skill pov-produksi. Ini video format narasi bernarator pencerita: semua bidikan B, tanpa posisi kamu."
@@ -715,7 +715,7 @@ Jika belum jelas, tanyakan sekali: "Produksinya sudah sampai mana: belum mulai, 
 
 | Jenis perubahan | Bagian yang ikut diperbarui | Aset yang dibuat ulang bila sudah ada |
 | --- | --- | --- |
-| Narasi atau tag satu adegan | Naskah (Narasi, Waktu), paragrafnya di `### Narasi lengkap (ElevenLabs)` dan jumlah karakter babak, baris `Adegan <n> · Narasi` di prompt, hitungan kata dan durasi, tabel verifikasi bila fakta berubah | Rekaman babak itu, atau rekaman adegan itu saja |
+| Narasi atau tag satu adegan | Naskah (Narasi, Waktu), paragrafnya di `### Narasi lengkap (ElevenLabs)` dan jumlah karakter babak, baris `Narasi adegan <n>` di prompt, hitungan kata dan durasi, tabel verifikasi bila fakta berubah | Rekaman babak itu, atau rekaman adegan itu saja |
 | Arahan suara | `### Suara narator` | Rekaman babak yang terdampak |
 | Visual satu adegan | Kolom visual, prompt adegan, catatan akurasi visual | Ilustrasi adegan itu |
 | Tambah, hapus, gabung, atau pindah adegan | Penomoran ulang di naskah, prompt, narasi lengkap, SFX, Adegan hening, cue musik, Waktu, `Jumlah ilustrasi`, struktur | Pemetaan nomor; rekaman dan ilustrasi adegan baru |
@@ -748,7 +748,7 @@ Kasus khusus dari pov-produksi:
 ### R.6 Kerjakan
 
 - Ubah hanya bagian yang terdampak.
-- Naikkan baris `Versi` menjadi `v<n+1> · <tanggal>`.
+- Naikkan baris `Versi` menjadi `v<n+1>, <tanggal>`.
 - Tambahkan satu baris ke `### Riwayat revisi` di `## Alur produksi dan checklist` (buat bila belum ada): `| Versi | Tanggal | Perubahan | Dampak ke produksi |`.
 - Bila nomor adegan berubah, tulis atau ganti `### Pemetaan nomor adegan` (`| Lama | Baru |`, `-` untuk adegan yang dihapus atau baru). Bila nomor tidak berubah, hapus tabel lama.
 
@@ -771,10 +771,10 @@ Serahkan:
 
 ## Kontrak KONSEP.md v1.5
 
-Format ini dibaca otomatis oleh skill pov-produksi dan harus identik dengan kontrak di skill itu. Konsep v1 tetap terbaca: bagian dan baris baru di v1.1 sampai v1.5 boleh tidak ada, dan label lama lembar karakter tetap diterima. Judul bagian `##` ditulis persis seperti di bawah dan berurutan. Bagian bertanda (opsional) boleh tidak ada. Skill ini selalu mengisi `Lapisan`, `Latar`, dan `## Kartu Ulikan`; untuk format narasi, `Posisi "kamu"` diisi `Tidak ada (format narasi, narator pencerita)` dan setiap kolom `Bidikan dan visual` diawali `B.`.
+Format ini dibaca otomatis oleh skill pov-produksi dan harus identik dengan kontrak di skill itu. Konsep v1 tetap terbaca: bagian dan baris baru di v1.1 sampai v1.5 boleh tidak ada, dan label lama lembar karakter tetap diterima. Sejak 13 Desember 2026 label dan pemisah memakai titik dua, koma, atau titik koma; konsep lama yang masih memakai titik tengah tetap terbaca. Judul bagian `##` ditulis persis seperti di bawah dan berurutan. Bagian bertanda (opsional) boleh tidak ada. Skill ini selalu mengisi `Lapisan`, `Latar`, dan `## Kartu Ulikan`; untuk format narasi, `Posisi "kamu"` diisi `Tidak ada (format narasi, narator pencerita)` dan setiap kolom `Bidikan dan visual` diawali `B.`.
 
 1. `# Konsep Video POV: <topik>`
-2. `## Ringkasan konsep` berisi tabel `| Keputusan | Isi |` dengan baris wajib: `Judul`, `Slug` (kebab-case huruf kecil, dipakai sebagai nama folder proyek, misalnya `pov-francois-tack`), `Durasi` (tulis batas dan target, misalnya `3:00 maksimum, target ±2:50`), `Rasio` (misalnya `9:16`), `Platform`, `Posisi "kamu"`, `Jumlah ilustrasi`. Baris opsional: `Versi` berformat `v<n> · <YYYY-MM-DD>` (tidak ada = `v1`); `Lapisan` berisi satu atau dua dari `Sejarah`, `Legenda`, `Mitos`, `Rekaan`, dipisah koma, lapisan utama lebih dulu (misalnya `Sejarah, Legenda`); `Latar` berisi tempat untuk sampul, tanpa tahun (misalnya `Yogyakarta`, atau dengan keterangan era seperti `Batavia, masa VOC`). Baris lain bebas.
+2. `## Ringkasan konsep` berisi tabel `| Keputusan | Isi |` dengan baris wajib: `Judul`, `Slug` (kebab-case huruf kecil, dipakai sebagai nama folder proyek, misalnya `pov-francois-tack`), `Durasi` (tulis batas dan target, misalnya `3:00 maksimum, target ±2:50`), `Rasio` (misalnya `9:16`), `Platform`, `Posisi "kamu"`, `Jumlah ilustrasi`. Baris opsional: `Versi` berformat `v<n>, <YYYY-MM-DD>` (tidak ada = `v1`); `Lapisan` berisi satu atau dua dari `Sejarah`, `Legenda`, `Mitos`, `Rekaan`, dipisah koma, lapisan utama lebih dulu (misalnya `Sejarah, Legenda`); `Latar` berisi tempat untuk sampul, tanpa tahun (misalnya `Yogyakarta`, atau dengan keterangan era seperti `Batavia, masa VOC`). Baris lain bebas.
 3. `## Gaya visual dan konsistensi tokoh` berisi, di antara isi lain:
    - tabel `| Babak | Suasana | Palet | Cahaya |`, satu baris per babak, kolom Babak diawali nomor (`1 Nama babak`);
    - baris `**Penutup prompt:**` diikuti blok kode berisi baris penutup persis yang wajib mengakhiri setiap prompt.
@@ -789,9 +789,9 @@ Format ini dibaca otomatis oleh skill pov-produksi dan harus identik dengan kont
    - `Suara` deskripsi suara bebas (untuk manusia; SFX yang dipasang diambil dari tabel Efek suara).
    - Adegan hening ditandai `**Momen hening**` di kolom visual; adegan epilog ditandai `**Epilog**`; adegan peta animasi ditandai `**Peta animasi**` (datanya di bagian 6a, dan tetap punya prompt cadangan di bagian 6).
 6. `## Prompt ilustrasi untuk Gemini` berisi:
-   - `### Lembar karakter` dengan setiap lembar sebagai baris `**Lembar karakter · <Nama tokoh>**` diikuti satu blok kode prompt; di bawah blok kode lembar tokoh nyata ada baris `Foto rujukan: [<judul>](<url>) · <lisensi> · <unsur>` (satu per gambar) atau `Foto rujukan: tidak ada (wajah rekaan)`; nama tokoh unik dan ditulis persis sama di prompt adegan yang merujuknya (label lama `**0A · <Nama tokoh>**` dari kontrak v1 tetap diterima);
-   - setiap adegan sebagai baris `**Adegan <n> · Narasi (<m:ss–m:ss>):** <narasi>` diikuti satu blok kode prompt; subjudul babak di antaranya boleh ada.
-   - opsional, tepat setelah blok prompt adegan yang dijadikan klip video: baris `**Gerak klip · Adegan <n>:** <alasan>` diikuti satu blok kode prompt gerak (bahasa Inggris, tanpa baris penutup); paling banyak 4 adegan, dibaca sebagai `promptGerak` dan tampil di tab Naskah katalog.
+   - `### Lembar karakter` dengan setiap lembar sebagai baris `**Lembar karakter: <Nama tokoh>**` diikuti satu blok kode prompt; di bawah blok kode lembar tokoh nyata ada baris `Foto rujukan: [<judul>](<url>); <lisensi>; <unsur>` (satu per gambar) atau `Foto rujukan: tidak ada (wajah rekaan)`; nama tokoh unik dan ditulis persis sama di prompt adegan yang merujuknya (label lama `**0A: <Nama tokoh>**` dari kontrak v1 tetap diterima);
+   - setiap adegan sebagai baris `**Narasi adegan <n> (<m:ss–m:ss>):** <narasi>` diikuti satu blok kode prompt; subjudul babak di antaranya boleh ada.
+   - opsional, tepat setelah blok prompt adegan yang dijadikan klip video: baris `**Gerak klip adegan <n>:** <alasan>` diikuti satu blok kode prompt gerak (bahasa Inggris, tanpa baris penutup); paling banyak 4 adegan, dibaca sebagai `promptGerak` dan tampil di tab Naskah katalog.
    - Setiap blok kode prompt diakhiri baris penutup dari bagian Gaya visual.
 6a. `## Peta animasi` (opsional; v1.4, diperluas di v1.5) untuk adegan yang kolom `Bidikan dan visual`-nya memuat `**Peta animasi**`. Satu subjudul per adegan peta, `### Adegan <n>`, berisi:
    - baris `**Bingkai:** <bujur barat>–<bujur timur> BT, <lintang selatan>–<lintang utara> LU` dalam derajat desimal (lintang selatan dan bujur barat ditulis negatif);
@@ -805,7 +805,7 @@ Format ini dibaca otomatis oleh skill pov-produksi dan harus identik dengan kont
 7. `## Panduan narasi dan audio` berisi:
    - `### Suara narator` berisi baris opsional `**Model:** <model ElevenLabs, misalnya Eleven v3>`, `**Voice:** <nama voice atau ->`, `**Stability:** <Creative, Natural, atau Robust>`, lalu arahan bebas (boleh per babak);
    - `### Narasi lengkap (ElevenLabs)` (opsional; tidak dibaca otomatis, hanya dicocokkan) berisi untuk tiap babak baris `**Babak <n>: <nama>**` diikuti satu blok kode: narasi babak itu dengan tag persis, satu paragraf per adegan, urut, dipisah satu baris kosong, setiap paragraf diakhiri `...` (tidak ditambah bila sudah berakhir elipsis). Isinya harus sama dengan kolom Narasi di naskah; bila berbeda, kolom Narasi yang berlaku;
-   - `### Musik (Suno)` dengan tabel `| Cue | Babak | Durasi target | Suasana |`, kolom Cue berformat `<n> · <nama>` dan kolom Babak berformat `<awal>–<akhir>` atau satu angka; lalu untuk tiap cue baris `**Cue <n>**`, satu blok kode Style of Music, dan baris `Exclude Styles: \`...\``;
+   - `### Musik (Suno)` dengan tabel `| Cue | Babak | Durasi target | Suasana |`, kolom Cue berformat `<n>: <nama>` dan kolom Babak berformat `<awal>–<akhir>` atau satu angka; lalu untuk tiap cue baris `**Cue <n>**`, satu blok kode Style of Music, dan baris `Exclude Styles: \`...\``;
    - `### Efek suara` dengan tabel `| # | Adegan | Bunyi | Kata kunci pustaka | Prompt generator AI |`, kolom Adegan berisi satu nomor adegan;
    - baris `**Adegan hening:** <n>[, <n>]` (nomor adegan tempat musik diturunkan); tulis `-` bila tidak ada;
    - `### Teks dan subtitle` (bebas; boleh menyebut kata kunci subtitle).

@@ -3,7 +3,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useData } from '../data.jsx';
 import { useKanal, cocokKanal, DaftarTaksonomi, cariNilaiTaksonomi } from '../kanal.jsx';
 import { Tautan, pergi, useLokasi, ubahKueri } from '../rute.jsx';
-import { TAHAP, BATAS_SLOT, idTahap, tahapDariId, diSlot, waktuRelatif, tanggalLengkap, ribuan, usePindahTahap, MenuPindahTahap, KotakGalat, Kosong, Kerangka } from '../ui.jsx';
+import { TAHAP, BATAS_SLOT, idTahap, tahapDariId, diSlot, waktuRelatif, tanggalLengkap, ribuan, usePindahTahap, MenuPindahTahap, KotakGalat, Kosong, Kerangka, Pisah } from '../ui.jsx';
 import { urutAntrean } from './Beranda.jsx';
 
 const SIMPAN = 'katalog-proyek';
@@ -263,7 +263,7 @@ function Tabel({ hasil, q, aktif, cari, taksonomi, namaSeri, pindah }) {
                   {p.seri ? (
                     <Tautan href={`/seri/${p.seri}`} onClick={(e) => e.stopPropagation()}>
                       {namaSeri(p.seri)}
-                      {p.part != null ? ` · ${k?.sebutanBagian || 'Part'} ${p.part}` : ''}
+                      {p.part != null ? <><Pisah />{k?.sebutanBagian || 'Part'} {p.part}</> : ''}
                     </Tautan>
                   ) : (
                     '—'

@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Awak Perahu Teripang di Marege' 1803 |
 | Slug | pov-awak-teripang-marege |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Marege' (Arnhem Land), Australia utara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,11 +38,11 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2 (tampak tiga perempat dari belakang). Pobassoo tampil di adegan 3, 4, 9 (dari belakang), 10, dan 11. Flinders hanya di adegan 10 dan 11; juru masak hanya di adegan 9 dan 11.
 
-**Deskripsi tokoh baku · Awak Perahu:** Awak Perahu, a fictional young Makassarese crewman of about twenty, diving for trepang from a padewakang prau off the Arnhem Land coast in February 1803. Lean, muscular swimmer's build of medium-short height, warm deep-brown sun-darkened skin, oval face with a firm jaw, dark brown almond-shaped eyes, straight thick black eyebrows, broad nose, a thin black moustache, shoulder-length black hair tied back under a plain faded indigo cotton headcloth wound simply around the head. Bare-chested; a knee-length cotton sarong in faded red and dark brown checks hitched up and tucked at the waist over short dark cotton drawers; a twisted rattan cord at the waist holding a small badik knife with a curved wooden hilt in a plain wooden sheath; barefoot. A small pale crescent scar on the back of the right hand, no jewelry. Carries a long wooden trepang spear with a barbed iron tip. Quick, alert movements, often glancing toward the sea.
+**Deskripsi tokoh baku (Awak Perahu):** Awak Perahu, a fictional young Makassarese crewman of about twenty, diving for trepang from a padewakang prau off the Arnhem Land coast in February 1803. Lean, muscular swimmer's build of medium-short height, warm deep-brown sun-darkened skin, oval face with a firm jaw, dark brown almond-shaped eyes, straight thick black eyebrows, broad nose, a thin black moustache, shoulder-length black hair tied back under a plain faded indigo cotton headcloth wound simply around the head. Bare-chested; a knee-length cotton sarong in faded red and dark brown checks hitched up and tucked at the waist over short dark cotton drawers; a twisted rattan cord at the waist holding a small badik knife with a curved wooden hilt in a plain wooden sheath; barefoot. A small pale crescent scar on the back of the right hand, no jewelry. Carries a long wooden trepang spear with a barbed iron tip. Quick, alert movements, often glancing toward the sea.
 
-**Tangan baku · Babak 1–5:** Hands and forearms of a young Makassarese sailor of about twenty: warm deep-brown sun-darkened skin, lean sinewy bare forearms with no sleeves, rope calluses across the palms and finger pads, salt-cracked knuckles, short broken nails, a small pale crescent scar on the back of the right hand, no rings, bracelets or tattoos.
+**Tangan baku babak 1–5:** Hands and forearms of a young Makassarese sailor of about twenty: warm deep-brown sun-darkened skin, lean sinewy bare forearms with no sleeves, rope calluses across the palms and finger pads, salt-cracked knuckles, short broken nails, a small pale crescent scar on the back of the right hand, no rings, bracelets or tattoos.
 
-**Deskripsi tokoh baku · Pobassoo:** Pobassoo, Makassarese captain (nakhoda) of a trepang prau, a short elderly Muslim man of about sixty from Makassar, South Sulawesi, in February 1803. Short and compact, slightly bow-legged, weathered deep-brown skin, broad face with deep sun creases around the eyes, calm dark brown eyes under heavy grey eyebrows, broad flat nose, a short sparse grey beard and moustache. A dark red cotton headcloth with a fine white check, wound and folded to a low peak; a collarless long-sleeved jacket of plain dark indigo cotton, open at the throat; a knee-length sarong in dark green and maroon checks with a fine white grid, tucked at the waist over plain dark knee-length trousers; barefoot. A kris with a curved wooden hilt in a wooden sheath tucked at the front of a plain cloth waist sash. An old pale scar on the right knee. Patient, deliberate movements; listens with his head slightly tilted.
+**Deskripsi tokoh baku (Pobassoo):** Pobassoo, Makassarese captain (nakhoda) of a trepang prau, a short elderly Muslim man of about sixty from Makassar, South Sulawesi, in February 1803. Short and compact, slightly bow-legged, weathered deep-brown skin, broad face with deep sun creases around the eyes, calm dark brown eyes under heavy grey eyebrows, broad flat nose, a short sparse grey beard and moustache. A dark red cotton headcloth with a fine white check, wound and folded to a low peak; a collarless long-sleeved jacket of plain dark indigo cotton, open at the throat; a knee-length sarong in dark green and maroon checks with a fine white grid, tucked at the waist over plain dark knee-length trousers; barefoot. A kris with a curved wooden hilt in a wooden sheath tucked at the front of a plain cloth waist sash. An old pale scar on the right knee. Patient, deliberate movements; listens with his head slightly tilted.
 
 **Figuran:**
 - *Awak Makassar lain:* usia dan perawakan beragam, ikat kepala polos cokelat, putih kusam, atau hitam, sarung polos atau kotak biru, abu, dan hijau pudar, banyak yang bertelanjang dada; tidak memakai ikat kepala nila dengan sarung kotak merah-cokelat milik "kamu", dan tidak memakai ikat kepala merah berkotak putih dan jaket nila milik Pobassoo.
@@ -119,7 +119,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Awak Perahu` d
 
 ### Lembar karakter
 
-**Lembar karakter · Awak Perahu**
+**Lembar karakter: Awak Perahu**
 
 ```
 Character reference sheet of Awak Perahu.
@@ -132,7 +132,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Pobassoo**
+**Lembar karakter: Pobassoo**
 
 ```
 Character reference sheet of Pobassoo.
@@ -148,7 +148,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Angin barat laut
 
-**Adegan 1 · Narasi (0:00–0:10):** Kamu awak perahu teripang Makassar, jauh di pesisir Marege'. Dan di mulut teluk, sebuah kapal asing bermeriam baru membuang sauh.
+**Narasi adegan 1 (0:00–0:10):** Kamu awak perahu teripang Makassar, jauh di pesisir Marege'. Dan di mulut teluk, sebuah kapal asing bermeriam baru membuang sauh.
 
 ```
 The viewer is Awak Perahu: the hands and forearms in the foreground match the first-person panel of the Awak Perahu reference image.
@@ -162,7 +162,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:20):** Dua bulan sebelumnya, angin barat laut membawa kalian dari Makassar. Enam puluh perahu milik Raja Bone, berlayar dalam beberapa rombongan.
+**Narasi adegan 2 (0:10–0:20):** Dua bulan sebelumnya, angin barat laut membawa kalian dari Makassar. Enam puluh perahu milik Raja Bone, berlayar dalam beberapa rombongan.
 
 ```
 Same character as the Awak Perahu reference image.
@@ -175,7 +175,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:32):** Nakhodamu, Pobassoo, lelaki tua bertubuh pendek. Enam atau tujuh kali ia ke sini dalam dua puluh tahun. Di pesisir inilah lututnya pernah tertembus tombak.
+**Narasi adegan 3 (0:20–0:32):** Nakhodamu, Pobassoo, lelaki tua bertubuh pendek. Enam atau tujuh kali ia ke sini dalam dua puluh tahun. Di pesisir inilah lututnya pernah tertembus tombak.
 
 ```
 Same character as the Pobassoo reference image.
@@ -190,7 +190,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Tanah bertuan
 
-**Adegan 4 · Narasi (0:32–0:41):** Tapi Marege' bukan tanah kosong. Pantai dan karang di sini milik orang Yolngu. Kalian berkemah atas kesepakatan dengan mereka.
+**Narasi adegan 4 (0:32–0:41):** Tapi Marege' bukan tanah kosong. Pantai dan karang di sini milik orang Yolngu. Kalian berkemah atas kesepakatan dengan mereka.
 
 ```
 Same character as the Pobassoo reference image.
@@ -203,7 +203,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:51):** Siang hari kamu menyelam, tiga sampai delapan depa. Teripang hitam, kata nakhodamu, dua kali lebih mahal dari yang kelabu.
+**Narasi adegan 5 (0:41–0:51):** Siang hari kamu menyelam, tiga sampai delapan depa. Teripang hitam, kata nakhodamu, dua kali lebih mahal dari yang kelabu.
 
 ```
 The viewer is Awak Perahu: the hands and forearms in the foreground match the first-person panel of the Awak Perahu reference image.
@@ -217,7 +217,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:51–1:01):** Di darat, teripang direbus dalam kuali besi, lalu dipendam di pasir panas. Dijemur, diasap, lalu dibawa untuk pasar Tiongkok.
+**Narasi adegan 6 (0:51–1:01):** Di darat, teripang direbus dalam kuali besi, lalu dipendam di pasir panas. Dijemur, diasap, lalu dibawa untuk pasar Tiongkok.
 
 ```
 Wide shot at eye level of a trepang processing camp on a beach at midday, a bright hazy sky above columns of steam and smoke.
@@ -229,7 +229,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:01–1:12):** Kalian membawa kain, tembakau, dan pisau besi. Orang Yolngu membawa kulit penyu... dan tangan yang ikut bekerja. Sampai layar asing itu muncul.
+**Narasi adegan 7 (1:01–1:12):** Kalian membawa kain, tembakau, dan pisau besi. Orang Yolngu membawa kulit penyu... dan tangan yang ikut bekerja. Sampai layar asing itu muncul.
 
 ```
 The viewer is Awak Perahu: the hands and forearms in the foreground match the first-person panel of the Awak Perahu reference image.
@@ -245,7 +245,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Bendera putih
 
-**Adegan 8 · Narasi (1:12–1:21):** Di kapal itu, awaknya bersiaga di samping meriam. Atas perintah nakhoda, kamu mengibarkan bendera putih kecil.
+**Narasi adegan 8 (1:12–1:21):** Di kapal itu, awaknya bersiaga di samping meriam. Atas perintah nakhoda, kamu mengibarkan bendera putih kecil.
 
 ```
 The viewer is Awak Perahu: the hands and forearms in the foreground match the first-person panel of the Awak Perahu reference image.
@@ -259,7 +259,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:21–1:33):** Kamu mendayung sampan para nakhoda ke kapal itu. Juru masaknya, orang Jawa, menyapa dalam bahasa Melayu. Kapal Inggris, katanya... kaptennya ingin bertemu nakhodamu.
+**Narasi adegan 9 (1:21–1:33):** Kamu mendayung sampan para nakhoda ke kapal itu. Juru masaknya, orang Jawa, menyapa dalam bahasa Melayu. Kapal Inggris, katanya... kaptennya ingin bertemu nakhodamu.
 
 ```
 The viewer is Awak Perahu: the hands and forearms in the foreground match the first-person panel of the Awak Perahu reference image.
@@ -276,7 +276,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Kapten di perahumu
 
-**Adegan 10 · Narasi (1:33–1:43):** Esok paginya, kapten Inggris itu naik ke perahumu. Ia jauh lebih muda dari nakhodamu. Ia bertanya tanpa henti, lewat juru masaknya.
+**Narasi adegan 10 (1:33–1:43):** Esok paginya, kapten Inggris itu naik ke perahumu. Ia jauh lebih muda dari nakhodamu. Ia bertanya tanpa henti, lewat juru masaknya.
 
 ```
 Same character as the Pobassoo reference image.
@@ -289,7 +289,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:43–1:52):** Pobassoo menjawab dengan sabar: enam puluh perahu, sekitar seribu awak. Lalu ia berpesan: hati-hati pada penduduk negeri ini.
+**Narasi adegan 11 (1:43–1:52):** Pobassoo menjawab dengan sabar: enam puluh perahu, sekitar seribu awak. Lalu ia berpesan: hati-hati pada penduduk negeri ini.
 
 ```
 Same character as the Pobassoo reference image.
@@ -302,7 +302,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:52–2:03):** Kamu teringat orang Yolngu yang bekerja di sampingmu. Kapten itu minta kalian tinggal sehari lagi... padahal angin barat tinggal sebulan.
+**Narasi adegan 12 (1:52–2:03):** Kamu teringat orang Yolngu yang bekerja di sampingmu. Kapten itu minta kalian tinggal sehari lagi... padahal angin barat tinggal sebulan.
 
 ```
 The viewer is Awak Perahu: the hands and forearms in the foreground match the first-person panel of the Awak Perahu reference image.
@@ -318,7 +318,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Kata yang tertinggal
 
-**Adegan 13 · Narasi (2:03–2:13):** Sebelum fajar, perahu-perahu kalian menyelinap pergi lewat selat sempit. Di tiang perahu Pobassoo, berkibar hadiah kapten itu: bendera Inggris.
+**Narasi adegan 13 (2:03–2:13):** Sebelum fajar, perahu-perahu kalian menyelinap pergi lewat selat sempit. Di tiang perahu Pobassoo, berkibar hadiah kapten itu: bendera Inggris.
 
 ```
 The viewer is Awak Perahu: the hands and forearms in the foreground match the first-person panel of the Awak Perahu reference image.
@@ -332,7 +332,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:13–2:20):** Kamu menoleh ke Marege'. Kapal asing itu masih berlabuh di teluk.
+**Narasi adegan 14 (2:13–2:20):** Kamu menoleh ke Marege'. Kapal asing itu masih berlabuh di teluk.
 
 ```
 The viewer is Awak Perahu: the hands and forearms in the foreground match the first-person panel of the Awak Perahu reference image.
@@ -346,7 +346,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:20–2:29):** Seabad kemudian, pantai itu ditutup. Tahun 1906, Australia berhenti memberi izin. Perahu Makassar terakhir pergi tahun 1907.
+**Narasi adegan 15 (2:20–2:29):** Seabad kemudian, pantai itu ditutup. Tahun 1906, Australia berhenti memberi izin. Perahu Makassar terakhir pergi tahun 1907.
 
 ```
 Wide shot at eye level on an Arnhem Land beach at dusk, around 1907, a wide warm sky above a calm sea.
@@ -358,7 +358,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:29–2:40):** Tapi kata-katamu tertinggal. Orang Yolngu masih menyebut uang rupiah. Dan orang kulit putih... balanda, nama yang dulu kamu pakai untuk orang Belanda.
+**Narasi adegan 16 (2:29–2:40):** Tapi kata-katamu tertinggal. Orang Yolngu masih menyebut uang rupiah. Dan orang kulit putih... balanda, nama yang dulu kamu pakai untuk orang Belanda.
 
 ```
 Medium shot at seated eye level on a present-day Arnhem Land beach at dusk, a deepening sky above the wide spreading branches of a massive old tamarind tree.
@@ -456,9 +456,9 @@ Karakter: 580
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Angin dari Makassar | 1–2 | 1:20 | Laut lepas dan angin muson, lalu kerja di pantai yang hangat dan setara |
-| 2 · Layar asing | 3–4 | 1:00 | Tegang tertahan, lalu rasa ingin tahu yang hati-hati |
-| 3 · Kata yang tertinggal | 5 | 0:45 | Pulang sebelum fajar, hening, hangat-getir di epilog |
+| 1: Angin dari Makassar | 1–2 | 1:20 | Laut lepas dan angin muson, lalu kerja di pantai yang hangat dan setara |
+| 2: Layar asing | 3–4 | 1:00 | Tegang tertahan, lalu rasa ingin tahu yang hati-hati |
+| 3: Kata yang tertinggal | 5 | 0:45 | Pulang sebelum fajar, hening, hangat-getir di epilog |
 
 **Cue 1**
 
@@ -731,6 +731,6 @@ Semua gambar di bawah belum dilihat dari sesi ini; Rafi perlu membuka dan memili
 
 ## Ide cadangan
 
-- sejarah · Marege' · POV pemuda Yolngu yang ikut berlayar dengan perahu teripang ke Makassar dan melihat Benteng Rotterdam yang berbentuk penyu. Hook: "Kamu berlayar ke negeri orang yang tiap tahun datang ke pantaimu. Di sana, tidak ada yang tahu namamu." Ditolak untuk sekarang karena menuturkan batin orang Yolngu butuh konsultasi komunitas dan sumber Yolngu langsung; bisa dikerjakan bila ada mitra atau rujukan seperti Melbourne Asia Review dan Ganter yang dibaca utuh.
-- sejarah · Flinders dan Pobassoo · POV Abraham Williams, juru masak orang Jawa di kapal Investigator yang tiba-tiba menjadi satu-satunya jembatan antara kapten Inggris dan nakhoda Makassar. Hook: "Kamu cuma juru masak. Hari ini, dua bangsa hanya bisa bicara lewat mulutmu." Ditolak karena data hidupnya sangat tipis (asal Jawa dan kemungkinan naik di Cape Town), sehingga hampir semuanya rekaan.
-- sejarah · Akhir pelayaran teripang · POV awak *Bunga Ejaya*, perahu terakhir nakhoda Using Daeng Rangka, musim 1906–07, yang tahu ini pelayaran terakhir ke Marege'. Hook: "Tahun ini kamu berlayar ke Marege'. Tahun depan, pantainya tidak lagi menerimamu." Ditolak sebagai konsep ini karena titik dramatisnya administratif (izin), tetapi kuat sebagai sekuel dengan riset ADB (halaman ADB Using Daeng Rangka tidak bisa dibuka dari sesi ini).
+- sejarah, Marege', POV pemuda Yolngu yang ikut berlayar dengan perahu teripang ke Makassar dan melihat Benteng Rotterdam yang berbentuk penyu. Hook: "Kamu berlayar ke negeri orang yang tiap tahun datang ke pantaimu. Di sana, tidak ada yang tahu namamu." Ditolak untuk sekarang karena menuturkan batin orang Yolngu butuh konsultasi komunitas dan sumber Yolngu langsung; bisa dikerjakan bila ada mitra atau rujukan seperti Melbourne Asia Review dan Ganter yang dibaca utuh.
+- sejarah, Flinders dan Pobassoo, POV Abraham Williams, juru masak orang Jawa di kapal Investigator yang tiba-tiba menjadi satu-satunya jembatan antara kapten Inggris dan nakhoda Makassar. Hook: "Kamu cuma juru masak. Hari ini, dua bangsa hanya bisa bicara lewat mulutmu." Ditolak karena data hidupnya sangat tipis (asal Jawa dan kemungkinan naik di Cape Town), sehingga hampir semuanya rekaan.
+- sejarah, Akhir pelayaran teripang, POV awak *Bunga Ejaya*, perahu terakhir nakhoda Using Daeng Rangka, musim 1906–07, yang tahu ini pelayaran terakhir ke Marege'. Hook: "Tahun ini kamu berlayar ke Marege'. Tahun depan, pantainya tidak lagi menerimamu." Ditolak sebagai konsep ini karena titik dramatisnya administratif (izin), tetapi kuat sebagai sekuel dengan riset ADB (halaman ADB Using Daeng Rangka tidak bisa dibuka dari sesi ini).

@@ -1,6 +1,6 @@
 # Konsep Video POV: François Tack
 
-Oct 13, 2026 · @Rafi
+Oct 13, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Kamu adalah Kapten François Tack, perwira VOC yang tinggal menjalankan satu tug
 | --- | --- |
 | Judul | POV: Kamu Kapten VOC yang Tinggal Satu Tugas Lagi Sebelum Jadi Gubernur Malaka |
 | Slug | pov-francois-tack |
-| Versi | v3 · 2026-10-17 |
+| Versi | v3, 2026-10-17 |
 | Lapisan | Sejarah |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
@@ -118,7 +118,7 @@ Adegan 16 adalah epilog: narator keluar sebentar dari batas pengetahuan Tack unt
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 6 | 0:53–1:03 | A. Memasuki halaman keraton; pejabat Jawa menunduk; jauh di pendopo duduk Amangkurat II | Awal Februari 1686. Kartasura, istana baru Mataram. Gerbang dibuka untukmu. Para pejabat menunduk hormat. Semua sopan. Semua tersenyum. Terlalu ramah, pikirmu. | Kartasura, Februari 1686 | Gamelan sayup, gerbang kayu berderit |
-| 7 | 1:03–1:15 | B. Dari balik bahu Tack: Amangkurat II di pendopo berbusana beludru Eropa berenda emas, keris di pinggang | Lalu kamu melihatnya. Susuhunan Amangkurat Kedua, raja yang naik takhta berkat Kompeni. Ia memakai pakaian ala Eropa. Ia dijuluki Sunan Amral. Sang Admiral. | Amangkurat II · Sunan Amral | Gong pelan |
+| 7 | 1:03–1:15 | B. Dari balik bahu Tack: Amangkurat II di pendopo berbusana beludru Eropa berenda emas, keris di pinggang | Lalu kamu melihatnya. Susuhunan Amangkurat Kedua, raja yang naik takhta berkat Kompeni. Ia memakai pakaian ala Eropa. Ia dijuluki Sunan Amral. Sang Admiral. | Amangkurat II (Sunan Amral) | Gong pelan |
 | 8 | 1:15–1:26 | B. Kilas balik bernuansa sepia: Tack muda memegang mahkota emas di tengah reruntuhan keraton Kediri | Raja ini sudah mengenalmu. Delapan tahun lalu di Kediri, kamu menemukan mahkota emas Majapahit, kebanggaan dinastinya. Kamu tidak mengembalikannya. Kamu menjualnya kepadanya. Seribu real. | Kediri, 1678 | Api berderak, logam berdenting |
 
 ### Babak 4: Tanda-tanda
@@ -158,7 +158,7 @@ Ada 19 prompt: 3 lembar karakter (François Tack, Amangkurat II, Untung Surapati
 
 ### Lembar karakter
 
-**Lembar karakter · François Tack**
+**Lembar karakter: François Tack**
 
 ```
 Character reference sheet of a Dutch VOC army captain in his mid-thirties, 1680s, lean build, tanned skin, sharp nose, thin dark moustache, shoulder-length dark brown wavy hair, wide-brimmed black felt hat, knee-length dark navy wool justaucorps coat with large turned-back cuffs and brass buttons, white linen cravat, orange silk officer's sash, buff leather baldric with a smallsword, dark breeches, tall brown riding boots. Three full-body views side by side: front, side profile, back. Neutral standing pose, plain light grey background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate late 17th-century Dutch military dress. Vertical 9:16 aspect ratio, figures in the middle third, empty space in the top third. Avoid text, letters, labels, watermarks, modern objects, caricature.
@@ -167,7 +167,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Amangkurat II**
+**Lembar karakter: Amangkurat II**
 
 ```
 Character reference sheet of a Javanese king of the 1680s, mature man, dark brown skin, neat black moustache, calm unreadable smile, wearing European-style clothing as described in Javanese chronicles: an open three-piece velvet suit trimmed with gold lace, knee breeches buttoned at the knee, stockings, buckled shoes and a dark hat, a Javanese kris tucked at his waist. Three full-body views side by side: front, side profile, back. Dignified standing pose, plain light grey background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate late 17th-century Javanese royal figure in European dress. Vertical 9:16 aspect ratio, figures in the middle third, empty space in the top third. Avoid text, letters, labels, watermarks, modern objects, caricature, exaggerated features.
@@ -176,7 +176,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Untung Surapati**
+**Lembar karakter: Untung Surapati**
 
 ```
 Character reference sheet of a Balinese warrior leader in his mid-twenties, 1680s, dark brown skin, strong jaw, long black hair tied under a simple white udeng headcloth, bare muscular chest with a cloth sash, patterned Balinese kamben wrapped to the knees, a kris at his back and a spear in hand, steady intense gaze. Three full-body views side by side: front, side profile, back. Calm standing pose, plain light grey background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate late 17th-century Balinese warrior dress. Vertical 9:16 aspect ratio, figures in the middle third, empty space in the top third. Avoid text, letters, labels, watermarks, modern objects, caricature, exaggerated features.
@@ -187,7 +187,7 @@ Aspect ratio: 9:16
 
 ### Babak 1
 
-**Adegan 1 · Narasi (0:00–0:08):** Kamu baru saja diangkat menjadi Gubernur Malaka. Tinggal satu tugas lagi. Satu perjalanan ke pedalaman Jawa.
+**Narasi adegan 1 (0:00–0:08):** Kamu baru saja diangkat menjadi Gubernur Malaka. Tinggal satu tugas lagi. Satu perjalanan ke pedalaman Jawa.
 
 ```
 First-person view through a tall window of Batavia Castle, the viewer's own hands at the lower edge of the middle third holding an unfolded letter with a red wax seal, dark navy wool coat cuffs with brass buttons and white lace at the wrists. Beyond the window, the harbour of Batavia with Dutch East India Company ships, white sails and morning haze. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of deep navy, warm gold and chalk white, warm morning harbour light. Historically accurate 1685 Batavia harbour and castle interior. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, text, letters, readable writing, watermarks, modern objects, caricature.
@@ -196,7 +196,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:17):** Namamu François Tack. Kapten Kompeni. Kamu ikut menyerbu Kediri. Kamu memimpin pasukan yang menaklukkan Banten. Kamu terbiasa menang.
+**Narasi adegan 2 (0:08–0:17):** Namamu François Tack. Kapten Kompeni. Kamu ikut menyerbu Kediri. Kamu memimpin pasukan yang menaklukkan Banten. Kamu terbiasa menang.
 
 ```
 Same character as the François Tack reference image. The Dutch VOC captain stands confidently on the stone rampart of Batavia Castle, one hand resting on the hilt of his smallsword, chin slightly raised, Dutch East India Company ships and a red-white-blue flag behind him. Medium full shot, low angle. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of deep navy, warm gold and chalk white, bright morning light. Historically accurate 1685 Batavia Castle. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, text, letters, watermarks, modern objects, caricature.
@@ -205,7 +205,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:30):** Perintahmu tebal. Selesaikan utang Raja Mataram kepada Kompeni. Dan bawa pulang satu buronan: Untung Surapati. Istrimu menunggu di Batavia. Kamu berjanji ini tidak akan lama.
+**Narasi adegan 3 (0:17–0:30):** Perintahmu tebal. Selesaikan utang Raja Mataram kepada Kompeni. Dan bawa pulang satu buronan: Untung Surapati. Istrimu menunggu di Batavia. Kamu berjanji ini tidak akan lama.
 
 ```
 Same character as the François Tack reference image. The Dutch VOC captain sits at a heavy wooden desk reading a thick stack of handwritten orders tied with ribbon, a quill and inkwell beside him. In the background doorway stands a young Dutch woman seen only from behind, wearing a dark 1680s gown with a white lace collar, her face not visible. Interior of a Batavia townhouse with tiled floor and shutters. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of deep navy, warm gold and chalk white, soft window light. Historically accurate 1685 Dutch colonial interior. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, text, letters, readable writing, watermarks, modern objects, caricature, the woman's face.
@@ -216,7 +216,7 @@ Aspect ratio: 9:16
 
 ### Babak 2
 
-**Adegan 4 · Narasi (0:30–0:42):** Kamu kenal nama itu. Bekas budak dari Bali di Batavia. Pernah bertugas untuk Kompeni, lalu berbalik dan membunuh serdadunya. Kini ia berlindung di istana raja.
+**Narasi adegan 4 (0:30–0:42):** Kamu kenal nama itu. Bekas budak dari Bali di Batavia. Pernah bertugas untuk Kompeni, lalu berbalik dan membunuh serdadunya. Kini ia berlindung di istana raja.
 
 ```
 Same character as the Untung Surapati reference image. The Balinese warrior leader stands on a grassy ridge in half silhouette against a pale cloudy sky, spear upright, a small band of Balinese followers behind him, tall wild grass moving in the wind. Medium full shot from slightly below, mysterious and calm. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of humid green, earth brown and misty grey, overcast light. Historically accurate 1680s West Java highland landscape and Balinese warrior dress. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, text, letters, watermarks, modern objects, caricature.
@@ -225,7 +225,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:42–0:53):** Dari Semarang, rombonganmu bergerak ke selatan. Ungaran. Salatiga. Lalu Merbabu dan Merapi menjulang di cakrawala. Setiap desa yang kamu lewati mendadak sunyi.
+**Narasi adegan 5 (0:42–0:53):** Dari Semarang, rombonganmu bergerak ke selatan. Ungaran. Salatiga. Lalu Merbabu dan Merapi menjulang di cakrawala. Setiap desa yang kamu lewati mendadak sunyi.
 
 ```
 First-person view from horseback, the viewer's own brown leather-gloved hands holding the reins at the lower edge of the middle third, the horse's ears visible. Ahead, a column of Dutch East India Company soldiers with muskets and Javanese porters with shoulder poles walks along a dirt road between rice fields and a quiet village of bamboo houses, two large volcanoes, Merbabu and Merapi, rising on the horizon. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of humid green, earth brown and misty grey, overcast midday light. Historically accurate 1686 Central Java countryside. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, text, letters, watermarks, modern objects, caricature.
@@ -236,7 +236,7 @@ Aspect ratio: 9:16
 
 ### Babak 3
 
-**Adegan 6 · Narasi (0:53–1:03):** Awal Februari 1686. Kartasura, istana baru Mataram. Gerbang dibuka untukmu. Para pejabat menunduk hormat. Semua sopan. Semua tersenyum. Terlalu ramah, pikirmu.
+**Narasi adegan 6 (0:53–1:03):** Awal Februari 1686. Kartasura, istana baru Mataram. Gerbang dibuka untukmu. Para pejabat menunduk hormat. Semua sopan. Semua tersenyum. Terlalu ramah, pikirmu.
 
 ```
 Same character as the Amangkurat II reference image. First-person view walking through an open wooden gate into the courtyard of a newly built Javanese royal court, the viewer's own navy coat cuffs with brass buttons visible at the lower edge of the middle third. Javanese court officials in batik and headcloths kneel and bow politely along both sides, smiling. Far ahead, under a large open pendopo pavilion with wooden pillars and a joglo roof, sits a small distant figure of the king. Tall banyan trees. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of amber, brick red and dull gold, golden afternoon light with long shadows. Historically accurate 1686 Javanese court of Kartasura. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, text, letters, watermarks, modern objects, caricature.
@@ -245,7 +245,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:03–1:15):** Lalu kamu melihatnya. Susuhunan Amangkurat Kedua, raja yang naik takhta berkat Kompeni. Ia memakai pakaian ala Eropa. Ia dijuluki Sunan Amral. Sang Admiral.
+**Narasi adegan 7 (1:03–1:15):** Lalu kamu melihatnya. Susuhunan Amangkurat Kedua, raja yang naik takhta berkat Kompeni. Ia memakai pakaian ala Eropa. Ia dijuluki Sunan Amral. Sang Admiral.
 
 ```
 Same character as the François Tack reference image. Same character as the Amangkurat II reference image. Over-the-shoulder shot from behind the Dutch VOC captain, his black hat and navy coat blurred in the foreground at one side. In focus, the Javanese king sits on a raised seat in an open pendopo pavilion, wearing his open velvet European suit trimmed with gold lace, knee breeches, stockings, buckled shoes and dark hat, a kris at his waist, calm unreadable smile. Court attendants kneel around him. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of amber, brick red and dull gold, warm afternoon light. Historically accurate 1686 Javanese court of Kartasura. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, text, letters, watermarks, modern objects, caricature, exaggerated features.
@@ -254,7 +254,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:15–1:26):** Raja ini sudah mengenalmu. Delapan tahun lalu di Kediri, kamu menemukan mahkota emas Majapahit, kebanggaan dinastinya. Kamu tidak mengembalikannya. Kamu menjualnya kepadanya. Seribu real.
+**Narasi adegan 8 (1:15–1:26):** Raja ini sudah mengenalmu. Delapan tahun lalu di Kediri, kamu menemukan mahkota emas Majapahit, kebanggaan dinastinya. Kamu tidak mengembalikannya. Kamu menjualnya kepadanya. Seribu real.
 
 ```
 Same character as the François Tack reference image, but eight years younger and without the hat, coat dusty. Flashback scene: the Dutch VOC officer stands in a ruined, looted Javanese palace hall at Kediri, holding up an ornate old Javanese golden crown, examining it with a satisfied look, embers and scattered chests around him. Sepia-toned flashback mood. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of sepia brown, dull gold and ember orange, firelight. Historically accurate 1678 Javanese palace ruins. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, bodies, text, letters, watermarks, modern objects, caricature.
@@ -265,7 +265,7 @@ Aspect ratio: 9:16
 
 ### Babak 4
 
-**Adegan 9 · Narasi (1:26–1:37):** Setiap kali kamu menyebut nama Surapati, jawabannya selalu sama: ditunda, dialihkan, dibalas senyum. Para pejabat saling melirik. Kamu mulai tidak sabar.
+**Narasi adegan 9 (1:26–1:37):** Setiap kali kamu menyebut nama Surapati, jawabannya selalu sama: ditunda, dialihkan, dibalas senyum. Para pejabat saling melirik. Kamu mulai tidak sabar.
 
 ```
 Same character as the François Tack reference image. Same character as the Amangkurat II reference image. Inside the pendopo pavilion at dusk, the Dutch VOC captain stands stiffly with clenched jaw, hat in hand, facing the seated Javanese king who smiles politely and gestures as if to postpone. Behind the king, two Javanese officials exchange a sideways glance. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of dusk violet, dark blue and lamp yellow, fading evening light. Historically accurate 1686 Javanese court of Kartasura. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, text, letters, watermarks, modern objects, caricature, exaggerated features.
@@ -274,7 +274,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:37–1:48):** Di jalan-jalan Kartasura, orang Bali bersenjata berjalan bebas. Mereka menatapmu lama. Kamu mendengar kabar burung: istana tahu lebih banyak dari yang diucapkannya.
+**Narasi adegan 10 (1:37–1:48):** Di jalan-jalan Kartasura, orang Bali bersenjata berjalan bebas. Mereka menatapmu lama. Kamu mendengar kabar burung: istana tahu lebih banyak dari yang diucapkannya.
 
 ```
 Same character as the Untung Surapati reference image. First-person view walking down an earthen street of Kartasura at dusk, the viewer's own navy coat sleeve and hand on a sword hilt at the lower edge of the middle third. Along the street, armed Balinese men with spears and kris stand still and stare at the viewer; among them, half in shadow, the Balinese warrior leader watches calmly. Wooden houses, a fading market, oil lamps being lit. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of dusk violet, dark blue and lamp yellow. Historically accurate 1686 Javanese town. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, text, letters, watermarks, modern objects, caricature.
@@ -283,7 +283,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:48–1:57):** Kamu sudah menghadapi Trunajaya. Kamu sudah merebut Banten. Apa yang bisa dilakukan satu buronan kepadamu?
+**Narasi adegan 11 (1:48–1:57):** Kamu sudah menghadapi Trunajaya. Kamu sudah merebut Banten. Apa yang bisa dilakukan satu buronan kepadamu?
 
 ```
 Same character as the François Tack reference image. Night, the Dutch VOC captain sits alone on a wooden bench in a simple lodging room, coat unbuttoned, hat beside him, holding his smallsword across his knees and staring at the blade in the glow of a single oil lamp, deep shadows around him. Quiet, still, contemplative. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of dark blue and warm lamp yellow, single-source lamplight. Historically accurate 1686 Javanese lodging interior. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, text, letters, watermarks, modern objects, caricature.
@@ -294,7 +294,7 @@ Aspect ratio: 9:16
 
 ### Babak 5
 
-**Adegan 12 · Narasi (1:57–2:06):** Delapan Februari 1686. Kabar datang: pasukan istana mengepung rumah Surapati. Raja akhirnya membantumu. Kamu memimpin pasukanmu ke sana.
+**Narasi adegan 12 (1:57–2:06):** Delapan Februari 1686. Kabar datang: pasukan istana mengepung rumah Surapati. Raja akhirnya membantumu. Kamu memimpin pasukanmu ke sana.
 
 ```
 Same character as the François Tack reference image. Early morning, the Dutch VOC captain rides a brown horse at the head of a column of Dutch East India Company musketeers marching out of a wooden stockade, pointing his sword forward with a determined face, a drummer behind him, thin smoke rising far ahead over the rooftops. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of smoke grey, dull orange and dusty brown, hazy morning light. Historically accurate 1686 Kartasura outskirts and VOC soldiers. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, text, letters, watermarks, modern objects, caricature.
@@ -303,7 +303,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (2:06–2:15):** Teriakan. Debu. Asap mesiu. Pengepungan itu hanya sandiwara. Orang-orang berpakaian Bali menyerbu dari segala arah. Kamu terlambat menyadarinya.
+**Narasi adegan 13 (2:06–2:15):** Teriakan. Debu. Asap mesiu. Pengepungan itu hanya sandiwara. Orang-orang berpakaian Bali menyerbu dari segala arah. Kamu terlambat menyadarinya.
 
 ```
 Same character as the Untung Surapati reference image. First-person view in a chaotic courtyard filled with musket smoke and dust, the viewer's own gloved hand raising a smallsword at the lower edge of the middle third. Fighters dressed in Balinese cloth and headcloths with spears and kris charge out of the smoke from several directions; in the far background, the silhouette of the Balinese warrior leader stands still with his spear. Motion, tension, no injuries shown. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of smoke grey, dull orange and dusty brown, light diffused by smoke. Historically accurate 1686 Javanese court courtyard. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, injuries, text, letters, watermarks, modern objects, caricature.
@@ -312,7 +312,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:15–2:25):** Sebagian wajah itu kamu kenali. Mereka bukan orang Bali. Mereka orang istana. Di sekelilingmu, serdadumu berjatuhan satu per satu.
+**Narasi adegan 14 (2:15–2:25):** Sebagian wajah itu kamu kenali. Mereka bukan orang Bali. Mereka orang istana. Di sekelilingmu, serdadumu berjatuhan satu per satu.
 
 ```
 First-person close view: two Javanese palace soldiers rush toward the viewer, Balinese cloth loosely wrapped over Javanese court soldier clothing, the batik of their court dress showing underneath, faces determined. Behind them in the smoke, Dutch East India Company soldiers in navy coats are falling backwards and lying still on the ground, shown only as distant silhouettes. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of smoke grey, dull orange and dusty brown. Historically accurate 1686 Javanese court soldiers and VOC soldiers. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, injuries, weapons striking bodies, text, letters, watermarks, modern objects, caricature.
@@ -323,7 +323,7 @@ Aspect ratio: 9:16
 
 ### Babak 6
 
-**Adegan 15 · Narasi (2:25–2:35):** Pedangmu terasa berat. Suara-suara menjauh. Yang terakhir kamu pikirkan bukan Kediri, bukan Banten. Tapi kursi gubernur yang menunggumu di Malaka.
+**Narasi adegan 15 (2:25–2:35):** Pedangmu terasa berat. Suara-suara menjauh. Yang terakhir kamu pikirkan bukan Kediri, bukan Banten. Tapi kursi gubernur yang menunggumu di Malaka.
 
 ```
 First-person view lying on the ground looking up at a pale sky through drifting smoke, the viewer's own leather-gloved hand loosening its grip on a smallsword hilt at the lower edge of the middle third, a black felt hat fallen nearby. The edges of the image fade softly into white haze, a calm, quiet, dreamlike mood. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of cold blue, silver grey and a touch of gold, soft fading light. Historically accurate 1686 setting. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid blood, gore, visible wounds, injuries, faces of attackers, text, letters, watermarks, modern objects, caricature.
@@ -332,7 +332,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:35–2:47):** Sekitar tujuh puluh lima serdadu Eropa tewas hari itu, termasuk kamu. Surapati pergi ke timur dan menjadi penguasa Pasuruan. Dan kamu tidak pernah sampai di Malaka.
+**Narasi adegan 16 (2:35–2:47):** Sekitar tujuh puluh lima serdadu Eropa tewas hari itu, termasuk kamu. Surapati pergi ke timur dan menjadi penguasa Pasuruan. Dan kamu tidak pernah sampai di Malaka.
 
 ```
 An empty wooden pier at dusk on the north coast of Java, a black felt hat with a wide brim resting alone on the planks in the foreground, and a Dutch East India Company ship sailing away toward the horizon under a pale sky, its sails catching the last light. No people. Quiet, melancholic, reflective. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of cold blue, silver grey and a touch of gold, pale dusk light over the sea. Historically accurate late 17th-century Javanese harbour and VOC ship. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid people, blood, gore, text, letters, watermarks, modern objects, caricature.
@@ -434,9 +434,9 @@ Karakter: 318
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Janji Batavia | 1–2 | ±0:55 | Megah, percaya diri, sedikit muram di ujung |
-| 2 · Istana Tersenyum | 3–4 | ±1:05 | Gamelan pelan, anggun, makin tegang |
-| 3 · Sandiwara | 5–6 | ±0:50 | Perkusi mendesak, lalu runtuh ke sunyi |
+| 1: Janji Batavia | 1–2 | ±0:55 | Megah, percaya diri, sedikit muram di ujung |
+| 2: Istana Tersenyum | 3–4 | ±1:05 | Gamelan pelan, anggun, makin tegang |
+| 3: Sandiwara | 5–6 | ±0:50 | Perkusi mendesak, lalu runtuh ke sunyi |
 
 Isi kolom Style of Music di Suno (mode Custom, Instrumental aktif):
 

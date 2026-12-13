@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Romusha Perempuan di Pulau Numfor, 1944 |
 | Slug | pov-romusha-numfor |
-| Versi | v6 · 2026-11-06 |
+| Versi | v6, 2026-11-06 |
 | Lapisan | Sejarah |
 | Latar | Pulau Numfor, Papua |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -50,8 +50,8 @@ Di adegan 2 dan 3 (Surabaya dan kapal), keduanya masih berpakaian bersih dan utu
 
 **Tangan baku "kamu"**
 
-- **Tangan baku · Surabaya (adegan 2–3):** Her hands are slim with warm medium-brown skin, short clean nails and lightly calloused palms; the long sleeves of a plain, clean off-white cotton kebaya reach her wrists; no rings, no bracelets.
-- **Tangan baku · Numfor (adegan 1, 4–17):** Her hands are slim and bony with warm medium-brown skin, cracked dry knuckles scratched by coral and short broken nails with dirt beneath them; the sleeves of a torn, grey-brown-stained off-white cotton kebaya end in ragged edges just below the elbow, showing thin forearms; no rings, no bracelets.
+- **Tangan baku (Surabaya (adegan 2–3)):** Her hands are slim with warm medium-brown skin, short clean nails and lightly calloused palms; the long sleeves of a plain, clean off-white cotton kebaya reach her wrists; no rings, no bracelets.
+- **Tangan baku (Numfor (adegan 1, 4–17)):** Her hands are slim and bony with warm medium-brown skin, cracked dry knuckles scratched by coral and short broken nails with dirt beneath them; the sleeves of a torn, grey-brown-stained off-white cotton kebaya end in ragged edges just below the elbow, showing thin forearms; no rings, no bracelets.
 
 **Figuran**
 
@@ -130,7 +130,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan namanya. Unggah lemb
 
 ### Lembar karakter
 
-**Lembar karakter · Romusha Surabaya**
+**Lembar karakter: Romusha Surabaya**
 
 ```
 Character reference sheet of Romusha Surabaya.
@@ -143,7 +143,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Adik**
+**Lembar karakter: Adik**
 
 ```
 Character reference sheet of Adik.
@@ -158,7 +158,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Janji
 
-**Adegan 1 · Narasi (0:00–0:11):** Mereka bilang kamu dikirim bekerja ke pulau seberang. Dari ribuan orang yang turun di Numfor... kamu menghitung siapa yang tersisa.
+**Narasi adegan 1 (0:00–0:11):** Mereka bilang kamu dikirim bekerja ke pulau seberang. Dari ribuan orang yang turun di Numfor... kamu menghitung siapa yang tersisa.
 
 ```
 The viewer is Romusha Surabaya: the hands and forearms in the foreground match the first-person panel of the Romusha Surabaya reference image.
@@ -172,7 +172,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:11–0:21):** Surabaya, akhir 1943. Ada kabar kerja di pulau seberang. Kata mereka, ada upah. Kamu ikut bersama adikmu, baru tiga belas tahun.
+**Narasi adegan 2 (0:11–0:21):** Surabaya, akhir 1943. Ada kabar kerja di pulau seberang. Kata mereka, ada upah. Kamu ikut bersama adikmu, baru tiga belas tahun.
 
 ```
 Same character as the Romusha Surabaya reference image.
@@ -187,7 +187,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:21–0:30):** Kapal itu penuh sesak. Perempuan, anak-anak, remaja seusia adikmu. Tak seorang pun tahu di mana pulau itu.
+**Narasi adegan 3 (0:21–0:30):** Kapal itu penuh sesak. Perempuan, anak-anak, remaja seusia adikmu. Tak seorang pun tahu di mana pulau itu.
 
 ```
 The viewer is Romusha Surabaya: the hands and forearms in the foreground match the first-person panel of the Romusha Surabaya reference image.
@@ -204,7 +204,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Landasan
 
-**Adegan 4 · Narasi (0:30–0:40):** Tak ada barak yang menunggumu di Numfor. Hampir tak ada pakaian, sepatu, atau atap. Kalian tidur di atas karang tajam.
+**Narasi adegan 4 (0:30–0:40):** Tak ada barak yang menunggumu di Numfor. Hampir tak ada pakaian, sepatu, atau atap. Kalian tidur di atas karang tajam.
 
 ```
 Same character as the Romusha Surabaya reference image.
@@ -219,7 +219,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:40–0:50):** Tugasmu membangun jalan dan landasan pesawat untuk Jepang, nyaris hanya dengan tangan. Tua, muda, laki-laki, perempuan... semua dipaksa bekerja.
+**Narasi adegan 5 (0:40–0:50):** Tugasmu membangun jalan dan landasan pesawat untuk Jepang, nyaris hanya dengan tangan. Tua, muda, laki-laki, perempuan... semua dipaksa bekerja.
 
 ```
 The viewer is Romusha Surabaya: the hands and forearms in the foreground match the first-person panel of the Romusha Surabaya reference image.
@@ -233,7 +233,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:50–0:59):** Di sampingmu, buruh dari Formosa. Jatah nasi mereka separuh jatah tentara Jepang. Jatahmu sendiri tak pernah cukup.
+**Narasi adegan 6 (0:50–0:59):** Di sampingmu, buruh dari Formosa. Jatah nasi mereka separuh jatah tentara Jepang. Jatahmu sendiri tak pernah cukup.
 
 ```
 Same character as the Romusha Surabaya reference image.
@@ -250,7 +250,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Lapar
 
-**Adegan 7 · Narasi (0:59–1:10):** Di pulau ini, sesuap nasi curian bisa membunuhmu. Seorang laki-laki ketahuan mencuri ransum Jepang. Mereka menggantungnya terbalik... sampai ia mati.
+**Narasi adegan 7 (0:59–1:10):** Di pulau ini, sesuap nasi curian bisa membunuhmu. Seorang laki-laki ketahuan mencuri ransum Jepang. Mereka menggantungnya terbalik... sampai ia mati.
 
 ```
 Same character as the Romusha Surabaya reference image.
@@ -265,7 +265,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:10–1:18):** Yang berikutnya dipenggal, juga karena mencuri makanan. Kamu menunduk, menahan lapar, dan bersumpah tak akan mencuri.
+**Narasi adegan 8 (1:10–1:18):** Yang berikutnya dipenggal, juga karena mencuri makanan. Kamu menunduk, menahan lapar, dan bersumpah tak akan mencuri.
 
 ```
 Same character as the Romusha Surabaya reference image.
@@ -279,7 +279,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:18–1:26):** Kelaparan dan penyakit datang setiap hari. Jepang tak memberi obat apa pun. Kuburan massal terus bertambah.
+**Narasi adegan 9 (1:18–1:26):** Kelaparan dan penyakit datang setiap hari. Jepang tak memberi obat apa pun. Kuburan massal terus bertambah.
 
 ```
 The viewer is Romusha Surabaya: the hands and forearms in the foreground match the first-person panel of the Romusha Surabaya reference image.
@@ -295,7 +295,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Adik
 
-**Adegan 10 · Narasi (1:26–1:36):** Orang sakit di Numfor tak pernah kembali dari tepi hutan. Malam ini, adikmu demam. Kamu menyembunyikannya di balik karang.
+**Narasi adegan 10 (1:26–1:36):** Orang sakit di Numfor tak pernah kembali dari tepi hutan. Malam ini, adikmu demam. Kamu menyembunyikannya di balik karang.
 
 ```
 The viewer is Romusha Surabaya: the hands and forearms in the foreground match the first-person panel of the Romusha Surabaya reference image.
@@ -310,7 +310,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:36–1:45):** Menurut para penyintas, banyak orang sakit dikubur... selagi masih hidup. Di lubang yang sama dengan yang lain.
+**Narasi adegan 11 (1:36–1:45):** Menurut para penyintas, banyak orang sakit dikubur... selagi masih hidup. Di lubang yang sama dengan yang lain.
 
 ```
 Same character as the Romusha Surabaya reference image.
@@ -324,7 +324,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:45–1:50):** Malam itu, adikmu berhenti menggigil.
+**Narasi adegan 12 (1:45–1:50):** Malam itu, adikmu berhenti menggigil.
 
 ```
 Same character as the Romusha Surabaya reference image.
@@ -341,7 +341,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Langit
 
-**Adegan 13 · Narasi (1:50–2:02):** Pagi itu, kamu tak tahu yang datang penyelamat... atau maut berikutnya. Meriam kapal menghujani pantai! Pukul delapan, tentara Amerika mendarat di ujung landasanmu.
+**Narasi adegan 13 (1:50–2:02):** Pagi itu, kamu tak tahu yang datang penyelamat... atau maut berikutnya. Meriam kapal menghujani pantai! Pukul delapan, tentara Amerika mendarat di ujung landasanmu.
 
 ```
 Same character as the Romusha Surabaya reference image.
@@ -355,7 +355,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:02–2:12):** Esoknya, ratusan payung turun di atas landasan yang kamu bangun. Peluru tak memilih... beberapa pekerja Jawa tewas oleh tembakan Sekutu.
+**Narasi adegan 14 (2:02–2:12):** Esoknya, ratusan payung turun di atas landasan yang kamu bangun. Peluru tak memilih... beberapa pekerja Jawa tewas oleh tembakan Sekutu.
 
 ```
 The viewer is Romusha Surabaya: the hands and forearms in the foreground match the first-person panel of the Romusha Surabaya reference image.
@@ -371,7 +371,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Yang tersisa
 
-**Adegan 15 · Narasi (2:12–2:23):** Kamu selamat dari Jepang. Tapi tak seorang pun menanyakan namamu. Tiga hari setelah pendaratan, dua pekerja Jawa dipotret tentara Amerika.
+**Narasi adegan 15 (2:12–2:23):** Kamu selamat dari Jepang. Tapi tak seorang pun menanyakan namamu. Tiga hari setelah pendaratan, dua pekerja Jawa dipotret tentara Amerika.
 
 ```
 Same character as the Romusha Surabaya reference image.
@@ -385,7 +385,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:23–2:32):** Foto itu masih ada sampai hari ini. Nama mereka tidak. Seperti nama ribuan orang lain yang dibawa ke Numfor.
+**Narasi adegan 16 (2:23–2:32):** Foto itu masih ada sampai hari ini. Nama mereka tidak. Seperti nama ribuan orang lain yang dibawa ke Numfor.
 
 Adegan ini memakai **foto asli SC191963 (Pvt. Mack Gould, U.S. Army Signal Corps, 5 Juli 1944, domain publik)**, diunduh dari Wikimedia Commons. Prompt di bawah hanya cadangan bila foto tidak bisa dipakai.
 
@@ -398,7 +398,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:32–2:45):** Dari tiga ribu lebih yang dibawa... hanya empat ratus tiga ditemukan hidup.  Kalau tak ada yang mencatat namanya... siapa yang akan mengingat adikmu?
+**Narasi adegan 17 (2:32–2:45):** Dari tiga ribu lebih yang dibawa... hanya empat ratus tiga ditemukan hidup.  Kalau tak ada yang mencatat namanya... siapa yang akan mengingat adikmu?
 
 ```
 Same character as the Romusha Surabaya reference image.
@@ -508,9 +508,9 @@ Karakter: 477
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Pulau seberang | 1–2 | 1:05 | Harap yang cemas, lalu terik dan berat |
-| 2 · Lubang di tepi hutan | 3–4 | 1:00 | Teror, duka, sunyi |
-| 3 · Payung dan nama | 5–6 | 1:00 | Kacau, lalu elegi pelan |
+| 1: Pulau seberang | 1–2 | 1:05 | Harap yang cemas, lalu terik dan berat |
+| 2: Lubang di tepi hutan | 3–4 | 1:00 | Teror, duka, sunyi |
+| 3: Payung dan nama | 5–6 | 1:00 | Kacau, lalu elegi pelan |
 
 **Cue 1**
 

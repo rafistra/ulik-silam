@@ -1,6 +1,6 @@
 # Konsep Ulik Malam: Kos Putri - Episode 2
 
-Nov 30, 2026 · @Rafi
+Nov 30, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Malam kedua di kos putri, Sari sendirian di lantai dua ketika tiga ketukan pelan
 | --- | --- |
 | Judul | Ketukan Lewat Tengah Malam |
 | Slug | malam-kos-putri-2-ketukan |
-| Versi | v1 · 2026-11-30 |
+| Versi | v1, 2026-11-30 |
 | Durasi | 1:30 maksimum, target ±1:20 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -23,14 +23,14 @@ Malam kedua di kos putri, Sari sendirian di lantai dua ketika tiga ketukan pelan
 | Kata kunci | Ketukan |
 | Warna seri | Hijau pucat lampu neon lorong |
 | Motif bunyi | Tiga ketukan pelan berjarak sama |
-| Template | A · Aturan |
+| Template | A: Aturan |
 | Latar | Kos putri rekaan di pinggir kota Yogyakarta, masa kini |
 
 **Premis:** Aturan kos melarang membuka pintu setelah tengah malam, dan malam ini yang mengetuk memakai suara orang yang Sari percaya.
 
 Asumsi:
 
-- Episode 2 dari 3 (Template A · Aturan): aturan diuji, belum dilanggar; pelanggaran dan akibatnya di episode 3.
+- Episode 2 dari 3 (Template A: Aturan): aturan diuji, belum dilanggar; pelanggaran dan akibatnya di episode 3.
 - Penampakan sekilas (sepasang kaki pucat lewat celah bawah pintu), sesuai peta penampakan seri.
 - Kos, pemilik, dan penghuninya rekaan; tidak merujuk kos nyata mana pun.
 
@@ -103,7 +103,7 @@ Aspect ratio: 9:16
 
 ### Lembar karakter
 
-**Lembar karakter · Sari**
+**Lembar karakter: Sari**
 
 ```
 Character reference sheet of Sari.
@@ -118,7 +118,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Malam kedua
 
-**Adegan 1 · Narasi (0:00–0:08):** Pukul dua belas lewat empat menit. Sari belum tidur. Di bawah pintunya, cahaya neon dari lorong bergoyang pelan.
+**Narasi adegan 1 (0:00–0:08):** Pukul dua belas lewat empat menit. Sari belum tidur. Di bawah pintunya, cahaya neon dari lorong bergoyang pelan.
 
 ```
 First-person view from a narrow single bed in a small dark boarding-house room at night, looking toward a closed plain wooden door at the far end of the room.
@@ -130,7 +130,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:17):** Malam ini, Sari sendirian di lantai dua. Dinda, teman sekamarnya, pulang kampung sore tadi. Sari belum tahu, kamar sebelah sudah kosong sejak Maret.
+**Narasi adegan 2 (0:08–0:17):** Malam ini, Sari sendirian di lantai dua. Dinda, teman sekamarnya, pulang kampung sore tadi. Sari belum tahu, kamar sebelah sudah kosong sejak Maret.
 
 ```
 Same character as the Sari reference image.
@@ -143,7 +143,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:23):** Lalu bayangan di celah pintu itu berhenti...
+**Narasi adegan 3 (0:17–0:23):** Lalu bayangan di celah pintu itu berhenti...
 
 ```
 First-person view of the closed wooden door from the middle of the dark room.
@@ -155,7 +155,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:23–0:26):** -
+**Narasi adegan 4 (0:23–0:26):** -
 
 ```
 Close-up of the upper half of a plain old wooden door at night, a dull iron handle and a small keyhole, the paint slightly peeling.
@@ -169,7 +169,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Ketukan
 
-**Adegan 5 · Narasi (0:26–0:35):** Tiga ketukan, pelan dan berjarak sama. Lalu suara yang sangat ia kenal. Dinda: "Sar, ini aku. Kuncinya ketinggalan."
+**Narasi adegan 5 (0:26–0:35):** Tiga ketukan, pelan dan berjarak sama. Lalu suara yang sangat ia kenal. Dinda: "Sar, ini aku. Kuncinya ketinggalan."
 
 ```
 Same character as the Sari reference image.
@@ -182,7 +182,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:35–0:43):** Sari menatap ponselnya. Pesan terakhir Dinda masuk satu jam lalu. Sudah sampai rumah, tulisnya.
+**Narasi adegan 6 (0:35–0:43):** Sari menatap ponselnya. Pesan terakhir Dinda masuk satu jam lalu. Sudah sampai rumah, tulisnya.
 
 ```
 First-person view of a phone held in both hands in a dark room, the screen glowing cold white and showing a chat with a photo of a village house porch at dusk; the message text is unreadable, only soft grey shapes.
@@ -194,7 +194,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:43–0:46):** Sari: "Kamu siapa?"
+**Narasi adegan 7 (0:43–0:46):** Sari: "Kamu siapa?"
 
 ```
 Same character as the Sari reference image.
@@ -208,7 +208,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Celah
 
-**Adegan 8 · Narasi (0:46–0:56):** Tidak ada jawaban. Sari berlutut dan mengintip dari celah bawah pintu. Ada sepasang kaki di sana... menghadap ke kamar tujuh.
+**Narasi adegan 8 (0:46–0:56):** Tidak ada jawaban. Sari berlutut dan mengintip dari celah bawah pintu. Ada sepasang kaki di sana... menghadap ke kamar tujuh.
 
 ```
 First-person view from floor level through the narrow gap under a wooden door, looking out into a corridor lit by a pale green fluorescent tube.
@@ -220,7 +220,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (0:56–1:03):** Kaki itu melangkah pergi. Sari menahan napas, menghitung langkahnya. Satu. Dua. Lalu berhenti, di depan kamar tujuh.
+**Narasi adegan 9 (0:56–1:03):** Kaki itu melangkah pergi. Sari menahan napas, menghitung langkahnya. Satu. Dua. Lalu berhenti, di depan kamar tujuh.
 
 ```
 Same character as the Sari reference image.
@@ -232,7 +232,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:03–1:09):** Ponsel Sari bergetar. Pesan baru dari Dinda. Sar, kenapa pintunya nggak kamu buka?
+**Narasi adegan 10 (1:03–1:09):** Ponsel Sari bergetar. Pesan baru dari Dinda. Sar, kenapa pintunya nggak kamu buka?
 
 ```
 First-person view of a phone lighting up in the dark, held low in both hands, a new chat notification glowing; the message text is unreadable, only soft grey shapes.
@@ -244,7 +244,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Sampul · Adegan dasar:**
+**Sampul adegan dasar:**
 
 ```
 A long narrow boarding-house corridor at night seen from a low angle, a row of plain wooden doors on one side, a single pale green fluorescent tube flickering at the far end.
@@ -320,8 +320,8 @@ Voice khusus Ulik Malam: perempuan atau pria dewasa bernada rendah dan tenang, t
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Lorong | 1–2 | 0:46 | Drone rendah yang menunggu, turun ke nol sebelum ketukan |
-| 2 · Celah | 3 | 0:25 | Dingin dan menipis, berhenti mati di pesan terakhir |
+| 1: Lorong | 1–2 | 0:46 | Drone rendah yang menunggu, turun ke nol sebelum ketukan |
+| 2: Celah | 3 | 0:25 | Dingin dan menipis, berhenti mati di pesan terakhir |
 
 Pengaturan: Custom, Instrumental. Musik turun ke nol satu detik sebelum adegan 4 dan masuk lagi pelan di adegan 5.
 
@@ -410,16 +410,16 @@ Episode 1 di playlist Kos Putri.
 ```
 Nama seri: Kos Putri
 Jenis cerita: Urban Legend | Pernyataan jenis: "Urban legend: cerita yang beredar, tidak terbukti."
-Template: A · Aturan | Jumlah episode: 3
+Template: A: Aturan | Jumlah episode: 3
 Sudut pandang: Narator
 Latar: kos putri rekaan di pinggir kota Yogyakarta, masa kini
 Tokoh tetap: Sari (mahasiswi baru), Dinda (teman sekamar), Bu Kos (pemilik kos)
 Aturan inti: setelah tengah malam, pintu kamar tidak boleh dibuka untuk siapa pun
 Warna suasana: hijau pucat lampu neon lorong | Benda pusat: pintu kamar tujuh | Motif bunyi: tiga ketukan pelan
 Peta episode:
-  Episode 1 · Kamar Nomor Tujuh · kata kunci Kamar · Bu Kos memberi satu aturan · cliffhanger lampu kamar tujuh menyala · detail tersembunyi kalender Maret · penampakan tanda
-  Episode 2 · Ketukan Lewat Tengah Malam · kata kunci Ketukan · suara Dinda di balik pintu · cliffhanger pesan Dinda · detail tersembunyi sandal basah · penampakan sekilas
-  Episode 3 · Yang Menunggu di Lorong · kata kunci Lorong · aturan dilanggar · penutup terbuka · detail tersembunyi gelang · penampakan jelas
+  Episode 1: Kamar Nomor Tujuh; kata kunci Kamar; Bu Kos memberi satu aturan; cliffhanger lampu kamar tujuh menyala; detail tersembunyi kalender Maret; penampakan tanda
+  Episode 2: Ketukan Lewat Tengah Malam; kata kunci Ketukan; suara Dinda di balik pintu; cliffhanger pesan Dinda; detail tersembunyi sandal basah; penampakan sekilas
+  Episode 3: Yang Menunggu di Lorong; kata kunci Lorong; aturan dilanggar; penutup terbuka; detail tersembunyi gelang; penampakan jelas
 Hindari: nama kos, kampus, atau jalan nyata; jumpscare di episode 2
 ```
 

@@ -1,13 +1,13 @@
 # Konsep Video POV: Istri Penemu Intan Cempaka
 
-Nov 29, 2026 · @Rafi
+Nov 29, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
 | Keputusan | Isi |
 | --- | --- |
 | Judul | POV: Kamu Istri Penemu Intan Sebesar Telur Merpati |
-| Versi | v1 · 2026-11-29 |
+| Versi | v1, 2026-11-29 |
 | Slug | pov-istri-penemu-intan-cempaka |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
@@ -58,19 +58,19 @@ Suami Pendulang, a Banjar diamond digger of about 35 from Cempaka, South Kaliman
 
 ### Tangan baku "kamu" (bidikan A)
 
-**Tangan baku · Babak 1–5** (adegan 1, 5, 7, 14)
+**Tangan baku babak 1–5** (adegan 1, 5, 7, 14)
 
 ```
 Her hands and forearms: warm light-brown skin, slim work-worn fingers with short plain nails and small calluses on the fingertips, loose pale cream cotton kebaya sleeves ending just below the wrist, a thin plain copper bangle on the right wrist, no rings.
 ```
 
-**Tangan baku · Babak 4, bermukena** (adegan 11)
+**Tangan baku babak 4, bermukena** (adegan 11)
 
 ```
 Her hands and forearms: warm light-brown skin, slim work-worn fingers with short plain nails and small calluses on the fingertips, wide sleeves of a plain white cotton prayer garment falling past the wrists, a thin plain copper bangle on the right wrist, no rings.
 ```
 
-**Tangan baku · Babak 6** (adegan 16)
+**Tangan baku babak 6** (adegan 16)
 
 ```
 Her hands and forearms, about twenty years older: warm light-brown skin now thin and wrinkled with a few age spots, slim bony fingers with short plain nails, loose faded pale cream cotton kebaya sleeves ending just below the wrist, the same thin copper bangle, darkened with age, on the right wrist, no rings.
@@ -179,7 +179,7 @@ Buat dua lembar karakter dulu dalam satu percakapan Gemini, simpan dengan nama t
 
 ### Lembar karakter
 
-**Lembar karakter · Istri Pendulang**
+**Lembar karakter: Istri Pendulang**
 
 ```
 Character reference sheet of Istri Pendulang.
@@ -193,7 +193,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Suami Pendulang**
+**Lembar karakter: Suami Pendulang**
 
 ```
 Character reference sheet of Suami Pendulang.
@@ -209,7 +209,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Galuh
 
-**Adegan 1 · Narasi (0:00–0:09):** Kamu istri seorang pendulang di Cempaka. Siang ini, dari lubang dulangan suamimu, keluar batu sebesar telur merpati.
+**Narasi adegan 1 (0:00–0:09):** Kamu istri seorang pendulang di Cempaka. Siang ini, dari lubang dulangan suamimu, keluar batu sebesar telur merpati.
 
 ```
 The viewer is Istri Pendulang: the hands and forearms in the foreground match the first-person panel of the Istri Pendulang reference image.
@@ -224,14 +224,14 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 1:** hook; air dan gerak para pendulang membuat 3 detik pertama hidup.
+**Gerak klip adegan 1:** hook; air dan gerak para pendulang membuat 3 detik pertama hidup.
 
 ```
 Muddy water ripples around the diggers' waists and the swamp grass sways in a dry breeze; the man in the pit shakes his raised hand slightly as the small stone glints, and the other diggers lean in closer. Very slow camera push-in toward the pit.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 2 · Narasi (0:09–0:17):** Batu itu berkilau di telapak tangan suamimu. Di sini, orang pantang menyebut intan. Mereka menyebutnya galuh.
+**Narasi adegan 2 (0:09–0:17):** Batu itu berkilau di telapak tangan suamimu. Di sini, orang pantang menyebut intan. Mereka menyebutnya galuh.
 
 ```
 Same character as the Suami Pendulang reference image.
@@ -243,14 +243,14 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 2:** kilau batu di telapak tangan adalah momen kunci babak 1.
+**Gerak klip adegan 2:** kilau batu di telapak tangan adalah momen kunci babak 1.
 
 ```
 Water drips slowly from the man's wrist and fingers; the stone in his palm catches the light in small shifting sparks as his hand trembles very slightly; the older man behind him blinks and lowers his hand a little. Static camera with a very slight push-in toward the palm.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 3 · Narasi (0:17–0:27):** Kabar itu menyebar lebih cepat dari arus sungai. Seisi kampung berlari ke Sungai Tiung. Malam itu, kamu tak bisa tidur.
+**Narasi adegan 3 (0:17–0:27):** Kabar itu menyebar lebih cepat dari arus sungai. Seisi kampung berlari ke Sungai Tiung. Malam itu, kamu tak bisa tidur.
 
 ```
 Same character as the Istri Pendulang reference image.
@@ -264,7 +264,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Janji dari kota
 
-**Adegan 4 · Narasi (0:27–0:37):** Beberapa hari kemudian, petugas datang dari kota. Galuh itu harus dibawa ke Jakarta, untuk Presiden. Suamimu melepasnya tanpa banyak bicara.
+**Narasi adegan 4 (0:27–0:37):** Beberapa hari kemudian, petugas datang dari kota. Galuh itu harus dibawa ke Jakarta, untuk Presiden. Suamimu melepasnya tanpa banyak bicara.
 
 ```
 Same character as the Suami Pendulang reference image.
@@ -277,7 +277,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:37–0:48):** Tapi mereka meninggalkan janji. Ganti rugi tiga setengah miliar rupiah. Hidup layak sampai tujuh turunan. Dan naik haji, kamu dan suamimu.
+**Narasi adegan 5 (0:37–0:48):** Tapi mereka meninggalkan janji. Ganti rugi tiga setengah miliar rupiah. Hidup layak sampai tujuh turunan. Dan naik haji, kamu dan suamimu.
 
 ```
 The viewer is Istri Pendulang: the hands and forearms in the foreground match the first-person panel of the Istri Pendulang reference image.
@@ -292,7 +292,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:58):** Lalu datang kabar dari Jakarta. Presiden memberinya nama: Trisakti. Batu dari lubang suamimu kini punya nama yang lebih besar dari kampungmu.
+**Narasi adegan 6 (0:48–0:58):** Lalu datang kabar dari Jakarta. Presiden memberinya nama: Trisakti. Batu dari lubang suamimu kini punya nama yang lebih besar dari kampungmu.
 
 ```
 Same character as the Istri Pendulang reference image.
@@ -306,7 +306,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Uang yang menyusut
 
-**Adegan 7 · Narasi (0:58–1:07):** Malam-malam berikutnya, kamu menjahit di bawah pelita. Kain putih, untuk Tanah Suci. Setiap tusukan jarum, satu doa.
+**Narasi adegan 7 (0:58–1:07):** Malam-malam berikutnya, kamu menjahit di bawah pelita. Kain putih, untuk Tanah Suci. Setiap tusukan jarum, satu doa.
 
 ```
 The viewer is Istri Pendulang: the hands and forearms in the foreground match the first-person panel of the Istri Pendulang reference image.
@@ -320,14 +320,14 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 7:** momen suasana; nyala pelita dan tarikan benang.
+**Gerak klip adegan 7:** momen suasana; nyala pelita dan tarikan benang.
 
 ```
 The oil lamp flame flickers and leans in a faint draft, its shadow swaying on the plank wall; the right hand slowly draws the needle and white thread up through the cloth while the left hand smooths the hem. Static camera.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 8 · Narasi (1:07–1:17):** Kalian menunggu. Minggu berganti bulan. Kamu menghitung hari sambil melipat kain yang sudah selesai. Uang yang dijanjikan belum juga sampai.
+**Narasi adegan 8 (1:07–1:17):** Kalian menunggu. Minggu berganti bulan. Kamu menghitung hari sambil melipat kain yang sudah selesai. Uang yang dijanjikan belum juga sampai.
 
 ```
 Same character as the Istri Pendulang reference image.
@@ -339,7 +339,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:17–1:28):** Lalu pemerintah memotong nilai uang. Seribu rupiah lama, kini hanya satu rupiah. Tiga setengah miliar yang dijanjikan... tinggal tiga setengah juta.
+**Narasi adegan 9 (1:17–1:28):** Lalu pemerintah memotong nilai uang. Seribu rupiah lama, kini hanya satu rupiah. Tiga setengah miliar yang dijanjikan... tinggal tiga setengah juta.
 
 ```
 Same character as the Suami Pendulang reference image.
@@ -354,7 +354,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Tanah Suci
 
-**Adegan 10 · Narasi (1:28–1:39):** Uang itu hanya cukup untuk satu hal. Berangkat haji. Sekitar delapan puluh orang, para pendulang dan keluarga mereka. Kamu salah satunya.
+**Narasi adegan 10 (1:28–1:39):** Uang itu hanya cukup untuk satu hal. Berangkat haji. Sekitar delapan puluh orang, para pendulang dan keluarga mereka. Kamu salah satunya.
 
 ```
 Same character as the Istri Pendulang reference image.
@@ -367,7 +367,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:39–1:49):** Di Tanah Suci, kamu memakai mukena itu untuk pertama kalinya. Kamu berdoa untuk anak cucumu... yang dijanjikan hidup layak.
+**Narasi adegan 11 (1:39–1:49):** Di Tanah Suci, kamu memakai mukena itu untuk pertama kalinya. Kamu berdoa untuk anak cucumu... yang dijanjikan hidup layak.
 
 ```
 The viewer is Istri Pendulang: the hands and forearms in the foreground match the first-person panel of the Istri Pendulang reference image, now wearing the white prayer garment.
@@ -381,7 +381,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:49–1:59):** Di tengah ribuan orang berbaju putih, kamu menangis. Untuk pertama kalinya, batu itu terasa tidak sia-sia.
+**Narasi adegan 12 (1:49–1:59):** Di tengah ribuan orang berbaju putih, kamu menangis. Untuk pertama kalinya, batu itu terasa tidak sia-sia.
 
 ```
 Same character as the Istri Pendulang reference image.
@@ -395,7 +395,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Kembali ke lubang
 
-**Adegan 13 · Narasi (1:59–2:09):** Kalian pulang dengan gelar baru. Tapi rumah kalian masih rumah yang sama. Dan suamimu kembali turun ke lubang dulangan.
+**Narasi adegan 13 (1:59–2:09):** Kalian pulang dengan gelar baru. Tapi rumah kalian masih rumah yang sama. Dan suamimu kembali turun ke lubang dulangan.
 
 ```
 Same character as the Suami Pendulang reference image.
@@ -408,7 +408,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:09–2:18):** Dua tahun setelah galuh itu keluar, sebuah koran di Jakarta menulis tentang kalian. Para penemu intan Cempaka hidup berkekurangan.
+**Narasi adegan 14 (2:09–2:18):** Dua tahun setelah galuh itu keluar, sebuah koran di Jakarta menulis tentang kalian. Para penemu intan Cempaka hidup berkekurangan.
 
 ```
 The viewer is Istri Pendulang: the hands and forearms in the foreground match the first-person panel of the Istri Pendulang reference image.
@@ -422,7 +422,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:18–2:27):** Lewat seorang pengacara, para penemu mengirim permohonan ke Jakarta. Janji tujuh turunan itu... tak pernah datang.
+**Narasi adegan 15 (2:18–2:27):** Lewat seorang pengacara, para penemu mengirim permohonan ke Jakarta. Janji tujuh turunan itu... tak pernah datang.
 
 ```
 Same character as the Suami Pendulang reference image.
@@ -437,7 +437,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Mukena
 
-**Adegan 16 · Narasi (2:27–2:36):** Bertahun-tahun kemudian, kamu membuka lemari. Mukena itu masih di sana, terlipat rapi. Kainnya mulai menguning dimakan waktu.
+**Narasi adegan 16 (2:27–2:36):** Bertahun-tahun kemudian, kamu membuka lemari. Mukena itu masih di sana, terlipat rapi. Kainnya mulai menguning dimakan waktu.
 
 ```
 The viewer is Istri Pendulang, about twenty years older: the hands and forearms in the foreground follow the first-person panel of the Istri Pendulang reference image, aged as described below.
@@ -451,7 +451,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:36–2:47):** Dari batu sebesar telur merpati, hanya ini yang tinggal di rumahmu. Selembar kain putih... dan satu kata di depan nama suamimu: Haji.
+**Narasi adegan 17 (2:36–2:47):** Dari batu sebesar telur merpati, hanya ini yang tinggal di rumahmu. Selembar kain putih... dan satu kata di depan nama suamimu: Haji.
 
 ```
 Same character as the Istri Pendulang reference image.
@@ -463,7 +463,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 17:** penutup; nyala pelita dan napas pelan menyambung ke kartu Ulikan yang gelap.
+**Gerak klip adegan 17:** penutup; nyala pelita dan napas pelan menyambung ke kartu Ulikan yang gelap.
 
 ```
 The lamp flame flickers softly and its light breathes across her face; she blinks slowly and her fingers press gently into the folded cloth; a faint breeze from the open door stirs the edge of her head cloth. Very slow camera push-in toward her face.
@@ -567,9 +567,9 @@ Tiga cue mengikuti perubahan suasana: harap, menyusut, getir. Suno tidak menepat
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Galuh dan janji | 1–2 | 1:05 | Hangat, takjub, penuh harap; tumbuh dari satu petikan ke ansambel kecil |
-| 2 · Kain putih | 3–4 | 1:10 | Lembut dan cemas, menyusut dingin di sanering, lalu khidmat dan haru di Tanah Suci |
-| 3 · Lubang yang sama | 5–6 | 0:55 | Getir dan reflektif, sangat jarang, berakhir pada satu nada panjang |
+| 1: Galuh dan janji | 1–2 | 1:05 | Hangat, takjub, penuh harap; tumbuh dari satu petikan ke ansambel kecil |
+| 2: Kain putih | 3–4 | 1:10 | Lembut dan cemas, menyusut dingin di sanering, lalu khidmat dan haru di Tanah Suci |
+| 3: Lubang yang sama | 5–6 | 0:55 | Getir dan reflektif, sangat jarang, berakhir pada satu nada panjang |
 
 **Cue 1**
 

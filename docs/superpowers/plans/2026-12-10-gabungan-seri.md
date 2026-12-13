@@ -80,7 +80,7 @@
 - [ ] **Langkah 1: Tulis tes yang gagal** di `uji/gabungan.test.mjs` (`node:test`, `node:assert/strict`):
   - `uraiGabungan` pada contoh di atas → `judulSampul 'Sehelai Sarung'`, `latarSampul 'Surabaya'`, `kataKunciSampul null`, `bab[1]` = `{nomor: 2, judul: 'Tujuh Hari', keterangan: 'Surabaya, 1979'}`; CRLF menghasilkan hal sama.
   - `rencanaBagian` 3 bagian lapisan `['Rekaan']` → posisi `awal, tengah, akhir`, label `true, false, false`; lapisan `[['Sejarah'], ['Rekaan'], ['Rekaan']]` → label `true, true, false`; `[['Rekaan','Sejarah'], ['Rekaan','Sejarah']]` → label `true, false`.
-  - `teksPenanda('ulik-silam','bab',2,5)` = `'Bagian 2 dari 5'`; `('ulik-malam','bab',2,3)` = `'Episode 2 dari 3'`; `('ulik-silam','sampul',0,5)` = `'Seri lengkap · 5 bagian'`; `('ulik-malam','sampul',0,3)` = `'Seri lengkap · 3 episode'`.
+  - `teksPenanda('ulik-silam','bab',2,5)` = `'Bagian 2 dari 5'`; `('ulik-malam','bab',2,3)` = `'Episode 2 dari 3'`; `('ulik-silam','sampul',0,5)` = `'Seri lengkap, 5 bagian'`; `('ulik-malam','sampul',0,3)` = `'Seri lengkap, 3 episode'`.
   - `periksaGabungan`: lolos untuk 2 bagian ada, akun sama, 2 baris bab; masalah berisi teks `'minimal 2'` untuk 1 bagian; `'tidak ada'` + slug untuk bagian `ada:false`; `'akun'` untuk akun campur atau akun berbeda dari `meta.akun`; `'Kartu bab'` bila jumlah baris ≠ jumlah bagian atau nomor tidak 1..n.
   - `segmenMutakhir(null, [1])` = false; `(10, [5, 9])` = true; `(10, [5, 11])` = false.
   - `perluNormalUlang({input_i:'-16.4', input_tp:'-2.0'})` = false; `{-17.2, -2}` = true; `{-16, -1.2}` = true.
@@ -192,7 +192,7 @@ Proyek gabungan: `proyek/<slug>/proyek.yaml` dengan `format: Gabungan`, `akun`, 
 ### Task 7: STATUS dan katalog
 
 **Files:**
-- Modify: `scripts/buat-status.py` (batas Aset/Rakit & render tidak menghitung `format: Gabungan`; kolom seri menampilkan `Gabungan · n bagian`/`n episode` untuk proyek gabungan)
+- Modify: `scripts/buat-status.py` (batas Aset/Rakit & render tidak menghitung `format: Gabungan`; kolom seri menampilkan `Gabungan, n bagian`/`n episode` untuk proyek gabungan)
 - Modify: `aplikasi/katalog/src/halaman/Papan.jsx:64` (hitungan batas `gabungan` menyaring `p.format !== 'Gabungan'`)
 - Modify: `aplikasi/katalog/server/data.mjs` (`daftarProyek`: untuk `meta.format === 'Gabungan'`, `gambar` = `sampulRender(sumberBerkas(slug, meta))` bila ada, selain itu gambar kartu bagian pertama (`meta.bagian[0]`, aturan yang sama dengan proyek biasa); `detailProyek` mengembalikan `{slug, akun, meta, jenis: 'gabungan', konsep: null, gabunganMd: <isi GABUNGAN.md>}` untuk `meta.format === 'Gabungan'`)
 - Modify: `aplikasi/katalog/src/halaman/Konsep.jsx` (cabang `data.jenis === 'gabungan'`: daftar `meta.bagian` bertaut ke halaman proyeknya, isi `GABUNGAN.md` sebagai teks, dan perintah `npm run gabung -- <slug>` siap salin)
@@ -215,7 +215,7 @@ Proyek gabungan: `proyek/<slug>/proyek.yaml` dengan `format: Gabungan`, `akun`, 
 
 **Files:**
 - Create: `proyek/gabungan-sehelai-sarung/proyek.yaml` (`judul: "Sehelai Sarung (seri lengkap)"`, `slug`, `format: Gabungan`, `akun: ulik-silam`, `lapisan: ["Rekaan"]`, `latar: "Surabaya"`, `seri: ""`, `dari_seri: sehelai-sarung`, `bagian: ["pov-3600-detik","pov-7-hari","pov-satu-malam","pov-satu-musim","pov-20-tahun"]`, `tahap: Rakit & render`, `platform: ["TikTok"]`, `sampul: {"bagian":"pov-3600-detik"}`, `render`, `tanggal_render`, `tautan`, `metrik` seperti proyek lain)
-- Create: `proyek/gabungan-sehelai-sarung/GABUNGAN.md` (Ringkasan: Sehelai Sarung / Surabaya / -; Kartu bab: 1 `3600 detik` Surabaya, 1978 · 2 `Tujuh Hari` Surabaya, 1979 · 3 `Satu Malam` Surabaya, 1980 · 4 `Satu Musim` Surabaya, 1983 · 5 `Dua Puluh Tahun` Surabaya, 1998; caption draf yang menyebut kisahnya rekaan dan daftar bab dengan detik mulai)
+- Create: `proyek/gabungan-sehelai-sarung/GABUNGAN.md` (Ringkasan: Sehelai Sarung / Surabaya / -; Kartu bab: 1 `3600 detik` Surabaya, 1978, 2 `Tujuh Hari` Surabaya, 1979, 3 `Satu Malam` Surabaya, 1980, 4 `Satu Musim` Surabaya, 1983, 5 `Dua Puluh Tahun` Surabaya, 1998; caption draf yang menyebut kisahnya rekaan dan daftar bab dengan detik mulai)
 - Modify: `seri/sehelai-sarung/SERI.md` (catat slug gabungan)
 
 - [ ] **Langkah 1:** Buat kedua berkas; draf judul TikTok, caption, dan hashtag ditunjukkan ke Rafi untuk disetujui (caption wajib menyatakan rekaan).

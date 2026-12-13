@@ -1,6 +1,6 @@
 # Konsep Video POV: Tragedi Kedung Ombo
 
-Oct 27, 2026 · @Rafi
+Oct 27, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Video 3 menit tentang Kedung Ombo dari mata petani Kemusu yang menolak pindah sa
 | --- | --- |
 | Judul | POV: Kamu Petani yang Menolak Pindah dari Kedung Ombo |
 | Slug | pov-petani-kedung-ombo |
-| Versi | v1 · 2026-10-27 |
+| Versi | v1, 2026-10-27 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -53,7 +53,7 @@ Anak Petani (tokoh pendukung, 8 adegan):
 Anak Petani, a Javanese village girl about 9 years old from Kemusu, Boyolali, Central Java, in the late 1980s. Small and thin, warm brown skin; round face, large dark brown eyes, short straight brows, small rounded nose, slightly chapped lips; straight black shoulder-length hair held back by a plain red plastic hair clip on the left side. Wears a faded pink short-sleeved cotton blouse with a small round collar and two white buttons, and a knee-length plain navy-blue cotton skirt; barefoot or in thin blue rubber sandals. No jewelry. Moves quickly and curiously, often clutching something to her chest, and tilts her head when she asks a question.
 ```
 
-**Tangan baku · Babak 1–5** (pakaian "kamu" tidak berganti):
+**Tangan baku babak 1–5** (pakaian "kamu" tidak berganti):
 
 ```
 Sun-darkened warm brown hands and forearms of a 40-year-old rice farmer: thick calloused palms, cracked knuckles, short blunt nails with soil under them, raised veins, a small pale scar across the back of the right hand; the short sleeves of a faded off-white cotton T-shirt end just above the elbows; a cheap steel wristwatch with a scratched face on the left wrist; no rings
@@ -134,7 +134,7 @@ Buat dua lembar karakter dulu dan simpan dengan nama tokohnya. Unggah lembar Pet
 
 ### Lembar karakter
 
-**Lembar karakter · Petani Kemusu**
+**Lembar karakter: Petani Kemusu**
 
 ```
 Character reference sheet of Petani Kemusu.
@@ -147,7 +147,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Anak Petani**
+**Lembar karakter: Anak Petani**
 
 ```
 Character reference sheet of Anak Petani.
@@ -162,7 +162,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Lembah yang Memberi Makan
 
-**Adegan 1 · Narasi (0:00–0:08):** Sawah ini dicangkul kakekmu, lalu bapakmu, lalu kamu. Hari ini, petugas proyek datang mengukurnya dengan meteran.
+**Narasi adegan 1 (0:00–0:08):** Sawah ini dicangkul kakekmu, lalu bapakmu, lalu kamu. Hari ini, petugas proyek datang mengukurnya dengan meteran.
 
 ```
 The viewer is Petani Kemusu: the hands and forearms in the foreground match the first-person panel of the Petani Kemusu reference image.
@@ -176,7 +176,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:18):** Lembah Sungai Serang ini memberimu makan. Anakmu bertanya, untuk apa patok-patok itu ditancapkan di pematang. Kamu belum punya jawaban.
+**Narasi adegan 2 (0:08–0:18):** Lembah Sungai Serang ini memberimu makan. Anakmu bertanya, untuk apa patok-patok itu ditancapkan di pematang. Kamu belum punya jawaban.
 
 ```
 Same character as the Petani Kemusu reference image.
@@ -191,7 +191,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:29):** Di balai desa, petugas menjelaskan: lembah ini akan jadi waduk. Tiga puluh tujuh desa di tiga kabupaten harus pindah. Desamu salah satunya.
+**Narasi adegan 3 (0:18–0:29):** Di balai desa, petugas menjelaskan: lembah ini akan jadi waduk. Tiga puluh tujuh desa di tiga kabupaten harus pindah. Desamu salah satunya.
 
 ```
 The viewer is Petani Kemusu: the hands and forearms in the foreground match the first-person panel of the Petani Kemusu reference image.
@@ -207,7 +207,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Harga Sebuah Sawah
 
-**Adegan 4 · Narasi (0:29–0:39):** Kabarnya, Menteri menyebut ganti rugi tiga ribu rupiah per meter. Yang sampai ke tangan tetanggamu... dua ratus lima puluh.
+**Narasi adegan 4 (0:29–0:39):** Kabarnya, Menteri menyebut ganti rugi tiga ribu rupiah per meter. Yang sampai ke tangan tetanggamu... dua ratus lima puluh.
 
 ```
 Same character as the Petani Kemusu reference image.
@@ -221,7 +221,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:47):** Petugas menyodorkan kertas untuk ditandatangani. Kamu menggeleng. Uang sebanyak itu tak cukup untuk membeli sawah baru.
+**Narasi adegan 5 (0:39–0:47):** Petugas menyodorkan kertas untuk ditandatangani. Kamu menggeleng. Uang sebanyak itu tak cukup untuk membeli sawah baru.
 
 ```
 The viewer is Petani Kemusu: the hands and forearms in the foreground match the first-person panel of the Petani Kemusu reference image.
@@ -235,7 +235,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:47–0:57):** Satu per satu, tetanggamu menyerah. Ada yang pindah ke permukiman baru, ada yang berangkat transmigrasi ke luar Jawa.
+**Narasi adegan 6 (0:47–0:57):** Satu per satu, tetanggamu menyerah. Ada yang pindah ke permukiman baru, ada yang berangkat transmigrasi ke luar Jawa.
 
 ```
 Same character as the Petani Kemusu reference image.
@@ -249,7 +249,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:57–1:08):** Lalu datang tuduhan yang paling ditakuti zaman itu. Yang menolak pindah, disebut PKI. Kamu menancapkan merah putih di sawahmu, dan tetap tinggal.
+**Narasi adegan 7 (0:57–1:08):** Lalu datang tuduhan yang paling ditakuti zaman itu. Yang menolak pindah, disebut PKI. Kamu menancapkan merah putih di sawahmu, dan tetap tinggal.
 
 ```
 The viewer is Petani Kemusu: the hands and forearms in the foreground match the first-person panel of the Petani Kemusu reference image.
@@ -265,7 +265,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Air Datang
 
-**Adegan 8 · Narasi (1:08–1:18):** Januari, pintu bendungan ditutup. Air tidak datang seperti banjir. Ia merayap, sejengkal demi sejengkal, ke sawah yang kemarin kamu bajak.
+**Narasi adegan 8 (1:08–1:18):** Januari, pintu bendungan ditutup. Air tidak datang seperti banjir. Ia merayap, sejengkal demi sejengkal, ke sawah yang kemarin kamu bajak.
 
 ```
 Same character as the Petani Kemusu reference image.
@@ -278,7 +278,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:18–1:27):** Pagi ini, air sudah sampai di tangga rumahmu. Istrimu menggulung tikar. Anakmu lebih dulu menyelamatkan buku sekolahnya.
+**Narasi adegan 9 (1:18–1:27):** Pagi ini, air sudah sampai di tangga rumahmu. Istrimu menggulung tikar. Anakmu lebih dulu menyelamatkan buku sekolahnya.
 
 ```
 The viewer is Petani Kemusu: the hands and forearms in the foreground match the first-person panel of the Petani Kemusu reference image.
@@ -293,7 +293,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:27–1:37):** Kalian pindah ke lereng, makin tinggi setiap pekan. Kamu mengikat batang bambu menjadi rakit. Beras dan ayam ikut naik ke atasnya.
+**Narasi adegan 10 (1:27–1:37):** Kalian pindah ke lereng, makin tinggi setiap pekan. Kamu mengikat batang bambu menjadi rakit. Beras dan ayam ikut naik ke atasnya.
 
 ```
 Same character as the Petani Kemusu reference image.
@@ -307,7 +307,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:37–1:46):** Malam itu, yang tersisa dari rumahmu hanya bubungan atap... dan suara jangkrik.
+**Narasi adegan 11 (1:37–1:46):** Malam itu, yang tersisa dari rumahmu hanya bubungan atap... dan suara jangkrik.
 
 ```
 The viewer is Petani Kemusu: the hands and forearms in the foreground match the first-person panel of the Petani Kemusu reference image.
@@ -323,7 +323,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Perahu Drum
 
-**Adegan 12 · Narasi (1:46–1:55):** Sekolah anakmu sudah di bawah air. Berminggu-minggu ia hanya duduk di tepi genangan, memandangi tempat sekolahnya dulu berdiri.
+**Narasi adegan 12 (1:46–1:55):** Sekolah anakmu sudah di bawah air. Berminggu-minggu ia hanya duduk di tepi genangan, memandangi tempat sekolahnya dulu berdiri.
 
 ```
 Same character as the Anak Petani reference image.
@@ -337,7 +337,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:55–2:05):** Lalu suatu pagi, sebuah perahu aneh merapat. Badannya dari drum minyak bekas, dilapisi aspal. Isinya anak-anak muda dari kota, membawa buku.
+**Narasi adegan 13 (1:55–2:05):** Lalu suatu pagi, sebuah perahu aneh merapat. Badannya dari drum minyak bekas, dilapisi aspal. Isinya anak-anak muda dari kota, membawa buku.
 
 ```
 The viewer is Petani Kemusu: the hands and forearms in the foreground match the first-person panel of the Petani Kemusu reference image.
@@ -351,7 +351,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:05–2:16):** Mereka relawan yang dipanggil Romo Mangunwijaya. Di sekolah darurat, anakmu memegang pensil lagi. Untuk pertama kalinya sejak air datang, kamu melihatnya tertawa.
+**Narasi adegan 14 (2:05–2:16):** Mereka relawan yang dipanggil Romo Mangunwijaya. Di sekolah darurat, anakmu memegang pensil lagi. Untuk pertama kalinya sejak air datang, kamu melihatnya tertawa.
 
 ```
 Same character as the Anak Petani reference image.
@@ -367,7 +367,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Nama di Halaman Buku
 
-**Adegan 15 · Narasi (2:16–2:27):** Radio mengabarkan, Presiden meresmikan Waduk Kedung Ombo. Airnya akan mengalir ke sawah-sawah di hilir. Bukan ke sawahmu. Sawahmu ada di dasarnya.
+**Narasi adegan 15 (2:16–2:27):** Radio mengabarkan, Presiden meresmikan Waduk Kedung Ombo. Airnya akan mengalir ke sawah-sawah di hilir. Bukan ke sawahmu. Sawahmu ada di dasarnya.
 
 ```
 Same character as the Petani Kemusu reference image.
@@ -380,7 +380,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:27–2:36):** Malam itu, di bawah pelita, anakmu membuka buku pemberian relawan. Ia bertanya, bagaimana menulis nama desa kita?
+**Narasi adegan 16 (2:27–2:36):** Malam itu, di bawah pelita, anakmu membuka buku pemberian relawan. Ia bertanya, bagaimana menulis nama desa kita?
 
 ```
 The viewer is Petani Kemusu: the hands and forearms in the foreground match the first-person panel of the Petani Kemusu reference image.
@@ -395,7 +395,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:36–2:45):** Kamu mengejanya pelan, huruf demi huruf. Desa yang sudah hilang dari peta... masih ada di halaman itu.
+**Narasi adegan 17 (2:36–2:45):** Kamu mengejanya pelan, huruf demi huruf. Desa yang sudah hilang dari peta... masih ada di halaman itu.
 
 ```
 Same character as the Anak Petani reference image.
@@ -497,9 +497,9 @@ Karakter: 442
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Lembah | 1–2 | 1:15 | Pastoral hangat yang perlahan berubah gelisah |
-| 2 · Air | 3 | 0:45 | Gelap, sunyi, mencekam, nyaris hening di akhir |
-| 3 · Pelita | 4–5 | 1:05 | Harapan kecil yang pahit, menutup tenang |
+| 1: Lembah | 1–2 | 1:15 | Pastoral hangat yang perlahan berubah gelisah |
+| 2: Air | 3 | 0:45 | Gelap, sunyi, mencekam, nyaris hening di akhir |
+| 3: Pelita | 4–5 | 1:05 | Harapan kecil yang pahit, menutup tenang |
 
 **Cue 1**
 

@@ -1,6 +1,6 @@
 # Konsep Video POV: Santri Utusan Resolusi Jihad 1945
 
-Oct 21, 2026 · @Rafi
+Oct 21, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Seorang santri pendamping menyaksikan dari serambi lahirnya Resolusi Jihad di Su
 | --- | --- |
 | Judul | POV: Kamu Santri Utusan Resolusi Jihad 1945 |
 | Slug | pov-santri-resolusi-jihad |
-| Versi | v1 · 2026-10-21 |
+| Versi | v1, 2026-10-21 |
 | Durasi | 3:00 maksimum, target ±2:50 (naskah saat ini ±2:45 termasuk elemen merek) |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -38,19 +38,19 @@ Dua tokoh berlembar karakter (Santri dan Kiai Utusan), palet tanah hangat dengan
 
 **Bidikan.** A = orang pertama (7 adegan: 1, 3, 5, 8, 12, 13, 15), B = sorotan tokoh (9 adegan). Utamakan bidikan sedang atau sedang-lebar dengan wajah di sekitar tengah; adegan bertekst layar (1, 2, 4, 7, 11, 14, 16) diisi langit, atap, dinding, atau kegelapan di bagian atas sebagai isi adegan.
 
-**Deskripsi tokoh baku · Santri** (posisi "kamu", tampil di 12 adegan)
+**Deskripsi tokoh baku: Santri** (posisi "kamu", tampil di 12 adegan)
 
 ```
 Santri, an 18-year-old Javanese pesantren student from rural East Java in October 1945, the quiet assistant of his kiai. Slim, wiry build, warm medium-brown skin, oval face, dark almond-shaped eyes, thick straight brows, small flat-bridged nose, full lips, a faint first moustache; short black hair mostly hidden under his cap. A plain black velvet peci, elliptical and slightly worn at the rim; a plain off-white long-sleeved collarless cotton shirt with a short front placket of three cloth-covered buttons, sleeves rolled once at the wrists; an ankle-length hand-woven cotton sarung in faded indigo and brown checks, folded and rolled at the waist; bare feet. A coarse undyed cotton shoulder bag (his kiai's bag) slung across his chest, a small string of wooden prayer beads tucked into the waist roll of the sarung. He carries himself slightly hunched and attentive, with restless hands that keep checking the bag strap.
 ```
 
-**Tangan baku · Santri** (semua bidikan A, babak 1–5)
+**Tangan baku: Santri** (semua bidikan A, babak 1–5)
 
 ```
 Slim young hands with warm medium-brown skin, short clean nails, light calluses on the palms from farm work, a thin pale scar across the left knuckle, off-white collarless cotton sleeves rolled once at the wrists, no rings or jewelry
 ```
 
-**Deskripsi tokoh baku · Kiai Utusan** (tampil di adegan 2, 3, 4, 6, 12, 14)
+**Deskripsi tokoh baku: Kiai Utusan** (tampil di adegan 2, 3, 4, 6, 12, 14)
 
 ```
 Kiai Utusan, a Javanese kiai of about 50 from rural East Java in October 1945, the delegate of his regional NU consul. Medium height, sturdy build with a slight belly, warm brown skin, broad calm face, deep-set dark eyes with smile lines, heavy greying brows, broad nose, a neatly trimmed grey-flecked chin beard and no moustache. A white cotton turban wound around a white skullcap; a long charcoal-grey collarless jacket buttoned to the neck over a white shirt; an ankle-length hand-woven cotton sarung in brown and black checks; simple brown leather sandals. A worn string of dark wooden prayer beads in his right hand, a folded paper letter tucked in his jacket. He moves slowly and deliberately, often resting one hand on his chest while he listens.
@@ -132,7 +132,7 @@ Buat dua lembar karakter dulu, lalu unggah lembar Santri di setiap bidikan A dan
 
 ### Lembar karakter
 
-**Lembar karakter · Santri**
+**Lembar karakter: Santri**
 
 ```
 Character reference sheet of Santri.
@@ -145,7 +145,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Kiai Utusan**
+**Lembar karakter: Kiai Utusan**
 
 ```
 Character reference sheet of Kiai Utusan.
@@ -160,7 +160,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Undangan
 
-**Adegan 1 · Narasi (0:00–0:10):** Para kiai menarik garis sejauh sembilan puluh empat kilometer. Di dalam garis itu, menolak berperang berarti melanggar kewajiban agama.
+**Narasi adegan 1 (0:00–0:10):** Para kiai menarik garis sejauh sembilan puluh empat kilometer. Di dalam garis itu, menolak berperang berarti melanggar kewajiban agama.
 
 ```
 The viewer is Santri: the hands and forearms in the foreground match the first-person panel of the Santri reference image.
@@ -174,7 +174,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:18):** Pagi itu, sepucuk undangan tiba di pesantrenmu. Rapat besar para konsul NU se-Jawa dan Madura, di Surabaya.
+**Narasi adegan 2 (0:10–0:18):** Pagi itu, sepucuk undangan tiba di pesantrenmu. Rapat besar para konsul NU se-Jawa dan Madura, di Surabaya.
 
 ```
 Same character as the Kiai Utusan reference image.
@@ -190,7 +190,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:27):** Kiaimu berangkat sebagai utusan konsul. Dan kamu ikut di belakangnya. Tugasmu sederhana: membawakan tasnya dan menjaga sandalnya.
+**Narasi adegan 3 (0:18–0:27):** Kiaimu berangkat sebagai utusan konsul. Dan kamu ikut di belakangnya. Tugasmu sederhana: membawakan tasnya dan menjaga sandalnya.
 
 ```
 The viewer is Santri: the hands and forearms in the foreground match the first-person panel of the Santri reference image.
@@ -207,7 +207,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Kota yang panas
 
-**Adegan 4 · Narasi (0:27–0:38):** Tak sampai seminggu lagi, kota ini akan menjadi medan perang. Sebulan lalu, pemudanya merobek warna biru bendera Belanda di Hotel Yamato.
+**Narasi adegan 4 (0:27–0:38):** Tak sampai seminggu lagi, kota ini akan menjadi medan perang. Sebulan lalu, pemudanya merobek warna biru bendera Belanda di Hotel Yamato.
 
 ```
 Same character as the Kiai Utusan reference image.
@@ -222,7 +222,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:38–0:48):** Di jalan, kamu melihat pemuda menenteng senapan rampasan dari tentara Jepang. Belum ada yang tahu, kapan senapan itu akan dipakai.
+**Narasi adegan 5 (0:38–0:48):** Di jalan, kamu melihat pemuda menenteng senapan rampasan dari tentara Jepang. Belum ada yang tahu, kapan senapan itu akan dipakai.
 
 ```
 The viewer is Santri: the hands and forearms in the foreground match the first-person panel of the Santri reference image.
@@ -236,7 +236,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:56):** Orang-orang berbisik di warung, di pasar, di serambi masjid. Belanda akan kembali... membonceng tentara Sekutu.
+**Narasi adegan 6 (0:48–0:56):** Orang-orang berbisik di warung, di pasar, di serambi masjid. Belanda akan kembali... membonceng tentara Sekutu.
 
 ```
 Same character as the Kiai Utusan reference image.
@@ -253,7 +253,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Serambi Bubutan
 
-**Adegan 7 · Narasi (0:56–1:08):** Di balik satu pintu di Jalan Bubutan, nasib kampungmu akan diputuskan, tanpa kamu. Utusan datang dari Jawa dan Madura; pulau-pulau lain sudah diduduki Sekutu.
+**Narasi adegan 7 (0:56–1:08):** Di balik satu pintu di Jalan Bubutan, nasib kampungmu akan diputuskan, tanpa kamu. Utusan datang dari Jawa dan Madura; pulau-pulau lain sudah diduduki Sekutu.
 
 ```
 Same character as the Santri reference image.
@@ -267,7 +267,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:08–1:18):** Kamu menunggu di serambi bersama santri pendamping lain. Santri dari daerah lain di sebelahmu berbisik: kali ini bukan rapat biasa.
+**Narasi adegan 8 (1:08–1:18):** Kamu menunggu di serambi bersama santri pendamping lain. Santri dari daerah lain di sebelahmu berbisik: kali ini bukan rapat biasa.
 
 ```
 The viewer is Santri: the hands and forearms in the foreground match the first-person panel of the Santri reference image.
@@ -281,7 +281,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:18–1:27):** Lalu ruangan hening. Hadratussyaikh Hasyim Asy'ari menyampaikan amanatnya. Dari balik pintu, kamu hanya menangkap potongan suaranya.
+**Narasi adegan 9 (1:18–1:27):** Lalu ruangan hening. Hadratussyaikh Hasyim Asy'ari menyampaikan amanatnya. Dari balik pintu, kamu hanya menangkap potongan suaranya.
 
 ```
 Medium-wide shot through the narrow gap of a half-open teak door, looking into a lamp-lit meeting room.
@@ -294,7 +294,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:27–1:36):** Kiai Wahab Chasbullah memimpin rapat. Pemerintah belum juga memberi perintah yang tegas. Para kiai tidak mau menunggu lebih lama.
+**Narasi adegan 10 (1:27–1:36):** Kiai Wahab Chasbullah memimpin rapat. Pemerintah belum juga memberi perintah yang tegas. Para kiai tidak mau menunggu lebih lama.
 
 ```
 Medium shot from the side, inside a lamp-lit meeting room with woven mats and low wooden tables holding papers.
@@ -308,7 +308,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Garis 94 kilometer
 
-**Adegan 11 · Narasi (1:36–1:48):** Dua puluh dua Oktober. Keputusannya hanya beberapa baris, tapi penjelasannya akan mengubah hidupmu. Mempertahankan negara adalah kewajiban tiap-tiap orang Islam, dalam perjuangan sabilillah.
+**Narasi adegan 11 (1:36–1:48):** Dua puluh dua Oktober. Keputusannya hanya beberapa baris, tapi penjelasannya akan mengubah hidupmu. Mempertahankan negara adalah kewajiban tiap-tiap orang Islam, dalam perjuangan sabilillah.
 
 ```
 Close-up from a slightly high angle of a low wooden table lit by a single oil lamp at night.
@@ -320,7 +320,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:48–1:59):** Kepadamu, kiaimu menjelaskan maksudnya. Siapa pun dalam jarak sembilan puluh empat kilometer: fardu ain, wajib turun sendiri. Yang di luar itu, wajib membantu.
+**Narasi adegan 12 (1:48–1:59):** Kepadamu, kiaimu menjelaskan maksudnya. Siapa pun dalam jarak sembilan puluh empat kilometer: fardu ain, wajib turun sendiri. Yang di luar itu, wajib membantu.
 
 ```
 The viewer is Santri: the hands and forearms in the foreground match the first-person panel of the Santri reference image.
@@ -335,7 +335,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:59–2:07):** Kamu menghitung jarak ke kampungmu... Kurang dari sembilan puluh empat.
+**Narasi adegan 13 (1:59–2:07):** Kamu menghitung jarak ke kampungmu... Kurang dari sembilan puluh empat.
 
 ```
 The viewer is Santri: the hands and forearms in the foreground match the first-person panel of the Santri reference image.
@@ -351,7 +351,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Kabar yang dibawa pulang
 
-**Adegan 14 · Narasi (2:07–2:17):** Kamu pulang membawa tas yang sama. Kini kamulah yang harus menyampaikan kabar itu, kepada orang-orang yang kamu kenal sejak kecil.
+**Narasi adegan 14 (2:07–2:17):** Kamu pulang membawa tas yang sama. Kini kamulah yang harus menyampaikan kabar itu, kepada orang-orang yang kamu kenal sejak kecil.
 
 ```
 Same character as the Santri reference image.
@@ -365,7 +365,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:17–2:28):** Di surau kampungmu, para pemuda mendengarkan tanpa bersuara. Dari masjid ke masjid, seruan itu menyebar. Pesantren dan kantor NU menjadi markas laskar Hizbullah.
+**Narasi adegan 15 (2:17–2:28):** Di surau kampungmu, para pemuda mendengarkan tanpa bersuara. Dari masjid ke masjid, seruan itu menyebar. Pesantren dan kantor NU menjadi markas laskar Hizbullah.
 
 ```
 The viewer is Santri: the hands and forearms in the foreground match the first-person panel of the Santri reference image.
@@ -379,7 +379,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:28–2:40):** Tiga hari kemudian, Sekutu mendarat di Surabaya. Pertempuran pecah, dan membesar sampai sepuluh November. Kampungmu ada di dalam garis itu... Kamu berangkat?
+**Narasi adegan 16 (2:28–2:40):** Tiga hari kemudian, Sekutu mendarat di Surabaya. Pertempuran pecah, dan membesar sampai sepuluh November. Kampungmu ada di dalam garis itu... Kamu berangkat?
 
 ```
 Wide shot from behind and slightly low, a dirt road leading out of an East Javanese village at dawn toward the distant city.
@@ -479,9 +479,9 @@ Karakter: 543
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Pesantren dan kota | 1–2 | 1:05 | Khidmat lalu gelisah |
-| 2 · Rapat dan garis | 3–4 | 1:20 | Tertahan, berat, menuju hening |
-| 3 · Kabar pulang | 5 | 0:40 | Getir, naik pelan seperti fajar |
+| 1: Pesantren dan kota | 1–2 | 1:05 | Khidmat lalu gelisah |
+| 2: Rapat dan garis | 3–4 | 1:20 | Tertahan, berat, menuju hening |
+| 3: Kabar pulang | 5 | 0:40 | Getir, naik pelan seperti fajar |
 
 Pengaturan: Custom, Instrumental. Buat 2–4 variasi per cue, crossfade 1–2 detik di pergantian babak, dan turunkan volume di adegan 13.
 

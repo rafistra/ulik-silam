@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Awak Kapal Inggris saat Tambora Meletus 1815 |
 | Slug | pov-awak-benares-tambora |
-| Versi | v2 · 2026-11-07 |
+| Versi | v2, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Makassar dan Sumbawa |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,9 +39,9 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 6, 8, 10 (dari belakang, samping, atau tiga perempat belakang; wajah tidak dominan). Adegan 12, 14, 15, 16 menyorot Bima, Tambora, Sanggar, dan Eropa tanpa "kamu".
 
-**Deskripsi tokoh baku · Lascar:** Lascar, a fictional Indian Muslim sailor from the Konkan coast near Ratnagiri, about 24 years old, serving as a seaman aboard the East India Company cruiser Benares at Makassar in April 1815. Lean, wiry build of medium height, deep brown skin, narrow oval face with a strong jaw, dark brown almond-shaped eyes, thick straight black eyebrows, a slightly hooked nose, full lips, a short trimmed black beard, short black hair under a close-fitting dark-grey knitted woollen cap. A short, loose, single-breasted jacket of coarse faded indigo-blue cotton with plain bone buttons, worn open over a collarless off-white cotton shirt; loose ankle-length off-white cotton trousers rolled up to mid-calf; a plain madder-red cotton sash tied at the waist; barefoot with hardened soles. No jewelry. A wooden-handled clasp knife hangs on a tarred cord at his waist. Moves with quick, sure-footed balance, head often tilted up toward the rigging, listening.
+**Deskripsi tokoh baku (Lascar):** Lascar, a fictional Indian Muslim sailor from the Konkan coast near Ratnagiri, about 24 years old, serving as a seaman aboard the East India Company cruiser Benares at Makassar in April 1815. Lean, wiry build of medium height, deep brown skin, narrow oval face with a strong jaw, dark brown almond-shaped eyes, thick straight black eyebrows, a slightly hooked nose, full lips, a short trimmed black beard, short black hair under a close-fitting dark-grey knitted woollen cap. A short, loose, single-breasted jacket of coarse faded indigo-blue cotton with plain bone buttons, worn open over a collarless off-white cotton shirt; loose ankle-length off-white cotton trousers rolled up to mid-calf; a plain madder-red cotton sash tied at the waist; barefoot with hardened soles. No jewelry. A wooden-handled clasp knife hangs on a tarred cord at his waist. Moves with quick, sure-footed balance, head often tilted up toward the rigging, listening.
 
-**Tangan baku · Babak 1–6:** Hands and forearms of a young Indian sailor in his mid-twenties: deep brown skin, lean sinewy forearms with raised veins, thick rope calluses across the palms and finger pads, short nails darkened with tar, a small pale rope-burn scar across the back of the right hand, sleeves of a coarse faded indigo-blue cotton jacket pushed up to just below the elbows, no rings, bracelets or tattoos.
+**Tangan baku babak 1–6:** Hands and forearms of a young Indian sailor in his mid-twenties: deep brown skin, lean sinewy forearms with raised veins, thick rope calluses across the palms and finger pads, short nails darkened with tar, a small pale rope-burn scar across the back of the right hand, sleeves of a coarse faded indigo-blue cotton jacket pushed up to just below the elbows, no rings, bracelets or tattoos.
 
 **Figuran:** sesama lascar beragam usia dan perawakan (ikat kepala katun putih, kemeja kotak biru, jaket cokelat polos, janggut abu), tanpa topi rajut abu-abu dan tanpa selempang merah milik "kamu". Komandan *Benares* (adegan 1 dan 6, wajah rekaan): perwira Inggris paruh baya berjas ekor biru tua berkancing emas, celana putih, topi bicorne hitam. Serdadu berjas merah dengan sabuk silang putih (adegan 1–2). Warga Bima dan Sanggar berpakaian katun sederhana: laki-laki bersarung tenun (tembe) yang digulung di pinggang gaya katente dan berikat kepala gelap; perempuan memakai rimpu (dua lembar sarung, satu sebagai bawahan, satu menutup kepala dan bahu dengan wajah terbuka). Rumah kayu panggung beratap rumbia atau ilalang. Raja Sanggar dan perwira utusan Raffles (adegan 15) wajah rekaan, satu kali tampil, tanpa lembar karakter.
 
@@ -121,7 +121,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Lascar`. Kerjakan 
 
 ### Lembar karakter
 
-**Lembar karakter · Lascar**
+**Lembar karakter: Lascar**
 
 ```
 Character reference sheet of Lascar.
@@ -136,7 +136,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Meriam yang tak bermusuh
 
-**Adegan 1 · Narasi (0:00–0:09):** Komandanmu mengira itu dentuman meriam bajak laut. Tiga hari kamu berlayar memburu musuh yang tak pernah ada.
+**Narasi adegan 1 (0:00–0:09):** Komandanmu mengira itu dentuman meriam bajak laut. Tiga hari kamu berlayar memburu musuh yang tak pernah ada.
 
 ```
 The viewer is Lascar: the hands and forearms in the foreground match the first-person panel of the Lascar reference image.
@@ -150,7 +150,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:19):** Kamu lascar, pelaut India di Benares, kapal perang Kompeni Inggris. Sore itu, dentuman berat datang dari selatan. Pasukan dinaikkan ke kapal.
+**Narasi adegan 2 (0:09–0:19):** Kamu lascar, pelaut India di Benares, kapal perang Kompeni Inggris. Sore itu, dentuman berat datang dari selatan. Pasukan dinaikkan ke kapal.
 
 ```
 Same character as the Lascar reference image.
@@ -164,7 +164,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:30):** Kalian menyisir pulau demi pulau. Tak ada asap, tak ada perahu musuh. Kalian pulang... tapi dentuman itu belum selesai.
+**Narasi adegan 3 (0:19–0:30):** Kalian menyisir pulau demi pulau. Tak ada asap, tak ada perahu musuh. Kalian pulang... tapi dentuman itu belum selesai.
 
 ```
 The viewer is Lascar: the hands and forearms in the foreground match the first-person panel of the Lascar reference image.
@@ -180,7 +180,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Malam kedua
 
-**Adegan 4 · Narasi (0:30–0:39):** Beberapa malam kemudian, dentuman itu kembali, dan kapalmu berguncang. Rumah-rumah di Benteng Rotterdam pun bergetar. Kamu disuruh memanjat tiang.
+**Narasi adegan 4 (0:30–0:39):** Beberapa malam kemudian, dentuman itu kembali, dan kapalmu berguncang. Rumah-rumah di Benteng Rotterdam pun bergetar. Kamu disuruh memanjat tiang.
 
 ```
 The viewer is Lascar: the hands and forearms in the foreground match the first-person panel of the Lascar reference image.
@@ -194,7 +194,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:48):** Kamu mencari kilatan meriam di kegelapan. Tak ada kilatan... tak ada kapal. Saat fajar, Benares mengangkat sauh.
+**Narasi adegan 5 (0:39–0:48):** Kamu mencari kilatan meriam di kegelapan. Tak ada kilatan... tak ada kapal. Saat fajar, Benares mengangkat sauh.
 
 ```
 The viewer is Lascar: the hands and forearms in the foreground match the first-person panel of the Lascar reference image.
@@ -208,7 +208,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:58):** Tapi pagi itu, langit selatan tak mau terang. Awan merah kehitaman merambat cepat. Lalu sesuatu mulai jatuh dari atas.
+**Narasi adegan 6 (0:48–0:58):** Tapi pagi itu, langit selatan tak mau terang. Awan merah kehitaman merambat cepat. Lalu sesuatu mulai jatuh dari atas.
 
 ```
 Same character as the Lascar reference image.
@@ -224,7 +224,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Gelap di siang hari
 
-**Adegan 7 · Narasi (0:58–1:09):** Yang jatuh bukan hujan, melainkan abu. Tengah hari, gelap menelan kapal. Kamu mengangkat tangan ke depan mata... dan tak bisa melihatnya.
+**Narasi adegan 7 (0:58–1:09):** Yang jatuh bukan hujan, melainkan abu. Tengah hari, gelap menelan kapal. Kamu mengangkat tangan ke depan mata... dan tak bisa melihatnya.
 
 ```
 The viewer is Lascar: the hands and forearms in the foreground match the first-person panel of the Lascar reference image.
@@ -238,7 +238,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:09–1:18):** Kalian membentang terpal dari haluan sampai buritan. Tapi abu sehalus debu menembus setiap celah. Semalaman, abu terus turun.
+**Narasi adegan 8 (1:09–1:18):** Kalian membentang terpal dari haluan sampai buritan. Tapi abu sehalus debu menembus setiap celah. Semalaman, abu terus turun.
 
 ```
 Same character as the Lascar reference image.
@@ -252,7 +252,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:18–1:31):** Paginya, abu menumpuk setinggi tiga puluh senti di banyak bagian dek. Berton-ton kalian sekop ke laut. Ini bukan perang... dan kalian akan berlayar ke arahnya.
+**Narasi adegan 9 (1:18–1:31):** Paginya, abu menumpuk setinggi tiga puluh senti di banyak bagian dek. Berton-ton kalian sekop ke laut. Ini bukan perang... dan kalian akan berlayar ke arahnya.
 
 ```
 The viewer is Lascar: the hands and forearms in the foreground match the first-person panel of the Lascar reference image.
@@ -268,7 +268,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Daratan yang mengapung
 
-**Adegan 10 · Narasi (1:31–1:41):** Di depan haluan, laut seakan berubah jadi daratan. Panjangnya lebih dari tiga mil. Sekoci diturunkan, dan kamu ikut mendayung.
+**Narasi adegan 10 (1:31–1:41):** Di depan haluan, laut seakan berubah jadi daratan. Panjangnya lebih dari tiga mil. Sekoci diturunkan, dan kamu ikut mendayung.
 
 ```
 Same character as the Lascar reference image.
@@ -282,7 +282,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:41–1:51):** Gosong itu ternyata batu apung. Di sela-selanya, batang pohon hangus dan terbelah. Kalau ini dulu hutan... di mana orang-orangnya?
+**Narasi adegan 11 (1:41–1:51):** Gosong itu ternyata batu apung. Di sela-selanya, batang pohon hangus dan terbelah. Kalau ini dulu hutan... di mana orang-orangnya?
 
 ```
 The viewer is Lascar: the hands and forearms in the foreground match the first-person panel of the Lascar reference image.
@@ -298,7 +298,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Teluk Bima
 
-**Adegan 12 · Narasi (1:51–2:01):** Di Teluk Bima, perahu-perahu justru tergeletak di darat. Laut sempat naik dan melemparkannya melewati garis pasang. Pantainya kelabu oleh abu.
+**Narasi adegan 12 (1:51–2:01):** Di Teluk Bima, perahu-perahu justru tergeletak di darat. Laut sempat naik dan melemparkannya melewati garis pasang. Pantainya kelabu oleh abu.
 
 ```
 Wide shot from a low angle on the ash-covered shore of Bima Bay, Sumbawa, in dull daylight, a desolate, grieving mood.
@@ -310,7 +310,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (2:01–2:12):** Lalu Benares melintas enam mil dari Tambora. Puncaknya terbungkus asap, lerengnya masih mengepul. Kamu tak bisa melihat apa yang tersisa di kakinya.
+**Narasi adegan 13 (2:01–2:12):** Lalu Benares melintas enam mil dari Tambora. Puncaknya terbungkus asap, lerengnya masih mengepul. Kamu tak bisa melihat apa yang tersisa di kakinya.
 
 ```
 The viewer is Lascar: the hands and forearms in the foreground match the first-person panel of the Lascar reference image.
@@ -326,7 +326,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Yang tak terlihat dari geladak
 
-**Adegan 14 · Narasi (2:12–2:25):** Di kaki gunung itu, dua kerajaan sudah lenyap. Dari sekitar dua belas ribu jiwa di Tambora dan Pekat, hanya segelintir yang selamat.
+**Narasi adegan 14 (2:12–2:25):** Di kaki gunung itu, dua kerajaan sudah lenyap. Dari sekitar dua belas ribu jiwa di Tambora dan Pekat, hanya segelintir yang selamat.
 
 ```
 Wide shot from a low angle across a silent, ash-buried slope at the foot of Mount Tambora, a solemn, reverent mood.
@@ -338,7 +338,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:25–2:36):** Utusan Raffles datang membawa beras. Puluhan ribu orang di Sumbawa dan sekitarnya mati kelaparan dan sakit. Raja Sanggar kehilangan seorang putri.
+**Narasi adegan 15 (2:25–2:36):** Utusan Raffles datang membawa beras. Puluhan ribu orang di Sumbawa dan sekitarnya mati kelaparan dan sakit. Raja Sanggar kehilangan seorang putri.
 
 ```
 Medium-wide shot at eye level in a bare, ash-grey village courtyard on Sumbawa, in the soft late-afternoon light, a grieving, dignified mood.
@@ -350,7 +350,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:36–2:48):** Setahun kemudian, Eropa dan Amerika Utara dilanda dingin dan gagal panen. Orang menyebutnya tahun tanpa musim panas. Biang utamanya: dentuman yang dulu kalian kira meriam.
+**Narasi adegan 16 (2:36–2:48):** Setahun kemudian, Eropa dan Amerika Utara dilanda dingin dan gagal panen. Orang menyebutnya tahun tanpa musim panas. Biang utamanya: dentuman yang dulu kalian kira meriam.
 
 ```
 Wide shot at eye level over a waterlogged, rotting wheat field in Europe in the cold, rainy summer of 1816, a bleak, reflective mood.
@@ -455,9 +455,9 @@ Karakter: 517
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Dentuman tanpa musuh | 1–2 | 1:05 | Laut sore yang tegang, pelan-pelan cemas |
-| 2 · Gelap di siang hari | 3–4 | 1:00 | Mencekam, berat, lalu ganjil dan sunyi |
-| 3 · Abu di atas Sumbawa | 5–6 | 1:05 | Duka, sunyi, berkabung, menutup dengan lembut |
+| 1: Dentuman tanpa musuh | 1–2 | 1:05 | Laut sore yang tegang, pelan-pelan cemas |
+| 2: Gelap di siang hari | 3–4 | 1:00 | Mencekam, berat, lalu ganjil dan sunyi |
+| 3: Abu di atas Sumbawa | 5–6 | 1:05 | Duka, sunyi, berkabung, menutup dengan lembut |
 
 **Cue 1**
 
@@ -736,7 +736,7 @@ Semua gambar di bawah belum dilihat langsung saat riset (hanya halaman katalogny
 
 ## Ide cadangan
 
-- sejarah · Tambora 1815 · POV Raja Sanggar yang menyaksikan tiga tiang api, angin puyuh, dan laut naik dari pantai Sanggar, lalu menerima beras dari Phillips berbulan-bulan kemudian. Hook: "Kamu raja. Dalam satu malam, kerajaan tetanggamu hilang dari muka bumi."
-- sejarah · Tambora 1815 · POV serdadu sepoy di Yogyakarta yang diberangkatkan untuk menolong pos yang dikira diserang, lalu disambut hujan abu. Hook: "Kamu berbaris membawa senapan ke arah tembakan... yang ternyata suara gunung 1.000 kilometer jauhnya."
-- sejarah · Tambora 1815 · POV satu dari 26 orang Tambora yang selamat karena sedang berada di luar kampung, pulang ke tanah yang sudah tak ada (perlu riset lebih dalam; risiko rekaan tinggi, sumber lokal sangat sedikit). Hook: "Kamu pergi berdagang tiga hari. Saat pulang, kampungmu sudah tidak ada."
-- sejarah · Makassar 1816 · POV pelaut *Benares* yang setahun sesudah Tambora diturunkan bersama 70 awak lain di Celah Baliangan melawan pasukan Bone, beberapa bulan sebelum Inggris menyerahkan Makassar ke Belanda (Low 1877). Hook: "Setahun lalu kamu memburu musuh yang ternyata gunung. Kini musuhnya nyata, dan bukan musuhmu."
+- sejarah, Tambora 1815, POV Raja Sanggar yang menyaksikan tiga tiang api, angin puyuh, dan laut naik dari pantai Sanggar, lalu menerima beras dari Phillips berbulan-bulan kemudian. Hook: "Kamu raja. Dalam satu malam, kerajaan tetanggamu hilang dari muka bumi."
+- sejarah, Tambora 1815, POV serdadu sepoy di Yogyakarta yang diberangkatkan untuk menolong pos yang dikira diserang, lalu disambut hujan abu. Hook: "Kamu berbaris membawa senapan ke arah tembakan... yang ternyata suara gunung 1.000 kilometer jauhnya."
+- sejarah, Tambora 1815, POV satu dari 26 orang Tambora yang selamat karena sedang berada di luar kampung, pulang ke tanah yang sudah tak ada (perlu riset lebih dalam; risiko rekaan tinggi, sumber lokal sangat sedikit). Hook: "Kamu pergi berdagang tiga hari. Saat pulang, kampungmu sudah tidak ada."
+- sejarah, Makassar 1816, POV pelaut *Benares* yang setahun sesudah Tambora diturunkan bersama 70 awak lain di Celah Baliangan melawan pasukan Bone, beberapa bulan sebelum Inggris menyerahkan Makassar ke Belanda (Low 1877). Hook: "Setahun lalu kamu memburu musuh yang ternyata gunung. Kini musuhnya nyata, dan bukan musuhmu."

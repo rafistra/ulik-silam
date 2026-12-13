@@ -1,6 +1,6 @@
 # Konsep Video POV: Satu Malam
 
-Dec 6, 2026 · @Rafi
+Dec 6, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -24,7 +24,7 @@ Bagian 3 seri Sehelai Sarung. Tujuh bulan setelah malam pertamanya di Kremil, Su
 | Benang merah | Kata "Mak": dibuka sebagai luka (untuk Mbok Tun), dibisikkan sepanjang siang, lalu dijawab di subuh (untuk Sumirah). Siang di rumah Mbok Tun, malam di wisma, subuh kembali ke rumah Mbok Tun, kali ini untuk menjemput. Sarung pemberian penjual angsle terlipat di dasar tas sepanjang malam; mangkuk angsle yang dibungkus di atasnya menjadi benih bagian 4. |
 | Dipilih karena | Dari brainstorming: premis "Satu Malam" (rencana seri) digabung dengan pemicu "kata pertama"; bentuk alur siang sampai subuh, akhir "Mak" untuk Sumirah. Atas permintaan Rafi ditambah dua penguat (anak buah mami di mulut gang, judul bersudut kata pertama) dan satu momen tamu yang hanya disiratkan. Tiga benih untuk bagian 4: mangkuk yang belum dikembalikan, utang yang belum lunas, kabar juragan becak di kampung Kasan sedang susah. |
 | Asumsi | Februari 1980, musim hujan. Sumirah tinggal di kamar sempit di wisma (versi dipilih Rafi setelah draf pertama yang memakai bilik sewaan di kampung); Ningsih diasuh penuh oleh Mbok Tun, dan Sumirah membayarnya dari uangnya. Ningsih ±1,5 tahun, di narasi disebut "anakmu". Mbok Tun (tokoh baru), perempuan kampung dekat Kremil, pengasuh Ningsih siang dan malam. Yu Darmi dari bagian 2. Mami dan anak buahnya tokoh sekilas tanpa lembar. Semua bidikan B, tanpa bidikan orang pertama, sama dengan bagian 1–2. |
-| Versi | v5 · 2026-12-06 |
+| Versi | v5, 2026-12-06 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -43,19 +43,19 @@ Ilustrasi vektor detail, menyambung bagian 2 tetapi berpindah dari kemarau Juli 
 
 **Tokoh berlembar karakter.** Sumirah mendapat dua lembar baru karena penampilannya berbeda jauh antara siang dan malam, dan Gemini mengikuti gambar acuan. `Sumirah 1980` (siang, tanpa riasan) tampil di adegan 1–4 dan 14–17; `Sumirah Malam` (blus bunga merah muda, rok marun, bibir merah tua, menyambung adegan 17 bagian 2 yang sudah tayang) tampil di adegan 5–13. Keduanya dibuat dengan mengunggah lembar `Sumirah` dari pustaka (`sumirah-1978`) sebagai acuan wajah: dua tahun kemudian, ia tidak lagi menggelandang, wajahnya sedikit lebih berisi, dan kebaya robeknya sudah tidak dipakai. Lembar `Sumirah Malam` sebaiknya dibuat dengan mengunggah gambar adegan 17 bagian 2 (`aset/proyek/pov-7-hari/ilustrasi/adegan-17.jpg`) juga, hanya sebagai acuan blus dan rok. `Mbok Tun` (lembar baru) tampil di adegan 1, 2, 4, dan 17. `Penjual Angsle` memakai lembar pustaka (`penjual-angsle-jalan-tunjungan`) di adegan 10–12, dengan satu perubahan di prompt: sarung kotak-kotaknya sudah ia berikan kepada Sumirah di bagian 1, jadi kini ia bersarung cokelat polos.
 
-**Deskripsi baku · Sumirah 1980**
+**Deskripsi baku: Sumirah 1980**
 
 ```
 Sumirah 1980, a 27-year-old Javanese woman from Lamongan, East Java, living in Surabaya in 1980 and visiting her small daughter by day. Small and slim, light-brown skin, a narrow oval face a little fuller than before but still tired, with faint lines around the eyes and mouth, dark-brown eyes with shadows beneath, thick straight eyebrows, a small flat nose, bare lips with no makeup. Black hair combed back into a neat low bun. She wears a plain, slightly faded olive-green cotton kebaya kutubaru (a short front-opening blouse with a rectangular centre panel and small cloth-covered buttons), long-sleeved and fully buttoned, over a faded brown batik jarik wrapped as an ankle-length skirt, patterned with cream birds, leaves and orchids over a dotted fill in the Lamongan Sendang coastal style. A long worn cream cotton selendang hangs over her shoulder and is drawn over her head against the rain. Plain dark rubber flip-flops. No jewelry. She carries a small woven pandan-leaf bag with two handles. She carries herself quietly and guardedly, quick to lower her eyes, softening only around her daughter.
 ```
 
-**Deskripsi baku · Sumirah Malam**
+**Deskripsi baku: Sumirah Malam**
 
 ```
 Sumirah Malam, the same 27-year-old Javanese woman from Lamongan, East Java, at night in Surabaya in 1980, dressed for the evening. Small and slim, light-brown skin, a narrow oval face lightly powdered, faint lines around the eyes and mouth, tired dark-brown eyes, thick straight eyebrows, a small flat nose, lips painted a dark plum red. Black hair combed back into a smooth, neat low bun. She wears a modest pale-pink cotton blouse with a small dusty-red floral print, short sleeves and a rounded collar, buttoned all the way up and fully covering her chest, over a plain dark-maroon cotton A-line skirt reaching mid-calf. Plain dark rubber flip-flops. No jewelry. She holds a woven bamboo hand fan. She sits and stands stiffly with her back rigid, her face held still and closed.
 ```
 
-**Deskripsi baku · Mbok Tun**
+**Deskripsi baku: Mbok Tun**
 
 ```
 Mbok Tun, a Javanese kampung woman in her early fifties living in a crowded neighbourhood near the harbour in north Surabaya in 1980, who looks after a neighbour's small daughter day and night. Short, stout and broad-shouldered with strong forearms, sun-darkened brown skin, a round full face with deep laugh lines, warm narrow eyes, a broad nose and a small dark mole on her left cheek. Greying black hair pulled into a small low bun held with a plain hairpin. She wears a loose, faded short-sleeved brown floral cotton kebaya with the sleeves pushed up, a dark indigo batik jarik with small scattered white flowers wrapped as an ankle-length skirt, and a worn plain dark-green cotton selendang over one shoulder. Barefoot at home. No jewelry. She moves briskly and laughs easily, with the sure, practised hands of someone who has raised many children.
@@ -156,7 +156,7 @@ Cara pakai: buat tiga lembar baru dulu dan simpan dengan namanya: `Sumirah 1980`
 
 ### Lembar karakter
 
-**Lembar karakter · Sumirah 1980**
+**Lembar karakter: Sumirah 1980**
 
 Buat baru dengan mengunggah satu gambar acuan: lembar `Sumirah` dari pustaka (di folder proyek: `ilustrasi/lembar/acuan/sumirah-1978.png`).
 
@@ -172,7 +172,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Sumirah Malam**
+**Lembar karakter: Sumirah Malam**
 
 Buat baru dengan mengunggah dua gambar acuan, berurutan: (1) lembar `Sumirah` dari pustaka (`ilustrasi/lembar/acuan/sumirah-1978.png`) dan (2) gambar adegan 17 bagian 2 (`ilustrasi/lembar/acuan/pov-7-hari-adegan-17.jpg`). Bila `Sumirah 1980` sudah jadi, lembar itu boleh dipakai sebagai gambar (1) agar wajah siang dan malam lebih serupa.
 
@@ -188,7 +188,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Mbok Tun**
+**Lembar karakter: Mbok Tun**
 
 ```
 Character reference sheet of Mbok Tun.
@@ -201,7 +201,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Penjual Angsle**
+**Lembar karakter: Penjual Angsle**
 
 Sudah ada di pustaka (`penjual-angsle-jalan-tunjungan`, berkas `aset/pustaka/tokoh/penjual-angsle-jalan-tunjungan/lembar-karakter.png`); jangan dibuat ulang. Di lembar itu ia masih bersarung kotak-kotak marun-hijau, jadi setiap prompt adegannya menuliskan sarung cokelat polos. Prompt di bawah disalin dari bagian 1 untuk rujukan.
 
@@ -218,7 +218,7 @@ Aspect ratio: 9:16
 
 ### Babak 1
 
-**Adegan 1 · Narasi (0:00–0:09):** Siang itu, di tengah hujan rintik, anakmu mengucapkan kata pertamanya. "Mak." Tapi kata itu bukan untukmu.
+**Narasi adegan 1 (0:00–0:09):** Siang itu, di tengah hujan rintik, anakmu mengucapkan kata pertamanya. "Mak." Tapi kata itu bukan untukmu.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -234,7 +234,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 1:** Hook; hujan yang menetes dan tawa Mbok Tun membuat detik pertama hidup, sementara Sumirah terpaku. Durasi: adegan ±9,2 dtk, klip 8 dtk; frame terakhir ditahan ±1 dtk.
+**Gerak klip adegan 1:** Hook; hujan yang menetes dan tawa Mbok Tun membuat detik pertama hidup, sementara Sumirah terpaku. Durasi: adegan ±9,2 dtk, klip 8 dtk; frame terakhir ditahan ±1 dtk.
 
 ```
 Light rain falls steadily and drips from the edge of the tin roof, rings spreading in the puddles; the toddler's small hand pats Mbok Tun's cheek and Mbok Tun's shoulders shake with a laugh; the edge of Sumirah's selendang stirs in the damp air while she stays frozen. Very slow camera push-in toward Sumirah.
@@ -242,7 +242,7 @@ An 8-second clip: slow, continuous motion, with the key movement in the first 2 
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 2 · Narasi (0:09–0:21):** Ia memanggil Mbok Tun, perempuan kampung yang mengasuhnya. Kamu hanya datang menengok setiap siang, sejak malam pertama kamu memakai gincu.
+**Narasi adegan 2 (0:09–0:21):** Ia memanggil Mbok Tun, perempuan kampung yang mengasuhnya. Kamu hanya datang menengok setiap siang, sejak malam pertama kamu memakai gincu.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -258,7 +258,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:21–0:31):** Sepanjang siang kamu membisikkan kata itu di telinganya, berulang-ulang. Ia hanya tertawa kecil... lalu tertidur di lenganmu.
+**Narasi adegan 3 (0:21–0:31):** Sepanjang siang kamu membisikkan kata itu di telinganya, berulang-ulang. Ia hanya tertawa kecil... lalu tertidur di lenganmu.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -274,7 +274,7 @@ Aspect ratio: 9:16
 
 ### Babak 2
 
-**Adegan 4 · Narasi (0:31–0:41):** Sore itu, anakmu tidak menangis saat kamu pamit. Ia merangkul leher Mbok Tun. Ia sudah terbiasa.
+**Narasi adegan 4 (0:31–0:41):** Sore itu, anakmu tidak menangis saat kamu pamit. Ia merangkul leher Mbok Tun. Ia sudah terbiasa.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -290,7 +290,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:53):** Di kamarmu di wisma, kamu memoles gincu di depan cermin retak. Sarung pemberian lelaki tua penjual angsle itu tetap terlipat di dasar tasmu.
+**Narasi adegan 5 (0:41–0:53):** Di kamarmu di wisma, kamu memoles gincu di depan cermin retak. Sarung pemberian lelaki tua penjual angsle itu tetap terlipat di dasar tasmu.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -306,7 +306,7 @@ Aspect ratio: 9:16
 
 ### Babak 3
 
-**Adegan 6 · Narasi (0:53–1:03):** Malam di Kremil selalu sama. Bangku kayu, lampu redup, dan utang kepada mami yang tak pernah berkurang.
+**Narasi adegan 6 (0:53–1:03):** Malam di Kremil selalu sama. Bangku kayu, lampu redup, dan utang kepada mami yang tak pernah berkurang.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -320,7 +320,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:03–1:13):** Yu Darmi bercerita tentang kampungnya. Katanya, juragan becak di kampung Kasan sedang susah. Kamu pura-pura tidak mendengar.
+**Narasi adegan 7 (1:03–1:13):** Yu Darmi bercerita tentang kampungnya. Katanya, juragan becak di kampung Kasan sedang susah. Kamu pura-pura tidak mendengar.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -334,7 +334,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:13–1:22):** Seorang tamu berhenti di depan bangkumu. Mami mengangguk dari beranda. Kamu meletakkan kipas, lalu berdiri.
+**Narasi adegan 8 (1:13–1:22):** Seorang tamu berhenti di depan bangkumu. Mami mengangguk dari beranda. Kamu meletakkan kipas, lalu berdiri.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -348,7 +348,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:22–1:33):** Tak lama kemudian, kamu kembali ke bangku dengan beberapa lembar uang. Mami mengambil bagiannya, untuk kamar, makan, dan utangmu.
+**Narasi adegan 9 (1:22–1:33):** Tak lama kemudian, kamu kembali ke bangku dengan beberapa lembar uang. Mami mengambil bagiannya, untuk kamar, makan, dan utangmu.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -364,7 +364,7 @@ Aspect ratio: 9:16
 
 ### Babak 4
 
-**Adegan 10 · Narasi (1:33–1:42):** Lewat tengah malam, kamu mendengar bunyi yang kamu kenal. Denting mangkuk... dan derit pikulan.
+**Narasi adegan 10 (1:33–1:42):** Lewat tengah malam, kamu mendengar bunyi yang kamu kenal. Denting mangkuk... dan derit pikulan.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -380,7 +380,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:42–1:52):** Penjual angsle itu, lelaki tua dari emper toko Tunjungan. Kamu memalingkan muka, malu. Ia juga, seolah tidak mengenalmu.
+**Narasi adegan 11 (1:42–1:52):** Penjual angsle itu, lelaki tua dari emper toko Tunjungan. Kamu memalingkan muka, malu. Ia juga, seolah tidak mengenalmu.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -396,7 +396,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:52–2:01):** Saat kamu menoleh lagi, ia sudah jauh. Di bangkumu, semangkuk angsle masih mengepul.
+**Narasi adegan 12 (1:52–2:01):** Saat kamu menoleh lagi, ia sudah jauh. Di bangkumu, semangkuk angsle masih mengepul.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -412,7 +412,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 12:** Momen hening; uap angsle dan punggung penjual yang menjauh mengisi sunyi. Durasi: adegan ±9,2 dtk, klip 8 dtk; frame terakhir ditahan ±1 dtk.
+**Gerak klip adegan 12:** Momen hening; uap angsle dan punggung penjual yang menjauh mengisi sunyi. Durasi: adegan ±9,2 dtk, klip 8 dtk; frame terakhir ditahan ±1 dtk.
 
 ```
 Thin steam rises and curls slowly from the bowl of angsle; far down the alley the vendor's small figure keeps walking away into the dark; Sumirah's eyes glisten and she blinks once, her hand trembling slightly above the bowl. Static camera with a very slow push-in toward the bowl.
@@ -422,7 +422,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ### Babak 5
 
-**Adegan 13 · Narasi (2:01–2:10):** Menjelang subuh, kamu membasuh gincu sampai bibirmu perih. Kamu tahu, kamu tidak akan memakainya lagi.
+**Narasi adegan 13 (2:01–2:10):** Menjelang subuh, kamu membasuh gincu sampai bibirmu perih. Kamu tahu, kamu tidak akan memakainya lagi.
 
 ```
 Same character as the Sumirah Malam reference image.
@@ -436,7 +436,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:10–2:20):** Mangkuk kosong itu kamu bungkus kain, masuk ke tasmu bersama sarungnya. Kamarmu kamu tinggalkan. Tapi, utangmu belum lunas.
+**Narasi adegan 14 (2:10–2:20):** Mangkuk kosong itu kamu bungkus kain, masuk ke tasmu bersama sarungnya. Kamarmu kamu tinggalkan. Tapi, utangmu belum lunas.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -450,7 +450,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:20–2:29):** Di mulut gang, anak buah mami bersandar di tiang. Kamu berjalan melewatinya... tanpa menoleh.
+**Narasi adegan 15 (2:20–2:29):** Di mulut gang, anak buah mami bersandar di tiang. Kamu berjalan melewatinya... tanpa menoleh.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -466,7 +466,7 @@ Aspect ratio: 9:16
 
 ### Babak 6
 
-**Adegan 16 · Narasi (2:29–2:39):** Azan subuh baru selesai saat kamu mengetuk pintu Mbok Tun. Semua yang kamu punya ada di tas itu.
+**Narasi adegan 16 (2:29–2:39):** Azan subuh baru selesai saat kamu mengetuk pintu Mbok Tun. Semua yang kamu punya ada di tas itu.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -480,7 +480,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:39–2:50):** Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. Lalu ia mengulurkan kedua tangannya kepadamu... "Mak"... akhirnya dia memanggilmu.
+**Narasi adegan 17 (2:39–2:50):** Anakmu terbangun di gendongan Mbok Tun, menatapmu lama. Lalu ia mengulurkan kedua tangannya kepadamu... "Mak"... akhirnya dia memanggilmu.
 
 ```
 Same character as the Sumirah 1980 reference image.
@@ -496,7 +496,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 17:** Penutup; cahaya fajar dan tangan Ningsih yang terulur, berlanjut di bawah kartu Ulikan. Durasi: adegan ±14,8 dtk (11,3 dtk + 3,5 dtk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±7 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
+**Gerak klip adegan 17:** Penutup; cahaya fajar dan tangan Ningsih yang terulur, berlanjut di bawah kartu Ulikan. Durasi: adegan ±14,8 dtk (11,3 dtk + 3,5 dtk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±7 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
 
 ```
 The warm sunrise light slowly brightens across Sumirah's face and a tear runs down her cheek; the child's arms stretch a little further toward her and Mbok Tun eases her hold; tiny dust motes drift in the light. Very slow, steady camera push-in toward Sumirah.
@@ -604,9 +604,9 @@ Tiga cue mengikuti perubahan suasana; sambung di editor dengan crossfade 1–2 d
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Kata pertama | 1–2 | 1:00 | Lembut, perih, lalu sepi |
-| 2 · Bangku | 3–5 | 1:45 | Kebas, hening, lalu tegang tertahan |
-| 3 · Mak | 6 | 0:30 | Hangat dan lega |
+| 1: Kata pertama | 1–2 | 1:00 | Lembut, perih, lalu sepi |
+| 2: Bangku | 3–5 | 1:45 | Kebas, hening, lalu tegang tertahan |
+| 3: Mak | 6 | 0:30 | Hangat dan lega |
 
 **Cue 1**
 
@@ -816,5 +816,5 @@ Perubahan kolom visual di Tahap 2B (narasi tidak berubah): Sumirah memakai dua p
 
 ## Ide cadangan
 
-- Rekaan · Sehelai Sarung · **Mangkuk yang Ditinggal**: "kamu" penjual angsle tua yang mengenali wajah ibu dari emper toko di gang Kremil, lalu memilih pura-pura tidak kenal. Cocok untuk bagian 4 atau cerita sampingan.
-- Rekaan · Sehelai Sarung · **Lunas**: Sumirah menghitung utang kepada mami minggu demi minggu, lalu sadar utang itu memang dibuat agar tak pernah lunas. Butuh sumber angka utang dan harga 1980 sebelum dipakai.
+- Rekaan, Sehelai Sarung, **Mangkuk yang Ditinggal**: "kamu" penjual angsle tua yang mengenali wajah ibu dari emper toko di gang Kremil, lalu memilih pura-pura tidak kenal. Cocok untuk bagian 4 atau cerita sampingan.
+- Rekaan, Sehelai Sarung, **Lunas**: Sumirah menghitung utang kepada mami minggu demi minggu, lalu sadar utang itu memang dibuat agar tak pernah lunas. Butuh sumber angka utang dan harga 1980 sebelum dipakai.

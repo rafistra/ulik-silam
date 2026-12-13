@@ -1,6 +1,6 @@
 # Konsep Video POV: Perpindahan Kayan Uma' Lekan dari Apau Kayan ke Miau Baru (Part 2)
 
-Nov 21, 2026 · @Rafi
+Nov 21, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -13,10 +13,10 @@ Nov 21, 2026 · @Rafi
 | Platform | TikTok dan YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
 | Jumlah ilustrasi | 16 ilustrasi Gemini + 1 adegan peta animasi (adegan 10, dengan prompt cadangan) + 1 lembar karakter dipakai ulang dari Part 1 (Amai Laway Ngau) |
-| Versi | v2 · 2026-11-21 |
+| Versi | v2, 2026-11-21 |
 | Lapisan | Sejarah |
 | Latar | Sungai Wahau, Kalimantan Timur |
-| Format | Narasi · pencerita · Part 2 dari 2 |
+| Format | Narasi, pencerita, Part 2 dari 2 |
 | Kadar dramatis | Terjaga |
 | Premis | Tiga tahun terakhir perjalanan Kayan Uma' Lekan dari Sungai Kelai ke Sungai Wahau, sampai kampung mereka dinamai menurut sungai yang tidak jadi mereka huni. |
 | Asumsi | Durasi dinaikkan ke 3:00 karena 10 momen wajib; gelombang kedua hanya disebut sebagai "awal 1980-an" karena buku tidak konsisten (1980–1982 dan 1982–1984). |
@@ -88,14 +88,14 @@ Narasi orang ketiga, satu tag emosi di awal setiap kalimat. Detail visual yang b
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0:00–0:10 | B. Sangat lebar, dari ketinggian; Desa Miau Baru di tepi Sungai Wahau, masa kini, pagi berkabut; deretan rumah kayu dan bangunan desa di tikungan sungai; tenang dan hangat; beberapa warga kecil berjalan di jalan desa, perahu tertambat di tepian; rumah kayu dan tembok beratap logam, lumbung padi dan lamin berukir; latar depan pucuk pohon dan kabut, tengah desa di tikungan sungai, belakang bukit rendah berhutan, cahaya pagi keemasan dari kiri, kabut tipis bergerak di permukaan sungai. | \[serious\] Di tepi Sungai Wahau ada desa bernama Miau Baru. \[curious\] Namanya diambil dari sungai yang tidak pernah mereka huni. | Part 2 · Miau Baru | Narator tenang, sedikit misterius di kalimat kedua. |
-| 2 | 0:10–0:19 | B. Lebar, sejajar mata; ladang padi di tepi Sungai Kelai, awal 1966, pagi mendung; warga memanen padi ladang yang akhirnya menguning; lega yang tertahan, wajah letih; belasan figuran beragam usia memanen, seorang lelaki tua berhenti dan menoleh ke tepi ladang; pisau panen kecil, keranjang rotan di pinggang, dan salib kayu sederhana di tepi ladang; latar depan bulir padi, tengah para pemanen, belakang beberapa tanda kubur kayu dan hutan, cahaya kelabu lembut, angin menggoyang padi. | \[calm\] Kisah kita lanjutkan di Sungai Kelai. \[sad\] Tiga puluh orang meninggal di sana, sebelum panen akhirnya tiba. | Sungai Kelai · 1966 | - |
+| 1 | 0:00–0:10 | B. Sangat lebar, dari ketinggian; Desa Miau Baru di tepi Sungai Wahau, masa kini, pagi berkabut; deretan rumah kayu dan bangunan desa di tikungan sungai; tenang dan hangat; beberapa warga kecil berjalan di jalan desa, perahu tertambat di tepian; rumah kayu dan tembok beratap logam, lumbung padi dan lamin berukir; latar depan pucuk pohon dan kabut, tengah desa di tikungan sungai, belakang bukit rendah berhutan, cahaya pagi keemasan dari kiri, kabut tipis bergerak di permukaan sungai. | \[serious\] Di tepi Sungai Wahau ada desa bernama Miau Baru. \[curious\] Namanya diambil dari sungai yang tidak pernah mereka huni. | Part 2: Miau Baru | Narator tenang, sedikit misterius di kalimat kedua. |
+| 2 | 0:10–0:19 | B. Lebar, sejajar mata; ladang padi di tepi Sungai Kelai, awal 1966, pagi mendung; warga memanen padi ladang yang akhirnya menguning; lega yang tertahan, wajah letih; belasan figuran beragam usia memanen, seorang lelaki tua berhenti dan menoleh ke tepi ladang; pisau panen kecil, keranjang rotan di pinggang, dan salib kayu sederhana di tepi ladang; latar depan bulir padi, tengah para pemanen, belakang beberapa tanda kubur kayu dan hutan, cahaya kelabu lembut, angin menggoyang padi. | \[calm\] Kisah kita lanjutkan di Sungai Kelai. \[sad\] Tiga puluh orang meninggal di sana, sebelum panen akhirnya tiba. | Sungai Kelai, 1966 | - |
 
 ### Babak 2: Gereja di Long Bui
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 3 | 0:19–0:30 | B. Sedang-lebar, dari samping; hutan dekat pemondokan Long Bui, 1966, siang lembap; seorang lelaki memikul ikatan rotan panjang keluar dari hutan; tekun dan letih; dua perempuan membersihkan ladang baru, seorang anak membawa air; ikatan rotan, parang, tabung air bambu; latar depan pakis dan batang tumbang, tengah lelaki pemikul rotan, belakang ladang yang baru dibuka dan pondok-pondok, sinar matahari menembus kanopi, asap pembakaran ladang naik pelan. | \[calm\] Menurut catatan penelitian, April 1966 mereka pindah ke Long La'ai dan Long Bui. \[serious\] Lagi-lagi membuka ladang, mencari gaharu dan rotan. | Long Bui · 1966 | - |
+| 3 | 0:19–0:30 | B. Sedang-lebar, dari samping; hutan dekat pemondokan Long Bui, 1966, siang lembap; seorang lelaki memikul ikatan rotan panjang keluar dari hutan; tekun dan letih; dua perempuan membersihkan ladang baru, seorang anak membawa air; ikatan rotan, parang, tabung air bambu; latar depan pakis dan batang tumbang, tengah lelaki pemikul rotan, belakang ladang yang baru dibuka dan pondok-pondok, sinar matahari menembus kanopi, asap pembakaran ladang naik pelan. | \[calm\] Menurut catatan penelitian, April 1966 mereka pindah ke Long La'ai dan Long Bui. \[serious\] Lagi-lagi membuka ladang, mencari gaharu dan rotan. | Long Bui, 1966 | - |
 | 4 | 0:30–0:40 | B. Lebar, sedikit dari bawah; pemondokan Long Bui, 1966–1967, sore cerah; sebuah gereja kayu yang cukup besar berdiri di antara pondok-pondok; khidmat dan bersyukur; puluhan warga beragam usia berkumpul di depannya membawa ikatan padi pertama dan keranjang; gereja papan beratap sirap dengan salib di puncak atap, tanpa menara; ikatan padi pertama; latar depan ikatan padi di tangan warga, tengah kerumunan, belakang gereja dan hutan, cahaya sore hangat dari kanan, debu tipis dan asap dapur bergerak. | \[calm\] Di Long Bui, mereka mendirikan gereja yang cukup besar. \[serious\] Di sana digelar Adat Pakan, syukur di awal panen. | - | - |
 | 5 | 0:40–0:48 | B. Sedang, sejajar mata; serambi pondok di Long Bui, 1967, senja; seorang perempuan tua duduk memeluk lutut di samping tikar tergulung yang kosong; duka yang diam, mata menatap kosong ke halaman; dua anak duduk diam di dekatnya, seorang lelaki berdiri di tangga pondok dengan kepala tertunduk; tikar tergulung, pondok tiang beratap daun, kain katun pudar; latar depan tikar tergulung, tengah perempuan tua, belakang deretan pondok dan gereja kecil di kejauhan, cahaya senja redup dari kiri, asap tipis. | \[sad\] Tapi di Long Bui, dua puluh empat orang meninggal karena sakit. \[sad\] Di Long La'ai, sekitar empat. | - | - |
 
@@ -103,24 +103,24 @@ Narasi orang ketiga, satu tag emosi di awal setiap kalimat. Detail visual yang b
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 6 | 0:48–0:56 | B. Lebar, dari ketinggian rendah; tepi Sungai Melantiba, April 1967, siang mendung; warga mendirikan rangka pondok baru, sementara seorang ibu menyelimuti anak yang lemas di dekat api; sibuk tetapi cemas; belasan figuran beragam usia mengangkat tiang dan atap daun; rangka pondok tiang dan atap daun, kain katun usang; latar depan api kecil dan ibu dengan anak, tengah rangka pondok, belakang sungai dan hutan rapat, cahaya kelabu merata, asap api melayang rendah. | \[serious\] April 1967, mereka membangun pemondokan kesepuluh di Sungai Melantiba. \[tense\] Di sana, penyakit datang lagi. | Sungai Melantiba · 1967 | - |
+| 6 | 0:48–0:56 | B. Lebar, dari ketinggian rendah; tepi Sungai Melantiba, April 1967, siang mendung; warga mendirikan rangka pondok baru, sementara seorang ibu menyelimuti anak yang lemas di dekat api; sibuk tetapi cemas; belasan figuran beragam usia mengangkat tiang dan atap daun; rangka pondok tiang dan atap daun, kain katun usang; latar depan api kecil dan ibu dengan anak, tengah rangka pondok, belakang sungai dan hutan rapat, cahaya kelabu merata, asap api melayang rendah. | \[serious\] April 1967, mereka membangun pemondokan kesepuluh di Sungai Melantiba. \[tense\] Di sana, penyakit datang lagi. | Sungai Melantiba, 1967 | - |
 | 7 | 0:56–1:06 | B. **Momen hening**; lebar, sejajar mata; pemondokan Sungai Melantiba, 1967, malam; deretan pondok gelap, hanya satu pelita menyala di serambi; duka yang diam; beberapa warga berjaga duduk di luar pondok dengan kepala tertunduk, tanpa tubuh yang terlihat; pelita tanah liat dan pondok tiang; latar depan tanah basah dan sandal yang ditinggalkan, tengah serambi berpelita, belakang hutan gelap, satu cahaya pelita hangat di tengah biru malam, nyala api bergoyang pelan. | \[sad\] Ada yang meninggal hanya dalam tiga hari. \[sad\] \[whispers\] Tercatat sekitar dua puluh orang meninggal di Melantiba. | - | Musik turun, hanya suara malam. |
 | 8 | 1:06–1:16 | B. Sedang, dari belakang bahu para utusan; tepi Sungai Melantiba, 1967, pagi; Amai Laway Ngau berdiri di tepian memberi pesan kepada tiga utusan yang bersiap berangkat; tegas tetapi cemas, alis berkerut, satu tangan di bahu utusan terdekat; utusan beragam usia membawa bekal, warga menonton dari tepian; perahu lesung, keranjang bekal rotan, kemeja katun pudar; latar depan bahu utusan, tengah Laway Ngau, belakang sungai dan hutan berkabut, cahaya pagi pucat dari kanan, kabut di permukaan air. | \[serious\] Amai Laway Ngau mengutus orang untuk meminta obat. \[calm\] Ke Bupati Kutai di Tenggarong, dan ke Gubernur di Samarinda. | - | - |
-| 9 | 1:16–1:25 | B. Lebar, rendah; tepi Sungai Halang, Agustus 1968, siang terik; lelaki memahat batang kayu menjadi perahu di tepi sungai yang mulai surut; tekun tetapi gelisah, seorang lelaki menyeka keringat sambil menatap langit tanpa awan; beberapa lelaki beragam usia bekerja, seorang perempuan menatap ladang yang mengering; beliung dan kapak, perahu lesung setengah jadi; latar depan serpihan kayu, tengah perahu setengah jadi, belakang ladang kering dan sungai dangkal berbatu, cahaya terik dari atas, debu dan serbuk kayu beterbangan. | \[calm\] Maret 1968, mereka merintis jalan ke Sungai Halang dan membuat perahu. \[tense\] Agustus, kemarau panjang datang. | Sungai Halang · 1968 | - |
+| 9 | 1:16–1:25 | B. Lebar, rendah; tepi Sungai Halang, Agustus 1968, siang terik; lelaki memahat batang kayu menjadi perahu di tepi sungai yang mulai surut; tekun tetapi gelisah, seorang lelaki menyeka keringat sambil menatap langit tanpa awan; beberapa lelaki beragam usia bekerja, seorang perempuan menatap ladang yang mengering; beliung dan kapak, perahu lesung setengah jadi; latar depan serpihan kayu, tengah perahu setengah jadi, belakang ladang kering dan sungai dangkal berbatu, cahaya terik dari atas, debu dan serbuk kayu beterbangan. | \[calm\] Maret 1968, mereka merintis jalan ke Sungai Halang dan membuat perahu. \[tense\] Agustus, kemarau panjang datang. | Sungai Halang, 1968 | - |
 
 ### Babak 4: Sungai yang surut
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 10 | 1:25–1:33 | B. **Peta animasi**; peta bergaya Pelita & Bayang (label tempat dari komponen peta; prompt cadangan tanpa tulisan); rute merambat seperti cahaya pelita dari Sungai Kelai ke Long Bui, Sungai Melantiba, Sungai Halang, lalu Sungai Wahau; tenang dan menegangkan; tanpa tokoh; titik cahaya di Long Bui, Melantiba, dan Halang (posisi perkiraan); latar dasar peta gelap, tengah garis rute menyala, belakang bayangan perbukitan, cahaya pelita di kepala rute, rute bergerak perlahan; warna diambil dari ilustrasi adegan 9 dan 11, sungai biru, pohon hijau, rute amber; datanya di bagian Peta animasi; cadangan: ilustrasi dari prompt adegan 10. | \[serious\] Ladang di Halang terancam gagal. \[calm\] Amai Laway Ngau memutuskan untuk segera menuju Sungai Wahau. | - | - |
-| 11 | 1:33–1:42 | B. Lebar, dari samping; Sungai Wahau, Juni 1969, siang panas; rombongan menarik perahu bermuatan di sungai dangkal berbatu; lelah tetapi pantang berhenti, otot tegang, kaki terendam; puluhan warga beragam usia, sebagian mendorong dari belakang, anak-anak berjalan di tepian; perahu lesung bermuatan keranjang dan tikar, ditarik dengan tali; latar depan batu sungai yang kering, tengah perahu dan para penarik, belakang tepian berhutan dan langit pucat, cahaya terik dari atas, percikan air kecil. | \[tense\] Juni 1969, mereka mulai tiba di Sungai Wahau... \[calm\] berangsur-angsur, karena air sungai surut akibat kemarau panjang. | Sungai Wahau · Juni 1969 | - |
-| 12 | 1:42–1:52 | B. Sedang-lebar, sedikit dari atas; tepi Sungai Wahau dekat Long Kejiak, 1969, pagi; beberapa lelaki Kayan bekerja di tumpukan kayu gelondongan sebuah perusahaan kayu; letih dan diam; buruh lain beragam usia menggulingkan kayu ke sungai, pondok-pondok warga terlihat di tepian; rel kayu, tuas, dan tali tanpa mesin; kemeja dan celana pendek pudar; latar depan ujung kayu gelondongan, tengah para buruh, belakang sungai dan pondok, cahaya pagi pucat dari kiri, kabut tipis di atas air. | \[calm\] Pemondokan mereka terpencar: hilir dan hulu Long Pesap, juga Long Kejiak. \[serious\] Selain berladang, mereka menjadi buruh perusahaan kayu. | Long Pesap · Long Kejiak | - |
+| 11 | 1:33–1:42 | B. Lebar, dari samping; Sungai Wahau, Juni 1969, siang panas; rombongan menarik perahu bermuatan di sungai dangkal berbatu; lelah tetapi pantang berhenti, otot tegang, kaki terendam; puluhan warga beragam usia, sebagian mendorong dari belakang, anak-anak berjalan di tepian; perahu lesung bermuatan keranjang dan tikar, ditarik dengan tali; latar depan batu sungai yang kering, tengah perahu dan para penarik, belakang tepian berhutan dan langit pucat, cahaya terik dari atas, percikan air kecil. | \[tense\] Juni 1969, mereka mulai tiba di Sungai Wahau... \[calm\] berangsur-angsur, karena air sungai surut akibat kemarau panjang. | Sungai Wahau, Juni 1969 | - |
+| 12 | 1:42–1:52 | B. Sedang-lebar, sedikit dari atas; tepi Sungai Wahau dekat Long Kejiak, 1969, pagi; beberapa lelaki Kayan bekerja di tumpukan kayu gelondongan sebuah perusahaan kayu; letih dan diam; buruh lain beragam usia menggulingkan kayu ke sungai, pondok-pondok warga terlihat di tepian; rel kayu, tuas, dan tali tanpa mesin; kemeja dan celana pendek pudar; latar depan ujung kayu gelondongan, tengah para buruh, belakang sungai dan pondok, cahaya pagi pucat dari kiri, kabut tipis di atas air. | \[calm\] Pemondokan mereka terpencar: hilir dan hulu Long Pesap, juga Long Kejiak. \[serious\] Selain berladang, mereka menjadi buruh perusahaan kayu. | Long Pesap, Long Kejiak | - |
 
 ### Babak 5: Long Kejiak
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 13 | 1:52–2:02 | B. Lebar, sedikit dari bawah; Long Kejiak di tepi Sungai Wahau, April 1970, pagi cerah; puluhan lelaki bersama-sama mengangkat dan mendirikan tiang rumah kayu; semangat dan lega, beberapa tersenyum sambil menahan beban; perempuan dan anak-anak menonton sambil membawa minum; tiang dan papan kayu, tali; latar depan tumpukan papan, tengah tiang yang ditegakkan, belakang rangka rumah lain dan sungai, cahaya pagi keemasan dari kiri, serbuk kayu dan debu beterbangan. | \[calm\] April 1970, selepas panen, para lelaki bergotong royong di Long Kejiak. \[serious\] Kali ini bukan pemondokan, melainkan kampung untuk menetap. | Long Kejiak · 1970 | - |
+| 13 | 1:52–2:02 | B. Lebar, sedikit dari bawah; Long Kejiak di tepi Sungai Wahau, April 1970, pagi cerah; puluhan lelaki bersama-sama mengangkat dan mendirikan tiang rumah kayu; semangat dan lega, beberapa tersenyum sambil menahan beban; perempuan dan anak-anak menonton sambil membawa minum; tiang dan papan kayu, tali; latar depan tumpukan papan, tengah tiang yang ditegakkan, belakang rangka rumah lain dan sungai, cahaya pagi keemasan dari kiri, serbuk kayu dan debu beterbangan. | \[calm\] April 1970, selepas panen, para lelaki bergotong royong di Long Kejiak. \[serious\] Kali ini bukan pemondokan, melainkan kampung untuk menetap. | Long Kejiak, 1970 | - |
 | 14 | 2:02–2:15 | B. Sedang, sejajar mata; jalan induk Long Kejiak, 1971–1972, siang; Amai Kadjan Laing berdiri di jalan tanah yang baru dibuka, menunjuk arah gang kepada beberapa warga; tenang dan berwibawa, mata menyipit karena silau; warga beragam usia mendengarkan, anak-anak berlari ke sekolah kecil; rumah papan beratap sirap dan sekolah kayu dua kelas; latar depan patok kayu jalan, tengah Kadjan Laing, belakang deretan rumah dan sekolah, cahaya siang hangat, debu jalan beterbangan. | \[calm\] Tahun 1971, Amai Kadjan Laing, kepala perpindahan gelombang pertama, menjadi kepala kampung. \[calm\] Jalan ditata, rumah papan beratap sirap berdiri, juga sekolah dua kelas. | 1971 | - |
 | 15 | 2:15–2:25 | B. Lebar, dari samping; tepian Long Kejiak, pertengahan 1970-an, pagi; warga menurunkan papan, lembaran seng, dan karung beras dari perahu; sibuk dan bersemangat; beberapa lelaki memikul seng, seorang anak menuntun kerbau, perempuan membawa keranjang; perahu kayu panjang, papan, seng, karung beras, kerbau, dan ayam; latar depan tumpukan seng berkilau, tengah warga di tepian, belakang kampung dengan atap campuran sirap dan seng, cahaya pagi dari kiri, air sungai beriak. | \[calm\] Tahun 1974 sampai 1978, kampung ini masuk Proyek Respen pemerintah. \[calm\] Datang bantuan papan, seng, ternak, obat, dan beras. | 1974–1978 | - |
 
@@ -129,7 +129,7 @@ Narasi orang ketiga, satu tag emosi di awal setiap kalimat. Detail visual yang b
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 16 | 2:25–2:37 | B. Sedang-lebar, dari belakang seorang tetua; tepi Long Kejiak, 1978, senja; seorang tetua berdiri menatap perbukitan di kejauhan; tenang dan haru, bahu sedikit turun; beberapa warga berdiri di belakangnya ikut memandang; kemeja dan sarung pudar, kampung beratap campuran sirap dan seng; latar depan pagar kayu, tengah sang tetua dari belakang, belakang Sungai Wahau dan perbukitan berlapis kabut, cahaya senja jingga rendah, burung terbang pulang. | \[serious\] Saat program itu berakhir pada 1978, Long Kejiak berganti nama: Desa Persiapan Miau Baru. \[curious\] Mengapa Miau? \[calm\] Untuk mengenang cita-cita awal mereka: Sungai Miau. | 1978 | - |
-| 17 | 2:37–2:52 | B. **Epilog**; lebar, sedikit dari bawah; Desa Miau Baru, masa kini, senja; anak-anak berlari di tepi Sungai Wahau, sementara seorang nenek duduk di serambi rumah kayu memandang sungai; hangat dan reflektif; warga lain beragam usia pulang dari kebun; rumah kayu, lumbung padi dan lamin berukir, pakaian sehari-hari masa kini; latar depan rumput tepi sungai, tengah anak-anak dan sungai, belakang rumah-rumah desa, cahaya senja keemasan dari kanan, riak air berkilau. | \[calm\] Pada 30 April 1997, Miau Baru resmi menjadi desa. \[calm\] Hari ini, desa di Kecamatan Kongbeng itu membawa nama sungai yang tidak jadi mereka huni... \[sad\] tetapi tidak mereka lupakan. | Miau Baru · 1997 | Musik menghangat menuju kartu Ulikan. |
+| 17 | 2:37–2:52 | B. **Epilog**; lebar, sedikit dari bawah; Desa Miau Baru, masa kini, senja; anak-anak berlari di tepi Sungai Wahau, sementara seorang nenek duduk di serambi rumah kayu memandang sungai; hangat dan reflektif; warga lain beragam usia pulang dari kebun; rumah kayu, lumbung padi dan lamin berukir, pakaian sehari-hari masa kini; latar depan rumput tepi sungai, tengah anak-anak dan sungai, belakang rumah-rumah desa, cahaya senja keemasan dari kanan, riak air berkilau. | \[calm\] Pada 30 April 1997, Miau Baru resmi menjadi desa. \[calm\] Hari ini, desa di Kecamatan Kongbeng itu membawa nama sungai yang tidak jadi mereka huni... \[sad\] tetapi tidak mereka lupakan. | Miau Baru, 1997 | Musik menghangat menuju kartu Ulikan. |
 
 ## Prompt ilustrasi untuk Gemini
 
@@ -137,7 +137,7 @@ Cara pakai: lembar Amai Laway Ngau sama persis dengan Part 1, jadi gambar lembar
 
 ### Lembar karakter
 
-**Lembar karakter · Amai Laway Ngau**
+**Lembar karakter: Amai Laway Ngau**
 
 ```
 Character reference sheet of Amai Laway Ngau.
@@ -153,7 +153,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Sungai yang tak dihuni
 
-**Adegan 1 · Narasi (0:00–0:10):** Di tepi Sungai Wahau ada desa bernama Miau Baru. Namanya diambil dari sungai yang tidak pernah mereka huni.
+**Narasi adegan 1 (0:00–0:10):** Di tepi Sungai Wahau ada desa bernama Miau Baru. Namanya diambil dari sungai yang tidak pernah mereka huni.
 
 ```
 Very wide high-angle shot over Miau Baru village on a bend of the Wahau River, East Kalimantan, present day, a misty morning. Foreground: treetops and drifting mist; middle ground: the village along the river bend, rows of wooden and plain modern houses with metal roofs, a long carved wooden Kayan longhouse (lamin) near the centre, a carved wooden rice granary on posts, a few small boats moored at the bank; background: low forested hills and farmland fading into haze. A few tiny villagers walk along the village road and one paddles a small boat; varied ages, everyday modern clothes. Morning gold light from the left; thin mist moves slowly over the water.
@@ -165,7 +165,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:19):** Kisah kita lanjutkan di Sungai Kelai. Tiga puluh orang meninggal di sana, sebelum panen akhirnya tiba.
+**Narasi adegan 2 (0:10–0:19):** Kisah kita lanjutkan di Sungai Kelai. Tiga puluh orang meninggal di sana, sebelum panen akhirnya tiba.
 
 ```
 Wide shot at eye level of a hill-rice field beside the Kelai River, East Kalimantan, early 1966, an overcast morning. Foreground: heavy golden rice panicles; middle ground: Kayan villagers harvesting by hand, cutting the panicles with small finger knives and dropping them into rattan baskets at their hips, faces tired, relief held back; one old man pauses and turns his head toward the edge of the field, brows drawn, mouth closed; background: at the field's edge a few simple wooden grave markers shaped as plain crosses, then dark forest. Many different villagers of varied ages in faded cotton shirts, blouses and sarongs, wide palm-leaf sun hats, barefoot. Soft grey light; wind bends the rice gently.
@@ -179,7 +179,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Gereja di Long Bui
 
-**Adegan 3 · Narasi (0:19–0:30):** Menurut catatan penelitian, April 1966 mereka pindah ke Long La'ai dan Long Bui. Lagi-lagi membuka ladang, mencari gaharu dan rotan.
+**Narasi adegan 3 (0:19–0:30):** Menurut catatan penelitian, April 1966 mereka pindah ke Long La'ai dan Long Bui. Lagi-lagi membuka ladang, mencari gaharu dan rotan.
 
 ```
 Medium-wide side shot at the forest edge near the Long Bui camp, interior East Kalimantan, 1966, a humid midday. Foreground: ferns and a fallen trunk; middle ground: a wiry Kayan man stepping out of the forest carrying a long coiled bundle of rattan canes on his shoulder, jaw set, eyes on the path, sweat on his brow; beside the path two women clear a newly burned swidden field with parang and a boy carries water in a bamboo tube; background: the cleared field with blackened stumps and a row of pole huts with leaf-thatch roofs. Different villagers of varied ages in faded cotton clothes, barefoot. Sunlight shafts break through the canopy; thin smoke from the burned field rises slowly.
@@ -191,7 +191,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:30–0:40):** Di Long Bui, mereka mendirikan gereja yang cukup besar. Di sana digelar Adat Pakan, syukur di awal panen.
+**Narasi adegan 4 (0:30–0:40):** Di Long Bui, mereka mendirikan gereja yang cukup besar. Di sana digelar Adat Pakan, syukur di awal panen.
 
 ```
 Wide shot from a slightly low angle at the Long Bui camp, interior East Kalimantan, 1966 to 1967, a clear late afternoon. Foreground: hands holding bundles of freshly cut rice panicles; middle ground: a crowd of Kayan villagers of all ages gathered in front of a fairly large plain wooden church made of planks, with a steep gabled roof of wooden shingles, open front doors and a simple wooden cross on the gable; background: smaller pole huts and the forest. The villagers stand together, solemn and thankful, some heads bowed, an elder at the front holding up the first rice bundle, others carrying rattan baskets. Different people with varied faces, faded cotton shirts, blouses and sarongs, barefoot. Warm afternoon light from the right; thin dust and cooking smoke drift between the huts.
@@ -203,7 +203,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:40–0:48):** Tapi di Long Bui, dua puluh empat orang meninggal karena sakit. Di Long La'ai, sekitar empat.
+**Narasi adegan 5 (0:40–0:48):** Tapi di Long Bui, dua puluh empat orang meninggal karena sakit. Di Long La'ai, sekitar empat.
 
 ```
 Medium shot at eye level on the veranda of a pole hut at the Long Bui camp, 1967, dusk; quiet grief. Foreground: an empty rolled-up sleeping mat; middle ground: an old Kayan woman sitting with her arms around her knees, eyes looking emptily into the yard, mouth pressed shut; two children sit silently near her; a man stands on the hut's notched-log steps with his head bowed; background: a row of huts and, in the distance, the plank church. No bodies are shown. Different people in faded cotton clothes; the old woman has long stretched earlobes with brass rings. Dim dusk light from the left; thin smoke drifts across the yard.
@@ -217,7 +217,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Wabah dan kemarau
 
-**Adegan 6 · Narasi (0:48–0:56):** April 1967, mereka membangun pemondokan kesepuluh di Sungai Melantiba. Di sana, penyakit datang lagi.
+**Narasi adegan 6 (0:48–0:56):** April 1967, mereka membangun pemondokan kesepuluh di Sungai Melantiba. Di sana, penyakit datang lagi.
 
 ```
 Wide shot from a low height on the bank of the Melantiba River, interior East Kalimantan, April 1967, an overcast midday. Foreground: a small fire on stones where a mother wraps a worn cotton cloth around a limp, feverish child, brows knitted, eyes on the child's face; middle ground: villagers raising the pole frame of a new hut, lifting posts and laying leaf thatch, busy but uneasy; background: the river and dense forest. A dozen different villagers of varied ages in faded cotton clothes, barefoot. Flat grey light; smoke from the fire drifts low over the ground.
@@ -229,7 +229,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:56–1:06):** Ada yang meninggal hanya dalam tiga hari. Tercatat sekitar dua puluh orang meninggal di Melantiba.
+**Narasi adegan 7 (0:56–1:06):** Ada yang meninggal hanya dalam tiga hari. Tercatat sekitar dua puluh orang meninggal di Melantiba.
 
 ```
 Wide shot at eye level of the Melantiba camp at night, interior East Kalimantan, 1967; a silent, mournful moment. Foreground: wet ground and a pair of small worn sandals left by the steps; middle ground: a row of dark pole huts, only one small clay oil lamp burning on a veranda; a few villagers sit outside the huts keeping vigil, heads bowed, hands clasped, very still; background: the black forest. No bodies are visible. Different people of varied ages in faded cotton clothes. A single warm lamp flame in the deep blue night; the flame sways slightly.
@@ -241,7 +241,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:06–1:16):** Amai Laway Ngau mengutus orang untuk meminta obat. Ke Bupati Kutai di Tenggarong, dan ke Gubernur di Samarinda.
+**Narasi adegan 8 (1:06–1:16):** Amai Laway Ngau mengutus orang untuk meminta obat. Ke Bupati Kutai di Tenggarong, dan ke Gubernur di Samarinda.
 
 ```
 Same character as the Amai Laway Ngau reference image, now about six years older with more grey in his hair.
@@ -254,7 +254,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:16–1:25):** Maret 1968, mereka merintis jalan ke Sungai Halang dan membuat perahu. Agustus, kemarau panjang datang.
+**Narasi adegan 9 (1:16–1:25):** Maret 1968, mereka merintis jalan ke Sungai Halang dan membuat perahu. Agustus, kemarau panjang datang.
 
 ```
 Wide low shot on the bank of the Halang River, interior East Kalimantan, August 1968, a harsh midday. Foreground: wood chips and an adze on the ground; middle ground: Kayan men carving a log into a dugout canoe with adzes and axes beside a shrinking river; one man wipes sweat from his brow and squints at the cloudless sky, mouth tight; background: a dried-out hill-rice field with wilting plants and the shallow, stony riverbed, where a woman stands looking at the field. Different men of varied ages, bare-chested or in faded shirts, dark shorts, barefoot. Harsh overhead sun; wood dust and fine soil drift in the hot air.
@@ -268,7 +268,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Sungai yang surut
 
-**Adegan 10 · Narasi (1:25–1:33):** Ladang di Halang terancam gagal. Amai Laway Ngau memutuskan untuk segera menuju Sungai Wahau.
+**Narasi adegan 10 (1:25–1:33):** Ladang di Halang terancam gagal. Amai Laway Ngau memutuskan untuk segera menuju Sungai Wahau.
 
 ```
 Backup illustration (the video uses the animated map for this scene). Wide aerial view over interior East Kalimantan, 1968 to 1969, hazy dry-season afternoon. Foreground: a forested ridge; middle ground: a long line of small figures carrying rattan back baskets along a newly cut path, descending from the hills toward a broad river valley; background: the Wahau River winding through lower forest toward the horizon. Tiny villagers of varied ages, faded clothes. Hazy warm light from the right; dust rises from the dry path.
@@ -280,7 +280,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:33–1:42):** Juni 1969, mereka mulai tiba di Sungai Wahau... berangsur-angsur, karena air sungai surut akibat kemarau panjang.
+**Narasi adegan 11 (1:33–1:42):** Juni 1969, mereka mulai tiba di Sungai Wahau... berangsur-angsur, karena air sungai surut akibat kemarau panjang.
 
 ```
 Wide side shot on the Wahau River, East Kalimantan, June 1969, a hot midday. Foreground: dry exposed river stones; middle ground: villagers wading knee-deep, hauling a loaded dugout canoe by ropes through the shallow, stony water while others push from behind, muscles strained, faces tired but determined, eyes on the water ahead; children walk along the bank carrying small bundles; background: forested banks and a pale sky. Dozens of different villagers of all ages in faded cotton clothes, barefoot. Harsh overhead light; small splashes of water around their legs.
@@ -292,7 +292,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:42–1:52):** Pemondokan mereka terpencar: hilir dan hulu Long Pesap, juga Long Kejiak. Selain berladang, mereka menjadi buruh perusahaan kayu.
+**Narasi adegan 12 (1:42–1:52):** Pemondokan mereka terpencar: hilir dan hulu Long Pesap, juga Long Kejiak. Selain berladang, mereka menjadi buruh perusahaan kayu.
 
 ```
 Medium-wide shot from slightly above on the bank of the Wahau River near Long Kejiak, East Kalimantan, 1969, a pale morning. Foreground: the cut ends of large felled logs; middle ground: several Kayan men working as timber labourers, levering heavy logs along wooden skid rails toward the river with poles and ropes, tired and silent, eyes down on the work; other labourers of varied ages roll a log into the water; background: the river with floating logs and, on the far bank, the small pole huts of the Kayan camp. Faded cotton shirts and shorts, barefoot or in simple rubber sandals. Pale morning light from the left; thin mist over the water.
@@ -306,7 +306,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Long Kejiak
 
-**Adegan 13 · Narasi (1:52–2:02):** April 1970, selepas panen, para lelaki bergotong royong di Long Kejiak. Kali ini bukan pemondokan, melainkan kampung untuk menetap.
+**Narasi adegan 13 (1:52–2:02):** April 1970, selepas panen, para lelaki bergotong royong di Long Kejiak. Kali ini bukan pemondokan, melainkan kampung untuk menetap.
 
 ```
 Wide shot from a slightly low angle at Long Kejiak on the Wahau River, East Kalimantan, April 1970, a clear morning. Foreground: a stack of fresh wooden planks; middle ground: dozens of Kayan men together raising a tall wooden house post with ropes and poles, some smiling while straining under the weight, others steadying the base; background: other house frames going up and the river beyond. Women and children watch nearby, carrying water in bamboo tubes. Different people of all ages, faded cotton clothes, barefoot. Golden morning light from the left; sawdust and dust float in the air.
@@ -318,7 +318,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:02–2:15):** Tahun 1971, Amai Kadjan Laing, kepala perpindahan gelombang pertama, menjadi kepala kampung. Jalan ditata, rumah papan beratap sirap berdiri, juga sekolah dua kelas.
+**Narasi adegan 14 (2:02–2:15):** Tahun 1971, Amai Kadjan Laing, kepala perpindahan gelombang pertama, menjadi kepala kampung. Jalan ditata, rumah papan beratap sirap berdiri, juga sekolah dua kelas.
 
 ```
 Amai Kadjan Laing, a Kayan Uma' Lekan leader who headed the first migration wave and became village head of Long Kejiak in 1971, a man of about fifty. Compact, sturdy build; brown skin; square face with a broad forehead; calm narrow dark eyes; short black hair greying at the temples; clean-shaven; no tattoos. He wears a light khaki short-sleeved cotton shirt tucked into dark long trousers with a plain belt, and simple rubber sandals.
@@ -331,7 +331,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:15–2:25):** Tahun 1974 sampai 1978, kampung ini masuk Proyek Respen pemerintah. Datang bantuan papan, seng, ternak, obat, dan beras.
+**Narasi adegan 15 (2:15–2:25):** Tahun 1974 sampai 1978, kampung ini masuk Proyek Respen pemerintah. Datang bantuan papan, seng, ternak, obat, dan beras.
 
 ```
 Wide side shot on the riverbank of Long Kejiak, East Kalimantan, mid-1970s, a bright morning. Foreground: a stack of corrugated zinc roofing sheets catching the light; middle ground: villagers unloading planks, zinc sheets and rice sacks from long wooden boats, men carrying zinc sheets on their shoulders, a boy leading a water buffalo, women carrying baskets of chickens, busy and cheerful; background: the village with a mix of wooden-shingle and new zinc roofs. Different people of all ages in faded cotton clothes. Morning light from the left; the river ripples.
@@ -345,7 +345,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Miau Baru
 
-**Adegan 16 · Narasi (2:25–2:37):** Saat program itu berakhir pada 1978, Long Kejiak berganti nama: Desa Persiapan Miau Baru. Mengapa Miau? Untuk mengenang cita-cita awal mereka: Sungai Miau.
+**Narasi adegan 16 (2:25–2:37):** Saat program itu berakhir pada 1978, Long Kejiak berganti nama: Desa Persiapan Miau Baru. Mengapa Miau? Untuk mengenang cita-cita awal mereka: Sungai Miau.
 
 ```
 Medium-wide shot from behind an elderly Kayan man at the edge of Long Kejiak, East Kalimantan, 1978, dusk. Foreground: a wooden fence; middle ground: the elder standing still, seen from behind, shoulders slightly lowered, gazing at the distant hills; a few villagers stand behind him, also looking; background: the Wahau River and layers of misty hills, birds flying home. Calm and moved. Faded cotton shirts and sarongs; the village behind has mixed shingle and zinc roofs. Low orange dusk light; mist drifts between the hills.
@@ -357,7 +357,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:37–2:52):** Pada 30 April 1997, Miau Baru resmi menjadi desa. Hari ini, desa di Kecamatan Kongbeng itu membawa nama sungai yang tidak jadi mereka huni... tetapi tidak mereka lupakan.
+**Narasi adegan 17 (2:37–2:52):** Pada 30 April 1997, Miau Baru resmi menjadi desa. Hari ini, desa di Kecamatan Kongbeng itu membawa nama sungai yang tidak jadi mereka huni... tetapi tidak mereka lupakan.
 
 ```
 Wide shot from a slightly low angle in Miau Baru village on the Wahau River, East Kalimantan, present day, dusk; warm and reflective. Foreground: grass on the riverbank; middle ground: children running along the river's edge while an old Kayan woman sits on the veranda of a wooden house, gazing at the water; behind them villagers of varied ages walk home from the fields; background: village houses, a carved wooden rice granary on posts and the roofline of a carved Kayan longhouse. Everyday modern clothes. Golden dusk light from the right; ripples glitter on the river.
@@ -495,9 +495,9 @@ Karakter: 378
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Sungai yang tak dihuni | 1–2 | 0:55 | Sape' tunggal yang menggantung, lalu getir dan tekun |
-| 2 · Wabah dan kemarau | 3 | 0:45 | Gong rendah dan dengung, hampir sunyi di momen hening, lalu gerah |
-| 3 · Miau Baru | 4–6 | 1:40 | Dari lelah ke lega, lalu hangat dan reflektif sampai kartu Ulikan |
+| 1: Sungai yang tak dihuni | 1–2 | 0:55 | Sape' tunggal yang menggantung, lalu getir dan tekun |
+| 2: Wabah dan kemarau | 3 | 0:45 | Gong rendah dan dengung, hampir sunyi di momen hening, lalu gerah |
+| 3: Miau Baru | 4–6 | 1:40 | Dari lelah ke lega, lalu hangat dan reflektif sampai kartu Ulikan |
 
 **Cue 1**
 
@@ -654,8 +654,8 @@ Hasil: subagen tidak bisa membuka S1 (Wikisource, Commons, dan fliphtml5 gagal d
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1 Seberat Langit dan Bumi | 1959–1966 | Sanggupkah mereka memikul perpindahan yang diibaratkan seberat langit dan bumi? | Kelaparan di Sungai Kelai; Sungai Wahau masih empat tahun lagi | disetujui (v1 · 2026-11-21) |
-| 2 Miau Baru | 1966–1978, epilog 1997 dan hari ini | Apa yang tersisa ketika mereka akhirnya tiba? | Long Kejiak dinamai Miau Baru, mengenang sungai tujuan awal | disetujui (v1 · 2026-11-21) |
+| 1 Seberat Langit dan Bumi | 1959–1966 | Sanggupkah mereka memikul perpindahan yang diibaratkan seberat langit dan bumi? | Kelaparan di Sungai Kelai; Sungai Wahau masih empat tahun lagi | disetujui (v1, 2026-11-21) |
+| 2 Miau Baru | 1966–1978, epilog 1997 dan hari ini | Apa yang tersisa ketika mereka akhirnya tiba? | Long Kejiak dinamai Miau Baru, mengenang sungai tujuan awal | disetujui (v1, 2026-11-21) |
 
 ### Verifikasi tambahan Tahap 2B
 

@@ -18,7 +18,7 @@ export const LembarIkon: React.FC<{ data: DataVideo }> = ({ data }) => {
   return (
     <AbsoluteFill style={{ background: w.darat, fontFamily: HURUF.sans, color: WARNA.tinta }}>
       <div style={{ position: 'absolute', left: 60, top: 60, fontSize: 34, fontWeight: 800, letterSpacing: '0.12em' }}>
-        IKON PETA · adegan {nomor ?? '-'} · redup / menyala
+        IKON PETA, adegan {nomor ?? '-'}, redup / menyala
       </div>
       <div style={{ position: 'absolute', left: 60, top: 112, display: 'flex', gap: 10 }}>
         {(['laut', 'darat', 'garis', 'tepiTerang', 'bahan', 'sungai', 'pohon', 'medan', 'batas'] as const).map((k) => (

@@ -1,6 +1,6 @@
 # Rencana seri Ulik Silam: Sehelai Sarung
 
-Dec 5, 2026 · @Rafi · status: selesai (bagian 1–5 sudah tayang)
+Dec 5, 2026 oleh @Rafi, status: selesai (bagian 1–5 sudah tayang)
 
 Lanjutan dari `proyek/pov-3600-detik` ("POV: Kamu Ibu Muda di Emper Toko Surabaya, 1978"), yang tayang 2026-12-05. Ini seri **Ulik Silam**, bukan Ulik Malam. Karena itu folder ini sengaja tidak punya `seri.yaml`: katalog dan `scripts/buat-status.py` hanya membaca seri Ulik Malam. Setiap bagian tetap proyek POV rekaan biasa (skill `pov-rekaan`, produksi `pov-produksi`).
 

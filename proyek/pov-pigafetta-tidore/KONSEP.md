@@ -11,7 +11,7 @@
 | Platform | TikTok + YouTube Shorts |
 | Posisi "kamu" | Antonio Pigafetta (tokoh nyata), bangsawan Vicenza berusia sekitar 30 tahun, juru catat sukarela ekspedisi Magellan; masih membawa bekas luka panah beracun dari Mactan; menumpang Trinidad, lalu pulang dengan Victoria |
 | Jumlah ilustrasi | 18 (16 adegan + 2 lembar karakter) |
-| Versi | v2 · 2026-11-07 |
+| Versi | v2, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Tidore, Maluku Utara |
 | Premis | Setelah dua tahun berlayar dan kehilangan kaptennya, juru catat ekspedisi Magellan tiba di Tidore, disambut sultan yang berdaulat dan cerdik, lalu menyaksikan kapal benderanya bocor dan armada terbelah dua. |
@@ -41,25 +41,25 @@ Gaya: ilustrasi vektor detail, garis bersih, warna datar dengan bayangan halus, 
 
 **Bidikan B (sorotan tokoh):** Pigafetta tampil utuh di adegan 8 dan 13; Sultan Al-Mansur di adegan 4, 6, 11.
 
-**Deskripsi tokoh baku · Antonio Pigafetta**
+**Deskripsi tokoh baku: Antonio Pigafetta**
 
 ```
 Antonio Pigafetta, about thirty years old, a gentleman from Vicenza in the Venetian Republic, the supernumerary chronicler of the Magellan expedition in the Moluccas in 1521. Lean, wiry build; olive Mediterranean skin darkened and dried by two years at sea; long oval face with high cheekbones slightly hollowed by hunger; alert dark-brown eyes; straight dark eyebrows; narrow straight nose; thin lips; a small healed pale scar on the forehead from an arrow wound; dark-brown hair cut straight at chin length, slightly unkempt; a short untrimmed dark beard. Head: a soft black wool flat cap with a narrow turned-up brim, often pushed back or held in hand. Body: a coarse off-white linen shirt gathered at the neck by a drawstring into a tiny ruffle; over it a faded madder-red wool doublet, hip-length, laced closed at the center front, sleeves worn thin at the elbows and slashed at the upper arm to show the shirt; a sleeveless brown leather jerkin hanging open; dark-brown wool hose tied to the doublet with laced points, patched at the knees; flat brown leather shoes with very broad, rounded 'cow-mouth' toes, scuffed and salt-stained. A small leather-bound paper notebook tied with a cord, a goose quill and a horn inkwell hanging from a plain leather belt with a small pouch. Restless, observant posture: leans forward, head tilted, always half-turned toward whatever he is watching.
 ```
 
-**Deskripsi tokoh baku · Sultan Al-Mansur**
+**Deskripsi tokoh baku: Sultan Al-Mansur**
 
 ```
 Sultan Al-Mansur of Tidore, about forty-five years old, the Muslim ruler of the clove island of Tidore in the northern Moluccas in 1521. Well built and broad-shouldered with a regal bearing; warm medium-brown Moluccan skin; broad face with strong cheekbones; calm, deep-set dark eyes; thick dark eyebrows; broad nose; full lips; a short neatly trimmed black beard and moustache with a few grey hairs; black hair hidden under the head scarf. Head: a pale cream silk scarf wound closely around the head, and over it a crown-like garland of fresh white and yellow flowers. Body: a long-sleeved shirt of very fine, delicate white cloth, the ends of the sleeves embroidered in gold thread; from the waist a plain deep-indigo cloth wrapped around the body and falling to the ground. Barefoot. No visible weapon and no other jewelry. Posture: upright, chin level, he never bows his head; moves slowly and deliberately and gestures with an open palm.
 ```
 
-**Tangan baku · Babak 1–5** (Pigafetta di laut dan di Tidore)
+**Tangan baku babak 1–5** (Pigafetta di laut dan di Tidore)
 
 ```
 Lean, sun-darkened olive-skinned hands with ink-stained fingertips on the right hand, short uneven nails and rope-roughened palms, no rings; the sleeves of a faded madder-red wool doublet worn thin, ending at the wrist over the frayed cuff of an off-white linen shirt.
 ```
 
-**Tangan baku · Babak 6** (Pigafetta setelah pulang, epilog adegan 16)
+**Tangan baku babak 6** (Pigafetta setelah pulang, epilog adegan 16)
 
 ```
 Lean olive-skinned hands, less sun-darkened, with ink-stained fingertips on the right hand, short clean nails, no rings; the sleeves of a fitted black wool doublet ending at the wrist over a narrow white linen shirt cuff gathered into a small frill.
@@ -143,7 +143,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama tokohnya. Untuk
 
 ### Lembar karakter
 
-**Lembar karakter · Antonio Pigafetta**
+**Lembar karakter: Antonio Pigafetta**
 
 ```
 Character reference sheet of Antonio Pigafetta.
@@ -158,7 +158,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Sultan Al-Mansur**
+**Lembar karakter: Sultan Al-Mansur**
 
 ```
 Character reference sheet of Sultan Al-Mansur.
@@ -174,7 +174,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Bau cengkih
 
-**Adegan 1 · Narasi (0:00–0:08):** Dua tahun berlayar, kaptenmu sudah mati. Wajahmu pernah terkena panah beracun. Kini angin membawa bau cengkih.
+**Narasi adegan 1 (0:00–0:08):** Dua tahun berlayar, kaptenmu sudah mati. Wajahmu pernah terkena panah beracun. Kini angin membawa bau cengkih.
 
 ```
 The viewer is Antonio Pigafetta: the hands and forearms in the foreground match the first-person panel of the Antonio Pigafetta reference image.
@@ -189,7 +189,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:20):** Tiga jam sebelum matahari terbenam, kalian membuang sauh di Tidore. Dari lima kapal, tinggal dua: Trinidad dan Victoria. Dan pulau ini, rupanya, sudah menunggu.
+**Narasi adegan 2 (0:08–0:20):** Tiga jam sebelum matahari terbenam, kalian membuang sauh di Tidore. Dari lima kapal, tinggal dua: Trinidad dan Victoria. Dan pulau ini, rupanya, sudah menunggu.
 
 ```
 High-angle wide shot over a calm tropical harbour in late afternoon, three hours before sunset: two weathered Spanish naos anchored close to shore, white cannon smoke still drifting from their sides after a full salute. Behind the shore rises the steep green cone of the Kie Matubu volcano on Tidore, its summit catching gold light.
@@ -204,7 +204,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Raja di bawah naungan sutra
 
-**Adegan 3 · Narasi (0:20–0:30):** Esoknya, sebuah perahu mengitari kapalmu satu kali, seperti menimbang. Di bawah naungan sutra duduk sang raja; putranya memegang tongkat kerajaan.
+**Narasi adegan 3 (0:20–0:30):** Esoknya, sebuah perahu mengitari kapalmu satu kali, seperti menimbang. Di bawah naungan sutra duduk sang raja; putranya memegang tongkat kerajaan.
 
 ```
 The viewer is Antonio Pigafetta: the hands and forearms in the foreground match the first-person panel of the Antonio Pigafetta reference image.
@@ -220,7 +220,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:30–0:41):** Kamu mencatatnya: Sultan Al-Mansur, sekitar empat puluh lima tahun. Kemeja putih halus, ujung lengan bersulam emas. Selendang sutra dan mahkota bunga.
+**Narasi adegan 4 (0:30–0:41):** Kamu mencatatnya: Sultan Al-Mansur, sekitar empat puluh lima tahun. Kemeja putih halus, ujung lengan bersulam emas. Selendang sutra dan mahkota bunga.
 
 ```
 Same character as the Sultan Al-Mansur reference image.
@@ -235,7 +235,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:52):** Ia duduk di kursi beledu merah, kalian di lantai. Katanya, ia pernah memimpikan kapal dari negeri jauh, lalu bertanya pada bulan.
+**Narasi adegan 5 (0:41–0:52):** Ia duduk di kursi beledu merah, kalian di lantai. Katanya, ia pernah memimpikan kapal dari negeri jauh, lalu bertanya pada bulan.
 
 ```
 The viewer is Antonio Pigafetta: the hands and forearms in the foreground match the first-person panel of the Antonio Pigafetta reference image.
@@ -251,7 +251,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:52–1:02):** Mulai kini, katanya, pulaunya bernama Kastilia. Kalian mencium tangannya; ia tak menunduk sekali pun. Tapi tak semua pembesarnya senang.
+**Narasi adegan 6 (0:52–1:02):** Mulai kini, katanya, pulaunya bernama Kastilia. Kalian mencium tangannya; ia tak menunduk sekali pun. Tapi tak semua pembesarnya senang.
 
 ```
 Same character as the Sultan Al-Mansur reference image.
@@ -268,7 +268,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Dua pulau, satu selat
 
-**Adegan 7 · Narasi (1:02–1:12):** Dari geladak, kamu melihat saingannya: Ternate, sekutu Portugis. Padahal dua istana itu terikat pernikahan. Seorang putra raja Ternate datang berperahu.
+**Narasi adegan 7 (1:02–1:12):** Dari geladak, kamu melihat saingannya: Ternate, sekutu Portugis. Padahal dua istana itu terikat pernikahan. Seorang putra raja Ternate datang berperahu.
 
 ```
 The viewer is Antonio Pigafetta: the hands and forearms in the foreground match the first-person panel of the Antonio Pigafetta reference image.
@@ -283,7 +283,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:12–1:23):** Hari demi hari, kain dan pisau kalian ditukar cengkih. Orang sini menyebutnya ghomode. Kamu mencatat bahasa dagang mereka, kata demi kata.
+**Narasi adegan 8 (1:12–1:23):** Hari demi hari, kain dan pisau kalian ditukar cengkih. Orang sini menyebutnya ghomode. Kamu mencatat bahasa dagang mereka, kata demi kata.
 
 ```
 Same character as the Antonio Pigafetta reference image.
@@ -298,7 +298,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:23–1:34):** Lalu kabar itu datang: beberapa pembesar membujuk sultan membunuh kalian, demi menyenangkan Portugis. Sultan menolak. Palka kalian penuh cengkih. Mungkin terlalu penuh.
+**Narasi adegan 9 (1:23–1:34):** Lalu kabar itu datang: beberapa pembesar membujuk sultan membunuh kalian, demi menyenangkan Portugis. Sultan menolak. Palka kalian penuh cengkih. Mungkin terlalu penuh.
 
 ```
 The viewer is Antonio Pigafetta: the hands and forearms in the foreground match the first-person panel of the Antonio Pigafetta reference image.
@@ -315,7 +315,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Lambung yang bocor
 
-**Adegan 10 · Narasi (1:34–1:43):** Hari keberangkatan, dan kapal benderamu tak bisa mengangkat sauh. Trinidad bocor dari dasar! Air naik setiap jam.
+**Narasi adegan 10 (1:34–1:43):** Hari keberangkatan, dan kapal benderamu tak bisa mengangkat sauh. Trinidad bocor dari dasar! Air naik setiap jam.
 
 ```
 Medium-wide shot from a slightly high angle on the deck of a listing Spanish nao in grey overcast morning light, the harbour of Tidore behind.
@@ -329,7 +329,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:43–1:53):** Sultan datang sendiri. Lima orangnya menyelam lebih dari setengah jam. Lubang itu tak ditemukan. Ia menjanjikan ratusan tukang kayu.
+**Narasi adegan 11 (1:43–1:53):** Sultan datang sendiri. Lima orangnya menyelam lebih dari setengah jam. Lubang itu tak ditemukan. Ia menjanjikan ratusan tukang kayu.
 
 ```
 Same character as the Sultan Al-Mansur reference image.
@@ -344,7 +344,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:53–2:05):** Hampir menangis, sultan bertanya siapa yang akan membawa kabarnya ke Spanyol. Angin timur mulai bertiup... satu kapal harus pergi sendiri.
+**Narasi adegan 12 (1:53–2:05):** Hampir menangis, sultan bertanya siapa yang akan membawa kabarnya ke Spanyol. Angin timur mulai bertiup... satu kapal harus pergi sendiri.
 
 ```
 The viewer is Antonio Pigafetta: the hands and forearms in the foreground match the first-person panel of the Antonio Pigafetta reference image.
@@ -362,7 +362,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Siapa yang berangkat
 
-**Adegan 13 · Narasi (2:05–2:17):** Seratus orang, hanya satu kapal berangkat. Victoria membawa empat puluh tujuh orang Eropa, termasuk kamu, dan tiga belas pribumi. Lima puluh tiga tinggal.
+**Narasi adegan 13 (2:05–2:17):** Seratus orang, hanya satu kapal berangkat. Victoria membawa empat puluh tujuh orang Eropa, termasuk kamu, dan tiga belas pribumi. Lima puluh tiga tinggal.
 
 ```
 Same character as the Antonio Pigafetta reference image.
@@ -377,7 +377,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:17–2:27):** Yang tinggal mengantar berperahu, menangis dan berpelukan. Sultan sudah berjanji menganggap mereka anaknya sendiri. Di depanmu, laut yang dijaga Portugis.
+**Narasi adegan 14 (2:17–2:27):** Yang tinggal mengantar berperahu, menangis dan berpelukan. Sultan sudah berjanji menganggap mereka anaknya sendiri. Di depanmu, laut yang dijaga Portugis.
 
 ```
 The viewer is Antonio Pigafetta: the hands and forearms in the foreground match the first-person panel of the Antonio Pigafetta reference image.
@@ -395,7 +395,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Yang pulang
 
-**Adegan 15 · Narasi (2:27–2:39):** Hampir sembilan bulan kemudian, Victoria tiba di Sanlúcar dengan delapan belas awak asal. Dulu, lebih dari dua ratus orang berangkat. Kamu salah satunya.
+**Narasi adegan 15 (2:27–2:39):** Hampir sembilan bulan kemudian, Victoria tiba di Sanlúcar dengan delapan belas awak asal. Dulu, lebih dari dua ratus orang berangkat. Kamu salah satunya.
 
 ```
 Wide shot at eye level from the water at dusk near the mouth of a broad river, a battered Spanish nao with patched, torn sails and a weed-streaked hull gliding in, a low Andalusian river-mouth town of whitewashed houses on the shore beyond, a 15th-century stone castle with square towers and a church bell tower rising above the roofs.
@@ -408,7 +408,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:39–2:51):** Trinidad tak pernah pulang; Portugis merebutnya. Menurut catatan Portugis, sultan mengaku menerima kalian karena takut. Di catatanmu, ia tetap raja yang tak pernah menunduk.
+**Narasi adegan 16 (2:39–2:51):** Trinidad tak pernah pulang; Portugis merebutnya. Menurut catatan Portugis, sultan mengaku menerima kalian karena takut. Di catatanmu, ia tetap raja yang tak pernah menunduk.
 
 ```
 The viewer is Antonio Pigafetta: the hands and forearms in the foreground match the first-person panel of the Antonio Pigafetta reference image.
@@ -518,9 +518,9 @@ Pengaturan: Custom, Instrumental. Buat 2 sampai 4 variasi per cue, crossfade 1 s
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Bau cengkih dan raja | 1–2 | 1:10 | Takjub, megah, hangat |
-| 2 · Selat dan lambung bocor | 3–4 | 1:10 | Waspada, tegang, lalu runtuh dan hening |
-| 3 · Jalan pulang | 5–6 | 0:55 | Perpisahan, reflektif |
+| 1: Bau cengkih dan raja | 1–2 | 1:10 | Takjub, megah, hangat |
+| 2: Selat dan lambung bocor | 3–4 | 1:10 | Waspada, tegang, lalu runtuh dan hening |
+| 3: Jalan pulang | 5–6 | 0:55 | Perpisahan, reflektif |
 
 **Cue 1**
 
@@ -578,7 +578,7 @@ Subtitle mengikuti kolom Narasi tanpa tag. Penanda waktu dan tempat di adegan 2,
 
 **Sumber:** Thomaz (2019), "O glossário malaio do cavaleiro Pigafetta", Abriu; Bausani (1960) via Wikipedia
 
-Pilihan kedua (pertanyaan): Kalau kamu Sultan Tidore, kamu pilih Spanyol, Portugis, atau tidak keduanya? · Sumber: -
+Pilihan kedua (pertanyaan): Kalau kamu Sultan Tidore, kamu pilih Spanyol, Portugis, atau tidak keduanya?, Sumber: -
 
 ## Judul, caption, dan hashtag
 
@@ -685,7 +685,7 @@ Teks jurnal Pigafetta dibaca lewat dua jalur yang dibuka langsung: terjemahan Bl
 | Sultan berpidato "pulau ini milik raja Spanyol" dengan kutipan langsung | (tidak dipakai) | Diperbaiki | Diganti parafrase "pulaunya bernama Kastilia" sesuai Philippine Diary Project |
 | Trinidad kemudian berangkat 6 April 1522 ke arah Pasifik, gagal, lalu direbut | (tidak dipakai) | Terverifikasi | Wikipedia Trinidad (ship); Google Arts & Culture (bertahan sampai April 1522) |
 | Serrão diracun di Ternate | (tidak dipakai) | Tidak ditemukan | Wikipedia Francisco Serrão ("mysteriously", satu teori); tidak dipakai |
-| Perjanjian Zaragoza 1529: Spanyol melepas klaim Maluku kepada Portugal dengan 350.000 dukat | (tidak dipakai) | Terverifikasi · 1 sumber | Wikipedia Treaty of Zaragoza; tidak dicari ulang di v2 karena tidak dipakai; disimpan untuk ide lanjutan |
+| Perjanjian Zaragoza 1529: Spanyol melepas klaim Maluku kepada Portugal dengan 350.000 dukat | (tidak dipakai) | Terverifikasi, 1 sumber | Wikipedia Treaty of Zaragoza; tidak dicari ulang di v2 karena tidak dipakai; disimpan untuk ide lanjutan |
 
 **Dramatisasi.** Pikiran dan perasaan Pigafetta, sensasi bau cengkih, kesan "seperti menimbang", lentera di palka, dan suasana meja tulis di epilog adalah dramatisasi yang tidak bertentangan dengan catatan. Ucapan sultan seluruhnya parafrase dari terjemahan jurnal. Hari dan jam untuk adegan 7 sampai 9 dipadatkan dari entri 11 November sampai awal Desember.
 
@@ -830,6 +830,6 @@ Semua gambar di bawah belum dilihat langsung oleh Claude (hanya halaman deskrips
 
 ## Ide cadangan
 
-- Sejarah · Tidore 1521 · POV penyelam Tidore yang dikirim sultan mencari lubang di lambung Trinidad; hook: "Kamu menahan napas setengah jam di bawah kapal asing, dan rajamu menunggu di atas." (ditolak: batin tokoh hampir seluruhnya rekaan)
-- Sejarah · Tidore–Ternate 1522 · POV awak Trinidad yang tinggal di Tidore sampai direbut Portugis; hook: "Kapalmu tertinggal, temanmu sudah pulang, dan armada Portugis terlihat di cakrawala." (ditolak untuk video ini: detail Tidore setelah Desember 1521 lebih tipis; cocok sebagai part 2)
-- Sejarah · Maluku 1529 · Daftar atau POV utusan di Perjanjian Zaragoza, ketika Maluku "dijual" 350.000 dukat tanpa orang Maluku ikut berunding; hook: "Kamu menandatangani nasib pulau yang tak pernah kamu lihat."
+- Sejarah, Tidore 1521, POV penyelam Tidore yang dikirim sultan mencari lubang di lambung Trinidad; hook: "Kamu menahan napas setengah jam di bawah kapal asing, dan rajamu menunggu di atas." (ditolak: batin tokoh hampir seluruhnya rekaan)
+- Sejarah, Tidore–Ternate 1522, POV awak Trinidad yang tinggal di Tidore sampai direbut Portugis; hook: "Kapalmu tertinggal, temanmu sudah pulang, dan armada Portugis terlihat di cakrawala." (ditolak untuk video ini: detail Tidore setelah Desember 1521 lebih tipis; cocok sebagai part 2)
+- Sejarah, Maluku 1529, Daftar atau POV utusan di Perjanjian Zaragoza, ketika Maluku "dijual" 350.000 dukat tanpa orang Maluku ikut berunding; hook: "Kamu menandatangani nasib pulau yang tak pernah kamu lihat."

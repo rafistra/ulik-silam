@@ -1,7 +1,7 @@
 // Tab Audio: SFX pustaka di tabel Efek suara (kartu cocok, pencarian, tombol Pakai) dan tombol Cek di cue musik.
 import React, { useState } from 'react';
 import { useData, kirim, toast, toastTulis, toastGalat } from '../data.jsx';
-import { DialogKonfirmasi } from '../ui.jsx';
+import { DialogKonfirmasi, Pisah, selaPisah } from '../ui.jsx';
 
 /** Kecocokan pustaka untuk semua baris Efek suara satu proyek. */
 export function useSfxPustaka(slug) {
@@ -71,9 +71,9 @@ export function PanelSfxPustaka({ data, sfx, cocok, adaBerkas }) {
         {daftar.map((x) => (
           <li key={x.id}>
             <div>
-              <b>{x.judul}</b> <span className="kecil redup">· cocok {Math.round(x.skor * 100)}%</span>
+              <b>{x.judul}</b><Pisah /><span className="kecil redup">cocok {Math.round(x.skor * 100)}%</span>
               <div className="kecil redup">
-                {[x.wilayah, x.dipakai_di.length ? `dipakai di ${x.dipakai_di.length} proyek` : null, x.dipakai_di.includes(data.slug) ? 'sudah dipakai proyek ini' : null].filter(Boolean).join(' · ')}
+                {[x.wilayah, x.dipakai_di.length ? `dipakai di ${x.dipakai_di.length} proyek` : null, x.dipakai_di.includes(data.slug) ? 'sudah dipakai proyek ini' : null].filter(Boolean).flatMap(selaPisah)}
               </div>
               {x.deskripsi && <div className="kecil">{x.deskripsi}</div>}
             </div>

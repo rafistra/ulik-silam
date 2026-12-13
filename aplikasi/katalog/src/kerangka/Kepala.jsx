@@ -5,6 +5,7 @@ import { useData, dengar, dengarGit, kirim, toast, toastGalat } from '../data.js
 import { Tautan, pergi } from '../rute.jsx';
 import { useKanal, TandaKanal } from '../kanal.jsx';
 import { menuAktif } from '../rute-dasar.js';
+import { Pisah } from '../ui.jsx';
 
 const MENU = [
   ['/', 'Beranda', 'beranda'],
@@ -257,10 +258,10 @@ function PilTugas({ buka, setBuka }) {
               {daftar.slice(0, 20).map((t) => (
                 <li key={t.id}>
                   <div>
-                    <b>{t.nama}</b> {t.slug && <span className="redup kecil">· {t.slug}</span>}
+                    <b>{t.nama}</b> {t.slug && <><Pisah /><span className="redup kecil">{t.slug}</span></>}
                     <div className="kecil">
-                      <span className={`status-tugas ${t.status}`}>{NAMA_STATUS[t.status]}</span> <span className="redup">· mulai {jam(t.mulai)}</span>
-                      {t.pesan && <span className="redup"> · {t.pesan}</span>}
+                      <span className={`status-tugas ${t.status}`}>{NAMA_STATUS[t.status]}</span><Pisah /><span className="redup">mulai {jam(t.mulai)}</span>
+                      {t.pesan && <span className="redup"><Pisah />{t.pesan}</span>}
                     </div>
                   </div>
                   <div className="aksi-tugas">

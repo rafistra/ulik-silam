@@ -1,6 +1,6 @@
 # Konsep Video POV: Pengikut Demang Lehman di Benteng Tabanio
 
-Oct 31, 2026 · @Rafi
+Oct 31, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Kamu, pemuda pendulang emas dari Pelaihari, ikut pasukan Kiai Demang Lehman mere
 | --- | --- |
 | Judul | POV: Kamu Pengikut Demang Lehman di Benteng Tabanio, 1859 |
 | Slug | pov-pengikut-demang-lehman-tabanio |
-| Versi | v3 · 2026-10-31 |
+| Versi | v3, 2026-10-31 |
 | Durasi | 3:00 maksimum, target ±2:50 (naskah ±2:35 + ±5 dtk elemen merek, total ±2:40) |
 | Rasio | 9:16 |
 | Platform | TikTok + YouTube Shorts |
@@ -40,25 +40,25 @@ Vektor detail dengan palet tanah yang hangat; hook dan adegan terakhir bercahaya
 
 **Tokoh berlembar karakter.** Pendulang Pelaihari ("kamu": adegan 1, 4, 6, 7, 11, 14), Utuh (adegan 2, 4, 6), Demang Lehman (adegan 3, 5, 10). Haji Buyasin tampil di 2 adegan (3 dan 8) dan cukup memakai deskripsi tetap di prompt.
 
-**Deskripsi tokoh baku · Pendulang Pelaihari**
+**Deskripsi tokoh baku: Pendulang Pelaihari**
 
 ```
 A young Banjar man of about 20 from Pelaihari, South Kalimantan, in 1859, a poor gold panner. Slim, wiry build, warm brown sun-darkened skin, oval face with high cheekbones, dark brown eyes under straight thick brows, broad nose, full lips, a small pale scar through the left eyebrow, short black hair mostly hidden. Head: a faded indigo plain cotton headcloth (laung) wrapped around the head and knotted at the back. Body: a loose long-sleeved collarless shirt of undyed coarse cotton, sleeves rolled to mid-forearm, stained with river mud. Waist: a brown-and-dark-red checked cotton sarong folded and tied short at the waist over knee-length dark brown cotton trousers. Barefoot. A small woven rattan pouch on a cord at the hip for gold dust; from Act 2 on he carries a plain wooden-shafted spear with an iron leaf-shaped blade. Carries himself with quiet, watchful caution, shoulders slightly hunched.
 ```
 
-**Tangan baku · semua babak** (pakaian "kamu" tidak berganti, jadi satu varian)
+**Tangan baku: semua babak** (pakaian "kamu" tidak berganti, jadi satu varian)
 
 ```
 Warm brown, sun-darkened young man's hands with calloused palms and short cracked nails with grit under them, a thin pale scar across the back of the right hand, a thin braided black cord on the left wrist, loose undyed coarse cotton sleeves rolled up to mid-forearm with frayed edges
 ```
 
-**Deskripsi tokoh baku · Utuh**
+**Deskripsi tokoh baku: Utuh**
 
 ```
 Utuh, a young Banjar man of about 19 from Pelaihari, South Kalimantan, in 1859, a gold panner and the viewer's closest friend. Short and stocky, warm brown skin, round cheerful face, wide dark eyes, thick eyebrows, a gap between his front teeth, a thin wispy moustache, black hair. Head: a faded rust-red plain cotton headcloth (laung) knotted at the front with the two ends sticking up. Body: a sleeveless loose vest of faded dark blue cotton, open over a bare chest. Waist: a plain brown cotton sarong hitched and tied above the knees over short black cotton trousers. Barefoot. In Act 1 a shallow round wooden gold pan (dulang) is tucked at his hip; from Act 2 on he carries a short parang in a plain wooden sheath at his waist instead. Restless and expressive, quick to laugh and to fidget with his hands.
 ```
 
-**Deskripsi tokoh baku · Demang Lehman** (wajah dari foto KITLV 1864, dibuat lebih muda; warna busana tafsir)
+**Deskripsi tokoh baku: Demang Lehman** (wajah dari foto KITLV 1864, dibuat lebih muda; warna busana tafsir)
 
 ```
 Kiai Demang Lehman (born Idis), a Banjar war leader of about 27, South Kalimantan, 1859, trusted aide and commander for Prince Hidayatullah; his face follows the only known photograph of him (1864), drawn about five years younger. Lean, wiry build of medium height with narrow shoulders, warm brown skin; a narrow face with prominent cheekbones and slightly hollow cheeks, large wide-set dark eyes under straight dark brows drawn slightly together, a broad flat nose, full lips held firmly closed, clean-shaven with no beard and no moustache; short black hair with a few loose strands falling to the neck below the headcloth. Head: a dark green cotton headcloth with a small faded pale print, wrapped around the head with one loose end hanging at the side. Body: a plain white collarless long-sleeved cotton shirt under a collarless dark green cotton jacket fastened down the front with a row of small round buttons; a thin plain cord around the neck. Waist: a wide undyed cotton sash holding a kris in a plain dark wooden sheath, over loose ankle-length cotton trousers with a small dotted print. Barefoot. Carries a long spear with a dark wooden shaft and a slim iron blade bound with a red cloth tassel. Calm, still and commanding, moves with economy and never hurries.
@@ -157,7 +157,7 @@ Buat tiga lembar karakter dulu dan simpan dengan nama tokohnya; lalu unggah lemb
 
 ### Lembar karakter
 
-**Lembar karakter · Pendulang Pelaihari**
+**Lembar karakter: Pendulang Pelaihari**
 
 ```
 Character reference sheet of Pendulang Pelaihari. A young Banjar man of about 20 from Pelaihari, South Kalimantan, in 1859, a poor gold panner. Slim, wiry build, warm brown sun-darkened skin, oval face with high cheekbones, dark brown eyes under straight thick brows, broad nose, full lips, a small pale scar through the left eyebrow, short black hair mostly hidden. Head: a faded indigo plain cotton headcloth (laung) wrapped around the head and knotted at the back. Body: a loose long-sleeved collarless shirt of undyed coarse cotton, sleeves rolled to mid-forearm, stained with river mud. Waist: a brown-and-dark-red checked cotton sarong folded and tied short at the waist over knee-length dark brown cotton trousers. Barefoot. A small woven rattan pouch on a cord at the hip for gold dust; from Act 2 on he carries a plain wooden-shafted spear with an iron leaf-shaped blade. Carries himself with quiet, watchful caution, shoulders slightly hunched.
@@ -169,7 +169,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Utuh**
+**Lembar karakter: Utuh**
 
 ```
 Character reference sheet of Utuh. Utuh, a young Banjar man of about 19 from Pelaihari, South Kalimantan, in 1859, a gold panner and the viewer's closest friend. Short and stocky, warm brown skin, round cheerful face, wide dark eyes, thick eyebrows, a gap between his front teeth, a thin wispy moustache, black hair. Head: a faded rust-red plain cotton headcloth (laung) knotted at the front with the two ends sticking up. Body: a sleeveless loose vest of faded dark blue cotton, open over a bare chest. Waist: a plain brown cotton sarong hitched and tied above the knees over short black cotton trousers. Barefoot. In Act 1 a shallow round wooden gold pan (dulang) is tucked at his hip; from Act 2 on he carries a short parang in a plain wooden sheath at his waist instead. Restless and expressive, quick to laugh and to fidget with his hands.
@@ -181,7 +181,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Demang Lehman**
+**Lembar karakter: Demang Lehman**
 
 ```
 Character reference sheet of Demang Lehman. Kiai Demang Lehman (born Idis), a Banjar war leader of about 27, South Kalimantan, 1859, trusted aide and commander for Prince Hidayatullah; his face follows the only known photograph of him (1864), drawn about five years younger. Lean, wiry build of medium height with narrow shoulders, warm brown skin; a narrow face with prominent cheekbones and slightly hollow cheeks, large wide-set dark eyes under straight dark brows drawn slightly together, a broad flat nose, full lips held firmly closed, clean-shaven with no beard and no moustache; short black hair with a few loose strands falling to the neck below the headcloth. Head: a dark green cotton headcloth with a small faded pale print, wrapped around the head with one loose end hanging at the side. Body: a plain white collarless long-sleeved cotton shirt under a collarless dark green cotton jacket fastened down the front with a row of small round buttons; a thin plain cord around the neck. Waist: a wide undyed cotton sash holding a kris in a plain dark wooden sheath, over loose ankle-length cotton trousers with a small dotted print. Barefoot. Carries a long spear with a dark wooden shaft and a slim iron blade bound with a red cloth tassel. Calm, still and commanding, moves with economy and never hurries.
@@ -196,7 +196,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Emas di Pelaihari
 
-**Adegan 1 · Narasi (0:00–0:11):** Butir emas pertama hari ini berkilau di dulangmu. Lalu seseorang berlari ke tepi sungai sambil berteriak. Perang sudah pecah di Martapura!
+**Narasi adegan 1 (0:00–0:11):** Butir emas pertama hari ini berkilau di dulangmu. Lalu seseorang berlari ke tepi sungai sambil berteriak. Perang sudah pecah di Martapura!
 
 ```
 The viewer is Pendulang Pelaihari: the hands and forearms in the foreground match the first-person panel of the Pendulang Pelaihari reference image.
@@ -210,7 +210,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:11–0:22):** Pos-pos Belanda di Martapura dan Pengaron diserang. Utuh, kawan mendulangmu, menatapmu lama. Kalian berdua tahu, tanah ini sudah lama diserahkan sultan kepada Belanda.
+**Narasi adegan 2 (0:11–0:22):** Pos-pos Belanda di Martapura dan Pengaron diserang. Utuh, kawan mendulangmu, menatapmu lama. Kalian berdua tahu, tanah ini sudah lama diserahkan sultan kepada Belanda.
 
 ```
 Same character as the Utuh reference image.
@@ -224,7 +224,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:22–0:34):** Tak lama kemudian, rombongan bersenjata lewat kampungmu. Di depan, Kiai Demang Lehman, orang kepercayaan Pangeran Hidayatullah. Di sampingnya Haji Buyasin dari Sabuhur, sebaya denganmu.
+**Narasi adegan 3 (0:22–0:34):** Tak lama kemudian, rombongan bersenjata lewat kampungmu. Di depan, Kiai Demang Lehman, orang kepercayaan Pangeran Hidayatullah. Di sampingnya Haji Buyasin dari Sabuhur, sebaya denganmu.
 
 ```
 Same character as the Demang Lehman reference image.
@@ -240,7 +240,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Merebut Tabanio
 
-**Adegan 4 · Narasi (0:34–0:43):** Kalian berjalan dari Pelaihari menuju pantai, menembus hutan. Dulangmu tertinggal di rumah. Di tanganmu kini sebatang tombak.
+**Narasi adegan 4 (0:34–0:43):** Kalian berjalan dari Pelaihari menuju pantai, menembus hutan. Dulangmu tertinggal di rumah. Di tanganmu kini sebatang tombak.
 
 ```
 The viewer is Pendulang Pelaihari: the hands and forearms in the foreground match the first-person panel of the Pendulang Pelaihari reference image.
@@ -255,7 +255,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:43–0:53):** Benteng Tabanio berdiri di muara sungai, empat bastionnya menjaga pantai. Kalian menyerbu temboknya. Kamu tak sempat menghitung berapa lama.
+**Narasi adegan 5 (0:43–0:53):** Benteng Tabanio berdiri di muara sungai, empat bastionnya menjaga pantai. Kalian menyerbu temboknya. Kamu tak sempat menghitung berapa lama.
 
 ```
 Same character as the Demang Lehman reference image.
@@ -268,7 +268,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:53–1:02):** Ketika semuanya reda, benteng itu milik kalian. Pemegang pos Belanda tak terlihat lagi. Utuh menepuk bahumu sambil tertawa.
+**Narasi adegan 6 (0:53–1:02):** Ketika semuanya reda, benteng itu milik kalian. Pemegang pos Belanda tak terlihat lagi. Utuh menepuk bahumu sambil tertawa.
 
 ```
 Same character as the Utuh reference image.
@@ -284,7 +284,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Kapal Bone
 
-**Adegan 7 · Narasi (1:02–1:11):** Berhari-hari kamu berjaga di atas tembok. Lalu suatu pagi, sebuah kapal muncul di cakrawala. Kapal perang Belanda, Bone.
+**Narasi adegan 7 (1:02–1:11):** Berhari-hari kamu berjaga di atas tembok. Lalu suatu pagi, sebuah kapal muncul di cakrawala. Kapal perang Belanda, Bone.
 
 ```
 The viewer is Pendulang Pelaihari: the hands and forearms in the foreground match the first-person panel of the Pendulang Pelaihari reference image.
@@ -298,7 +298,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:20):** Serdadu turun dari kapal dan menyerbu dari arah pantai. Haji Buyasin maju paling depan. Kalian menyusul di belakangnya!
+**Narasi adegan 8 (1:11–1:20):** Serdadu turun dari kapal dan menyerbu dari arah pantai. Haji Buyasin maju paling depan. Kalian menyusul di belakangnya!
 
 ```
 Medium-wide shot from slightly behind the defenders at the open fort gate, a beach with ship's boats pulled onto the sand, the warship anchored offshore under a hazy sky.
@@ -311,7 +311,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:20–1:28):** Serangan itu patah. Sembilan serdadu Belanda tewas, sisanya mundur. Untuk sesaat, kamu percaya kalian akan menang.
+**Narasi adegan 9 (1:20–1:28):** Serangan itu patah. Sembilan serdadu Belanda tewas, sisanya mundur. Untuk sesaat, kamu percaya kalian akan menang.
 
 ```
 Medium-wide shot from the top of the fort wall looking down to the beach in the afternoon, drifting gun smoke, the warship waiting offshore.
@@ -323,7 +323,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:28–1:39):** Tapi mereka kembali dengan kekuatan lebih besar. Meriam kapal menghujani tembok dari laut. Malam itu, Kiai Demang Lehman memerintahkan kalian keluar diam-diam.
+**Narasi adegan 10 (1:28–1:39):** Tapi mereka kembali dengan kekuatan lebih besar. Meriam kapal menghujani tembok dari laut. Malam itu, Kiai Demang Lehman memerintahkan kalian keluar diam-diam.
 
 ```
 Same character as the Demang Lehman reference image.
@@ -338,7 +338,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Gunung Lawak
 
-**Adegan 11 · Narasi (1:39–1:48):** Kalian merayap keluar lewat gelap. Tak satu pun tertinggal. Di belakangmu, benteng itu kembali ke tangan Belanda.
+**Narasi adegan 11 (1:39–1:48):** Kalian merayap keluar lewat gelap. Tak satu pun tertinggal. Di belakangmu, benteng itu kembali ke tangan Belanda.
 
 ```
 The viewer is Pendulang Pelaihari: the hands and forearms in the foreground match the first-person panel of the Pendulang Pelaihari reference image.
@@ -352,7 +352,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:48–1:57):** Kalian bertahan lagi di sebuah benteng di atas bukit, Gunung Lawak. Di setiap sudutnya, meriam menunggu musuh datang.
+**Narasi adegan 12 (1:48–1:57):** Kalian bertahan lagi di sebuah benteng di atas bukit, Gunung Lawak. Di setiap sudutnya, meriam menunggu musuh datang.
 
 ```
 Wide shot from a low angle, a defensive fort of earthworks and timber palisades on top of a forested hill, small cannons at its corners, a cloudy sky above.
@@ -364,7 +364,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:57–2:07):** Lalu Belanda datang dengan pasukan jauh lebih besar. Bukit itu bergemuruh sepanjang hari. Kalian terpaksa mundur sekali lagi.
+**Narasi adegan 13 (1:57–2:07):** Lalu Belanda datang dengan pasukan jauh lebih besar. Bukit itu bergemuruh sepanjang hari. Kalian terpaksa mundur sekali lagi.
 
 ```
 Wide shot from slightly above, a steep forested hillside thick with gun smoke in daylight, the palisaded hilltop fort at the top.
@@ -376,7 +376,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:07–2:16):** Utuh tidak ikut turun bukit bersamamu. Kamu bahkan tak sempat mengucapkan selamat tinggal...
+**Narasi adegan 14 (2:07–2:16):** Utuh tidak ikut turun bukit bersamamu. Kamu bahkan tak sempat mengucapkan selamat tinggal...
 
 ```
 Same character as the Pendulang Pelaihari reference image.
@@ -391,7 +391,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Jejak Bata
 
-**Adegan 15 · Narasi (2:16–2:25):** Perang ini masih berkobar bertahun-tahun kemudian. Benteng Tabanio kini tinggal sebidang tanah dan bekas parit, tempat ternak merumput.
+**Narasi adegan 15 (2:16–2:25):** Perang ini masih berkobar bertahun-tahun kemudian. Benteng Tabanio kini tinggal sebidang tanah dan bekas parit, tempat ternak merumput.
 
 ```
 Wide shot at eye level, present day, a flat uneven grassy field near a river mouth on the south coast of Kalimantan, a shallow grass-filled ditch tracing the outline of a large square, a few brown cows grazing, coconut palms and the sea beyond, a soft evening sky.
@@ -403,7 +403,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:25–2:35):** Bata-batanya diangkut warga, menjadi rumah, sumur, dan masjid. Tembok yang dulu kamu panjat... kini menjadi dinding tempat orang bersujud.
+**Narasi adegan 16 (2:25–2:35):** Bata-batanya diangkut warga, menjadi rumah, sumur, dan masjid. Tembok yang dulu kamu panjat... kini menjadi dinding tempat orang bersujud.
 
 ```
 Medium shot at eye level, present day, inside a simple village mosque at dusk, a wall of old dark-red bricks showing through patches of worn white plaster, warm sunset light streaming through a window onto green prayer mats.
@@ -501,9 +501,9 @@ Karakter: 325
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Sungai dan Tombak | 1–2 | 1:10 | Petikan lute Banjar yang tenang di sungai, lalu derap gelisah menuju benteng |
-| 2 · Kapal dan Bukit | 3–4 | 1:20 | Genderang perang dan gong berat, memuncak di Gunung Lawak, lalu runtuh menjadi petikan sendu |
-| 3 · Jejak Bata | 5 | 0:25 | Reflektif dan hangat, menutup ke kartu Ulikan |
+| 1: Sungai dan Tombak | 1–2 | 1:10 | Petikan lute Banjar yang tenang di sungai, lalu derap gelisah menuju benteng |
+| 2: Kapal dan Bukit | 3–4 | 1:20 | Genderang perang dan gong berat, memuncak di Gunung Lawak, lalu runtuh menjadi petikan sendu |
+| 3: Jejak Bata | 5 | 0:25 | Reflektif dan hangat, menutup ke kartu Ulikan |
 
 **Cue 1**
 
@@ -695,22 +695,22 @@ Konsep v1 disetujui pada 31 Oktober 2026; produksi dikerjakan dengan skill pov-p
 
 ## Sumber
 
-- [Tabanio, fort](https://www.atlasofmutualheritage.nl/page/7153/tabanio-fort) · Atlas of Mutual Heritage
-- [Benteng Tabanio](https://id.wikipedia.org/wiki/Benteng_Tabanio) · Wikipedia bahasa Indonesia
-- [Haji Buyasin](https://id.wikipedia.org/wiki/Haji_Buyasin) · Wikipedia bahasa Indonesia
-- [Demang Lehman](https://p2k.stekom.ac.id/ensiklopedia/Demang_Lehman) · Ensiklopedia (salinan Wikipedia, rujukan Van Rees 1865 dan Gazali Usman 1994)
-- [Sejarah Tanah Laut](https://v2.ppid.tanahlautkab.go.id/pages/sejarah-tanah-laut) · PPID Pemerintah Kabupaten Tanah Laut
-- [Memposisikan Pengelola Warisan Budaya dalam Pelestarian dan Pemanfaatan Situs Benteng Tabanio](https://karya.brin.go.id/19016/2/5_2%20tabanio.pdf) · Ida Bagus Putu Prajna Yogi, Naditira Widya 5(2), 2011
-- [Identifikasi Ekofak Moluska Bivalva dari Situs Benteng Tabanio](https://ejournal.brin.go.id/nw/article/view/4151/4086) · Restu Budi Sulistiyo dkk., Naditira Widya 16(1), 2022
-- [Hikayat Demang Lehman dan Pesan Terakhir Sebelum Dieksekusi di Tiang Gantung](https://www.goodnewsfromindonesia.id/2022/08/05/hikayat-demang-lehman-dan-pesan-terakhir-sebelum-dieksekusi-di-tiang-gantung) · Good News From Indonesia, 2022
+- [Tabanio, fort](https://www.atlasofmutualheritage.nl/page/7153/tabanio-fort), Atlas of Mutual Heritage
+- [Benteng Tabanio](https://id.wikipedia.org/wiki/Benteng_Tabanio), Wikipedia bahasa Indonesia
+- [Haji Buyasin](https://id.wikipedia.org/wiki/Haji_Buyasin), Wikipedia bahasa Indonesia
+- [Demang Lehman](https://p2k.stekom.ac.id/ensiklopedia/Demang_Lehman), Ensiklopedia (salinan Wikipedia, rujukan Van Rees 1865 dan Gazali Usman 1994)
+- [Sejarah Tanah Laut](https://v2.ppid.tanahlautkab.go.id/pages/sejarah-tanah-laut), PPID Pemerintah Kabupaten Tanah Laut
+- [Memposisikan Pengelola Warisan Budaya dalam Pelestarian dan Pemanfaatan Situs Benteng Tabanio](https://karya.brin.go.id/19016/2/5_2%20tabanio.pdf), Ida Bagus Putu Prajna Yogi, Naditira Widya 5(2), 2011
+- [Identifikasi Ekofak Moluska Bivalva dari Situs Benteng Tabanio](https://ejournal.brin.go.id/nw/article/view/4151/4086), Restu Budi Sulistiyo dkk., Naditira Widya 16(1), 2022
+- [Hikayat Demang Lehman dan Pesan Terakhir Sebelum Dieksekusi di Tiang Gantung](https://www.goodnewsfromindonesia.id/2022/08/05/hikayat-demang-lehman-dan-pesan-terakhir-sebelum-dieksekusi-di-tiang-gantung), Good News From Indonesia, 2022
 
 Sumber tambahan Tahap 2B:
 
-- [Misteri Kepala Demang Lehman, Disimpan di Belanda atau Hanya Mitos?](https://www.goodnewsfromindonesia.id/2025/07/08/misteri-kepala-demang-lehman-disimpan-di-belanda-atau-hanya-mitos) · Good News From Indonesia, 2025
-- [RSUD H. Boejasin Pelaihari Bertekad Tingkatkan Pelayanan](https://kalsel.antaranews.com/berita/297761/rsud-h-boejasin-pelaihari-bertekad-tingkatkan-pelayanan) · Antara Kalsel
-- [Laung](https://id.wikipedia.org/wiki/Laung) · Wikipedia bahasa Indonesia
-- [Map of the fort at Tabenjouw](https://www.atlasofmutualheritage.nl/page/7154/map-of-the-fort-at-tabenjouw) · Atlas of Mutual Heritage (Nationaal Archief)
-- [Flankeur der O. Indische Infanterie](https://www.rijksmuseum.nl/en/collection/object/Flankeur-der-OIndische-Infanterie--7f9ea036d7a71517e883fbaafa018f1c) · Rijksmuseum
+- [Misteri Kepala Demang Lehman, Disimpan di Belanda atau Hanya Mitos?](https://www.goodnewsfromindonesia.id/2025/07/08/misteri-kepala-demang-lehman-disimpan-di-belanda-atau-hanya-mitos), Good News From Indonesia, 2025
+- [RSUD H. Boejasin Pelaihari Bertekad Tingkatkan Pelayanan](https://kalsel.antaranews.com/berita/297761/rsud-h-boejasin-pelaihari-bertekad-tingkatkan-pelayanan), Antara Kalsel
+- [Laung](https://id.wikipedia.org/wiki/Laung), Wikipedia bahasa Indonesia
+- [Map of the fort at Tabenjouw](https://www.atlasofmutualheritage.nl/page/7154/map-of-the-fort-at-tabenjouw), Atlas of Mutual Heritage (Nationaal Archief)
+- [Flankeur der O. Indische Infanterie](https://www.rijksmuseum.nl/en/collection/object/Flankeur-der-OIndische-Infanterie--7f9ea036d7a71517e883fbaafa018f1c), Rijksmuseum
 
 ## Ide cadangan
 

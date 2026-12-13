@@ -1,6 +1,6 @@
 # Konsep Video POV: Kuyang di Malam Persalinan
 
-Nov 28, 2026 · @Rafi
+Nov 28, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Seorang suami muda di kampung tepi sungai Banjar berjaga semalaman saat istrinya
 | --- | --- |
 | Judul | POV: Kamu Berjaga dari Kuyang di Malam Istrimu Melahirkan |
 | Slug | pov-kuyang-malam-persalinan |
-| Versi | v1 · 2026-11-28 |
+| Versi | v1, 2026-11-28 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -165,7 +165,7 @@ Buat ketiga lembar karakter dulu dalam satu percakapan Gemini. Setelah itu, ungg
 
 ### Lembar karakter
 
-**Lembar karakter · Suami**
+**Lembar karakter: Suami**
 
 ```
 Character reference sheet of Suami.
@@ -178,7 +178,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Nini Jumantan**
+**Lembar karakter: Nini Jumantan**
 
 ```
 Character reference sheet of Nini Jumantan.
@@ -191,7 +191,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Kuyang**
+**Lembar karakter: Kuyang**
 
 ```
 Character reference sheet of Kuyang.
@@ -206,7 +206,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Senja
 
-**Adegan 1 · Narasi (0:00–0:13):** Malam ini, istrimu akan melahirkan anak pertamamu. Nini Jumantan, bidan kampung, menaruh segulung tali ijuk di tanganmu. Katanya, jangan ada satu sudut rumah pun yang terbuka.
+**Narasi adegan 1 (0:00–0:13):** Malam ini, istrimu akan melahirkan anak pertamamu. Nini Jumantan, bidan kampung, menaruh segulung tali ijuk di tanganmu. Katanya, jangan ada satu sudut rumah pun yang terbuka.
 
 ```
 Same character as the Nini Jumantan reference image.
@@ -221,7 +221,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:13–0:25):** Ia menaruh bawang merah tunggal di dekat kepala istrimu. Lalu membaca doa pelan di setiap sudut bilik. Bukan untuk bersalin, katanya. Untuk yang datang menunggu.
+**Narasi adegan 2 (0:13–0:25):** Ia menaruh bawang merah tunggal di dekat kepala istrimu. Lalu membaca doa pelan di setiap sudut bilik. Bukan untuk bersalin, katanya. Untuk yang datang menunggu.
 
 ```
 Same character as the Nini Jumantan reference image.
@@ -235,7 +235,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:25–0:37):** Kamu memanjat, membentangkan ijuk mengelilingi rumah, tepat di bawah atap. Tanganmu gemetar. Semua orang kampung tahu apa yang datang di malam seperti ini. Kuyang.
+**Narasi adegan 3 (0:25–0:37):** Kamu memanjat, membentangkan ijuk mengelilingi rumah, tepat di bawah atap. Tanganmu gemetar. Semua orang kampung tahu apa yang datang di malam seperti ini. Kuyang.
 
 ```
 The viewer is Suami: the hands and forearms in the foreground match the first-person panel of the Suami reference image.
@@ -251,7 +251,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Tanda
 
-**Adegan 4 · Narasi (0:37–0:47):** Malam turun, dan kamu menyalakan pelita. Dari balik kelambu, istrimu merintih menahan sakit. Nini Jumantan menggenggam tangannya, tenang sekali.
+**Narasi adegan 4 (0:37–0:47):** Malam turun, dan kamu menyalakan pelita. Dari balik kelambu, istrimu merintih menahan sakit. Nini Jumantan menggenggam tangannya, tenang sekali.
 
 ```
 Same character as the Suami reference image.
@@ -266,7 +266,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:47–0:56):** Lalu kamu melihatnya. Cahaya merah kecil, di seberang sungai. Bukan pelita. Pelita tidak melayang di atas pucuk pohon.
+**Narasi adegan 5 (0:47–0:56):** Lalu kamu melihatnya. Cahaya merah kecil, di seberang sungai. Bukan pelita. Pelita tidak melayang di atas pucuk pohon.
 
 ```
 The viewer is Suami: the hands and forearms in the foreground match the first-person panel of the Suami reference image.
@@ -280,7 +280,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:56–1:06):** Dari arah hutan, terdengar bunyi kerincing. Seperti gelang yang diguncang pelan. Nini Jumantan berhenti bicara. Ia hanya berkata, tutup jendela.
+**Narasi adegan 6 (0:56–1:06):** Dari arah hutan, terdengar bunyi kerincing. Seperti gelang yang diguncang pelan. Nini Jumantan berhenti bicara. Ia hanya berkata, tutup jendela.
 
 ```
 Same character as the Nini Jumantan reference image.
@@ -296,7 +296,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Kelahiran
 
-**Adegan 7 · Narasi (1:06–1:16):** Kamu menutup jendela rapat-rapat. Lalu di atas kepalamu, atap berderak. Pelan... seperti ada yang berjalan, mencari celah.
+**Narasi adegan 7 (1:06–1:16):** Kamu menutup jendela rapat-rapat. Lalu di atas kepalamu, atap berderak. Pelan... seperti ada yang berjalan, mencari celah.
 
 ```
 The viewer is Suami: the hands and forearms in the foreground match the first-person panel of the Suami reference image.
@@ -310,7 +310,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:16–1:25):** Istrimu menjerit. Nini Jumantan menyuruhmu tetap di luar bilik. Kamu berdiri di sana, menghitung setiap derak di atap.
+**Narasi adegan 8 (1:16–1:25):** Istrimu menjerit. Nini Jumantan menyuruhmu tetap di luar bilik. Kamu berdiri di sana, menghitung setiap derak di atap.
 
 ```
 Same character as the Suami reference image.
@@ -324,7 +324,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:25–1:32):** Lalu tangis bayi pecah. Anakmu. Dan derak di atap berhenti.
+**Narasi adegan 9 (1:25–1:32):** Lalu tangis bayi pecah. Anakmu. Dan derak di atap berhenti.
 
 ```
 Same character as the Nini Jumantan reference image.
@@ -341,7 +341,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Celah
 
-**Adegan 10 · Narasi (1:32–1:41):** Nini Jumantan membedong bayimu rapat-rapat. Lalu membaringkannya di ayunan berlapis kain kuning. Ayunan yang kamu gantung sendiri kemarin sore.
+**Narasi adegan 10 (1:32–1:41):** Nini Jumantan membedong bayimu rapat-rapat. Lalu membaringkannya di ayunan berlapis kain kuning. Ayunan yang kamu gantung sendiri kemarin sore.
 
 ```
 Same character as the Nini Jumantan reference image.
@@ -355,7 +355,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:41–1:50):** Kamu memegang tali ayunan itu. Halus. Licin. Ini bukan ijuk. Ini tali biasa. Kamu lupa menggantinya.
+**Narasi adegan 11 (1:41–1:50):** Kamu memegang tali ayunan itu. Halus. Licin. Ini bukan ijuk. Ini tali biasa. Kamu lupa menggantinya.
 
 ```
 The viewer is Suami: the hands and forearms in the foreground match the first-person panel of the Suami reference image.
@@ -369,7 +369,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:50–2:00):** Kamu mengurai sisa ijuk dengan tangan gemetar. Dan di celah atap, tepat di atas ayunan... seuntai rambut panjang turun perlahan.
+**Narasi adegan 12 (1:50–2:00):** Kamu mengurai sisa ijuk dengan tangan gemetar. Dan di celah atap, tepat di atas ayunan... seuntai rambut panjang turun perlahan.
 
 ```
 The viewer is Suami: the hands and forearms in the foreground match the first-person panel of the Suami reference image.
@@ -385,7 +385,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Usir
 
-**Adegan 13 · Narasi (2:00–2:10):** Nini Jumantan berdiri menghadap atap. Bibirnya membaca ayat suci, cepat dan keras. Kamu melilitkan ijuk terakhir ke tali ayunan.
+**Narasi adegan 13 (2:00–2:10):** Nini Jumantan berdiri menghadap atap. Bibirnya membaca ayat suci, cepat dan keras. Kamu melilitkan ijuk terakhir ke tali ayunan.
 
 ```
 Same character as the Nini Jumantan reference image.
@@ -400,7 +400,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:10–2:20):** Rambut itu tertarik ke atas. Dari celah dinding, kamu melihat cahaya merah menjauh di atas sungai... lalu hilang.
+**Narasi adegan 14 (2:10–2:20):** Rambut itu tertarik ke atas. Dari celah dinding, kamu melihat cahaya merah menjauh di atas sungai... lalu hilang.
 
 ```
 The viewer is Suami: the hands and forearms in the foreground match the first-person panel of the Suami reference image.
@@ -416,7 +416,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Subuh
 
-**Adegan 15 · Narasi (2:20–2:28):** Menjelang subuh, semua tertidur. Istrimu. Anakmu. Bahkan Nini Jumantan. Kamu bersandar di tiang ayunan. Akhirnya.
+**Narasi adegan 15 (2:20–2:28):** Menjelang subuh, semua tertidur. Istrimu. Anakmu. Bahkan Nini Jumantan. Kamu bersandar di tiang ayunan. Akhirnya.
 
 ```
 Same character as the Suami reference image.
@@ -431,7 +431,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:28–2:39):** Sesuatu menetes di punggung tanganmu. Di tali ayunan, terselip sehelai rambut panjang. Basah. Ijuk menahannya masuk... tapi tidak menyuruhnya pergi.
+**Narasi adegan 16 (2:28–2:39):** Sesuatu menetes di punggung tanganmu. Di tali ayunan, terselip sehelai rambut panjang. Basah. Ijuk menahannya masuk... tapi tidak menyuruhnya pergi.
 
 ```
 The viewer is Suami: the hands and forearms in the foreground match the first-person panel of the Suami reference image.
@@ -445,7 +445,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:39–2:41):** Kamu menoleh ke belakang.
+**Narasi adegan 17 (2:39–2:41):** Kamu menoleh ke belakang.
 
 ```
 Same character as the Kuyang reference image.
@@ -556,9 +556,9 @@ Karakter: 396
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Senja dan tanda | 1–2 | 1:15 | Sunyi yang menunggu, mengencang pelan saat cahaya merah dan kerincing muncul |
-| 2 · Derak dan celah | 3–4 | 1:00 | Detak berat dan kayu berderit, putus sesaat di tangis bayi, lalu kembali lebih dingin |
-| 3 · Usir dan subuh | 5–6 | 0:50 | Puncak gaduh, runtuh menjadi tenang yang palsu, berhenti mati sebelum adegan 17 |
+| 1: Senja dan tanda | 1–2 | 1:15 | Sunyi yang menunggu, mengencang pelan saat cahaya merah dan kerincing muncul |
+| 2: Derak dan celah | 3–4 | 1:00 | Detak berat dan kayu berderit, putus sesaat di tangis bayi, lalu kembali lebih dingin |
+| 3: Usir dan subuh | 5–6 | 0:50 | Puncak gaduh, runtuh menjadi tenang yang palsu, berhenti mati sebelum adegan 17 |
 
 Warna bunyi diambil dari panting dan gamelan Banjar yang sekuler (panting pengiring Japin; gamelan berlaras salendro), tanpa meniru gending tertentu, musik balian, atau topeng manyanggar yang terkait ritual. Pengaturan: Custom, Instrumental. Buat 2 sampai 4 variasi per cue, crossfade 1 sampai 2 detik di pergantian babak. Turunkan musik hampir ke nol di adegan 9, dan potong habis (bukan dipudarkan) satu detik sebelum adegan 17. Cek lisensi paket Suno sebelum monetisasi.
 

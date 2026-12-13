@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Pengepak Uang ORI di Malang, 1946 |
 | Slug | pov-pencetak-ori-kendalpayak |
-| Versi | v2 · 2026-11-07 |
+| Versi | v2, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Kendalpayak, Malang |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,15 +39,15 @@
 
 **Bidikan B (sorotan):** adegan lainnya. "Kamu" tidak tampil di bidikan B kecuali adegan 5 (versi muda dari belakang, tanpa wajah, tidak memakai lembar karakter).
 
-**Deskripsi tokoh baku · Pengepak Uang**
+**Deskripsi tokoh baku: Pengepak Uang**
 
 Pengepak Uang, a fictional Javanese printing-house worker of about forty in 1946, from Kendalpayak near Malang, East Java. Lean, wiry build, warm medium-brown skin, an oval face with high cheekbones, deep-set dark brown eyes, thick straight brows, a broad nose, thin lips, clean-shaven, short black hair greying at the temples. Wears a plain black velvet peci cap; a faded off-white collarless cotton shirt with sleeves rolled to just below the elbow; loose dark-brown cotton trousers held by a plain cloth belt; simple worn leather sandals. A thin pale scar across the back of the left hand and faint blue-grey ink stains in the finger creases. A short pencil tucked behind the right ear. No jewelry. Moves with quick, careful hands and the slight forward stoop of someone who has leaned over printing machines for twenty years.
 
-**Deskripsi tokoh baku · Yu Sarni**
+**Deskripsi tokoh baku: Yu Sarni**
 
 Yu Sarni, a fictional Javanese woman packer of about thirty-five in 1946, from a village near Kendalpayak, Malang. Small, sturdy build, warm brown skin, a round face with a broad forehead, lively dark eyes with fine laugh lines, thin arched brows, a small flat nose, full lips; black hair pulled back into a simple low konde bun held by one plain iron hairpin, a few loose strands at the temples. Wears a plain faded sky-blue cotton kebaya reaching the hips, fastened at the front with two small safety pins; a hand-woven lurik kain wrapped around the hips to the ankles: dark brown cotton with narrow cream and rust-red vertical stripes; a narrow plain dark-green cloth sash at the waist; barefoot. Small plain brass stud earrings, no other jewelry; a coil of rough hemp twine often looped over her left wrist. Brisk, practical movements, chin slightly raised, quick sideways glances.
 
-**Tangan baku · Babak 1–6** (disalin persis ke setiap prompt bidikan A)
+**Tangan baku babak 1–6** (disalin persis ke setiap prompt bidikan A)
 
 Lean medium-brown Javanese man's hands of about forty with broad knuckles, short clean nails, faint blue-grey ink stains in the finger creases and a thin pale scar across the back of the left hand, sleeves of a faded off-white collarless cotton shirt rolled to just below the elbow, bare wrists, no rings or jewelry.
 
@@ -133,7 +133,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama tokohnya. Ungga
 
 ### Lembar karakter
 
-**Lembar karakter · Pengepak Uang**
+**Lembar karakter: Pengepak Uang**
 
 ```
 Character reference sheet of Pengepak Uang.
@@ -146,7 +146,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Yu Sarni**
+**Lembar karakter: Yu Sarni**
 
 ```
 Character reference sheet of Yu Sarni.
@@ -162,7 +162,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Malam di Kendalpayak
 
-**Adegan 1 · Narasi (0:00–0:10):** Pabrik ini berawal dari biji kopi. Malam ini, kamu mengepak uang negara yang belum diakui Belanda... ke dalam besek.
+**Narasi adegan 1 (0:00–0:10):** Pabrik ini berawal dari biji kopi. Malam ini, kamu mengepak uang negara yang belum diakui Belanda... ke dalam besek.
 
 ```
 Same character as the Yu Sarni reference image.
@@ -178,7 +178,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:21):** Ikat demi ikat, lembar biru dan hijau. Yu Sarni memasukkan besek ke karung goni. Karung ini akan naik kereta ke seluruh Jawa.
+**Narasi adegan 2 (0:10–0:21):** Ikat demi ikat, lembar biru dan hijau. Yu Sarni memasukkan besek ke karung goni. Karung ini akan naik kereta ke seluruh Jawa.
 
 ```
 Same character as the Yu Sarni reference image.
@@ -192,7 +192,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:21–0:29):** Gerbang pabrik dijaga ketat sampai pagi. Padahal dulu, mesin-mesin di belakangmu mencetak karcis.
+**Narasi adegan 3 (0:21–0:29):** Gerbang pabrik dijaga ketat sampai pagi. Padahal dulu, mesin-mesin di belakangmu mencetak karcis.
 
 ```
 Wide shot at eye level of a factory gate at night, a long low brick-and-plaster factory building behind it with tall lit windows and a brick chimney against a dark starless sky, narrow steam-tram rails running through the gate into the factory yard.
@@ -207,7 +207,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Dari biji kopi
 
-**Adegan 4 · Narasi (0:29–0:42):** Kenapa uang republik dicetak di pabrik yang lahir dari kopi? Tahun 1901, dua orang Belanda mendirikan usaha sangrai kopi di Malang. Lalu datang bungkus kertas, dan kaleng.
+**Narasi adegan 4 (0:29–0:42):** Kenapa uang republik dicetak di pabrik yang lahir dari kopi? Tahun 1901, dua orang Belanda mendirikan usaha sangrai kopi di Malang. Lalu datang bungkus kertas, dan kaleng.
 
 ```
 Medium-wide shot from a slightly high angle inside a simple coffee-roasting shed in 1901, open timber roof, smoke drifting through sunbeams.
@@ -220,7 +220,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:42–0:51):** Tahun 1918, lahirlah NIMEF, pabrik kemasan. Kamu bekerja di sini sejak muda, mencetak kotak karton dan kartu nama.
+**Narasi adegan 5 (0:42–0:51):** Tahun 1918, lahirlah NIMEF, pabrik kemasan. Kamu bekerja di sini sejak muda, mencetak kotak karton dan kartu nama.
 
 ```
 Wide shot at eye level of a large factory printing hall in the 1920s, high windows, rows of heavy machines, some driven by electric motors through leather belts.
@@ -233,7 +233,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:51–1:01):** Lalu Jepang datang, dan pabrik ini dipakai membuat bahan peledak. Jepang kalah. Mesin-mesin ini mendapat tugas yang lebih berbahaya.
+**Narasi adegan 6 (0:51–1:01):** Lalu Jepang datang, dan pabrik ini dipakai membuat bahan peledak. Jepang kalah. Mesin-mesin ini mendapat tugas yang lebih berbahaya.
 
 ```
 Medium-wide shot from a low angle inside the same printing hall during the Japanese occupation, now dim and dusty, a large press in the corner covered with a grey dust sheet.
@@ -248,7 +248,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Uang dari sisa-sisa
 
-**Adegan 7 · Narasi (1:01–1:11):** Uang butuh kertas, dan pabrik kertas Padalarang hampir jatuh ke tangan Belanda. Sebuah mesin pembuat kertas dilarikan dari sana.
+**Narasi adegan 7 (1:01–1:11):** Uang butuh kertas, dan pabrik kertas Padalarang hampir jatuh ke tangan Belanda. Sebuah mesin pembuat kertas dilarikan dari sana.
 
 ```
 Wide shot at eye level of a small railway yard at night beside a paper mill, steam drifting from a distant locomotive.
@@ -261,7 +261,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:20):** Bahan kimianya datang dari Jakarta, dan dari laboratorium pabrik gula. Uang republik dirakit dari sisa-sisa pabrik kolonial.
+**Narasi adegan 8 (1:11–1:20):** Bahan kimianya datang dari Jakarta, dan dari laboratorium pabrik gula. Uang republik dirakit dari sisa-sisa pabrik kolonial.
 
 ```
 The viewer is Pengepak Uang: the hands and forearms in the foreground match the first-person panel of the Pengepak Uang reference image.
@@ -274,7 +274,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:20–1:31):** Kamu mengangkat selembar ke arah lampu. Tanda tangannya milik Maramis, menteri yang sudah lama diganti. Uangnya siap. Yang ditunggu tinggal satu aba-aba.
+**Narasi adegan 9 (1:20–1:31):** Kamu mengangkat selembar ke arah lampu. Tanda tangannya milik Maramis, menteri yang sudah lama diganti. Uangnya siap. Yang ditunggu tinggal satu aba-aba.
 
 ```
 The viewer is Pengepak Uang: the hands and forearms in the foreground match the first-person panel of the Pengepak Uang reference image.
@@ -289,7 +289,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Siaran pukul delapan
 
-**Adegan 10 · Narasi (1:31–1:40):** Pukul delapan malam, pabrik mendadak sunyi. Semua orang merapat ke satu radio. Yu Sarni masih memegang tali besek.
+**Narasi adegan 10 (1:31–1:40):** Pukul delapan malam, pabrik mendadak sunyi. Semua orang merapat ke satu radio. Yu Sarni masih memegang tali besek.
 
 ```
 Same character as the Yu Sarni reference image.
@@ -303,7 +303,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:40–1:51):** Dari RRI Yogyakarta, Wakil Presiden Hatta berbicara. "Besok tanggal 30 Oktober 1946 adalah suatu hari yang mengandung sejarah bagi tanah air kita."
+**Narasi adegan 11 (1:40–1:51):** Dari RRI Yogyakarta, Wakil Presiden Hatta berbicara. "Besok tanggal 30 Oktober 1946 adalah suatu hari yang mengandung sejarah bagi tanah air kita."
 
 ```
 Same character as the Yu Sarni reference image.
@@ -317,7 +317,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:51–2:04):** Uang Jepang dan Javasche Bank tak berlaku lagi mulai tengah malam. "Sejak mulai besok kita akan berbelanja dengan uang kita sendiri." Tengah malam tinggal empat jam.
+**Narasi adegan 12 (1:51–2:04):** Uang Jepang dan Javasche Bank tak berlaku lagi mulai tengah malam. "Sejak mulai besok kita akan berbelanja dengan uang kita sendiri." Tengah malam tinggal empat jam.
 
 ```
 The viewer is Pengepak Uang: the hands and forearms in the foreground match the first-person panel of the Pengepak Uang reference image.
@@ -332,7 +332,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Pagi pertama
 
-**Adegan 13 · Narasi (2:04–2:15):** Pagi itu, lima puluh rupiah uang Jepang hanya bernilai satu rupiah ORI. Sepuluh rupiah ORI disamakan dengan lima gram emas murni.
+**Narasi adegan 13 (2:04–2:15):** Pagi itu, lima puluh rupiah uang Jepang hanya bernilai satu rupiah ORI. Sepuluh rupiah ORI disamakan dengan lima gram emas murni.
 
 ```
 Medium shot at eye level in front of a post-office exchange counter in Malang on an early morning, a long queue of people under a deep tiled veranda, low sun slanting across the floor tiles.
@@ -345,7 +345,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:15–2:26):** Kamu menggenggam satu rupiah, jatah awal setiap penduduk. Uang pertama dari negaramu sendiri. Tapi Belanda belum melepaskan Jawa.
+**Narasi adegan 14 (2:15–2:26):** Kamu menggenggam satu rupiah, jatah awal setiap penduduk. Uang pertama dari negaramu sendiri. Tapi Belanda belum melepaskan Jawa.
 
 ```
 The viewer is Pengepak Uang: the hands and forearms in the foreground match the first-person panel of the Pengepak Uang reference image.
@@ -360,7 +360,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Api di Kendalpayak
 
-**Adegan 15 · Narasi (2:26–2:37):** Hampir sembilan bulan kemudian, pabrik ini dibakar oleh pihak republik sendiri. Agresi Militer Belanda dimulai. Uang dan barang berharga diangkut ke Yogyakarta.
+**Narasi adegan 15 (2:26–2:37):** Hampir sembilan bulan kemudian, pabrik ini dibakar oleh pihak republik sendiri. Agresi Militer Belanda dimulai. Uang dan barang berharga diangkut ke Yogyakarta.
 
 ```
 Wide shot from a slightly low angle in the factory yard at night, the dark factory building behind, an old open-backed truck with its headlamps dimmed.
@@ -373,7 +373,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:37–2:49):** Lalu api dinyalakan. Pabrik yang berawal dari biji kopi... tinggal bara. Tapi uangnya sudah beredar dari tangan ke tangan. Dan itu, tak ikut terbakar.
+**Narasi adegan 16 (2:37–2:49):** Lalu api dinyalakan. Pabrik yang berawal dari biji kopi... tinggal bara. Tapi uangnya sudah beredar dari tangan ke tangan. Dan itu, tak ikut terbakar.
 
 ```
 Same character as the Yu Sarni reference image.
@@ -480,9 +480,9 @@ Karakter: 376
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Rahasia pabrik | 1–3 | 1:40 | Tegang, rahasia, berirama mesin, sempat hangat di kilas balik |
-| 2 · Siaran dan pagi | 4–5 | 1:00 | Hening menahan napas, lalu harapan yang haru |
-| 3 · Bara | 6 | 0:30 | Elegi tegar, menutup |
+| 1: Rahasia pabrik | 1–3 | 1:40 | Tegang, rahasia, berirama mesin, sempat hangat di kilas balik |
+| 2: Siaran dan pagi | 4–5 | 1:00 | Hening menahan napas, lalu harapan yang haru |
+| 3: Bara | 6 | 0:30 | Elegi tegar, menutup |
 
 **Cue 1**
 
@@ -684,16 +684,16 @@ Gambar di daftar ini belum dilihat Claude; halamannya sudah dibuka. Rafi perlu m
 | Tokoh/benda | Koleksi dan nomor | URL | Unsur yang diambil | Kalimat pembatas untuk prompt |
 | --- | --- | --- | --- | --- |
 | Uang ORI Rp1 (adegan 1, 9, 14) | National Numismatic Collection, Smithsonian; Commons "IND-17-Republik Indonesia-1 Rupiah (1945).jpg" | https://download.osmand.net/wiki/File:IND-17-Republik_Indonesia-1_Rupiah_(1945).jpg | Warna biru keabuan dan hijau, letak potret oval, sawah dan gunung berapi | Use the uploaded banknote photo only as a reference for colour and layout; keep all markings blurred and illegible. |
-| Uang ORI Rp10 dan Rp100 (adegan 1, 2, 9) | Numisquare P-19 dan P-20; abanknote.com P-20 | https://www.numisquare.com/10-rupiah-ori-i-1945-1308118820.html?lang=en · https://numisquare.com/100-rupiah-1945-6348287400.html?lang=en · https://www.abanknote.com/banknote/indonesia/100/rupiah/1945/9665 | Warna teal dan biru-hijau, bingkai guilloche, keris dan golok di Rp100 | Use the uploaded banknote photos only as a reference for colour and ornament; keep all markings blurred and illegible. |
+| Uang ORI Rp10 dan Rp100 (adegan 1, 2, 9) | Numisquare P-19 dan P-20; abanknote.com P-20 | https://www.numisquare.com/10-rupiah-ori-i-1945-1308118820.html?lang=en, https://numisquare.com/100-rupiah-1945-6348287400.html?lang=en, https://www.abanknote.com/banknote/indonesia/100/rupiah/1945/9665 | Warna teal dan biru-hijau, bingkai guilloche, keris dan golok di Rp100 | Use the uploaded banknote photos only as a reference for colour and ornament; keep all markings blurred and illegible. |
 | Yu Sarni dan pekerja perempuan (lembar karakter, adegan 2, 10) | Tropenmuseum/Wereldmuseum, "Women working at the NIMEF factory in Bandung", 1947/1952 (kemungkinan nomor 60012095) | https://artsandculture.google.com/asset/women-working-at-the-nimef-factory-in-bandung/_gHZRObNAXXC9Q | Pakaian kerja perempuan di pabrik NIMEF, meja kerja | If an archival photo of women workers at a NIMEF factory is uploaded, use it only as a reference for the working women's everyday clothing, not for faces, poses or art style. |
 | Pekerja dan aula pabrik (adegan 1, 2, 5) | Media Keuangan Okt 2020, hlm. 20–21, "Aktivitas pekerja di pabrik NIMEF" (foto Historia) | https://jdih.kemenkeu.go.id/api/download/d29da548-0d53-4c1c-b7c3-3228f54b9176/media-keuangan-edisi-oktober-2020.pdf | Pakaian pekerja pria, susunan meja dan mesin | Use the uploaded photo only as a reference for the workers' clothing and the factory interior, not for faces or art style. |
 | Bangunan pabrik NIMEF Malang (adegan 3, 14, 15, 16) | Media Keuangan Okt 2020, hlm. 22–23, "Pabrik NIMEF di Malang" (foto Historia); Katadata, "Pabrik percetakan NIMEF pertama di Malang" (kredit Wikimedia Commons/Tropenmuseum) | https://katadata.co.id/amp/ekonopedia/sejarah-ekonomi/62a7b84e20ccb/melacak-jejak-fisik-oeang-republik-indonesia-berawal-dari-pabrik-kopi | Bentuk bangunan, atap, jendela, cerobong bila ada | Use the uploaded photo only as a reference for the factory building's shape, roof and windows, not for the time of day or art style. |
-| Penjaga republik (adegan 3) | Royal Asiatic Society, Photo.31/026 "Republican Army Sentry", sekitar 1946; ANRI, Inventaris Arsip Foto IPPHOS 1945–1950 no. 100–101 (anggota TRI berjaga, Mei 1946) | https://royalasiaticcollections.org/photo-31-026-republican-army-sentry/ · https://anri.go.id/download/daftar-arsip-foto-ipphos-19451950-1586220441 | Pakaian seadanya, penutup kepala, senapan | Use the uploaded photo only as a reference for the guards' clothing, headgear and rifles, not for faces or poses. |
+| Penjaga republik (adegan 3) | Royal Asiatic Society, Photo.31/026 "Republican Army Sentry", sekitar 1946; ANRI, Inventaris Arsip Foto IPPHOS 1945–1950 no. 100–101 (anggota TRI berjaga, Mei 1946) | https://royalasiaticcollections.org/photo-31-026-republican-army-sentry/, https://anri.go.id/download/daftar-arsip-foto-ipphos-19451950-1586220441 | Pakaian seadanya, penutup kepala, senapan | Use the uploaded photo only as a reference for the guards' clothing, headgear and rifles, not for faces or poses. |
 | Serdadu Jepang dan TRI di Malang (adegan 3, 6) | ANRI, Inventaris Arsip Foto IPPHOS 1945–1950 no. 94–97 (penyerahan senjata dan keberangkatan tentara Jepang di Malang, 28 April 1946) | https://anri.go.id/download/daftar-arsip-foto-ipphos-19451950-1586220441 | Seragam dan topi lapangan Jepang, pakaian TRI di Malang 1946 | Use the uploaded photo only as a reference for the uniforms and caps, not for faces, poses or setting. |
-| Topi dan seragam serdadu Jepang (adegan 6) | IWM, objek 30092951 (topi lapangan Type 98); Museum Nasional Singapura 2014-01058 (seragam prajurit) | https://www.iwm.org.uk/collections/item/object/30092951 · https://www.roots.gov.sg/Collection-Landing/listing/1264631 | Warna khaki, bentuk topi dan bintang kuning, potongan seragam | Use the uploaded museum photos only as a reference for the cap and uniform, not for the pose or art style. |
+| Topi dan seragam serdadu Jepang (adegan 6) | IWM, objek 30092951 (topi lapangan Type 98); Museum Nasional Singapura 2014-01058 (seragam prajurit) | https://www.iwm.org.uk/collections/item/object/30092951, https://www.roots.gov.sg/Collection-Landing/listing/1264631 | Warna khaki, bentuk topi dan bintang kuning, potongan seragam | Use the uploaded museum photos only as a reference for the cap and uniform, not for the pose or art style. |
 | Tentara republik 1947 (adegan 15) | ANRI, Inventaris Arsip Foto IPPHOS 1945–1950 no. 342–346 (Laskar Rakyat dan TRI di Front Jawa Timur, Januari 1947) | https://anri.go.id/download/daftar-arsip-foto-ipphos-19451950-1586220441 | Pakaian dan senjata tentara republik di Jawa Timur | Use the uploaded photo only as a reference for the soldiers' clothing and rifles, not for faces or poses. |
 | Antrean penukaran uang (adegan 13) | ANRI, Inventaris Arsip Foto IPPHOS 1945–1950 no. 178–181 (penukaran di Kantor Pos Pasar Baru dan Bank Negara Indonesia, 29 Oktober 1946) | https://anri.go.id/download/daftar-arsip-foto-ipphos-19451950-1586220441 | Loket, antrean, pakaian rakyat 1946 | Use the uploaded photo only as a reference for the counter, the queue and everyday clothing, not for faces or art style. |
-| Mesin cetak (adegan 5) | Howard Iron Works, Heidelberg T 1927; Museum Negeri Bengkulu, mesin "Drukkey Populair" 1930 (lewat GNFI) | https://howardironworks.org/assets/img/collection/hiw-pp-heidelberg-t-1927.html · https://www.goodnewsfromindonesia.id/cerita-dari-kawan/tahukah-kawan/harta-karun-di-museum-drukkey-populair-mesin-pencetak-oeang-republik-indonesia-daerah-bengkulu | Rupa mesin cetak pelat besi cor era 1920–1930-an | Use the uploaded machine photo only as a reference for the shape of the printing press, not for the room or art style. |
+| Mesin cetak (adegan 5) | Howard Iron Works, Heidelberg T 1927; Museum Negeri Bengkulu, mesin "Drukkey Populair" 1930 (lewat GNFI) | https://howardironworks.org/assets/img/collection/hiw-pp-heidelberg-t-1927.html, https://www.goodnewsfromindonesia.id/cerita-dari-kawan/tahukah-kawan/harta-karun-di-museum-drukkey-populair-mesin-pencetak-oeang-republik-indonesia-daerah-bengkulu | Rupa mesin cetak pelat besi cor era 1920–1930-an | Use the uploaded machine photo only as a reference for the shape of the printing press, not for the room or art style. |
 
 ### Riwayat revisi
 
@@ -768,6 +768,6 @@ Gambar di daftar ini belum dilihat Claude; halamannya sudah dibuka. Rafi perlu m
 
 ## Ide cadangan
 
-- sejarah · ORI · POV pengawal bersenjata di gerbong kereta yang membawa karung-karung besek berisi ORI dari Malang ke kota-kota Jawa · hook: "Karung di sebelahmu cuma berisi besek. Tapi kalau dirampok, satu republik ikut miskin."
-- sejarah · ORI · POV pedagang pasar di Malang pada pagi 30 Oktober 1946, saat tabungan uang Jepangnya menyusut 50 kali · hook: "Kemarin kamu menyimpan lima ratus rupiah. Pagi ini, nilainya tinggal sepuluh."
-- sejarah · ORI · POV buruh pabrik kertas Padalarang yang ikut melarikan mesin pembuat kertas sebelum pabrik direbut Belanda · hook: "Mesin ini beratnya berton-ton. Dan kamu harus memindahkannya sebelum pagi."
+- sejarah, ORI, POV pengawal bersenjata di gerbong kereta yang membawa karung-karung besek berisi ORI dari Malang ke kota-kota Jawa, hook: "Karung di sebelahmu cuma berisi besek. Tapi kalau dirampok, satu republik ikut miskin."
+- sejarah, ORI, POV pedagang pasar di Malang pada pagi 30 Oktober 1946, saat tabungan uang Jepangnya menyusut 50 kali, hook: "Kemarin kamu menyimpan lima ratus rupiah. Pagi ini, nilainya tinggal sepuluh."
+- sejarah, ORI, POV buruh pabrik kertas Padalarang yang ikut melarikan mesin pembuat kertas sebelum pabrik direbut Belanda, hook: "Mesin ini beratnya berton-ton. Dan kamu harus memindahkannya sebelum pagi."

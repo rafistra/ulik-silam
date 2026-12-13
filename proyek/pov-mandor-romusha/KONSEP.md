@@ -1,6 +1,6 @@
 # Konsep Video POV: Mandor Romusha di Jalur Saketi–Bayah
 
-Oct 15, 2026 · @Rafi
+Oct 15, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Kamu mandor pribumi yang memimpin regu orang sekampung sendiri di proyek rel Sak
 | --- | --- |
 | Judul | POV: Kamu Mandor Romusha di Jalur Saketi–Bayah, 1943 |
 | Slug | pov-mandor-romusha |
-| Versi | v6 · 2026-10-18 |
+| Versi | v6, 2026-10-18 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -73,7 +73,7 @@ Aspect ratio: 9:16
 
 Enam babak bergerak dari desa ke Bayah lalu kembali ke desa, dengan titik balik di babak 5 saat kamu memanggil orang baru dari desamu sendiri.
 
-&#91;embedded content: struktur alur · 6 babak, 17 adegan, ±2:48\]
+&#91;embedded content: struktur alur, 6 babak, 17 adegan, ±2:48\]
 
 Hook selesai dalam 6 detik dan epilog dimulai di 2:37. Narasi selesai di 2:48; dengan ±5 detik pembuka nyala dan kartu Ulikan, video selesai sekitar 2:55, 5 detik sebelum batas.
 
@@ -134,7 +134,7 @@ Ada 20 prompt: 3 lembar karakter dan 17 adegan. Buat lembar karakter dulu, simpa
 
 ### Lembar karakter
 
-**Lembar karakter · Mandor**
+**Lembar karakter: Mandor**
 
 ```
 Character reference sheet of the main character: a Javanese man in his early 30s, lean build, short black hair under a black peci cap, thin mustache, weary eyes; faded off-white long-sleeved cotton shirt with sleeves rolled to the elbow, patched dark knee-length cotton trousers, barefoot; a small cloth-bound notebook and a pencil in his shirt pocket. Three full-body views side by side: front, side and back, standing in a neutral pose, plain light grey background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate Java, 1943. Vertical 9:16 aspect ratio. Avoid text, labels, watermarks, caricature.
@@ -143,7 +143,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Slamet**
+**Lembar karakter: Slamet**
 
 ```
 Character reference sheet: a Javanese young man about 19 years old, slim, short-cropped black hair, open friendly face with a shy smile, bare-chested, knee-length trousers of rough brown burlap sack cloth tied with a rope belt, barefoot. Three full-body views side by side: front, side and back, standing in a neutral pose, plain light grey background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate Java, 1943. Vertical 9:16 aspect ratio. Avoid text, labels, watermarks, caricature.
@@ -152,7 +152,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Pengawas Jepang**
+**Lembar karakter: Pengawas Jepang**
 
 ```
 Character reference sheet: an Imperial Japanese Army sergeant in his 30s, stern but human expression, realistic proportions, not a caricature; light khaki tropical cotton uniform shirt, khaki trousers with wrapped puttees, brown leather ankle boots, khaki peaked field cap with a four-panel cloth neck flap, holding a long wooden stick. Three full-body views side by side: front, side and back, standing in a neutral pose, plain light grey background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate Java, 1943. Vertical 9:16 aspect ratio. Avoid text, labels, watermarks, caricature.
@@ -163,7 +163,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Desa
 
-**Adegan 1 · Narasi (0:00–0:06):** Kamu bukan romusha. Kamu orang yang memastikan mereka tidak berhenti mengayun cangkul.
+**Narasi adegan 1 (0:00–0:06):** Kamu bukan romusha. Kamu orang yang memastikan mereka tidak berhenti mengayun cangkul.
 
 ```
 Same character as the Pengawas Jepang reference image. First-person point of view of a native Javanese foreman: his own hands and the rolled sleeves of his faded off-white shirt are visible at the bottom edge of the middle third, holding an open cloth-bound notebook with a list of names and a pencil. Ahead, dozens of thin bare-chested Javanese forced laborers in burlap sack trousers swing hoes along a raw earth railway cutting through dense tropical forest in South Banten. In the background, the Japanese overseer stands on a mound of dirt, watching. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep jungle greens, raw red-brown earth, khaki, harsh white midday sunlight with hard shadows. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -172,7 +172,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:06–0:17):** Padi desamu sudah disetor ke Jepang. Lumbung kosong. Lalu lurah memanggilmu. Kamu bisa membaca, kamu kenal semua orang. Mulai hari ini, kamu mandor.
+**Narasi adegan 2 (0:06–0:17):** Padi desamu sudah disetor ke Jepang. Lumbung kosong. Lalu lurah memanggilmu. Kamu bisa membaca, kamu kenal semua orang. Mulai hari ini, kamu mandor.
 
 ```
 Same character as the Mandor reference image. He stands in front of an empty village rice barn with bamboo walls and a thatched roof, its door open to a bare floor. An old village head in a black peci and a worn batik shirt hands him a sheet of paper. Thin children watch from behind a bamboo fence. A village in Central Java, 1943. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm faded ochre, dusty straw yellow, muted rice-field green, soft golden morning light. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -181,7 +181,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:28):** Kamu sampaikan janjinya: upah dan makan yang layak. Para ibu melepas anaknya karena yang bicara kamu. Slamet, sepupumu, mendaftar paling dulu.
+**Narasi adegan 3 (0:17–0:28):** Kamu sampaikan janjinya: upah dan makan yang layak. Para ibu melepas anaknya karena yang bicara kamu. Slamet, sepupumu, mendaftar paling dulu.
 
 ```
 Same character as the Mandor reference image. Same character as the Slamet reference image. The foreman speaks to villagers in the yard of a village hall with a pendopo-style roof. Mothers in faded, worn kain and kebaya hold the arms of their teenage and young adult sons. Slamet, smiling, raises his hand first. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm faded ochre, dusty straw yellow, muted rice-field green, soft golden morning light. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -192,7 +192,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Hutan Banten
 
-**Adegan 4 · Narasi (0:28–0:38):** Delapan puluh sembilan kilometer rel, menembus hutan dan bukit, menuju batubara Bayah. Pengawas Jepang memberimu satu angka: target hari ini.
+**Narasi adegan 4 (0:28–0:38):** Delapan puluh sembilan kilometer rel, menembus hutan dan bukit, menuju batubara Bayah. Pengawas Jepang memberimu satu angka: target hari ini.
 
 ```
 Same character as the Pengawas Jepang reference image. First-person point of view of a native Javanese foreman: his own hands and the rolled sleeves of his faded off-white shirt are visible at the bottom edge of the middle third, holding the notebook. Ahead, wooden stakes and string mark the route of a future railway through dense jungle and hills, with felled tree trunks along the line. The Japanese overseer faces the viewer and raises one finger toward him. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep jungle greens, raw red-brown earth, khaki, harsh white midday sunlight with hard shadows. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -201,7 +201,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:38–0:47):** Hampir tanpa mesin. Hanya cangkul, keranjang, dan punggung orang-orang desamu. Setiap pagi kamu menghitung kepala. Setiap sore kamu melapor.
+**Narasi adegan 5 (0:38–0:47):** Hampir tanpa mesin. Hanya cangkul, keranjang, dan punggung orang-orang desamu. Setiap pagi kamu menghitung kepala. Setiap sore kamu melapor.
 
 ```
 Same character as the Mandor reference image. A long line of thin Javanese laborers carry earth in bamboo baskets on shoulder poles and dig with hoes along a railway embankment; almost no machines, only one small hand-pushed lorry on narrow temporary rails. The foreman stands at the side counting heads in his notebook. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep jungle greens, raw red-brown earth, khaki, harsh white midday sunlight with hard shadows. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -210,7 +210,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:47–0:58):** Seorang anak buahmu berhenti untuk minum. Tongkat pengawas menghantam punggungnya, lagi dan lagi. Kamu tidak bergerak. Kalau kamu bergerak, kamu berikutnya.
+**Narasi adegan 6 (0:47–0:58):** Seorang anak buahmu berhenti untuk minum. Tongkat pengawas menghantam punggungnya, lagi dan lagi. Kamu tidak bergerak. Kalau kamu bergerak, kamu berikutnya.
 
 ```
 Same character as the Mandor reference image. Same character as the Pengawas Jepang reference image. Medium waist-up shot: the Japanese overseer strikes the back of a kneeling Javanese laborer with a long wooden stick; red welts across the laborer's bare back, a dropped water gourd beside him. In the background the foreman stands frozen, fists clenched. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: deep jungle greens, raw red-brown earth, khaki, harsh white midday sunlight with hard shadows. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -221,7 +221,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Menyusut
 
-**Adegan 7 · Narasi (0:58–1:09):** Jatah beras makin sedikit. Baju mereka berganti karung goni. Badan mengecil, kaki penuh borok. Dan setiap subuh, kamu tetap yang membangunkan mereka.
+**Narasi adegan 7 (0:58–1:09):** Jatah beras makin sedikit. Baju mereka berganti karung goni. Badan mengecil, kaki penuh borok. Dan setiap subuh, kamu tetap yang membangunkan mereka.
 
 ```
 Same character as the Mandor reference image. Same character as the Slamet reference image. Dawn inside a long bamboo barrack with a leaf-thatched roof, rain dripping through. Emaciated laborers with visible ribs, wearing ragged burlap sack trousers, with open sores on their legs, lie on woven mats. The foreman taps a bamboo pole to wake them; Slamet is among them, thinner than before. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: desaturated grey-green, mud brown, sickly pale yellow, overcast rainy light. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -230,7 +230,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:09–1:19):** Slamet menggigil karena malaria. Tidak ada mantri, tidak ada obat. Saat apel, kamu berdiri di depannya dan bilang dia sehat.
+**Narasi adegan 8 (1:09–1:19):** Slamet menggigil karena malaria. Tidak ada mantri, tidak ada obat. Saat apel, kamu berdiri di depannya dan bilang dia sehat.
 
 ```
 Same character as the Mandor reference image. Same character as the Slamet reference image. Same character as the Pengawas Jepang reference image. Morning roll call in a muddy clearing: the foreman stands directly in front of Slamet, who is pale, sweating and shivering with fever. The Japanese overseer walks along the line of thin laborers, inspecting them. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: desaturated grey-green, mud brown, sickly pale yellow, overcast rainy light. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -239,7 +239,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:19–1:28):** Setiap pagi ada yang tidak bangun. Kamu sendiri yang membungkusnya dengan tikar. Lubang di pinggir hutan itu makin lebar.
+**Narasi adegan 9 (1:19–1:28):** Setiap pagi ada yang tidak bangun. Kamu sendiri yang membungkusnya dengan tikar. Lubang di pinggir hutan itu makin lebar.
 
 ```
 Same character as the Mandor reference image. Two thin laborers carry a body wrapped in a woven pandan mat toward a wide communal grave at the edge of the jungle; several other mat-wrapped bodies already lie in the pit, no faces visible. The foreman stands at the edge holding a hoe, head lowered. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: desaturated grey-green, mud brown, sickly pale yellow, overcast rainy light. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -250,7 +250,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Kamera datang
 
-**Adegan 10 · Narasi (1:28–1:39):** Suatu hari, juru kamera propaganda Jepang datang ke proyek. Film tentang romusha akan diputar keliling desa, untuk memanggil lebih banyak orang.
+**Narasi adegan 10 (1:28–1:39):** Suatu hari, juru kamera propaganda Jepang datang ke proyek. Film tentang romusha akan diputar keliling desa, untuk memanggil lebih banyak orang.
 
 ```
 A Japanese newsreel cameraman in a khaki uniform sets up a 1940s 35mm film camera on a wooden tripod beside the railway cutting. The healthiest-looking laborers are lined up and told to smile. Behind them hangs a cloth banner with a red rising sun emblem and blurred, illegible Japanese characters. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: washed-out sepia, bleached khaki, flat glaring noon light. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -259,7 +259,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:39–1:50):** Perintah untukmu cuma satu: yang sakit jangan sampai masuk gambar. Hari itu regumu harus terlihat kuat dan bersemangat. Kamu sembunyikan Slamet di balik barak.
+**Narasi adegan 11 (1:39–1:50):** Perintah untukmu cuma satu: yang sakit jangan sampai masuk gambar. Hari itu regumu harus terlihat kuat dan bersemangat. Kamu sembunyikan Slamet di balik barak.
 
 ```
 Same character as the Slamet reference image. First-person point of view of a native Javanese foreman: his own hands and the rolled sleeves of his faded off-white shirt are visible at the bottom edge of the middle third, his hand resting on the shoulder of Slamet, who lies weak and feverish on a mat inside a dim bamboo barrack. Through gaps between the bamboo slats, in the bright distance, the film camera on its tripod records laborers hoeing and smiling. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: washed-out sepia, bleached khaki, flat glaring noon light. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -268,7 +268,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:50–1:58):** Kamera pergi sore itu, membawa gambar romusha yang tersenyum... Slamet pergi malam harinya, di tikar sebelahmu.
+**Narasi adegan 12 (1:50–1:58):** Kamera pergi sore itu, membawa gambar romusha yang tersenyum... Slamet pergi malam harinya, di tikar sebelahmu.
 
 ```
 Same character as the Mandor reference image. Same character as the Slamet reference image. Night inside the bamboo barrack lit by a small oil lamp: the foreman sits beside Slamet, who lies still on his mat with eyes closed; a pair of worn sandals on the dirt floor. Quiet and mournful. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: near-black indigo and charcoal, a single small warm amber oil-lamp glow. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -279,7 +279,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Surat ke lurah
 
-**Adegan 13 · Narasi (1:58–2:08):** Regumu tidak lagi memenuhi target. Pengawas menunggu jawabanmu. Malam itu, kamu menulis surat ke lurah.
+**Narasi adegan 13 (1:58–2:08):** Regumu tidak lagi memenuhi target. Pengawas menunggu jawabanmu. Malam itu, kamu menulis surat ke lurah.
 
 ```
 First-person point of view of a native Javanese foreman: his own hands and the rolled sleeves of his faded off-white shirt are visible at the bottom edge of the middle third, writing a letter in pencil on a sheet of paper resting on a wooden board, under a small flickering oil lamp; the handwriting is not legible. Beside it lies the notebook, open to a list of names with many crossed out. Darkness all around. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: near-black indigo and charcoal, a single small warm amber oil-lamp glow. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -288,7 +288,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:08–2:19):** Dua minggu kemudian, rombongan baru datang. Anak-anak tetanggamu, sebagian belum pernah keluar desa. Mereka tersenyum melihatmu. Mereka datang karena kamu yang memanggil.
+**Narasi adegan 14 (2:08–2:19):** Dua minggu kemudian, rombongan baru datang. Anak-anak tetanggamu, sebagian belum pernah keluar desa. Mereka tersenyum melihatmu. Mereka datang karena kamu yang memanggil.
 
 ```
 Same character as the Mandor reference image. A group of healthy young village men, some barely past their teens, arrive at the end of the railway works carrying cloth bundles over their shoulders; they wave and smile toward the foreman, who stands still and does not wave back. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: pale washed-out morning colors, faded greens and greys, soft diffuse light. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -299,7 +299,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Kereta pertama dan pulang
 
-**Adegan 15 · Narasi (2:19–2:29):** Satu April 1944. Jalur Saketi–Bayah dibuka. Pejabat Jepang bertepuk tangan. Kereta pertama melintas di samping lubang-lubang di pinggir hutan.
+**Narasi adegan 15 (2:19–2:29):** Satu April 1944. Jalur Saketi–Bayah dibuka. Pejabat Jepang bertepuk tangan. Kereta pertama melintas di samping lubang-lubang di pinggir hutan.
 
 ```
 A 1940s black steam locomotive pulling coal wagons crosses a newly built single narrow-gauge track decorated with small Japanese rising sun flags. Japanese military officers in khaki clap on a simple wooden platform. In the distance, mounds of freshly dug earth mark graves at the edge of the forest. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: pale ash grey, coal-smoke white, dusty amber dusk light. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -308,7 +308,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:29–2:37):** Kamu menghitung untuk terakhir kalinya. Empat puluh empat nama pernah kamu catat. Sembilan belas yang masih berdiri.
+**Narasi adegan 16 (2:29–2:37):** Kamu menghitung untuk terakhir kalinya. Empat puluh empat nama pernah kamu catat. Sembilan belas yang masih berdiri.
 
 ```
 First-person point of view of a native Javanese foreman: his own hands and the rolled sleeves of his faded off-white shirt are visible at the bottom edge of the middle third, holding the open notebook with a long list of names, most of them crossed out, not legible. Ahead, the few remaining emaciated laborers stand unsteadily beside the railway track as the train disappears into its own smoke. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: pale ash grey, coal-smoke white, dusty amber dusk light. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -317,7 +317,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:37–2:48):** Kamu pulang. Para ibu sudah menunggu di ujung jalan desa. Mereka tidak bertanya apa-apa. Mereka hanya menghitung siapa yang berjalan di belakangmu.
+**Narasi adegan 17 (2:37–2:48):** Kamu pulang. Para ibu sudah menunggu di ujung jalan desa. Mereka tidak bertanya apa-apa. Mereka hanya menghitung siapa yang berjalan di belakangmu.
 
 ```
 Same character as the Mandor reference image. Seen from behind at dusk, the foreman walks along a dirt road toward a Central Java village, followed by a few thin men. At the end of the road a group of mothers in worn kain and kebaya stand waiting, looking past him at the men behind. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: pale ash grey, coal-smoke white, dusty amber dusk light. Historically accurate Java under Japanese occupation, 1943–1944. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid gore close-ups, exposed organs, severed body parts, close-up pools of blood, caricatured or exaggerated Japanese faces, readable text, watermarks, modern objects.
@@ -431,9 +431,9 @@ Karakter: 523
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Desa ke hutan | 1–2 | 0:58 | Hangat dan rapuh, lalu tegang |
-| 2 · Menyusut | 3–4 | 1:00 | Berat, sakit, gelisah |
-| 3 · Surat dan pulang | 5–6 | 0:50 | Sunyi, duka, hampa |
+| 1: Desa ke hutan | 1–2 | 0:58 | Hangat dan rapuh, lalu tegang |
+| 2: Menyusut | 3–4 | 1:00 | Berat, sakit, gelisah |
+| 3: Surat dan pulang | 5–6 | 0:50 | Sunyi, duka, hampa |
 
 Pengaturan Suno: mode Custom, nyalakan Instrumental, isi kolom Style of Music di Suno dengan blok di bawah, dan isi Exclude Styles.
 

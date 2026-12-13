@@ -3,7 +3,7 @@
 // mengambil hasil unduhan dari folder yang diamati.
 import React, { useEffect, useMemo, useState } from 'react';
 import { useData, kirim, toast, toastGalat } from '../data.jsx';
-import { DialogKonfirmasi, TombolSalin } from '../ui.jsx';
+import { DialogKonfirmasi, TombolSalin, Pisah } from '../ui.jsx';
 import { DialogVariasi } from './Flow.jsx';
 
 const nn = (n) => String(n).padStart(2, '0');
@@ -103,7 +103,7 @@ function Persiapan({ data, fp, s, muatUlang, bukaImpor }) {
     <div className="blok flow-manual">
       <div className="baris-judul-flow">
         <div>
-          <h2 className="label">Google Flow · setengah otomatis</h2>
+          <h2 className="label">Google Flow<Pisah />setengah otomatis</h2>
           <p className="kecil redup">
             Kamu menekan Generate di Flow dengan akun Google-mu sendiri. Katalog menyalin prompt tiap adegan dan mengambil gambar yang kamu unduh ke variasi adegan itu. Gratis, tanpa layanan pihak ketiga.
           </p>
@@ -196,7 +196,7 @@ function Persiapan({ data, fp, s, muatUlang, bukaImpor }) {
             Prompt adegan pertama langsung tersalin saat sesi dimulai.
           </p>
           <button type="button" className="utama" disabled={sibuk || !pilihan.length} onClick={mulai}>
-            {pilihan.length ? `Mulai sesi · ${pilihan.length} adegan` : 'Semua adegan sudah punya ilustrasi'}
+            {pilihan.length ? <>Mulai sesi<Pisah />{pilihan.length} adegan</> : 'Semua adegan sudah punya ilustrasi'}
           </button>
         </div>
       )}
@@ -214,9 +214,9 @@ function Ringkasan({ slug, fp, sesi, sibuk, lanjutkan, tutup, setVariasi }) {
   return (
     <div className="form-tegak">
       <p>
-        <b>{habis ? 'Sesi selesai' : `Sesi dijeda di adegan ${nn(sesi.terakhir)}`}</b>{' '}
+        <b>{habis ? 'Sesi selesai' : `Sesi dijeda di adegan ${nn(sesi.terakhir)}`}</b>
         <span className="kecil redup">
-          · {hitung('pilih')} menunggu dipilih · {hitung('dipakai')} sudah dipakai · {hitung('lewat')} dilewati · {hitung('belum')} belum dikerjakan
+          <Pisah />{hitung('pilih')} menunggu dipilih<Pisah />{hitung('dipakai')} sudah dipakai<Pisah />{hitung('lewat')} dilewati<Pisah />{hitung('belum')} belum dikerjakan
         </span>
       </p>
       <div className="gulir-x">
@@ -332,9 +332,9 @@ function SesiBerjalan({ data, fp, s, muatUlang }) {
     <div className="blok flow-manual">
       <div className="baris-judul-flow">
         <div>
-          <h2 className="label">Sesi Flow · adegan {nn(n)}</h2>
+          <h2 className="label">Sesi Flow: adegan {nn(n)}</h2>
           <p className="kecil redup">
-            {i + 1} dari {sesi.daftar.length} adegan · unduhan dari Flow masuk otomatis ke adegan ini
+            {i + 1} dari {sesi.daftar.length} adegan<Pisah />unduhan dari Flow masuk otomatis ke adegan ini
           </p>
         </div>
         <div className="baris-tombol">
@@ -372,7 +372,7 @@ function SesiBerjalan({ data, fp, s, muatUlang }) {
                   @{fp.referensi.find((r) => r.nama === nama)?.aset || nama}
                 </span>
               ))}
-              {belumDiFlow.length > 0 && <span className="teks-peringatan"> · {belumDiFlow.join(', ')} belum dicentang di Flow</span>}
+              {belumDiFlow.length > 0 && <span className="teks-peringatan"><Pisah />{belumDiFlow.join(', ')} belum dicentang di Flow</span>}
             </p>
           )}
           <div className="baris-judul-flow">

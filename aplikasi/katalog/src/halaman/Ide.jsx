@@ -5,7 +5,7 @@ import { Marked } from 'marked';
 import { useData, kirim, dengar, toastTulis, toastGalat } from '../data.jsx';
 import { useKanal } from '../kanal.jsx';
 import { Tautan, pergi, useLokasi } from '../rute.jsx';
-import { DialogKonfirmasi, KotakGalat } from '../ui.jsx';
+import { DialogKonfirmasi, KotakGalat, Pisah } from '../ui.jsx';
 import { Pesan } from './Agen.jsx';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -164,7 +164,7 @@ export function MulaiIde({ jenis, onManual = null }) {
             </button>
           )}
         </div>
-        <p className="kecil redup">Claude Code dengan akun yang sudah masuk di komputer ini · boleh mencari di web dan memakai browser terpisah tanpa login · tanpa git</p>
+        <p className="kecil redup">Claude Code dengan akun yang sudah masuk di komputer ini<Pisah />boleh mencari di web dan memakai browser terpisah tanpa login<Pisah />tanpa git</p>
       </form>
       <aside className="blok">
         <h2 className="label">Draf yang belum selesai</h2>
@@ -178,8 +178,8 @@ export function MulaiIde({ jenis, onManual = null }) {
                   <Tautan href={`/${jenis}/baru?ide=${d.id}`}>{d.judul}</Tautan>
                   <br />
                   <span className="kecil redup">
-                    {d.skill} · {d.dipakai?.model ? namaModel(d.dipakai.model) : 'model bawaan'} · {d.putaran} pesan · {waktu(d.diperbarui)}
-                    {d.status === 'berjalan' ? ' · agen bekerja' : ''}
+                    {d.skill}<Pisah />{d.dipakai?.model ? namaModel(d.dipakai.model) : 'model bawaan'}<Pisah />{d.putaran} pesan<Pisah />{waktu(d.diperbarui)}
+                    {d.status === 'berjalan' ? <><Pisah />agen bekerja</> : ''}
                   </span>
                 </span>
                 <button type="button" className="kecil" onClick={() => setBuang(d)}>
@@ -245,9 +245,9 @@ export function ObrolanIde({ st }) {
     <section className="blok obrolan-ide" aria-label="Brainstorming dengan agen" ref={panelRef}>
       <header className="kepala-obrolan">
         <div className="judul-obrolan">
-          <h2 className="label">Brainstorming · {st.skill}</h2>
+          <h2 className="label">Brainstorming: {st.skill}</h2>
           <p className="kecil redup">
-            Draf dimulai {waktu(st.dibuat)} · tersimpan otomatis{st.browser === true ? ' · browser terpisah aktif' : st.browser === false ? ' · browser tidak tersedia' : ''}
+            Draf dimulai {waktu(st.dibuat)}<Pisah />tersimpan otomatis{st.browser === true ? <><Pisah />browser terpisah aktif</> : st.browser === false ? <><Pisah />browser tidak tersedia</> : ''}
           </p>
         </div>
         {!st.selesai && <PilihModel ringkas model={st.model} effort={st.effort} bawaan={bawaanIde} disabled={berjalan} onUbah={atur} />}

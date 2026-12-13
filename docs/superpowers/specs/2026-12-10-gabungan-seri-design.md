@@ -1,6 +1,6 @@
 # Rancangan: video gabungan seri (TikTok)
 
-Tanggal: 2026-12-10 · Status: draf, menunggu persetujuan Rafi
+Tanggal: 2026-12-10, Status: draf, menunggu persetujuan Rafi
 
 ## Maksud
 
@@ -11,7 +11,7 @@ Ini pola tetap untuk seri ke depan, jadi dibangun sebagai fitur repo, bukan raki
 ## Tujuan
 
 - Satu perintah membuat video gabungan dari proyek-proyek bagian yang sudah tayang, tanpa membuat aset kreatif baru.
-- Terasa seperti satu cerita bersambung, bukan lima unggahan ulang yang ditempel (pilihan **B · Bab bersambung**, dipilih Rafi):
+- Terasa seperti satu cerita bersambung, bukan lima unggahan ulang yang ditempel (pilihan **B: Bab bersambung**, dipilih Rafi):
   - Label lapisan (Ulik Silam) atau label seri (Ulik Malam) hanya tampil di awal video gabungan.
   - Kartu Ulikan (Ulik Silam) atau kartu penutup (Ulik Malam: Bersambung/Jejak) hanya di akhir bagian terakhir. Bagian lain berakhir dengan pudar ke gelap, musik ikut memudar.
   - Di antara bagian ada **kartu bab** singkat bergaya merek akun, misalnya `BAGIAN 2 DARI 5` / Tujuh Hari / Surabaya, 1979 (Ulik Malam: `EPISODE 2 DARI 3` / judul episode / nama seri).
@@ -110,8 +110,8 @@ Pilihan lain: `--bagian=3` untuk merender ulang satu bagian saja, `--sampul` unt
 
 Sampul TikTok memakai komposisi `Sampul` yang ada dengan gambar salah satu bagian (`sampul: {"bagian": "<slug>", "adegan": n, "tiktok": {...}}` di proyek.yaml gabungan; bawaan bagian 1 dengan adegan dan posisi sampulnya). Rafi memilih **sampul "seri lengkap"** (opsi A di mockup), bukan sampul bagian 1 apa adanya, supaya penonton baru langsung tahu ceritanya tuntas dalam satu video:
 
-- **Ulik Silam:** label lapisan seperti biasa (label Rekaan tetap tampil); baris di atas judul `SERI LENGKAP · M BAGIAN` (gaya `label`, `pelita`) lalu `· <latar>` (`keterangan`, `tintaRedup`); judul = nama seri (misalnya "Sehelai Sarung"); tanda logo seperti biasa.
-- **Ulik Malam:** label seri diganti `SERI LENGKAP · M EPISODE`; judul = nama seri kapital (misalnya "TALI POCONG") dengan satu kata kunci `bara-teks` (misalnya POCONG); tanpa logo, tanpa label lapisan.
+- **Ulik Silam:** label lapisan seperti biasa (label Rekaan tetap tampil); baris di atas judul `SERI LENGKAP, M BAGIAN` (gaya `label`, `pelita`) lalu `<latar>` (`keterangan`, `tintaRedup`); judul = nama seri (misalnya "Sehelai Sarung"); tanda logo seperti biasa.
+- **Ulik Malam:** label seri diganti `SERI LENGKAP, M EPISODE`; judul = nama seri kapital (misalnya "TALI POCONG") dengan satu kata kunci `bara-teks` (misalnya POCONG); tanpa logo, tanpa label lapisan.
 - Karena itu mode gabungan juga harus menimpa penanda bagian/seri, latar, judul, dan kata kunci di komposisi `Sampul`. Nilainya dari `GABUNGAN.md` (judul sampul, kata kunci, latar) dan jumlah `bagian`.
 - Label di dalam video tidak berubah: Ulik Silam tetap label lapisan, Ulik Malam tetap `NAMA SERI - EPISODE 1` di awal, sejalan dengan kartu bab `EPISODE 2 DARI M` sesudahnya.
 

@@ -1,7 +1,7 @@
 // jjcore di tab Audio: status kunci, pilihan voice narator, dan tombol "Buat" dengan perkiraan kredit (server/jjcore.mjs).
 import React, { useEffect, useState } from 'react';
 import { useData, kirim, toast, toastTulis, toastGalat } from '../data.jsx';
-import { DialogKonfirmasi } from '../ui.jsx';
+import { DialogKonfirmasi, Pisah, selaPisah } from '../ui.jsx';
 import { useTugas } from '../kerangka/Kepala.jsx';
 
 export const useJjcore = () => useData('/api/jjcore').data;
@@ -22,7 +22,7 @@ export function PanelJjcore({ data, status }) {
         <>
           <p className="kecil">
             Voice narator: <b>{m.jjcore_voice || 'belum dipilih'}</b>
-            {m.jjcore_model ? <span className="redup"> · model {m.jjcore_model}</span> : <span className="redup"> · model dari konsep ({data.konsep?.suara?.model || 'bawaan jjcore'})</span>}
+            {m.jjcore_model ? <span className="redup"><Pisah />model {m.jjcore_model}</span> : <span className="redup"><Pisah />model dari konsep ({data.konsep?.suara?.model || 'bawaan jjcore'})</span>}
           </p>
           <div>
             <button type="button" onClick={() => setPilih(true)}>
@@ -80,8 +80,8 @@ function PilihSuara({ data, onTutup }) {
                 {hasil.model.map((x) => (
                   <option key={x.id} value={x.id}>
                     {x.label}
-                    {x.tarif != null ? ` · ${String(x.tarif).replace('.', ',')} kredit/karakter` : ''}
-                    {x.id === hasil.modelBawaan ? ' · bawaan jjcore' : ''}
+                    {x.tarif != null ? `, ${String(x.tarif).replace('.', ',')} kredit/karakter` : ''}
+                    {x.id === hasil.modelBawaan ? ', bawaan jjcore' : ''}
                   </option>
                 ))}
               </select>
@@ -95,7 +95,7 @@ function PilihSuara({ data, onTutup }) {
               <li key={s.id} className={s.id === data.meta.jjcore_voice_id ? 'aktif' : ''}>
                 <div>
                   <b>{s.nama}</b>
-                  <p className="kecil redup">{[s.grup, s.keterangan].filter(Boolean).join(' · ')}</p>
+                  <p className="kecil redup">{[s.grup, s.keterangan].filter(Boolean).flatMap(selaPisah)}</p>
                   {s.deskripsi && <p className="kecil">{s.deskripsi}</p>}
                   {s.contoh && <audio controls preload="none" src={s.contoh} />}
                 </div>
@@ -168,14 +168,14 @@ export function TombolJjcore({ data, status, jenis, nomor, label = 'Buat dengan 
               <p className="redup" hidden={p.biaya.sumber === 'tarif' && !p.model}>
                 {p.karakter ? `${p.karakter.toLocaleString('id-ID')} karakter narasi` : null}
                 {p.detik ? `${p.detik} detik${p.loop ? ' (loop)' : ''}` : null}
-                {p.model ? ` · model ${p.model}` : null}
+                {p.model ? <><Pisah />model {p.model}</> : null}
               </p>
               <ul className="daftar-ringkas">
                 {p.berkas.map((b) => (
                   <li key={b.rel}>
                     <span>
                       {b.label} → <code>{b.rel}.mp3</code>
-                      {b.ada && <span className="teks-peringatan"> · berkas lama dipindah ke _lama/</span>}
+                      {b.ada && <span className="teks-peringatan"><Pisah />berkas lama dipindah ke _lama/</span>}
                     </span>
                   </li>
                 ))}

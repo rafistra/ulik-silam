@@ -116,7 +116,7 @@ describe('perintahClaude', () => {
 });
 
 const slot = [
-  { id: 'adegan-01', label: 'Adegan 1 · Pagi', teks: 'seorang pemuda di pelabuhan' },
+  { id: 'adegan-01', label: 'Adegan 1: Pagi', teks: 'seorang pemuda di pelabuhan' },
   { id: 'sampul', label: 'Sampul', teks: '' },
 ];
 describe('susunPrompt', () => {
@@ -126,7 +126,7 @@ describe('susunPrompt', () => {
     pembanding: ['C:/aset/proyek/pov-x/ilustrasi/lembar-ali.png'],
   });
   it('memuat path, slot, label, dan perintah jawaban', () => {
-    for (const t of ['C:/aset/proyek/pov-x/ilustrasi/a.png', 'C:/aset/proyek/pov-x/ilustrasi/b.png', 'C:/aset/proyek/pov-x/ilustrasi/lembar-ali.png', 'C:/repo/proyek/pov-x/KONSEP.md', 'adegan-01', 'Adegan 1 · Pagi', 'sampul', 'Sampul', 'Jawab hanya dengan larik JSON']) {
+    for (const t of ['C:/aset/proyek/pov-x/ilustrasi/a.png', 'C:/aset/proyek/pov-x/ilustrasi/b.png', 'C:/aset/proyek/pov-x/ilustrasi/lembar-ali.png', 'C:/repo/proyek/pov-x/KONSEP.md', 'adegan-01', 'Adegan 1: Pagi', 'sampul', 'Sampul', 'Jawab hanya dengan larik JSON']) {
       assert.ok(p.includes(t), t);
     }
   });

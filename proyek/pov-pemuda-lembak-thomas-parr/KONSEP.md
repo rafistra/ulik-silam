@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Pemuda Lembak di Bencoolen 1807 |
 | Slug | pov-pemuda-lembak-thomas-parr |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Bencoolen (Bengkulu), masa Inggris |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,9 +38,9 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2 (tiga perempat samping) dan 10 (dari belakang, wajah tidak dominan). Adegan B lain menyorot rumah Mount Felix, istri Residen dan Murray, benteng, makam, dan tugu.
 
-**Deskripsi tokoh baku · Pemuda Lembak:** Pemuda Lembak, a fictional Lembak Malay villager of about eighteen from Sungai Hitam near Bencoolen (Bengkulu), southwest Sumatra, in December 1807, the son of a coffee-planting peasant family. Slim, wiry build of below-medium height, warm light-brown skin with a golden undertone, oval face with a soft jaw, dark brown almond-shaped eyes, straight thick eyebrows, a low broad nose, full lips, teeth filed short and even in the local custom, no beard, straight black shoulder-length hair tied in a small knot under a plain indigo-blue cotton head cloth wrapped like a small low turban. A loose, collarless, long-sleeved coarse indigo-blue cotton baju open at the neck and reaching the hips; knee-length plain undyed cotton drawers; a faded red-and-dark-brown checked Bugis-style cotton kain sarong wrapped at the waist and hitched up to the knees; barefoot. No jewelry and no weapon; a small woven rattan basket for coffee seedlings hangs from one shoulder. Hesitant, watchful posture, shoulders slightly drawn in, often glancing back as if unsure whether to follow.
+**Deskripsi tokoh baku (Pemuda Lembak):** Pemuda Lembak, a fictional Lembak Malay villager of about eighteen from Sungai Hitam near Bencoolen (Bengkulu), southwest Sumatra, in December 1807, the son of a coffee-planting peasant family. Slim, wiry build of below-medium height, warm light-brown skin with a golden undertone, oval face with a soft jaw, dark brown almond-shaped eyes, straight thick eyebrows, a low broad nose, full lips, teeth filed short and even in the local custom, no beard, straight black shoulder-length hair tied in a small knot under a plain indigo-blue cotton head cloth wrapped like a small low turban. A loose, collarless, long-sleeved coarse indigo-blue cotton baju open at the neck and reaching the hips; knee-length plain undyed cotton drawers; a faded red-and-dark-brown checked Bugis-style cotton kain sarong wrapped at the waist and hitched up to the knees; barefoot. No jewelry and no weapon; a small woven rattan basket for coffee seedlings hangs from one shoulder. Hesitant, watchful posture, shoulders slightly drawn in, often glancing back as if unsure whether to follow.
 
-**Tangan baku · Babak 1–5:** Hands and forearms of a young Lembak man of about eighteen: warm light-brown skin with a golden undertone, slim sinewy forearms, rough calluses on the palms from hoeing, dark soil under short nails, a small pale healed cut across the right thumb, loose long sleeves of a coarse indigo-blue cotton baju pushed back to mid-forearm, no rings, bracelets or tattoos.
+**Tangan baku babak 1–5:** Hands and forearms of a young Lembak man of about eighteen: warm light-brown skin with a golden undertone, slim sinewy forearms, rough calluses on the palms from hoeing, dark soil under short nails, a small pale healed cut across the right thumb, loose long sleeves of a coarse indigo-blue cotton baju pushed back to mid-forearm, no rings, bracelets or tattoos.
 
 **Figuran:** orang Lembak lain memakai kain kepala putih, cokelat pudar, atau hitam (bukan biru nila), baju polos cokelat, biru tua, atau tanpa baju, kain polos atau kotak dengan warna lain, usia dan perawakan beragam; tidak ada yang memakai kain kepala nila dengan kain kotak merah-cokelat milik "kamu". Serdadu Kompeni (tafsir) berjaket merah pendek, sabuk silang putih, celana pendek putih selutut, kain kepala gelap seperti serban, senapan flintlock, dari latar beragam (Melayu, Bugis, Asia Selatan) tanpa ciri etnis yang ditonjolkan; perwira Inggris berjas merah dan topi bicorne hitam. Istri Residen dan Charles Murray tampil sekali (adegan 8), wajah rekaan, tanpa lembar karakter. Thomas Parr tidak pernah digambar.
 
@@ -114,7 +114,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Pemuda Lembak`. Ke
 
 ### Lembar karakter
 
-**Lembar karakter · Pemuda Lembak**
+**Lembar karakter: Pemuda Lembak**
 
 ```
 Character reference sheet of Pemuda Lembak.
@@ -129,7 +129,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Kabar yang tak sampai
 
-**Adegan 1 · Narasi (0:00–0:09):** Tanam paksa kopi itu sudah dibatalkan Residen. Tak seorang pun memberitahumu. Malam ini, kamu berjalan ke rumahnya.
+**Narasi adegan 1 (0:00–0:09):** Tanam paksa kopi itu sudah dibatalkan Residen. Tak seorang pun memberitahumu. Malam ini, kamu berjalan ke rumahnya.
 
 ```
 The viewer is Pemuda Lembak: the hands and forearms in the foreground match the first-person panel of the Pemuda Lembak reference image.
@@ -143,7 +143,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:21):** Kamu pemuda Lembak dari Sungai Hitam. Sejak Residen Thomas Parr datang, kampungmu dipaksa menanam kopi. Yang menolak diseret, dipukul, lalu dijemur di bawah matahari.
+**Narasi adegan 2 (0:09–0:21):** Kamu pemuda Lembak dari Sungai Hitam. Sejak Residen Thomas Parr datang, kampungmu dipaksa menanam kopi. Yang menolak diseret, dipukul, lalu dijemur di bawah matahari.
 
 ```
 Same character as the Pemuda Lembak reference image.
@@ -157,7 +157,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:21–0:33):** Para pemuka Dusun Besar sudah bermusyawarah: Residen terlalu jauh mencampuri adat. Kamu ikut di barisan paling belakang. Di depan, bilah berkilat di balik kain mereka.
+**Narasi adegan 3 (0:21–0:33):** Para pemuka Dusun Besar sudah bermusyawarah: Residen terlalu jauh mencampuri adat. Kamu ikut di barisan paling belakang. Di depan, bilah berkilat di balik kain mereka.
 
 ```
 The viewer is Pemuda Lembak: the hands and forearms in the foreground match the first-person panel of the Pemuda Lembak reference image.
@@ -173,7 +173,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Pagar di Mount Felix
 
-**Adegan 4 · Narasi (0:33–0:43):** Tinggal satu pagar lagi antara kamu dan rumah Residen. Orang-orang di depanmu menerobos penjaga. Tapi kakimu berhenti di pagar.
+**Narasi adegan 4 (0:33–0:43):** Tinggal satu pagar lagi antara kamu dan rumah Residen. Orang-orang di depanmu menerobos penjaga. Tapi kakimu berhenti di pagar.
 
 ```
 The viewer is Pemuda Lembak: the hands and forearms in the foreground match the first-person panel of the Pemuda Lembak reference image.
@@ -187,7 +187,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:43–0:53):** Kamu tak melihat apa yang terjadi di dalam. Hujan deras menelan suara-suara. Malam itu, Residen Thomas Parr tewas di kamarnya.
+**Narasi adegan 5 (0:43–0:53):** Kamu tak melihat apa yang terjadi di dalam. Hujan deras menelan suara-suara. Malam itu, Residen Thomas Parr tewas di kamarnya.
 
 ```
 Wide shot from a low angle behind a dripping hedge of red hibiscus, a raised timber bungalow on top of a hill at night in torrential rain, a heavy black-and-blue storm sky above with one faint flash of lightning in the clouds.
@@ -199,7 +199,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:53–1:05):** Kamu berlari menuruni bukit, menembus kebun kopi yang basah. Tanganmu bersih... tapi kamu ada di sana. Esok paginya, sebuah kabar lain sampai ke kampungmu.
+**Narasi adegan 6 (0:53–1:05):** Kamu berlari menuruni bukit, menembus kebun kopi yang basah. Tanganmu bersih... tapi kamu ada di sana. Esok paginya, sebuah kabar lain sampai ke kampungmu.
 
 ```
 The viewer is Pemuda Lembak: the hands and forearms in the foreground match the first-person panel of the Pemuda Lembak reference image.
@@ -215,7 +215,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Kabar yang terlambat
 
-**Adegan 7 · Narasi (1:05–1:17):** Kabar itu datang dari benteng, terlambat. Perintah tanam kopi sudah dicabut... sebelum malam itu. Di tanganmu masih ada bibit yang kemarin wajib ditanam.
+**Narasi adegan 7 (1:05–1:17):** Kabar itu datang dari benteng, terlambat. Perintah tanam kopi sudah dicabut... sebelum malam itu. Di tanganmu masih ada bibit yang kemarin wajib ditanam.
 
 ```
 The viewer is Pemuda Lembak: the hands and forearms in the foreground match the first-person panel of the Pemuda Lembak reference image.
@@ -229,7 +229,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:17–1:28):** Dari mulut ke mulut, cerita lain menyusul. Istri Residen terluka saat mencoba melindungi suaminya. Asistennya, Charles Murray, juga terluka parah.
+**Narasi adegan 8 (1:17–1:28):** Dari mulut ke mulut, cerita lain menyusul. Istri Residen terluka saat mencoba melindungi suaminya. Asistennya, Charles Murray, juga terluka parah.
 
 ```
 Medium shot at seated eye level, the wide wooden veranda of a raised country house on a hill at grey dawn, a rain-soaked garden and dark hills beyond the veranda rail, a high plank ceiling above.
@@ -242,7 +242,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:28–1:38):** Kompeni Inggris mencari dalangnya. Tuduhan berpindah dari satu nama ke nama lain. Sementara itu, pasukan dari benteng mulai bergerak ke dusun-dusun.
+**Narasi adegan 9 (1:28–1:38):** Kompeni Inggris mencari dalangnya. Tuduhan berpindah dari satu nama ke nama lain. Sementara itu, pasukan dari benteng mulai bergerak ke dusun-dusun.
 
 ```
 Medium-wide shot from a low angle, the arched brick gateway of Fort Marlborough in Bencoolen on a pale overcast morning, thick brick ramparts and an arrowhead bastion rising into a wide grey sky, a wooden bridge crossing the dry moat.
@@ -256,7 +256,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Dusun yang terbakar
 
-**Adegan 10 · Narasi (1:38–1:47):** Api pertama menyala di Dusun Besar. Lalu Sukarami. Lalu Lagan. Serdadu Kompeni datang membawa obor dan senapan.
+**Narasi adegan 10 (1:38–1:47):** Api pertama menyala di Dusun Besar. Lalu Sukarami. Lalu Lagan. Serdadu Kompeni datang membawa obor dan senapan.
 
 ```
 Same character as the Pemuda Lembak reference image.
@@ -270,7 +270,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:47–1:56):** Rumah dan lumbung padi dibakar. Pohon buah ditebang, kerbau ditembak. Yang dihukum bukan hanya yang berjalan malam itu.
+**Narasi adegan 11 (1:47–1:56):** Rumah dan lumbung padi dibakar. Pohon buah ditebang, kerbau ditembak. Yang dihukum bukan hanya yang berjalan malam itu.
 
 ```
 The viewer is Pemuda Lembak: the hands and forearms in the foreground match the first-person panel of the Pemuda Lembak reference image.
@@ -284,7 +284,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:56–2:07):** Pamanmu tak pernah ikut ke bukit. Rumahnya tetap jadi abu. Lalu Kompeni memanggil orang-orang dusun... untuk membangun sesuatu.
+**Narasi adegan 12 (1:56–2:07):** Pamanmu tak pernah ikut ke bukit. Rumahnya tetap jadi abu. Lalu Kompeni memanggil orang-orang dusun... untuk membangun sesuatu.
 
 ```
 The viewer is Pemuda Lembak: the hands and forearms in the foreground match the first-person panel of the Pemuda Lembak reference image.
@@ -300,7 +300,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Tugu untuk Residen
 
-**Adegan 13 · Narasi (2:07–2:17):** Setahun kemudian, kamu disuruh mengangkut bata untuk tugu Residen. Tugu berkubah, untuk lelaki yang rumahnya dulu kamu datangi.
+**Narasi adegan 13 (2:07–2:17):** Setahun kemudian, kamu disuruh mengangkut bata untuk tugu Residen. Tugu berkubah, untuk lelaki yang rumahnya dulu kamu datangi.
 
 ```
 The viewer is Pemuda Lembak: the hands and forearms in the foreground match the first-person panel of the Pemuda Lembak reference image.
@@ -314,7 +314,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:17–2:25):** Jasadnya sendiri dimakamkan di dalam Benteng Marlborough. Di balik tembok bata, jauh dari dusun-dusun yang terbakar.
+**Narasi adegan 14 (2:17–2:25):** Jasadnya sendiri dimakamkan di dalam Benteng Marlborough. Di balik tembok bata, jauh dari dusun-dusun yang terbakar.
 
 ```
 Medium shot at eye level, inside the walls of Fort Marlborough in late afternoon, the high brick ramparts and the inner side of the arched gateway glowing ochre, a wide pale sky above.
@@ -326,7 +326,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:25–2:34):** Hari ini, warga menyebut tugu itu Kuburan Bulek. Bagi banyak orang Bengkulu, tugu itu kini lambang perlawanan.
+**Narasi adegan 15 (2:25–2:34):** Hari ini, warga menyebut tugu itu Kuburan Bulek. Bagi banyak orang Bengkulu, tugu itu kini lambang perlawanan.
 
 ```
 Wide shot at street level in present-day Bengkulu city at dusk, a warm amber evening sky above a small white monument.
@@ -338,7 +338,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:34–2:41):** Tapi tak ada tugu untuk kabar yang terlambat. Atau untuk dusun-dusun yang terbakar karenanya.
+**Narasi adegan 16 (2:34–2:41):** Tapi tak ada tugu untuk kabar yang terlambat. Atau untuk dusun-dusun yang terbakar karenanya.
 
 ```
 Close-medium shot at eye level, a quiet dirt path at the edge of a hamlet near Bengkulu at dusk, the first stars appearing in a deep blue sky above dark palm silhouettes.
@@ -436,9 +436,9 @@ Karakter: 525
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Jalan ke bukit | 1–2 | 1:10 | Hujan, langkah sembunyi-sembunyi, ketegangan yang memuncak lalu runtuh di pagar |
-| 2 · Kabar dan api | 3–4 | 1:10 | Getir dan bersalah, lalu api dan kepanikan, berakhir hampir hening |
-| 3 · Tugu tanpa nama | 5 | 0:40 | Lelah, berkabung, hangat di epilog |
+| 1: Jalan ke bukit | 1–2 | 1:10 | Hujan, langkah sembunyi-sembunyi, ketegangan yang memuncak lalu runtuh di pagar |
+| 2: Kabar dan api | 3–4 | 1:10 | Getir dan bersalah, lalu api dan kepanikan, berakhir hampir hening |
+| 3: Tugu tanpa nama | 5 | 0:40 | Lelah, berkabung, hangat di epilog |
 
 **Cue 1**
 
@@ -675,6 +675,6 @@ Gambar di bawah belum dilihat langsung; Rafi perlu membuka dan memeriksanya sebe
 
 ## Ide cadangan
 
-- sejarah · Thomas Parr, Mount Felix · POV istri Residen yang terbangun oleh langkah di beranda saat hujan, lalu menjadi satu-satunya saksi yang hanya ingat wajah penyerang "berwajah Melayu". Hook: "Kamu mendengar langkah di beranda. Suamimu masih terbaring sakit." Ditolak karena memusatkan cerita di dalam kamar tempat pembunuhan terjadi, sulit menghindari kekerasan grafis, dan nama serta rincian kesaksiannya hanya satu sumber (GNFI).
-- sejarah · Thomas Parr, Mount Felix · POV pembawa kabar dari benteng yang membawa perintah pembatalan kopi ke dusun-dusun Lembak dan tertahan hujan. Hook: "Di tanganmu ada surat yang bisa mengubah segalanya. Kamu terlambat satu malam." Ditolak karena keberadaan pembawa kabar dan sebab keterlambatannya tidak tercatat, sehingga titik balik utamanya rekaan.
-- sejarah · Tugu Thomas Parr · POV buruh dusun yang membangun tugu pada 1808, dengan kilas balik ke dusunnya yang dibakar, lalu lompatan ke 1964 saat tugu dinyatakan Tugu Pahlawan Tak Dikenal. Hook: "Kamu menyusun bata untuk tugu orang yang membuat dusunmu terbakar." Ditunda karena sebagian sudah masuk Babak 5 dan detail 1964 baru satu sumber; bisa jadi video lanjutan bila *Sejarah Daerah Bengkulu* atau arsip Pemda menguatkannya.
+- sejarah, Thomas Parr, Mount Felix, POV istri Residen yang terbangun oleh langkah di beranda saat hujan, lalu menjadi satu-satunya saksi yang hanya ingat wajah penyerang "berwajah Melayu". Hook: "Kamu mendengar langkah di beranda. Suamimu masih terbaring sakit." Ditolak karena memusatkan cerita di dalam kamar tempat pembunuhan terjadi, sulit menghindari kekerasan grafis, dan nama serta rincian kesaksiannya hanya satu sumber (GNFI).
+- sejarah, Thomas Parr, Mount Felix, POV pembawa kabar dari benteng yang membawa perintah pembatalan kopi ke dusun-dusun Lembak dan tertahan hujan. Hook: "Di tanganmu ada surat yang bisa mengubah segalanya. Kamu terlambat satu malam." Ditolak karena keberadaan pembawa kabar dan sebab keterlambatannya tidak tercatat, sehingga titik balik utamanya rekaan.
+- sejarah, Tugu Thomas Parr, POV buruh dusun yang membangun tugu pada 1808, dengan kilas balik ke dusunnya yang dibakar, lalu lompatan ke 1964 saat tugu dinyatakan Tugu Pahlawan Tak Dikenal. Hook: "Kamu menyusun bata untuk tugu orang yang membuat dusunmu terbakar." Ditunda karena sebagian sudah masuk Babak 5 dan detail 1964 baru satu sumber; bisa jadi video lanjutan bila *Sejarah Daerah Bengkulu* atau arsip Pemda menguatkannya.

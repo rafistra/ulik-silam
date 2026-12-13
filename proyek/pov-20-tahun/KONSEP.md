@@ -1,6 +1,6 @@
 # Konsep Video POV: 20 Tahun
 
-Dec 8, 2026 · @Rafi
+Dec 8, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -24,7 +24,7 @@ Bagian 5, bagian penutup seri Sehelai Sarung. Januari 1998, krisis moneter: Ning
 | Benang merah | Sarung yang dulu menyelimuti bayi Ningsih di emper toko kini diberikan Sumirah kepada bayi lain di emper yang sama. Pikulan yang dulu diambil Sumirah dari bahu lelaki tua kini diambil Ningsih dari bahu ibunya. "Hari ini giliranmu" (PHK, adegan 2) menjadi "giliran kalian" (adegan 17). |
 | Dipilih karena | Brief Tahap 1 disetujui Rafi 2026-12-08 setelah dua ronde: akhir dibuat bahagia tetapi dibayar di tengah (Ningsih berkata kejam dan pergi, titik terendah di babak 4); konflik yang membawa Ningsih ke emper toko; ibu muda ikut pulang; Sumirah hanya menyewa bilik, tidak memiliki rumah. |
 | Asumsi | Januari 1998, musim hujan. Sumirah memaafkan Kasan tetapi tidak kembali padanya; Kasan tiap malam membeli angsle dan selalu membayar lebih, lalu meninggal ketika Ningsih kelas lima (±1989). Sumirah dan Ningsih meneruskan sewa bilik lelaki tua penjual angsle sejak 1983. Lelaki tua itu tidak disebut nasibnya. Sumirah tetap memikul angsle. Ningsih bekerja di pabrik sejak remaja. Yang menyebut "Kremil" seorang perempuan di warung (figuran), tanpa nama. Semua bidikan B, sama dengan bagian 1–4. |
-| Versi | v1 · 2026-12-08 |
+| Versi | v1, 2026-12-08 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -43,19 +43,19 @@ Ilustrasi vektor detail, menyambung bagian 1–4 tetapi dua puluh tahun kemudian
 
 **Tokoh berlembar karakter.** Tiga lembar baru. `Ningsih 1998` ("kamu") tampil di semua adegan; ia tidak pernah punya lembar karena di bagian 1–4 wajahnya selalu disembunyikan. `Sumirah 1998` dibuat dengan mengunggah lembar `Sumirah 1980` dari pustaka sebagai acuan wajah; delapan belas tahun kemudian ia beruban dan lebih bungkuk, jadi lembar lama tidak boleh dipakai langsung. `Ibu Muda 1998` tampil di adegan 13–17. Kasan dan penjual angsle tidak digambar.
 
-**Deskripsi baku · Ningsih 1998**
+**Deskripsi baku: Ningsih 1998**
 
 ```
 Ningsih 1998, a 20-year-old Javanese woman born and raised in a Surabaya kampung, East Java, a young factory worker in January 1998. Slim and wiry, a little taller than her mother, light-brown skin, an oval face with her mother's thick straight eyebrows and small flat nose, dark alert eyes, a firm jaw, bare lips with no makeup. Shoulder-length straight black hair tied back in a low ponytail with a plain black hair tie, a few loose strands at the temples. She wears a plain light-blue short-sleeved cotton factory work shirt with two chest pockets, tucked into a knee-length navy-blue A-line cotton skirt, and plain black rubber flip-flops. A small faded denim shoulder bag. A cheap black plastic wristwatch on her left wrist; no other jewelry. She carries herself quickly and stubbornly, chin up, hands often clenched, but her eyes give away how tired she is.
 ```
 
-**Deskripsi baku · Sumirah 1998**
+**Deskripsi baku: Sumirah 1998**
 
 ```
 Sumirah 1998, a 45-year-old Javanese woman from Lamongan, East Java, who has sold angsle from a bamboo shoulder pole in Surabaya's kampungs for fifteen years. Small, wiry and slightly stooped at the right shoulder from years of carrying the pole, weathered light-brown skin, a narrow oval face with deep lines around the eyes and mouth, calm dark-brown eyes, thick straight eyebrows flecked with grey, a small flat nose, bare lips. Black hair streaked with grey, combed back into a small low bun. She wears a faded dark olive-green cotton kebaya kutubaru (a short front-opening blouse with a rectangular centre panel and small cloth-covered buttons), long-sleeved with the sleeves pushed up to the forearms, over a faded brown batik jarik wrapped as an ankle-length skirt, patterned with cream birds, leaves and orchids over a dotted fill in the Lamongan Sendang coastal style. A worn cream cotton selendang is folded on her right shoulder as a pad for the pole. Plain dark rubber flip-flops. Calloused hands, no jewelry. She moves steadily and quietly, with a patient warmth, and rarely raises her voice.
 ```
 
-**Deskripsi baku · Ibu Muda 1998**
+**Deskripsi baku: Ibu Muda 1998**
 
 ```
 Ibu Muda 1998, a Javanese woman in her early twenties, the wife of a laid-off factory worker in Surabaya in January 1998, just turned out of her rented room. Very slim and small, light-brown skin, a round face with a small pointed chin, wide anxious dark eyes, thin arched eyebrows, a small nose, pale lips. Long wavy black hair, damp and loosely tied at the nape. She wears a faded pink short-sleeved cotton T-shirt blouse with a small round collar over a knee-length dark-green cotton skirt, and cheap white plastic sandals. A brown-and-cream batik kain gendongan with a small floral vine pattern is slung across her body as a baby sling. Beside her: a cloth bundle and a striped woven plastic bag. A thin plain ring is her only jewelry. She keeps her shoulders curled over her baby, shy and frightened, speaking with her head bowed.
@@ -155,7 +155,7 @@ Cara pakai: buat tiga lembar baru dulu dan simpan dengan namanya. `Sumirah 1998`
 
 ### Lembar karakter
 
-**Lembar karakter · Sumirah 1998**
+**Lembar karakter: Sumirah 1998**
 
 Buat baru dengan mengunggah lembar `Sumirah 1980` dari pustaka (`aset/pustaka/tokoh/sumirah-1980/sumirah 1980.jpg`) sebagai acuan wajah.
 
@@ -171,7 +171,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Ningsih 1998**
+**Lembar karakter: Ningsih 1998**
 
 Buat baru dengan mengunggah lembar `Sumirah 1998` yang baru jadi sebagai acuan kemiripan wajah.
 
@@ -187,7 +187,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Ibu Muda 1998**
+**Lembar karakter: Ibu Muda 1998**
 
 ```
 Character reference sheet of Ibu Muda 1998.
@@ -202,7 +202,7 @@ Aspect ratio: 9:16
 
 ### Babak 1
 
-**Adegan 1 · Narasi (0:00–0:11):** Kamu Ningsih, anak Sumirah. Kata ibumu, kamu lahir di Surabaya dua puluh tahun lalu. Hanya itu yang pernah ia ceritakan.
+**Narasi adegan 1 (0:00–0:11):** Kamu Ningsih, anak Sumirah. Kata ibumu, kamu lahir di Surabaya dua puluh tahun lalu. Hanya itu yang pernah ia ceritakan.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -218,7 +218,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 1:** Hook; tetes hujan dari atap, bohlam yang bergoyang, dan napas Sumirah yang tidur membuat detik pertama hidup sementara Ningsih menoleh ke ibunya. Durasi: adegan ±11,3 dtk, klip 8 dtk; frame terakhir ditahan ±3 dtk.
+**Gerak klip adegan 1:** Hook; tetes hujan dari atap, bohlam yang bergoyang, dan napas Sumirah yang tidur membuat detik pertama hidup sementara Ningsih menoleh ke ibunya. Durasi: adegan ±11,3 dtk, klip 8 dtk; frame terakhir ditahan ±3 dtk.
 
 ```
 Ningsih's hands finish tying her ponytail and lower slowly; rainwater drips steadily from the eaves outside the door and the bare bulb sways slightly on its wire; Sumirah's shoulder rises and falls with slow sleeping breaths. Very slow camera push-in toward Ningsih.
@@ -226,7 +226,7 @@ An 8-second clip: slow, even, continuous motion from the first second to the las
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 2 · Narasi (0:11–0:20):** Januari 1998, rupiah jatuh. Pabrikmu di Rungkut memberhentikan buruhnya satu per satu, dan hari ini giliranmu.
+**Narasi adegan 2 (0:11–0:20):** Januari 1998, rupiah jatuh. Pabrikmu di Rungkut memberhentikan buruhnya satu per satu, dan hari ini giliranmu.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -240,7 +240,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:29):** Orang-orang memborong sembako. Tapi ibumu tetap memikul angsle keliling kampung, seperti lima belas tahun terakhir.
+**Narasi adegan 3 (0:20–0:29):** Orang-orang memborong sembako. Tapi ibumu tetap memikul angsle keliling kampung, seperti lima belas tahun terakhir.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -258,7 +258,7 @@ Aspect ratio: 9:16
 
 ### Babak 2
 
-**Adegan 4 · Narasi (0:29–0:40):** Sore itu di warung, seseorang berbisik cukup keras: "Itu anaknya pelacur di Kremil." Semua terdiam, lalu pura-pura tak mendengar.
+**Narasi adegan 4 (0:29–0:40):** Sore itu di warung, seseorang berbisik cukup keras: "Itu anaknya pelacur di Kremil." Semua terdiam, lalu pura-pura tak mendengar.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -272,7 +272,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:40–0:48):** Semua orang di Surabaya tahu Kremil. Tapi kamu tak pernah tahu ibumu pernah di sana.
+**Narasi adegan 5 (0:40–0:48):** Semua orang di Surabaya tahu Kremil. Tapi kamu tak pernah tahu ibumu pernah di sana.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -286,7 +286,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:57):** Malam itu kamu menunggu ibumu pulang. Belum sempat ia menurunkan pikulan, kamu sudah bertanya, keras.
+**Narasi adegan 6 (0:48–0:57):** Malam itu kamu menunggu ibumu pulang. Belum sempat ia menurunkan pikulan, kamu sudah bertanya, keras.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -304,7 +304,7 @@ Aspect ratio: 9:16
 
 ### Babak 3
 
-**Adegan 7 · Narasi (0:57–1:06):** Ibumu tidak menjawab. Ia membuka lemari, lalu mengeluarkan sehelai sarung pudar dan sebuah mangkuk enamel.
+**Narasi adegan 7 (0:57–1:06):** Ibumu tidak menjawab. Ia membuka lemari, lalu mengeluarkan sehelai sarung pudar dan sebuah mangkuk enamel.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -320,7 +320,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:06–1:20):** Waktu kamu masih bayi, kalian tidur di emper toko di Jalan Tunjungan. Suatu malam, seorang penjual angsle menyelimutimu dengan sarung ini...
+**Narasi adegan 8 (1:06–1:20):** Waktu kamu masih bayi, kalian tidur di emper toko di Jalan Tunjungan. Suatu malam, seorang penjual angsle menyelimutimu dengan sarung ini...
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -336,7 +336,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 8:** Momen hening; jari Sumirah mengusap sarung, bohlam berkedip, dan hujan di celah gedek mengisi sunyi. Durasi: adegan ±13,8 dtk, klip 8 dtk; frame terakhir ditahan ±6 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
+**Gerak klip adegan 8:** Momen hening; jari Sumirah mengusap sarung, bohlam berkedip, dan hujan di celah gedek mengisi sunyi. Durasi: adegan ±13,8 dtk, klip 8 dtk; frame terakhir ditahan ±6 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
 
 ```
 Sumirah's fingers slowly smooth the faded sarong on her lap; the bare bulb flickers faintly and rain streaks past the gaps in the bamboo wall; Ningsih blinks slowly and her lips tremble. Very slow camera push-in toward the sarong.
@@ -344,7 +344,7 @@ An 8-second clip: slow, even, continuous motion from the first second to the las
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 9 · Narasi (1:20–1:29):** Lalu ayahmu menyangkal kalian, dan kamu jatuh sakit. Ibumu pergi ke Kremil... supaya kamu bisa makan.
+**Narasi adegan 9 (1:20–1:29):** Lalu ayahmu menyangkal kalian, dan kamu jatuh sakit. Ibumu pergi ke Kremil... supaya kamu bisa makan.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -362,7 +362,7 @@ Aspect ratio: 9:16
 
 ### Babak 4
 
-**Adegan 10 · Narasi (1:29–1:41):** Kamu bertanya tentang ayahmu. Ternyata kamu mengenalnya: tukang becak yang dulu membeli angsle ibumu setiap malam, dan selalu membayar lebih.
+**Narasi adegan 10 (1:29–1:41):** Kamu bertanya tentang ayahmu. Ternyata kamu mengenalnya: tukang becak yang dulu membeli angsle ibumu setiap malam, dan selalu membayar lebih.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -378,7 +378,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:41–1:48):** Ibumu memaafkannya, tapi tak pernah kembali padanya. Ia meninggal waktu kamu kelas lima.
+**Narasi adegan 11 (1:41–1:48):** Ibumu memaafkannya, tapi tak pernah kembali padanya. Ia meninggal waktu kamu kelas lima.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -394,7 +394,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:48–1:56):** Kamu tak sanggup mendengar lagi. "Aku malu jadi anakmu!" Lalu kamu pergi, menembus hujan.
+**Narasi adegan 12 (1:48–1:56):** Kamu tak sanggup mendengar lagi. "Aku malu jadi anakmu!" Lalu kamu pergi, menembus hujan.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -412,7 +412,7 @@ Aspect ratio: 9:16
 
 ### Babak 5
 
-**Adegan 13 · Narasi (1:56–2:07):** Kakimu membawamu ke Jalan Tunjungan. Di emper sebuah toko, kamu berteduh di samping seorang ibu muda yang mendekap bayinya.
+**Narasi adegan 13 (1:56–2:07):** Kakimu membawamu ke Jalan Tunjungan. Di emper sebuah toko, kamu berteduh di samping seorang ibu muda yang mendekap bayinya.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -428,7 +428,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:07–2:17):** Suaminya baru kena PHK, katanya. Pagi tadi, pemilik kontrakan menyuruh mereka pergi, dan mereka tak punya tujuan.
+**Narasi adegan 14 (2:07–2:17):** Suaminya baru kena PHK, katanya. Pagi tadi, pemilik kontrakan menyuruh mereka pergi, dan mereka tak punya tujuan.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -444,7 +444,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:17–2:29):** Terdengar denting mangkuk dan derit pikulan. Ibumu datang mencarimu. Tapi ia berlutut dulu di depan bayi itu, menyelimutinya dengan sarung yang sama.
+**Narasi adegan 15 (2:17–2:29):** Terdengar denting mangkuk dan derit pikulan. Ibumu datang mencarimu. Tapi ia berlutut dulu di depan bayi itu, menyelimutinya dengan sarung yang sama.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -464,7 +464,7 @@ Aspect ratio: 9:16
 
 ### Babak 6
 
-**Adegan 16 · Narasi (2:29–2:40):** Dua puluh tahun lalu, bayi itu kamu. Kamu mengangkat pikulan dari bahu ibumu. "Mak, biar aku yang memikul."
+**Narasi adegan 16 (2:29–2:40):** Dua puluh tahun lalu, bayi itu kamu. Kamu mengangkat pikulan dari bahu ibumu. "Mak, biar aku yang memikul."
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -482,7 +482,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:40–2:50):** Dua puluh tahun lalu, doa ibumu dijawab dengan sehelai sarung. Malam ini, giliran kalian yang menjawab doa seorang ibu.
+**Narasi adegan 17 (2:40–2:50):** Dua puluh tahun lalu, doa ibumu dijawab dengan sehelai sarung. Malam ini, giliran kalian yang menjawab doa seorang ibu.
 
 ```
 Same character as the Ningsih 1998 reference image.
@@ -500,7 +500,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 17:** Penutup seri; gerimis, uap panci, dan langkah pelan ketiganya menjauh, berlanjut di bawah kartu Ulikan. Durasi: adegan ±14,3 dtk (10,8 dtk + 3,5 dtk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±6 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
+**Gerak klip adegan 17:** Penutup seri; gerimis, uap panci, dan langkah pelan ketiganya menjauh, berlanjut di bawah kartu Ulikan. Durasi: adegan ±14,3 dtk (10,8 dtk + 3,5 dtk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±6 dtk, jadi geraknya pelan dan merata tanpa berhenti mendadak.
 
 ```
 Light drizzle falls softly and thins, steam drifts up from the pot, and the streetlamp reflections ripple on the wet street; the three figures take slow small steps away and the umbrella sways gently. Static camera with a very slight push-in.
@@ -608,9 +608,9 @@ Tiga cue mengikuti perubahan suasana; sambung di editor dengan crossfade 1–2 d
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Krismon | 1–2 | 1:05 | Gelisah dan terdesak, lalu dingin dan tajam |
-| 2 · Lemari | 3–4 | 1:05 | Pecah dan lembut seperti kenangan, lalu meledak dan putus |
-| 3 · Pulang | 5–6 | 1:05 | Dingin, lalu tema seri menghangat dan selesai (penutup seri); berlanjut di bawah kartu Ulikan |
+| 1: Krismon | 1–2 | 1:05 | Gelisah dan terdesak, lalu dingin dan tajam |
+| 2: Lemari | 3–4 | 1:05 | Pecah dan lembut seperti kenangan, lalu meledak dan putus |
+| 3: Pulang | 5–6 | 1:05 | Dingin, lalu tema seri menghangat dan selesai (penutup seri); berlanjut di bawah kartu Ulikan |
 
 **Cue 1**
 
@@ -791,5 +791,5 @@ Busana buruh perempuan Rungkut bersandar pada kajian komuniti Rungkut Lor ([Pusp
 
 ## Ide cadangan
 
-- Rekaan · Sehelai Sarung · **Epilog 2003**: lima tahun kemudian Ningsih membuka warung angsle kecil di gang yang sama; ibu muda 1998 datang dengan anaknya yang sudah berjalan. Bisa jadi video bonus bila seri diminati.
-- Rekaan · Sehelai Sarung · **Surat Kasan**: Ningsih menemukan surat yang tak pernah dikirim Kasan; versi yang lebih sunyi untuk babak 4.
+- Rekaan, Sehelai Sarung, **Epilog 2003**: lima tahun kemudian Ningsih membuka warung angsle kecil di gang yang sama; ibu muda 1998 datang dengan anaknya yang sudah berjalan. Bisa jadi video bonus bila seri diminati.
+- Rekaan, Sehelai Sarung, **Surat Kasan**: Ningsih menemukan surat yang tak pernah dikirim Kasan; versi yang lebih sunyi untuk babak 4.

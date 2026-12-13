@@ -1,6 +1,6 @@
 # Konsep Video POV: Orang Iban di Ekspedisi Putussibau, 1894
 
-Nov 1, 2026 · @Rafi
+Nov 1, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -15,7 +15,7 @@ Seorang pemuda Iban dari Batang Lupar ikut ekspedisi Belanda 1894 yang berangkat
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Pemuda Iban Batang Lupar (fiktif), ±20 tahun, pendayung dan pemikul ekspedisi |
 | Jumlah ilustrasi | 20 (16 adegan + 4 lembar karakter: Pemuda Iban, Pemuda Kayan, Kontrolir, Dokter Muda) |
-| Versi | v1 · 2026-11-01 |
+| Versi | v1, 2026-11-01 |
 | Lapisan | Sejarah |
 | Latar | Putussibau dan hulu Kapuas |
 | Premis | Ekspedisi yang sudah sampai di seberang justru berbalik karena takut, dan orang yang paling dicurigai dalam rombongan adalah "kamu". |
@@ -178,7 +178,7 @@ Buat empat lembar karakter lebih dulu dan simpan dengan nama tokohnya. Unggah le
 
 ### Lembar karakter
 
-**Lembar karakter · Pemuda Iban**
+**Lembar karakter: Pemuda Iban**
 
 ```
 Character reference sheet of Pemuda Iban.
@@ -191,7 +191,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Pemuda Kayan**
+**Lembar karakter: Pemuda Kayan**
 
 ```
 Character reference sheet of Pemuda Kayan.
@@ -204,7 +204,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Kontrolir**
+**Lembar karakter: Kontrolir**
 
 ```
 Character reference sheet of Kontrolir.
@@ -217,7 +217,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Dokter Muda**
+**Lembar karakter: Dokter Muda**
 
 ```
 Character reference sheet of Dokter Muda.
@@ -232,7 +232,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Putussibau
 
-**Adegan 1 · Narasi (0:00–0:09):** Kamu berdiri di punggung pegunungan Borneo. Di bawah sana, air mengalir ke Mahakam... Besok pagi, kalian semua berbalik.
+**Narasi adegan 1 (0:00–0:09):** Kamu berdiri di punggung pegunungan Borneo. Di bawah sana, air mengalir ke Mahakam... Besok pagi, kalian semua berbalik.
 
 ```
 The viewer is Pemuda Iban: the hands and forearms in the foreground match the first-person panel of the Pemuda Iban reference image.
@@ -246,7 +246,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:19):** Sebulan sebelumnya, dua puluh empat perahu bersiap di Putussibau. Belanda ingin menembus pedalaman, dari hulu Kapuas sampai ke Mahakam.
+**Narasi adegan 2 (0:09–0:19):** Sebulan sebelumnya, dua puluh empat perahu bersiap di Putussibau. Belanda ingin menembus pedalaman, dari hulu Kapuas sampai ke Mahakam.
 
 ```
 Same character as the Pemuda Iban reference image.
@@ -261,7 +261,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:31):** Rombongan ini membawa delapan puluh lima orang Kayan dari Mendalam, dan delapan orang Iban. Kamu salah satunya. Kaummu dan kaum mereka sudah lama bermusuhan.
+**Narasi adegan 3 (0:19–0:31):** Rombongan ini membawa delapan puluh lima orang Kayan dari Mendalam, dan delapan orang Iban. Kamu salah satunya. Kaummu dan kaum mereka sudah lama bermusuhan.
 
 ```
 The viewer is Pemuda Iban: the hands and forearms in the foreground match the first-person panel of the Pemuda Iban reference image.
@@ -278,7 +278,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Kapuas
 
-**Adegan 4 · Narasi (0:31–0:41):** Hari demi hari, kalian mendayung melawan arus Kapuas yang deras. Di perahumu, tak seorang pun mengajakmu bicara, bahkan saat makan.
+**Narasi adegan 4 (0:31–0:41):** Hari demi hari, kalian mendayung melawan arus Kapuas yang deras. Di perahumu, tak seorang pun mengajakmu bicara, bahkan saat makan.
 
 ```
 Same character as the Pemuda Iban reference image.
@@ -292,7 +292,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:52):** Di sebuah jeram, perahu oleng hampir terbalik. Sebuah tangan Kayan mencengkeram lenganmu erat... lalu cepat-cepat melepaskannya, seolah tak terjadi apa-apa.
+**Narasi adegan 5 (0:41–0:52):** Di sebuah jeram, perahu oleng hampir terbalik. Sebuah tangan Kayan mencengkeram lenganmu erat... lalu cepat-cepat melepaskannya, seolah tak terjadi apa-apa.
 
 ```
 Same character as the Pemuda Iban reference image.
@@ -306,7 +306,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:52–1:00):** Rombongan berbelok ke Sungai Bungan, lalu Bulit, makin jauh ke hulu. Di Pangkalan Mahakam, perahu-perahu ditinggalkan.
+**Narasi adegan 6 (0:52–1:00):** Rombongan berbelok ke Sungai Bungan, lalu Bulit, makin jauh ke hulu. Di Pangkalan Mahakam, perahu-perahu ditinggalkan.
 
 ```
 Same character as the Pemuda Iban reference image.
@@ -321,7 +321,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Pegunungan
 
-**Adegan 7 · Narasi (1:00–1:10):** Kini semua beban dipikul di punggung. Beras, peti, dan alat-alat orang Belanda, naik turun bukit berlumpur, dari pagi sampai petang.
+**Narasi adegan 7 (1:00–1:10):** Kini semua beban dipikul di punggung. Beras, peti, dan alat-alat orang Belanda, naik turun bukit berlumpur, dari pagi sampai petang.
 
 ```
 The viewer is Pemuda Iban: the hands and forearms in the foreground match the first-person panel of the Pemuda Iban reference image.
@@ -335,7 +335,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:10–1:21):** Seorang ahli batuan Belanda berhenti di setiap tebing, mengetuk batu dengan palunya. Dokter muda di sebelahnya mencatat semua yang ia lihat.
+**Narasi adegan 8 (1:10–1:21):** Seorang ahli batuan Belanda berhenti di setiap tebing, mengetuk batu dengan palunya. Dokter muda di sebelahnya mencatat semua yang ia lihat.
 
 ```
 Same character as the Pemuda Iban reference image.
@@ -349,7 +349,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:21–1:31):** Empat belas Juli, kalian melewati punggung pegunungan. Untuk pertama kalinya, air di kakimu mengalir ke arah lain... ke Mahakam.
+**Narasi adegan 9 (1:21–1:31):** Empat belas Juli, kalian melewati punggung pegunungan. Untuk pertama kalinya, air di kakimu mengalir ke arah lain... ke Mahakam.
 
 ```
 Same character as the Pemuda Iban reference image.
@@ -364,7 +364,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Berbalik
 
-**Adegan 10 · Narasi (1:31–1:39):** Keesokan harinya, seorang utusan datang membawa kabar. Orang-orang di seberang katanya bersiap menyambut kalian dengan permusuhan.
+**Narasi adegan 10 (1:31–1:39):** Keesokan harinya, seorang utusan datang membawa kabar. Orang-orang di seberang katanya bersiap menyambut kalian dengan permusuhan.
 
 ```
 Same character as the Kontrolir reference image.
@@ -378,7 +378,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:39–1:48):** Kontrolir Belanda tidak mau mengambil risiko apa pun. Perintahnya singkat, dan tak bisa dibantah: semua berbalik pulang.
+**Narasi adegan 11 (1:39–1:48):** Kontrolir Belanda tidak mau mengambil risiko apa pun. Perintahnya singkat, dan tak bisa dibantah: semua berbalik pulang.
 
 ```
 Same character as the Kontrolir reference image.
@@ -393,7 +393,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:48–1:59):** Kamu menoleh ke lembah itu sekali lagi. Benarkah ada musuh di bawah sana... atau hanya kabar yang berjalan lebih cepat dari kalian?
+**Narasi adegan 12 (1:48–1:59):** Kamu menoleh ke lembah itu sekali lagi. Benarkah ada musuh di bawah sana... atau hanya kabar yang berjalan lebih cepat dari kalian?
 
 ```
 The viewer is Pemuda Iban: the hands and forearms in the foreground match the first-person panel of the Pemuda Iban reference image.
@@ -409,7 +409,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Pulang
 
-**Adegan 13 · Narasi (1:59–2:08):** Pulang jauh lebih cepat. Arus Kapuas membawa kalian kembali ke Putussibau pada dua puluh dua Juli.
+**Narasi adegan 13 (1:59–2:08):** Pulang jauh lebih cepat. Arus Kapuas membawa kalian kembali ke Putussibau pada dua puluh dua Juli.
 
 ```
 Same character as the Pemuda Iban reference image.
@@ -423,7 +423,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:08–2:17):** Malam itu, pemuda Kayan di perahumu menyodorkan sebungkus nasi. Tanpa sepatah kata. Kamu menerimanya.
+**Narasi adegan 14 (2:08–2:17):** Malam itu, pemuda Kayan di perahumu menyodorkan sebungkus nasi. Tanpa sepatah kata. Kamu menerimanya.
 
 ```
 The viewer is Pemuda Iban: the hands and forearms in the foreground match the first-person panel of the Pemuda Iban reference image.
@@ -438,7 +438,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:17–2:27):** Dua tahun kemudian, orang Kayan berangkat lagi dari Putussibau, mengantar dokter muda itu. Kali ini dengan satu syarat: tanpa pengawal bersenjata.
+**Narasi adegan 15 (2:17–2:27):** Dua tahun kemudian, orang Kayan berangkat lagi dari Putussibau, mengantar dokter muda itu. Kali ini dengan satu syarat: tanpa pengawal bersenjata.
 
 ```
 Same character as the Dokter Muda reference image.
@@ -452,7 +452,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:27–2:39):** Perahu-perahu itu menjauh. Kali ini, mereka sampai ke Mahakam... Jadi, yang dulu membuat kalian berbalik: musuh di seberang, atau senapan di perahu sendiri?
+**Narasi adegan 16 (2:27–2:39):** Perahu-perahu itu menjauh. Kali ini, mereka sampai ke Mahakam... Jadi, yang dulu membuat kalian berbalik: musuh di seberang, atau senapan di perahu sendiri?
 
 ```
 The viewer is Pemuda Iban: the hands and forearms in the foreground match the first-person panel of the Pemuda Iban reference image.
@@ -552,9 +552,9 @@ Karakter: 622
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Mudik | 1–2 | 1:05 | Sunyi dan sedih di hook, lalu canggung, tegang, dan bertenaga di jeram |
-| 2 · Batas Air | 3–4 | 1:05 | Berat dan lambat, terangkat takjub di puncak, lalu jatuh cemas dan getir |
-| 3 · Pulang | 5 | 0:45 | Lega, hening di api kecil, lalu menggantung |
+| 1: Mudik | 1–2 | 1:05 | Sunyi dan sedih di hook, lalu canggung, tegang, dan bertenaga di jeram |
+| 2: Batas Air | 3–4 | 1:05 | Berat dan lambat, terangkat takjub di puncak, lalu jatuh cemas dan getir |
+| 3: Pulang | 5 | 0:45 | Lega, hening di api kecil, lalu menggantung |
 
 **Cue 1**
 

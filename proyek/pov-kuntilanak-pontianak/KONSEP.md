@@ -1,6 +1,6 @@
 # Konsep Video POV: Kuntilanak di Balik Nama Pontianak
 
-Nov 19, 2026 · @Rafi
+Nov 19, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Pendayung terdepan rombongan Syarif Abdurrahman Alkadrie mendengar tawa dan tang
 | --- | --- |
 | Judul | POV: Kamu Mendengar Kuntilanak di Balik Nama Pontianak |
 | Slug | pov-kuntilanak-pontianak |
-| Versi | v2 · 2026-11-20 |
+| Versi | v2, 2026-11-20 |
 | Durasi | 3:00 maksimum, target ±2:50 (perkiraan saat ini ±2:45 termasuk elemen merek) |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -157,7 +157,7 @@ Ketegangan naik di babak 2 dan 3, pecah oleh dentuman di babak 4 (adegan 11 heni
 
 ### Lembar karakter
 
-**Lembar karakter · Pendayung**
+**Lembar karakter: Pendayung**
 
 ```
 Character reference sheet of Pendayung.
@@ -170,7 +170,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Wak Saleh**
+**Lembar karakter: Wak Saleh**
 
 ```
 Character reference sheet of Wak Saleh.
@@ -183,7 +183,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Kuntilanak**
+**Lembar karakter: Kuntilanak**
 
 ```
 Character reference sheet of Kuntilanak.
@@ -198,7 +198,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Senja di Kapuas
 
-**Adegan 1 · Narasi (0:00–0:08):** Kamu mendengar suara tawa seram itu lebih dulu dari siapa pun. Karena perahumu paling depan.
+**Narasi adegan 1 (0:00–0:08):** Kamu mendengar suara tawa seram itu lebih dulu dari siapa pun. Karena perahumu paling depan.
 
 ```
 The viewer is Pendayung: the hands and forearms in the foreground match the first-person panel of the Pendayung reference image.
@@ -212,7 +212,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:18):** Sore itu, rombongan Syarif Abdurrahman menyusuri Sungai Kapuas. Mereka berangkat dari Mempawah, mencari tanah untuk dihuni. Dan kamu yang membuka jalan.
+**Narasi adegan 2 (0:08–0:18):** Sore itu, rombongan Syarif Abdurrahman menyusuri Sungai Kapuas. Mereka berangkat dari Mempawah, mencari tanah untuk dihuni. Dan kamu yang membuka jalan.
 
 ```
 Same character as the Pendayung reference image.
@@ -225,7 +225,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:30):** Di buritan, Wak Saleh memegang kemudi. Sudah puluhan tahun ia hidup di sungai. Tapi sejak tengah hari, ia tidak bicara sepatah kata pun.
+**Narasi adegan 3 (0:18–0:30):** Di buritan, Wak Saleh memegang kemudi. Sudah puluhan tahun ia hidup di sungai. Tapi sejak tengah hari, ia tidak bicara sepatah kata pun.
 
 ```
 Same character as the Wak Saleh reference image.
@@ -242,7 +242,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Tawa dari pohon tinggi
 
-**Adegan 4 · Narasi (0:30–0:41):** Matahari tenggelam saat pertemuan sungai mulai terlihat. Lalu dari pohon besar di tepi sungai... terdengar tawa. Tinggi. Panjang. Suara perempuan.
+**Narasi adegan 4 (0:30–0:41):** Matahari tenggelam saat pertemuan sungai mulai terlihat. Lalu dari pohon besar di tepi sungai... terdengar tawa. Tinggi. Panjang. Suara perempuan.
 
 ```
 Same character as the Kuntilanak reference image.
@@ -257,7 +257,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:51):** Wak Saleh mendesis dari belakang. Jangan menoleh ke pohon itu, katanya. Jangan berhenti. Terus dayung, apa pun yang kau dengar.
+**Narasi adegan 5 (0:41–0:51):** Wak Saleh mendesis dari belakang. Jangan menoleh ke pohon itu, katanya. Jangan berhenti. Terus dayung, apa pun yang kau dengar.
 
 ```
 Same character as the Wak Saleh reference image.
@@ -270,7 +270,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:51–1:01):** Tapi tawa itu ikut bergerak, dari satu pohon ke pohon berikutnya, mengikuti perahumu. Lalu, tiba-tiba, tawanya berubah... menjadi tangis.
+**Narasi adegan 6 (0:51–1:01):** Tapi tawa itu ikut bergerak, dari satu pohon ke pohon berikutnya, mengikuti perahumu. Lalu, tiba-tiba, tawanya berubah... menjadi tangis.
 
 ```
 Same character as the Kuntilanak reference image.
@@ -287,7 +287,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Perahu berhenti
 
-**Adegan 7 · Narasi (1:01–1:11):** Tangisnya panjang, seperti perempuan yang kehilangan sesuatu. Satu per satu, para pendayung mengangkat dayungnya. Tak seorang pun mau menepi malam itu.
+**Narasi adegan 7 (1:01–1:11):** Tangisnya panjang, seperti perempuan yang kehilangan sesuatu. Satu per satu, para pendayung mengangkat dayungnya. Tak seorang pun mau menepi malam itu.
 
 ```
 Wide shot at water level among the boats, at night.
@@ -299,7 +299,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:22):** Tanpa dayung, arus menyeret perahumu pelan ke tepi. Ke bawah pohon itu. Kamu ingin mendayung, tapi tanganmu tidak mau bergerak.
+**Narasi adegan 8 (1:11–1:22):** Tanpa dayung, arus menyeret perahumu pelan ke tepi. Ke bawah pohon itu. Kamu ingin mendayung, tapi tanganmu tidak mau bergerak.
 
 ```
 Same character as the Kuntilanak reference image.
@@ -314,7 +314,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:22–1:31):** Lalu terdengar perintah dari perahu Syarif Abdurrahman di belakang. Orang-orang menyiapkan meriam. Moncongnya diarahkan ke pepohonan di tepi sungai.
+**Narasi adegan 9 (1:22–1:31):** Lalu terdengar perintah dari perahu Syarif Abdurrahman di belakang. Orang-orang menyiapkan meriam. Moncongnya diarahkan ke pepohonan di tepi sungai.
 
 ```
 Wide shot from a distance at night, looking back across the water at a larger boat.
@@ -328,7 +328,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Dentuman
 
-**Adegan 10 · Narasi (1:31–1:40):** Dentuman membelah malam! Cahayanya memantul di air, dan perahumu ikut bergetar. Burung-burung terbang dari dahan sekaligus.
+**Narasi adegan 10 (1:31–1:40):** Dentuman membelah malam! Cahayanya memantul di air, dan perahumu ikut bergetar. Burung-burung terbang dari dahan sekaligus.
 
 ```
 The viewer is Pendayung: the hands and forearms in the foreground match the first-person panel of the Pendayung reference image.
@@ -342,7 +342,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:40–1:50):** Lalu... sunyi. Tak ada tawa. Tak ada tangis. Hanya asap meriam di atas air, dan napasmu sendiri.
+**Narasi adegan 11 (1:40–1:50):** Lalu... sunyi. Tak ada tawa. Tak ada tangis. Hanya asap meriam di atas air, dan napasmu sendiri.
 
 ```
 The viewer is Pendayung: the hands and forearms in the foreground match the first-person panel of the Pendayung reference image.
@@ -358,7 +358,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Fajar di pertemuan sungai
 
-**Adegan 12 · Narasi (1:50–2:00):** Menjelang fajar, rombongan tiba di pertemuan Sungai Kapuas dan Sungai Landak. Konon, di sekitar sinilah peluru meriam semalam jatuh.
+**Narasi adegan 12 (1:50–2:00):** Menjelang fajar, rombongan tiba di pertemuan Sungai Kapuas dan Sungai Landak. Konon, di sekitar sinilah peluru meriam semalam jatuh.
 
 ```
 Same character as the Pendayung reference image.
@@ -371,7 +371,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (2:00–2:10):** Kapak-kapak mulai diayunkan. Hutan dibuka, pohon-pohon besar ditebang untuk balai dan rumah. Pohon tinggi yang semalam bersuara... ikut tumbang.
+**Narasi adegan 13 (2:00–2:10):** Kapak-kapak mulai diayunkan. Hutan dibuka, pohon-pohon besar ditebang untuk balai dan rumah. Pohon tinggi yang semalam bersuara... ikut tumbang.
 
 ```
 Medium-wide shot from a low angle in the forest clearing at early morning.
@@ -383,7 +383,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:10–2:20):** Orang-orang tertawa lega. Kata mereka, hantunya sudah pergi. Tapi kamu masih ingat tangis itu, dan kamu tidak ikut tertawa.
+**Narasi adegan 14 (2:10–2:20):** Orang-orang tertawa lega. Kata mereka, hantunya sudah pergi. Tapi kamu masih ingat tangis itu, dan kamu tidak ikut tertawa.
 
 ```
 The viewer is Pendayung: the hands and forearms in the foreground match the first-person panel of the Pendayung reference image.
@@ -399,7 +399,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Malam pertama
 
-**Adegan 15 · Narasi (2:20–2:30):** Malam pertama di tanah baru. Pelita di pondok hampir padam. Semua orang sudah tidur, kecuali kamu. Matamu terus menatap sungai.
+**Narasi adegan 15 (2:20–2:30):** Malam pertama di tanah baru. Pelita di pondok hampir padam. Semua orang sudah tidur, kecuali kamu. Matamu terus menatap sungai.
 
 ```
 The viewer is Pendayung: the hands and forearms in the foreground match the first-person panel of the Pendayung reference image.
@@ -413,7 +413,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:30–2:40):** Lalu dari seberang sungai, terdengar tangis. Pelan sekali, nyaris hilang dibawa arus. Seperti seseorang yang masih mencari jalan pulang.
+**Narasi adegan 16 (2:30–2:40):** Lalu dari seberang sungai, terdengar tangis. Pelan sekali, nyaris hilang dibawa arus. Seperti seseorang yang masih mencari jalan pulang.
 
 ```
 Same character as the Kuntilanak reference image.
@@ -523,9 +523,9 @@ Karakter: 335
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Senja dan tawa | 1–2 | 1:10 | Sunyi yang mengancam, mengencang saat tawa muncul |
-| 2 · Ketakutan dan dentuman | 3–4 | 0:55 | Detak berat, memuncak di dentuman, lalu nyaris hening |
-| 3 · Fajar dan tangis | 5–6 | 0:55 | Tenang yang dingin, makin sepi dan menghantui |
+| 1: Senja dan tawa | 1–2 | 1:10 | Sunyi yang mengancam, mengencang saat tawa muncul |
+| 2: Ketakutan dan dentuman | 3–4 | 0:55 | Detak berat, memuncak di dentuman, lalu nyaris hening |
+| 3: Fajar dan tangis | 5–6 | 0:55 | Tenang yang dingin, makin sepi dan menghantui |
 
 Pengaturan: Custom, Instrumental. Buat 2 sampai 4 variasi per cue; turunkan musik hampir ke nol di adegan hening.
 

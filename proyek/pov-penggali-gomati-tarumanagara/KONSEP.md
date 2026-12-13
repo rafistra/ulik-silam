@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Penggali Sungai Gomati di Negeri Taruma |
 | Slug | pov-penggali-gomati-tarumanagara |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Pesisir utara Jawa bagian barat, masa Tarumanagara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,11 +39,11 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 5, 8, 10, 13 (dari belakang, samping, atau sedang bergerak; wajah tidak dominan). Brahmana Tua tampil di adegan 3 dan 6 (bidikan A, menatap "kamu") dan 11 (bidikan B). Adegan 16–18 epilog tanpa tokoh berlembar karakter.
 
-**Deskripsi tokoh baku · Penggali Gomati:** Penggali Gomati, a fictional commoner digger from a coastal village of 5th-century northern western Java, about 25 years old. Lean and wiry, warm medium-brown sun-darkened skin, oval face with broad cheekbones, dark almond-shaped eyes, thick straight brows, a wide low-bridged nose, full lips, a faint moustache, long black hair twisted into a knot at the nape and tied with a strip of plain undyed cloth. Bare-chested. A knee-length hip wrap of coarse plain undyed handwoven cotton, light tan and mud-stained, tucked at the waist, hitched up between the legs and held by a twisted plant-fibre cord. Barefoot, feet caked with grey mud. One smooth dark-green glass bangle on the left wrist, a thin fibre cord around the right wrist, no other jewelry. Carries a short wooden-handled hoe with a small narrow iron blade lashed on with rattan, and a shallow woven bamboo basket. Steady, patient eyes and slightly stooped shoulders, always half ready to bend back to the ground.
+**Deskripsi tokoh baku (Penggali Gomati):** Penggali Gomati, a fictional commoner digger from a coastal village of 5th-century northern western Java, about 25 years old. Lean and wiry, warm medium-brown sun-darkened skin, oval face with broad cheekbones, dark almond-shaped eyes, thick straight brows, a wide low-bridged nose, full lips, a faint moustache, long black hair twisted into a knot at the nape and tied with a strip of plain undyed cloth. Bare-chested. A knee-length hip wrap of coarse plain undyed handwoven cotton, light tan and mud-stained, tucked at the waist, hitched up between the legs and held by a twisted plant-fibre cord. Barefoot, feet caked with grey mud. One smooth dark-green glass bangle on the left wrist, a thin fibre cord around the right wrist, no other jewelry. Carries a short wooden-handled hoe with a small narrow iron blade lashed on with rattan, and a shallow woven bamboo basket. Steady, patient eyes and slightly stooped shoulders, always half ready to bend back to the ground.
 
-**Deskripsi tokoh baku · Brahmana Tua:** Brahmana Tua, a fictional elderly Brahmin priest of the Taruma court on the north coast of western Java in the 5th century, about 60 years old. Lean and upright, deep warm-brown skin with fine wrinkles, a long narrow face, hooded dark eyes under grey brows, a long straight nose, thin lips, clean-shaven. Head shaved smooth except for a small tuft of grey hair tied at the crown. A long plain white unstitched cotton cloth wrapped at the waist and falling to the ankles, pleated and tucked at the back; a second plain white cloth draped over the left shoulder; a thin white sacred thread from the left shoulder across the bare chest to the right hip. Small plain gold ear studs, no other jewelry. Barefoot. Carries a tall notched wooden measuring staff and a coil of knotted plant-fibre cord. Calm and unhurried, watching the sky and the ground more than people.
+**Deskripsi tokoh baku (Brahmana Tua):** Brahmana Tua, a fictional elderly Brahmin priest of the Taruma court on the north coast of western Java in the 5th century, about 60 years old. Lean and upright, deep warm-brown skin with fine wrinkles, a long narrow face, hooded dark eyes under grey brows, a long straight nose, thin lips, clean-shaven. Head shaved smooth except for a small tuft of grey hair tied at the crown. A long plain white unstitched cotton cloth wrapped at the waist and falling to the ankles, pleated and tucked at the back; a second plain white cloth draped over the left shoulder; a thin white sacred thread from the left shoulder across the bare chest to the right hip. Small plain gold ear studs, no other jewelry. Barefoot. Carries a tall notched wooden measuring staff and a coil of knotted plant-fibre cord. Calm and unhurried, watching the sky and the ground more than people.
 
-**Tangan baku · Babak 1–5:** Hands and forearms of a coastal West Javanese man in his mid-twenties: warm medium-brown sun-darkened skin, wiry bare forearms with no sleeves, broad palms with thick calluses and raw cracked blisters, grey coastal mud dried in the creases, short broken nails rimmed with mud, a single smooth dark-green glass bangle on the left wrist, a thin twisted plant-fibre cord around the right wrist, no rings or tattoos.
+**Tangan baku babak 1–5:** Hands and forearms of a coastal West Javanese man in his mid-twenties: warm medium-brown sun-darkened skin, wiry bare forearms with no sleeves, broad palms with thick calluses and raw cracked blisters, grey coastal mud dried in the creases, short broken nails rimmed with mud, a single smooth dark-green glass bangle on the left wrist, a thin twisted plant-fibre cord around the right wrist, no rings or tattoos.
 
 **Figuran:** para penggali laki-laki dan perempuan dari berbagai usia dan perawakan, kain pinggang polos cokelat atau tan, sebagian rambut digelung, tanpa gelang kaca hijau dan tanpa kain putih. Perempuan memakai kain polos yang dililitkan di bawah ketiak (tafsir). Tiga brahmana muda (adegan 11) berambut hitam dan berkain putih polos, lebih muda dari Brahmana Tua. Pemahat (adegan 14) lelaki tua berjanggut putih tipis dengan kain penutup rambut. Anak-anak kampung abad ke-19 (adegan 16) bersarung polos atau kotak, bukan batik. Epilog modern (17, 18) memakai pakaian masa kini tanpa logo.
 
@@ -126,7 +126,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Penggali Gomat
 
 ### Lembar karakter
 
-**Lembar karakter · Penggali Gomati**
+**Lembar karakter: Penggali Gomati**
 
 ```
 Character reference sheet of Penggali Gomati.
@@ -139,7 +139,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Brahmana Tua**
+**Lembar karakter: Brahmana Tua**
 
 ```
 Character reference sheet of Brahmana Tua.
@@ -154,7 +154,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Hari baik
 
-**Adegan 1 · Narasi (0:00–0:07):** Kamu akan menggali sebuah sungai. Dengan tangan. Dalam dua puluh satu hari.
+**Narasi adegan 1 (0:00–0:07):** Kamu akan menggali sebuah sungai. Dengan tangan. Dalam dua puluh satu hari.
 
 ```
 The viewer is Penggali Gomati: the hands and forearms in the foreground match the first-person panel of the Penggali Gomati reference image.
@@ -168,7 +168,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:07–0:17):** Kamu orang pesisir di negeri Taruma. Tiap musim hujan, banjir merendam sawah dan kampungmu. Raja Purnawarman memerintahkan sungai baru: Gomati.
+**Narasi adegan 2 (0:07–0:17):** Kamu orang pesisir di negeri Taruma. Tiap musim hujan, banjir merendam sawah dan kampungmu. Raja Purnawarman memerintahkan sungai baru: Gomati.
 
 ```
 Same character as the Penggali Gomati reference image.
@@ -182,7 +182,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:29):** Tahun kedua puluh dua pemerintahan sang raja. Brahmana memilih hari baik: hari kedelapan paro gelap bulan Phalguna. Cangkul pertama jatuh... dan hari mulai dihitung.
+**Narasi adegan 3 (0:17–0:29):** Tahun kedua puluh dua pemerintahan sang raja. Brahmana memilih hari baik: hari kedelapan paro gelap bulan Phalguna. Cangkul pertama jatuh... dan hari mulai dihitung.
 
 ```
 The viewer is Penggali Gomati: the hands and forearms in the foreground match the first-person panel of the Penggali Gomati reference image.
@@ -200,7 +200,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Lumpur pesisir
 
-**Adegan 4 · Narasi (0:29–0:38):** Hari ketiga, telapak tanganmu sudah robek. Tanah pesisir ini lumpur, pasir, dan kerang. Tiap kamu angkat, air merembes lagi.
+**Narasi adegan 4 (0:29–0:38):** Hari ketiga, telapak tanganmu sudah robek. Tanah pesisir ini lumpur, pasir, dan kerang. Tiap kamu angkat, air merembes lagi.
 
 ```
 The viewer is Penggali Gomati: the hands and forearms in the foreground match the first-person panel of the Penggali Gomati reference image.
@@ -214,7 +214,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:38–0:48):** Orang-orang berbaris sepanjang galian. Keranjang tanah berpindah dari tangan ke tangan. Kabarnya, sungai ini akan menjinakkan banjir dan mengairi sawah.
+**Narasi adegan 5 (0:38–0:48):** Orang-orang berbaris sepanjang galian. Keranjang tanah berpindah dari tangan ke tangan. Kabarnya, sungai ini akan menjinakkan banjir dan mengairi sawah.
 
 ```
 Same character as the Penggali Gomati reference image.
@@ -228,7 +228,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:58):** Panjangnya enam ribu seratus dua puluh dua busur. Kira-kira sebelas kilometer. Dan langit di selatan mulai gelap...
+**Narasi adegan 6 (0:48–0:58):** Panjangnya enam ribu seratus dua puluh dua busur. Kira-kira sebelas kilometer. Dan langit di selatan mulai gelap...
 
 ```
 The viewer is Penggali Gomati: the hands and forearms in the foreground match the first-person panel of the Penggali Gomati reference image.
@@ -245,7 +245,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Hujan dan simpul
 
-**Adegan 7 · Narasi (0:58–1:08):** Kalau hujan turun sekarang, dinding galian ini runtuh. Di bawah obor, kalian menancapkan bambu. Lumpur kalian tahan dengan bahu sendiri.
+**Narasi adegan 7 (0:58–1:08):** Kalau hujan turun sekarang, dinding galian ini runtuh. Di bawah obor, kalian menancapkan bambu. Lumpur kalian tahan dengan bahu sendiri.
 
 ```
 The viewer is Penggali Gomati: the hands and forearms in the foreground match the first-person panel of the Penggali Gomati reference image.
@@ -259,7 +259,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:08–1:15):** Pagi harinya, galian sampai di tanah kakek sang raja, seorang resi. Gomati harus membelahnya.
+**Narasi adegan 8 (1:08–1:15):** Pagi harinya, galian sampai di tanah kakek sang raja, seorang resi. Gomati harus membelahnya.
 
 ```
 Same character as the Penggali Gomati reference image.
@@ -273,7 +273,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:15–1:23):** Kamu menghitung hari dengan simpul di seutas tali. Sembilan belas. Dua puluh. Satu simpul lagi...
+**Narasi adegan 9 (1:15–1:23):** Kamu menghitung hari dengan simpul di seutas tali. Sembilan belas. Dua puluh. Satu simpul lagi...
 
 ```
 The viewer is Penggali Gomati: the hands and forearms in the foreground match the first-person panel of the Penggali Gomati reference image.
@@ -289,7 +289,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Air jernih
 
-**Adegan 10 · Narasi (1:23–1:31):** Hari ketiga belas paro terang bulan Caitra, sekat tanah terakhir dijebol. Air jernih memenuhi Gomati.
+**Narasi adegan 10 (1:23–1:31):** Hari ketiga belas paro terang bulan Caitra, sekat tanah terakhir dijebol. Air jernih memenuhi Gomati.
 
 ```
 Same character as the Penggali Gomati reference image.
@@ -303,7 +303,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:31–1:39):** Dua puluh satu hari, dan Gomati selesai. Para brahmana menggelar upacara. Seribu sapi dihadiahkan kepada mereka.
+**Narasi adegan 11 (1:31–1:39):** Dua puluh satu hari, dan Gomati selesai. Para brahmana menggelar upacara. Seribu sapi dihadiahkan kepada mereka.
 
 ```
 Same character as the Brahmana Tua reference image.
@@ -317,7 +317,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:39–1:49):** Kamu menatap tanganmu sendiri. Tak ada yang mencatat bagian para penggali. Lalu datang sebongkah batu besar dari hulu...
+**Narasi adegan 12 (1:39–1:49):** Kamu menatap tanganmu sendiri. Tak ada yang mencatat bagian para penggali. Lalu datang sebongkah batu besar dari hulu...
 
 ```
 The viewer is Penggali Gomati: the hands and forearms in the foreground match the first-person panel of the Penggali Gomati reference image.
@@ -333,7 +333,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Batu dari selatan
 
-**Adegan 13 · Narasi (1:49–1:58):** Batu sebesar itu tak mungkin berasal dari lumpur ini. Mungkin ia dibawa lewat sungai, dari gunung di selatan.
+**Narasi adegan 13 (1:49–1:58):** Batu sebesar itu tak mungkin berasal dari lumpur ini. Mungkin ia dibawa lewat sungai, dari gunung di selatan.
 
 ```
 Same character as the Penggali Gomati reference image.
@@ -347,7 +347,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (1:58–2:07):** Pemahat menoreh huruf Pallawa, dalam bahasa Sanskerta. Lima baris melingkari batu... dan kamu tak bisa membacanya.
+**Narasi adegan 14 (1:58–2:07):** Pemahat menoreh huruf Pallawa, dalam bahasa Sanskerta. Lima baris melingkari batu... dan kamu tak bisa membacanya.
 
 ```
 The viewer is Penggali Gomati: the hands and forearms in the foreground match the first-person panel of the Penggali Gomati reference image.
@@ -361,7 +361,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:07–2:17):** Batu itu menyebut raja, sungai, hari, dan seribu sapi. Tidak namamu. Lalu tanah pelan-pelan menelannya...
+**Narasi adegan 15 (2:07–2:17):** Batu itu menyebut raja, sungai, hari, dan seribu sapi. Tidak namamu. Lalu tanah pelan-pelan menelannya...
 
 ```
 The viewer is Penggali Gomati: the hands and forearms in the foreground match the first-person panel of the Penggali Gomati reference image.
@@ -377,7 +377,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Batutumbuh
 
-**Adegan 16 · Narasi (2:17–2:26):** Empat belas abad kemudian, batu itu muncul dari tanah. Hanya puncaknya yang terlihat. Orang menamai kampungnya Batutumbuh.
+**Narasi adegan 16 (2:17–2:26):** Empat belas abad kemudian, batu itu muncul dari tanah. Hanya puncaknya yang terlihat. Orang menamai kampungnya Batutumbuh.
 
 ```
 Medium-wide shot at a low ground-level angle, a hazy morning in a quiet coastal village, a pale sky above tall coconut palms.
@@ -390,7 +390,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:26–2:33):** Letak Gomati kini tak pasti. Mungkin Kali Cakung, mungkin bukan. Batunya kini di Museum Nasional.
+**Narasi adegan 17 (2:26–2:33):** Letak Gomati kini tak pasti. Mungkin Kali Cakung, mungkin bukan. Batunya kini di Museum Nasional.
 
 ```
 Medium shot at eye level in a dim museum gallery, warm spotlights falling from a dark ceiling.
@@ -403,7 +403,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 18 · Narasi (2:33–2:44):** Kali Cakung kini ikut ditampung Kanal Banjir Timur. Enam belas abad berlalu... dan kota ini masih menggali sungai melawan banjir.
+**Narasi adegan 18 (2:33–2:44):** Kali Cakung kini ikut ditampung Kanal Banjir Timur. Enam belas abad berlalu... dan kota ini masih menggali sungai melawan banjir.
 
 ```
 Wide shot from a slightly high angle on a concrete embankment at dusk, a heavy sky of grey rain clouds glowing amber at the edges.
@@ -513,9 +513,9 @@ Karakter: 436
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Hari baik di lumpur | 1–2 | 1:05 | Khidmat dan tegang, ritme kerja yang berat, mendung di akhir |
-| 2 · Hujan dan air jernih | 3–4 | 1:00 | Genting di hujan, sunyi di simpul, meledak lega saat air masuk, turun di tangan kosong |
-| 3 · Batu tanpa nama | 5–6 | 1:00 | Sunyi, berat, hening, lalu hangat dan reflektif di epilog |
+| 1: Hari baik di lumpur | 1–2 | 1:05 | Khidmat dan tegang, ritme kerja yang berat, mendung di akhir |
+| 2: Hujan dan air jernih | 3–4 | 1:00 | Genting di hujan, sunyi di simpul, meledak lega saat air masuk, turun di tangan kosong |
+| 3: Batu tanpa nama | 5–6 | 1:00 | Sunyi, berat, hening, lalu hangat dan reflektif di epilog |
 
 **Cue 1**
 
@@ -774,6 +774,6 @@ Gambar di bawah belum dilihat dari sesi ini; Rafi perlu mencarinya, membukanya, 
 
 ## Ide cadangan
 
-- sejarah · Prasasti Tugu · POV pemahat yang menoreh nama raja di batu tetapi tak boleh menorehkan namanya sendiri; alurnya hanya beberapa hari di bengkel pahat. Hook: "Kamu menulis nama raja di batu ini. Namamu sendiri... tidak boleh ada." Ditolak sebagai posisi utama karena rentang waktunya sempit dan tidak ada sumber tentang pemahatnya; dipakai sebagai figuran di adegan 14.
-- sejarah · Tarumanagara · POV brahmana muda yang menghitung hari baik dan menerima bagian dari seribu sapi. Hook: "Seribu sapi akan digiring ke arahmu. Kamu hanya perlu memastikan sungainya selesai tepat waktu." Ditolak karena sudutnya terlalu dekat dengan Yupa Kutai dan menjauhkan fokus dari kerja rakyat.
-- sejarah · Batutumbuh · POV anak Kampung Batutumbuh pada 1879–1911 yang tumbuh besar di samping batu bertulisan, lalu melihatnya diangkut ke museum di Batavia. Hook: "Batu di halamanmu makin tinggi tiap musim hujan. Lalu suatu hari, orang Belanda datang mengambilnya." Ditolak sebagai alur utama karena proses pemindahan 1911 minim sumber yang bisa dibuka; cocok sebagai video lanjutan bila arsip Notulen Bataviaasch Genootschap bisa dibaca.
+- sejarah, Prasasti Tugu, POV pemahat yang menoreh nama raja di batu tetapi tak boleh menorehkan namanya sendiri; alurnya hanya beberapa hari di bengkel pahat. Hook: "Kamu menulis nama raja di batu ini. Namamu sendiri... tidak boleh ada." Ditolak sebagai posisi utama karena rentang waktunya sempit dan tidak ada sumber tentang pemahatnya; dipakai sebagai figuran di adegan 14.
+- sejarah, Tarumanagara, POV brahmana muda yang menghitung hari baik dan menerima bagian dari seribu sapi. Hook: "Seribu sapi akan digiring ke arahmu. Kamu hanya perlu memastikan sungainya selesai tepat waktu." Ditolak karena sudutnya terlalu dekat dengan Yupa Kutai dan menjauhkan fokus dari kerja rakyat.
+- sejarah, Batutumbuh, POV anak Kampung Batutumbuh pada 1879–1911 yang tumbuh besar di samping batu bertulisan, lalu melihatnya diangkut ke museum di Batavia. Hook: "Batu di halamanmu makin tinggi tiap musim hujan. Lalu suatu hari, orang Belanda datang mengambilnya." Ditolak sebagai alur utama karena proses pemindahan 1911 minim sumber yang bisa dibuka; cocok sebagai video lanjutan bila arsip Notulen Bataviaasch Genootschap bisa dibaca.

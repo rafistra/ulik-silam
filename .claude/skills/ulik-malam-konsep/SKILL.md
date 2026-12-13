@@ -9,11 +9,11 @@ Skill ini menyusun konsep video untuk akun **Ulik Malam** (TikTok dan YouTube Sh
 
 Tahapannya:
 
-- **Tahap S · Rencana seri:** nama seri, jenis cerita, template struktur, jumlah episode, motif bunyi, warna suasana, dan peta episode.
-- **Tahap 1 · Brief episode.**
-- **Tahap 2A · Naskah, peta kail, dan verifikasi.**
-- **Tahap 2B · Visual, audio, kartu penutup, judul, dan caption,** lalu serah terima.
-- **Tahap R · Revisi** konsep episode atau rencana seri yang sudah disetujui.
+- **Tahap S (Rencana seri):** nama seri, jenis cerita, template struktur, jumlah episode, motif bunyi, warna suasana, dan peta episode.
+- **Tahap 1: Brief episode.**
+- **Tahap 2A: Naskah, peta kail, dan verifikasi.**
+- **Tahap 2B: Visual, audio, kartu penutup, judul, dan caption,** lalu serah terima.
+- **Tahap R: Revisi** konsep episode atau rencana seri yang sudah disetujui.
 
 Prinsip utamanya: **mencekam pelan, jujur di luar cerita.** Di dalam cerita, yang seram benar-benar terjadi dan tidak diejek. Di luar cerita (caption, deskripsi playlist, kartu Jejak), video selalu jujur menyatakan seberapa nyata ceritanya.
 
@@ -94,13 +94,13 @@ Jawaban singkat dan mudah dipilih.
 
 | Template | Episode | Alur | Cocok untuk |
 | --- | --- | --- | --- |
-| A · Aturan | 3 | aturan ganjil → aturan dilanggar → akibat | Urban Legend, Rekaan |
-| B · Malam demi malam | 3–7 | tiap episode satu malam; gangguan makin dekat | Urban Legend, Legenda |
-| C · Saksi bergilir | 3–6 | kejadian yang sama dari mata orang berbeda; tiap saksi menambah satu potongan | Kisah Nyata, Legenda |
-| D · Penelusuran | 3–6 | pertanyaan → petunjuk → kebenaran yang lebih buruk dari dugaan | Kisah Nyata, Legenda |
-| E · Mundur waktu | 3 | dibuka dari akibat, lalu mundur ke penyebab | Rekaan, Urban Legend |
-| F · Benda berpindah | 3–6 | satu benda berpindah tangan; tiap episode pemilik baru | Rekaan, Legenda |
-| G · Dua zaman | 4–6 | episode berselang antara dulu dan sekarang, bertemu di episode terakhir | Kisah Nyata, Legenda |
+| A: Aturan | 3 | aturan ganjil → aturan dilanggar → akibat | Urban Legend, Rekaan |
+| B: Malam demi malam | 3–7 | tiap episode satu malam; gangguan makin dekat | Urban Legend, Legenda |
+| C: Saksi bergilir | 3–6 | kejadian yang sama dari mata orang berbeda; tiap saksi menambah satu potongan | Kisah Nyata, Legenda |
+| D: Penelusuran | 3–6 | pertanyaan → petunjuk → kebenaran yang lebih buruk dari dugaan | Kisah Nyata, Legenda |
+| E: Mundur waktu | 3 | dibuka dari akibat, lalu mundur ke penyebab | Rekaan, Urban Legend |
+| F: Benda berpindah | 3–6 | satu benda berpindah tangan; tiap episode pemilik baru | Rekaan, Legenda |
+| G, Dua zaman | 4–6 | episode berselang antara dulu dan sekarang, bertemu di episode terakhir | Kisah Nyata, Legenda |
 
 Jumlah episode 3 atau 6 lebih disukai, agar satu seri mengisi baris penuh di grid profil (3 video per baris).
 
@@ -134,7 +134,7 @@ Templat rencana seri:
 ```
 Nama seri: ...
 Jenis cerita: ... | Pernyataan jenis: "..."
-Template: <huruf · nama> | Jumlah episode: ...
+Template: <huruf, nama> | Jumlah episode: ...
 Sudut pandang: ...
 Latar: ...
 Pakem makhluk: ... (bila ada)
@@ -143,8 +143,8 @@ Tokoh tetap: ...
 Aturan inti: ...
 Warna suasana: ... | Benda pusat: ... | Motif bunyi: ...
 Peta episode:
-  Episode 1 · <judul kerja> · kata kunci <...> · <isi> · cliffhanger <...> · detail tersembunyi <...> · penampakan <tanda/sekilas/jelas/->
-  Episode 2 · ...
+  Episode 1: <judul kerja>; kata kunci <...>; <isi>; cliffhanger <...>; detail tersembunyi <...>; penampakan <tanda/sekilas/jelas/->
+  Episode 2: ...
 Hindari: ...
 ```
 
@@ -288,7 +288,7 @@ Prinsip: **setiap 10 sampai 15 detik ada sesuatu yang baru.** Di `### Peta kail`
 | Penampakan | Sesuai peta penampakan (opsional) |
 | Cliffhanger atau penutup | Akhir episode |
 
-Contoh untuk ±75 detik: 0–3 kail pembuka · ±12 pertanyaan · ±25 detail ganjil · ±38 bunyi kunci · ±50 pembalikan kecil · ±60 penampakan · akhir cliffhanger. Tidak boleh ada rentang lebih dari ±15 detik tanpa kail.
+Contoh untuk ±75 detik: 0–3 kail pembuka, ±12 pertanyaan, ±25 detail ganjil, ±38 bunyi kunci, ±50 pembalikan kecil, ±60 penampakan, akhir cliffhanger. Tidak boleh ada rentang lebih dari ±15 detik tanpa kail.
 
 ### 2A.4 Pakem, kepekaan, dan sumber
 
@@ -347,7 +347,7 @@ Aturan rinci lain mengikuti skill pov-mitos-legenda bagian 2B.1 (riset rupa, tan
 
 ### 2B.2 Prompt ilustrasi
 
-Format dan urutan isi prompt sama dengan pov-mitos-legenda 2B.2 (lembar karakter `**Lembar karakter · <Nama tokoh>**`, prompt adegan `**Adegan <n> · Narasi (<m:ss–m:ss>):** <narasi tanpa tag>` diikuti blok kode). Untuk Ulik Malam, setiap prompt adegan memuat kalimat suasana ini sebelum kalimat "Avoid ...":
+Format dan urutan isi prompt sama dengan pov-mitos-legenda 2B.2 (lembar karakter `**Lembar karakter: <Nama tokoh>**`, prompt adegan `**Narasi adegan <n> (<m:ss–m:ss>):** <narasi tanpa tag>` diikuti blok kode). Untuk Ulik Malam, setiap prompt adegan memuat kalimat suasana ini sebelum kalimat "Avoid ...":
 
 ```
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, dark and quiet horror atmosphere, single practical light source, deep shadows and large dark negative space, cold muted palette of <warna seri>, Indonesian setting.
@@ -357,7 +357,7 @@ Detailed vector art illustration, clean crisp outlines, flat colors with subtle 
 - Adegan penampakan jelas: tambahkan `full figure visible at medium or long distance, no close-up of the face`.
 - Kalimat "Avoid ..." selalu memuat: `saturated red, gore, blood, exposed wounds, rotting flesh, grotesque close-up, characters looking at the camera, extra or malformed hands and fingers, text, watermarks`, ditambah isi Hindari dan motif parang bila relevan.
 - Adegan bunyi kunci tetap punya prompt (visual yang bertahan selama bunyi).
-- **Prompt sampul:** di bawah prompt adegan, tambahkan `**Sampul · Adegan dasar:**` diikuti satu blok kode: benda pusat seri ditonjolkan cahaya, tanpa makhluk, tanpa tokoh menatap kamera, dengan bagian bawah gambar yang cukup gelap untuk judul. Diakhiri penutup Aturan tetap 1.
+- **Prompt sampul:** di bawah prompt adegan, tambahkan `**Sampul adegan dasar:**` diikuti satu blok kode: benda pusat seri ditonjolkan cahaya, tanpa makhluk, tanpa tokoh menatap kamera, dengan bagian bawah gambar yang cukup gelap untuk judul. Diakhiri penutup Aturan tetap 1.
 - Gerak klip (opsional) mengikuti pov-mitos-legenda 2B.2a, paling banyak 4 adegan.
 - Perbarui `Jumlah ilustrasi` (adegan + lembar karakter + sampul).
 
@@ -409,7 +409,7 @@ Serahkan dengan ringkasan satu baris, 3 pilihan judul YouTube, 2 pilihan kartu p
 
 ### 2B.8 Serah terima
 
-1. Isi `Versi` dengan `v1 · <tanggal>`.
+1. Isi `Versi` dengan `v1, <tanggal>`.
 2. Ekspor ke `KONSEP.md` dan kirim sebagai file. Slug: `malam-<nama-seri>-<n>-<kata-kunci>`, kebab-case, misalnya `malam-kos-putri-2-ketukan`.
 3. Perbarui rencana seri: tandai episode ini selesai dan simpan deskripsi tokoh baku bila baru (di repo: `seri/<slug-seri>/SERI.md` dan `tokohBaku` di `seri.yaml`).
 4. Di repo ulik-silam, simpan juga `proyek/<slug>/KONSEP.md` dan jalankan `npm run urai -- proyek/<slug>/KONSEP.md`; serahkan hanya bila MASALAH 0.
@@ -444,7 +444,7 @@ KONSEP.md episode mengikuti **Kontrak KONSEP.md v1.5** yang sama dengan Ulik Sil
    - `**Penampakan** <tingkat>.` dengan tingkat `tanda`, `sekilas`, atau `jelas`, misalnya `**Penampakan** sekilas. A. Dari lantai, lewat celah bawah pintu: ...`. Pakai bentuk ini saja.
    - Narasi `-` hanya untuk adegan bunyi kunci.
    - Dialog berformat `Nama: "kalimat"` (nama 1–3 kata berhuruf kapital), sebagai kalimat tersendiri di awal atau akhir kolom Narasi, atau mengisi seluruh kolom. Tanda kutip ganda di kolom Narasi hanya untuk dialog.
-4. `## Prompt ilustrasi untuk Gemini`: ditambah baris `**Sampul · Adegan dasar:**` dengan satu blok kode, setelah prompt adegan terakhir.
+4. `## Prompt ilustrasi untuk Gemini`: ditambah baris `**Sampul adegan dasar:**` dengan satu blok kode, setelah prompt adegan terakhir.
 5. `## Panduan narasi dan audio`: ditambah `### Dialog tokoh` (setelah `### Narasi lengkap (ElevenLabs)`).
 6. `## Kartu Ulikan` diganti `## Kartu penutup` berisi `**Jenis:** Bersambung` atau `**Jenis:** Jejak`, `**Teks:** ...`, dan `**Sumber:** ...` (`-` untuk Bersambung).
 7. `## Catatan genre` berisi `### Rencana seri (ringkas)`, `### Peta kail`, `### Pakem dan sumber`, `### Verifikasi sumber`.

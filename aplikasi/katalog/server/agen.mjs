@@ -63,7 +63,7 @@ export function promptKonteks(ktx, { izin, ruang = null }) {
   return [
     `Kamu membantu Rafi di katalog produksi video. Repo: ${ktx.akar}`,
     `${ktx.jenis === 'seri' ? 'Seri' : 'Proyek'}: ${ktx.slug} (${ktx.judul})`,
-    `Kanal: ${ktx.kanal?.nama || ktx.kanalId}${ktx.tahap ? ` · Tahap: ${ktx.tahap}` : ''}`,
+    `Kanal: ${ktx.kanal?.nama || ktx.kanalId}${ktx.tahap ? `. Tahap: ${ktx.tahap}` : ''}`,
     ktx.berkasUtama ? `Berkas utama: ${ktx.berkasUtama}` : null,
     ktx.jenis === 'proyek' ? `Folder aset: ${ktx.folderAset}` : null,
     `Skill kanal: ${ktx.skill || '-'} (aturan genre di ${ktx.akar}/.claude/skills/<nama-skill>/SKILL.md)`,

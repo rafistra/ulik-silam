@@ -1,6 +1,6 @@
 # Konsep Video POV: Pendayung Kenyah ke Long Iram, 1916
 
-Nov 1, 2026 · @Rafi
+Nov 1, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -15,7 +15,7 @@ Seorang pemuda Kenyah dari Apo Kayan ikut rombongan 179 pendayung yang menjemput
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Pemuda Kenyah (fiktif) dari Apo Kayan, ±20 tahun, pendayung rombongan pengangkut perbekalan garnisun Long Nawang |
 | Jumlah ilustrasi | 18 (16 adegan + 2 lembar karakter: Pendayung Kenyah, Teman Pengukir) |
-| Versi | v1 · 2026-11-01 |
+| Versi | v1, 2026-11-01 |
 | Lapisan | Sejarah |
 | Latar | Long Iram dan Apo Kayan |
 | Premis | Tenaga 179 pendayung Kenyah menghidupi tangsi Belanda, dan di tengah tugas itu sebuah makam raja dalam bentuk kecil ditawarkan untuk dijual. |
@@ -164,7 +164,7 @@ Buat dua lembar karakter lebih dulu dan simpan dengan nama tokohnya. Unggah lemb
 
 ### Lembar karakter
 
-**Lembar karakter · Pendayung Kenyah**
+**Lembar karakter: Pendayung Kenyah**
 
 ```
 Character reference sheet of Pendayung Kenyah.
@@ -177,7 +177,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Teman Pengukir**
+**Lembar karakter: Teman Pengukir**
 
 ```
 Character reference sheet of Teman Pengukir.
@@ -192,7 +192,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Tangsi di Kampung
 
-**Adegan 1 · Narasi (0:00–0:09):** Kamu satu dari seratus tujuh puluh sembilan pendayung Kenyah. Dan semua yang akan kalian angkut... bukan untuk kampungmu.
+**Narasi adegan 1 (0:00–0:09):** Kamu satu dari seratus tujuh puluh sembilan pendayung Kenyah. Dan semua yang akan kalian angkut... bukan untuk kampungmu.
 
 ```
 The viewer is Pendayung Kenyah: the hands and forearms in the foreground match the first-person panel of the Pendayung Kenyah reference image.
@@ -206,7 +206,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:19):** Di kampungmu, Long Nawang, berdiri tangsi Belanda. Empat puluh serdadu, dua perwira, satu dokter... Dan mereka semua butuh perbekalan.
+**Narasi adegan 2 (0:09–0:19):** Di kampungmu, Long Nawang, berdiri tangsi Belanda. Empat puluh serdadu, dua perwira, satu dokter... Dan mereka semua butuh perbekalan.
 
 ```
 Same character as the Pendayung Kenyah reference image.
@@ -219,7 +219,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:29):** Orang Kenyah dipercaya menjemput perbekalan itu dari Long Iram, jauh di hilir. Biasanya, hanya dua serdadu yang ikut mengawal.
+**Narasi adegan 3 (0:19–0:29):** Orang Kenyah dipercaya menjemput perbekalan itu dari Long Iram, jauh di hilir. Biasanya, hanya dua serdadu yang ikut mengawal.
 
 ```
 Same character as the Pendayung Kenyah reference image.
@@ -234,7 +234,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Sungai
 
-**Adegan 4 · Narasi (0:29–0:39):** Perjalanan ini hampir seluruhnya di atas air. Kalian mendayung dari subuh sampai senja, hari demi hari, minggu demi minggu.
+**Narasi adegan 4 (0:29–0:39):** Perjalanan ini hampir seluruhnya di atas air. Kalian mendayung dari subuh sampai senja, hari demi hari, minggu demi minggu.
 
 ```
 The viewer is Pendayung Kenyah: the hands and forearms in the foreground match the first-person panel of the Pendayung Kenyah reference image.
@@ -248,7 +248,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:47):** Di jeram, perahu menari di atas buih. Satu dayungan yang salah, dan perahu bisa karam bersama isinya.
+**Narasi adegan 5 (0:39–0:47):** Di jeram, perahu menari di atas buih. Satu dayungan yang salah, dan perahu bisa karam bersama isinya.
 
 ```
 Same character as the Pendayung Kenyah reference image.
@@ -261,7 +261,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:47–0:57):** Di beberapa tempat, sungai menyempit tinggal empat meter, diapit tebing curam. Kamu menatap sepotong langit di antara pepohonan.
+**Narasi adegan 6 (0:47–0:57):** Di beberapa tempat, sungai menyempit tinggal empat meter, diapit tebing curam. Kamu menatap sepotong langit di antara pepohonan.
 
 ```
 The viewer is Pendayung Kenyah: the hands and forearms in the foreground match the first-person panel of the Pendayung Kenyah reference image.
@@ -277,7 +277,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Long Iram
 
-**Adegan 7 · Narasi (0:57–1:06):** Akhirnya, Long Iram. Kota yang belum lama berdiri, dengan jalan panjang yang rapi, dihuni orang Melayu, Tionghoa, dan Dayak.
+**Narasi adegan 7 (0:57–1:06):** Akhirnya, Long Iram. Kota yang belum lama berdiri, dengan jalan panjang yang rapi, dihuni orang Melayu, Tionghoa, dan Dayak.
 
 ```
 Same character as the Pendayung Kenyah reference image.
@@ -290,7 +290,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:06–1:16):** Rombongan kalian bermalam di sebuah rumah di atas bukit kecil. Rumah itu memang dibangun untuk rombongan seperti kalian.
+**Narasi adegan 8 (1:06–1:16):** Rombongan kalian bermalam di sebuah rumah di atas bukit kecil. Rumah itu memang dibangun untuk rombongan seperti kalian.
 
 ```
 Same character as the Pendayung Kenyah reference image.
@@ -304,7 +304,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:16–1:24):** Seorang dokter Eropa memandangi lengan dan bahumu lama sekali, kagum. Dia juga sedang menuju Long Nawang, kampungmu.
+**Narasi adegan 9 (1:16–1:24):** Seorang dokter Eropa memandangi lengan dan bahumu lama sekali, kagum. Dia juga sedang menuju Long Nawang, kampungmu.
 
 ```
 The viewer is Pendayung Kenyah: the hands and forearms in the foreground match the first-person panel of the Pendayung Kenyah reference image.
@@ -320,7 +320,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Miniatur
 
-**Adegan 10 · Narasi (1:24–1:34):** Sambil menunggu, tujuh orang dari rombongan mulai mengukir. Mereka membuat miniatur rumah makam raja, papan demi papan, dengan teliti.
+**Narasi adegan 10 (1:24–1:34):** Sambil menunggu, tujuh orang dari rombongan mulai mengukir. Mereka membuat miniatur rumah makam raja, papan demi papan, dengan teliti.
 
 ```
 Same character as the Teman Pengukir reference image.
@@ -333,7 +333,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:34–1:43):** Lalu datang seorang penjelajah tua dari Norwegia. Dia mencatat semuanya dalam bukunya: perahu kalian, otot kalian, ukiran kalian.
+**Narasi adegan 11 (1:34–1:43):** Lalu datang seorang penjelajah tua dari Norwegia. Dia mencatat semuanya dalam bukunya: perahu kalian, otot kalian, ukiran kalian.
 
 ```
 The viewer is Pendayung Kenyah: the hands and forearms in the foreground match the first-person panel of the Pendayung Kenyah reference image.
@@ -347,7 +347,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:43–1:52):** Temanmu menawarkan makam kecil itu kepadanya. Rumah terakhir seorang raja... kini punya harga.
+**Narasi adegan 12 (1:43–1:52):** Temanmu menawarkan makam kecil itu kepadanya. Rumah terakhir seorang raja... kini punya harga.
 
 ```
 The viewer is Pendayung Kenyah: the hands and forearms in the foreground match the first-person panel of the Pendayung Kenyah reference image.
@@ -364,7 +364,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Pulang
 
-**Adegan 13 · Narasi (1:52–2:03):** Perahu-perahu dimuati karung dan peti untuk tangsi, sampai bibirnya nyaris menyentuh air. Kini kalian mendayung melawan arus, ke hulu, ke rumah.
+**Narasi adegan 13 (1:52–2:03):** Perahu-perahu dimuati karung dan peti untuk tangsi, sampai bibirnya nyaris menyentuh air. Kini kalian mendayung melawan arus, ke hulu, ke rumah.
 
 ```
 Same character as the Pendayung Kenyah reference image.
@@ -378,7 +378,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:03–2:14):** Suatu malam, hujan turun deras. Di sungai yang sempit, air bisa naik lima sampai enam meter... Kamu memeluk dayung dan tidak tidur.
+**Narasi adegan 14 (2:03–2:14):** Suatu malam, hujan turun deras. Di sungai yang sempit, air bisa naik lima sampai enam meter... Kamu memeluk dayung dan tidak tidur.
 
 ```
 The viewer is Pendayung Kenyah: the hands and forearms in the foreground match the first-person panel of the Pendayung Kenyah reference image.
@@ -392,7 +392,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:14–2:23):** Sekitar tiga bulan sejak berangkat, muatan tiba dengan selamat. Serdadu menghitung karung satu per satu, lalu mengangguk.
+**Narasi adegan 15 (2:14–2:23):** Sekitar tiga bulan sejak berangkat, muatan tiba dengan selamat. Serdadu menghitung karung satu per satu, lalu mengangguk.
 
 ```
 Same character as the Pendayung Kenyah reference image.
@@ -405,7 +405,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:23–2:33):** Tanganmu melepuh, bahumu remuk. Gudang tangsi kembali penuh... dan sebentar lagi, kosong lagi. Lalu, untuk siapa sebenarnya kamu mendayung?
+**Narasi adegan 16 (2:23–2:33):** Tanganmu melepuh, bahumu remuk. Gudang tangsi kembali penuh... dan sebentar lagi, kosong lagi. Lalu, untuk siapa sebenarnya kamu mendayung?
 
 ```
 The viewer is Pendayung Kenyah: the hands and forearms in the foreground match the first-person panel of the Pendayung Kenyah reference image.
@@ -505,9 +505,9 @@ Karakter: 651
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Hilir | 1–2 | 1:05 | Sejuk dan tegang, lalu bertenaga dan berbahaya |
-| 2 · Long Iram | 3–4 | 1:00 | Ingin tahu dan asing, lalu hening dan getir |
-| 3 · Pulang | 5 | 0:50 | Berat dan menekan, lalu sunyi dan menggantung |
+| 1: Hilir | 1–2 | 1:05 | Sejuk dan tegang, lalu bertenaga dan berbahaya |
+| 2: Long Iram | 3–4 | 1:00 | Ingin tahu dan asing, lalu hening dan getir |
+| 3: Pulang | 5 | 0:50 | Berat dan menekan, lalu sunyi dan menggantung |
 
 **Cue 1**
 

@@ -19,7 +19,7 @@ Kamu opas pribumi di Tanah Abang yang ikut memburu Si Pitung dari penggeledahan 
 | Benang merah | Catatan koran 1892–1893 lawan cerita kampung: setiap babak menaruh versi polisi dan versi rakyat berdampingan. |
 | Dipilih karena | Opas bisa hadir di semua momen yang terdokumentasi, membawa konflik batin tidak hitam-putih, dan tokoh berulangnya sedikit. |
 | Asumsi | Penangkapan Kebayoran dan pelarian digabung dalam satu babak; epilog tanpa tahun pasti ("puluhan tahun kemudian"); wajah Pitung rekaan; klaim Hinne ikut menyebarkan kisah kesaktian tidak dipakai (1 sumber). |
-| Versi | v2 · 2026-11-14 |
+| Versi | v2, 2026-11-14 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -62,13 +62,13 @@ Varian adegan 11–12: celana pendek hitam selutut, sabuk peluru kulit, tanpa sa
 
 ### Tangan baku "kamu"
 
-**Tangan baku · Babak 1–5**
+**Tangan baku babak 1–5**
 
 ```
 medium-brown sun-darkened hands of a young man with calloused palms, short square nails and a small pale scar across the left knuckles, sleeves of a plain dark indigo collarless cotton jacket with narrow buttoned cuffs at the wrists, no jewelry
 ```
 
-**Tangan baku · Babak 6**
+**Tangan baku babak 6**
 
 ```
 medium-brown hands of an old man, thin and wrinkled with age spots and swollen knuckles, short square nails and the same small pale scar across the left knuckles, sleeves of a faded grey-blue collarless cotton shirt, no jewelry
@@ -156,7 +156,7 @@ Buat tiga lembar karakter dulu, simpan dengan nama tokohnya, lalu unggah lembar 
 
 ### Lembar karakter
 
-**Lembar karakter · Opas**
+**Lembar karakter: Opas**
 
 ```
 Character reference sheet of Opas.
@@ -170,7 +170,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Schout Hinne**
+**Lembar karakter: Schout Hinne**
 
 ```
 Character reference sheet of Schout Hinne.
@@ -184,7 +184,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Si Pitung**
+**Lembar karakter: Si Pitung**
 
 ```
 Character reference sheet of Si Pitung.
@@ -200,7 +200,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Seragam di rumah buronan
 
-**Adegan 1 · Narasi (0:00–0:10):** Kamu opas di Tanah Abang. Hari ini kalian menggeledah rumah seorang buronan. Di antara barang curian... ada seragam polisi.
+**Narasi adegan 1 (0:00–0:10):** Kamu opas di Tanah Abang. Hari ini kalian menggeledah rumah seorang buronan. Di antara barang curian... ada seragam polisi.
 
 ```
 The viewer is Opas: the hands and forearms in the foreground match the first-person panel of the Opas reference image.
@@ -215,7 +215,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:19):** Koran menyebut pemiliknya Bitoeng. Kadang Pitang. Lalu semua orang menyebutnya Si Pitoeng. Di kampungmu, nama itu hanya dibisikkan.
+**Narasi adegan 2 (0:10–0:19):** Koran menyebut pemiliknya Bitoeng. Kadang Pitang. Lalu semua orang menyebutnya Si Pitoeng. Di kampungmu, nama itu hanya dibisikkan.
 
 ```
 Same character as the Opas reference image.
@@ -230,7 +230,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:30):** Sebulan kemudian, di lubang bawah rumah itu, ada seratus dua puluh lima gulden. Hasil merampok Haji Sapiudin di Marunda, dengan senjata api.
+**Narasi adegan 3 (0:19–0:30):** Sebulan kemudian, di lubang bawah rumah itu, ada seratus dua puluh lima gulden. Hasil merampok Haji Sapiudin di Marunda, dengan senjata api.
 
 ```
 The viewer is Opas: the hands and forearms in the foreground match the first-person panel of the Opas reference image.
@@ -247,7 +247,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Tanda silang
 
-**Adegan 4 · Narasi (0:30–0:39):** Lalu kepala kampung Kebayoran datang membawa kabar. Imbalannya lima puluh ringgit. Pitung dan kawanannya digiring ke penjara.
+**Narasi adegan 4 (0:30–0:39):** Lalu kepala kampung Kebayoran datang membawa kabar. Imbalannya lima puluh ringgit. Pitung dan kawanannya digiring ke penjara.
 
 ```
 Same character as the Si Pitung reference image.
@@ -262,7 +262,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:49):** Dari penjara, ia memohon ampun kepada Gubernur Jenderal. Ia tak bisa menulis. Suratnya hanya bertanda silang... atas nama Salihoen.
+**Narasi adegan 5 (0:39–0:49):** Dari penjara, ia memohon ampun kepada Gubernur Jenderal. Ia tak bisa menulis. Suratnya hanya bertanda silang... atas nama Salihoen.
 
 ```
 Same character as the Si Pitung reference image.
@@ -279,7 +279,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:49–0:59):** Lalu Pitung dan Dji-ih lolos dari penjara Meester Cornelis. Kata orang kampung, ia menghilang. Kata polisi, ia memanjat talang atap.
+**Narasi adegan 6 (0:49–0:59):** Lalu Pitung dan Dji-ih lolos dari penjara Meester Cornelis. Kata orang kampung, ia menghilang. Kata polisi, ia memanjat talang atap.
 
 ```
 The viewer is Opas: the hands and forearms in the foreground match the first-person panel of the Opas reference image.
@@ -296,7 +296,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Siapa yang kamu lindungi
 
-**Adegan 7 · Narasi (0:59–1:09):** Hadiah untuk kepalanya naik jadi empat ratus gulden. Dji-ih tertangkap lebih dulu, sakit parah. Seisi kampung menonton ia diarak.
+**Narasi adegan 7 (0:59–1:09):** Hadiah untuk kepalanya naik jadi empat ratus gulden. Dji-ih tertangkap lebih dulu, sakit parah. Seisi kampung menonton ia diarak.
 
 ```
 Medium-wide shot from slightly above, a kampung road in the afternoon.
@@ -311,7 +311,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:09–1:18):** Seminggu kemudian, juragan yang melaporkan Dji-ih mati ditembak Pitung. Sekarang kamu tahu... ia bukan dongeng pengantar tidur.
+**Narasi adegan 8 (1:09–1:18):** Seminggu kemudian, juragan yang melaporkan Dji-ih mati ditembak Pitung. Sekarang kamu tahu... ia bukan dongeng pengantar tidur.
 
 ```
 Medium-wide shot at eye level, a quiet footpath between tall trees at dusk.
@@ -326,7 +326,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:18–1:30):** Malam demi malam, kalian bersembunyi di semak. Orang kampung memberi Pitung apa saja. Kamu tak tahu lagi... siapa yang sebenarnya kamu lindungi.
+**Narasi adegan 9 (1:18–1:30):** Malam demi malam, kalian bersembunyi di semak. Orang kampung memberi Pitung apa saja. Kamu tak tahu lagi... siapa yang sebenarnya kamu lindungi.
 
 ```
 The viewer is Opas: the hands and forearms in the foreground match the first-person panel of the Opas reference image.
@@ -344,7 +344,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Kuburan Tanah Abang
 
-**Adegan 10 · Narasi (1:30–1:40):** Seorang informan berbisik kepada Schout Hinne: Pitung di Kampung Bambu. Lalu kabar berubah. Ia menuju kuburan Tanah Abang. Kepung.
+**Narasi adegan 10 (1:30–1:40):** Seorang informan berbisik kepada Schout Hinne: Pitung di Kampung Bambu. Lalu kabar berubah. Ia menuju kuburan Tanah Abang. Kepung.
 
 ```
 Same character as the Schout Hinne reference image.
@@ -360,7 +360,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:40–1:52):** Kamu dan seorang kawan menyisir kuburan. Di antara nisan, ada sosok bercelana pendek, sabuk peluru di pinggang. Ia lari, tepat ke arah schout menunggu.
+**Narasi adegan 11 (1:40–1:52):** Kamu dan seorang kawan menyisir kuburan. Di antara nisan, ada sosok bercelana pendek, sabuk peluru di pinggang. Ia lari, tepat ke arah schout menunggu.
 
 ```
 The viewer is Opas: the hands and forearms in the foreground match the first-person panel of the Opas reference image.
@@ -376,7 +376,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:52–2:02):** Kamu berlari. Peluru mengenainya. Ia roboh... lalu bangkit, menembak lagi. Seorang opas menembak punggungnya. Ia tak bangkit lagi.
+**Narasi adegan 12 (1:52–2:02):** Kamu berlari. Peluru mengenainya. Ia roboh... lalu bangkit, menembak lagi. Seorang opas menembak punggungnya. Ia tak bangkit lagi.
 
 ```
 Same character as the Si Pitung reference image.
@@ -395,7 +395,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Lagu riang
 
-**Adegan 13 · Narasi (2:02–2:11):** Kamu ikut mengawalnya ke rumah sakit. Kawan-kawanmu mengejeknya sepanjang jalan. Pitung menjawab dengan bernyanyi... lagu riang.
+**Narasi adegan 13 (2:02–2:11):** Kamu ikut mengawalnya ke rumah sakit. Kawan-kawanmu mengejeknya sepanjang jalan. Pitung menjawab dengan bernyanyi... lagu riang.
 
 ```
 The viewer is Opas: the hands and forearms in the foreground match the first-person panel of the Opas reference image.
@@ -411,7 +411,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:11–2:23):** Ia meminta tuak dengan es. Hari itu juga, ia mati. Schout Hinne mendapat bintang kehormatan. Makamnya dijaga tentara, agar tak diziarahi.
+**Narasi adegan 14 (2:11–2:23):** Ia meminta tuak dengan es. Hari itu juga, ia mati. Schout Hinne mendapat bintang kehormatan. Makamnya dijaga tentara, agar tak diziarahi.
 
 ```
 Medium shot at eye level, a ward of the native city hospital in Batavia at night, lit by one oil lamp.
@@ -427,7 +427,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Peluru emas
 
-**Adegan 15 · Narasi (2:23–2:31):** Kamu sudah tua. Di panggung lenong, Pitung kebal peluru. Ia hanya mati oleh peluru emas. Penonton bersorak.
+**Narasi adegan 15 (2:23–2:31):** Kamu sudah tua. Di panggung lenong, Pitung kebal peluru. Ia hanya mati oleh peluru emas. Penonton bersorak.
 
 ```
 The viewer is Opas in old age: the hands keep the small pale scar of the Opas reference image but are now an old man's hands.
@@ -443,7 +443,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:31–2:44):** Kamu ada di kuburan itu. Tak ada peluru emas. Hanya peluru biasa... dan seorang opas yang menembak dari belakang. Kamu ikut bertepuk tangan. Dan diam.
+**Narasi adegan 16 (2:31–2:44):** Kamu ada di kuburan itu. Tak ada peluru emas. Hanya peluru biasa... dan seorang opas yang menembak dari belakang. Kamu ikut bertepuk tangan. Dan diam.
 
 ```
 Medium shot from the side at eye level, among a cheering lenong audience at night.
@@ -550,9 +550,9 @@ Karakter: 345
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Perburuan | 1–3 | 1:35 | Gambang kromong lirih, curiga, makin gelisah |
-| 2 · Kuburan | 4–5 | 1:00 | Perkusi tegang memuncak, lalu runtuh menjadi hening |
-| 3 · Panggung | 6 | 0:30 | Gambang kromong lenong yang riang tetapi terdengar jauh dan getir |
+| 1: Perburuan | 1–3 | 1:35 | Gambang kromong lirih, curiga, makin gelisah |
+| 2: Kuburan | 4–5 | 1:00 | Perkusi tegang memuncak, lalu runtuh menjadi hening |
+| 3: Panggung | 6 | 0:30 | Gambang kromong lenong yang riang tetapi terdengar jauh dan getir |
 
 **Cue 1**
 

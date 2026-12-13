@@ -11,7 +11,7 @@
 | Platform | TikTok + YouTube Shorts |
 | Posisi "kamu" | dr. Tjipto Mangoenkoesoemo (tokoh nyata, 25 tahun), dokter pribumi lulusan STOVIA yang menawarkan diri menjadi dokter pes di Malang |
 | Jumlah ilustrasi | 19 (17 adegan + 2 lembar karakter) |
-| Versi | v2 · 2026-11-07 |
+| Versi | v2, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Malang |
 | Premis | Saat banyak dokter Eropa enggan menyentuh pasien pribumi, kamu masuk ke desa-desa pes Malang tanpa pelindung, menemukan seorang bayi yatim di antara jenazah orang tuanya, lalu menolak bintang kehormatan dari pemerintah yang sama. |
@@ -38,11 +38,11 @@ Ilustrasi vektor detail, garis tegas, warna datar dengan bayangan halus, diselar
 
 **Bidikan B (sorotan tokoh):** Tjipto tampil di adegan 2, 9, 12, 14; adegan lain bidikan B memperlihatkan dunia di sekitarnya (pelabuhan, gudang, pos jaga, barak) tanpa Tjipto.
 
-**Deskripsi tokoh baku · Tjipto Mangoenkoesoemo:** Tjipto Mangoenkoesoemo, a 25-year-old Javanese doctor trained at the STOVIA medical school in Batavia, working as a volunteer plague doctor in East Java in 1911. Slim and of medium height, with warm light-brown skin, a narrow oval face with high cheekbones, intelligent dark eyes under straight dark brows, a straight nose, a neat thin black moustache and short black hair under his headcloth. He wears a simple iket headcloth of dark sogan-brown batik with a small ceplok pattern (a repeating grid of tiny four-petal flowers inside small squares), tied close to the head; a long-sleeved surjan-style jacket of near-black hand-woven lurik with thin cream vertical stripes, a stand-up collar and a row of small plain buttons down the front; an ankle-length wrap-around kain of sogan-brown batik with the same small ceplok pattern and a narrow front pleat; plain dark leather slip-on sandals. He carries a worn brown leather doctor's bag and wears no jewelry. He moves briskly, chin slightly raised, with a direct, restless gaze.
+**Deskripsi tokoh baku (Tjipto Mangoenkoesoemo):** Tjipto Mangoenkoesoemo, a 25-year-old Javanese doctor trained at the STOVIA medical school in Batavia, working as a volunteer plague doctor in East Java in 1911. Slim and of medium height, with warm light-brown skin, a narrow oval face with high cheekbones, intelligent dark eyes under straight dark brows, a straight nose, a neat thin black moustache and short black hair under his headcloth. He wears a simple iket headcloth of dark sogan-brown batik with a small ceplok pattern (a repeating grid of tiny four-petal flowers inside small squares), tied close to the head; a long-sleeved surjan-style jacket of near-black hand-woven lurik with thin cream vertical stripes, a stand-up collar and a row of small plain buttons down the front; an ankle-length wrap-around kain of sogan-brown batik with the same small ceplok pattern and a narrow front pleat; plain dark leather slip-on sandals. He carries a worn brown leather doctor's bag and wears no jewelry. He moves briskly, chin slightly raised, with a direct, restless gaze.
 
-**Deskripsi tokoh baku · Pesjati:** Pesjati, a Javanese baby girl a few weeks old, the orphaned infant of a village family near Malang, East Java, 1911. Tiny and thin, with warm brown skin, a round face, a wisp of fine black hair, dark eyes, a small flat nose and tiny lips. She is swaddled snugly in a faded indigo-and-cream hand-drawn cotton batik cloth with a small dot pattern (rows of tiny cream dots on indigo), one corner folded over her head like a hood, one tiny hand left free. No jewelry. She clenches and opens her small fists, fragile but alive.
+**Deskripsi tokoh baku (Pesjati):** Pesjati, a Javanese baby girl a few weeks old, the orphaned infant of a village family near Malang, East Java, 1911. Tiny and thin, with warm brown skin, a round face, a wisp of fine black hair, dark eyes, a small flat nose and tiny lips. She is swaddled snugly in a faded indigo-and-cream hand-drawn cotton batik cloth with a small dot pattern (rows of tiny cream dots on indigo), one corner folded over her head like a hood, one tiny hand left free. No jewelry. She clenches and opens her small fists, fragile but alive.
 
-**Tangan baku · Babak 1–6:** Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff.
+**Tangan baku babak 1–6:** Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff.
 
 **Figuran:** dokter Eropa (jas putih tutup, helm gabus, wajah kemerahan, berbeda usia dan perawakan antaradegan), prajurit KNIL (seragam biru tua berkerah tegak, pet gelap, karabin), kuli pelabuhan, penjaga gudang, warga desa, pamong desa, petugas telegraf, mantri. Tidak ada figuran yang memakai jas lurik hitam bergaris krem atau iket sogan bermotif ceplok milik Tjipto. Setiap prompt bertokoh figuran memuat kalimat pembeda dan "background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces" di Avoid.
 
@@ -137,7 +137,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama tokohnya. Ungga
 
 ### Lembar karakter
 
-**Lembar karakter · Tjipto Mangoenkoesoemo**
+**Lembar karakter: Tjipto Mangoenkoesoemo**
 
 ```
 Character reference sheet of Tjipto Mangoenkoesoemo.
@@ -152,7 +152,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Pesjati**
+**Lembar karakter: Pesjati**
 
 ```
 Character reference sheet of Pesjati.
@@ -168,7 +168,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Panggilan
 
-**Adegan 1 · Narasi (0:00–0:08):** Banyak dokter Eropa enggan masuk desa yang terjangkit pes. Kamu justru masuk, tanpa pelindung apa pun.
+**Narasi adegan 1 (0:00–0:08):** Banyak dokter Eropa enggan masuk desa yang terjangkit pes. Kamu justru masuk, tanpa pelindung apa pun.
 
 ```
 The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground match the first-person panel of the Tjipto Mangoenkoesoemo reference image.
@@ -182,7 +182,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:18):** Namamu Tjipto Mangoenkoesoemo. Dua puluh lima tahun, dokter lulusan STOVIA yang berpraktik di Solo. Tak ada yang memerintahmu pergi.
+**Narasi adegan 2 (0:08–0:18):** Namamu Tjipto Mangoenkoesoemo. Dua puluh lima tahun, dokter lulusan STOVIA yang berpraktik di Solo. Tak ada yang memerintahmu pergi.
 
 ```
 Same character as the Tjipto Mangoenkoesoemo reference image.
@@ -194,7 +194,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:27):** Kamu mengirim kawat, menawarkan diri dikirim ke Malang. Tawaranmu diterima. Tapi bagaimana wabah ini bisa sampai di sana?
+**Narasi adegan 3 (0:18–0:27):** Kamu mengirim kawat, menawarkan diri dikirim ke Malang. Tawaranmu diterima. Tapi bagaimana wabah ini bisa sampai di sana?
 
 ```
 The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground match the first-person panel of the Tjipto Mangoenkoesoemo reference image.
@@ -210,7 +210,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Karung beras
 
-**Adegan 4 · Narasi (0:27–0:38):** Wabah ini datang bersama makanan sehari-hari: beras. Setelah panen gagal, pemerintah kolonial mendatangkan beras dari Burma. Padahal pes sedang berjangkit di sana.
+**Narasi adegan 4 (0:27–0:38):** Wabah ini datang bersama makanan sehari-hari: beras. Setelah panen gagal, pemerintah kolonial mendatangkan beras dari Burma. Padahal pes sedang berjangkit di sana.
 
 ```
 Wide shot from a low angle on a wharf at Tanjung Perak harbour, Surabaya, under a heavy grey late-afternoon sky, a black-hulled steamship with a single tall smokestack moored alongside. Javanese dock coolies of varied ages and builds, lean and sun-darkened, in faded indigo and brown short trousers and simple headcloths, some bare-chested, carry jute rice sacks on their shoulders down a wooden gangplank, backs bent under the weight; one sack has split and spilled rice across the planks, and the youngest coolie glances down in alarm at a small rat scurrying between the sacks. A Dutch harbour clerk in a white suit and pith helmet ticks a ledger on a crate without looking up. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth. Steam drifts from the smokestack.
@@ -221,7 +221,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:38–0:49):** Banjir memutus rel menuju Malang. Beras ditimbun di gudang dekat rel. Lalu tikus-tikus mati mulai ditemukan di sekitarnya... membawa kutu pes.
+**Narasi adegan 5 (0:38–0:49):** Banjir memutus rel menuju Malang. Beras ditimbun di gudang dekat rel. Lalu tikus-tikus mati mulai ditemukan di sekitarnya... membawa kutu pes.
 
 ```
 Medium-wide shot at eye level inside an open-sided railway goods shed beside flooded tracks near Malang, rain falling in grey sheets, brown floodwater covering the rails outside, jute rice sacks stacked high under a corrugated iron roof. In the foreground a dead rat lies small and still on its side beside a sack, drawn simply with no wounds; a living rat slips into the gap between two sacks. A Javanese warehouse watchman, an old wiry man with grey stubble, a frayed brown headcloth and a dark sarong pulled up to his knees, raises a hurricane lantern and leans in to peer at the rat, nose wrinkled, eyes narrowed in unease. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth.
@@ -232,7 +232,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:49–1:01):** Korban pertama jatuh di Turen dan Dampit. Peringatan awal diabaikan. Pes baru diakui resmi pada 27 Maret 1911. Dan jalan keluar Malang mulai dijaga senapan.
+**Narasi adegan 6 (0:49–1:01):** Korban pertama jatuh di Turen dan Dampit. Peringatan awal diabaikan. Pes baru diakui resmi pada 27 Maret 1911. Dan jalan keluar Malang mulai dijaga senapan.
 
 ```
 Wide shot at eye level, a dirt road leading out of Malang at dusk, a bamboo barrier pole across the road beside a small guard post with a thatched roof, dark mountains on the horizon under an amber sky. Two colonial KNIL infantry soldiers of different builds, in dark blue cotton tunics with stand-up collars, dark trousers and dark peaked caps, carbines held across their chests, block the road; the taller one raises his palm sharply, jaw tight, while the shorter one eyes the family warily. A Javanese family with cloth bundles and a bamboo carrying pole stops short: the thin barefoot father in a faded brown headcloth pleads with open hands, brows raised in distress, and the mother clutches a small child on her hip and looks back over her shoulder toward the town. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth.
@@ -245,7 +245,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Kota terkunci
 
-**Adegan 7 · Narasi (1:01–1:09):** Masuk itu mudah. Keluar, belum tentu. Seluruh Malang dikunci kordon militer, dan kamu ada di dalamnya.
+**Narasi adegan 7 (1:01–1:09):** Masuk itu mudah. Keluar, belum tentu. Seluruh Malang dikunci kordon militer, dan kamu ada di dalamnya.
 
 ```
 The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground match the first-person panel of the Tjipto Mangoenkoesoemo reference image.
@@ -259,7 +259,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:09–1:21):** Tidak semua dokter yang dipanggil datang. Ada dokter Eropa yang bekerja keras meneliti tikus dan darah pasien. Tapi banyak yang enggan menyentuh pasien pribumi.
+**Narasi adegan 8 (1:09–1:21):** Tidak semua dokter yang dipanggil datang. Ada dokter Eropa yang bekerja keras meneliti tikus dan darah pasien. Tapi banyak yang enggan menyentuh pasien pribumi.
 
 ```
 Medium shot from a slightly high angle inside a temporary plague barrack with woven bamboo walls and an alang-alang thatched roof near Malang, daylight slanting through gaps in the walls. A lean European doctor in his thirties with round steel spectacles, shirt sleeves rolled under a white waistcoat, bends over a brass monocular microscope on a plank table, fingers turning the focus knob, lips pursed in concentration; beside him a young Javanese medical assistant in a white jacket and a plain brown headcloth holds up a glass slide in tweezers, eyes on the doctor. In the doorway behind, a second European doctor in a full white suit and pith helmet hesitates on the threshold, one foot still outside, a handkerchief raised toward his face, eyes on the room. Far in the background, patients lie under plain cloth blankets on bamboo platforms, faces turned away. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth.
@@ -270,7 +270,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:21–1:32):** Rumah bambu beratap rumbia dibakar, dianggap sarang tikus. Tiap tikus mati dihargai uang. Di Kepanjen, kamu mendengar tangis dari balik dinding bambu.
+**Narasi adegan 9 (1:21–1:32):** Rumah bambu beratap rumbia dibakar, dianggap sarang tikus. Tiap tikus mati dihargai uang. Di Kepanjen, kamu mendengar tangis dari balik dinding bambu.
 
 ```
 Same character as the Tjipto Mangoenkoesoemo reference image.
@@ -284,7 +284,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Tangis di Kepanjen
 
-**Adegan 10 · Narasi (1:32–1:44):** Tangis itu datang dari rumah yang semua penghuni dewasanya sudah meninggal. Suami dan istri terbaring diam. Di antara mereka, seorang bayi perempuan masih bernapas.
+**Narasi adegan 10 (1:32–1:44):** Tangis itu datang dari rumah yang semua penghuni dewasanya sudah meninggal. Suami dan istri terbaring diam. Di antara mereka, seorang bayi perempuan masih bernapas.
 
 ```
 The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground match the first-person panel of the Tjipto Mangoenkoesoemo reference image.
@@ -299,7 +299,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:44–1:51):** Kamu menggendongnya. Kecil sekali... Orang tuanya sudah tiada.
+**Narasi adegan 11 (1:44–1:51):** Kamu menggendongnya. Kecil sekali... Orang tuanya sudah tiada.
 
 ```
 The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground match the first-person panel of the Tjipto Mangoenkoesoemo reference image.
@@ -314,7 +314,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:51–1:59):** Kamu mengangkatnya sebagai anak, dan menamainya Pesjati. Lalu, datang sebuah hadiah atas nama Ratu Belanda.
+**Narasi adegan 12 (1:51–1:59):** Kamu mengangkatnya sebagai anak, dan menamainya Pesjati. Lalu, datang sebuah hadiah atas nama Ratu Belanda.
 
 ```
 Same character as the Tjipto Mangoenkoesoemo reference image.
@@ -329,7 +329,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Bintang sang ksatria
 
-**Adegan 13 · Narasi (1:59–2:09):** Kamu, dokter pribumi, kini ksatria kerajaan Belanda: Ridder Orde Oranje-Nassau. Padahal di Malang, pasien pribumi diisolasi di barak bambu.
+**Narasi adegan 13 (1:59–2:09):** Kamu, dokter pribumi, kini ksatria kerajaan Belanda: Ridder Orde Oranje-Nassau. Padahal di Malang, pasien pribumi diisolasi di barak bambu.
 
 ```
 The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground match the first-person panel of the Tjipto Mangoenkoesoemo reference image.
@@ -343,7 +343,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:09–2:18):** Tahun 1912, kamu ikut mendirikan Indische Partij bersama Douwes Dekker dan Soewardi. Pemerintah mulai menganggap kalian berbahaya.
+**Narasi adegan 14 (2:09–2:18):** Tahun 1912, kamu ikut mendirikan Indische Partij bersama Douwes Dekker dan Soewardi. Pemerintah mulai menganggap kalian berbahaya.
 
 ```
 Same character as the Tjipto Mangoenkoesoemo reference image.
@@ -355,7 +355,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:18–2:29):** Bintang itu kelak kamu kembalikan, karena pemerintah mengabaikan rakyatnya. Tahun 1913, kalian bertiga dibuang ke Belanda. Lalu, bagaimana nasib bayi itu?
+**Narasi adegan 15 (2:18–2:29):** Bintang itu kelak kamu kembalikan, karena pemerintah mengabaikan rakyatnya. Tahun 1913, kalian bertiga dibuang ke Belanda. Lalu, bagaimana nasib bayi itu?
 
 ```
 The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground match the first-person panel of the Tjipto Mangoenkoesoemo reference image.
@@ -370,7 +370,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Nama yang bertahan
 
-**Adegan 16 · Narasi (2:29–2:36):** Tiga puluh tahun kemudian, kamu wafat. Dua tahun sebelum Indonesia merdeka.
+**Narasi adegan 16 (2:29–2:36):** Tiga puluh tahun kemudian, kamu wafat. Dua tahun sebelum Indonesia merdeka.
 
 ```
 Medium shot at eye level, a quiet room at night, an empty rattan chair beside an open window, a folded near-black lurik jacket with thin cream vertical stripes and a dark sogan-brown batik headcloth resting on its seat, a small brass oil lamp on a side table burning low, a thin thread of smoke curling upward, night air stirring the curtain.
@@ -381,7 +381,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:36–2:48):** Menurut cucunya, Pesjati hidup sampai sembilan puluh lima tahun. Ribuan korban pes lain hanya tercatat sebagai angka. Satu bayi punya nama, karena kamu mau masuk.
+**Narasi adegan 17 (2:36–2:48):** Menurut cucunya, Pesjati hidup sampai sembilan puluh lima tahun. Ribuan korban pes lain hanya tercatat sebagai angka. Satu bayi punya nama, karena kamu mau masuk.
 
 ```
 Close medium shot at eye level, a worn wooden table at night, a small clay oil lamp glowing beside a neatly folded, faded indigo-and-cream baby cloth with a small hand-drawn dot pattern, the same cloth as the swaddle in the Pesjati reference image. Through the open window behind, a dark village stretches away with countless tiny lamp lights fading into the distance, the near flame flickering gently.
@@ -487,9 +487,9 @@ Karakter: 278
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Panggilan | 1–2 | 1:10 | Tegang, berdenyut pelan, ada bayang ancaman |
-| 2 · Desa yang terbakar | 3–4 | 1:05 | Getir lalu sangat lembut di momen bayi |
-| 3 · Bintang dan nama | 5–6 | 1:00 | Ironis, lalu reflektif dan hangat di akhir |
+| 1: Panggilan | 1–2 | 1:10 | Tegang, berdenyut pelan, ada bayang ancaman |
+| 2: Desa yang terbakar | 3–4 | 1:05 | Getir lalu sangat lembut di momen bayi |
+| 3: Bintang dan nama | 5–6 | 1:00 | Ironis, lalu reflektif dan hangat di akhir |
 
 Pengaturan: Custom, Instrumental. Sambungkan cue dengan crossfade 1–2 detik di pergantian babak 2→3 dan 4→5. Turunkan musik di adegan 11. Cek lisensi paket Suno sebelum monetisasi; buat 2–4 variasi per cue.
 
@@ -779,6 +779,6 @@ Semua gambar di tabel ini belum dilihat di sesi riset (gambar tidak bisa dibuka)
 
 ## Ide cadangan
 
-- sejarah · Wabah pes Malang 1911 · POV dokter Jawa (misalnya Raden Koesman) yang termasuk sebelas dokter yang melapor dari dua puluh yang dipanggil. Hook: "Dua puluh dokter dipanggil ke Malang. Hanya sebelas yang datang. Kamu salah satunya." Ditolak untuk sekarang: kisah pribadinya belum terdokumentasi di sumber yang bisa dibuka.
-- sejarah · Wabah pes Malang 1911 · POV warga desa yang rumah bambunya dinyatakan sarang tikus, dari pagi sampai rumah dibakar dan diganti rumah bata yang biayanya menjadi utang. Hook: "Pagi ini, rumahmu dinyatakan sarang tikus. Sore nanti, rumah itu tinggal abu." Ditolak: tokoh fiktif tanpa pusat emosi sekuat bayi Pesjati; cocok sebagai side story.
-- sejarah · Pesjati · POV Pesjati dewasa yang mengenang ayah angkatnya, dari pembuangan Tjipto sampai 1943. Hook: "Kamu lahir di antara dua jenazah. Namamu diambil dari penyakit yang membunuh mereka." Ditolak: kehidupan Pesjati hanya bersumber dari keterangan keluarga (1 sumber), dan keluarganya masih hidup.
+- sejarah, Wabah pes Malang 1911, POV dokter Jawa (misalnya Raden Koesman) yang termasuk sebelas dokter yang melapor dari dua puluh yang dipanggil. Hook: "Dua puluh dokter dipanggil ke Malang. Hanya sebelas yang datang. Kamu salah satunya." Ditolak untuk sekarang: kisah pribadinya belum terdokumentasi di sumber yang bisa dibuka.
+- sejarah, Wabah pes Malang 1911, POV warga desa yang rumah bambunya dinyatakan sarang tikus, dari pagi sampai rumah dibakar dan diganti rumah bata yang biayanya menjadi utang. Hook: "Pagi ini, rumahmu dinyatakan sarang tikus. Sore nanti, rumah itu tinggal abu." Ditolak: tokoh fiktif tanpa pusat emosi sekuat bayi Pesjati; cocok sebagai side story.
+- sejarah, Pesjati, POV Pesjati dewasa yang mengenang ayah angkatnya, dari pembuangan Tjipto sampai 1943. Hook: "Kamu lahir di antara dua jenazah. Namamu diambil dari penyakit yang membunuh mereka." Ditolak: kehidupan Pesjati hanya bersumber dari keterangan keluarga (1 sumber), dan keluarganya masih hidup.

@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Ratu Kalinyamat di Jepara 1574 |
 | Slug | pov-ratu-kalinyamat |
-| Versi | v1 · 2026-11-07 |
+| Versi | v1, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Jepara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,11 +39,11 @@
 
 **Bidikan B (sorotan tokoh):** Ratu Kalinyamat tampil di adegan 2, 9, 10 dari belakang atau tiga perempat belakang (wajah rekaan tidak dominan). Adegan 5, 7, 12, 13, 15, 17, 18 tanpa "kamu": tempat, kapal, dan gambaran laporan utusan.
 
-**Deskripsi tokoh baku · Ratu Kalinyamat:** Ratu Kalinyamat, born Retna Kencana, ruler of Jepara, in her early fifties in 1574; her face is imagined, as no portrait exists. Slim and upright, warm light-brown skin, oval face with a firm jaw, dark-brown almond eyes with faint lines, straight dark brows, small straight nose, lips faintly reddened by betel, long black hair streaked with grey rolled into a low bun at the nape with two gold pins. Plain deep-indigo cotton breast cloth wrapped tightly from under the arms to the waist; large deep-red Gujarati patola-style silk shoulder cloth with small cream eight-pointed stars and tumpal-triangle ends, draped over both shoulders and upper arms and crossing over the chest; ankle-length dark-brown waist cloth with a narrow gold-thread border; barefoot. Round gold ear ornaments, hammered-gold bangles, a gold ring with a red stone, a small plain-hilted kris at the back of the waist. Holds herself very still, gaze calm and measuring.
+**Deskripsi tokoh baku (Ratu Kalinyamat):** Ratu Kalinyamat, born Retna Kencana, ruler of Jepara, in her early fifties in 1574; her face is imagined, as no portrait exists. Slim and upright, warm light-brown skin, oval face with a firm jaw, dark-brown almond eyes with faint lines, straight dark brows, small straight nose, lips faintly reddened by betel, long black hair streaked with grey rolled into a low bun at the nape with two gold pins. Plain deep-indigo cotton breast cloth wrapped tightly from under the arms to the waist; large deep-red Gujarati patola-style silk shoulder cloth with small cream eight-pointed stars and tumpal-triangle ends, draped over both shoulders and upper arms and crossing over the chest; ankle-length dark-brown waist cloth with a narrow gold-thread border; barefoot. Round gold ear ornaments, hammered-gold bangles, a gold ring with a red stone, a small plain-hilted kris at the back of the waist. Holds herself very still, gaze calm and measuring.
 
-**Tangan baku · Babak 1, 4–6 (1574):** Hands and forearms of a Javanese noblewoman in her early fifties: warm light-brown skin with a few faint age spots on the backs of the hands, slender fingers with short rounded nails, fine creases at the knuckles, bare forearms, two hammered-gold bangles on the left wrist and one on the right, a gold ring with a small red stone on the right ring finger, the fringed edge of a deep-red patola-style silk shoulder cloth falling over both upper arms.
+**Tangan baku babak 1, 4–6 (1574):** Hands and forearms of a Javanese noblewoman in her early fifties: warm light-brown skin with a few faint age spots on the backs of the hands, slender fingers with short rounded nails, fine creases at the knuckles, bare forearms, two hammered-gold bangles on the left wrist and one on the right, a gold ring with a small red stone on the right ring finger, the fringed edge of a deep-red patola-style silk shoulder cloth falling over both upper arms.
 
-**Tangan baku · Babak 2–3 (1549–1559):** Hands and forearms of a Javanese noblewoman in her late twenties: smooth warm light-brown skin, slender fingers with short rounded nails, bare forearms, two hammered-gold bangles on the left wrist and one on the right, a gold ring with a small red stone on the right ring finger, the fringed edge of a deep-red patola-style silk shoulder cloth falling over both upper arms.
+**Tangan baku babak 2–3 (1549–1559):** Hands and forearms of a Javanese noblewoman in her late twenties: smooth warm light-brown skin, slender fingers with short rounded nails, bare forearms, two hammered-gold bangles on the left wrist and one on the right, a gold ring with a small red stone on the right ring finger, the fringed edge of a deep-red patola-style silk shoulder cloth falling over both upper arms.
 
 **Figuran:** abdi, utusan, kuli, prajurit, dan awak kapal memakai kain polos (cokelat pudar, nila, abu, hijau gelap), ikat kepala polos, tanpa selendang patola merah dan tanpa gelang emas milik "kamu"; usia dan perawakan beragam. Utusan Johor dan pedagang Melayu memakai baju panjang longgar dan sarung kotak sutra (pembeda dari busana Jawa). Kyai Demang (adegan 11) wajah rekaan, tampil satu kali, tanpa lembar karakter. Prajurit Portugis berhelm morion dan berjaket berlapis, wajahnya tidak ditonjolkan.
 
@@ -125,7 +125,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Ratu Kalinyamat`. 
 
 ### Lembar karakter
 
-**Lembar karakter · Ratu Kalinyamat**
+**Lembar karakter: Ratu Kalinyamat**
 
 ```
 Character reference sheet of Ratu Kalinyamat.
@@ -140,7 +140,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Utusan di dermaga
 
-**Adegan 1 · Narasi (0:00–0:08):** Kamu melepas puluhan jung ke Malaka. Tiga bulan kemudian, yang pulang lebih dulu hanya kabar.
+**Narasi adegan 1 (0:00–0:08):** Kamu melepas puluhan jung ke Malaka. Tiga bulan kemudian, yang pulang lebih dulu hanya kabar.
 
 ```
 The viewer is Ratu Kalinyamat: the hands and forearms in the foreground match the first-person panel of the Ratu Kalinyamat reference image.
@@ -154,7 +154,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:15):** Kamu Ratu Kalinyamat, penguasa Jepara. Utusan dari perahu itu berlutut, tak berani mengangkat wajah.
+**Narasi adegan 2 (0:08–0:15):** Kamu Ratu Kalinyamat, penguasa Jepara. Utusan dari perahu itu berlutut, tak berani mengangkat wajah.
 
 ```
 Same character as the Ratu Kalinyamat reference image.
@@ -167,7 +167,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:15–0:22):** Wajah seperti itu pernah kamu lihat. Dua puluh lima tahun lalu.
+**Narasi adegan 3 (0:15–0:22):** Wajah seperti itu pernah kamu lihat. Dua puluh lima tahun lalu.
 
 ```
 The viewer is Ratu Kalinyamat: the hands and forearms in the foreground match the first-person panel of the Ratu Kalinyamat reference image.
@@ -183,7 +183,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Sumpah di bukit
 
-**Adegan 4 · Narasi (0:22–0:32):** Tahun itu, saudaramu dan suamimu dibunuh atas perintah orang yang sama: Arya Penangsang. Suamimu, Sultan Hadlirin, dikeroyok di jalan pulang.
+**Narasi adegan 4 (0:22–0:32):** Tahun itu, saudaramu dan suamimu dibunuh atas perintah orang yang sama: Arya Penangsang. Suamimu, Sultan Hadlirin, dikeroyok di jalan pulang.
 
 ```
 The viewer is Ratu Kalinyamat: the hands and forearms in the foreground match the first-person panel of the Ratu Kalinyamat reference image.
@@ -197,7 +197,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:32–0:40):** Menurut babad, kamu lalu bertapa di bukit Danaraja. Tapamu baru berakhir... bila Arya Penangsang mati.
+**Narasi adegan 5 (0:32–0:40):** Menurut babad, kamu lalu bertapa di bukit Danaraja. Tapamu baru berakhir... bila Arya Penangsang mati.
 
 ```
 Medium-wide shot at a low angle, a forested hilltop at misty dawn, a pale grey sky above a huge old banyan tree with hanging aerial roots.
@@ -209,7 +209,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:40–0:50):** Arya Penangsang akhirnya tewas melawan pasukan Pajang. Kamu memerintah Jepara tanpa suami, tanpa anak. Dan kamu mulai menatap ke laut.
+**Narasi adegan 6 (0:40–0:50):** Arya Penangsang akhirnya tewas melawan pasukan Pajang. Kamu memerintah Jepara tanpa suami, tanpa anak. Dan kamu mulai menatap ke laut.
 
 ```
 The viewer is Ratu Kalinyamat: the hands and forearms in the foreground match the first-person panel of the Ratu Kalinyamat reference image.
@@ -225,7 +225,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Pelabuhan yang ramai
 
-**Adegan 7 · Narasi (0:50–0:59):** Takhta Demak jatuh ke Pajang, tapi pelabuhanmu justru makin ramai. Jungmu berdagang ke Johor, Banjarmasin, sampai Maluku.
+**Narasi adegan 7 (0:50–0:59):** Takhta Demak jatuh ke Pajang, tapi pelabuhanmu justru makin ramai. Jungmu berdagang ke Johor, Banjarmasin, sampai Maluku.
 
 ```
 Wide shot from a slightly high angle over the Jepara harbour in the late afternoon, a broad hazy sky above the masts.
@@ -237,7 +237,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (0:59–1:07):** Lalu Johor meminta bantuan melawan Portugis di Malaka. Kamu mengirim empat puluh kapal. Mereka dipukul mundur.
+**Narasi adegan 8 (0:59–1:07):** Lalu Johor meminta bantuan melawan Portugis di Malaka. Kamu mengirim empat puluh kapal. Mereka dipukul mundur.
 
 ```
 The viewer is Ratu Kalinyamat: the hands and forearms in the foreground match the first-person panel of the Ratu Kalinyamat reference image.
@@ -251,7 +251,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:07–1:17):** Di Mantingan, dekat makam suamimu, kini berdiri masjid berhias relief batu. Tapi kekalahan di Malaka itu... belum selesai bagimu.
+**Narasi adegan 9 (1:07–1:17):** Di Mantingan, dekat makam suamimu, kini berdiri masjid berhias relief batu. Tapi kekalahan di Malaka itu... belum selesai bagimu.
 
 ```
 Same character as the Ratu Kalinyamat reference image. She is about fifteen years younger than in the reference image, with no grey in her hair and a smoother face.
@@ -266,7 +266,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Armada terbesar
 
-**Adegan 10 · Narasi (1:17–1:29):** Dua puluh tahun lebih kemudian, kamu menantang Malaka lagi, dengan armada tujuh kali lebih besar. Sekitar tiga ratus kapal dan lima belas ribu orang.
+**Narasi adegan 10 (1:17–1:29):** Dua puluh tahun lebih kemudian, kamu menantang Malaka lagi, dengan armada tujuh kali lebih besar. Sekitar tiga ratus kapal dan lima belas ribu orang.
 
 ```
 Same character as the Ratu Kalinyamat reference image.
@@ -279,7 +279,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:29–1:37):** Panglimanya Kyai Demang. Meriam kalian sedikit, senapan hampir tak ada. Yang kalian andalkan hanya jumlah.
+**Narasi adegan 11 (1:29–1:37):** Panglimanya Kyai Demang. Meriam kalian sedikit, senapan hampir tak ada. Yang kalian andalkan hanya jumlah.
 
 ```
 The viewer is Ratu Kalinyamat: the hands and forearms in the foreground match the first-person panel of the Ratu Kalinyamat reference image.
@@ -293,7 +293,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:37–1:47):** Menurut utusan itu, armadamu tiba awal Oktober dan mengepung kota. Lalu suatu malam... perahu-perahu Portugis menyelinap ke sungai.
+**Narasi adegan 12 (1:37–1:47):** Menurut utusan itu, armadamu tiba awal Oktober dan mengepung kota. Lalu suatu malam... perahu-perahu Portugis menyelinap ke sungai.
 
 ```
 Wide shot from a low angle on a muddy riverbank near Malacca at dusk, a darkening sky above a hill crowned by a Portuguese fortress.
@@ -307,7 +307,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Api di sungai
 
-**Adegan 13 · Narasi (1:47–1:54):** Satu malam, dan sekitar tiga puluh jungmu terbakar. Bom api dilempar dengan tangan.
+**Narasi adegan 13 (1:47–1:54):** Satu malam, dan sekitar tiga puluh jungmu terbakar. Bom api dilempar dengan tangan.
 
 ```
 Wide shot at water level on a dark river at night, the sky black and full of smoke and sparks.
@@ -319,7 +319,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (1:54–2:02):** Kamu mengirim enam kapal perbekalan. Keenamnya direbut Portugis. Kubu di muara sungai dihancurkan... dua kali.
+**Narasi adegan 14 (1:54–2:02):** Kamu mengirim enam kapal perbekalan. Keenamnya direbut Portugis. Kubu di muara sungai dihancurkan... dua kali.
 
 ```
 The viewer is Ratu Kalinyamat: the hands and forearms in the foreground match the first-person panel of the Ratu Kalinyamat reference image.
@@ -333,7 +333,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:02–2:14):** Lalu muara sungai diblokade. Desember, sisa pasukanmu berjejal di kapal yang tersisa, dikejar meriam. Utusan itu diam. Kamu belum berani bertanya... berapa yang pulang.
+**Narasi adegan 15 (2:02–2:14):** Lalu muara sungai diblokade. Desember, sisa pasukanmu berjejal di kapal yang tersisa, dikejar meriam. Utusan itu diam. Kamu belum berani bertanya... berapa yang pulang.
 
 ```
 Wide shot from a high angle over a river mouth at grey dawn, a heavy low sky and drifting cannon smoke.
@@ -347,7 +347,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Yang tidak pulang
 
-**Adegan 16 · Narasi (2:14–2:24):** Kamu menghitung tiang layar di cakrawala... dan berhenti terlalu cepat. Ribuan orangmu tak pernah pulang.
+**Narasi adegan 16 (2:14–2:24):** Kamu menghitung tiang layar di cakrawala... dan berhenti terlalu cepat. Ribuan orangmu tak pernah pulang.
 
 ```
 The viewer is Ratu Kalinyamat: the hands and forearms in the foreground match the first-person panel of the Ratu Kalinyamat reference image.
@@ -361,7 +361,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:24–2:33):** Sekitar lima tahun kemudian, kamu wafat dan dimakamkan di Mantingan, dekat suamimu. Malaka tak pernah kamu rebut.
+**Narasi adegan 17 (2:24–2:33):** Sekitar lima tahun kemudian, kamu wafat dan dimakamkan di Mantingan, dekat suamimu. Malaka tak pernah kamu rebut.
 
 ```
 Medium shot at a low angle, a walled grave courtyard behind a timber mosque at dusk, the tiered roof of the mosque dark against an amber sky.
@@ -373,7 +373,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 18 · Narasi (2:33–2:44):** Empat abad lebih kemudian, kamu ditetapkan sebagai Pahlawan Nasional. Kamu kalah di Malaka... tapi Jepara masih merayakan hari kamu mulai memerintah.
+**Narasi adegan 18 (2:33–2:44):** Empat abad lebih kemudian, kamu ditetapkan sebagai Pahlawan Nasional. Kamu kalah di Malaka... tapi Jepara masih merayakan hari kamu mulai memerintah.
 
 ```
 Medium shot at eye level from the side, a present-day timber fishing jetty on the Jepara shore at dusk, a wide amber sky fading into deep blue over the sea.
@@ -482,9 +482,9 @@ Karakter: 427
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Kabar dan sumpah | 1–2 | 0:55 | Malam menunggu di dermaga, lalu duka 1549 dan sunyi bukit |
-| 2 · Pelabuhan dan armada | 3–4 | 1:05 | Pelabuhan ramai yang hangat, kekalahan pertama, lalu keberangkatan armada yang megah dan was-was |
-| 3 · Api dan pulang | 5–6 | 1:05 | Api dan kekacauan di sungai Malaka, hening berkabung, epilog hangat |
+| 1: Kabar dan sumpah | 1–2 | 0:55 | Malam menunggu di dermaga, lalu duka 1549 dan sunyi bukit |
+| 2: Pelabuhan dan armada | 3–4 | 1:05 | Pelabuhan ramai yang hangat, kekalahan pertama, lalu keberangkatan armada yang megah dan was-was |
+| 3: Api dan pulang | 5–6 | 1:05 | Api dan kekacauan di sungai Malaka, hening berkabung, epilog hangat |
 
 **Cue 1**
 
@@ -742,6 +742,6 @@ Saran referensi: unggah cetakan domain publik "Vier Javaanse vaartuigen, 1596" (
 
 ## Ide cadangan
 
-- sejarah · Serangan Jepara ke Malaka 1574 · POV pendayung kelulus Jepara (fiktif) dari keberangkatan sampai malam bom api dan pelarian lewat blokade. Hook: "Kamu mendayung sejauh ini untuk merebut Malaka. Malam ini, sungainya terbakar." Ditolak karena kehilangan tokoh nyata yang menjadi inti brief; cocok sebagai side story dengan sudut prajurit biasa.
-- sejarah · Kalinyamat dan Hitu · POV utusan Hitu yang tiba di Jepara (1565) meminta bantuan melawan Portugis dan Hative. Hook: "Kamu berlayar dari Ambon untuk meminta tolong pada seorang ratu yang belum pernah kamu lihat." Ditolak dulu karena rincian ekspedisi Hitu dalam sumber yang dibuka masih tipis (perlu *Hikayat Tanah Hitu* atau Abdurachman 2008).
-- sejarah · Malaka 1574 · POV prajurit Portugis muda di garnisun Malaka yang ikut serbuan malam (sudut lawan). Hook: "Tiga ratus kapal mengepung kotamu. Kamu hanya punya satu periuk api di tangan." Ditolak karena angka garnisun dan rinciannya baru satu sumber, dan sudut ini rawan terbaca memuliakan pihak penakluk tanpa konteks.
+- sejarah, Serangan Jepara ke Malaka 1574, POV pendayung kelulus Jepara (fiktif) dari keberangkatan sampai malam bom api dan pelarian lewat blokade. Hook: "Kamu mendayung sejauh ini untuk merebut Malaka. Malam ini, sungainya terbakar." Ditolak karena kehilangan tokoh nyata yang menjadi inti brief; cocok sebagai side story dengan sudut prajurit biasa.
+- sejarah, Kalinyamat dan Hitu, POV utusan Hitu yang tiba di Jepara (1565) meminta bantuan melawan Portugis dan Hative. Hook: "Kamu berlayar dari Ambon untuk meminta tolong pada seorang ratu yang belum pernah kamu lihat." Ditolak dulu karena rincian ekspedisi Hitu dalam sumber yang dibuka masih tipis (perlu *Hikayat Tanah Hitu* atau Abdurachman 2008).
+- sejarah, Malaka 1574, POV prajurit Portugis muda di garnisun Malaka yang ikut serbuan malam (sudut lawan). Hook: "Tiga ratus kapal mengepung kotamu. Kamu hanya punya satu periuk api di tangan." Ditolak karena angka garnisun dan rinciannya baru satu sumber, dan sudut ini rawan terbaca memuliakan pihak penakluk tanpa konteks.

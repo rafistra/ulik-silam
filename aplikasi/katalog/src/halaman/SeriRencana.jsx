@@ -4,6 +4,7 @@ import React from 'react';
 import { Player } from '@remotion/player';
 import { Sampul, KANVAS } from '../../../../paket/video/src/pemutar';
 import { useData, Salin } from '../komponen.jsx';
+import { Pisah, selaPisah } from '../ui.jsx';
 
 // Alur template struktur seri (skill seri kanal, Tahap S).
 const ALUR_TEMPLATE = {
@@ -67,7 +68,7 @@ export default function SeriRencana({ s }) {
           {['Latar', 'Tokoh tetap', 'Benda pusat', 'Hindari']
             .filter((k) => s.rencana[k])
             .map((k) => `${k}: ${s.rencana[k]}`)
-            .join(' · ')}
+            .flatMap(selaPisah)}
         </p>
         <ol className="rencana-episode">
           {s.petaEpisode.map((p) => (
@@ -81,7 +82,7 @@ export default function SeriRencana({ s }) {
               </div>
               <p className="kecil">{p.isi}</p>
               <p className="kecil redup">
-                {p.nomor < jumlah ? 'Cliffhanger' : 'Penutup'}: {p.cliffhanger || '-'} · Detail tersembunyi: {p.detail || '-'}
+                {p.nomor < jumlah ? 'Cliffhanger' : 'Penutup'}: {p.cliffhanger || '-'}<Pisah />Detail tersembunyi: {p.detail || '-'}
               </p>
             </li>
           ))}

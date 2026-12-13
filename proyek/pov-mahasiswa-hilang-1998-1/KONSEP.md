@@ -1,6 +1,6 @@
 # Konsep Video POV: Mahasiswa yang Dihilangkan, 1998 (Part 1)
 
-Nov 6, 2026 · @Rafi
+Nov 6, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Mahasiswa biasa asal Klaten yang ikut gerakan prodemokrasi, bersembunyi di Jakar
 | --- | --- |
 | Judul | POV: Kamu Mahasiswa yang Dihilangkan, 1998 (Part 1) |
 | Slug | pov-mahasiswa-hilang-1998-1 |
-| Versi | v2 · 2026-11-07 |
+| Versi | v2, 2026-11-07 |
 | Seri | Part 1 |
 | Durasi | 2:30 maksimum, target ±2:20 (perkiraan 2:16) |
 | Rasio | 9:16 |
@@ -65,7 +65,7 @@ Kawan Perempuan, a 22-year-old female Javanese student activist, Yogyakarta and 
 
 ### Tangan baku "kamu" (bidikan A)
 
-**Tangan baku · Babak 1–4 (Mahasiswa)**, dipakai adegan 1, 3, 7, 8, 9, 10, 11, 12, 13:
+**Tangan baku babak 1–4 (Mahasiswa)**, dipakai adegan 1, 3, 7, 8, 9, 10, 11, 12, 13:
 
 ```
 young warm light-brown hands of a 21-year-old student, slim fingers with a pen callus on the right middle finger and short bitten nails, a cheap black digital wristwatch on the left wrist, the cuffs of a faded blue-and-grey checked flannel shirt rolled to the forearm
@@ -104,7 +104,7 @@ Aspect ratio: 9:16
 
 Empat babak, hitung mundur dari Februari ke satu malam di pertengahan Maret 1998; titik baliknya telepon terakhir di babak 4.
 
-[embedded content: struktur alur Part 1 · 4 babak, 14 adegan]
+[embedded content: struktur alur Part 1: 4 babak, 14 adegan]
 
 ## Naskah adegan
 
@@ -150,7 +150,7 @@ Buat tiga lembar karakter dulu dan simpan dengan nama tokohnya; unggah lembar Ma
 
 ### Lembar karakter
 
-**Lembar karakter · Mahasiswa**
+**Lembar karakter: Mahasiswa**
 
 ```
 Character reference sheet of Mahasiswa.
@@ -163,7 +163,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Kawan Gondrong**
+**Lembar karakter: Kawan Gondrong**
 
 ```
 Character reference sheet of Kawan Gondrong.
@@ -176,7 +176,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Kawan Perempuan**
+**Lembar karakter: Kawan Perempuan**
 
 ```
 Character reference sheet of Kawan Perempuan.
@@ -191,7 +191,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Kos di Yogyakarta
 
-**Adegan 1 · Narasi (0:00–0:09):** Malam ini kamu pindah kos lagi. Sudah beberapa teman tak bisa dihubungi. Dan kamu mulai bertanya... siapa berikutnya.
+**Narasi adegan 1 (0:00–0:09):** Malam ini kamu pindah kos lagi. Sudah beberapa teman tak bisa dihubungi. Dan kamu mulai bertanya... siapa berikutnya.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -205,7 +205,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:19):** Beberapa bulan lalu, hidupmu sederhana. Anak petani dari Klaten, kuliah di Yogyakarta... hidup dari kiriman ibumu tiap bulan.
+**Narasi adegan 2 (0:09–0:19):** Beberapa bulan lalu, hidupmu sederhana. Anak petani dari Klaten, kuliah di Yogyakarta... hidup dari kiriman ibumu tiap bulan.
 
 ```
 Same character as the Mahasiswa reference image.
@@ -220,7 +220,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:28):** Malam-malam kalian berdiskusi di kamar kos yang sempit. Novel Pramoedya kalian sampul koran... karena dilarang sejak 1981.
+**Narasi adegan 3 (0:19–0:28):** Malam-malam kalian berdiskusi di kamar kos yang sempit. Novel Pramoedya kalian sampul koran... karena dilarang sejak 1981.
 
 ```
 Same character as the Kawan Gondrong reference image.
@@ -237,7 +237,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:28–0:37):** Lalu krisis moneter datang. Rupiah anjlok, harga-harga melambung, kiriman ibumu tak cukup lagi. Kamu ikut turun ke jalan.
+**Narasi adegan 4 (0:28–0:37):** Lalu krisis moneter datang. Rupiah anjlok, harga-harga melambung, kiriman ibumu tak cukup lagi. Kamu ikut turun ke jalan.
 
 ```
 Same character as the Mahasiswa reference image.
@@ -254,7 +254,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Menuju Jakarta
 
-**Adegan 5 · Narasi (0:37–0:46):** Awal Februari, kabar buruk berdatangan. Aktivis prodemokrasi hilang satu per satu... tanpa surat, tanpa pengadilan.
+**Narasi adegan 5 (0:37–0:46):** Awal Februari, kabar buruk berdatangan. Aktivis prodemokrasi hilang satu per satu... tanpa surat, tanpa pengadilan.
 
 ```
 Same character as the Mahasiswa reference image.
@@ -270,7 +270,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:46–0:54):** Kamu tetap berangkat ke Jakarta. Sidang Umum MPR sebentar lagi... dan kalian ingin suara kalian terdengar.
+**Narasi adegan 6 (0:46–0:54):** Kamu tetap berangkat ke Jakarta. Sidang Umum MPR sebentar lagi... dan kalian ingin suara kalian terdengar.
 
 ```
 Same character as the Mahasiswa reference image.
@@ -285,7 +285,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:54–1:04):** Sepuluh Maret, MPR memilih Soeharto lagi. Untuk ketujuh kalinya. Kalian tidak berhenti. Di kampus-kampus, demonstrasi justru makin besar.
+**Narasi adegan 7 (0:54–1:04):** Sepuluh Maret, MPR memilih Soeharto lagi. Untuk ketujuh kalinya. Kalian tidak berhenti. Di kampus-kampus, demonstrasi justru makin besar.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -302,7 +302,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Bersembunyi
 
-**Adegan 8 · Narasi (1:04–1:15):** Kalian berpindah ke sebuah rumah susun di pinggir Jakarta. Lampu dimatikan... jendela ditutup koran. Setiap ketukan di pintu membuat napasmu tertahan.
+**Narasi adegan 8 (1:04–1:15):** Kalian berpindah ke sebuah rumah susun di pinggir Jakarta. Lampu dimatikan... jendela ditutup koran. Setiap ketukan di pintu membuat napasmu tertahan.
 
 ```
 Same character as the Kawan Gondrong reference image.
@@ -319,7 +319,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:15–1:25):** Lalu kabar itu datang. Teman-teman di tempat lain diambil orang tak dikenal... dan tak ada yang tahu dibawa ke mana.
+**Narasi adegan 9 (1:15–1:25):** Lalu kabar itu datang. Teman-teman di tempat lain diambil orang tak dikenal... dan tak ada yang tahu dibawa ke mana.
 
 ```
 Same character as the Kawan Gondrong reference image.
@@ -338,7 +338,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Malam terakhir
 
-**Adegan 10 · Narasi (1:25–1:36):** Malam itu kamu mampir ke wartel. Angka di layar argo berjalan cepat. Sisa uang sakumu... untuk menelepon ibu di Klaten.
+**Narasi adegan 10 (1:25–1:36):** Malam itu kamu mampir ke wartel. Angka di layar argo berjalan cepat. Sisa uang sakumu... untuk menelepon ibu di Klaten.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -353,7 +353,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:36–1:46):** Ibumu bertanya kapan kamu pulang. Katanya, padi di sawah sebentar lagi panen. Kamu bilang... sebentar lagi.
+**Narasi adegan 11 (1:36–1:46):** Ibumu bertanya kapan kamu pulang. Katanya, padi di sawah sebentar lagi panen. Kamu bilang... sebentar lagi.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -368,7 +368,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:46–1:55):** Kamu kembali ke rumah susun. Pintunya sudah terbuka... kamar kalian porak-poranda. Kertas-kertas berserakan di lantai.
+**Narasi adegan 12 (1:46–1:55):** Kamu kembali ke rumah susun. Pintunya sudah terbuka... kamar kalian porak-poranda. Kertas-kertas berserakan di lantai.
 
 ```
 The viewer is Mahasiswa: the hands and forearms in the foreground match the first-person panel of the Mahasiswa reference image.
@@ -383,7 +383,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:55–2:02):** Langkah-langkah berat menaiki tangga. Tak ada jalan keluar lain. Lalu seseorang memanggil namamu.
+**Narasi adegan 13 (1:55–2:02):** Langkah-langkah berat menaiki tangga. Tak ada jalan keluar lain. Lalu seseorang memanggil namamu.
 
 ```
 Medium shot at eye level from inside the dark flat looking out through the open doorway to the concrete stairwell, a flickering fluorescent tube in the corridor ceiling.
@@ -396,7 +396,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:02–2:11):** Semuanya menjadi gelap. Kamu tak pernah sampai ke panen itu. Dan ibumu masih menunggu... teleponmu yang berikutnya.
+**Narasi adegan 14 (2:02–2:11):** Semuanya menjadi gelap. Kamu tak pernah sampai ke panen itu. Dan ibumu masih menunggu... teleponmu yang berikutnya.
 
 ```
 Medium shot at eye level, the front room of a modest village house in Klaten at night: a beige rotary telephone sitting silent on a small table covered with a white crocheted cloth, beside it a plate of rice under a woven bamboo food cover (tudung saji), a single warm yellow bulb overhead, a framed black-and-white photo on the wall too small to show any face, dark doorway behind.
@@ -485,9 +485,9 @@ Karakter: 702
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Kos dan kiriman | 1 | 0:45 | Hangat, nostalgis, sedikit cemas |
-| 2 · Kota yang mengintai | 2–3 | 0:55 | Gelisah, berdenyut, makin sesak |
-| 3 · Telepon terakhir | 4 | 0:55 | Rapuh, lalu menggantung dan hilang |
+| 1: Kos dan kiriman | 1 | 0:45 | Hangat, nostalgis, sedikit cemas |
+| 2: Kota yang mengintai | 2–3 | 0:55 | Gelisah, berdenyut, makin sesak |
+| 3: Telepon terakhir | 4 | 0:55 | Rapuh, lalu menggantung dan hilang |
 
 **Cue 1**
 

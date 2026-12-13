@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Pendayung Armada Nuku di Tidore 1797 |
 | Slug | pov-pendayung-nuku-tidore |
-| Versi | v1 · 2026-11-07 |
+| Versi | v1, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Tidore, Maluku Utara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,11 +39,11 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 13 (dari belakang) dan sebagai anak kecil di adegan 8 (dari belakang, tanpa lembar terpisah). Nuku tampil di adegan 6, 9, 12, 14 (lembar `Nuku`). Sultan Kamaluddin (adegan 4) dan Raja Salawati (adegan 8) masing-masing tampil satu kali, wajah rekaan, tanpa lembar karakter.
 
-**Deskripsi tokoh baku · Pendayung Salawati:** Pendayung Salawati, a fictional Papuan paddler from Salawati in the Raja Ampat islands, about 35 years old in 1797, rowing in Prince Nuku's kora-kora war fleet. Lean, broad-shouldered build with a powerful back and arms from years of paddling, dark brown skin weathered by sun and salt, a broad face with a strong brow ridge, deep-set dark brown eyes, thick eyebrows, a wide nose, full lips, a short black beard. Black, tightly frizzled hair combed upward and bushed out into a large rounded halo around the head, with a wooden comb of four or five long diverging prongs stuck upright in it and two small dark feathers tucked beside the comb. Bare chest; a loincloth of thin pale-brown coconut-palm fibre cloth wrapped around the waist and drawn up between the thighs; barefoot. Two strings of small blue and white glass beads around each wrist. Carries a long broad-bladed wooden paddle, and a short bow with a bundle of reed arrows slung on his back. Calm, watchful eyes and an easy, balanced stance, like a man who reads the sea.
+**Deskripsi tokoh baku (Pendayung Salawati):** Pendayung Salawati, a fictional Papuan paddler from Salawati in the Raja Ampat islands, about 35 years old in 1797, rowing in Prince Nuku's kora-kora war fleet. Lean, broad-shouldered build with a powerful back and arms from years of paddling, dark brown skin weathered by sun and salt, a broad face with a strong brow ridge, deep-set dark brown eyes, thick eyebrows, a wide nose, full lips, a short black beard. Black, tightly frizzled hair combed upward and bushed out into a large rounded halo around the head, with a wooden comb of four or five long diverging prongs stuck upright in it and two small dark feathers tucked beside the comb. Bare chest; a loincloth of thin pale-brown coconut-palm fibre cloth wrapped around the waist and drawn up between the thighs; barefoot. Two strings of small blue and white glass beads around each wrist. Carries a long broad-bladed wooden paddle, and a short bow with a bundle of reed arrows slung on his back. Calm, watchful eyes and an easy, balanced stance, like a man who reads the sea.
 
-**Deskripsi tokoh baku · Nuku:** Nuku, Prince of Tidore, about 59 years old in 1797, leader of the long rebellion against the Dutch East India Company. Medium height, upright and still vigorous, warm copper-brown skin, an oval face with high cheekbones, dark brown eyes under heavy brows, a straight nose, deep lines at the corners of the eyes, a neatly trimmed grey-streaked black moustache and short beard. A white cotton turban wound neatly around the head; a long-sleeved, knee-length open coat of deep red Indian chintz printed with small white and yellow flower sprigs, over a plain white collarless cotton shirt; a knee-length checked cotton sarong in dark blue and green over loose white cotton trousers; a broad black cloth waist sash; plain leather sandals. A slightly curved sword in a dark wooden scabbard at his left hip and one plain gold ring on the right hand. Carries himself upright and composed, his alert eyes always scanning the water.
+**Deskripsi tokoh baku (Nuku):** Nuku, Prince of Tidore, about 59 years old in 1797, leader of the long rebellion against the Dutch East India Company. Medium height, upright and still vigorous, warm copper-brown skin, an oval face with high cheekbones, dark brown eyes under heavy brows, a straight nose, deep lines at the corners of the eyes, a neatly trimmed grey-streaked black moustache and short beard. A white cotton turban wound neatly around the head; a long-sleeved, knee-length open coat of deep red Indian chintz printed with small white and yellow flower sprigs, over a plain white collarless cotton shirt; a knee-length checked cotton sarong in dark blue and green over loose white cotton trousers; a broad black cloth waist sash; plain leather sandals. A slightly curved sword in a dark wooden scabbard at his left hip and one plain gold ring on the right hand. Carries himself upright and composed, his alert eyes always scanning the water.
 
-**Tangan baku · Babak 1–6:** Hands and forearms of a Papuan man in his thirties: dark brown sun-weathered skin, long sinewy forearms with strong tendons, broad palms with thick paddle calluses at the base of the fingers, short pale nails, a faint pale salt crust on the skin, two strings of small blue and white glass beads around each wrist, bare arms with no sleeves, no rings, no tattoos.
+**Tangan baku babak 1–6:** Hands and forearms of a Papuan man in his thirties: dark brown sun-weathered skin, long sinewy forearms with strong tendons, broad palms with thick paddle calluses at the base of the fingers, short pale nails, a faint pale salt crust on the skin, two strings of small blue and white glass beads around each wrist, bare arms with no sleeves, no rings, no tattoos.
 
 **Figuran:** pendayung lain berasal dari Tidore (rambut panjang diikat di bawah ikat kepala polos, kain pinggang merah tua atau nila), Seram (rambut ikal sebahu, cawat cokelat kulit kayu), dan Halmahera (rambut pendek, kain katun putih kusam); pengawal Nuku muda, bertelanjang dada, berikat kepala gelap, memegang tombak atau pedang dan perisai salawaku. Tidak ada figuran yang memakai sisir bergerigi panjang, gelang manik biru-putih, sorban putih, atau jas cita merah. Orang Belanda dan Inggris digambar kecil atau dari jauh, wajah tidak ditonjolkan dan tidak dikarikaturkan.
 
@@ -124,7 +124,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Pendayung Sala
 
 ### Lembar karakter
 
-**Lembar karakter · Pendayung Salawati**
+**Lembar karakter: Pendayung Salawati**
 
 ```
 Character reference sheet of Pendayung Salawati.
@@ -137,7 +137,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Nuku**
+**Lembar karakter: Nuku**
 
 ```
 Character reference sheet of Nuku.
@@ -152,7 +152,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Fajar di depan Tidore
 
-**Adegan 1 · Narasi (0:00–0:09):** Kamu mendayung untuk pangeran yang tujuh belas tahun hidup dalam pelarian. Pagi ini, armadamu muncul di depan Tidore.
+**Narasi adegan 1 (0:00–0:09):** Kamu mendayung untuk pangeran yang tujuh belas tahun hidup dalam pelarian. Pagi ini, armadamu muncul di depan Tidore.
 
 ```
 The viewer is Pendayung Salawati: the hands and forearms in the foreground match the first-person panel of the Pendayung Salawati reference image.
@@ -166,7 +166,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:17):** Tujuh puluh sembilan kora-kora mengepung pulau itu. Di antara kalian, berlayar satu kapal Inggris.
+**Narasi adegan 2 (0:09–0:17):** Tujuh puluh sembilan kora-kora mengepung pulau itu. Di antara kalian, berlayar satu kapal Inggris.
 
 ```
 High-angle wide shot from above the sea in early morning light, a vast curved line of dozens of long kora-kora war canoes closing around the green shore of Tidore island, the tall cone of Kie Matubu behind and a wide pale-gold sky above it. Each canoe has bamboo outriggers, a thatched midsection roof and rows of tiny paddlers mid-stroke, white wakes trailing behind. In the middle of the fleet sails a two-masted, teak-built British country trading brig with square sails and a row of small gun ports, flying a red ensign whose canton shows only the red St George cross over the white St Andrew saltire on blue, its sails filled and its crew small figures on deck turning toward the island. On the shore a low line of palm-thatched houses on posts and small figures running along the beach, some pointing at the fleet.
@@ -177,7 +177,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:28):** Kamu pendayung dari Salawati, Raja Ampat. Di sekitarmu, orang Seram, Halmahera, dan Tidore ikut mendayung. Tapi kenapa tak satu meriam pun menyambut kalian?
+**Narasi adegan 3 (0:17–0:28):** Kamu pendayung dari Salawati, Raja Ampat. Di sekitarmu, orang Seram, Halmahera, dan Tidore ikut mendayung. Tapi kenapa tak satu meriam pun menyambut kalian?
 
 ```
 The viewer is Pendayung Salawati: the hands and forearms in the foreground match the first-person panel of the Pendayung Salawati reference image.
@@ -193,7 +193,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Pulau tanpa sultan
 
-**Adegan 4 · Narasi (0:28–0:38):** Sultan Tidore ternyata sudah pergi. Sultan Kamaluddin, yang diangkat Belanda, menyeberang ke Ternate. Bagi Belanda, dialah raja yang sah.
+**Narasi adegan 4 (0:28–0:38):** Sultan Tidore ternyata sudah pergi. Sultan Kamaluddin, yang diangkat Belanda, menyeberang ke Ternate. Bagi Belanda, dialah raja yang sah.
 
 ```
 Medium-wide shot at water level in a hazy morning strait, the tall cone of the Gamalama volcano on Ternate rising ahead through the mist and a soft pale sky above. A small outrigger boat glides away from the viewer, rowed by four plain-dressed attendants in faded brown and indigo cloth who keep their eyes on the water. Seated under a small cloth awning is a man in his forties, Sultan Kamaluddin: a grave, tired, dignified face, a short black beard, a cream-coloured silk turban, a dark blue long-sleeved coat and a plain brown sarong; he twists at the waist to look back toward the unseen Tidore shore, brows lifted and drawn together, lips pressed, one hand gripping the gunwale. He is a different person from Nuku, younger, with no red chintz coat and no white turban.
@@ -204,7 +204,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:38–0:45):** Kalian mendarat hampir tanpa perlawanan. Pos Belanda dijarah, dan lima kapal mereka dirampas.
+**Narasi adegan 5 (0:38–0:45):** Kalian mendarat hampir tanpa perlawanan. Pos Belanda dijarah, dan lima kapal mereka dirampas.
 
 ```
 The viewer is Pendayung Salawati: the hands and forearms in the foreground match the first-person panel of the Pendayung Salawati reference image.
@@ -218,7 +218,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:45–0:56):** Pangeranmu menjejak pantai Tidore. Usianya hampir enam puluh, dan kini ia menguasai pulau itu. Tapi untuk apa orang Salawati mendayung sejauh ini?
+**Narasi adegan 6 (0:45–0:56):** Pangeranmu menjejak pantai Tidore. Usianya hampir enam puluh, dan kini ia menguasai pulau itu. Tapi untuk apa orang Salawati mendayung sejauh ini?
 
 ```
 Same character as the Nuku reference image.
@@ -232,7 +232,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Mengapa kamu mendayung
 
-**Adegan 7 · Narasi (0:56–1:05):** Anehnya, dulu armada Tidore justru ditakuti di pulau-pulaumu. Pulau-pulau Papua membayar upeti ke Tidore: kulit penyu, bahkan budak.
+**Narasi adegan 7 (0:56–1:05):** Anehnya, dulu armada Tidore justru ditakuti di pulau-pulaumu. Pulau-pulau Papua membayar upeti ke Tidore: kulit penyu, bahkan budak.
 
 ```
 Medium-wide shot at eye level, a Papuan village of thatched houses raised on tall stilts over a calm bay in Salawati at dusk, outrigger canoes hauled up onto a broad timber stage above the water, and a wide hazy sky over the sea. On the horizon a line of long Tidore kora-kora war canoes with upswept bow posts approaches. On the edge of the stage two grey-haired village elders with frizzled bushy hair and plain fibre loincloths carry stacks of glossy brown turtle shells, their shoulders hunched and their eyes on the incoming fleet; a woman in a coarse blue cotton wrap pulls a small boy back by the arm, and the boy peers around a stilt post. A small fox-like dog stands stiff-legged at the edge. The villagers are all different from each other in age and build.
@@ -243,7 +243,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:05–1:15):** Waktu kamu kecil, Belanda membuang raja Salawati ke Tanjung Harapan. Lalu giliran sultan Tidore dan dua putranya yang dibuang.
+**Narasi adegan 8 (1:05–1:15):** Waktu kamu kecil, Belanda membuang raja Salawati ke Tanjung Harapan. Lalu giliran sultan Tidore dan dua putranya yang dibuang.
 
 ```
 Medium shot from just behind a small Papuan boy of about eight standing at the end of a timber jetty, a grey overcast sky above a calm bay. The boy has bushy frizzled black hair and a small fibre loincloth, seen from behind, his fists clenched at his sides. Ahead, a dignified Papuan chief with long black hair under a white calico turban and a long dark blue coat steps down into a small Dutch rowing sloop, his back straight and his head turned toward the village, jaw set, eyes heavy. Two Dutch soldiers in plain dark blue coats and black tricorn hats stand in the sloop holding muskets upright, faces turned away and shadowed under their hat brims. A red-white-blue Dutch tricolour with a black VOC monogram hangs limp at the sloop's stern. The boy is a child version of Pendayung Salawati; the chief and soldiers are different people with no prong comb and no wrist beads.
@@ -254,7 +254,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:15–1:28):** Nuku menolak tunduk dan lari ke pulau-pulau kalian. Bagi Belanda, kalian perompak. Bagi Nuku, kalian armadanya. Tapi di utara... benteng Belanda di Ternate belum tersentuh.
+**Narasi adegan 9 (1:15–1:28):** Nuku menolak tunduk dan lari ke pulau-pulau kalian. Bagi Belanda, kalian perompak. Bagi Nuku, kalian armadanya. Tapi di utara... benteng Belanda di Ternate belum tersentuh.
 
 ```
 The viewer is Pendayung Salawati: the hands and forearms in the foreground match the first-person panel of the Pendayung Salawati reference image.
@@ -271,7 +271,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Benteng di utara
 
-**Adegan 10 · Narasi (1:28–1:37):** Empat tahun, benteng itu tak bisa kalian tembus. Serangan pertama gagal, jadi perahu kalian mengepung Ternate dari laut.
+**Narasi adegan 10 (1:28–1:37):** Empat tahun, benteng itu tak bisa kalian tembus. Serangan pertama gagal, jadi perahu kalian mengepung Ternate dari laut.
 
 ```
 The viewer is Pendayung Salawati: the hands and forearms in the foreground match the first-person panel of the Pendayung Salawati reference image.
@@ -285,7 +285,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:37–1:45):** Akhirnya Inggris datang membawa meriam dan serdadu. Bulan Juni, benteng Belanda di Ternate pun menyerah.
+**Narasi adegan 11 (1:37–1:45):** Akhirnya Inggris datang membawa meriam dan serdadu. Bulan Juni, benteng Belanda di Ternate pun menyerah.
 
 ```
 Wide shot at a low angle on a beach below a stone fort with corner bastions, late afternoon, gunsmoke drifting into a wide copper sky. In the foreground Tidore fighters with long hair knotted under plain headcloths and bare chests strain at ropes to drag a heavy iron cannon on a wooden carriage through the sand, faces clenched with effort, eyes on the gun; beside them a British soldier in a faded red coat and a round black hat points at the fort, mouth open mid-command. On the fort's rampart the red-white-blue Dutch tricolour is coming down and a small white flag is being raised, while a few Dutch soldiers in dark coats stand still with lowered muskets. In the bay rides a two-masted, teak-built British country trading brig with square sails and a row of small gun ports. The fighters and soldiers are different people from Nuku and from Pendayung Salawati.
@@ -296,7 +296,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:45–1:57):** Rakyat memanggil pangeranmu Jou Barakati, Tuan yang Diberkati. Orang Inggris mengenalnya sebagai Lord of Fortune. Tapi untung yang dibawa kapal asing... bisa dibawa pergi lagi.
+**Narasi adegan 12 (1:45–1:57):** Rakyat memanggil pangeranmu Jou Barakati, Tuan yang Diberkati. Orang Inggris mengenalnya sebagai Lord of Fortune. Tapi untung yang dibawa kapal asing... bisa dibawa pergi lagi.
 
 ```
 The viewer is Pendayung Salawati: the hands and forearms in the foreground match the first-person panel of the Pendayung Salawati reference image.
@@ -313,7 +313,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Kapal yang pulang
 
-**Adegan 13 · Narasi (1:57–2:05):** Dua tahun kemudian, kapal-kapal Inggris berlayar pulang. Perjanjian damai di Eropa mengembalikan Maluku kepada Belanda.
+**Narasi adegan 13 (1:57–2:05):** Dua tahun kemudian, kapal-kapal Inggris berlayar pulang. Perjanjian damai di Eropa mengembalikan Maluku kepada Belanda.
 
 ```
 Same character as the Pendayung Salawati reference image.
@@ -325,7 +325,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:05–2:13):** Nuku tetap mengibarkan bendera Inggris di kediamannya. Perundingan dengan Belanda buntu, dan perang kembali mengintai.
+**Narasi adegan 14 (2:05–2:13):** Nuku tetap mengibarkan bendera Inggris di kediamannya. Perundingan dengan Belanda buntu, dan perang kembali mengintai.
 
 ```
 Same character as the Nuku reference image.
@@ -337,7 +337,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:13–2:22):** Empat belas November. Jou Barakati wafat di Tidore. Lalu siapa yang akan menahan kapal-kapal Belanda?
+**Narasi adegan 15 (2:13–2:22):** Empat belas November. Jou Barakati wafat di Tidore. Lalu siapa yang akan menahan kapal-kapal Belanda?
 
 ```
 The viewer is Pendayung Salawati: the hands and forearms in the foreground match the first-person panel of the Pendayung Salawati reference image.
@@ -353,7 +353,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Satu dari tujuh puluh sembilan
 
-**Adegan 16 · Narasi (2:22–2:32):** Setahun kemudian, Belanda kembali dan mengusir adik sekaligus penggantinya. Hampir dua abad kemudian, Nuku ditetapkan sebagai Pahlawan Nasional.
+**Narasi adegan 16 (2:22–2:32):** Setahun kemudian, Belanda kembali dan mengusir adik sekaligus penggantinya. Hampir dua abad kemudian, Nuku ditetapkan sebagai Pahlawan Nasional.
 
 ```
 Wide shot at water level at grey-blue dawn, a wide pale sky above the sea and the tall cone of Kie Matubu on Tidore. Two Dutch sailing warships with square sails and rows of gun ports, flying plain red-white-blue horizontal Dutch tricolours, glide toward the island, their wakes white. On the beach in the foreground a few empty kora-kora lie hauled up on the sand, their streamers hanging limp. No people are clearly visible.
@@ -364,7 +364,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:32–2:44):** Pangeranmu dikenang dengan namanya. Kamu hanya satu pendayung dari tujuh puluh sembilan perahu. Tapi tanpa dayung seperti milikmu... pelarian itu tak akan pernah pulang.
+**Narasi adegan 17 (2:32–2:44):** Pangeranmu dikenang dengan namanya. Kamu hanya satu pendayung dari tujuh puluh sembilan perahu. Tapi tanpa dayung seperti milikmu... pelarian itu tak akan pernah pulang.
 
 ```
 Medium shot at eye level on a quiet beach on Tidore at dusk, a deep soft amber sky fading to blue above the sea and the dark cone of Kie Matubu in the distance. A single old wooden paddle with a broad worn blade leans against the high upswept bow post of a weathered kora-kora hauled up on the sand, its bamboo outrigger boom cracked and its thatched roof gone. Two strings of small blue and white glass beads hang from the paddle's handle. One torch stuck in the sand burns with a warm flame beside it. No people.
@@ -470,9 +470,9 @@ Karakter: 362
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Armada di depan Tidore | 1–2 | 1:05 | Dayung serempak yang membuncah, lalu sunyi janggal dan pendaratan haru |
-| 2 · Pulau dan benteng | 3–4 | 1:10 | Kenangan getir, lalu tegang di selat Ternate dan menang |
-| 3 · Kapal yang pulang | 5–6 | 0:55 | Pamit, berduka, reflektif |
+| 1: Armada di depan Tidore | 1–2 | 1:05 | Dayung serempak yang membuncah, lalu sunyi janggal dan pendaratan haru |
+| 2: Pulau dan benteng | 3–4 | 1:10 | Kenangan getir, lalu tegang di selat Ternate dan menang |
+| 3: Kapal yang pulang | 5–6 | 0:55 | Pamit, berduka, reflektif |
 
 **Cue 1**
 
@@ -725,6 +725,6 @@ Saran referensi: (1) unggah sketsa A.J. Bik ±1821–1824 "Gezicht op de eilande
 
 ## Ide cadangan
 
-- sejarah · Perlawanan Nuku · POV Sultan Kamaluddin pada malam sebelum menyeberang ke Ternate, April 1797: memilih bertahan atau pergi saat kerabatnya datang. Hook: "Kamu sultan Tidore. Besok pagi, kerabatmu sendiri datang dengan tujuh puluh sembilan perahu." Ditolak karena sumber tentang pribadi Kamaluddin sangat tipis, sehingga hampir semua batinnya harus direka, dan berisiko terbaca sebagai pengkhianat.
-- sejarah · Ternate 1801 · POV prajurit Tidore yang dilatih Kapten Lynch menembakkan meriam 9 pon ke Benteng Oranje selama dua bulan pengepungan. Hook: "Seumur hidup kamu berperang dengan tombak. Hari ini, orang Inggris menaruh meriam di depanmu." Ditolak karena rentangnya sempit dan rincian Lynch hanya dari satu sumber.
-- sejarah · Biak dan Nuku · POV pelaut Biak yang menganggap Nuku pembawa Koreri, negeri bahagia yang dijanjikan. Hook: "Orang tuamu menunggu Koreri seumur hidup. Kamu mengira, mungkin dialah yang membawanya." Ditolak karena hanya satu sumber dan menyentuh keyakinan yang hidup; bisa dipakai bila ada kajian Koreri yang menyebut Nuku.
+- sejarah, Perlawanan Nuku, POV Sultan Kamaluddin pada malam sebelum menyeberang ke Ternate, April 1797: memilih bertahan atau pergi saat kerabatnya datang. Hook: "Kamu sultan Tidore. Besok pagi, kerabatmu sendiri datang dengan tujuh puluh sembilan perahu." Ditolak karena sumber tentang pribadi Kamaluddin sangat tipis, sehingga hampir semua batinnya harus direka, dan berisiko terbaca sebagai pengkhianat.
+- sejarah, Ternate 1801, POV prajurit Tidore yang dilatih Kapten Lynch menembakkan meriam 9 pon ke Benteng Oranje selama dua bulan pengepungan. Hook: "Seumur hidup kamu berperang dengan tombak. Hari ini, orang Inggris menaruh meriam di depanmu." Ditolak karena rentangnya sempit dan rincian Lynch hanya dari satu sumber.
+- sejarah, Biak dan Nuku, POV pelaut Biak yang menganggap Nuku pembawa Koreri, negeri bahagia yang dijanjikan. Hook: "Orang tuamu menunggu Koreri seumur hidup. Kamu mengira, mungkin dialah yang membawanya." Ditolak karena hanya satu sumber dan menyentuh keyakinan yang hidup; bisa dipakai bila ada kajian Koreri yang menyebut Nuku.

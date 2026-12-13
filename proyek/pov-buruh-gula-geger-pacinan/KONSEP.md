@@ -1,6 +1,6 @@
 # Konsep Video POV: Buruh Gula Tionghoa, Geger Pacinan 1740
 
-Oct 19, 2026 · @Rafi
+Oct 19, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -23,7 +23,7 @@ Seorang buruh gula Tionghoa mengangkat parang karena satu desas-desus, lalu dari
 | Hindari | Gore eksplisit; menyalahkan satu suku; narasi yang menyimpulkan kekerasan itu benar atau mulia; arti "Angke = sungai merah" sebagai fakta; kutipan tokoh nyata yang tidak terdokumentasi |
 | Asumsi | Adik laki-laki; nasib adik tidak diketahui; kawan buruh A Seng gugur dalam serangan 8 Oktober; kejadian di dalam kota hadir lewat cerita penyintas di Gading Melati; caption memuat peringatan konten kekerasan |
 | Dipilih karena | Brainstorming 19 Okt 2026: alur hitung mundur ke 9 Oktober dengan akhir "dua desas-desus"; kekerasan dirasakan heroik oleh "kamu" saat itu, lalu dibayar dengan mayat kawan |
-| Versi | v1 · 2026-10-19 |
+| Versi | v1, 2026-10-19 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -155,7 +155,7 @@ Naskah berjalan ±2:43; pembuka 1,5 detik dan kartu Ulikan 3,5 detik membuatnya 
 
 ### Lembar karakter
 
-**Lembar karakter · Kamu**
+**Lembar karakter: Kamu**
 
 ```
 Character reference sheet of Kamu: a Chinese sugar-mill laborer in 1740 Batavia, about 25 years old, lean and sun-darkened, high cheekbones, tired but steady eyes, shaved forehead with a long single braided queue, faded indigo-blue loose cotton jacket with cloth knot buttons and rolled sleeves, dark baggy cotton trousers, straw sandals, a thin red string bracelet on the left wrist. Front view, side view and back view, full body, neutral standing pose, plain warm off-white background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate 1740 Batavia, Dutch East India Company era. Avoid caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -164,7 +164,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · A Seng**
+**Lembar karakter: A Seng**
 
 ```
 Character reference sheet of A Seng: a Chinese sugar-mill laborer in 1740 Batavia, about 30 years old, stocky and broad-shouldered, round weathered face with short stubble and a small scar through the left eyebrow, shaved forehead with a long queue coiled around his head, open faded black cotton vest over a bare chest, dark trousers rolled to the knee, cloth sash at the waist. Front view, side view and back view, full body, neutral standing pose, plain warm off-white background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Historically accurate 1740 Batavia, Dutch East India Company era. Avoid caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -175,7 +175,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Gula yang tak lagi manis
 
-**Adegan 1 · Narasi (0:00–0:09):** Harga gula anjlok, dan kerja makin langka. Kini kabarnya, kapal ke Ceylon membuang orang sepertimu ke laut.
+**Narasi adegan 1 (0:00–0:09):** Harga gula anjlok, dan kerja makin langka. Kini kabarnya, kapal ke Ceylon membuang orang sepertimu ke laut.
 
 ```
 First-person view at night inside a Chinese sugar mill outside the walls of Batavia: the viewer's own sun-darkened hands, sticky with sugar, bare wrists without any bracelet, faded indigo-blue sleeves rolled up, push a stalk of sugarcane between a pair of upright stone cylinder rollers turned by a water buffalo in the dim background; beside them a wood-fired furnace glows under a large boiling pan of sugarcane juice, the only warm light. The hands sit at the lower edge of the middle third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of palm-sugar brown, ochre, charcoal black and furnace red, deep shadows, steam rising into darkness. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -184,7 +184,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:18):** Kamu dan A Seng buruh pabrik gula di luar tembok Batavia. Pabriknya milik saudagar Tionghoa, harga gulanya diatur Kompeni.
+**Narasi adegan 2 (0:09–0:18):** Kamu dan A Seng buruh pabrik gula di luar tembok Batavia. Pabriknya milik saudagar Tionghoa, harga gulanya diatur Kompeni.
 
 ```
 Same character as the Kamu reference image. Same character as the A Seng reference image. Kamu, without any bracelet, and A Seng stir a large boiling pan of sugarcane juice with long wooden paddles beside other Chinese laborers in an open-sided mill shed with a thatched roof; on a raised veranda in the background a plump wealthy Chinese mill owner about 50, in a dark teal silk robe and skullcap, counts on an abacus. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Evening, warm furnace light and steam, palette of brown, ochre and charcoal. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -193,7 +193,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:28):** Adikmu, A Kiong, lebih beruntung. Ia bekerja di sebuah toko di dalam tembok kota, tempat orang Tionghoa boleh tinggal.
+**Narasi adegan 3 (0:18–0:28):** Adikmu, A Kiong, lebih beruntung. Ia bekerja di sebuah toko di dalam tembok kota, tempat orang Tionghoa boleh tinggal.
 
 ```
 Same character as the Kamu reference image. A street of the Chinese quarter inside the walled city of Batavia, two-storey houses with tiled roofs lining a canal with small boats; A Kiong, a Chinese shop assistant about 17 years old, slim, clean-shaven boyish face, bright eyes, shaved forehead with a neat long queue, clean light-grey long cotton tunic fastened at the side, black trousers, black cloth shoes, smiles in front of a small shop as he ties a thin red string bracelet around Kamu's left wrist, while Kamu carries a sack of sugar on his shoulder. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Soft humid daylight, warm earth palette with touches of red lanterns. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -204,7 +204,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Kapal ke Ceylon
 
-**Adegan 4 · Narasi (0:28–0:37):** Lalu Kompeni memutuskan: orang Tionghoa yang dicurigai akan diangkut ke Ceylon. Memetik kayu manis, jauh di seberang laut.
+**Narasi adegan 4 (0:28–0:37):** Lalu Kompeni memutuskan: orang Tionghoa yang dicurigai akan diangkut ke Ceylon. Memetik kayu manis, jauh di seberang laut.
 
 ```
 First-person view from inside a crowd of Chinese sugar-mill laborers in front of a mill at dusk: an official of the Dutch East India Company in a dark coat and tricorn hat reads a decree from a paper scroll, guarded by soldiers of the Dutch East India Company in plain dark-blue coats with brass buttons and black tricorn hats, holding flintlock muskets; the viewer's faded indigo-blue sleeve and thin red string bracelet show at the lower edge of the middle third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Tense faces, long shadows, palette of faded indigo, dusty grey and copper sunset light. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -213,7 +213,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:37–0:46):** Kawan sekampungmu ikut digiring ke kapal. Kabarnya, begitu Jawa hilang dari pandangan, mereka dilempar ke laut.
+**Narasi adegan 5 (0:37–0:46):** Kawan sekampungmu ikut digiring ke kapal. Kabarnya, begitu Jawa hilang dari pandangan, mereka dilempar ke laut.
 
 ```
 Dusk at the harbor of Batavia: soldiers of the Dutch East India Company in plain dark-blue coats with brass buttons and black tricorn hats, holding flintlock muskets, march a line of Chinese laborers with bound hands onto a rowing boat heading toward a large sailing ship waiting at sea; one young laborer looks back over his shoulder toward the shore. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Low copper sun, grey sea, long shadows, sorrowful mood. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -222,7 +222,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:46–0:54):** Kamu memohon A Kiong ikut keluar dari kota. Ia menggeleng. Katanya, di balik tembok, ia aman.
+**Narasi adegan 6 (0:46–0:54):** Kamu memohon A Kiong ikut keluar dari kota. Ia menggeleng. Katanya, di balik tembok, ia aman.
 
 ```
 Same character as the Kamu reference image. Late afternoon at a coral-stone city gate of Batavia: just inside the gate stands A Kiong, a Chinese shop assistant about 17 years old, slim, clean-shaven boyish face, bright eyes, shaved forehead with a neat long queue, clean light-grey long cotton tunic fastened at the side, black trousers, black cloth shoes, shaking his head with a gentle, reassuring smile, a lit lantern glowing behind him; Kamu stands outside the gate in the foreground, seen from behind at a three-quarter angle, reaching toward him. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Warm lantern light against the cool shadow of the gate, earth palette. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -233,7 +233,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Malam perlawanan
 
-**Adegan 7 · Narasi (0:54–1:03):** Satu per satu, para buruh meninggalkan pabrik. Kalian membuat senjata sendiri. Daripada menunggu kapal, lebih baik melawan.
+**Narasi adegan 7 (0:54–1:03):** Satu per satu, para buruh meninggalkan pabrik. Kalian membuat senjata sendiri. Daripada menunggu kapal, lebih baik melawan.
 
 ```
 First-person view at night inside an abandoned sugar mill: the viewer's own hands, thin red string bracelet on the left wrist, grip a crude homemade machete at the lower edge of the middle third; around him Chinese laborers sharpen bamboo spears and makeshift blades by torchlight, determined faces. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of torch orange, ember red and deep black, sparks flying. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -242,7 +242,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:03–1:14):** 7 Oktober, kalian menyergap pos-pos Kompeni. A Seng berlari di sampingmu, parang terangkat. Lima puluh serdadu tewas. Untuk pertama kalinya, merekalah yang takut.
+**Narasi adegan 8 (1:03–1:14):** 7 Oktober, kalian menyergap pos-pos Kompeni. A Seng berlari di sampingmu, parang terangkat. Lima puluh serdadu tewas. Untuk pertama kalinya, merekalah yang takut.
 
 ```
 Same character as the A Seng reference image. Heroic low-angle view at night: A Seng runs forward with a blazing torch and a raised machete at the head of a charging crowd of Chinese laborers storming a wooden outpost of the Dutch East India Company; the outpost is burning, and silhouettes of soldiers in tricorn hats fall back into the smoke behind. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Torch orange and ember red against a black sky, dynamic motion, epic mood. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -251,7 +251,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:14–1:23):** Esoknya, ribuan orang dari Tangerang dan Bekasi bergabung. Kalian menyerbu tembok Batavia! Lalu meriam di atas tembok menyalak.
+**Narasi adegan 9 (1:14–1:23):** Esoknya, ribuan orang dari Tangerang dan Bekasi bergabung. Kalian menyerbu tembok Batavia! Lalu meriam di atas tembok menyalak.
 
 ```
 First-person view from the middle of a crowd of thousands of Chinese rebels with torches, bamboo spears and machetes before a moat: the massive coral-stone city wall of Batavia with an angular bastion towers ahead, soldiers in tricorn hats along the top, bright cannon flashes and smoke bursting from the wall; the viewer's hand with the thin red string bracelet grips a machete at the lower edge of the middle third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Smoky daylight, palette of gunpowder grey, ochre and fire orange. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -262,7 +262,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Asap di atas tembok
 
-**Adegan 10 · Narasi (1:23–1:35):** Serangan itu dipukul mundur. Saat asap mesiu turun, kamu menemukan A Seng... di antara tubuh-tubuh di bawah tembok.
+**Narasi adegan 10 (1:23–1:35):** Serangan itu dipukul mundur. Saat asap mesiu turun, kamu menemukan A Seng... di antara tubuh-tubuh di bawah tembok.
 
 ```
 Same character as the A Seng reference image. First-person view at a smoky dusk in the ditch below the coral-stone wall of Batavia after a failed attack: the viewer's hand with the thin red string bracelet rests gently on the shoulder of A Seng, who lies still on his back with eyes closed among the still bodies of fallen rebels; abandoned spears and torches scattered, thin gunpowder smoke drifting. The bodies are intact, quiet and dignified, with no visible wounds. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette of gunpowder grey, mud brown and a faint dim orange on the horizon. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -271,7 +271,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:35–1:46):** Sore 9 Oktober, meriam berdentum di kota. Asap hitam naik dari arah toko adikmu. Tembok yang katanya melindungi A Kiong... kini mengurungnya.
+**Narasi adegan 11 (1:35–1:46):** Sore 9 Oktober, meriam berdentum di kota. Asap hitam naik dari arah toko adikmu. Tembok yang katanya melindungi A Kiong... kini mengurungnya.
 
 ```
 First-person view at late afternoon from tall grass outside the walls of Batavia: thick black smoke billows above the tiled roofs of the city behind the coral-stone wall, orange firelight glowing beneath it; the viewer's hand parts the grass at the lower edge of the middle third. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Ominous grey sky stained with smoke, warm firelight as the only bright color. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -282,7 +282,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Cerita dari dalam
 
-**Adegan 12 · Narasi (1:46–1:56):** Di Gading Melati, kamu bertemu penyintas dari dalam kota. Ia bercerita: sebelum serbuan, pisau dapur pun disita, lilin dilarang dinyalakan.
+**Narasi adegan 12 (1:46–1:56):** Di Gading Melati, kamu bertemu penyintas dari dalam kota. Ia bercerita: sebelum serbuan, pisau dapur pun disita, lilin dilarang dinyalakan.
 
 ```
 Same character as the Kamu reference image. Night at a hidden camp of Chinese survivors at Gading Melati among trees: a gaunt young Chinese man about 20 years old, soot on his face, scorched and torn pale cotton jacket, queue half undone, speaks quietly beside a campfire, staring into the flames; Kamu sits listening across the fire in three-quarter view; other exhausted survivors rest in the shadows. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Warm campfire light, deep shadows, muted earth palette. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -291,7 +291,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:56–2:07):** Lalu tersiar kabar: orang Tionghoa akan membunuh dan memperbudak warga lain. Rumah-rumah di tepi Kali Besar dibakar. Yang keluar dari api, ditembak.
+**Narasi adegan 13 (1:56–2:07):** Lalu tersiar kabar: orang Tionghoa akan membunuh dan memperbudak warga lain. Rumah-rumah di tepi Kali Besar dibakar. Yang keluar dari api, ditembak.
 
 ```
 Night in the walled city of Batavia, the burning Chinese quarter along the Kali Besar river: rows of two-storey houses with tiled roofs engulfed in flames, Chinese residents fleeing out of burning doorways, soldiers of the Dutch East India Company in plain dark-blue coats with brass buttons and black tricorn hats, holding flintlock muskets, aiming from the street, cannon smoke in the air. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Deep fire red, old ochre and black, chaotic and harrowing. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -300,7 +300,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:07–2:17):** Yang lari ke kanal dihabisi dari atas perahu. Orang sakit dan tahanan pun dibunuh. Kanal-kanal penuh mayat...
+**Narasi adegan 14 (2:07–2:17):** Yang lari ke kanal dihabisi dari atas perahu. Orang sakit dan tahanan pun dibunuh. Kanal-kanal penuh mayat...
 
 ```
 Night on a canal of Batavia under a sky glowing red with fire: soldiers in tricorn hats stand in small rowing boats; still bodies float face-down in the dark water, a burning house reflected on the surface. Silent and dignified, no visible wounds. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Deep fire red, black water, drifting smoke. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -309,7 +309,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:17–2:25):** Kepala orang Tionghoa pun diberi harga. Kamu menyebut nama A Kiong. Tak seorang pun pernah melihatnya lagi.
+**Narasi adegan 15 (2:17–2:25):** Kepala orang Tionghoa pun diberi harga. Kamu menyebut nama A Kiong. Tak seorang pun pernah melihatnya lagi.
 
 ```
 First-person view at night by a campfire: the viewer's own hand tightly grips the thin red string bracelet on his left wrist at the lower edge of the middle third; across the fire a gaunt young Chinese man about 20 years old, soot on his face, scorched and torn pale cotton jacket, queue half undone, bows his head and slowly shakes it. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Low warm campfire light, heavy shadows, grief. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -320,7 +320,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Ke timur
 
-**Adegan 16 · Narasi (2:25–2:34):** Pabrik-pabrik gula tempat kalian bertahan dibakar pasukan Kompeni. Kamu berjalan ke timur menyusuri pantai utara, bersama sisa-sisa pemberontak.
+**Narasi adegan 16 (2:25–2:34):** Pabrik-pabrik gula tempat kalian bertahan dibakar pasukan Kompeni. Kamu berjalan ke timur menyusuri pantai utara, bersama sisa-sisa pemberontak.
 
 ```
 Same character as the Kamu reference image. Seen from behind: Kamu walks with a small band of weary Chinese rebels carrying spears and bundles along the north coast beach of Java at dawn, heading east; far behind them a thin column of smoke rises from a burning sugar mill. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Grey dawn light, blue-grey sea, one warm glow on the horizon, reflective mood. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -329,7 +329,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:34–2:43):** Kamu menatap parangmu. Satu desas-desus membuatmu mengangkat parang itu... Desas-desus lain membuat sebuah kota memburu adikmu.
+**Narasi adegan 17 (2:34–2:43):** Kamu menatap parangmu. Satu desas-desus membuatmu mengangkat parang itu... Desas-desus lain membuat sebuah kota memburu adikmu.
 
 ```
 First-person view at dim dawn on the beach: the viewer's own hands hold a chipped, dulled homemade machete across the palms at the lower edge of the middle third, the thin red string bracelet on the left wrist, gentle waves behind, a single warm ray of sunrise on the blade. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Quiet and reflective, muted grey with one warm accent. Historically accurate 1740 Batavia, Dutch East India Company era. Vertical 9:16 aspect ratio, faces and key details in the middle third, open space in the top third, nothing important in the bottom third or near the right edge. Avoid gore, open wounds, blood splatter, severed body parts, caricatured or stereotyped facial features, modern objects, text, logos, watermarks.
@@ -433,9 +433,9 @@ Karakter: 326
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Gula dan desas-desus | 1–2 | ±60 dtk | Resah tertahan, kerja, kecemasan merayap |
-| 2 · Malam perlawanan | 3 | ±35 dtk | Heroik, megah, membara, berhenti mendadak |
-| 3 · Asap dan abu | 4–6 | ±90 dtk | Duka, hening, reflektif, memudar |
+| 1: Gula dan desas-desus | 1–2 | ±60 dtk | Resah tertahan, kerja, kecemasan merayap |
+| 2: Malam perlawanan | 3 | ±35 dtk | Heroik, megah, membara, berhenti mendadak |
+| 3: Asap dan abu | 4–6 | ±90 dtk | Duka, hening, reflektif, memudar |
 
 **Cue 1**
 

@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Prajurit Singhasari di Dharmasraya |
 | Slug | pov-prajurit-pamalayu |
-| Versi | v1 · 2026-11-07 |
+| Versi | v1, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Dharmasraya, hulu Batanghari |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -40,11 +40,11 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 5, 10, 12, 14 dari belakang atau tiga perempat belakang, dan di adegan 7 tiga perempat depan. Adegan 15 dan 16 menyorot arca.
 
-**Deskripsi tokoh baku · Prajurit Singhasari:** Prajurit Singhasari, a fictional common Javanese spearman of the Singhasari kingdom of East Java, about 25 years old in 1286, sent with the Pamalayu expedition to Sumatra. Lean, wiry build of medium height, warm medium-brown skin, oval face with high cheekbones, dark brown almond-shaped eyes, thick straight eyebrows, broad nose, full lips, a thin black moustache. Long black hair twisted into a simple knot on the crown and bound with a plain rust-red cotton headband. Bare-chested. A knee-length plain indigo-dyed handwoven cotton hip cloth wrapped around the waist and tucked, with a narrow undyed stripe along the hem; a plain undyed cotton sash knotted at the hip holding a short straight single-edged dagger in a plain wooden sheath. Barefoot. A plain twisted copper bangle on the left wrist and a pale healed scar across the back of the right hand. Carries a long wooden spear with a leaf-shaped iron blade. Holds himself with a quiet, watchful stillness, weight often shifted onto one leg, eyes drifting toward the horizon.
+**Deskripsi tokoh baku (Prajurit Singhasari):** Prajurit Singhasari, a fictional common Javanese spearman of the Singhasari kingdom of East Java, about 25 years old in 1286, sent with the Pamalayu expedition to Sumatra. Lean, wiry build of medium height, warm medium-brown skin, oval face with high cheekbones, dark brown almond-shaped eyes, thick straight eyebrows, broad nose, full lips, a thin black moustache. Long black hair twisted into a simple knot on the crown and bound with a plain rust-red cotton headband. Bare-chested. A knee-length plain indigo-dyed handwoven cotton hip cloth wrapped around the waist and tucked, with a narrow undyed stripe along the hem; a plain undyed cotton sash knotted at the hip holding a short straight single-edged dagger in a plain wooden sheath. Barefoot. A plain twisted copper bangle on the left wrist and a pale healed scar across the back of the right hand. Carries a long wooden spear with a leaf-shaped iron blade. Holds himself with a quiet, watchful stillness, weight often shifted onto one leg, eyes drifting toward the horizon.
 
-**Deskripsi benda baku · Arca Amoghapasa:** Arca Amoghapasa, a late 13th-century East Javanese Buddhist stone stele of the Singhasari kingdom, about 163 cm tall and up to 139 cm wide, carved in grey andesite. A very broad slab with a triple-arched top edge. At its centre stands the eight-armed bodhisattva Amoghapasa Lokesvara, calm with a faint gentle smile, a tall crown of piled hair with a tiny seated Buddha figure at the front, large round earrings, layered necklaces, armbands and a sacred cord across the bare chest, and a finely pleated carved hip cloth; four arms fan out on each side, the hands holding small ritual objects. Four smaller attendant figures stand at his sides, two on each side, and ten small seated deities on floating lotus cushions fill the background around his head and shoulders. The stele sits on a separate low rectangular andesite pedestal about 136 cm long and 66 cm deep, its front and sides carved with four lines of small Kawi script.
+**Deskripsi benda baku (Arca Amoghapasa):** Arca Amoghapasa, a late 13th-century East Javanese Buddhist stone stele of the Singhasari kingdom, about 163 cm tall and up to 139 cm wide, carved in grey andesite. A very broad slab with a triple-arched top edge. At its centre stands the eight-armed bodhisattva Amoghapasa Lokesvara, calm with a faint gentle smile, a tall crown of piled hair with a tiny seated Buddha figure at the front, large round earrings, layered necklaces, armbands and a sacred cord across the bare chest, and a finely pleated carved hip cloth; four arms fan out on each side, the hands holding small ritual objects. Four smaller attendant figures stand at his sides, two on each side, and ten small seated deities on floating lotus cushions fill the background around his head and shoulders. The stele sits on a separate low rectangular andesite pedestal about 136 cm long and 66 cm deep, its front and sides carved with four lines of small Kawi script.
 
-**Tangan baku · Babak 1–6:** Hands and forearms of a Javanese man in his mid-twenties: warm medium-brown skin, lean sinewy forearms with raised veins, thick calluses across the palms from spear shaft and paddle, short square nails, a pale healed scar across the back of the right hand, bare arms with no sleeves, a plain twisted copper bangle on the left wrist, no rings or tattoos.
+**Tangan baku babak 1–6:** Hands and forearms of a Javanese man in his mid-twenties: warm medium-brown skin, lean sinewy forearms with raised veins, thick calluses across the palms from spear shaft and paddle, short square nails, a pale healed scar across the back of the right hand, bare arms with no sleeves, a plain twisted copper bangle on the left wrist, no rings or tattoos.
 
 **Figuran:** prajurit Jawa lain berbeda usia dan perawakan, ikat kepala cokelat, putih kusam, atau tanpa ikat kepala, kain polos cokelat tanah atau abu, tanpa ikat kepala merah karat dan tanpa kain nila milik "kamu". Pejabat Singhasari (Mahamantri Dyah Adwayabrahma, adegan 3) memakai kain songket berbenang emas bermotif medalion berisi hewan kecil di antara sulur, kalung, kelat bahu, dan gelungan rambut tinggi berpita emas; wajah rekaan, tampil sekali. Orang Melayu Dharmasraya: lelaki bertelanjang dada berkain tenun polos atau bergaris sederhana warna karat, cokelat, dan krem, sebagian beranting emas; perempuan berkemben dan berkain panjang, rambut disanggul rendah (tafsir, sumber sangat minim). Dara Petak dan Dara Jingga hanya tampak dari belakang di adegan 12, berselendang sutra krem dan jingga yang menutup rambut dan bahu, tanpa wajah. Raja Melayu (adegan 6) dan Adityawarman (adegan 15) kecil di latar atau dalam bayangan, wajah tidak ditonjolkan.
 
@@ -124,7 +124,7 @@ Cara pakai: buat dua lembar dulu dan simpan dengan nama `Prajurit Singhasari` da
 
 ### Lembar karakter
 
-**Lembar karakter · Prajurit Singhasari**
+**Lembar karakter: Prajurit Singhasari**
 
 ```
 Character reference sheet of Prajurit Singhasari.
@@ -137,7 +137,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Arca Amoghapasa**
+**Lembar karakter: Arca Amoghapasa**
 
 ```
 Character reference sheet of Arca Amoghapasa, a carved stone object, not a living person.
@@ -152,7 +152,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Titah dari Singhasari
 
-**Adegan 1 · Narasi (0:00–0:10):** Kamu mengantar arca dewa ke Sumatra atas titah rajamu. Bertahun-tahun kemudian, kamu pulang ke kerajaan yang sudah tak ada.
+**Narasi adegan 1 (0:00–0:10):** Kamu mengantar arca dewa ke Sumatra atas titah rajamu. Bertahun-tahun kemudian, kamu pulang ke kerajaan yang sudah tak ada.
 
 ```
 Same statue as the Arca Amoghapasa reference image.
@@ -167,7 +167,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:18):** Arca batu itu Amoghapasa, bodhisattwa welas asih bertangan delapan. Rajamu, Kertanegara, mengirimnya untuk raja Melayu di Dharmasraya.
+**Narasi adegan 2 (0:10–0:18):** Arca batu itu Amoghapasa, bodhisattwa welas asih bertangan delapan. Rajamu, Kertanegara, mengirimnya untuk raja Melayu di Dharmasraya.
 
 ```
 Same statue as the Arca Amoghapasa reference image.
@@ -182,7 +182,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:29):** Empat pejabat mengawalnya, salah satunya Mahamantri Dyah Adwayabrahma. Di geladak, teman-temanmu berbisik. Kalian ini pembawa hadiah... atau pasukan penakluk?
+**Narasi adegan 3 (0:18–0:29):** Empat pejabat mengawalnya, salah satunya Mahamantri Dyah Adwayabrahma. Di geladak, teman-temanmu berbisik. Kalian ini pembawa hadiah... atau pasukan penakluk?
 
 ```
 The viewer is Prajurit Singhasari: the hands and forearms in the foreground match the first-person panel of the Prajurit Singhasari reference image.
@@ -199,7 +199,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Hulu Batanghari
 
-**Adegan 4 · Narasi (0:29–0:39):** Satu goresan saja, dan hadiah rajamu berubah menjadi aib. Berhari-hari kalian mendayung arca setinggi orang dewasa itu ke hulu Batanghari.
+**Narasi adegan 4 (0:29–0:39):** Satu goresan saja, dan hadiah rajamu berubah menjadi aib. Berhari-hari kalian mendayung arca setinggi orang dewasa itu ke hulu Batanghari.
 
 ```
 Same statue as the Arca Amoghapasa reference image.
@@ -214,7 +214,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:47):** Di atas tebing sungai, orang-orang Melayu menunggu. Kamu tak tahu, mereka melihat tamu... atau musuh.
+**Narasi adegan 5 (0:39–0:47):** Di atas tebing sungai, orang-orang Melayu menunggu. Kamu tak tahu, mereka melihat tamu... atau musuh.
 
 ```
 Same character as the Prajurit Singhasari reference image.
@@ -228,7 +228,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:47–0:59):** Di alas arca terpahat kata pertama: Bahagia! Semoga rakyat Bhumi Malayu bersuka cita, terutama rajanya, Tribhuwanaraja. Lalu perintah turun: kamu tidak ikut pulang.
+**Narasi adegan 6 (0:47–0:59):** Di alas arca terpahat kata pertama: Bahagia! Semoga rakyat Bhumi Malayu bersuka cita, terutama rajanya, Tribhuwanaraja. Lalu perintah turun: kamu tidak ikut pulang.
 
 ```
 Same statue as the Arca Amoghapasa reference image.
@@ -245,7 +245,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Tahun di Swarnabhumi
 
-**Adegan 7 · Narasi (0:59–1:07):** Setahun, dua tahun... lalu kamu berhenti menghitung. Kamu belajar bahasa Melayu dan makan dari ladang mereka.
+**Narasi adegan 7 (0:59–1:07):** Setahun, dua tahun... lalu kamu berhenti menghitung. Kamu belajar bahasa Melayu dan makan dari ladang mereka.
 
 ```
 Same character as the Prajurit Singhasari reference image.
@@ -259,7 +259,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:07–1:17):** Bagi sebagian orang Melayu, kalian sahabat pembawa dewa. Bagi yang lain, kalian penjaga dari raja yang lebih kuat.
+**Narasi adegan 8 (1:07–1:17):** Bagi sebagian orang Melayu, kalian sahabat pembawa dewa. Bagi yang lain, kalian penjaga dari raja yang lebih kuat.
 
 ```
 The viewer is Prajurit Singhasari: the hands and forearms in the foreground match the first-person panel of the Prajurit Singhasari reference image.
@@ -273,7 +273,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:17–1:27):** Lalu kabar dari Jawa: rajamu menolak tunduk pada Kubilai Khan. Wajah utusan Mongol itu dilukai. Dan Kubilai Khan tidak lupa.
+**Narasi adegan 9 (1:17–1:27):** Lalu kabar dari Jawa: rajamu menolak tunduk pada Kubilai Khan. Wajah utusan Mongol itu dilukai. Dan Kubilai Khan tidak lupa.
 
 ```
 The viewer is Prajurit Singhasari: the hands and forearms in the foreground match the first-person panel of the Prajurit Singhasari reference image.
@@ -289,7 +289,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Kabar dari Jawa
 
-**Adegan 10 · Narasi (1:27–1:38):** Kabar berikutnya lebih buruk: rajamu sudah mati. Jayakatwang memberontak dan membunuh Kertanegara. Banyak pasukannya justru jauh di seberang laut... termasuk kamu.
+**Narasi adegan 10 (1:27–1:38):** Kabar berikutnya lebih buruk: rajamu sudah mati. Jayakatwang memberontak dan membunuh Kertanegara. Banyak pasukannya justru jauh di seberang laut... termasuk kamu.
 
 ```
 Same character as the Prajurit Singhasari reference image.
@@ -303,7 +303,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:38–1:46):** Raja yang mengirim arca ini sudah tiada. Lalu, kepada siapa kamu kini mengabdi?
+**Narasi adegan 11 (1:38–1:46):** Raja yang mengirim arca ini sudah tiada. Lalu, kepada siapa kamu kini mengabdi?
 
 ```
 Same statue as the Arca Amoghapasa reference image.
@@ -320,7 +320,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Pulang
 
-**Adegan 12 · Narasi (1:46–1:56):** Kamu pulang membawa dua putri Melayu, untuk raja yang sudah mati. Menurut Pararaton, mereka Dara Petak dan Dara Jingga.
+**Narasi adegan 12 (1:46–1:56):** Kamu pulang membawa dua putri Melayu, untuk raja yang sudah mati. Menurut Pararaton, mereka Dara Petak dan Dara Jingga.
 
 ```
 Same character as the Prajurit Singhasari reference image.
@@ -334,7 +334,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:56–2:06):** Pasukan Mongol sempat datang menghukum rajamu, lalu diusir Raden Wijaya, menantunya. Menurut Pararaton, kalian tiba sepuluh hari setelah mereka pergi.
+**Narasi adegan 13 (1:56–2:06):** Pasukan Mongol sempat datang menghukum rajamu, lalu diusir Raden Wijaya, menantunya. Menurut Pararaton, kalian tiba sepuluh hari setelah mereka pergi.
 
 ```
 The viewer is Prajurit Singhasari: the hands and forearms in the foreground match the first-person panel of the Prajurit Singhasari reference image.
@@ -348,7 +348,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:06–2:18):** Singhasari sudah tak ada. Raden Wijaya sedang membangun kerajaan baru: Majapahit. Kelak, Dara Petak menjadi istrinya. Tapi arca yang kamu antar belum selesai bercerita.
+**Narasi adegan 14 (2:06–2:18):** Singhasari sudah tak ada. Raden Wijaya sedang membangun kerajaan baru: Majapahit. Kelak, Dara Petak menjadi istrinya. Tapi arca yang kamu antar belum selesai bercerita.
 
 ```
 Same character as the Prajurit Singhasari reference image.
@@ -364,7 +364,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Epilog
 
-**Adegan 15 · Narasi (2:18–2:30):** Lima puluh empat tahun kemudian, punggung arca itu dipahati prasasti baru. Pemahatnya Adityawarman, yang menurut Pararaton putra Dara Jingga. Arca itu kini lambang kuasanya.
+**Narasi adegan 15 (2:18–2:30):** Lima puluh empat tahun kemudian, punggung arca itu dipahati prasasti baru. Pemahatnya Adityawarman, yang menurut Pararaton putra Dara Jingga. Arca itu kini lambang kuasanya.
 
 ```
 Same statue as the Arca Amoghapasa reference image.
@@ -378,7 +378,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:30–2:42):** Hari ini, arca itu disimpan di Museum Nasional, Jakarta. Rajamu, kerajaanmu, namamu... semuanya hilang. Hanya yang kamu antar... yang masih berdiri.
+**Narasi adegan 16 (2:30–2:42):** Hari ini, arca itu disimpan di Museum Nasional, Jakarta. Rajamu, kerajaanmu, namamu... semuanya hilang. Hanya yang kamu antar... yang masih berdiri.
 
 ```
 Same statue as the Arca Amoghapasa reference image.
@@ -484,9 +484,9 @@ Karakter: 380
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Hadiah di atas air | 1–2 | 1:05 | Khidmat, perjalanan laut dan sungai, lega di penyambutan |
-| 2 · Tanah emas | 3–4 | 0:55 | Hangat dan asing, lalu cemas, runtuh menjadi sunyi |
-| 3 · Yang masih berdiri | 5–6 | 1:05 | Getir, pulang ke negeri asing, lalu reflektif dan hangat |
+| 1: Hadiah di atas air | 1–2 | 1:05 | Khidmat, perjalanan laut dan sungai, lega di penyambutan |
+| 2: Tanah emas | 3–4 | 0:55 | Hangat dan asing, lalu cemas, runtuh menjadi sunyi |
+| 3: Yang masih berdiri | 5–6 | 1:05 | Getir, pulang ke negeri asing, lalu reflektif dan hangat |
 
 **Cue 1**
 
@@ -733,6 +733,6 @@ Saran referensi: unggah foto arca Amoghapasa dari Museum Nasional (misalnya dari
 
 ## Ide cadangan
 
-- sejarah · Ekspedisi Pamalayu · POV warga Melayu Dharmasraya (fiktif) yang ikut menyambut arca dan melihat pasukan Jawa tinggal bertahun-tahun di kampungnya. Hook: "Raja seberang mengirimimu dewa. Pertanyaannya: dewa itu datang sebagai tamu, atau sebagai tuan?" Ditimbang karena memberi suara pihak penerima; ditolak untuk video ini karena sumber busana dan kehidupan sehari-hari Dharmasraya abad ke-13 sangat minim, sehingga hampir semua visual dan detail harian menjadi rekaan. Cocok sebagai video pasangan bila sumber lokal (BPK Wilayah III, Museum Adityawarman) bisa dihimpun.
-- sejarah · Ekspedisi Pamalayu · POV Mahamantri Dyah Adwayabrahma (tokoh nyata) yang diperintah menyerahkan arca, dengan epilog dugaan sejarawan bahwa ia ayah Adityawarman. Hook: "Kamu menyerahkan hadiah rajamu. Lima puluh tahun kemudian, anakmu menuliskan namanya di punggung hadiah itu." Ditolak karena hubungan Adwayabrahma dengan Adityawarman masih dugaan (sumber menyebut nama ayah berbeda-beda), dan hampir semua pikiran tokoh nyata harus direka.
-- sejarah · Singhasari · POV pemahat arca di bengkel Jawa Timur yang membuat salinan Amoghapasa Candi Jago untuk dikirim ke Sumatra. Hook: "Kamu memahat dewa untuk raja seberang. Satu retak, dan kepalamu taruhannya." Ditolak karena nama dan bengkel pemahat tidak tercatat, dan alurnya berhenti sebelum Sumatra.
+- sejarah, Ekspedisi Pamalayu, POV warga Melayu Dharmasraya (fiktif) yang ikut menyambut arca dan melihat pasukan Jawa tinggal bertahun-tahun di kampungnya. Hook: "Raja seberang mengirimimu dewa. Pertanyaannya: dewa itu datang sebagai tamu, atau sebagai tuan?" Ditimbang karena memberi suara pihak penerima; ditolak untuk video ini karena sumber busana dan kehidupan sehari-hari Dharmasraya abad ke-13 sangat minim, sehingga hampir semua visual dan detail harian menjadi rekaan. Cocok sebagai video pasangan bila sumber lokal (BPK Wilayah III, Museum Adityawarman) bisa dihimpun.
+- sejarah, Ekspedisi Pamalayu, POV Mahamantri Dyah Adwayabrahma (tokoh nyata) yang diperintah menyerahkan arca, dengan epilog dugaan sejarawan bahwa ia ayah Adityawarman. Hook: "Kamu menyerahkan hadiah rajamu. Lima puluh tahun kemudian, anakmu menuliskan namanya di punggung hadiah itu." Ditolak karena hubungan Adwayabrahma dengan Adityawarman masih dugaan (sumber menyebut nama ayah berbeda-beda), dan hampir semua pikiran tokoh nyata harus direka.
+- sejarah, Singhasari, POV pemahat arca di bengkel Jawa Timur yang membuat salinan Amoghapasa Candi Jago untuk dikirim ke Sumatra. Hook: "Kamu memahat dewa untuk raja seberang. Satu retak, dan kepalamu taruhannya." Ditolak karena nama dan bengkel pemahat tidak tercatat, dan alurnya berhenti sebelum Sumatra.

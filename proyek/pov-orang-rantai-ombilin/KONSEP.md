@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Orang Rantai di Tambang Ombilin |
 | Slug | pov-orang-rantai-ombilin |
-| Versi | v1 · 2026-11-07 |
+| Versi | v1, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Sawahlunto, Sumatra Barat |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,13 +38,13 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2, 5, 12 (dari belakang atau tiga perempat belakang, wajah tidak dominan); adegan 9 menyorot mandor Soero; adegan 15 dan 16 epilog tanpa orang.
 
-**Deskripsi tokoh baku · Orang Rantai:** Orang Rantai, a fictional Javanese convict laborer, about 28 years old, sent from Glodok prison in Batavia to the Ombilin coal mines at Sawahlunto, West Sumatra, in 1898. Lean, sinewy build of medium height, warm medium-brown skin, angular oval face with hollow cheeks, dark brown deep-set eyes, thick straight eyebrows, broad nose, chapped lips, a thin moustache and patchy stubble, black hair cropped very short close to the scalp. A coarse, plain, faded indigo-blue cotton collarless shirt with short sleeves and knee-length plain undyed grey-brown cotton trousers; underground he strips to a plain off-white cotton loincloth. Barefoot. Heavy hand-forged iron rings around both ankles joined by a short iron chain. A small row of dark blue tattooed numeral-like marks on the inside of the left forearm. No jewelry. Moves with careful, shortened steps because of the ankle chain; watchful eyes, shoulders slightly drawn in.
+**Deskripsi tokoh baku (Orang Rantai):** Orang Rantai, a fictional Javanese convict laborer, about 28 years old, sent from Glodok prison in Batavia to the Ombilin coal mines at Sawahlunto, West Sumatra, in 1898. Lean, sinewy build of medium height, warm medium-brown skin, angular oval face with hollow cheeks, dark brown deep-set eyes, thick straight eyebrows, broad nose, chapped lips, a thin moustache and patchy stubble, black hair cropped very short close to the scalp. A coarse, plain, faded indigo-blue cotton collarless shirt with short sleeves and knee-length plain undyed grey-brown cotton trousers; underground he strips to a plain off-white cotton loincloth. Barefoot. Heavy hand-forged iron rings around both ankles joined by a short iron chain. A small row of dark blue tattooed numeral-like marks on the inside of the left forearm. No jewelry. Moves with careful, shortened steps because of the ankle chain; watchful eyes, shoulders slightly drawn in.
 
-**Deskripsi tokoh baku · Daeng Mile:** Daeng Mile, a fictional Makassarese convict laborer, about 35 years old, sent from a prison in Makassar to the Ombilin coal mines at Sawahlunto, West Sumatra, in 1898. Short, stocky and broad-shouldered, dark brown skin, square face with a strong jaw, flattened nose, narrow intense dark eyes under heavy brows, a short pale scar through the right eyebrow, a sparse black beard, black hair cropped very short. A coarse, plain, faded dark-grey cotton collarless shirt with short sleeves, torn at the left shoulder, and knee-length plain undyed cotton trousers rolled to the knee; underground a plain grey loincloth. Barefoot, with heavy iron ankle rings joined by a short chain. A small row of dark tattooed numeral-like marks on the inside of the left forearm. No jewelry. Coiled, restless energy, jaw often clenched, eyes always drifting toward doors and the treeline.
+**Deskripsi tokoh baku (Daeng Mile):** Daeng Mile, a fictional Makassarese convict laborer, about 35 years old, sent from a prison in Makassar to the Ombilin coal mines at Sawahlunto, West Sumatra, in 1898. Short, stocky and broad-shouldered, dark brown skin, square face with a strong jaw, flattened nose, narrow intense dark eyes under heavy brows, a short pale scar through the right eyebrow, a sparse black beard, black hair cropped very short. A coarse, plain, faded dark-grey cotton collarless shirt with short sleeves, torn at the left shoulder, and knee-length plain undyed cotton trousers rolled to the knee; underground a plain grey loincloth. Barefoot, with heavy iron ankle rings joined by a short chain. A small row of dark tattooed numeral-like marks on the inside of the left forearm. No jewelry. Coiled, restless energy, jaw often clenched, eyes always drifting toward doors and the treeline.
 
-**Tangan baku · Babak 1–2:** Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin, lean sinewy forearms with raised veins, calloused palms, short cracked nails, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, short sleeves of a coarse faded indigo-blue cotton shirt ending just above the elbows, no rings, bracelets or other tattoos.
+**Tangan baku babak 1–2:** Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin, lean sinewy forearms with raised veins, calloused palms, short cracked nails, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, short sleeves of a coarse faded indigo-blue cotton shirt ending just above the elbows, no rings, bracelets or other tattoos.
 
-**Tangan baku · Babak 3–5:** Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin smeared with black coal dust, lean sinewy forearms with raised veins, calloused palms, short cracked nails rimmed with coal grime, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, bare arms with no sleeves, no rings, bracelets or other tattoos.
+**Tangan baku babak 3–5:** Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin smeared with black coal dust, lean sinewy forearms with raised veins, calloused palms, short cracked nails rimmed with coal grime, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, bare arms with no sleeves, no rings, bracelets or other tattoos.
 
 **Figuran:** napi lain berambut cepak dengan baju katun polos abu atau cokelat tak berwarna (bukan nila seperti "kamu" dan bukan abu tua robek seperti Daeng Mile), usia dan perawakan beragam, tanpa bekas luka di alis. Penjaga tambang berjaket drill biru tua polos, celana gelap, ikat kepala gelap, membawa karaben tua; wajah tidak ditonjolkan dan asal etnisnya tidak ditandai. Pengawas dan pejabat Eropa bersetelan drill putih dan topi gabus. Kuli pelabuhan bersarung polos pudar dan berikat kepala. Soero (adegan 9) wajah rekaan, tampil satu kali, tanpa lembar karakter.
 
@@ -118,7 +118,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Orang Rantai` 
 
 ### Lembar karakter
 
-**Lembar karakter · Orang Rantai**
+**Lembar karakter: Orang Rantai**
 
 ```
 Character reference sheet of Orang Rantai.
@@ -131,7 +131,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Daeng Mile**
+**Lembar karakter: Daeng Mile**
 
 ```
 Character reference sheet of Daeng Mile.
@@ -146,7 +146,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Hukuman yang berpindah
 
-**Adegan 1 · Narasi (0:00–0:08):** Di Jawa, kamu dihukum penjara. Di Sumatra, hukumanmu menggali batu bara... dengan kaki terantai.
+**Narasi adegan 1 (0:00–0:08):** Di Jawa, kamu dihukum penjara. Di Sumatra, hukumanmu menggali batu bara... dengan kaki terantai.
 
 ```
 The viewer is Orang Rantai: the hands and forearms in the foreground match the first-person panel of the Orang Rantai reference image.
@@ -160,7 +160,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:20):** Kamu satu dari ribuan narapidana yang dikirim ke tambang Ombilin. Namamu diganti nomor, dirajah di lenganmu. Leher, tangan, dan kakimu dirantai sebelum naik kapal.
+**Narasi adegan 2 (0:08–0:20):** Kamu satu dari ribuan narapidana yang dikirim ke tambang Ombilin. Namamu diganti nomor, dirajah di lenganmu. Leher, tangan, dan kakimu dirantai sebelum naik kapal.
 
 ```
 Same character as the Orang Rantai reference image.
@@ -174,7 +174,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:30):** Kapal berlabuh di Emmahaven, pantai barat Sumatra. Di dermaga, batu bara menggunung. Batu bara itu datang dari tempat yang sedang menunggumu.
+**Narasi adegan 3 (0:20–0:30):** Kapal berlabuh di Emmahaven, pantai barat Sumatra. Di dermaga, batu bara menggunung. Batu bara itu datang dari tempat yang sedang menunggumu.
 
 ```
 The viewer is Orang Rantai: the hands and forearms in the foreground match the first-person panel of the Orang Rantai reference image.
@@ -190,7 +190,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Kereta bergigi
 
-**Adegan 4 · Narasi (0:30–0:41):** Rel di depanmu menanjak terlalu curam untuk kereta biasa. Di Lembah Anai, roda bergigi mencengkeram rel, menyeret gerbong kalian ke dataran tinggi.
+**Narasi adegan 4 (0:30–0:41):** Rel di depanmu menanjak terlalu curam untuk kereta biasa. Di Lembah Anai, roda bergigi mencengkeram rel, menyeret gerbong kalian ke dataran tinggi.
 
 ```
 The viewer is Orang Rantai: the hands and forearms in the foreground match the first-person panel of the Orang Rantai reference image.
@@ -204,7 +204,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:52):** Sawahlunto: lembah sempit yang dibangun untuk batu bara. Di sini, tak ada yang memanggil namamu. Penjaga hanya membaca nomor di lenganmu.
+**Narasi adegan 5 (0:41–0:52):** Sawahlunto: lembah sempit yang dibangun untuk batu bara. Di sini, tak ada yang memanggil namamu. Penjaga hanya membaca nomor di lenganmu.
 
 ```
 Same character as the Orang Rantai reference image.
@@ -218,7 +218,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:52–1:05):** Malam di tangsi, tangan dan kakimu dirantai lagi. Di sekelilingmu, orang Madura, Makassar, Sunda, Batak... bahasanya saling asing. Sebelum fajar, kamu turun ke lubang.
+**Narasi adegan 6 (0:52–1:05):** Malam di tangsi, tangan dan kakimu dirantai lagi. Di sekelilingmu, orang Madura, Makassar, Sunda, Batak... bahasanya saling asing. Sebelum fajar, kamu turun ke lubang.
 
 ```
 Same character as the Daeng Mile reference image.
@@ -236,7 +236,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Di bawah bukit
 
-**Adegan 7 · Narasi (1:05–1:14):** Lubang itu baru digali tahun ini, dan kamu yang akan memperdalamnya. Di bawah bukit, siang dan malam sama gelapnya.
+**Narasi adegan 7 (1:05–1:14):** Lubang itu baru digali tahun ini, dan kamu yang akan memperdalamnya. Di bawah bukit, siang dan malam sama gelapnya.
 
 ```
 The viewer is Orang Rantai: the hands and forearms in the foreground match the first-person panel of the Orang Rantai reference image.
@@ -250,7 +250,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:14–1:23):** Kamu bekerja hanya bercawat, rantai berdenting di kaki. Delapan jam menggali, lalu regu lain menggantikan, tanpa henti.
+**Narasi adegan 8 (1:14–1:23):** Kamu bekerja hanya bercawat, rantai berdenting di kaki. Delapan jam menggali, lalu regu lain menggantikan, tanpa henti.
 
 ```
 The viewer is Orang Rantai: the hands and forearms in the foreground match the first-person panel of the Orang Rantai reference image.
@@ -264,7 +264,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:23–1:31):** Mandormu orang Jawa bernama Soero. Tegas, pekerja keras, dan disegani. Banyak orang rantai mencari perlindungannya.
+**Narasi adegan 9 (1:23–1:31):** Mandormu orang Jawa bernama Soero. Tegas, pekerja keras, dan disegani. Banyak orang rantai mencari perlindungannya.
 
 ```
 Medium shot at eye level inside the adit near its mouth, pale daylight behind and the low timber-propped roof above.
@@ -277,7 +277,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:31–1:43):** Kamu mendorong lori batu bara ke mulut lubang. Yang lambat menerima rotan. Malam itu, teman di sampingmu tak tidur... dia menghitung jalan keluar.
+**Narasi adegan 10 (1:31–1:43):** Kamu mendorong lori batu bara ke mulut lubang. Yang lambat menerima rotan. Malam itu, teman di sampingmu tak tidur... dia menghitung jalan keluar.
 
 ```
 The viewer is Orang Rantai: the hands and forearms in the foreground match the first-person panel of the Orang Rantai reference image.
@@ -293,7 +293,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Jalan keluar
 
-**Adegan 11 · Narasi (1:43–1:52):** Dia berbisik: saat regu berganti besok malam, dia akan lari. Namanya Daeng Mile, dari penjara Makassar, dan dia mengajakmu.
+**Narasi adegan 11 (1:43–1:52):** Dia berbisik: saat regu berganti besok malam, dia akan lari. Namanya Daeng Mile, dari penjara Makassar, dan dia mengajakmu.
 
 ```
 Same character as the Daeng Mile reference image.
@@ -308,7 +308,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:52–2:03):** Kamu menimbang rantai di kakimu. Kabarnya, kebanyakan pelarian tertangkap lagi, lalu dicambuk. Kamu tetap di barisan... membiarkannya pergi sendiri.
+**Narasi adegan 12 (1:52–2:03):** Kamu menimbang rantai di kakimu. Kabarnya, kebanyakan pelarian tertangkap lagi, lalu dicambuk. Kamu tetap di barisan... membiarkannya pergi sendiri.
 
 ```
 Same character as the Orang Rantai reference image.
@@ -323,7 +323,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (2:03–2:13):** Tiga hari kemudian, dia dibawa kembali. Kamu tak sanggup menatap punggungnya. Lalu penjaga mulai menyusun daftar nomor.
+**Narasi adegan 13 (2:03–2:13):** Tiga hari kemudian, dia dibawa kembali. Kamu tak sanggup menatap punggungnya. Lalu penjaga mulai menyusun daftar nomor.
 
 ```
 Same character as the Daeng Mile reference image.
@@ -340,7 +340,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Nomor yang dipanggil
 
-**Adegan 14 · Narasi (2:13–2:23):** Bulan Mei, nomor-nomor dipanggil di lapangan tangsi. Yang terpilih dikirim ke Aceh, memikul beban perang. Nomor Daeng Mile disebut. Nomormu tidak.
+**Narasi adegan 14 (2:13–2:23):** Bulan Mei, nomor-nomor dipanggil di lapangan tangsi. Yang terpilih dikirim ke Aceh, memikul beban perang. Nomor Daeng Mile disebut. Nomormu tidak.
 
 ```
 Same character as the Daeng Mile reference image.
@@ -355,7 +355,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:23–2:33):** Tahun 1932, lubang itu ditutup karena rembesan air. Kini namanya Lubang Mbah Soero, dan kota tambang ini Warisan Dunia.
+**Narasi adegan 15 (2:23–2:33):** Tahun 1932, lubang itu ditutup karena rembesan air. Kini namanya Lubang Mbah Soero, dan kota tambang ini Warisan Dunia.
 
 ```
 Medium-wide shot at eye level, present-day Sawahlunto in late afternoon, a wide warm sky above a steep green hillside.
@@ -367,7 +367,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:33–2:45):** Nama mandor itu dikenang. Tapi di pemakaman orang rantai, banyak nisan hanya bertuliskan nomor. Nama Daeng Mile... hanya kamu yang pernah mendengarnya.
+**Narasi adegan 16 (2:33–2:45):** Nama mandor itu dikenang. Tapi di pemakaman orang rantai, banyak nisan hanya bertuliskan nomor. Nama Daeng Mile... hanya kamu yang pernah mendengarnya.
 
 ```
 Medium shot at low eye level in an old hillside cemetery at dusk, a deepening amber sky above frangipani trees.
@@ -465,9 +465,9 @@ Karakter: 497
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Rantai dan rel | 1–2 | 1:10 | Dingin dan berat di penjara, mekanis dan menanjak di kereta, redup di tangsi |
-| 2 · Lubang dan pelarian | 3–4 | 1:15 | Gelap dan sesak di dalam lubang, tegang saat pelarian, runtuh ke sunyi di momen hening |
-| 3 · Nisan bernomor | 5 | 0:40 | Berkabung, lalu hangat dan sunyi di epilog |
+| 1: Rantai dan rel | 1–2 | 1:10 | Dingin dan berat di penjara, mekanis dan menanjak di kereta, redup di tangsi |
+| 2: Lubang dan pelarian | 3–4 | 1:15 | Gelap dan sesak di dalam lubang, tegang saat pelarian, runtuh ke sunyi di momen hening |
+| 3: Nisan bernomor | 5 | 0:40 | Berkabung, lalu hangat dan sunyi di epilog |
 
 **Cue 1**
 
@@ -719,6 +719,6 @@ Saran referensi: foto KITLV dari Leiden Digital Collections berlisensi CC BY 4.0
 
 ## Ide cadangan
 
-- sejarah · Orang rantai Ombilin · POV Mbah Soero, mandor Jawa yang disegani, yang harus memilih antara melindungi napi dan memenuhi target pengawas Eropa. Hook: "Kamu juga orang Jawa, juga terikat tambang ini. Bedanya, kamu yang memegang daftar nomor." Ditolak karena tokoh nyata dengan sedikit catatan, keturunannya masih ada, dan hampir semua pikirannya harus direka.
-- sejarah · Ombilin 1924 · POV napi yang selamat dari ledakan tambang Poeloe Laoet, yang menewaskan 63 pekerja, 57 di antaranya napi (van Rossum). Hook: "Ledakan itu menelan enam puluh tiga orang. Lima puluh tujuh di antaranya berantai sepertimu." Ditolak dulu karena baru satu sumber dan kekerasannya lebih sulit disiratkan; bisa dipakai bila sumber kedua (misalnya laporan tambang atau koran 1924) ditemukan.
-- sejarah · Sawahlunto 1940 · POV anak pekerja tambang yang bekerja di dapur umum (kini Museum Goedang Ransoem) demi sepiring makan, dari foto 1940 yang dibahas McGregor. Hook: "Kamu baru sembilan tahun, dan upahmu hari ini sepiring nasi dari dapur tambang." Ditolak untuk video ini karena tidak membawa gambaran rantai, tetapi cocok sebagai lanjutan seri Sawahlunto.
+- sejarah, Orang rantai Ombilin, POV Mbah Soero, mandor Jawa yang disegani, yang harus memilih antara melindungi napi dan memenuhi target pengawas Eropa. Hook: "Kamu juga orang Jawa, juga terikat tambang ini. Bedanya, kamu yang memegang daftar nomor." Ditolak karena tokoh nyata dengan sedikit catatan, keturunannya masih ada, dan hampir semua pikirannya harus direka.
+- sejarah, Ombilin 1924, POV napi yang selamat dari ledakan tambang Poeloe Laoet, yang menewaskan 63 pekerja, 57 di antaranya napi (van Rossum). Hook: "Ledakan itu menelan enam puluh tiga orang. Lima puluh tujuh di antaranya berantai sepertimu." Ditolak dulu karena baru satu sumber dan kekerasannya lebih sulit disiratkan; bisa dipakai bila sumber kedua (misalnya laporan tambang atau koran 1924) ditemukan.
+- sejarah, Sawahlunto 1940, POV anak pekerja tambang yang bekerja di dapur umum (kini Museum Goedang Ransoem) demi sepiring makan, dari foto 1940 yang dibahas McGregor. Hook: "Kamu baru sembilan tahun, dan upahmu hari ini sepiring nasi dari dapur tambang." Ditolak untuk video ini karena tidak membawa gambaran rantai, tetapi cocok sebagai lanjutan seri Sawahlunto.

@@ -1,6 +1,6 @@
 # Konsep Video POV: Maria Verhagen dan anak residen di Saparua, 1817
 
-Oct 30, 2026 · @Rafi
+Oct 30, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -17,7 +17,7 @@ Seorang gadis berdarah campuran Belanda-Saparua merawat satu-satunya penyintas B
 | Jumlah ilustrasi | 21 (17 adegan + 4 lembar karakter) |
 | Lapisan | Sejarah |
 | Latar | Saparua, Maluku |
-| Versi | v2 · 2026-11-04 |
+| Versi | v2, 2026-11-04 |
 | Premis | Ayahmu tewas mempertahankan benteng; kini kamu merawat anak residen yang selamat di hutan Rila, di tengah perang yang memisahkan kedua darahmu. |
 | Benang merah | Seorang gadis di antara dua pihak menyelamatkan anak musuh dari orang-orangnya sendiri, lalu harus melepasnya ke orang-orang yang belum tentu menerimanya. |
 | Dipilih karena | Dari brainstorming 2026-10-30: posisi Maria paling kuat secara emosi (ayahnya penjaga benteng, ibunya orang Saparua), alur enam bulan memberi visual paling beragam (benteng, hutan, teluk, kapal). |
@@ -175,7 +175,7 @@ Buat empat lembar karakter dulu dan simpan dengan nama tokohnya. Di setiap adega
 
 ### Lembar karakter
 
-**Lembar karakter · Maria Verhagen**
+**Lembar karakter: Maria Verhagen**
 
 ```
 Character reference sheet of Maria Verhagen. Maria Verhagen, a young woman of mixed Dutch and Saparua (Moluccan) descent in 1817, daughter of a Dutch garrison sergeant and a Saparua woman, her age left ambiguous between late teens and early twenties. Slim build, light-brown skin, oval face with high cheekbones, dark brown almond-shaped eyes, thick straight brows, small straight nose, full lips; long wavy black hair pulled into a low loose bun at the nape with stray strands. She wears a plain long-sleeved, hip-length cotton blouse in faded dark indigo with a simple round neckline and plain cuffs, over an ankle-length wrapped cotton sarong with a small brown-and-dark-red check, tucked at the waist; a faded off-white cotton cloth over one shoulder; barefoot. No jewelry. She carries herself watchfully, shoulders slightly drawn in, with quick protective hands. Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter face portrait, and one detail panel of the fabric patterns, plus one first-person panel of her own hands and forearms seen from her point of view, held at chest height and matching this description: Slim young hands with light-brown skin, short unpainted nails, small calluses and scratches from rough work; long sleeves of a faded dark indigo cotton blouse ending in plain cuffs at the wrists; no rings or bracelets. Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate early-19th-century Saparua island, Moluccas, 1817, mixed-heritage young woman in simple everyday cotton clothing. Avoid text labels, captions, watermarks, modern clothing, batik patterns.
@@ -184,7 +184,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Jean Lubbert**
+**Lembar karakter: Jean Lubbert**
 
 ```
 Character reference sheet of Jean Lubbert. Jean Lubbert van den Berg, a five-year-old Dutch boy in 1817, son of the colonial resident of Saparua. Small and thin, fair skin tanned and sunburnt from months in a tropical forest, round face, light-brown eyes, short tousled light-brown hair. A strip of off-white cloth is bound around his head over his left ear. He wears a loose long-sleeved white cotton shirt gone grey and torn at the hem, and knee-length white cotton trousers, both stained with earth; barefoot. He clings to hands and cloth and looks up at adults with wary, searching eyes. Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter face portrait, and one detail panel of the fabric patterns. Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate early-19th-century Saparua island, Moluccas, 1817, European child's simple cotton clothing of the 1810s, worn and dirty. Avoid text labels, captions, watermarks, modern clothing, batik patterns.
@@ -193,7 +193,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Ibu Maria**
+**Lembar karakter: Ibu Maria**
 
 ```
 Character reference sheet of Ibu Maria. Ibu Maria, Maria Verhagen's mother, a Saparua (Moluccan) woman in her forties in 1817. Short and sturdy, dark brown skin, broad face with lines around the eyes, dark eyes, wide nose, grey-streaked black hair in a tight bun at the nape. She wears a plain long-sleeved black cotton kebaya-style blouse reaching the hips, over an ankle-length wrapped cotton sarong with a dark blue-and-black check; barefoot. No jewelry. She moves with steady, practical strength and keeps her family close. Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter face portrait, and one detail panel of the fabric patterns. Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate early-19th-century Saparua island, Moluccas, 1817, everyday Moluccan woman's cotton clothing. Avoid text labels, captions, watermarks, modern clothing, batik patterns.
@@ -202,7 +202,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Salomon Pattiwael**
+**Lembar karakter: Salomon Pattiwael**
 
 ```
 Character reference sheet of Salomon Pattiwael. Salomon Pattiwael, a Saparua (Moluccan) man in his forties in 1817, from a respected local family. Medium height, sturdy and broad-shouldered, dark brown skin, square face with deep-set dark eyes, heavy brows, broad nose, short black hair with a little grey, a short trimmed moustache. He wears a long-sleeved collarless white cotton shirt with rolled sleeves, a dark brown cotton cloth wrapped as a knee-length sarong over loose dark cotton trousers, and a plain dark cloth tied around his head; barefoot. A parang (long single-edged machete with a plain carved wooden handle) hangs in a wooden sheath at his left hip. He moves deliberately and calmly, with steady open hands. Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter face portrait, and one detail panel of the fabric patterns and the parang with its wooden sheath. Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate early-19th-century Saparua island, Moluccas, 1817, everyday Moluccan man's cotton clothing. Avoid text labels, captions, watermarks, modern clothing, batik patterns.
@@ -213,7 +213,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Malam di tembok
 
-**Adegan 1 · Narasi (0:00–0:11):** Malam ini, ayahmu menghitamkan wajahmu agar tak terlihat dalam gelap. Lalu ia mengikatkan tali di tubuhmu, dan menurunkanmu dari tembok belakang benteng.
+**Narasi adegan 1 (0:00–0:11):** Malam ini, ayahmu menghitamkan wajahmu agar tak terlihat dalam gelap. Lalu ia mengikatkan tali di tubuhmu, dan menurunkanmu dari tembok belakang benteng.
 
 ```
 The viewer is Maria Verhagen: the hands and forearms in the foreground match the first-person panel of the Maria Verhagen reference image.
@@ -227,7 +227,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:11–0:23):** Ayahmu serdadu Belanda, sersan penjaga benteng ini. Ibumu orang Saparua. Sejak pagi, kabar buruk berdatangan: residen dihadang orang-orang Haria. Seluruh pulau sedang bangkit.
+**Narasi adegan 2 (0:11–0:23):** Ayahmu serdadu Belanda, sersan penjaga benteng ini. Ibumu orang Saparua. Sejak pagi, kabar buruk berdatangan: residen dihadang orang-orang Haria. Seluruh pulau sedang bangkit.
 
 ```
 Same character as the Maria Verhagen reference image.
@@ -239,7 +239,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:23–0:32):** Kakimu menyentuh tanah. Kamu mendongak, tapi ayahmu sudah hilang di balik tembok. Kamu berlari dalam gelap, menuju keluarga ibumu.
+**Narasi adegan 3 (0:23–0:32):** Kakimu menyentuh tanah. Kamu mendongak, tapi ayahmu sudah hilang di balik tembok. Kamu berlari dalam gelap, menuju keluarga ibumu.
 
 ```
 The viewer is Maria Verhagen: the hands and forearms in the foreground match the first-person panel of the Maria Verhagen reference image.
@@ -254,7 +254,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Benteng jatuh
 
-**Adegan 4 · Narasi (0:32–0:41):** Paginya, letusan senapan terdengar dari arah benteng. Pasukan Kapitan Pattimura menyerbu, dan benteng jatuh dengan cepat.
+**Narasi adegan 4 (0:32–0:41):** Paginya, letusan senapan terdengar dari arah benteng. Pasukan Kapitan Pattimura menyerbu, dan benteng jatuh dengan cepat.
 
 ```
 Same character as the Maria Verhagen reference image.
@@ -267,7 +267,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:49):** Lalu kabar itu sampai padamu. Ayahmu orang pertama yang gugur... menahan pintu benteng.
+**Narasi adegan 5 (0:41–0:49):** Lalu kabar itu sampai padamu. Ayahmu orang pertama yang gugur... menahan pintu benteng.
 
 ```
 Same character as the Maria Verhagen reference image.
@@ -280,7 +280,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:49–1:00):** Hari itu juga, Salomon Pattiwael datang menggendong seorang anak Belanda. Anak residen, lima tahun. Ia ditemukan bersembunyi di tumpukan beras, telinganya terluka.
+**Narasi adegan 6 (0:49–1:00):** Hari itu juga, Salomon Pattiwael datang menggendong seorang anak Belanda. Anak residen, lima tahun. Ia ditemukan bersembunyi di tumpukan beras, telinganya terluka.
 
 ```
 Same character as the Salomon Pattiwael reference image.
@@ -294,7 +294,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:00–1:12):** Ayah, ibu, dan saudara-saudaranya sudah tewas. Di tengah amarah hari itu, Salomon memohon kepada Kapitan agar nyawa anak ini diampuni. Kapitan mengabulkannya.
+**Narasi adegan 7 (1:00–1:12):** Ayah, ibu, dan saudara-saudaranya sudah tewas. Di tengah amarah hari itu, Salomon memohon kepada Kapitan agar nyawa anak ini diampuni. Kapitan mengabulkannya.
 
 ```
 Same character as the Salomon Pattiwael reference image.
@@ -309,7 +309,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Hutan Rila
 
-**Adegan 8 · Narasi (1:12–1:23):** Salomon menyembunyikan kalian di hutan Rila, bekas kampung lama Saparua. Kamu, ibumu, saudarimu... dan anak itu. Kamu yang merawatnya setiap hari.
+**Narasi adegan 8 (1:12–1:23):** Salomon menyembunyikan kalian di hutan Rila, bekas kampung lama Saparua. Kamu, ibumu, saudarimu... dan anak itu. Kamu yang merawatnya setiap hari.
 
 ```
 Same character as the Jean Lubbert reference image.
@@ -325,7 +325,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:23–1:30):** Malam-malam pertama, ia menangis memanggil ibunya dalam bahasa Belanda. Kamu menjawabnya pelan, dalam bahasa ayahmu.
+**Narasi adegan 9 (1:23–1:30):** Malam-malam pertama, ia menangis memanggil ibunya dalam bahasa Belanda. Kamu menjawabnya pelan, dalam bahasa ayahmu.
 
 ```
 Same character as the Jean Lubbert reference image.
@@ -340,7 +340,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:30–1:39):** Minggu berganti bulan. Pelan-pelan, ia berhenti menangis. Ia makan dari tanganmu, dan tertidur bersandar di bahumu.
+**Narasi adegan 10 (1:30–1:39):** Minggu berganti bulan. Pelan-pelan, ia berhenti menangis. Ia makan dari tanganmu, dan tertidur bersandar di bahumu.
 
 ```
 Same character as the Maria Verhagen reference image.
@@ -353,7 +353,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:39–1:50):** Kabar dari pantai makin buruk. Pasukan Belanda terus berdatangan, merebut pulau demi pulau. Kini anak di pelukanmu bisa membahayakan semua yang melindunginya.
+**Narasi adegan 11 (1:39–1:50):** Kabar dari pantai makin buruk. Pasukan Belanda terus berdatangan, merebut pulau demi pulau. Kini anak di pelukanmu bisa membahayakan semua yang melindunginya.
 
 ```
 Same character as the Maria Verhagen reference image.
@@ -366,7 +366,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:50–2:00):** Kamu tahu ia tak bisa selamanya di hutan. Tapi setiap kali ia tertawa, kamu berharap hari perpisahan itu masih lama.
+**Narasi adegan 12 (1:50–2:00):** Kamu tahu ia tak bisa selamanya di hutan. Tapi setiap kali ia tertawa, kamu berharap hari perpisahan itu masih lama.
 
 ```
 Same character as the Jean Lubbert reference image.
@@ -383,7 +383,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Kapal di teluk
 
-**Adegan 13 · Narasi (2:00–2:09):** Awal November, sebuah kapal perang Belanda berlabuh di Teluk Saparua. Namanya Evertsen. Dari balik pepohonan, kamu melihat tiang-tiangnya.
+**Narasi adegan 13 (2:00–2:09):** Awal November, sebuah kapal perang Belanda berlabuh di Teluk Saparua. Namanya Evertsen. Dari balik pepohonan, kamu melihat tiang-tiangnya.
 
 ```
 Same character as the Maria Verhagen reference image.
@@ -395,7 +395,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:09–2:17):** Diam-diam, seorang pelayan Salomon naik ke kapal itu. Ia membawa satu kabar: anak residen masih hidup.
+**Narasi adegan 14 (2:09–2:17):** Diam-diam, seorang pelayan Salomon naik ke kapal itu. Ia membawa satu kabar: anak residen masih hidup.
 
 ```
 Medium shot from a low angle at night beside the towering wooden hull of a three-masted Dutch warship anchored in a bay: a small outrigger canoe bumps against the hull. A servant of Salomon Pattiwael, a thin young Saparua man, barefoot, in a sleeveless cotton shirt and a brown cloth, climbs a rope ladder mid-step, looking back anxiously over his shoulder toward the dark shore; the yellow glow of a ship's lantern above lights his face. He is a different person from Salomon Pattiwael, younger and thinner, with no headcloth and no parang.
@@ -406,7 +406,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:17–2:25):** Anak itu akan dikembalikan kepada orang Belanda. Dan kamu sendiri yang akan mengantarnya, bersama Salomon.
+**Narasi adegan 15 (2:17–2:25):** Anak itu akan dikembalikan kepada orang Belanda. Dan kamu sendiri yang akan mengantarnya, bersama Salomon.
 
 ```
 Same character as the Salomon Pattiwael reference image.
@@ -424,7 +424,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Perahu ke Evertsen
 
-**Adegan 16 · Narasi (2:25–2:34):** Di hari-hari itu, kabar lain menyebar. Kapitan Pattimura, orang yang dulu mengampuni anak ini, tertangkap di Booi.
+**Narasi adegan 16 (2:25–2:34):** Di hari-hari itu, kabar lain menyebar. Kapitan Pattimura, orang yang dulu mengampuni anak ini, tertangkap di Booi.
 
 ```
 Same character as the Maria Verhagen reference image.
@@ -437,7 +437,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:34–2:44):** Perahu mendekati lambung kapal. Anak itu menggenggam tanganmu erat-erat. Kamu menyelamatkannya dari orang-orangmu. Siapa yang akan menyelamatkanmu dari orang-orangnya?
+**Narasi adegan 17 (2:34–2:44):** Perahu mendekati lambung kapal. Anak itu menggenggam tanganmu erat-erat. Kamu menyelamatkannya dari orang-orangmu. Siapa yang akan menyelamatkanmu dari orang-orangnya?
 
 ```
 Same character as the Jean Lubbert reference image.
@@ -543,9 +543,9 @@ Karakter: 334
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Tembok dan asap | 1–2 | 1:20 | Tegang dan rahasia, memuncak di serbuan, lalu runtuh menjadi duka |
-| 2 · Hutan Rila | 3 | 0:55 | Sunyi, hangat, rapuh, dengan kecemasan samar di akhir |
-| 3 · Perahu ke Evertsen | 4–5 | 0:50 | Menunggu, getir, perpisahan, memudar pelan |
+| 1: Tembok dan asap | 1–2 | 1:20 | Tegang dan rahasia, memuncak di serbuan, lalu runtuh menjadi duka |
+| 2: Hutan Rila | 3 | 0:55 | Sunyi, hangat, rapuh, dengan kecemasan samar di akhir |
+| 3: Perahu ke Evertsen | 4–5 | 0:50 | Menunggu, getir, perpisahan, memudar pelan |
 
 Setelan Suno: Custom, Instrumental. Buat 2–4 variasi per cue, crossfade 1–2 detik di pergantian babak, dan turunkan volume musik di adegan 5. Cek lisensi paket Suno sebelum monetisasi.
 

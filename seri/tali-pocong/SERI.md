@@ -1,6 +1,6 @@
 # Seri Ulik Malam: Tali Pocong
 
-Nov 30, 2026 · @Rafi
+Nov 30, 2026 oleh @Rafi
 
 Legenda Jawa Tengah tentang tali pocong yang dicuri dari makam. Desa, makam, dan semua tokoh rekaan. Status: rencana seri disetujui 30 Nov 2026; konsep ketiga episode selesai (v1, 30 Nov 2026).
 
@@ -9,7 +9,7 @@ Legenda Jawa Tengah tentang tali pocong yang dicuri dari makam. Desa, makam, dan
 ```
 Nama seri: Tali Pocong
 Jenis cerita: Legenda | Pernyataan jenis: "Legenda Jawa: kepercayaan rakyat, bukan ajaran agama."
-Template: F · Benda berpindah | Jumlah episode: 3
+Template: F: Benda berpindah | Jumlah episode: 3
 Sudut pandang: Narator
 Latar: desa rekaan di tepi hutan jati, Jawa Tengah, akhir 1990-an (senter, kentongan, ojek pangkalan; belum ada ponsel)
 Pakem makhluk: Jawa Tengah. Pocong = arwah jenazah berbalut kafan yang talinya belum terlepas; ia mencari talinya. Orang yang meninggal pada Selasa Kliwon dipercaya diincar talinya; keluarga menjaga makam tiap malam sampai hari ke-40, mulai ±23.00 sampai menjelang subuh. Di seri ini pocong berdiri diam atau melayang pelan, tidak melompat (gerak melompat lebih banyak dibentuk film).
@@ -17,9 +17,9 @@ Tokoh tetap: Bayu (19, keponakan almarhum, ikut jaga makam), Lastri (16, anak al
 Aturan inti: sejak talinya diambil, setiap malam sesuatu berkeliling desa dan berhenti di rumah siapa pun yang sedang memegang tali itu; tali harus kembali ke makam sebelum malam ke-40.
 Warna suasana: biru kelabu cahaya bulan di atas kabut tanah | Benda pusat: seutas tali kain putih bersimpul | Motif bunyi: lolong anjing yang bersahutan dan berpindah dari rumah ke rumah
 Peta episode:
-  Episode 1 · Malam Ketujuh · kata kunci Makam · Bayu tertidur saat jaga makam Pak Warno; pagi, tanah di kepala makam terbuka sejengkal; malamnya lolong anjing berpindah keliling desa · cliffhanger lolong berhenti di rumah Pak Jono, jejak tanah basah sampai pintunya, dan Jono sudah pergi subuh membawa bungkusan · detail tersembunyi di antara pelayat adegan pembuka ada laki-laki bersarung kotak-kotak yang menatap tanggal di nisan · penampakan tanda
-  Episode 2 · Bungkusan Titipan · kata kunci Bungkusan · Jono menitipkan bungkusan ke Darman untuk diantar ke kota; malam itu lolong anjing sampai ke pangkalan ojek · cliffhanger Darman membuka bungkusan: tali kain putih, masih berbau tanah · detail tersembunyi noda putih kecil di spion motor jauh sebelum penampakan · penampakan sekilas (di spion motor, terpotong bingkai)
-  Episode 3 · Ketukan di Rumah Sendiri · kata kunci Pintu · malam ke-39, Darman meninggalkan bungkusan di depan rumah almarhum dan Lastri membawanya masuk; ketukan di pintu rumahnya sendiri; Bayu dan Lastri membawa tali ke makam lewat pintu belakang · penutup azan subuh malam ke-40; pagi, tali tidak ada dan tanah makam rapat seperti tak pernah dibuka · detail tersembunyi sandal almarhum di rak sudah menghadap keluar sejak adegan pertama · penampakan jelas (sosok putih berdiri di jalan desa menghadap makam, jarak jauh)
+  Episode 1: Malam Ketujuh; kata kunci Makam; Bayu tertidur saat jaga makam Pak Warno; pagi, tanah di kepala makam terbuka sejengkal; malamnya lolong anjing berpindah keliling desa; cliffhanger lolong berhenti di rumah Pak Jono, jejak tanah basah sampai pintunya, dan Jono sudah pergi subuh membawa bungkusan; detail tersembunyi di antara pelayat adegan pembuka ada laki-laki bersarung kotak-kotak yang menatap tanggal di nisan; penampakan tanda
+  Episode 2: Bungkusan Titipan; kata kunci Bungkusan; Jono menitipkan bungkusan ke Darman untuk diantar ke kota; malam itu lolong anjing sampai ke pangkalan ojek; cliffhanger Darman membuka bungkusan: tali kain putih, masih berbau tanah; detail tersembunyi noda putih kecil di spion motor jauh sebelum penampakan; penampakan sekilas (di spion motor, terpotong bingkai)
+  Episode 3: Ketukan di Rumah Sendiri; kata kunci Pintu; malam ke-39, Darman meninggalkan bungkusan di depan rumah almarhum dan Lastri membawanya masuk; ketukan di pintu rumahnya sendiri; Bayu dan Lastri membawa tali ke makam lewat pintu belakang; penutup azan subuh malam ke-40; pagi, tali tidak ada dan tanah makam rapat seperti tak pernah dibuka; detail tersembunyi sandal almarhum di rak sudah menghadap keluar sejak adegan pertama; penampakan jelas (sosok putih berdiri di jalan desa menghadap makam, jarak jauh)
 Hindari: penggalian kubur yang diperlihatkan (disiratkan saja), jenazah dan wajah pocong dari dekat, mantra atau tata cara pesugihan, motif pencurian yang menuduh profesi atau kelompok, pocong yang melompat atau lucu, nama desa atau makam nyata, kaitan dengan isu viral pocong keliling 2026, motif batik parang
 ```
 
@@ -84,6 +84,6 @@ Bu Warsi, a Javanese village woman in her mid-forties in rural Central Java in t
 
 Arah yang tidak dipakai saat brainstorming 30 Nov 2026:
 
-- 2026-11-30 · Urban Legend · Ronda · Template B · isu pocong keliling menghidupkan ronda kampung rekaan; warga yakin itu maling berkostum, tetapi tiap malam ia muncul lebih dekat ke pos ronda. Catatan: motif kentongan bertabrakan dengan contoh seri "Kentongan" di CERITA.md.
-- 2026-11-30 · Rekaan · Rekaman · Template A · tiga remaja membuat konten prank pocong; di rekamannya ada dua pocong. Catatan: rawan dipotong dan diedarkan sebagai "bukti" selama isu pocong keliling masih hangat.
-- 2026-11-30 · Legenda Jawa · Satu Malam Jumat · Template C · tukang nasi goreng, pengojek, dan anak penjaga makam melihat sosok yang sama berkeliling di malam yang sama; tiap saksi menambah satu potongan.
+- 2026-11-30, Urban Legend, Ronda, Template B: isu pocong keliling menghidupkan ronda kampung rekaan; warga yakin itu maling berkostum, tetapi tiap malam ia muncul lebih dekat ke pos ronda. Catatan: motif kentongan bertabrakan dengan contoh seri "Kentongan" di CERITA.md.
+- 2026-11-30, Rekaan, Rekaman, Template A: tiga remaja membuat konten prank pocong; di rekamannya ada dua pocong. Catatan: rawan dipotong dan diedarkan sebagai "bukti" selama isu pocong keliling masih hangat.
+- 2026-11-30, Legenda Jawa, Satu Malam Jumat, Template C: tukang nasi goreng, pengojek, dan anak penjaga makam melihat sosok yang sama berkeliling di malam yang sama; tiap saksi menambah satu potongan.

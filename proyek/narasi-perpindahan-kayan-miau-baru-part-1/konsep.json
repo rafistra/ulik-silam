@@ -4,7 +4,7 @@
   "judulDokumen": "Perpindahan Kayan Uma' Lekan dari Apau Kayan ke Miau Baru (Part 1)",
   "judul": "Seberat Langit dan Bumi (Part 1) (judul kerja)",
   "slug": "narasi-perpindahan-kayan-miau-baru-part-1",
-  "versi": "v3 · 2026-11-21",
+  "versi": "v3, 2026-11-21",
   "lapisan": [
     "Sejarah"
   ],
@@ -22,10 +22,10 @@
     "Platform": "TikTok, YouTube Shorts",
     "Posisi \"kamu\"": "Tidak ada (format narasi, narator pencerita)",
     "Jumlah ilustrasi": "13 ilustrasi Gemini + 1 adegan peta animasi (adegan 10, dengan prompt cadangan) + 2 lembar karakter (Amai Laway Ngau, Bo' Delinda')",
-    "Versi": "v3 · 2026-11-21",
+    "Versi": "v3, 2026-11-21",
     "Lapisan": "Sejarah",
     "Latar": "Apau Kayan, Kalimantan Timur",
-    "Format": "Narasi · pencerita · Part 1 dari 2",
+    "Format": "Narasi, pencerita, Part 1 dari 2",
     "Kadar dramatis": "Terjaga (korban jiwa di sepanjang jalan; keturunan para perantau masih tinggal di Miau Baru)",
     "Premis": "Sebuah semboyan menyebut perpindahan seberat langit dan bumi; orang Kayan Uma' Lekan tetap memikulnya, dan kehilangan orang di hampir setiap pemondokan.",
     "Adegan khusus": "Adegan 10 = peta animasi (rute Apau Kayan ke Sungai Kelai). Datanya di bagian Peta animasi (kontrak v1.5); cadangan: ilustrasi dari prompt adegan 10",
@@ -88,7 +88,7 @@
       "narasiSuara": "[serious] Di Apau Kayan ada semboyan turun-temurun: seberat langit dan bumi dipikul, seberat itulah sebuah perpindahan. [calm] Tahun 1964, 852 orang Kayan Uma' Lekan memikulnya.",
       "narasi": "Di Apau Kayan ada semboyan turun-temurun: seberat langit dan bumi dipikul, seberat itulah sebuah perpindahan. Tahun 1964, 852 orang Kayan Uma' Lekan memikulnya.",
       "teksLayar": [
-        "Part 1 · Seberat Langit dan Bumi"
+        "Part 1: Seberat Langit dan Bumi"
       ],
       "suara": "Narator tenang, berwibawa",
       "hening": false,
@@ -200,7 +200,7 @@
       "narasiSuara": "[serious] Tahun 1963, di Muara Wahau, sumpah adat diikat. [calm] Bo' Delinda' mewakili orang Wehea, Laway Ngau mewakili orang Kayan.",
       "narasi": "Tahun 1963, di Muara Wahau, sumpah adat diikat. Bo' Delinda' mewakili orang Wehea, Laway Ngau mewakili orang Kayan.",
       "teksLayar": [
-        "Muara Wahau · 1963"
+        "Muara Wahau, 1963"
       ],
       "suara": "Narator khidmat",
       "hening": false,
@@ -236,7 +236,7 @@
       "narasiSuara": "[calm] Menurut catatan penelitian, April 1964 selepas pesta panen, mereka mulai berangkat bergelombang dari delapan uma'.",
       "narasi": "Menurut catatan penelitian, April 1964 selepas pesta panen, mereka mulai berangkat bergelombang dari delapan uma'.",
       "teksLayar": [
-        "April 1964 · 852 jiwa"
+        "April 1964, 852 jiwa"
       ],
       "suara": "Narator; riak air, suara orang samar",
       "hening": false,
@@ -274,7 +274,7 @@
       "narasiSuara": "[tense] Maret 1965, mereka tiba di pemondokan Gunung Ap Kayan. [serious] Udaranya sangat dingin.",
       "narasi": "Maret 1965, mereka tiba di pemondokan Gunung Ap Kayan. Udaranya sangat dingin.",
       "teksLayar": [
-        "Gunung Ap Kayan · 1965"
+        "Gunung Ap Kayan, 1965"
       ],
       "suara": "Narator; angin dingin",
       "hening": false,
@@ -312,7 +312,7 @@
       "narasiSuara": "[serious] Juni 1965 mereka sampai di Sungai Kelai dan berpencar ke dua pemondokan. [tense] Padi belum bisa dipanen... bekal habis.",
       "narasi": "Juni 1965 mereka sampai di Sungai Kelai dan berpencar ke dua pemondokan. Padi belum bisa dipanen... bekal habis.",
       "teksLayar": [
-        "Sungai Kelai · Juni 1965"
+        "Sungai Kelai, Juni 1965"
       ],
       "suara": "Narator, tegang tertahan",
       "hening": false,

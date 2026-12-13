@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Murid Syekh Yusuf di Tanjung Harapan |
 | Slug | pov-pengikut-syekh-yusuf-tanjung-harapan |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Tanjung Harapan, masa VOC |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -39,11 +39,11 @@
 
 **Bidikan B (sorotan tokoh):** Syekh Yusuf tampil di adegan 2, 4, 9, 11, 12, selalu dari belakang, tiga perempat belakang, atau dengan wajah dalam bayangan, sebagai bentuk hormat dan karena tidak ada potretnya. "Kamu" tampil di adegan 9, 14, 16 dari belakang.
 
-**Deskripsi tokoh baku · Murid Makassar:** Murid Makassar, a fictional young Makassarese follower of the Sufi scholar Sheikh Yusuf al-Makassari, about 24 years old, from Gowa in South Sulawesi, exiled with his teacher's household from Ceylon to the Cape of Good Hope in 1694. Slim, wiry build of medium height, warm medium-brown skin, oval face with a squarish jaw, dark brown almond-shaped eyes, straight black eyebrows, a broad nose, full lips, a thin sparse black beard along the jaw, short black hair under a plain white cotton skullcap. A loose collarless long-sleeved shirt of faded indigo-blue cotton with frayed cuffs; a hand-woven cotton sarong of small muted maroon and dark-brown checks tied at the waist and hitched to the shins; a narrow plain off-white cotton cloth folded over the left shoulder; barefoot. A strand of dark wooden prayer beads wound twice around the left wrist; no weapons, no jewelry. Carries a small bundle of handwritten pages wrapped in plain cloth. Quiet, watchful posture, head slightly bowed, as if always listening for his teacher's voice.
+**Deskripsi tokoh baku (Murid Makassar):** Murid Makassar, a fictional young Makassarese follower of the Sufi scholar Sheikh Yusuf al-Makassari, about 24 years old, from Gowa in South Sulawesi, exiled with his teacher's household from Ceylon to the Cape of Good Hope in 1694. Slim, wiry build of medium height, warm medium-brown skin, oval face with a squarish jaw, dark brown almond-shaped eyes, straight black eyebrows, a broad nose, full lips, a thin sparse black beard along the jaw, short black hair under a plain white cotton skullcap. A loose collarless long-sleeved shirt of faded indigo-blue cotton with frayed cuffs; a hand-woven cotton sarong of small muted maroon and dark-brown checks tied at the waist and hitched to the shins; a narrow plain off-white cotton cloth folded over the left shoulder; barefoot. A strand of dark wooden prayer beads wound twice around the left wrist; no weapons, no jewelry. Carries a small bundle of handwritten pages wrapped in plain cloth. Quiet, watchful posture, head slightly bowed, as if always listening for his teacher's voice.
 
-**Deskripsi tokoh baku · Syekh Yusuf:** Syekh Yusuf, the Makassarese Sufi scholar Sheikh Yusuf al-Makassari, about 68 years old, in exile at the Cape of Good Hope between 1694 and 1699; no portrait of him exists, so his face is always kept in soft shadow and never drawn in close detail. Slender, slightly stooped elderly build, warm brown skin, a long white beard. A white cotton turban wound over a white cap; a long, loose, ankle-length off-white cotton robe over a plain dark-brown sarong; a plain light-brown woollen cloth draped over the shoulders against the Cape wind; simple flat leather sandals. A long strand of dark wooden prayer beads in his right hand and a plain wooden walking staff in his left; no gold, no jewelry, no weapons. Moves slowly and deliberately, head gently inclined as if listening, small calm gestures.
+**Deskripsi tokoh baku (Syekh Yusuf):** Syekh Yusuf, the Makassarese Sufi scholar Sheikh Yusuf al-Makassari, about 68 years old, in exile at the Cape of Good Hope between 1694 and 1699; no portrait of him exists, so his face is always kept in soft shadow and never drawn in close detail. Slender, slightly stooped elderly build, warm brown skin, a long white beard. A white cotton turban wound over a white cap; a long, loose, ankle-length off-white cotton robe over a plain dark-brown sarong; a plain light-brown woollen cloth draped over the shoulders against the Cape wind; simple flat leather sandals. A long strand of dark wooden prayer beads in his right hand and a plain wooden walking staff in his left; no gold, no jewelry, no weapons. Moves slowly and deliberately, head gently inclined as if listening, small calm gestures.
 
-**Tangan baku · Babak 1–6:** Hands and forearms of a Makassarese man in his mid-twenties: warm medium-brown skin, lean forearms with visible tendons, calluses across the palms from rope and hoe work, short clean nails, long sleeves of a faded indigo-blue cotton shirt with frayed cuffs pushed to mid-forearm, a strand of dark wooden prayer beads wound twice around the left wrist, no rings or tattoos.
+**Tangan baku babak 1–6:** Hands and forearms of a Makassarese man in his mid-twenties: warm medium-brown skin, lean forearms with visible tendons, calluses across the palms from rope and hoe work, short clean nails, long sleeves of a faded indigo-blue cotton shirt with frayed cuffs pushed to mid-forearm, a strand of dark wooden prayer beads wound twice around the left wrist, no rings or tattoos.
 
 **Figuran:** para imam (lelaki tua berjanggut kelabu, ikat kepala putih atau cokelat pucat, baju panjang polos, tanpa serban putih dan tongkat seperti Syekh Yusuf); dua perempuan Makassar (tunik longgar merah tua dan hijau tua, sarung kotak, kain disampirkan di kepala); anak-anak dan remaja bersarung kotak; pelaut Belanda (baju kanvas longgar, topi rajut); pejabat VOC (justaucorps, dasi Steinkerk, wig ikal panjang, topi bertepi dilipat); prajurit Kompeni (mantel panjang polos, topi lebar, senapan lontak panjang); keluarga Khoikhoi (karos kulit domba, celemek kulit, gelang kaki kulit mentah, topi kulit runcing, tas kulit; digambar wajar tanpa karikatur); budak pelarian asal Madagaskar (baju dan celana selutut wol kasar tak dicelup, ikat kepala katun pudar, bertelanjang kaki). Tidak ada figuran yang memakai baju nila dengan tasbih di pergelangan seperti "kamu" atau serban putih dengan tongkat seperti Syekh Yusuf.
 
@@ -127,7 +127,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Murid Makassar
 
 ### Lembar karakter
 
-**Lembar karakter · Murid Makassar**
+**Lembar karakter: Murid Makassar**
 
 ```
 Character reference sheet of Murid Makassar.
@@ -140,7 +140,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Syekh Yusuf**
+**Lembar karakter: Syekh Yusuf**
 
 ```
 Character reference sheet of Syekh Yusuf.
@@ -155,7 +155,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Kapal ke selatan
 
-**Adegan 1 · Narasi (0:00–0:09):** Gurumu sudah dibuang ke Ceylon. Kini kapal Belanda membawa kalian lebih jauh lagi... ke ujung selatan Afrika.
+**Narasi adegan 1 (0:00–0:09):** Gurumu sudah dibuang ke Ceylon. Kini kapal Belanda membawa kalian lebih jauh lagi... ke ujung selatan Afrika.
 
 ```
 The viewer is Murid Makassar: the hands and forearms in the foreground match the first-person panel of the Murid Makassar reference image.
@@ -169,7 +169,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:16):** Kamu murid dari Makassar. Dulu Belanda menjanjikan ampunan bila gurumu menyerah. Janji itu diingkari.
+**Narasi adegan 2 (0:09–0:16):** Kamu murid dari Makassar. Dulu Belanda menjanjikan ampunan bila gurumu menyerah. Janji itu diingkari.
 
 ```
 Same character as the Syekh Yusuf reference image.
@@ -182,7 +182,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:16–0:27):** Di Ceylon pun, orang masih datang berguru. Maka Kompeni mengirim kalian ke tempat yang mereka kira tak akan didatangi siapa pun.
+**Narasi adegan 3 (0:16–0:27):** Di Ceylon pun, orang masih datang berguru. Maka Kompeni mengirim kalian ke tempat yang mereka kira tak akan didatangi siapa pun.
 
 ```
 The viewer is Murid Makassar: the hands and forearms in the foreground match the first-person panel of the Murid Makassar reference image.
@@ -198,7 +198,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Ujung Afrika
 
-**Adegan 4 · Narasi (0:27–0:36):** Di ujung Afrika, Gubernur Simon van der Stel menyambut gurumu dengan hormat. Tapi kalian tetap tahanan Kompeni.
+**Narasi adegan 4 (0:27–0:36):** Di ujung Afrika, Gubernur Simon van der Stel menyambut gurumu dengan hormat. Tapi kalian tetap tahanan Kompeni.
 
 ```
 The viewer is Murid Makassar: the hands and forearms in the foreground match the first-person panel of the Murid Makassar reference image.
@@ -214,7 +214,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:36–0:47):** Kalian empat puluh sembilan orang: dua istri gurumu, dua belas anak, dua belas imam, dan murid sepertimu. Gurumu hampir tujuh puluh tahun.
+**Narasi adegan 5 (0:36–0:47):** Kalian empat puluh sembilan orang: dua istri gurumu, dua belas anak, dua belas imam, dan murid sepertimu. Gurumu hampir tujuh puluh tahun.
 
 ```
 Medium-wide shot from a high angle across the inner courtyard of a stone fort in late morning, the flat top of Table Mountain showing high above the grey rampart wall.
@@ -226,7 +226,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:47–0:59):** Pertengahan Juni, Dewan Kompeni memindahkan kalian ke Zandvliet, di muara Sungai Eerste. Jauh dari budak-budak Kompeni... supaya tak ada yang mendengar gurumu.
+**Narasi adegan 6 (0:47–0:59):** Pertengahan Juni, Dewan Kompeni memindahkan kalian ke Zandvliet, di muara Sungai Eerste. Jauh dari budak-budak Kompeni... supaya tak ada yang mendengar gurumu.
 
 ```
 Medium shot at seated eye level inside a dim council chamber of the Castle with whitewashed walls and dark ceiling beams high above, a tall small-paned window showing the flank of Table Mountain.
@@ -240,7 +240,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Penjara tanpa tembok
 
-**Adegan 7 · Narasi (0:59–1:07):** Penjara kalian tak punya tembok. Hanya pasir, angin, dan laut. Kompeni memberi dua belas rijksdaalder sebulan.
+**Narasi adegan 7 (0:59–1:07):** Penjara kalian tak punya tembok. Hanya pasir, angin, dan laut. Kompeni memberi dua belas rijksdaalder sebulan.
 
 ```
 The viewer is Murid Makassar: the hands and forearms in the foreground match the first-person panel of the Murid Makassar reference image.
@@ -254,7 +254,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:07–1:16):** Kadang penggembala Khoikhoi lewat menggiring ternak. Tanah ini dulu padang gembala mereka, sebelum Kompeni membaginya untuk petani Belanda.
+**Narasi adegan 8 (1:07–1:16):** Kadang penggembala Khoikhoi lewat menggiring ternak. Tanah ini dulu padang gembala mereka, sebelum Kompeni membaginya untuk petani Belanda.
 
 ```
 The viewer is Murid Makassar: the hands and forearms in the foreground match the first-person panel of the Murid Makassar reference image.
@@ -268,7 +268,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:16–1:24):** Gurumu tetap mengajar, seperti di Banten dan Ceylon. Lalu suatu malam... ada yang mengetuk pintu.
+**Narasi adegan 9 (1:16–1:24):** Gurumu tetap mengajar, seperti di Banten dan Ceylon. Lalu suatu malam... ada yang mengetuk pintu.
 
 ```
 Same character as the Syekh Yusuf reference image.
@@ -284,7 +284,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Pintu yang dibuka
 
-**Adegan 10 · Narasi (1:24–1:33):** Yang mengetuk itu budak pelarian, dan menolongnya berarti menantang Kompeni. Ia bertelanjang kaki. Bila tertangkap, ia dicambuk.
+**Narasi adegan 10 (1:24–1:33):** Yang mengetuk itu budak pelarian, dan menolongnya berarti menantang Kompeni. Ia bertelanjang kaki. Bila tertangkap, ia dicambuk.
 
 ```
 The viewer is Murid Makassar: the hands and forearms in the foreground match the first-person panel of the Murid Makassar reference image.
@@ -298,7 +298,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:33–1:40):** Gurumu membuka pintu lebih lebar. Malam itu, tak seorang pun diusir.
+**Narasi adegan 11 (1:33–1:40):** Gurumu membuka pintu lebih lebar. Malam itu, tak seorang pun diusir.
 
 ```
 Same character as the Syekh Yusuf reference image.
@@ -311,7 +311,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:40–1:53):** Makin banyak yang datang: budak pelarian dan orang buangan lain. Di sini tumbuh jamaah Muslim pertama yang kokoh di Afrika Selatan. Tapi waktu gurumu tinggal sedikit.
+**Narasi adegan 12 (1:40–1:53):** Makin banyak yang datang: budak pelarian dan orang buangan lain. Di sini tumbuh jamaah Muslim pertama yang kokoh di Afrika Selatan. Tapi waktu gurumu tinggal sedikit.
 
 ```
 Same character as the Syekh Yusuf reference image.
@@ -326,7 +326,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Bukit menghadap laut
 
-**Adegan 13 · Narasi (1:53–2:02):** Lima tahun setelah kapal itu berlabuh... gurumu berpulang. Tasbihnya kini di tanganmu.
+**Narasi adegan 13 (1:53–2:02):** Lima tahun setelah kapal itu berlabuh... gurumu berpulang. Tasbihnya kini di tanganmu.
 
 ```
 The viewer is Murid Makassar: the hands and forearms in the foreground match the first-person panel of the Murid Makassar reference image.
@@ -340,7 +340,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:02–2:13):** Kalian memakamkannya di bukit kecil menghadap laut. Lalu keputusan dari Batavia tiba. Istri dan anak perempuannya boleh pulang. Kamu... tidak.
+**Narasi adegan 14 (2:02–2:13):** Kalian memakamkannya di bukit kecil menghadap laut. Lalu keputusan dari Batavia tiba. Istri dan anak perempuannya boleh pulang. Kamu... tidak.
 
 ```
 Same character as the Murid Makassar reference image.
@@ -355,7 +355,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Yang tinggal
 
-**Adegan 15 · Narasi (2:13–2:22):** Kompeni punya hitungan sendiri atas kesetiaanmu. Para sahabat gurumu ditahan, dan harus bekerja menebus biaya hidup di Zandvliet.
+**Narasi adegan 15 (2:13–2:22):** Kompeni punya hitungan sendiri atas kesetiaanmu. Para sahabat gurumu ditahan, dan harus bekerja menebus biaya hidup di Zandvliet.
 
 ```
 The viewer is Murid Makassar: the hands and forearms in the foreground match the first-person panel of the Murid Makassar reference image.
@@ -369,7 +369,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:22–2:34):** Keluarganya berlayar pulang. Di Gowa, jasad gurumu diyakini dimakamkan kembali di Lakiung, tahun 1705. Di sini, banyak yang yakin ia tak pernah pergi.
+**Narasi adegan 16 (2:22–2:34):** Keluarganya berlayar pulang. Di Gowa, jasad gurumu diyakini dimakamkan kembali di Lakiung, tahun 1705. Di sini, banyak yang yakin ia tak pernah pergi.
 
 ```
 Same character as the Murid Makassar reference image.
@@ -382,7 +382,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:34–2:46):** Kini kawasan itu bernama Macassar, dan kramat di bukit itu masih diziarahi. Gurumu punya dua makam, di dua benua. Dan kamu... tak pernah pulang.
+**Narasi adegan 17 (2:34–2:46):** Kini kawasan itu bernama Macassar, dan kramat di bukit itu masih diziarahi. Gurumu punya dua makam, di dua benua. Dan kamu... tak pernah pulang.
 
 ```
 Medium-wide shot from a low angle on a low hill above present-day Macassar at golden dusk, a wide warm sky above and the sea of False Bay faint in the distance.
@@ -490,9 +490,9 @@ Karakter: 500
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Laut ke selatan | 1–2 | 1:05 | Muram dan menekan di lambung kapal, lalu ganjil dan dingin di benteng Tanjung Harapan |
-| 2 · Pintu di Zandvliet | 3–4 | 1:00 | Lapang dan sepi, tegang saat pintu diketuk, hangat dan tumbuh di fajar berjamaah |
-| 3 · Dua makam | 5–6 | 1:00 | Berkabung, getir, lalu hangat dan reflektif di epilog |
+| 1: Laut ke selatan | 1–2 | 1:05 | Muram dan menekan di lambung kapal, lalu ganjil dan dingin di benteng Tanjung Harapan |
+| 2: Pintu di Zandvliet | 3–4 | 1:00 | Lapang dan sepi, tegang saat pintu diketuk, hangat dan tumbuh di fajar berjamaah |
+| 3: Dua makam | 5–6 | 1:00 | Berkabung, getir, lalu hangat dan reflektif di epilog |
 
 **Cue 1**
 
@@ -765,6 +765,6 @@ Gambar di bawah belum dilihat langsung (hanya halaman deskripsinya yang dibuka);
 
 ## Ide cadangan
 
-- sejarah · Syekh Yusuf · POV Raja Tambora (Abdul Basi Sultania) yang tiba di Tanjung Harapan berantai pada 1697, dipindah ke Vergelegen setelah Syekh Yusuf turun tangan, menulis Al-Qur'an dari ingatan, lalu menikahi putri Syekh Yusuf. Hook: "Kamu seorang raja, tapi tiba di ujung Afrika dengan kaki dirantai." Ditolak karena hampir semua detailnya baru satu sumber (kronologi Mahida).
-- sejarah · Syekh Yusuf · POV Sitina Sara Marouff, putri Syekh Yusuf yang tetap tinggal di Tanjung Harapan ketika ibu dan saudara-saudaranya berlayar pulang pada 1704. Hook: "Kapal yang membawa ibumu pulang berangkat tanpa kamu." Ditolak karena ia tokoh nyata yang sedikit tercatat, sehingga alasan dan perasaannya harus banyak direka, dan keturunannya mungkin masih ada.
-- sejarah · Syekh Yusuf · POV budak pelarian asal Madagaskar yang menemukan pintu Zandvliet. Hook: "Kamu lari dari tuanmu, dan satu-satunya pintu yang terbuka adalah pintu seorang buangan." Ditolak sebagai posisi utama karena tidak ada catatan individu yang bisa dijadikan pegangan; dipakai sebagai tokoh pendukung di babak 4.
+- sejarah, Syekh Yusuf, POV Raja Tambora (Abdul Basi Sultania) yang tiba di Tanjung Harapan berantai pada 1697, dipindah ke Vergelegen setelah Syekh Yusuf turun tangan, menulis Al-Qur'an dari ingatan, lalu menikahi putri Syekh Yusuf. Hook: "Kamu seorang raja, tapi tiba di ujung Afrika dengan kaki dirantai." Ditolak karena hampir semua detailnya baru satu sumber (kronologi Mahida).
+- sejarah, Syekh Yusuf, POV Sitina Sara Marouff, putri Syekh Yusuf yang tetap tinggal di Tanjung Harapan ketika ibu dan saudara-saudaranya berlayar pulang pada 1704. Hook: "Kapal yang membawa ibumu pulang berangkat tanpa kamu." Ditolak karena ia tokoh nyata yang sedikit tercatat, sehingga alasan dan perasaannya harus banyak direka, dan keturunannya mungkin masih ada.
+- sejarah, Syekh Yusuf, POV budak pelarian asal Madagaskar yang menemukan pintu Zandvliet. Hook: "Kamu lari dari tuanmu, dan satu-satunya pintu yang terbuka adalah pintu seorang buangan." Ditolak sebagai posisi utama karena tidak ada catatan individu yang bisa dijadikan pegangan; dipakai sebagai tokoh pendukung di babak 4.

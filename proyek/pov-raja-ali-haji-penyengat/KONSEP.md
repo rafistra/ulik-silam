@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Raja Ali Haji di Pulau Penyengat |
 | Slug | pov-raja-ali-haji-penyengat |
-| Versi | v7 · 2026-11-17 |
+| Versi | v7, 2026-11-17 |
 | Durasi | 3:00 maksimum, target ±2:50 (perkiraan 2:55 @130 kpm, 2:50 @135 kpm, termasuk ±5 dtk elemen merek; v3 +7 kata) |
 | Rasio | 9:16 |
 | Platform | TikTok + YouTube Shorts |
@@ -39,7 +39,7 @@ Gaya: ilustrasi vektor detail, garis bersih, warna datar dengan bayangan halus. 
 
 **Bidikan A (orang pertama)** dipakai di adegan 1, 5, 6, 8, 11, 13, 17: hanya tangan dan lengan "kamu" yang terlihat, masuk dari bawah bingkai setinggi dada. **Bidikan B (sorotan tokoh)** dipakai di adegan 2, 3, 4, 7, 9 (Raja Ali Haji terlihat) dan 10, 12, 14, 15, 16 (tanpa "kamu").
 
-**Deskripsi tokoh baku · Raja Ali Haji** (sejak v4 mengikuti foto studio yang beredar sebagai Raja Ali Haji, yang wajahnya juga dipakai perangko Indonesia 2019, dimudakan ke usia 38 dengan jumbai janggut hitam kecil di dagu; asal dan keaslian foto tidak diketahui):
+**Deskripsi tokoh baku: Raja Ali Haji** (sejak v4 mengikuti foto studio yang beredar sebagai Raja Ali Haji, yang wajahnya juga dipakai perangko Indonesia 2019, dimudakan ke usia 38 dengan jumbai janggut hitam kecil di dagu; asal dan keaslian foto tidak diketahui):
 
 ```
 Raja Ali Haji, 38, a Malay-Bugis aristocrat, Islamic scholar and court adviser of the Riau-Lingga Sultanate, Penyengat Island, 1847. Lean and slightly stooped, medium height, warm medium-brown skin, long narrow face with hollow cheeks and prominent cheekbones, heavy-lidded dark brown eyes with a calm downward gaze, thin arched brows, straight nose with a broad tip, wide thin-lipped mouth, cheeks and jaw clean-shaven, only a faint thin black moustache and a small short tuft of black beard on the point of the chin, no full beard. Large white cotton turban wound high into a rounded, softly creased dome. Ankle-length long-sleeved outer robe of smooth plain warm dark brown cotton, worn open down the whole front like a long coat, its collar folded flat at the sides of the neck, with no buttons; under it a fitted light tan cotton inner shirt with a narrow pale embroidered placket of small cloth buttons down the chest, no gold; a light tan cloth sash wrapped at the waist; below the sash a long plain white cotton cloth hanging from the waist to the knees over loose white cotton trousers. Barefoot. A long string of dark wooden prayer beads around the neck, hanging to the waist. Plain silver ring with a dark red carnelian on the left ring finger. No gold, no silk, no keris. Calm and still, shoulders slightly rounded, arms hanging loosely, head tipped a little forward when listening.
@@ -47,19 +47,19 @@ Raja Ali Haji, 38, a Malay-Bugis aristocrat, Islamic scholar and court adviser o
 
 Varian usia ditulis di prompt adegan, bukan di lembar: adegan 4 (usia 19, berihram, tanpa serban), adegan 7 (±32, jumbai janggut di dagu sedikit lebih pendek).
 
-**Tangan baku · Babak 1, 3, 5 (1847)** (adegan 1, 8, 17):
+**Tangan baku babak 1, 3, 5 (1847)** (adegan 1, 8, 17):
 
 ```
 Warm medium-brown hands of a scholar in his late thirties, slender fingers with a faint ink stain on the right middle finger, short clean nails, a plain silver ring with a dark red carnelian on the left ring finger, long loose sleeves of smooth plain warm dark brown cotton reaching the wrist, with the edge of a white inner sleeve just showing.
 ```
 
-**Tangan baku · Babak 2 (1828, usia 19)** (adegan 5, 6):
+**Tangan baku babak 2 (1828, usia 19)** (adegan 5, 6):
 
 ```
 Warm medium-brown hands of a 19-year-old, smooth and slim with short clean nails, no rings, loose plain white cotton sleeves ending in a simple straight hem at the wrist.
 ```
 
-**Tangan baku · Babak 4 (masa tua, 1860-an–1872)** (adegan 11, 13):
+**Tangan baku babak 4 (masa tua, 1860-an–1872)** (adegan 11, 13):
 
 ```
 Warm medium-brown hands of a man around sixty, thin with visible veins and loosely wrinkled skin over the knuckles, a faint ink stain on the right middle finger, a plain silver ring with a dark red carnelian on the left ring finger, long loose sleeves of smooth plain warm dark brown cotton reaching the wrist, with the edge of a white inner sleeve just showing.
@@ -140,7 +140,7 @@ Cara pakai: buat lembar karakter dulu dan simpan sebagai "Raja Ali Haji". Unggah
 
 ### Lembar karakter
 
-**Lembar karakter · Raja Ali Haji**
+**Lembar karakter: Raja Ali Haji**
 
 ```
 Character reference sheet of Raja Ali Haji.
@@ -156,7 +156,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Malam di Penyengat
 
-**Adegan 1 · Narasi (0:00–0:10):** Kamu menulis dua belas pasal nasihat, di pulau yang panjangnya tak sampai empat kilometer. Bahasamu kelak dipakai ratusan juta orang.
+**Narasi adegan 1 (0:00–0:10):** Kamu menulis dua belas pasal nasihat, di pulau yang panjangnya tak sampai empat kilometer. Bahasamu kelak dipakai ratusan juta orang.
 
 ```
 The viewer is Raja Ali Haji: the hands and forearms in the foreground match the middle (1847) first-person hand panel of the Raja Ali Haji reference image.
@@ -170,7 +170,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:20):** Namamu Raja Ali Haji, cucu Raja Haji yang gugur melawan Belanda di Melaka. Kakekmu berjuang dengan senjata. Kamu memilih pena.
+**Narasi adegan 2 (0:10–0:20):** Namamu Raja Ali Haji, cucu Raja Haji yang gugur melawan Belanda di Melaka. Kakekmu berjuang dengan senjata. Kamu memilih pena.
 
 ```
 Same character as the Raja Ali Haji reference image.
@@ -183,7 +183,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:32):** Gurindam namanya. Dua baris: baris pertama syarat, baris kedua jawabnya. Sebagian akar nasihatnya kamu bawa dari seberang lautan. Dari kota yang paling suci bagimu.
+**Narasi adegan 3 (0:20–0:32):** Gurindam namanya. Dua baris: baris pertama syarat, baris kedua jawabnya. Sebagian akar nasihatnya kamu bawa dari seberang lautan. Dari kota yang paling suci bagimu.
 
 ```
 Same character as the Raja Ali Haji reference image.
@@ -199,7 +199,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Makkah
 
-**Adegan 4 · Narasi (0:32–0:41):** Sembilan belas tahun sebelumnya, kamu sendiri baru berusia sembilan belas. Kamu ikut ayahmu, Raja Ahmad, menunaikan haji.
+**Narasi adegan 4 (0:32–0:41):** Sembilan belas tahun sebelumnya, kamu sendiri baru berusia sembilan belas. Kamu ikut ayahmu, Raja Ahmad, menunaikan haji.
 
 ```
 Same character as the Raja Ali Haji reference image.
@@ -214,7 +214,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:49):** Di sekelilingmu, orang dari segala penjuru dunia berdoa dalam puluhan bahasa. Kamu mendengar, dan mencatat.
+**Narasi adegan 5 (0:41–0:49):** Di sekelilingmu, orang dari segala penjuru dunia berdoa dalam puluhan bahasa. Kamu mendengar, dan mencatat.
 
 ```
 The viewer is Raja Ali Haji: the hands and forearms in the foreground match the left (age 19) first-person hand panel of the Raja Ali Haji reference image.
@@ -228,7 +228,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:49–0:59):** Kamu belajar bahasa Arab dan ilmu agama di kota suci itu. Kamu belum tahu, kelak kamu yang harus menasihati raja.
+**Narasi adegan 6 (0:49–0:59):** Kamu belajar bahasa Arab dan ilmu agama di kota suci itu. Kamu belum tahu, kelak kamu yang harus menasihati raja.
 
 ```
 The viewer is Raja Ali Haji: the hands and forearms in the foreground match the left (age 19) first-person hand panel of the Raja Ali Haji reference image.
@@ -244,7 +244,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Lingga dan Penyengat
 
-**Adegan 7 · Narasi (0:59–1:10):** Belasan tahun kemudian, nasihat itu bukan lagi bacaan. Di usia tiga puluh dua, kamu ikut memegang pemerintahan Lingga, bagi sultan yang belia.
+**Narasi adegan 7 (0:59–1:10):** Belasan tahun kemudian, nasihat itu bukan lagi bacaan. Di usia tiga puluh dua, kamu ikut memegang pemerintahan Lingga, bagi sultan yang belia.
 
 ```
 Same character as the Raja Ali Haji reference image.
@@ -259,7 +259,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:10–1:18):** Di Penyengat, kamu penasihat Yang Dipertuan Muda, sepupumu sendiri. Menasihati keluarga sendiri... selalu lebih sulit.
+**Narasi adegan 8 (1:10–1:18):** Di Penyengat, kamu penasihat Yang Dipertuan Muda, sepupumu sendiri. Menasihati keluarga sendiri... selalu lebih sulit.
 
 ```
 The viewer is Raja Ali Haji: the hands and forearms in the foreground match the middle (1847) first-person hand panel of the Raja Ali Haji reference image.
@@ -273,7 +273,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:18–1:29):** Maka kamu menulis: Raja muafakat dengan menteri, seperti kebun berpagarkan duri. Sembilan tahun kemudian, Belanda mengirim seorang Jerman ke Riau. Ia butuh kata-katamu.
+**Narasi adegan 9 (1:18–1:29):** Maka kamu menulis: Raja muafakat dengan menteri, seperti kebun berpagarkan duri. Sembilan tahun kemudian, Belanda mengirim seorang Jerman ke Riau. Ia butuh kata-katamu.
 
 ```
 Same character as the Raja Ali Haji reference image.
@@ -289,7 +289,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Surat untuk Sahabat
 
-**Adegan 10 · Narasi (1:29–1:37):** Lawan, atau sahabat? Namanya Hermann von de Wall. Ia menyusun kamus Melayu-Belanda untuk pemerintah kolonial.
+**Narasi adegan 10 (1:29–1:37):** Lawan, atau sahabat? Namanya Hermann von de Wall. Ia menyusun kamus Melayu-Belanda untuk pemerintah kolonial.
 
 ```
 Medium shot from a slightly high angle in a whitewashed room of a Dutch colonial house in Tanjungpinang in the late 1850s, wooden shutters half open onto a dusky harbour with masts.
@@ -302,7 +302,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:37–1:45):** Belasan tahun kalian bersurat. Kamu menyapanya: paduka sahabat kita. Kalian bertukar kata, satu demi satu.
+**Narasi adegan 11 (1:37–1:45):** Belasan tahun kalian bersurat. Kamu menyapanya: paduka sahabat kita. Kalian bertukar kata, satu demi satu.
 
 ```
 The viewer is Raja Ali Haji: the hands and forearms in the foreground match the right (late life) first-person hand panel of the Raja Ali Haji reference image.
@@ -316,7 +316,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:45–1:55):** Ia menulis arti kata sesingkat mungkin. Kamusmu sendiri, Kitab Pengetahuan Bahasa, kamu tulis panjang, dengan contoh dan nasihat budi. Tahun 1870, kamu masih menulis bab huruf kaf.
+**Narasi adegan 12 (1:45–1:55):** Ia menulis arti kata sesingkat mungkin. Kamusmu sendiri, Kitab Pengetahuan Bahasa, kamu tulis panjang, dengan contoh dan nasihat budi. Tahun 1870, kamu masih menulis bab huruf kaf.
 
 ```
 Medium shot at eye level at night in the same study in Tanjungpinang, lit by an oil lamp with a glass chimney.
@@ -329,7 +329,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:55–2:07):** Suratmu juga bercerita tentang anak demam dan uang menipis. Surat terakhirmu yang dikenal bertanggal 31 Desember 1872. Sesudah itu, tulisanmu tak terdengar lagi.
+**Narasi adegan 13 (1:55–2:07):** Suratmu juga bercerita tentang anak demam dan uang menipis. Surat terakhirmu yang dikenal bertanggal 31 Desember 1872. Sesudah itu, tulisanmu tak terdengar lagi.
 
 ```
 The viewer is Raja Ali Haji: the hands and forearms in the foreground match the right (late life) first-person hand panel of the Raja Ali Haji reference image.
@@ -345,7 +345,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Sesudahnya
 
-**Adegan 14 · Narasi (2:07–2:18):** Kapan kamu wafat? Tak ada yang tahu pasti... Kamu mencatat begitu banyak kata, tetapi hari kepergianmu luput dicatat.
+**Narasi adegan 14 (2:07–2:18):** Kapan kamu wafat? Tak ada yang tahu pasti... Kamu mencatat begitu banyak kata, tetapi hari kepergianmu luput dicatat.
 
 ```
 Medium shot at eye level of an empty low wooden writing desk at grey-blue dawn in a timber Malay room, no people present.
@@ -357,7 +357,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:18–2:28):** Mei 1873, von de Wall wafat di Riau. Kamusmu yang belum rampung baru dicetak di Singapura, lebih dari setengah abad kemudian.
+**Narasi adegan 15 (2:18–2:28):** Mei 1873, von de Wall wafat di Riau. Kamusmu yang belum rampung baru dicetak di Singapura, lebih dari setengah abad kemudian.
 
 ```
 Medium-wide shot from a slightly low angle inside a small printing shop in Singapore in the late 1920s, morning light slanting through tall shuttered windows.
@@ -370,7 +370,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:28–2:38):** Kini, dua belas pasalmu tertulis di dinding kompleks makammu. Bahasa yang kamu rawat menjadi salah satu akar bahasa Indonesia.
+**Narasi adegan 16 (2:28–2:38):** Kini, dua belas pasalmu tertulis di dinding kompleks makammu. Bahasa yang kamu rawat menjadi salah satu akar bahasa Indonesia.
 
 ```
 Medium-wide shot at eye level in the present day on Penyengat Island, bright mid-morning, inside a royal tomb complex with plastered walls lined with framed panels of inscribed verse in neat illegible script, a carved stone grave beside them and frangipani trees outside.
@@ -382,7 +382,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:38–2:47):** Kuncinya sudah kamu tulis di pasal kelima. Jika hendak mengenal orang berbangsa... lihat kepada budi dan bahasa.
+**Narasi adegan 17 (2:38–2:47):** Kuncinya sudah kamu tulis di pasal kelima. Jika hendak mengenal orang berbangsa... lihat kepada budi dan bahasa.
 
 ```
 The viewer is Raja Ali Haji: the hands and forearms in the foreground match the middle (1847) first-person hand panel of the Raja Ali Haji reference image.
@@ -484,9 +484,9 @@ Karakter: 573
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Pelita | 1 | 0:40 | Khidmat, intim, malam pulau |
-| 2 · Perjalanan ilmu | 2–3 | 1:05 | Takjub lalu berwibawa, sedikit tegang di akhir |
-| 3 · Surat dan kenangan | 4–5 | 1:25 | Akrab, murung, hening, lalu hangat |
+| 1: Pelita | 1 | 0:40 | Khidmat, intim, malam pulau |
+| 2: Perjalanan ilmu | 2–3 | 1:05 | Takjub lalu berwibawa, sedikit tegang di akhir |
+| 3: Surat dan kenangan | 4–5 | 1:25 | Akrab, murung, hening, lalu hangat |
 
 Pengaturan: Custom, Instrumental. Crossfade 1–2 detik di pergantian cue; turunkan volume di adegan 14.
 
@@ -794,6 +794,6 @@ Catatan: buku *Di dalam berkekalan persahabatan* (van der Putten & Al Azhar, 199
 
 ## Ide cadangan
 
-- sejarah · Riau-Lingga · POV Hermann von de Wall, pegawai Prusia yang ditugasi pemerintah kolonial menyusun kamus bahasa yang belum ia kuasai, lalu menemukan guru dan sahabat di Penyengat (1856–1873). Hook: "Kamu ditugasi menyusun kamus bahasa yang belum kamu kuasai, dan gurumu cucu musuh Belanda."
-- sejarah · Riau-Lingga · POV Raja Ismail, juru tulis yang menyalin kamus dan Sejarah Melayu untuk Raja Ali Haji dan von de Wall (1870), alur satu musim penyalinan. Hook: "Kamu menyalin kata demi kata kamus yang penulisnya mungkin tak sempat menyelesaikan."
-- sejarah · Riau-Lingga · Alur rentang hidup kronologis Raja Ali Haji 1828–1873 (ditolak untuk video ini karena hook pembuka lemah dan visual menulis berulang; cocok untuk seri dua part). Hook: "Kamu berangkat haji di usia sembilan belas, dan pulang membawa bahasa untuk menasihati raja."
+- sejarah, Riau-Lingga, POV Hermann von de Wall, pegawai Prusia yang ditugasi pemerintah kolonial menyusun kamus bahasa yang belum ia kuasai, lalu menemukan guru dan sahabat di Penyengat (1856–1873). Hook: "Kamu ditugasi menyusun kamus bahasa yang belum kamu kuasai, dan gurumu cucu musuh Belanda."
+- sejarah, Riau-Lingga, POV Raja Ismail, juru tulis yang menyalin kamus dan Sejarah Melayu untuk Raja Ali Haji dan von de Wall (1870), alur satu musim penyalinan. Hook: "Kamu menyalin kata demi kata kamus yang penulisnya mungkin tak sempat menyelesaikan."
+- sejarah, Riau-Lingga, Alur rentang hidup kronologis Raja Ali Haji 1828–1873 (ditolak untuk video ini karena hook pembuka lemah dan visual menulis berulang; cocok untuk seri dua part). Hook: "Kamu berangkat haji di usia sembilan belas, dan pulang membawa bahasa untuk menasihati raja."

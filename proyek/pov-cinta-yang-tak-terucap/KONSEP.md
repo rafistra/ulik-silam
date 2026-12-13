@@ -1,6 +1,6 @@
 # Konsep Video POV: Tetangga di Kamar Sebelah
 
-Nov 8, 2026 · @Rafi
+Nov 8, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -23,7 +23,7 @@ Kisah rekaan berlatar Jakarta 1985–1986: dua tetangga kamar sewaan mendapati p
 | Premis | Kamu dan perempuan di kamar sebelah ditinggalkan dengan cara yang sama, dan memilih untuk tidak membalasnya. |
 | Benang merah | Yang tak pernah diucapkan: janji "tidak seperti mereka", karcis kedua, bab terakhir yang tak dikirim. |
 | Asumsi | Kamar sewaan di Sawah Besar; induk semang Bu Hasnah; pasangan kedua tokoh tak pernah tampak wajahnya; perselingkuhan dibuktikan lewat petunjuk (korek api hotel di Puncak, kepergian di akhir pekan yang sama); pekerjaan baru di Surabaya; epilog tiga tahun kemudian; durasi 3:00 dipertahankan, lagu sengaja habis sebelum epilog; aplikasi tidak mengulang lagu dari awal (dicek Rafi sebelum unggah). |
-| Versi | v3 · 2026-11-08 |
+| Versi | v3, 2026-11-08 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -72,13 +72,13 @@ Varian busana Ratna (disebut lengkap di setiap prompt):
 
 ### Tangan baku "kamu"
 
-**Tangan baku · Babak 1–5**
+**Tangan baku babak 1–5**
 
 ```
 warm light-brown male hands with slim fingers and short clean nails, a faint blue ink stain on the right middle finger, a thin gold wedding band on the right ring finger, a steel wristwatch with a brown leather strap on the left wrist, pale blue cotton shirt sleeves rolled to mid-forearm
 ```
 
-**Tangan baku · Babak 6**
+**Tangan baku babak 6**
 
 ```
 warm light-brown male hands with slim fingers and short clean nails, a faint blue ink stain on the right middle finger, a thin gold wedding band on the right ring finger, a steel wristwatch with a brown leather strap on the left wrist, worn off-white cotton shirt sleeves rolled to mid-forearm
@@ -162,7 +162,7 @@ Buat dua lembar karakter dulu dalam satu percakapan Gemini, lalu unggah lembar t
 
 ### Lembar karakter
 
-**Lembar karakter · Wartawan**
+**Lembar karakter: Wartawan**
 
 ```
 Character reference sheet of Wartawan.
@@ -175,7 +175,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Ratna**
+**Lembar karakter: Ratna**
 
 ```
 Character reference sheet of Ratna.
@@ -190,7 +190,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Kamar sebelah
 
-**Adegan 1 · Narasi (0:01–0:11):** Kamu dan perempuan itu pindah ke rumah ini pada hari yang sama. Kalian juga akan ditinggalkan dengan cara yang sama.
+**Narasi adegan 1 (0:01–0:11):** Kamu dan perempuan itu pindah ke rumah ini pada hari yang sama. Kalian juga akan ditinggalkan dengan cara yang sama.
 
 ```
 The viewer is Wartawan: the hands and forearms in the foreground match the first-person panel of the Wartawan reference image.
@@ -205,7 +205,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:11–0:20):** Kamu wartawan Sinar Harapan. Ratna, tetanggamu, sekretaris di kantor pelayaran. Istrimu dan suaminya sama-sama jarang di rumah.
+**Narasi adegan 2 (0:11–0:20):** Kamu wartawan Sinar Harapan. Ratna, tetanggamu, sekretaris di kantor pelayaran. Istrimu dan suaminya sama-sama jarang di rumah.
 
 ```
 Same character as the Ratna reference image.
@@ -221,7 +221,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Korek api
 
-**Adegan 3 · Narasi (0:20–0:30):** Setiap malam, kalian makan sendiri-sendiri. Kalian sering berpapasan di gang. Ia selalu membawa rantang untuk satu orang.
+**Narasi adegan 3 (0:20–0:30):** Setiap malam, kalian makan sendiri-sendiri. Kalian sering berpapasan di gang. Ia selalu membawa rantang untuk satu orang.
 
 ```
 The viewer is Wartawan: the hands and forearms in the foreground match the first-person panel of the Wartawan reference image.
@@ -237,7 +237,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:30–0:39):** Istrimu tidak merokok. Tapi sebuah korek api jatuh dari tasnya pagi itu. Bergambar sebuah hotel di Puncak.
+**Narasi adegan 4 (0:30–0:39):** Istrimu tidak merokok. Tapi sebuah korek api jatuh dari tasnya pagi itu. Bergambar sebuah hotel di Puncak.
 
 ```
 The viewer is Wartawan: the hands and forearms in the foreground match the first-person panel of the Wartawan reference image.
@@ -250,7 +250,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:50):** Dua hari kemudian, korek yang sama ada di meja suami Ratna. Akhir pekan itu, istrimu pamit ke Bandung. Suaminya, ke luar kota.
+**Narasi adegan 5 (0:39–0:50):** Dua hari kemudian, korek yang sama ada di meja suami Ratna. Akhir pekan itu, istrimu pamit ke Bandung. Suaminya, ke luar kota.
 
 ```
 Same character as the Ratna reference image.
@@ -264,7 +264,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:50–0:58):** Ratna menaruh korek yang sama di samping korekmu. Teh kalian dingin, tak tersentuh.
+**Narasi adegan 6 (0:50–0:58):** Ratna menaruh korek yang sama di samping korekmu. Teh kalian dingin, tak tersentuh.
 
 ```
 The viewer is Wartawan: the hands and forearms in the foreground match the first-person panel of the Wartawan reference image.
@@ -282,7 +282,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Latihan
 
-**Adegan 7 · Narasi (0:58–1:09):** Kalian ingin tahu, bagaimana mereka memulainya. Maka kalian memerankannya. Kamu menjadi suaminya. Ia menjadi istrimu. Lalu ia berhenti di tengah kalimat...
+**Narasi adegan 7 (0:58–1:09):** Kalian ingin tahu, bagaimana mereka memulainya. Maka kalian memerankannya. Kamu menjadi suaminya. Ia menjadi istrimu. Lalu ia berhenti di tengah kalimat...
 
 ```
 The viewer is Wartawan: the hands and forearms in the foreground match the first-person panel of the Wartawan reference image.
@@ -297,7 +297,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:09–1:21):** Ia memintamu berpura-pura menjadi suaminya, untuk berlatih bertanya. Kamu menjawab: ya, ada perempuan lain. Hanya latihan. Tapi ia menangis sungguhan.
+**Narasi adegan 8 (1:09–1:21):** Ia memintamu berpura-pura menjadi suaminya, untuk berlatih bertanya. Kamu menjawab: ya, ada perempuan lain. Hanya latihan. Tapi ia menangis sungguhan.
 
 ```
 The viewer is Wartawan: the hands and forearms in the foreground match the first-person panel of the Wartawan reference image.
@@ -312,7 +312,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:21–1:30):** Malam itu, di tangga, kalian berjanji. Apa pun yang terjadi... kalian tidak akan menjadi seperti mereka.
+**Narasi adegan 9 (1:21–1:30):** Malam itu, di tangga, kalian berjanji. Apa pun yang terjadi... kalian tidak akan menjadi seperti mereka.
 
 ```
 Same character as the Ratna reference image.
@@ -329,7 +329,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Cerita bersambung
 
-**Adegan 10 · Narasi (1:30–1:39):** Kamu mulai menulis cerita bersambung untuk koranmu. Ratna pembaca pertamanya. Ia mencoret kalimat yang terlalu manis, dan kamu membiarkannya.
+**Narasi adegan 10 (1:30–1:39):** Kamu mulai menulis cerita bersambung untuk koranmu. Ratna pembaca pertamanya. Ia mencoret kalimat yang terlalu manis, dan kamu membiarkannya.
 
 ```
 The viewer is Wartawan: the hands and forearms in the foreground match the first-person panel of the Wartawan reference image.
@@ -344,7 +344,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:39–1:48):** Kamu membawa payung, satu untuk berdua. Ia menolak berjalan di bawahnya. Orang-orang bisa melihat.
+**Narasi adegan 11 (1:39–1:48):** Kamu membawa payung, satu untuk berdua. Ia menolak berjalan di bawahnya. Orang-orang bisa melihat.
 
 ```
 Same character as the Ratna reference image.
@@ -360,7 +360,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:48–1:58):** Bu Hasnah mulai bertanya kenapa lampu kamarmu menyala sampai larut. Ratna memintamu berhenti menunggunya di gang. Kamu menurut.
+**Narasi adegan 12 (1:48–1:58):** Bu Hasnah mulai bertanya kenapa lampu kamarmu menyala sampai larut. Ratna memintamu berhenti menunggunya di gang. Kamu menurut.
 
 ```
 Same character as the Ratna reference image.
@@ -377,7 +377,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Oktober 1986
 
-**Adegan 13 · Narasi (1:58–2:06):** Oktober 1986. Pemerintah mencabut izin terbit Sinar Harapan. Ruang redaksi mendadak sunyi, dan ceritamu kehilangan rumahnya.
+**Narasi adegan 13 (1:58–2:06):** Oktober 1986. Pemerintah mencabut izin terbit Sinar Harapan. Ruang redaksi mendadak sunyi, dan ceritamu kehilangan rumahnya.
 
 ```
 The viewer is Wartawan: the hands and forearms in the foreground match the first-person panel of the Wartawan reference image.
@@ -391,7 +391,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:06–2:16):** Kamu mendapat pekerjaan di Surabaya. Di bawah pintunya, kamu menyelipkan secarik kertas: jam keberangkatan keretamu. Karcis kedua ada di saku kemejamu.
+**Narasi adegan 14 (2:06–2:16):** Kamu mendapat pekerjaan di Surabaya. Di bawah pintunya, kamu menyelipkan secarik kertas: jam keberangkatan keretamu. Karcis kedua ada di saku kemejamu.
 
 ```
 The viewer is Wartawan: the hands and forearms in the foreground match the first-person panel of the Wartawan reference image.
@@ -404,7 +404,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:16–2:27):** Kamu menunggu sampai peluit terakhir... Ia tidak datang. Atau datang, setelah kereta pergi. Kamu tak pernah tahu.
+**Narasi adegan 15 (2:16–2:27):** Kamu menunggu sampai peluit terakhir... Ia tidak datang. Atau datang, setelah kereta pergi. Kamu tak pernah tahu.
 
 ```
 Same character as the Wartawan reference image.
@@ -420,7 +420,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Bab terakhir
 
-**Adegan 16 · Narasi (2:27–2:38):** Kamu menuliskan kisah kalian sebagai cerita bersambung. Pembaca menunggu akhirnya. Tapi bab terakhir itu... tak pernah kamu kirim ke redaksi.
+**Narasi adegan 16 (2:27–2:38):** Kamu menuliskan kisah kalian sebagai cerita bersambung. Pembaca menunggu akhirnya. Tapi bab terakhir itu... tak pernah kamu kirim ke redaksi.
 
 ```
 The viewer is Wartawan: the hands and forearms in the foreground match the first-person panel of the Wartawan reference image.
@@ -532,7 +532,7 @@ Tidak ada musik yang dibuat di Suno. Video dirender tanpa musik; Yumeji's Theme 
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Yumeji's Theme (dipasang di aplikasi) | 1–5 | 2:30 | Waltz gesek yang lambat dan berulang; habis saat kereta pergi |
+| 1: Yumeji's Theme (dipasang di aplikasi) | 1–5 | 2:30 | Waltz gesek yang lambat dan berulang; habis saat kereta pergi |
 
 **Cue 1**
 

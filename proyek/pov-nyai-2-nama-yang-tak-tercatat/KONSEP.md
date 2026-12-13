@@ -1,6 +1,6 @@
 # Konsep Video POV: Kamu Seorang Nyai (Part 2: Nama yang Tak Tercatat)
 
-Oct 24, 2026 · @Rafi
+Oct 24, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -21,7 +21,7 @@ Setelah Tuan wafat, keluarganya mengambil anakmu; bertahun-tahun kemudian kamu b
 | Benang merah | Tembang yang dilarang, lalu tak dikenali lagi |
 | Seri | Part 2 dari 2; lanjutan pov-nyai-1-surat-pengakuan |
 | Asumsi | Epilog di pagar rumah keluarga wali, mengikuti kisah nenek Reggie Baay; kekerasan fisik tertahan (genggaman dihentak, didorong jatuh) tanpa luka; "kamu" dewasa; tanpa pembuka nyala, kartu Ulikan 3,5 detik |
-| Versi | v1 · 2026-10-24 |
+| Versi | v1, 2026-10-24 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -52,13 +52,13 @@ Anak Besar, the same Javanese-Dutch boy at about eight years old, now raised in 
 
 ### Tangan dan lengan "kamu" (bidikan A)
 
-**Tangan baku · Babak 1–3** (adegan 3 dan 7; sama dengan panel tangan di lembar Nyai)
+**Tangan baku babak 1–3** (adegan 3 dan 7; sama dengan panel tangan di lembar Nyai)
 
 ```
 Slim hands with warm brown skin, smoother now, short clean nails; forearms covered by long white cotton kebaya sleeves edged at the cuff with fine white European lace; one thin plain gold bangle on the left wrist.
 ```
 
-**Tangan baku · Babak 4** (adegan 11)
+**Tangan baku babak 4** (adegan 11)
 
 ```
 Thinner hands with warm brown skin, dry knuckles and short uneven nails, no jewelry; forearms covered by the frayed sleeves of a faded greyish cotton kebaya with the lace torn away at the cuffs.
@@ -131,7 +131,7 @@ Lembar Nyai, Tuan, dan Anak sama persis dengan Part 1; pakai ulang gambar yang s
 
 ### Lembar karakter
 
-**Lembar karakter · Nyai**
+**Lembar karakter: Nyai**
 
 ```
 Character reference sheet of Nyai.
@@ -144,7 +144,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Tuan**
+**Lembar karakter: Tuan**
 
 ```
 Character reference sheet of Tuan.
@@ -157,7 +157,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Anak**
+**Lembar karakter: Anak**
 
 ```
 Character reference sheet of Anak.
@@ -170,7 +170,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Anak Besar**
+**Lembar karakter: Anak Besar**
 
 ```
 Character reference sheet of Anak Besar.
@@ -185,7 +185,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Harga sebuah nama
 
-**Adegan 1 · Narasi (0:00–0:08):** Anakmu kini orang Eropa. Kamu sendiri yang memohon tanda tangan itu. Dan pelan-pelan, kamu mulai paham harganya.
+**Narasi adegan 1 (0:00–0:08):** Anakmu kini orang Eropa. Kamu sendiri yang memohon tanda tangan itu. Dan pelan-pelan, kamu mulai paham harganya.
 
 ```
 Same character as the Nyai reference image.
@@ -200,7 +200,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:18):** Suatu sore, Tuan mendengarmu menembang dalam bahasa Jawa. Anak ini hanya boleh mendengar bahasa Belanda, katanya. Tembangmu harus berhenti.
+**Narasi adegan 2 (0:08–0:18):** Suatu sore, Tuan mendengarmu menembang dalam bahasa Jawa. Anak ini hanya boleh mendengar bahasa Belanda, katanya. Tembangmu harus berhenti.
 
 ```
 Same character as the Nyai reference image.
@@ -215,7 +215,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:27):** Ia diajari memanggilmu dengan namamu saja, seperti memanggil pembantu. Dan dia menurut, karena dia anak yang baik.
+**Narasi adegan 3 (0:18–0:27):** Ia diajari memanggilmu dengan namamu saja, seperti memanggil pembantu. Dan dia menurut, karena dia anak yang baik.
 
 ```
 The viewer is Nyai: the hands and forearms in the foreground match the first-person panel of the Nyai reference image.
@@ -233,7 +233,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Surat-surat di meja
 
-**Adegan 4 · Narasi (0:27–0:37):** Lalu Tuan jatuh sakit. Kamu yang mengompres dahinya, siang dan malam. Tapi tak satu pun surat di mejanya menyebut namamu.
+**Narasi adegan 4 (0:27–0:37):** Lalu Tuan jatuh sakit. Kamu yang mengompres dahinya, siang dan malam. Tapi tak satu pun surat di mejanya menyebut namamu.
 
 ```
 Same character as the Nyai reference image.
@@ -247,7 +247,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:37–0:46):** Di pemakaman, kamu berdiri paling belakang. Orang-orang Eropa menyalami kerabatnya, bukan kamu. Bagi mereka, kamu tak pernah ada.
+**Narasi adegan 5 (0:37–0:46):** Di pemakaman, kamu berdiri paling belakang. Orang-orang Eropa menyalami kerabatnya, bukan kamu. Bagi mereka, kamu tak pernah ada.
 
 ```
 Same character as the Nyai reference image.
@@ -261,7 +261,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:46–0:56):** Seminggu kemudian, kerabat Tuan datang membawa surat. Di mata hukum, anakmu milik keluarga ayahnya. Kamu tidak punya hak asuh.
+**Narasi adegan 6 (0:46–0:56):** Seminggu kemudian, kerabat Tuan datang membawa surat. Di mata hukum, anakmu milik keluarga ayahnya. Kamu tidak punya hak asuh.
 
 ```
 Same character as the Nyai reference image.
@@ -277,7 +277,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Diambil
 
-**Adegan 7 · Narasi (0:56–1:04):** Kamu menggenggam tangan anakmu. Sebuah tangan menghentak genggamanmu sampai lepas. Anakmu menjerit memanggil namamu. Bukan Ibu.
+**Narasi adegan 7 (0:56–1:04):** Kamu menggenggam tangan anakmu. Sebuah tangan menghentak genggamanmu sampai lepas. Anakmu menjerit memanggil namamu. Bukan Ibu.
 
 ```
 The viewer is Nyai: the hands and forearms in the foreground match the first-person panel of the Nyai reference image.
@@ -292,7 +292,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:04–1:12):** Kamu didorong mundur sampai terjatuh di anak tangga. Pintu kereta ditutup. Rodanya menjauh di jalan kerikil.
+**Narasi adegan 8 (1:04–1:12):** Kamu didorong mundur sampai terjatuh di anak tangga. Pintu kereta ditutup. Rodanya menjauh di jalan kerikil.
 
 ```
 Same character as the Nyai reference image.
@@ -306,7 +306,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:12–1:22):** Sore itu juga, kamu disuruh pergi. Kamu keluar lewat jalan yang sama seperti dulu kamu datang, hanya membawa sebuntel kain.
+**Narasi adegan 9 (1:12–1:22):** Sore itu juga, kamu disuruh pergi. Kamu keluar lewat jalan yang sama seperti dulu kamu datang, hanya membawa sebuntel kain.
 
 ```
 Same character as the Nyai reference image.
@@ -321,7 +321,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Pagar
 
-**Adegan 10 · Narasi (1:22–1:32):** Beberapa tahun kemudian, kamu berdiri di depan pagar sebuah rumah besar. Di halaman, anakmu bermain dengan sepatu barunya.
+**Narasi adegan 10 (1:22–1:32):** Beberapa tahun kemudian, kamu berdiri di depan pagar sebuah rumah besar. Di halaman, anakmu bermain dengan sepatu barunya.
 
 ```
 Same character as the Nyai reference image, now thinner, in a faded greyish cotton kebaya with the lace torn away and a worn brown kain, no jewelry.
@@ -335,7 +335,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:32–1:39):** Kamu menggumamkan tembang itu... Dia menoleh sebentar. Dia tidak mengenalinya.
+**Narasi adegan 11 (1:32–1:39):** Kamu menggumamkan tembang itu... Dia menoleh sebentar. Dia tidak mengenalinya.
 
 ```
 The viewer is Nyai: the hands and forearms in the foreground match the first-person panel of the Nyai reference image, but thinner, without the bangle and with the worn sleeves described below.
@@ -350,7 +350,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:39–1:51):** Pembantu rumah itu mengusirmu, lagi dan lagi. Anakmu tumbuh tanpa pernah tahu siapa ibunya. Di semua kertas tentang hidupnya, namamu tidak pernah ada.
+**Narasi adegan 12 (1:39–1:51):** Pembantu rumah itu mengusirmu, lagi dan lagi. Anakmu tumbuh tanpa pernah tahu siapa ibunya. Di semua kertas tentang hidupnya, namamu tidak pernah ada.
 
 ```
 Same character as the Nyai reference image, now thinner, in a faded greyish cotton kebaya with the lace torn away and a worn brown kain, no jewelry.
@@ -435,9 +435,9 @@ Karakter: 418
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Tembang yang putus | 1–2 | 1:05 | Canggung, lalu berduka |
-| 2 · Diambil | 3 | 0:35 | Tegang, panik, lalu hampa |
-| 3 · Pagar | 4 | 0:35 | Sepi, getir |
+| 1: Tembang yang putus | 1–2 | 1:05 | Canggung, lalu berduka |
+| 2: Diambil | 3 | 0:35 | Tegang, panik, lalu hampa |
+| 3: Pagar | 4 | 0:35 | Sepi, getir |
 
 Pengaturan Suno: Custom, Instrumental. Buat 2–4 variasi per cue, crossfade 1–2 detik di pergantian babak, turunkan musik di adegan 11 lewat volume di editor. Cek lisensi paket Suno sebelum monetisasi.
 

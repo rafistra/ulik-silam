@@ -551,7 +551,11 @@ export const PetaRute: React.FC<{
           ))}
         {/* catatan kecil dan atribusi, di atas zona subtitle */}
         <text x={ZONA.kiri} y={H - ZONA.bawah - 200} style={{ fontFamily: HURUF.sans, fontWeight: 500, fontSize: 24, paintOrder: 'stroke', stroke: WARNA.latar, strokeWidth: 5 }} fill={WARNA.tintaRedup}>
-          {[...catatan, dasar!.atribusiOsm ? '© OpenStreetMap contributors' : ''].filter(Boolean).join(' · ')}
+          {[...catatan, dasar!.atribusiOsm ? '© OpenStreetMap contributors' : ''].filter(Boolean).map((c, i) => (
+            <tspan key={c} x={ZONA.kiri} dy={i ? 32 : 0}>
+              {c}
+            </tspan>
+          ))}
         </text>
       </svg>
     </AbsoluteFill>

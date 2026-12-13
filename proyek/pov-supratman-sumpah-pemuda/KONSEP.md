@@ -1,6 +1,6 @@
 # Konsep Video POV: Supratman di Malam Sumpah Pemuda
 
-Oct 19, 2026 · @Rafi
+Oct 19, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -24,7 +24,7 @@ W.R. Supratman membawa lagu untuk bangsa yang belum ada ke malam penutupan Kongr
 | Target tayang | 28 Oktober 2026 (Hari Sumpah Pemuda) |
 | Asumsi | Nada tegang lalu getir; agen polisi tanpa nama; Yamin hanya cameo; interogasi oleh agen yang sama ditandai dramatisasi; melodi dan lirik Indonesia Raya tidak dipakai di audio |
 | Dipilih karena | Gabungan opsi Supratman dan agen polisi dari brainstorming: hook langsung dipahami, momen hening alami (biola tanpa kata), tokoh berulang sedikit, dan penutup tujuh tahun yang kuat |
-| Versi | v3 · 2026-10-22 |
+| Versi | v3, 2026-10-22 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -71,8 +71,8 @@ A fictional Dutch agent of the colonial political intelligence service, a Europe
 
 Disalin persis ke setiap prompt bidikan A dan ke panel tangan di lembar Supratman.
 
-- **Tangan baku · Babak 1–4:** slender light brown hands with long fingers, short clean nails and faint calluses on the left fingertips from violin strings; the dark brown cotton jacket sleeve ends at the wrist with about one centimetre of white shirt cuff showing; no rings, no watch, no bracelets
-- **Tangan baku · Babak 5:** thin, bony light brown hands with long fingers, prominent knuckles, short nails and faint calluses on the left fingertips; a loose plain white cotton shirt sleeve, slightly frayed at the cuff; no rings, no watch, no bracelets
+- **Tangan baku babak 1–4:** slender light brown hands with long fingers, short clean nails and faint calluses on the left fingertips from violin strings; the dark brown cotton jacket sleeve ends at the wrist with about one centimetre of white shirt cuff showing; no rings, no watch, no bracelets
+- **Tangan baku babak 5:** thin, bony light brown hands with long fingers, prominent knuckles, short nails and faint calluses on the left fingertips; a loose plain white cotton shirt sleeve, slightly frayed at the cuff; no rings, no watch, no bracelets
 
 Panel tangan di lembar Supratman memakai varian babak 1–4; prompt adegan 14 menyebut perubahannya (sepuluh tahun lebih tua, lebih kurus, lengan kemeja putih).
 
@@ -187,7 +187,7 @@ Cara pakai:
 
 ### Lembar karakter
 
-**Lembar karakter · Supratman**
+**Lembar karakter: Supratman**
 
 ```
 Character reference sheet of Supratman.
@@ -202,7 +202,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Soegondo**
+**Lembar karakter: Soegondo**
 
 ```
 Character reference sheet of Soegondo.
@@ -216,7 +216,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Agen polisi**
+**Lembar karakter: Agen polisi**
 
 ```
 Character reference sheet of Agen polisi.
@@ -232,7 +232,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Kotak biola
 
-**Adegan 1 · Narasi (0:00–0:09):** Kamu menulis lagu untuk bangsa yang belum ada. Malam ini, satu kata di dalamnya bisa membubarkan kongres ini.
+**Narasi adegan 1 (0:00–0:09):** Kamu menulis lagu untuk bangsa yang belum ada. Malam ini, satu kata di dalamnya bisa membubarkan kongres ini.
 
 ```
 The viewer is Supratman: the hands and forearms in the foreground match the first-person panel of the Supratman reference image.
@@ -246,7 +246,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:17):** Kamu datang sebagai wartawan Sin Po, membawa biolamu. Di sudut ruangan, seorang agen polisi mencatat setiap kata.
+**Narasi adegan 2 (0:09–0:17):** Kamu datang sebagai wartawan Sin Po, membawa biolamu. Di sudut ruangan, seorang agen polisi mencatat setiap kata.
 
 ```
 Same character as the Supratman reference image. Same character as the Agen polisi reference image.
@@ -261,7 +261,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:28):** Sejak kongres dibuka, kata "merdeka" terlarang di sini. Seorang pembicara berharap negeri ini sejajar dengan Inggris dan Belanda. Polisi langsung menghentikannya.
+**Narasi adegan 3 (0:17–0:28):** Sejak kongres dibuka, kata "merdeka" terlarang di sini. Seorang pembicara berharap negeri ini sejajar dengan Inggris dan Belanda. Polisi langsung menghentikannya.
 
 ```
 Medium shot from a low angle near the front row of the lamp-lit meeting room at night, a dark wall and a hanging lamp above.
@@ -277,7 +277,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Satu kata
 
-**Adegan 4 · Narasi (0:28–0:37):** Kamu membuka partitur lagumu, Indonesia, di atas pangkuan. Di refreinnya, satu kata tertulis berulang kali. Merdeka, merdeka.
+**Narasi adegan 4 (0:28–0:37):** Kamu membuka partitur lagumu, Indonesia, di atas pangkuan. Di refreinnya, satu kata tertulis berulang kali. Merdeka, merdeka.
 
 ```
 The viewer is Supratman: the hands and forearms in the foreground match the first-person panel of the Supratman reference image.
@@ -291,7 +291,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:37–0:45):** Kamu menghadap Soegondo, ketua kongres, dan menyerahkan liriknya. Ia membaca pelan, lalu melirik barisan pejabat Belanda.
+**Narasi adegan 5 (0:37–0:45):** Kamu menghadap Soegondo, ketua kongres, dan menyerahkan liriknya. Ia membaca pelan, lalu melirik barisan pejabat Belanda.
 
 ```
 Same character as the Supratman reference image. Same character as the Soegondo reference image.
@@ -306,7 +306,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:45–0:53):** Soegondo menggeleng. Kata itu terlalu berbahaya di depan mereka. Lagumu boleh dimainkan, tapi tidak boleh dinyanyikan.
+**Narasi adegan 6 (0:45–0:53):** Soegondo menggeleng. Kata itu terlalu berbahaya di depan mereka. Lagumu boleh dimainkan, tapi tidak boleh dinyanyikan.
 
 ```
 Same character as the Soegondo reference image. The viewer is Supratman: the hands and forearms in the foreground match the first-person panel of the Supratman reference image.
@@ -322,7 +322,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Tanpa kata
 
-**Adegan 7 · Narasi (0:53–1:01):** Kamu maju, memberi hormat. Semua mata tertuju padamu. Biola di bahu, tanpa satu kata pun.
+**Narasi adegan 7 (0:53–1:01):** Kamu maju, memberi hormat. Semua mata tertuju padamu. Biola di bahu, tanpa satu kata pun.
 
 ```
 Same character as the Supratman reference image.
@@ -336,7 +336,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:01–1:10):** Kamu menarik napas. Untuk pertama kalinya, lagumu akan terdengar... Busurmu menyentuh senar.
+**Narasi adegan 8 (1:01–1:10):** Kamu menarik napas. Untuk pertama kalinya, lagumu akan terdengar... Busurmu menyentuh senar.
 
 ```
 The viewer is Supratman: the hands and forearms in the foreground match the first-person panel of the Supratman reference image.
@@ -350,7 +350,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:10–1:18):** Seisi ruangan terpaku. Agen polisi berhenti menulis. Tak ada satu kata pun yang bisa ia catat.
+**Narasi adegan 9 (1:10–1:18):** Seisi ruangan terpaku. Agen polisi berhenti menulis. Tak ada satu kata pun yang bisa ia catat.
 
 ```
 Same character as the Agen polisi reference image.
@@ -364,7 +364,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:18–1:28):** Lalu Soegondo membacakan kertas tulisan Yamin. Satu tanah air, satu bangsa, bahasa persatuan. Kata-kata yang boleh diucapkan malam itu.
+**Narasi adegan 10 (1:18–1:28):** Lalu Soegondo membacakan kertas tulisan Yamin. Satu tanah air, satu bangsa, bahasa persatuan. Kata-kata yang boleh diucapkan malam itu.
 
 ```
 Same character as the Soegondo reference image.
@@ -380,7 +380,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Lagu yang diburu
 
-**Adegan 11 · Narasi (1:28–1:36):** Tak sampai dua minggu kemudian, Sin Po memuat lirik dan partitur lagumu. Kini siapa saja bisa membacanya.
+**Narasi adegan 11 (1:28–1:36):** Tak sampai dua minggu kemudian, Sin Po memuat lirik dan partitur lagumu. Kini siapa saja bisa membacanya.
 
 ```
 The viewer is Supratman: the hands and forearms in the foreground match the first-person panel of the Supratman reference image.
@@ -394,7 +394,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:36–1:46):** Lagumu dilarang. Polisi rahasia memeriksamu. Wajah di seberang meja terasa tak asing. Kamu bilang, kata aslinya mulia, bukan merdeka.
+**Narasi adegan 12 (1:36–1:46):** Lagumu dilarang. Polisi rahasia memeriksamu. Wajah di seberang meja terasa tak asing. Kamu bilang, kata aslinya mulia, bukan merdeka.
 
 ```
 Same character as the Supratman reference image. Same character as the Agen polisi reference image.
@@ -408,7 +408,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:46–1:55):** Delapan tahun kemudian, lagu barumu di radio dianggap memuji Jepang. Kamu ditangkap. Dibebaskan, tapi tubuhmu sudah lelah.
+**Narasi adegan 13 (1:46–1:55):** Delapan tahun kemudian, lagu barumu di radio dianggap memuji Jepang. Kamu ditangkap. Dibebaskan, tapi tubuhmu sudah lelah.
 
 ```
 Same character as the Supratman reference image.
@@ -424,7 +424,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Tujuh tahun
 
-**Adegan 14 · Narasi (1:55–2:03):** Sepuluh hari kemudian, kamu wafat di Surabaya. Usiamu 35 tahun. Biolamu diam di meja. Indonesia belum merdeka.
+**Narasi adegan 14 (1:55–2:03):** Sepuluh hari kemudian, kamu wafat di Surabaya. Usiamu 35 tahun. Biolamu diam di meja. Indonesia belum merdeka.
 
 ```
 The viewer is Supratman: the hands and forearms in the foreground match the first-person panel of the Supratman reference image, but ten years older and thinner, with a loose white cotton shirt sleeve instead of the jacket.
@@ -438,7 +438,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:03–2:13):** Tepat tujuh tahun kemudian, merah putih berkibar di Pegangsaan Timur 56, dan orang-orang menyanyikan lagumu. Kali ini, dengan kata-katanya.
+**Narasi adegan 15 (2:03–2:13):** Tepat tujuh tahun kemudian, merah putih berkibar di Pegangsaan Timur 56, dan orang-orang menyanyikan lagumu. Kali ini, dengan kata-katanya.
 
 ```
 Wide shot from a slightly low angle in the front yard of the house at Pegangsaan Timur 56, Jakarta, on the morning of 17 August 1945: a red and white flag flies from a simple bamboo pole planted a few steps from the terrace, warm low morning sun, long soft shadows, bright open sky above.
@@ -537,9 +537,9 @@ Karakter: 314
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Ruang yang diawasi | 1–2 | 1:00 | Tegang tertahan, malam kolonial yang diawasi |
-| 2 · Busur di atas senar | 3 | 0:40 | Khidmat dan rapuh, turun ke hening di adegan 8 |
-| 3 · Lagu yang diburu | 4–5 | 0:50 | Dingin dan getir, lalu hangat dan lega di adegan 15 |
+| 1: Ruang yang diawasi | 1–2 | 1:00 | Tegang tertahan, malam kolonial yang diawasi |
+| 2: Busur di atas senar | 3 | 0:40 | Khidmat dan rapuh, turun ke hening di adegan 8 |
+| 3: Lagu yang diburu | 4–5 | 0:50 | Dingin dan getir, lalu hangat dan lega di adegan 15 |
 
 Pengaturan Suno: Custom, Instrumental, isi kolom Style of Music di Suno dengan blok di bawah, dan isi Exclude Styles.
 

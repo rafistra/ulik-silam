@@ -1,6 +1,6 @@
 # Konsep Video POV: Gowok di Banyumas
 
-Nov 20, 2026 · @Rafi
+Nov 20, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Seorang gowok, mantan penari ronggeng, dibayar keluarga saudagar untuk menyiapka
 | --- | --- |
 | Judul | POV: Kamu Seorang Gowok di Banyumas |
 | Slug | pov-gowok-banyumas |
-| Versi | v2 · 2026-11-20 |
+| Versi | v2, 2026-11-20 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -39,25 +39,25 @@ Gayanya ilustrasi vektor detail dengan cahaya hangat dari satu sumber (pelita, t
 
 **Tokoh berlembar karakter.** Sarinten ("kamu"; tampil di semua adegan), Darsono (13 adegan), dan Bu Karta (adegan 2, 3, 9, 16). Pak Karta hanya figuran di adegan 2 dan 16.
 
-**Deskripsi baku · Sarinten**
+**Deskripsi baku: Sarinten**
 
 ```
 Sarinten, a 30-year-old Javanese woman from Banyumas, a former ronggeng dancer now working as a gowok. Slender and of medium height, warm medium-brown skin, oval face, softly arched dark brows, calm dark-brown almond-shaped eyes, small straight nose, full lips. Long black hair combed back into a low round bun at the nape, held with a plain dark wooden hairpin. She wears a long-sleeved, hip-length kebaya of plain dark indigo cotton without embroidery, closed at the front with three small brass pins, over a high cream cotton under-bodice; an ankle-length wrapped kain of hand-drawn batik in Banyumas sogan colours, dark brown and black on an aged-cream ground, with a bold lumbon motif (large stylized taro leaves with broad veins); bare feet. A thin plain silver bangle on her left wrist and small gold stud earrings. She carries herself with a dancer's upright, unhurried grace.
 ```
 
-**Deskripsi baku · Darsono**
+**Deskripsi baku: Darsono**
 
 ```
 Darsono, a 20-year-old Javanese man, son of a well-off Banyumas merchant family in the late 1930s. Slim and slightly lanky, light-brown skin of someone who rarely works in the sun, youthful oval face, clean-shaven, thick straight black brows, wide shy dark eyes, short black hair under a headcloth. He wears an iket headcloth of dark brown batik with a small cream dotted pattern, folded and tied flat around the head with the knot at the back; a long-sleeved collarless jacket of hand-woven lurik cotton with thin vertical stripes in muted brown, charcoal and cream, buttoned down the front; an ankle-length wrapped kain of sogan batik, brown and black on cream, with a pring sedapur motif (clusters of upright bamboo stems and leaves); simple dark leather slip-on sandals. No jewelry except a plain silver ring on his right hand. He holds his shoulders slightly hunched and his hands restless.
 ```
 
-**Deskripsi baku · Bu Karta**
+**Deskripsi baku: Bu Karta**
 
 ```
 Bu Karta, a 45-year-old Javanese merchant's wife from Banyumas in the late 1930s. Short and plump, light-brown skin, round face with full cheeks, thin neatly shaped brows, sharp attentive dark eyes, a few grey streaks in black hair worn in a neat low bun with a small gold hairpin. She wears a long-sleeved, hip-length kebaya of fine cream cotton with a narrow hand-made lace edge along the front, fastened with a set of three linked gold brooches; an ankle-length wrapped kain of sogan batik, dark brown and black on cream, with a sekar surya motif (open flowers with petals radiating like sun rays); a plain dark brown selendang over one shoulder; flat leather sandals. Two thin gold bangles on each wrist and gold drop earrings. She carries herself with a composed, dignified stiffness.
 ```
 
-**Tangan baku · Sarinten (semua babak)**
+**Tangan baku: Sarinten (semua babak)**
 
 ```
 Hands and forearms of a 30-year-old Javanese woman: warm medium-brown skin, slender graceful fingers with a dancer's soft curve, short clean nails, faint kitchen calluses on the right palm, a thin plain silver bangle on the left wrist, long sleeves of a plain dark indigo cotton kebaya ending just above the wrists, no rings
@@ -143,7 +143,7 @@ Cara pakai: buat ketiga lembar karakter dulu dan simpan dengan nama tokohnya (`S
 
 ### Lembar karakter
 
-**Lembar karakter · Sarinten**
+**Lembar karakter: Sarinten**
 
 ```
 Character reference sheet of Sarinten.
@@ -156,7 +156,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Darsono**
+**Lembar karakter: Darsono**
 
 ```
 Character reference sheet of Darsono.
@@ -169,7 +169,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Bu Karta**
+**Lembar karakter: Bu Karta**
 
 ```
 Character reference sheet of Bu Karta.
@@ -184,7 +184,7 @@ Aspect ratio: 9:16
 
 ### Babak 1
 
-**Adegan 1 · Narasi (0:00–0:08):** Malam ini, kamu akan mengajari seorang pemuda cara menyentuh perempuan... dan orang tuanya yang membayarmu.
+**Narasi adegan 1 (0:00–0:08):** Malam ini, kamu akan mengajari seorang pemuda cara menyentuh perempuan... dan orang tuanya yang membayarmu.
 
 ```
 The viewer is Sarinten: the hands and forearms in the foreground match the first-person panel of the Sarinten reference image.
@@ -201,7 +201,7 @@ Aspect ratio: 9:16
 
 ### Babak 2
 
-**Adegan 2 · Narasi (0:08–0:18):** Sepasang saudagar mengantar putra mereka ke rumahmu. Lamaran diterima, hari pernikahan sudah ditetapkan. Kini tinggal satu persiapan: kamu.
+**Narasi adegan 2 (0:08–0:18):** Sepasang saudagar mengantar putra mereka ke rumahmu. Lamaran diterima, hari pernikahan sudah ditetapkan. Kini tinggal satu persiapan: kamu.
 
 ```
 Same character as the Sarinten reference image.
@@ -217,7 +217,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:26):** Upahmu uang, ditambah beras dan kelapa. Tapi ada syaratnya. Kalau tugasmu gagal, upah itu harus kembali.
+**Narasi adegan 3 (0:18–0:26):** Upahmu uang, ditambah beras dan kelapa. Tapi ada syaratnya. Kalau tugasmu gagal, upah itu harus kembali.
 
 ```
 The viewer is Sarinten: the hands and forearms in the foreground match the first-person panel of the Sarinten reference image.
@@ -232,7 +232,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:26–0:36):** Dulu kamu penari ronggeng. Kini umurmu tiga puluh. Keluarga berada datang bukan untuk menonton tarianmu, tapi untuk menitipkan anak mereka.
+**Narasi adegan 4 (0:26–0:36):** Dulu kamu penari ronggeng. Kini umurmu tiga puluh. Keluarga berada datang bukan untuk menonton tarianmu, tapi untuk menitipkan anak mereka.
 
 ```
 Same character as the Sarinten reference image.
@@ -245,7 +245,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:36–0:47):** Pemuda itu baru dua puluh tahun. Ia duduk kaku di amben. Belum pernah ia menggenggam tangan perempuan, dan tak ada yang mau menjelaskannya.
+**Narasi adegan 5 (0:36–0:47):** Pemuda itu baru dua puluh tahun. Ia duduk kaku di amben. Belum pernah ia menggenggam tangan perempuan, dan tak ada yang mau menjelaskannya.
 
 ```
 Same character as the Sarinten reference image.
@@ -261,7 +261,7 @@ Aspect ratio: 9:16
 
 ### Babak 3
 
-**Adegan 6 · Narasi (0:47–0:59):** Berhari-hari, kamu memperlakukannya seperti suami. Kamu memasak untuknya, menyiapkan kayu bakar, merawat pakaiannya. Semua yang kelak dilakukan istrinya, kamu lakukan lebih dulu.
+**Narasi adegan 6 (0:47–0:59):** Berhari-hari, kamu memperlakukannya seperti suami. Kamu memasak untuknya, menyiapkan kayu bakar, merawat pakaiannya. Semua yang kelak dilakukan istrinya, kamu lakukan lebih dulu.
 
 ```
 The viewer is Sarinten: the hands and forearms in the foreground match the first-person panel of the Sarinten reference image.
@@ -276,7 +276,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:59–1:07):** Kamu membetulkan ikat kepalanya, wajah kalian dekat sekali. Lewat caramu melayani, ia belajar menghargai istrinya kelak.
+**Narasi adegan 7 (0:59–1:07):** Kamu membetulkan ikat kepalanya, wajah kalian dekat sekali. Lewat caramu melayani, ia belajar menghargai istrinya kelak.
 
 ```
 Same character as the Sarinten reference image.
@@ -290,7 +290,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:07–1:16):** Kamu mengajarinya menerima tamu, dan menemaninya bekerja. Di jalan desa, para tetangga berbisik. Anak-anak meneriakimu perempuan nakal.
+**Narasi adegan 8 (1:07–1:16):** Kamu mengajarinya menerima tamu, dan menemaninya bekerja. Di jalan desa, para tetangga berbisik. Anak-anak meneriakimu perempuan nakal.
 
 ```
 Same character as the Sarinten reference image.
@@ -304,7 +304,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:16–1:25):** Tapi ibu pemuda itu menunduk hormat saat bertemu denganmu. Guru... atau pelacur? Kampung ini tak pernah sepakat.
+**Narasi adegan 9 (1:16–1:25):** Tapi ibu pemuda itu menunduk hormat saat bertemu denganmu. Guru... atau pelacur? Kampung ini tak pernah sepakat.
 
 ```
 Same character as the Sarinten reference image.
@@ -320,7 +320,7 @@ Aspect ratio: 9:16
 
 ### Babak 4
 
-**Adegan 10 · Narasi (1:25–1:34):** Lalu tibalah pelajaran yang tak pernah dibicarakan di rumahnya. Tentang tubuh perempuan. Tentang malam pertama. Ia menunduk, telinganya merah.
+**Narasi adegan 10 (1:25–1:34):** Lalu tibalah pelajaran yang tak pernah dibicarakan di rumahnya. Tentang tubuh perempuan. Tentang malam pertama. Ia menunduk, telinganya merah.
 
 ```
 Same character as the Sarinten reference image.
@@ -334,7 +334,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:34–1:42):** Pelan, katamu. Jangan terburu-buru. Istrimu bukan untuk ditaklukkan. Ia juga berhak merasa bahagia malam itu.
+**Narasi adegan 11 (1:34–1:42):** Pelan, katamu. Jangan terburu-buru. Istrimu bukan untuk ditaklukkan. Ia juga berhak merasa bahagia malam itu.
 
 ```
 The viewer is Sarinten: the hands and forearms in the foreground match the first-person panel of the Sarinten reference image.
@@ -349,7 +349,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:42–1:51):** Ia belajar cepat. Terlalu cepat... Matanya mulai mencarimu, bahkan di siang hari. Kamu pura-pura tak melihat.
+**Narasi adegan 12 (1:42–1:51):** Ia belajar cepat. Terlalu cepat... Matanya mulai mencarimu, bahkan di siang hari. Kamu pura-pura tak melihat.
 
 ```
 Same character as the Sarinten reference image.
@@ -363,7 +363,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:51–2:00):** Malam terakhir, ia menggenggam tanganmu lebih lama dari biasanya. Ia berbisik, ia tak ingin menikahi perempuan lain.
+**Narasi adegan 13 (1:51–2:00):** Malam terakhir, ia menggenggam tanganmu lebih lama dari biasanya. Ia berbisik, ia tak ingin menikahi perempuan lain.
 
 ```
 Same character as the Sarinten reference image.
@@ -377,7 +377,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:00–2:08):** Kamu melepaskan genggamannya. Inilah sebabnya tak semua perempuan sanggup menjadi gowok.
+**Narasi adegan 14 (2:00–2:08):** Kamu melepaskan genggamannya. Inilah sebabnya tak semua perempuan sanggup menjadi gowok.
 
 ```
 The viewer is Sarinten: the hands and forearms in the foreground match the first-person panel of the Sarinten reference image.
@@ -391,7 +391,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:08–2:16):** Pelita kamu redupkan. Kelambu diturunkan. Apa yang terjadi sesudahnya... hanya kamar itu yang tahu.
+**Narasi adegan 15 (2:08–2:16):** Pelita kamu redupkan. Kelambu diturunkan. Apa yang terjadi sesudahnya... hanya kamar itu yang tahu.
 
 ```
 Same character as the Sarinten reference image.
@@ -407,7 +407,7 @@ Aspect ratio: 9:16
 
 ### Babak 5
 
-**Adegan 16 · Narasi (2:16–2:26):** Pagi harinya, kamu mengantarnya pulang. Kepada orang tuanya kamu melapor: putra kalian sudah siap. Tugasmu selesai, upahmu tak perlu kembali.
+**Narasi adegan 16 (2:16–2:26):** Pagi harinya, kamu mengantarnya pulang. Kepada orang tuanya kamu melapor: putra kalian sudah siap. Tugasmu selesai, upahmu tak perlu kembali.
 
 ```
 Same character as the Sarinten reference image.
@@ -422,7 +422,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:26–2:36):** Di hari pernikahan, kamu mendengar gamelan dari balik pagar. Tapi tak ada yang pernah bertanya... siapa yang mengajari pengantin perempuannya?
+**Narasi adegan 17 (2:26–2:36):** Di hari pernikahan, kamu mendengar gamelan dari balik pagar. Tapi tak ada yang pernah bertanya... siapa yang mengajari pengantin perempuannya?
 
 ```
 Same character as the Sarinten reference image.
@@ -435,7 +435,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 18 · Narasi (2:36–2:45):** Kamu pulang sendirian di jalan desa, membawa upahmu. Jadi menurutmu, gowok itu guru... atau aib?
+**Narasi adegan 18 (2:36–2:45):** Kamu pulang sendirian di jalan desa, membawa upahmu. Jadi menurutmu, gowok itu guru... atau aib?
 
 ```
 Same character as the Sarinten reference image.
@@ -540,9 +540,9 @@ Tiga cue mengikuti perubahan suasana; sambung di editor dengan crossfade 1–2 d
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Pelita | 1–2 | 0:55 | Intim, berbisik, lalu formal dan canggung |
-| 2 · Seperti istri | 3 | 0:45 | Hangat, sehari-hari, dengan bayang-bayang cibiran |
-| 3 · Guru atau aib | 4–5 | 1:25 | Lembut, getir, sunyi di akhir |
+| 1: Pelita | 1–2 | 0:55 | Intim, berbisik, lalu formal dan canggung |
+| 2: Seperti istri | 3 | 0:45 | Hangat, sehari-hari, dengan bayang-bayang cibiran |
+| 3: Guru atau aib | 4–5 | 1:25 | Lembut, getir, sunyi di akhir |
 
 **Cue 1**
 

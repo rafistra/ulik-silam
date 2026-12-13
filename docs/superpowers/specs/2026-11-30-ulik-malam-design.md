@@ -1,6 +1,6 @@
 # Ulik Malam di repo ulik-silam: satu pipeline, dua merek
 
-Tanggal: 2026-11-30 · Rancangan, menunggu persetujuan Rafi.
+Tanggal: 2026-11-30, Rancangan, menunggu persetujuan Rafi.
 
 ## Mengapa
 
@@ -10,7 +10,7 @@ Sumber kebenaran Ulik Malam:
 
 - Sistem desain **Ulik Malam** (artifact Design System `https://claude.ai/artifact/Wzc74inS8u33Kv3hJMNnJf`): README (warna, huruf, logo, seri, sampul, kartu) dan `CERITA.md` (cerita, ilustrasi, narasi, musik).
 - Skill **ulik-malam-konsep** (salinan di `docs/skill-baru/ulik-malam-konsep/SKILL.md`): kontrak KONSEP.md v1.5 + ekstensi Ulik Malam.
-- Kanvas eksplorasi "Alternatif Logo Ulik Malam": halaman "Fokus · Penanda A" (contoh sampul, video, grid) dan "Katalog Ulik Malam" (contoh halaman Seri dan Papan).
+- Kanvas eksplorasi "Alternatif Logo Ulik Malam": halaman "Fokus, Penanda A" (contoh sampul, video, grid) dan "Katalog Ulik Malam" (contoh halaman Seri dan Papan).
 
 ## Tujuan
 
@@ -66,7 +66,7 @@ Akun dikenali dari judul dokumen `# Konsep Ulik Malam:` atau baris ringkasan `Ak
 - Penanda baru di kolom visual: `**Bunyi kunci**` (bersama `**Momen hening**`) dan `**Penampakan**`. Adegan `**Bunyi kunci**` wajib ber-Narasi `-` dan punya Teks layar.
 - Dialog di kolom Narasi berformat `Nama: "kalimat"`; dibaca sebagai `dialog: [{ tokoh, teks, posisi }]` per adegan dan tidak dihitung sebagai kata narator.
 - `### Dialog tokoh` dibaca (tabel `| Adegan | Tokoh | Kalimat | Arahan suara |` dan baris `**Voice <Tokoh>:**`); kalimatnya harus cocok dengan dialog di naskah.
-- `**Sampul · Adegan dasar:**` + blok kode dibaca sebagai `promptSampul`.
+- `**Sampul adegan dasar:**` + blok kode dibaca sebagai `promptSampul`.
 - Perkiraan durasi Ulik Malam memakai kpm 125–130 dan menambah durasi adegan bunyi kunci dari kolom Waktu.
 - Peringatan: baris pertama caption tidak menyatakan jenis cerita; kata "kisah nyata" muncul di caption atau judul padahal jenisnya bukan Kisah Nyata.
 - Proyek Ulik Silam tidak berubah perilakunya (uji: `npm run urai -- --semua` hasilnya sama dengan sebelum perubahan).
@@ -113,18 +113,18 @@ Perubahan untuk A: `siapkan.mjs` tidak menuntut rekaman narasi untuk adegan ber-
 
 ### 7. Katalog (`aplikasi/katalog`)
 
-Satu katalog untuk kedua akun. Contoh tampilan yang sudah disetujui ada di kanvas "Alternatif Logo Ulik Malam", halaman **Katalog Ulik Malam** (papan "Katalog · Halaman seri" dan "Katalog · Papan (akun Ulik Malam)").
+Satu katalog untuk kedua akun. Contoh tampilan yang sudah disetujui ada di kanvas "Alternatif Logo Ulik Malam", halaman **Katalog Ulik Malam** (papan "Katalog, Halaman seri" dan "Katalog, Papan (akun Ulik Malam)").
 
 **Pemilih akun dan tema.**
 
-- Header memuat pemilih **Semua · Ulik Silam · Ulik Malam**; pilihan disimpan di `localStorage` dan alamat (`?akun=`).
+- Header memuat pemilih **Semua: Ulik Silam, Ulik Malam**; pilihan disimpan di `localStorage` dan alamat (`?akun=`).
 - Tema katalog mengikuti akun: `gaya.css` menimpa variabel warna dan huruf lewat `[data-akun="ulik-malam"]` (Pekat; Archivo untuk antarmuka, Oswald untuk judul, IM Fell English untuk nama aplikasi). Semua dan Ulik Silam memakai tema sekarang.
 - Menu baru **Seri** (hanya tampil bila akun Ulik Malam atau Semua).
 
 **Papan produksi.**
 
 - Kolom tahap tetap (`Bank ide`, `Brief`, `Naskah terverifikasi`, `Aset`, `Rakit & render`, `Tayang`, `Evaluasi`).
-- Kartu proyek Ulik Malam: sampul mini (potongan 3:4), `NAMA SERI · EP n/N`, judul Oswald kapital, pil jenis cerita, pilihan tahap. Kartu Ulik Silam tidak berubah; di "Semua", setiap kartu diberi lencana akun.
+- Kartu proyek Ulik Malam: sampul mini (potongan 3:4), `NAMA SERI, EP n/N`, judul Oswald kapital, pil jenis cerita, pilihan tahap. Kartu Ulik Silam tidak berubah; di "Semua", setiap kartu diberi lencana akun.
 - Saringan seri di kanan atas (akun Ulik Malam).
 - Kolom `Aset` dan `Rakit & render` menampilkan batas gabungan kedua akun (`gabungan kedua akun: n/2`).
 - Ide seri yang belum punya proyek episode tampil sebagai kartu di `Bank ide` (dibaca dari `seri/`).
@@ -186,7 +186,7 @@ seri/<slug-seri>/
 ## Pemeriksaan keberhasilan
 
 1. Semua proyek Ulik Silam: `npm run urai -- --semua` sama dengan sebelum perubahan; tiga proyek acuan (`pov-kuyang-malam-persalinan`, `pov-buruh-minyak-sangasanga`, `narasi-perpindahan-kayan-miau-baru-part-2`) dirender ulang dan dibandingkan frame demi frame di beberapa titik (perbedaan piksel 0).
-2. Proyek contoh `malam-kos-putri-2-ketukan` (KONSEP.md uji dari skill, aset tiruan) lolos validasi, terender dengan label seri, satu adegan bunyi kunci, satu dialog, dan kartu Bersambung; sampul TikTok dan YouTube terender sesuai kanvas "Fokus · Penanda A".
+2. Proyek contoh `malam-kos-putri-2-ketukan` (KONSEP.md uji dari skill, aset tiruan) lolos validasi, terender dengan label seri, satu adegan bunyi kunci, satu dialog, dan kartu Bersambung; sampul TikTok dan YouTube terender sesuai kanvas "Fokus, Penanda A".
 3. Katalog: pemilih akun, Papan dan halaman Seri sesuai contoh di kanvas, halaman Identitas Ulik Malam, dan tab Render berjalan.
 
 ## Diputuskan Claude (perlu dikonfirmasi Rafi)

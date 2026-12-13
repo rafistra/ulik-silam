@@ -91,7 +91,7 @@ function App() {
   useEffect(() => {
     if (!k.siap) return;
     const nama = k.aktif === 'semua' ? 'Semua kanal' : k.kanalAktif?.nama || '';
-    document.title = `${JUDUL[rute.halaman] || 'Katalog'} · ${nama}`;
+    document.title = `${JUDUL[rute.halaman] || 'Katalog'} – ${nama}`;
   }, [rute.halaman, k.siap, k.aktif, k.kanalAktif]);
   if (!k.siap)
     return (

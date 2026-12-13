@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useData, kirim, toast, dengarRapikanClaude } from '../komponen.jsx';
+import { Pisah } from '../ui.jsx';
 
 // Rapikan aset: berkas liar di folder aset dipasangkan ke slot dari KONSEP.md; keputusan dikirim ke server,
 // yang memindai ulang dan merencanakan sendiri (klien hanya mengirim pilihan, tidak pernah langkah).
@@ -258,7 +259,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
       {opsiSlot(x.b.folder).map((s) => (
         <option key={s.id} value={s.id}>
           {s.label}
-          {(r.terisi[s.id] || []).length ? ' · sudah terisi' : ''}
+          {(r.terisi[s.id] || []).length ? ', sudah terisi' : ''}
         </option>
       ))}
       <option value={BIARKAN} disabled={claudeJalan}>Biarkan (jangan tampilkan lagi)</option>
@@ -299,7 +300,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
     return (
       <article key={g.slot.id} className="rp-kartu rp-grup" style={{ gridColumn: `span ${Math.min(g.anggota.length + (g.sekarang.length ? 1 : 0), 3)}` }}>
         <div className="rp-grup-kepala">
-          <p className="rp-lencana rp-tebakan">{g.anggota.length + (g.sekarang.length ? 1 : 0)} VARIAN · pilih satu</p>
+          <p className="rp-lencana rp-tebakan">{g.anggota.length + (g.sekarang.length ? 1 : 0)} VARIAN<Pisah />pilih satu</p>
           <b className="kecil">{g.slot.label}</b>
           {!g.pilih && <span className="kecil status-kurang">Pilih satu varian</span>}
           <label className="rp-centang kecil">
@@ -424,7 +425,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
         <p className={`kecil ${claude.status === 'gagal' ? 'status-kurang' : 'redup'}`} role="status">
           {claudeJalan ? (
             <>
-              Claude memeriksa · Kelompok {claude.kelompok || 0}/{claude.totalKelompok || '?'}{' '}
+              Claude memeriksa<Pisah />Kelompok {claude.kelompok || 0}/{claude.totalKelompok || '?'}{' '}
               <button type="button" onClick={batalClaude}>
                 Batal
               </button>

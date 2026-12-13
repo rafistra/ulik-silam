@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Awak Jung Pati Unus di Malaka 1513 |
 | Slug | pov-awak-jung-pati-unus |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Jepara dan perairan Malaka |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,9 +38,9 @@
 
 **Bidikan B (sorotan tokoh):** "kamu" tampil di adegan 2 (memanjat lambung), 6 (dari balik bahu), dan 14 (tampak samping di antara penarik tali). Adegan B lain menyorot kapal, armada, dan kerumunan.
 
-**Deskripsi tokoh baku · Awak Jung:** Awak Jung, a fictional Javanese sailor of about 20 from the north-coast port of Jepara, a deckhand and gunner's helper aboard a huge Javanese war jong in 1512 to 1513. Lean, sinewy build of medium height, sun-darkened warm brown skin, oval face with a square jaw, dark brown narrow eyes, straight black eyebrows, a broad nose, full lips, no beard, short black hair, bareheaded, salt-stiff strands falling over the forehead. Bare-chested; a knee-length plain indigo-dyed cotton hip cloth wrapped around the waist and hitched up between the legs for work, held by a plain undyed cotton sash; barefoot. A small kris with a plain wooden hilt and a plain wooden sheath tucked diagonally into the sash at the small of his back; calloused, rope-scarred hands; no jewelry. Moves with quick barefoot balance, shoulders slightly forward, always half-watching the sea.
+**Deskripsi tokoh baku (Awak Jung):** Awak Jung, a fictional Javanese sailor of about 20 from the north-coast port of Jepara, a deckhand and gunner's helper aboard a huge Javanese war jong in 1512 to 1513. Lean, sinewy build of medium height, sun-darkened warm brown skin, oval face with a square jaw, dark brown narrow eyes, straight black eyebrows, a broad nose, full lips, no beard, short black hair, bareheaded, salt-stiff strands falling over the forehead. Bare-chested; a knee-length plain indigo-dyed cotton hip cloth wrapped around the waist and hitched up between the legs for work, held by a plain undyed cotton sash; barefoot. A small kris with a plain wooden hilt and a plain wooden sheath tucked diagonally into the sash at the small of his back; calloused, rope-scarred hands; no jewelry. Moves with quick barefoot balance, shoulders slightly forward, always half-watching the sea.
 
-**Tangan baku · Babak 1–5:** Hands and forearms of a young Javanese sailor about twenty years old: sun-darkened warm brown skin, lean sinewy forearms bare to the shoulder with no sleeves, broad palms with thick rope calluses at the base of each finger, a pale old rope-burn scar across the right palm, short broken nails and salt-cracked knuckles, no rings, bracelets or tattoos.
+**Tangan baku babak 1–5:** Hands and forearms of a young Javanese sailor about twenty years old: sun-darkened warm brown skin, lean sinewy forearms bare to the shoulder with no sleeves, broad palms with thick rope calluses at the base of each finger, a pale old rope-burn scar across the right palm, short broken nails and salt-cracked knuckles, no rings, bracelets or tattoos.
 
 **Pati Unus (tanpa lembar karakter):** tampil hanya di adegan 3 dan 14, dengan deskripsi yang sama persis di kedua prompt: bangsawan Jawa muda pertengahan 20-an, ramping dan tegak, tanpa penutup kepala, kumis tipis, jaket sutra merah tua pendek sampai paha, kain sutra hijau tua polos, gelang lengan emas polos, keris bergagang ukir di punggung. Wajah rekaan.
 
@@ -116,7 +116,7 @@ Cara pakai: buat lembar karakter `Awak Jung` dulu dan simpan dengan nama itu. Ke
 
 ### Lembar karakter
 
-**Lembar karakter · Awak Jung**
+**Lembar karakter: Awak Jung**
 
 ```
 Character reference sheet of Awak Jung.
@@ -131,7 +131,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Layar dari Jepara
 
-**Adegan 1 · Narasi (0:00–0:10):** Kamu awak jung terbesar yang pernah dilihat di lautan ini. Hampir seratus kapal mengikutimu. Portugis hanya punya tujuh belas.
+**Narasi adegan 1 (0:00–0:10):** Kamu awak jung terbesar yang pernah dilihat di lautan ini. Hampir seratus kapal mengikutimu. Portugis hanya punya tujuh belas.
 
 ```
 The viewer is Awak Jung: the hands and forearms in the foreground match the first-person panel of the Awak Jung reference image.
@@ -145,7 +145,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:20):** Tiga tahun jung ini dibangun. Papannya disambung pasak kayu, tanpa paku besi. Lambungnya berlapis tiga, dan di atasnya, seribu prajurit.
+**Narasi adegan 2 (0:10–0:20):** Tiga tahun jung ini dibangun. Papannya disambung pasak kayu, tanpa paku besi. Lambungnya berlapis tiga, dan di atasnya, seribu prajurit.
 
 ```
 Same character as the Awak Jung reference image.
@@ -159,7 +159,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:32):** Panglimamu Pati Unus, penguasa Jepara. Katanya, kalian berlayar untuk merebut Malaka dari Portugis. Tapi di geladak, orang juga berbisik... Malaka nanti milik siapa.
+**Narasi adegan 3 (0:20–0:32):** Panglimamu Pati Unus, penguasa Jepara. Katanya, kalian berlayar untuk merebut Malaka dari Portugis. Tapi di geladak, orang juga berbisik... Malaka nanti milik siapa.
 
 ```
 The viewer is Awak Jung: the hands and forearms in the foreground match the first-person panel of the Awak Jung reference image.
@@ -175,7 +175,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Seribu orang di geladak
 
-**Adegan 4 · Narasi (0:32–0:44):** Separuh orang di geladakmu tak kamu kenal. Ada yang dari Jepara, ada yang dari Palembang. Malam hari, kalian tidur berdesakan di bawah layar tikar.
+**Narasi adegan 4 (0:32–0:44):** Separuh orang di geladakmu tak kamu kenal. Ada yang dari Jepara, ada yang dari Palembang. Malam hari, kalian tidur berdesakan di bawah layar tikar.
 
 ```
 The viewer is Awak Jung: the hands and forearms in the foreground match the first-person panel of the Awak Jung reference image.
@@ -189,7 +189,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:44–0:53):** Siang hari, kamu membantu juru meriam membersihkan meriam putar buatan Jawa. Di punggungmu terselip keris, seperti setiap lelaki Jawa.
+**Narasi adegan 5 (0:44–0:53):** Siang hari, kamu membantu juru meriam membersihkan meriam putar buatan Jawa. Di punggungmu terselip keris, seperti setiap lelaki Jawa.
 
 ```
 The viewer is Awak Jung: the hands and forearms in the foreground match the first-person panel of the Awak Jung reference image.
@@ -203,7 +203,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:53–1:06):** Lalu menara batu itu muncul di kaki bukit, benteng yang dibangun Portugis setelah merebut Malaka. Dari balik tanjung, kapal-kapal mereka mulai bergerak... ke arahmu.
+**Narasi adegan 6 (0:53–1:06):** Lalu menara batu itu muncul di kaki bukit, benteng yang dibangun Portugis setelah merebut Malaka. Dari balik tanjung, kapal-kapal mereka mulai bergerak... ke arahmu.
 
 ```
 Same character as the Awak Jung reference image.
@@ -218,7 +218,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Peluru yang tidak tembus
 
-**Adegan 7 · Narasi (1:06–1:16):** Tujuh belas kapal itu tidak menunggu diserang. Kecil, lincah, dan meriamnya lebih unggul. Mereka menyerbu perahu-perahu yang paling dekat.
+**Narasi adegan 7 (1:06–1:16):** Tujuh belas kapal itu tidak menunggu diserang. Kecil, lincah, dan meriamnya lebih unggul. Mereka menyerbu perahu-perahu yang paling dekat.
 
 ```
 Wide shot at water level on the open sea off Malacca under hazy midday light, thick gunsmoke rising into a pale sky.
@@ -230,7 +230,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:16–1:25):** Peluru meriam menghantam lambungmu! Seluruh geladak bergetar. Kamu menunggu air laut menyembur masuk... tapi papannya tidak tembus.
+**Narasi adegan 8 (1:16–1:25):** Peluru meriam menghantam lambungmu! Seluruh geladak bergetar. Kamu menunggu air laut menyembur masuk... tapi papannya tidak tembus.
 
 ```
 The viewer is Awak Jung: the hands and forearms in the foreground match the first-person panel of the Awak Jung reference image.
@@ -244,7 +244,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:25–1:36):** Tapi perahu-perahu kecil di sekitarmu tidak berlapis tiga. Satu per satu, layarnya dimakan api. Dan armadamu mulai terdesak... ke arah sungai.
+**Narasi adegan 9 (1:25–1:36):** Tapi perahu-perahu kecil di sekitarmu tidak berlapis tiga. Satu per satu, layarnya dimakan api. Dan armadamu mulai terdesak... ke arah sungai.
 
 ```
 High-angle wide shot from the fighting top on a mast of the great jong, looking down through thick smoke at the sea around it, the edge of a palm-mat sail framing the view.
@@ -258,7 +258,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Ke arah Sungai Muar
 
-**Adegan 10 · Narasi (1:36–1:43):** Kalian datang untuk mengepung, sekarang kalianlah yang diburu. Armadamu didesak ke arah Sungai Muar.
+**Narasi adegan 10 (1:36–1:43):** Kalian datang untuk mengepung, sekarang kalianlah yang diburu. Armadamu didesak ke arah Sungai Muar.
 
 ```
 Wide shot from a low angle at the mouth of a broad muddy river lined with nipa palms and mangroves at smoky dusk, a red sky streaked with smoke above.
@@ -270,7 +270,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:43–1:53):** Juru mudi memutar dua kemudi samping sekuat tenaga. Jung sebesar bukit ini berbelok terlalu lambat. Panglimamu nyaris tak lolos.
+**Narasi adegan 11 (1:43–1:53):** Juru mudi memutar dua kemudi samping sekuat tenaga. Jung sebesar bukit ini berbelok terlalu lambat. Panglimamu nyaris tak lolos.
 
 ```
 The viewer is Awak Jung: the hands and forearms in the foreground match the first-person panel of the Awak Jung reference image.
@@ -284,7 +284,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:53–2:02):** Kamu menoleh ke belakang. Lalu berhenti menghitung. Kamu tak tahu berapa yang masih mengikutimu pulang.
+**Narasi adegan 12 (1:53–2:02):** Kamu menoleh ke belakang. Lalu berhenti menghitung. Kamu tak tahu berapa yang masih mengikutimu pulang.
 
 ```
 The viewer is Awak Jung: the hands and forearms in the foreground match the first-person panel of the Awak Jung reference image.
@@ -300,7 +300,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Lambung di pantai
 
-**Adegan 13 · Narasi (2:02–2:10):** Yang pulang ke Jawa hanya tujuh atau delapan kapal, menurut Tomé Pires. Jungmu salah satunya.
+**Narasi adegan 13 (2:02–2:10):** Yang pulang ke Jawa hanya tujuh atau delapan kapal, menurut Tomé Pires. Jungmu salah satunya.
 
 ```
 Wide shot from a low angle on the Javanese north-coast beach at Jepara in soft amber late afternoon, a wide pale sky above.
@@ -312,7 +312,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:10–2:20):** Pati Unus tidak membongkarnya. Ia mendamparkan jung itu di pantai Jepara, sebagai peringatan pertempuran. Bekas peluru masih membopeng papannya.
+**Narasi adegan 14 (2:10–2:20):** Pati Unus tidak membongkarnya. Ia mendamparkan jung itu di pantai Jepara, sebagai peringatan pertempuran. Bekas peluru masih membopeng papannya.
 
 ```
 Same character as the Awak Jung reference image.
@@ -325,7 +325,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:20–2:31):** Delapan tahun kemudian, ia kembali menyeberang ke Malaka... dan menurut banyak catatan, gugur di sana. Orang mengenangnya sebagai Pangeran Sabrang Lor.
+**Narasi adegan 15 (2:20–2:31):** Delapan tahun kemudian, ia kembali menyeberang ke Malaka... dan menurut banyak catatan, gugur di sana. Orang mengenangnya sebagai Pangeran Sabrang Lor.
 
 ```
 The viewer is Awak Jung: the hands and forearms in the foreground match the first-person panel of the Awak Jung reference image.
@@ -339,7 +339,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:31–2:43):** Sejarawan masih berdebat: ia hendak membebaskan Malaka, atau menguasainya. Lambung itu tak pernah tembus peluru. Tapi kapal sebesar bukit... tak bisa berbelok secepat musuhnya.
+**Narasi adegan 16 (2:31–2:43):** Sejarawan masih berdebat: ia hendak membebaskan Malaka, atau menguasainya. Lambung itu tak pernah tembus peluru. Tapi kapal sebesar bukit... tak bisa berbelok secepat musuhnya.
 
 ```
 The viewer is Awak Jung: the hands and forearms in the foreground match the first-person panel of the Awak Jung reference image.
@@ -439,9 +439,9 @@ Karakter: 667
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Layar dari Jepara | 1–2 | 1:15 | Megah dan percaya diri, laut luas, lalu waspada saat menara Malaka terlihat |
-| 2 · Peluru dan api | 3–4 | 1:05 | Pertempuran kacau, dentum, lalu mundur yang panik dan hening |
-| 3 · Lambung di pantai | 5 | 0:50 | Getir, berkabung, hangat dan reflektif di epilog |
+| 1: Layar dari Jepara | 1–2 | 1:15 | Megah dan percaya diri, laut luas, lalu waspada saat menara Malaka terlihat |
+| 2: Peluru dan api | 3–4 | 1:05 | Pertempuran kacau, dentum, lalu mundur yang panik dan hening |
+| 3: Lambung di pantai | 5 | 0:50 | Getir, berkabung, hangat dan reflektif di epilog |
 
 **Cue 1**
 
@@ -689,6 +689,6 @@ Gambar di bawah belum dilihat dari sesi ini; Rafi perlu membukanya dulu. Unggah 
 
 ## Ide cadangan
 
-- sejarah · Serangan Demak ke Malaka 1513 · POV Fernão Pires de Andrade yang menang, lalu menulis surat 22 Februari 1513 yang justru memuji jung musuh. Hook: "Kamu baru saja menang. Tapi surat yang kamu tulis malah tentang kapal musuh yang tak bisa kamu tenggelamkan." Ditolak: sudut pandang penakluk, dan isi surat aslinya (Cortesão 1944) belum bisa dibaca utuh, sehingga hampir semua isi kepalanya harus direka.
-- sejarah · Jung Pati Unus · POV tukang kayu galangan yang tiga tahun menyerut pasak untuk satu jung, lalu menyaksikannya pulang bopeng dan didamparkan. Hook: "Tiga tahun kamu membangun satu kapal. Ia pulang dalam hitungan minggu... untuk tidak berlayar lagi." Ditolak: lokasi galangan (Semarang) dan waktu pembangunan 1509–1513 hanya satu sumber, dan separuh alurnya terjadi jauh dari pertempuran.
-- sejarah · Serangan kedua ke Malaka 1521 · POV awak di kapal Pati Unus saat kapal itu terkena peluru ketika menurunkan perahu ke pantai. Hook: "Panglimamu sedang menurunkan perahu ketika peluru itu datang." Ditolak untuk sekarang: rincian kematiannya bervariasi dan sumbernya lemah (iNews bahkan menaruhnya di 1513); cocok sebagai sekuel bila sumber yang lebih kuat ditemukan.
+- sejarah, Serangan Demak ke Malaka 1513, POV Fernão Pires de Andrade yang menang, lalu menulis surat 22 Februari 1513 yang justru memuji jung musuh. Hook: "Kamu baru saja menang. Tapi surat yang kamu tulis malah tentang kapal musuh yang tak bisa kamu tenggelamkan." Ditolak: sudut pandang penakluk, dan isi surat aslinya (Cortesão 1944) belum bisa dibaca utuh, sehingga hampir semua isi kepalanya harus direka.
+- sejarah, Jung Pati Unus, POV tukang kayu galangan yang tiga tahun menyerut pasak untuk satu jung, lalu menyaksikannya pulang bopeng dan didamparkan. Hook: "Tiga tahun kamu membangun satu kapal. Ia pulang dalam hitungan minggu... untuk tidak berlayar lagi." Ditolak: lokasi galangan (Semarang) dan waktu pembangunan 1509–1513 hanya satu sumber, dan separuh alurnya terjadi jauh dari pertempuran.
+- sejarah, Serangan kedua ke Malaka 1521, POV awak di kapal Pati Unus saat kapal itu terkena peluru ketika menurunkan perahu ke pantai. Hook: "Panglimamu sedang menurunkan perahu ketika peluru itu datang." Ditolak untuk sekarang: rincian kematiannya bervariasi dan sumbernya lemah (iNews bahkan menaruhnya di 1513); cocok sebagai sekuel bila sumber yang lebih kuat ditemukan.

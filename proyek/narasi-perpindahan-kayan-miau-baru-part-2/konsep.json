@@ -4,7 +4,7 @@
   "judulDokumen": "Perpindahan Kayan Uma' Lekan dari Apau Kayan ke Miau Baru (Part 2)",
   "judul": "Miau Baru (Part 2)",
   "slug": "narasi-perpindahan-kayan-miau-baru-part-2",
-  "versi": "v2 · 2026-11-21",
+  "versi": "v2, 2026-11-21",
   "lapisan": [
     "Sejarah"
   ],
@@ -22,10 +22,10 @@
     "Platform": "TikTok dan YouTube Shorts",
     "Posisi \"kamu\"": "Tidak ada (format narasi, narator pencerita)",
     "Jumlah ilustrasi": "16 ilustrasi Gemini + 1 adegan peta animasi (adegan 10, dengan prompt cadangan) + 1 lembar karakter dipakai ulang dari Part 1 (Amai Laway Ngau)",
-    "Versi": "v2 · 2026-11-21",
+    "Versi": "v2, 2026-11-21",
     "Lapisan": "Sejarah",
     "Latar": "Sungai Wahau, Kalimantan Timur",
-    "Format": "Narasi · pencerita · Part 2 dari 2",
+    "Format": "Narasi, pencerita, Part 2 dari 2",
     "Kadar dramatis": "Terjaga",
     "Premis": "Tiga tahun terakhir perjalanan Kayan Uma' Lekan dari Sungai Kelai ke Sungai Wahau, sampai kampung mereka dinamai menurut sungai yang tidak jadi mereka huni.",
     "Asumsi": "Durasi dinaikkan ke 3:00 karena 10 momen wajib; gelombang kedua hanya disebut sebagai \"awal 1980-an\" karena buku tidak konsisten (1980–1982 dan 1982–1984)."
@@ -95,7 +95,7 @@
       "narasiSuara": "[serious] Di tepi Sungai Wahau ada desa bernama Miau Baru. [curious] Namanya diambil dari sungai yang tidak pernah mereka huni.",
       "narasi": "Di tepi Sungai Wahau ada desa bernama Miau Baru. Namanya diambil dari sungai yang tidak pernah mereka huni.",
       "teksLayar": [
-        "Part 2 · Miau Baru"
+        "Part 2: Miau Baru"
       ],
       "suara": "Narator tenang, sedikit misterius di kalimat kedua.",
       "hening": false,
@@ -114,7 +114,7 @@
       "narasiSuara": "[calm] Kisah kita lanjutkan di Sungai Kelai. [sad] Tiga puluh orang meninggal di sana, sebelum panen akhirnya tiba.",
       "narasi": "Kisah kita lanjutkan di Sungai Kelai. Tiga puluh orang meninggal di sana, sebelum panen akhirnya tiba.",
       "teksLayar": [
-        "Sungai Kelai · 1966"
+        "Sungai Kelai, 1966"
       ],
       "suara": "-",
       "hening": false,
@@ -133,7 +133,7 @@
       "narasiSuara": "[calm] Menurut catatan penelitian, April 1966 mereka pindah ke Long La'ai dan Long Bui. [serious] Lagi-lagi membuka ladang, mencari gaharu dan rotan.",
       "narasi": "Menurut catatan penelitian, April 1966 mereka pindah ke Long La'ai dan Long Bui. Lagi-lagi membuka ladang, mencari gaharu dan rotan.",
       "teksLayar": [
-        "Long Bui · 1966"
+        "Long Bui, 1966"
       ],
       "suara": "-",
       "hening": false,
@@ -186,7 +186,7 @@
       "narasiSuara": "[serious] April 1967, mereka membangun pemondokan kesepuluh di Sungai Melantiba. [tense] Di sana, penyakit datang lagi.",
       "narasi": "April 1967, mereka membangun pemondokan kesepuluh di Sungai Melantiba. Di sana, penyakit datang lagi.",
       "teksLayar": [
-        "Sungai Melantiba · 1967"
+        "Sungai Melantiba, 1967"
       ],
       "suara": "-",
       "hening": false,
@@ -239,7 +239,7 @@
       "narasiSuara": "[calm] Maret 1968, mereka merintis jalan ke Sungai Halang dan membuat perahu. [tense] Agustus, kemarau panjang datang.",
       "narasi": "Maret 1968, mereka merintis jalan ke Sungai Halang dan membuat perahu. Agustus, kemarau panjang datang.",
       "teksLayar": [
-        "Sungai Halang · 1968"
+        "Sungai Halang, 1968"
       ],
       "suara": "-",
       "hening": false,
@@ -275,7 +275,7 @@
       "narasiSuara": "[tense] Juni 1969, mereka mulai tiba di Sungai Wahau... [calm] berangsur-angsur, karena air sungai surut akibat kemarau panjang.",
       "narasi": "Juni 1969, mereka mulai tiba di Sungai Wahau... berangsur-angsur, karena air sungai surut akibat kemarau panjang.",
       "teksLayar": [
-        "Sungai Wahau · Juni 1969"
+        "Sungai Wahau, Juni 1969"
       ],
       "suara": "-",
       "hening": false,
@@ -294,7 +294,7 @@
       "narasiSuara": "[calm] Pemondokan mereka terpencar: hilir dan hulu Long Pesap, juga Long Kejiak. [serious] Selain berladang, mereka menjadi buruh perusahaan kayu.",
       "narasi": "Pemondokan mereka terpencar: hilir dan hulu Long Pesap, juga Long Kejiak. Selain berladang, mereka menjadi buruh perusahaan kayu.",
       "teksLayar": [
-        "Long Pesap · Long Kejiak"
+        "Long Pesap, Long Kejiak"
       ],
       "suara": "-",
       "hening": false,
@@ -313,7 +313,7 @@
       "narasiSuara": "[calm] April 1970, selepas panen, para lelaki bergotong royong di Long Kejiak. [serious] Kali ini bukan pemondokan, melainkan kampung untuk menetap.",
       "narasi": "April 1970, selepas panen, para lelaki bergotong royong di Long Kejiak. Kali ini bukan pemondokan, melainkan kampung untuk menetap.",
       "teksLayar": [
-        "Long Kejiak · 1970"
+        "Long Kejiak, 1970"
       ],
       "suara": "-",
       "hening": false,
@@ -389,7 +389,7 @@
       "narasiSuara": "[calm] Pada 30 April 1997, Miau Baru resmi menjadi desa. [calm] Hari ini, desa di Kecamatan Kongbeng itu membawa nama sungai yang tidak jadi mereka huni... [sad] tetapi tidak mereka lupakan.",
       "narasi": "Pada 30 April 1997, Miau Baru resmi menjadi desa. Hari ini, desa di Kecamatan Kongbeng itu membawa nama sungai yang tidak jadi mereka huni... tetapi tidak mereka lupakan.",
       "teksLayar": [
-        "Miau Baru · 1997"
+        "Miau Baru, 1997"
       ],
       "suara": "Musik menghangat menuju kartu Ulikan.",
       "hening": false,

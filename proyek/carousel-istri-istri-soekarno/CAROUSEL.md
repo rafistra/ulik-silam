@@ -11,7 +11,7 @@
 | Latar | Surabaya hingga Jakarta |
 | Platform | TikTok, Instagram |
 | Jumlah slide | 14 |
-| Versi | v1 · 2026-11-22 |
+| Versi | v1, 2026-11-22 |
 | Video terkait | - |
 | Syarat masuk | Nama yang muncul di sebagian besar daftar istri Soekarno dan punya catatan pernikahan yang terdokumentasi; disusun menurut tahun pernikahan (kumpulan, bukan peringkat). Tiga nama lain yang buktinya lebih lemah ditampilkan terpisah di slide 12, tidak diberi nomor entri |
 | Asumsi | Nomor entri adalah urutan kronologis di carousel ini, bukan "istri ke-sekian", karena urutan itu berbeda antarsumber |
@@ -22,15 +22,15 @@
 | --- | --- | --- | --- | --- | --- |
 | 1 | Sampul | Sembilan Istri Soekarno, atau Lebih? | Disusun menurut tahun pernikahan, 1921–1966. | Baru: ilustrasi-01. Meja kayu jati di kamar redup, Jakarta 1960-an, malam; peci beludru hitam, tumpukan surat terlipat dan foto lama terbalik, lampu minyak kuningan; tanpa tokoh | tengah |
 | 2 | Teks | Berapa sebenarnya? | Banyak catatan menyebut sembilan. Sebagian menulis "setidaknya" sembilan. // Urutannya pun berbeda: Kartini Manoppo disebut istri kelima di satu sumber, kedelapan di sumber lain. Di sini, sembilan nama menurut tahun pernikahan, lalu tiga yang masih diragukan. | Baru: ilustrasi-02. Meja arsip kayu di ruang catatan redup, pertengahan abad ke-20, malam; buku register dan lembaran arsip terbuka saling tumpuk, kaca pembesar, lampu minyak; tanpa tokoh; tengah bingkai dibuat tenang karena tertutup teks | tengah |
-| 3 | Entri | 1 · Siti Oetari | Surabaya · 1921 // Putri H.O.S. Tjokroaminoto, pemimpin Sarekat Islam, tempat Soekarno muda menumpang. Ia menikah pada usia 16. Tak lama setelah Soekarno kuliah di Bandung, mereka bercerai. | Baru: ilustrasi-03. Ruang depan rumah Tjokroaminoto di Peneleh, Surabaya, 1921, malam; meja kayu dengan tumpukan surat kabar dan lampu minyak, tangga besi hijau ke loteng di belakang; tanpa tokoh ++ Foto: potret Siti Oetari · perlu dicari · Belum dicek | tengah |
-| 4 | Entri | 2 · Inggit Garnasih | Bandung · 1923 // Ibu kos Soekarno saat kuliah di Bandung, 13 tahun lebih tua. Ia ikut ke pembuangan di Ende, lalu Bengkulu. Pada 1943 mereka bercerai: Inggit menolak dimadu. | Baru: ilustrasi-04. Rumah pengasingan di Ende, pertengahan 1930-an, sore; dinding bata dikapur, atap seng, meja dengan ketel, setrika arang, lampu minyak, biola di dinding; perempuan dari belakang melipat kain ++ Foto: potret Inggit Garnasih · perlu dicari · Belum dicek | tengah |
-| 5 | Entri | 3 · Fatmawati | Bengkulu · 1943 // Putri tokoh Muhammadiyah Bengkulu. Ia menikah pada 1 Juni 1943 dan menjadi Ibu Negara pertama. Ia menjahit bendera yang dikibarkan pada 17 Agustus 1945. | Baru: ilustrasi-05. Close-up tangan perempuan memutar engkol mesin jahit tangan, menyambung kain merah dan putih di meja makan rumah Pegangsaan Timur, Jakarta, 1944–1945; tanpa wajah ++ Foto: potret Fatmawati, 1940-an · perlu dicari · Belum dicek | tengah |
-| 6 | Entri | 4 · Hartini | Istana Cipanas · 1953 // Bertemu Soekarno di Salatiga pada 1952, menikah setahun kemudian. Pernikahan itu ditentang organisasi perempuan. Hartini mendampinginya hingga Soekarno wafat pada 1970. | Baru: ilustrasi-06. Gedung induk Istana Cipanas di kaki Gunung Gede, awal 1950-an, pagi berkabut; serambi putih berpilar, lampu serambi menyala; tanpa tokoh ++ Foto: potret Hartini · perlu dicari · Belum dicek | tengah |
-| 7 | Entri | 5 · Kartini Manoppo | 1959 // Pramugari Garuda asal Bolaang Mongondow. Soekarno terpikat setelah melihat lukisan Basuki Abdullah yang menjadikannya model. Putra mereka, Totok Suryawan, lahir pada 1967. | Baru: ilustrasi-07. Ruang pameran lukisan, Jakarta 1959, malam; lukisan potret perempuan berkebaya disorot lampu, dilihat dari belakang beberapa pengunjung, wajah di lukisan tidak terbaca ++ Foto: potret Kartini Manoppo · perlu dicari · Belum dicek | tengah |
-| 8 | Entri | 6 · Ratna Sari Dewi | 1962 // Lahir dengan nama Naoko Nemoto di Tokyo. Bertemu Soekarno di Tokyo pada 1959, menikah pada 1962. Putri mereka, Kartika Sari Dewi, lahir pada 1967. | Baru: ilustrasi-08. Lobi Hotel Imperial lama di Tokyo, akhir 1950-an, malam hujan; pilar batu Oya berukir, dinding bata kuning, lampu gantung hangat; tamu kecil dari belakang ++ Foto: potret Ratna Sari Dewi, 1960-an · perlu dicari · Belum dicek | tengah |
-| 9 | Entri | 7 · Haryati | Jakarta · 1963 // Penari istana dan staf Sekretariat Negara bidang kesenian. Ia menikah pada 21 Mei 1963 dalam upacara sederhana yang tidak diumumkan. Tiga tahun kemudian mereka bercerai. | Baru: ilustrasi-09. Pendapa panggung istana, awal 1960-an, malam; penari dari belakang dengan selendang terangkat, gamelan di depan sebagai siluet ++ Foto: potret Haryati · perlu dicari · Belum dicek | tengah |
-| 10 | Entri | 8 · Yurike Sanger | Jakarta · 1964 // Masih pelajar saat bertemu Soekarno pada 1963, sebagai anggota Barisan Bhinneka Tunggal Ika di acara kenegaraan. Menikah pada 1964, bercerai pada 1968. Ia wafat di California, 2025. | Baru: ilustrasi-10. Istora Senayan, Jakarta 1963, upacara siang; barisan remaja putri berpakaian daerah dari belakang memegang bendera kecil merah putih; tanpa wajah ++ Foto: potret Yurike Sanger · perlu dicari · Belum dicek | tengah |
-| 11 | Entri | 9 · Heldy Djafar | Jakarta · 1966 // Lahir di Tenggarong, Kalimantan Timur. Menikah pada Juni 1966, ketika kekuasaan Soekarno mulai runtuh. Ia istri terakhirnya, dan wafat pada 2021. | Baru: ilustrasi-11. Kamar wisma tamu istana, Jakarta 1966, sore; kain batik terlipat bermotif bunga kecil, amplop tertutup dan pena di meja; cahaya lewat krepyak; tanpa tokoh ++ Foto: potret Heldy Djafar · perlu dicari · Belum dicek | tengah |
+| 3 | Entri | 1. Siti Oetari | Surabaya, 1921 // Putri H.O.S. Tjokroaminoto, pemimpin Sarekat Islam, tempat Soekarno muda menumpang. Ia menikah pada usia 16. Tak lama setelah Soekarno kuliah di Bandung, mereka bercerai. | Baru: ilustrasi-03. Ruang depan rumah Tjokroaminoto di Peneleh, Surabaya, 1921, malam; meja kayu dengan tumpukan surat kabar dan lampu minyak, tangga besi hijau ke loteng di belakang; tanpa tokoh ++ Foto: potret Siti Oetari; perlu dicari; Belum dicek | tengah |
+| 4 | Entri | 2. Inggit Garnasih | Bandung, 1923 // Ibu kos Soekarno saat kuliah di Bandung, 13 tahun lebih tua. Ia ikut ke pembuangan di Ende, lalu Bengkulu. Pada 1943 mereka bercerai: Inggit menolak dimadu. | Baru: ilustrasi-04. Rumah pengasingan di Ende, pertengahan 1930-an, sore; dinding bata dikapur, atap seng, meja dengan ketel, setrika arang, lampu minyak, biola di dinding; perempuan dari belakang melipat kain ++ Foto: potret Inggit Garnasih; perlu dicari; Belum dicek | tengah |
+| 5 | Entri | 3. Fatmawati | Bengkulu, 1943 // Putri tokoh Muhammadiyah Bengkulu. Ia menikah pada 1 Juni 1943 dan menjadi Ibu Negara pertama. Ia menjahit bendera yang dikibarkan pada 17 Agustus 1945. | Baru: ilustrasi-05. Close-up tangan perempuan memutar engkol mesin jahit tangan, menyambung kain merah dan putih di meja makan rumah Pegangsaan Timur, Jakarta, 1944–1945; tanpa wajah ++ Foto: potret Fatmawati, 1940-an; perlu dicari; Belum dicek | tengah |
+| 6 | Entri | 4. Hartini | Istana Cipanas, 1953 // Bertemu Soekarno di Salatiga pada 1952, menikah setahun kemudian. Pernikahan itu ditentang organisasi perempuan. Hartini mendampinginya hingga Soekarno wafat pada 1970. | Baru: ilustrasi-06. Gedung induk Istana Cipanas di kaki Gunung Gede, awal 1950-an, pagi berkabut; serambi putih berpilar, lampu serambi menyala; tanpa tokoh ++ Foto: potret Hartini; perlu dicari; Belum dicek | tengah |
+| 7 | Entri | 5. Kartini Manoppo | 1959 // Pramugari Garuda asal Bolaang Mongondow. Soekarno terpikat setelah melihat lukisan Basuki Abdullah yang menjadikannya model. Putra mereka, Totok Suryawan, lahir pada 1967. | Baru: ilustrasi-07. Ruang pameran lukisan, Jakarta 1959, malam; lukisan potret perempuan berkebaya disorot lampu, dilihat dari belakang beberapa pengunjung, wajah di lukisan tidak terbaca ++ Foto: potret Kartini Manoppo; perlu dicari; Belum dicek | tengah |
+| 8 | Entri | 6. Ratna Sari Dewi | 1962 // Lahir dengan nama Naoko Nemoto di Tokyo. Bertemu Soekarno di Tokyo pada 1959, menikah pada 1962. Putri mereka, Kartika Sari Dewi, lahir pada 1967. | Baru: ilustrasi-08. Lobi Hotel Imperial lama di Tokyo, akhir 1950-an, malam hujan; pilar batu Oya berukir, dinding bata kuning, lampu gantung hangat; tamu kecil dari belakang ++ Foto: potret Ratna Sari Dewi, 1960-an; perlu dicari; Belum dicek | tengah |
+| 9 | Entri | 7. Haryati | Jakarta, 1963 // Penari istana dan staf Sekretariat Negara bidang kesenian. Ia menikah pada 21 Mei 1963 dalam upacara sederhana yang tidak diumumkan. Tiga tahun kemudian mereka bercerai. | Baru: ilustrasi-09. Pendapa panggung istana, awal 1960-an, malam; penari dari belakang dengan selendang terangkat, gamelan di depan sebagai siluet ++ Foto: potret Haryati; perlu dicari; Belum dicek | tengah |
+| 10 | Entri | 8. Yurike Sanger | Jakarta, 1964 // Masih pelajar saat bertemu Soekarno pada 1963, sebagai anggota Barisan Bhinneka Tunggal Ika di acara kenegaraan. Menikah pada 1964, bercerai pada 1968. Ia wafat di California, 2025. | Baru: ilustrasi-10. Istora Senayan, Jakarta 1963, upacara siang; barisan remaja putri berpakaian daerah dari belakang memegang bendera kecil merah putih; tanpa wajah ++ Foto: potret Yurike Sanger; perlu dicari; Belum dicek | tengah |
+| 11 | Entri | 9. Heldy Djafar | Jakarta, 1966 // Lahir di Tenggarong, Kalimantan Timur. Menikah pada Juni 1966, ketika kekuasaan Soekarno mulai runtuh. Ia istri terakhirnya, dan wafat pada 2021. | Baru: ilustrasi-11. Kamar wisma tamu istana, Jakarta 1966, sore; kain batik terlipat bermotif bunga kecil, amplop tertutup dan pena di meja; cahaya lewat krepyak; tanpa tokoh ++ Foto: potret Heldy Djafar; perlu dicari; Belum dicek | tengah |
 | 12 | Linimasa | Tiga nama lain, sumbernya lebih lemah | 1958: Sakiko Kanase, model Jepang. Ada yang menyebutnya istri, ada yang menyebutnya simpanan. // 1958–1962: Maharani Siregar. Sumber utamanya pengakuan keluarga. // 1964: Amelia de la Rama, aktris Filipina. Disebut istri di pers Filipina; Historia menyebutnya kekasih. | Baru: ilustrasi-12. Dinding rumah tua di Jakarta, 1960-an, senja; tiga bingkai foto antik kosong, satu agak miring, kacanya berdebu; tanpa tokoh; tengah bingkai dibuat tenang karena tertutup teks | tengah |
 | 13 | Ulikan | - | - | Pakai ulang: ilustrasi slide 5 (mesin jahit dan kain merah putih), diredupkan, karena kartu Ulikan membahas Fatmawati | tengah |
 | 14 | Penutup | - | Kisah siapa yang menurutmu paling layak diulik lebih jauh? | Baru: ilustrasi-14. Meja kayu jati yang sama dengan sampul, saat fajar; surat sudah diikat pita, foto tertumpuk rapi, lampu minyak baru padam dengan asap tipis, jendela setengah terbuka; tanpa tokoh | tengah |
@@ -60,7 +60,7 @@ Aspect ratio: 9:16
 
 Satu percakapan Gemini, atau dua batch Flow karena ada 13 gambar dan satu batch paling banyak 12. Simpan hasilnya sebagai `ilustrasi/slide-XX.png` sesuai nomor slide.
 
-**Ilustrasi 01 · Slide 1**
+**Ilustrasi 01, slide 1**
 
 ```
 Medium close-up, slightly high angle, with the main objects centered in the frame. An old teak writing desk in a dim room in Jakarta, 1960s, at night. Foreground: a black velvet peci cap resting beside a loose stack of folded handwritten notes, illegible, and several old photographs lying face down, their backs blank and yellowed. Middle ground: a brass oil lamp with a glass chimney, its small flame the only light. Background: a dark wall and a closed wooden window shutter, barely visible. No people. The mood is quiet and private, as if someone has just left the room. Warm lamplight grazes the paper edges; a thin wisp of smoke rises from the lamp. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate mid-20th-century Indonesian interior. Avoid people, faces, visible images on the photographs, readable writing, modern objects, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -69,7 +69,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 02 · Slide 2**
+**Ilustrasi 02, slide 2**
 
 ```
 Medium close-up, slightly high angle, centered. A wooden table in a dim records room in Indonesia, mid-20th century, at night. Foreground: several old ledgers and registry books lying open and overlapping, their handwritten columns illegible, with loose paper slips and folded documents tucked between the pages. Middle ground: a brass magnifying glass resting on one ledger and a small oil lamp casting a warm pool of light. Background: tall wooden shelves of bound archives fading into darkness. No people. The mood is quiet and puzzling, as if several records disagree with one another. Keep the central area low in detail and low in contrast, because text will be placed over it. Warm lamplight, dust drifting in the beam. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate mid-20th-century Indonesian archive interior. Avoid people, faces, readable handwriting, modern objects, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -78,7 +78,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 03 · Slide 3**
+**Ilustrasi 03, slide 3**
 
 ```
 Wide interior shot at eye level, centered composition. The front room of a modest two-story house of Javanese and colonial style in a narrow alley of Peneleh, Surabaya, 1921, at night. Foreground: a worn wooden table with stacks of newspapers and pamphlets, their print illegible, and a kerosene lamp. Middle ground: simple wooden chairs and a tall wooden cabinet. Background: a steep green-painted iron staircase rising toward a dark, windowless attic, a thin woven sleeping mat folded over its rail. No people; the room feels lived-in, recently emptied after a long evening of discussion. Warm lamplight, deep shadows in the corners, dust motes in the air. Keep the upper-middle third of the frame calm and uncluttered. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate 1920s East Javanese urban house. Avoid people, faces, modern furniture, electric lights, readable print, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -87,7 +87,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 04 · Slide 4**
+**Ilustrasi 04, slide 4**
 
 ```
 Medium shot of a woman seen only from behind, centered in the frame. Inside a small exile house in Ende, Flores, in the mid-1930s, late afternoon. The house has whitewashed brick walls, timber posts, a plain cement floor and a corrugated zinc roof visible through an open doorway. Foreground: a wooden table with an old metal kettle, a charcoal flat iron and a brass oil lamp. Middle ground: the woman, hair in a simple low bun, wearing a plain long-sleeved kebaya and a dark brown sarong with a tiny scattered dot pattern, folds laundered cloth with steady, patient hands; her shoulders show tiredness and resolve. Background: a violin hanging on the wall and the doorway opening onto a dry, sunlit yard. Warm low sunlight through the doorway, dust floating in the beam. Keep the upper-middle third of the frame calm and uncluttered. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate 1930s colonial-era house in eastern Indonesia. Avoid her face, any man in the scene, diagonal batik rows, S-shaped diagonal bands, parang or lereng batik motif, modern objects, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -96,7 +96,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 05 · Slide 5**
+**Ilustrasi 05, slide 5**
 
 ```
 Close-up, slightly high angle, centered. A dining room in a house on Pegangsaan Timur, Jakarta, in the mid-1940s, daytime. Foreground: a woman's hands, no face visible, turning the hand crank of an old hand-operated sewing machine with no foot treadle, guiding a long seam that joins a wide band of red cotton cloth to a wide band of white cotton cloth. Middle ground: the joined red and white fabric spilling across a wooden dining table and over its edge. Background: a softly lit plain wall, a window and a simple wooden chair, slightly out of focus. The mood is focused and emotional, careful work done slowly; the hands are gentle but determined. Warm daylight from the window, tiny loose threads floating in the light. Keep the upper-middle third of the frame calm and uncluttered. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate 1940s Indonesian home interior. Avoid her face, visible brand names or decals on the machine, a foot treadle, modern sewing tools, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -105,7 +105,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 06 · Slide 6**
+**Ilustrasi 06, slide 6**
 
 ```
 Wide establishing shot at eye level, with the building centered. The main building of the Cipanas Palace at the foot of Mount Gede, West Java, in the early 1950s, early morning. Foreground: a damp lawn and a stone path scattered with fallen leaves. Middle ground: a long, low white colonial country house with a wide front veranda, white pillars and dark teak window frames, one veranda lamp still glowing. Background: the slopes of Mount Gede and Pangrango with mist creeping down between tall trees. No people. The mood is calm, secluded and slightly melancholic. Soft pale dawn light with one warm glow from the veranda lamp; thin mist drifting across the trees. Keep the upper-middle third of the frame calm and uncluttered. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate 18th-century Dutch colonial country house in a 1950s setting. Avoid people, cars, modern signage, flags with text, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -114,7 +114,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 07 · Slide 7**
+**Ilustrasi 07, slide 7**
 
 ```
 Medium-wide shot at eye level, centered. An art exhibition hall in Jakarta, 1959, in the evening. Foreground: three visitors seen from behind and slightly out of focus, two men in late-1950s suits and a woman in a kebaya, standing still. Middle ground: a large framed oil portrait on a pale wall, lit by a single spotlight; it shows a woman in a pale kebaya painted in loose, impressionistic brushstrokes, and her face is only a soft blur of warm color with no readable features. Background: other framed paintings fading into shadow along the wall. The mood is hushed admiration. A warm spotlight beam with dust drifting through it. Keep the upper-middle third of the frame calm and uncluttered. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate late-1950s Indonesian exhibition interior. Avoid copying any existing painting, a clear or detailed face in the painting, a realistic portrait, readable faces, recognizable real people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -123,7 +123,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 08 · Slide 8**
+**Ilustrasi 08, slide 8**
 
 ```
 Wide interior shot, slightly low angle, centered. The lobby of the old Imperial Hotel in Tokyo designed by Frank Lloyd Wright, late 1950s, on a rainy night. Foreground: a low lounge table with two cups of tea and a folded newspaper. Middle ground: carved grey-green Oya volcanic stone pillars with geometric ornament, golden-yellow brick walls and warm hanging lights. Background: a tall window misted with rain, city lights blurred outside. A few guests in late-1950s Western clothing appear small, seen from behind or in silhouette. The mood is elegant and expectant, a meeting about to begin. Warm amber light against the cool rain outside; steam curling from the teacups. Keep the upper-middle third of the frame calm and uncluttered. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate late-1950s Tokyo hotel interior. Avoid recognizable faces, kimono-clad caricatures, modern furniture, readable newspaper print, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -132,7 +132,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 09 · Slide 9**
+**Ilustrasi 09, slide 9**
 
 ```
 Medium shot from behind, centered. An open pavilion stage at an Indonesian presidential palace, early 1960s, in the evening. Foreground: bronze gongs and kettle-gongs of a gamelan ensemble catching the lamplight, the musicians as dark silhouettes. Middle ground: a female dancer seen from behind, mid-movement, one arm raised and a long dance sash swirling, wearing a traditional Javanese dance costume with a dark plain sarong that has only a fine dotted texture. Background: carved wooden pillars and a dark garden beyond the pavilion. The mood is graceful and absorbed. Warm light from hanging lanterns, the sash caught in motion. Keep the upper-middle third of the frame calm and uncluttered. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate early-1960s Javanese court dance setting. Avoid her face, any audience member's face, diagonal batik rows, S-shaped diagonal bands, parang or lereng batik motif, modern stage lights, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -141,7 +141,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 10 · Slide 10**
+**Ilustrasi 10, slide 10**
 
 ```
 Wide shot from behind, slightly elevated, centered. Inside the Istora Senayan sports hall in Jakarta, 1963, during a daytime state ceremony. Foreground: a row of teenage girls seen only from behind, standing at attention, wearing different Indonesian regional costumes such as kebaya, songket shawls and simple headdresses, each holding a small red-and-white paper flag. Middle ground: the polished hall floor and a distant line of officials, tiny and indistinct. Background: the vast roof structure and tiered stands filled with spectators, bright daylight from high windows. The mood is formal, excited and disciplined. Bright, warm daylight; small flags fluttering. Keep the upper-middle third of the frame calm and uncluttered. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate early-1960s Jakarta state ceremony. Avoid faces, any single figure in focus among the officials, parang batik motif, modern sportswear, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -150,7 +150,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 11 · Slide 11**
+**Ilustrasi 11, slide 11**
 
 ```
 Medium close-up at eye level, centered. A modest guest room of a palace guesthouse in Jakarta, 1966, late afternoon. Foreground: a neatly folded batik cloth with small scattered flowers on a plain cream background, with no stripes and no diagonal bands, lying on a polished wooden table, beside a sealed envelope and a fountain pen. Middle ground: a carved wooden chair and a small vase with a few jasmine sprigs. Background: tall louvered windows, half shuttered, and the garden outside dimming. No people. The mood is quiet and uncertain, a small private moment in a turbulent year. Warm low sunlight cuts through the shutters in stripes across the table. Keep the upper-middle third of the frame calm and uncluttered. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate mid-1960s Indonesian interior. Avoid people, faces, diagonal batik rows, S-shaped diagonal bands, parang or lereng batik motif, readable writing, modern objects, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -159,7 +159,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 12 · Slide 12**
+**Ilustrasi 12, slide 12**
 
 ```
 Medium shot at eye level, centered. A dim wall with faded floral wallpaper in an old house in Jakarta, 1960s, at dusk. Middle ground: three empty antique picture frames of different sizes hanging side by side, one slightly crooked, their glass dusty and catching faint light, with no photographs inside. Foreground: the edge of a small wooden side table with a folded cloth. Background: soft shadows and a pale rectangle on the wallpaper where another frame once hung. No people. The mood is uncertain and quiet, like names remembered without proof. Keep the central area low in detail and low in contrast, because text will be placed over it. A single warm lamp from the left casts long, soft shadows. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate 1960s Indonesian domestic interior. Avoid people, faces, photographs or images inside the frames, readable writing, modern objects, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.
@@ -168,7 +168,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Ilustrasi 14 · Slide 14**
+**Ilustrasi 14, slide 14**
 
 ```
 Medium close-up, slightly high angle, centered. An old teak writing desk in a dim room in Jakarta at early dawn, the same desk as in a quiet night scene before. Foreground: folded handwritten notes now tied together with a faded ribbon, and old photographs stacked neatly face down so that only their blank, yellowed backs show. Middle ground: a black velvet peci cap beside a brass oil lamp whose flame has just gone out, a thin thread of smoke rising from the wick. Background: a wooden window shutter half open, pale dawn light entering. No people. The mood is calm and reflective, the end of a long night of reading. Keep the central area low in detail and low in contrast, because text will be placed over it. Cool dawn light meets the last warm glow of the lamp wick. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading. Palette: warm earth tones of deep charcoal, burnt umber, ochre and muted cream, deep shadows, and a single warm amber light source. Historically accurate mid-20th-century Indonesian interior. Avoid people, faces, visible images on the photographs, readable writing, modern objects, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, letters, labels, watermarks.

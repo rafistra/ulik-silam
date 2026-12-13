@@ -188,7 +188,7 @@ export function buatSeri(isi = {}) {
       if (b.baru) {
         fs.mkdirSync(path.dirname(f), { recursive: true });
         dibuat.push({ jenis: 'dir', path: path.dirname(f) });
-        data.tulisKunciBerkas(f, isiProyekBaru({ slug: b.slug, judul: `${r.nama} · ${r.kanal.sebutanBagian} ${b.part}`, kanal: r.kanal.id, seri: r.slug, part: b.part }));
+        data.tulisKunciBerkas(f, isiProyekBaru({ slug: b.slug, judul: `${r.nama}: ${r.kanal.sebutanBagian} ${b.part}`, kanal: r.kanal.id, seri: r.slug, part: b.part }));
       } else {
         dibuat.push({ jenis: 'kunci', path: f, lama: fs.readFileSync(f, 'utf8') });
         data.tulisKunciBerkas(f, { seri: r.slug, part: b.part });
@@ -221,9 +221,9 @@ export function aturUrutan(slugSeri, urutan) {
   urutan.forEach((s, i) => {
     const b = d.bagian.find((x) => x.slug === s);
     if (b.part === i + 1) return;
-    // Judul bawaan "<nama> · <sebutan> <n>" ikut nomor baru; judul yang sudah diganti tidak disentuh.
-    const otomatis = b.judul === `${d.nama} · ${d.sebutanBagian} ${b.part}`;
-    data.tulisKunciBerkas(fileProyek(s), { part: i + 1, ...(otomatis ? { judul: `${d.nama} · ${d.sebutanBagian} ${i + 1}` } : {}) });
+    // Judul bawaan "<nama>: <sebutan> <n>" (atau format lama dengan titik tengah) ikut nomor baru; judul yang sudah diganti tidak disentuh.
+    const otomatis = [`${d.nama}: ${d.sebutanBagian} ${b.part}`, `${d.nama} \u00B7 ${d.sebutanBagian} ${b.part}`].includes(b.judul);
+    data.tulisKunciBerkas(fileProyek(s), { part: i + 1, ...(otomatis ? { judul: `${d.nama}: ${d.sebutanBagian} ${i + 1}` } : {}) });
     berkas.push(`proyek/${s}/proyek.yaml`);
   });
   data.tulisKunciBerkas(fileSeri(slugSeri), { urutan });
@@ -248,7 +248,7 @@ export function tambahBagian(slugSeri, { slug = null } = {}) {
     while (fs.existsSync(path.dirname(fileProyek(slugBagian(slugSeri, d.sebutanBagian, k))))) k++;
     s = slugBagian(slugSeri, d.sebutanBagian, k);
     fs.mkdirSync(path.dirname(fileProyek(s)), { recursive: true });
-    data.tulisKunciBerkas(fileProyek(s), isiProyekBaru({ slug: s, judul: `${d.nama} · ${d.sebutanBagian} ${n}`, kanal: d.kanal, seri: slugSeri, part: n }));
+    data.tulisKunciBerkas(fileProyek(s), isiProyekBaru({ slug: s, judul: `${d.nama}: ${d.sebutanBagian} ${n}`, kanal: d.kanal, seri: slugSeri, part: n }));
   }
   const urutan = [...d.bagian.map((b) => b.slug), s];
   data.tulisKunciBerkas(fileSeri(slugSeri), { urutan, jumlah: Math.max(d.jumlah, urutan.length) });
@@ -318,8 +318,8 @@ export function kandidatSeri(berkasPengaturan) {
     if (p.format === 'Gabungan') continue;
     if (p.seri && !ada.has(p.seri)) tambah(`seri:${p.seri}`, p.seri, p, p.part, `Nilai seri "${p.seri}" tanpa seri.yaml`);
     else if (!p.seri) {
-      const m = /^(.*?)[\s(:·,-]*\b(?:Part|Episode|Bagian)\s+(\d+)\)?\s*:?(.*)$/i.exec(p.judul);
-      if (m && m[1].trim()) tambah(`judul:${data.slugNama(m[1])}`, m[1].trim().replace(/[\s(:·,-]+$/, ''), p, +m[2], 'Judul memuat Part atau Episode');
+      const m = /^(.*?)[\s(:\u00B7,-]*\b(?:Part|Episode|Bagian)\s+(\d+)\)?\s*:?(.*)$/i.exec(p.judul);
+      if (m && m[1].trim()) tambah(`judul:${data.slugNama(m[1])}`, m[1].trim().replace(/[\s(:\u00B7,-]+$/, ''), p, +m[2], 'Judul memuat Part atau Episode');
     }
   }
   for (const g of proyek.filter((p) => p.format === 'Gabungan' && Array.isArray(p.bagian) && !(p.dariSeri && ada.has(p.dariSeri)) && !(p.seri && ada.has(p.seri)))) {

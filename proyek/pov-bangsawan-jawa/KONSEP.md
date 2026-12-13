@@ -1,6 +1,6 @@
 # Konsep Video POV: Bangsawan Jawa Abad ke-19
 
-Oct 12, 2026 · @Rafi
+Oct 12, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Video POV berdurasi sekitar 2 menit 50 detik, format 9:16, yang mengajak penonto
 | --- | --- |
 | Judul | POV: Kamu Bangsawan Jawa di Abad ke-19 |
 | Slug | pov-bangsawan-jawa |
-| Versi | v3 · 2026-10-17 |
+| Versi | v3, 2026-10-17 |
 | Lapisan | Sejarah |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
@@ -168,7 +168,7 @@ Ada 18 prompt siap salin: satu lembar karakter sebagai referensi, lalu satu prom
 
 ### Lembar karakter
 
-**Lembar karakter · Raden Mas**
+**Lembar karakter: Raden Mas**
 
 ```
 Character reference sheet of a young Javanese nobleman from Central Java in the 1850s, shown three times on a plain cream background: front view, side view, and back view, full body. He is about 20 years old, warm brown skin, slim face, thick eyebrows, calm serious expression, clean-shaven. He wears a brown sogan batik blangkon headcloth, a fitted ivory-white high-collar beskap jacket, a long brown sogan batik jarik wrap cloth with parang motif, and a keris dagger in a carved wooden sheath tucked at the back of his waist, clearly visible in the back view. Barefoot. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, intricate batik pattern details, warm earthy palette of sogan brown, indigo, muted gold and ivory. Vertical 9:16 aspect ratio. Avoid text, labels, modern objects, peci cap, and Balinese or Thai costume.
@@ -179,7 +179,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Hook
 
-**Adegan 1 · Narasi (0:00–0:10):** Kamu lahir sebagai putra seorang Bupati di tanah Jawa. Semua orang menunduk saat kamu lewat. Tapi tak semuanya menunduk karena hormat.
+**Narasi adegan 1 (0:00–0:10):** Kamu lahir sebagai putra seorang Bupati di tanah Jawa. Semua orang menunduk saat kamu lewat. Tapi tak semuanya menunduk karena hormat.
 
 ```
 Same character as the Raden Mas reference image. Wide shot inside a grand Javanese pendopo pavilion at dawn, carved teak pillars and a tiered joglo roof, soft blue dawn light glowing behind. The young nobleman stands in the center facing the viewer from a slightly low angle, dignified and calm. Several male servants in plain dark jackets and batik jarik kneel on the floor on both sides with heads bowed. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, intricate batik details, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid text, watermark, modern objects, electric light, peci cap, and Balinese or Thai costume.
@@ -190,7 +190,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Pagi
 
-**Adegan 2 · Narasi (0:10–0:20):** Sebelum matahari terbit, abdi dalem datang berjalan jongkok, karena berdiri tegak di hadapanmu adalah hal yang tak pantas.
+**Narasi adegan 2 (0:10–0:20):** Sebelum matahari terbit, abdi dalem datang berjalan jongkok, karena berdiri tegak di hadapanmu adalah hal yang tak pantas.
 
 ```
 First-person point of view of the young nobleman sitting on his bed in a Javanese noble bedroom in early morning. White mosquito net pulled open at the edges of the frame, the viewer's knees covered by a brown sogan parang batik cloth in the lower foreground. At the carved wooden doorway, a male servant in a plain dark jacket and batik jarik approaches in a low crouching walk with head bowed, holding a copper water basin with both hands. Pale blue morning light through wooden shutters. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, empty space in the top third. Avoid text, watermark, modern objects, and electric light.
@@ -199,7 +199,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:29):** Beberapa motif batik hanya pantas dikenakan kaum bangsawan. Dari kain yang melilit pinggangmu, orang langsung tahu siapa dirimu.
+**Narasi adegan 3 (0:20–0:29):** Beberapa motif batik hanya pantas dikenakan kaum bangsawan. Dari kain yang melilit pinggangmu, orang langsung tahu siapa dirimu.
 
 ```
 Same character as the Raden Mas reference image. First-person point of view looking down: the young nobleman's own warm brown hands adjust the folds of a long brown sogan batik jarik with an intricate parang motif at his waist, ivory-white beskap sleeves visible. In front of him, a kneeling servant raises a folded brown batik blangkon headcloth with both hands in a respectful offering. Wooden interior, soft morning light. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, highly detailed batik pattern, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, empty space in the top third. Avoid text, watermark, extra fingers, and modern objects.
@@ -208,7 +208,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:29–0:36):** Terakhir, keris diselipkan di pinggang belakang. Bukan untuk berkelahi. Ia pusaka, lambang kehormatan keluargamu.
+**Narasi adegan 4 (0:29–0:36):** Terakhir, keris diselipkan di pinggang belakang. Bukan untuk berkelahi. Ia pusaka, lambang kehormatan keluargamu.
 
 ```
 Same character as the Raden Mas reference image. Close-up from behind and slightly to the side of the young nobleman: his hand tucks a keris in a carved wooden sheath into the back of his batik waist sash. The ivory-white beskap jacket and the brown sogan parang batik jarik are shown in fine detail. Soft morning light, simple blurred wooden interior behind. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, subject in the middle third, empty space in the top third. Avoid text, watermark, an unsheathed blade, and the keris worn at the front.
@@ -217,7 +217,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:36–0:46):** Bahasamu pun berlapis. Kepada ayahmu, krama inggil yang paling halus. Kepada abdi dalem, cukup ngoko. Salah memilih kata bisa menjadi aib.
+**Narasi adegan 5 (0:36–0:46):** Bahasamu pun berlapis. Kepada ayahmu, krama inggil yang paling halus. Kepada abdi dalem, cukup ngoko. Salah memilih kata bisa menjadi aib.
 
 ```
 Same character as the Raden Mas reference image. Interior of a Javanese noble house in the morning. The young nobleman kneels on a woven mat and performs a respectful sembah gesture, palms pressed together and raised to his nose, toward his father seated on a carved wooden chair. The father is a dignified Javanese regent about 55 years old with a thin grey mustache, wearing a dark indigo beskap jacket, brown batik jarik, batik blangkon and a keris at his back. Behind the young nobleman, a servant kneels lower on the floor with head bowed. Warm morning light. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, empty space in the top third. Avoid text, watermark, and modern objects.
@@ -228,7 +228,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Siang
 
-**Adegan 6 · Narasi (0:46–0:57):** Menjelang siang, kamu berjalan ke pendopo di bawah payung kebesaran. Warnanya menandai pangkat keluargamu. Di sana, ayahmu, Kanjeng Bupati, menerima bawahannya.
+**Narasi adegan 6 (0:46–0:57):** Menjelang siang, kamu berjalan ke pendopo di bawah payung kebesaran. Warnanya menandai pangkat keluargamu. Di sana, ayahmu, Kanjeng Bupati, menerima bawahannya.
 
 ```
 Same character as the Raden Mas reference image. Bright midday in front of the large open pendopo of a Javanese regency residence. The young nobleman walks toward the pendopo, shaded by a large gilded ceremonial parasol held by a servant walking behind him. Inside the pendopo, lower-ranking Javanese officials in dark jackets and blangkon sit cross-legged on the floor in neat rows. Warm golden light, carved teak pillars. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid text, watermark, and modern objects.
@@ -237,7 +237,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:57–1:09):** Lalu tamu terpenting datang: kontrolir Belanda. Ayahmu menyambutnya dengan senyum. Di balik senyum itu ada hitungan: berapa pikul kopi dan tebu yang harus disetor desa-desa.
+**Narasi adegan 7 (0:57–1:09):** Lalu tamu terpenting datang: kontrolir Belanda. Ayahmu menyambutnya dengan senyum. Di balik senyum itu ada hitungan: berapa pikul kopi dan tebu yang harus disetor desa-desa.
 
 ```
 Same character as the Raden Mas reference image. Inside a Javanese pendopo at midday. A Javanese regent about 55 years old with a thin grey mustache, in a dark indigo beskap and batik blangkon, sits on a carved wooden chair facing a Dutch colonial civil official seated on another chair, a small table with tea cups between them. The Dutch official is a mid-19th-century European man with sideburns, wearing a dark long frock coat, white high-collar shirt and cravat. Both smile politely, but the mood is tense. The young nobleman sits cross-legged on the floor beside his father's chair, watching quietly. Javanese officials kneel in the background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Java. Vertical 9:16 aspect ratio, empty space in the top third. Avoid text, watermark, pith helmet, and early 20th-century safari uniform.
@@ -246,7 +246,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:09–1:21):** Inilah Tanam Paksa. Sejak 1830, desa wajib menyerahkan tanah dan tenaga untuk tanaman ekspor. Para bupati mendapat persenan dari hasil setoran itu. Termasuk ayahmu.
+**Narasi adegan 8 (1:09–1:21):** Inilah Tanam Paksa. Sejak 1830, desa wajib menyerahkan tanah dan tenaga untuk tanaman ekspor. Para bupati mendapat persenan dari hasil setoran itu. Termasuk ayahmu.
 
 ```
 First-person point of view of a young Javanese nobleman seated at a wooden table at midday, the edge of his ivory-white sleeve visible at the bottom of the frame. In the foreground lies an open handwritten ledger with columns of numbers in old-fashioned handwriting, and a European hand in a dark coat sleeve points at one figure. Burlap sacks of coffee beans and bundles of sugarcane are stacked in the corner of the room. Dramatic side light. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Java. Vertical 9:16 aspect ratio, empty space in the top third. Avoid readable text, watermark, and modern objects.
@@ -255,7 +255,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:21–1:30):** Kamu menoleh ke luar. Para petani berjongkok di alun-alun, menunggu keputusan yang dibuat tanpa mereka.
+**Narasi adegan 9 (1:21–1:30):** Kamu menoleh ke luar. Para petani berjongkok di alun-alun, menunggu keputusan yang dibuat tanpa mereka.
 
 ```
 Same character as the Raden Mas reference image. Over-the-shoulder view from behind the young nobleman standing at the edge of a Javanese pendopo, looking out at the town square under harsh midday sun. Rows of barefoot farmers in simple dark clothes and woven bamboo hats squat on the dusty ground, waiting. Two large banyan trees with fenced trunks stand in the distance. Hot, hazy atmosphere. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, empty space in the top third. Avoid text, watermark, and modern objects.
@@ -266,7 +266,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Sore
 
-**Adegan 10 · Narasi (1:30–1:38):** Sore hari, gurumu membuka serat, naskah beraksara Jawa. Kamu melagukan tembang macapat berisi nasihat budi pekerti.
+**Narasi adegan 10 (1:30–1:38):** Sore hari, gurumu membuka serat, naskah beraksara Jawa. Kamu melagukan tembang macapat berisi nasihat budi pekerti.
 
 ```
 Same character as the Raden Mas reference image. Afternoon in a quiet wooden study room. The young nobleman sits cross-legged on a woven mat facing an elderly Javanese teacher with white hair, in a plain dark jacket and blangkon. Between them, on a low carved wooden lectern, lies an open handwritten manuscript in Javanese script on aged paper. Warm orange afternoon light through carved wooden lattice windows. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, empty space in the top third. Avoid Latin text, watermark, and modern objects.
@@ -275,7 +275,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:38–1:45):** Lalu jemparingan: memanah sambil duduk bersila. Yang dilatih bukan hanya bidikan, tapi ketenangan hati.
+**Narasi adegan 11 (1:38–1:45):** Lalu jemparingan: memanah sambil duduk bersila. Yang dilatih bukan hanya bidikan, tapi ketenangan hati.
 
 ```
 Same character as the Raden Mas reference image. Late afternoon in a sandy courtyard. The young nobleman practices jemparingan, traditional Javanese archery: he sits cross-legged on the ground, draws a slender wooden bow tilted nearly horizontal across his body, and aims at a small cylindrical target hanging from a wooden frame in the distance. Calm, focused expression. Long orange shadows. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid text, watermark, a standing archer, and a modern bow.
@@ -284,7 +284,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:45–1:56):** Kamu berkuda melewati sawah. Setiap orang berhenti bekerja dan menunduk. Kamu bisa memilih untuk tidak melihat mereka. Kebanyakan bangsawan memilih begitu.
+**Narasi adegan 12 (1:45–1:56):** Kamu berkuda melewati sawah. Setiap orang berhenti bekerja dan menunduk. Kamu bisa memilih untuk tidak melihat mereka. Kebanyakan bangsawan memilih begitu.
 
 ```
 Same character as the Raden Mas reference image. Golden hour over rice fields in Central Java. The young nobleman rides a brown horse along a narrow dirt embankment between flooded green rice paddies. Farmers in woven bamboo hats stop working and bow deeply as he passes. The silhouette of a volcano rises on the horizon under a warm orange sky. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold, ivory and rice-field green, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid text, watermark, and modern objects.
@@ -293,7 +293,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:56–2:07):** Tapi sore itu, seorang anak tidak menunduk. Ia menatapmu lurus. Dan entah kenapa, kamulah yang lebih dulu membuang muka.
+**Narasi adegan 13 (1:56–2:07):** Tapi sore itu, seorang anak tidak menunduk. Ia menatapmu lurus. Dan entah kenapa, kamulah yang lebih dulu membuang muka.
 
 ```
 First-person point of view of a young Javanese nobleman on horseback at sunset, his warm brown hands holding leather reins at the bottom of the frame, ivory-white sleeves visible. On the rice field embankment ahead stands a thin barefoot village boy about 9 years old in simple faded clothes. He stands straight and looks directly into the viewer's eyes with a steady, unafraid gaze, while the adults behind him bow low. Golden-orange sunset light, quiet emotional mood. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, the boy in the middle third, empty space in the top third. Avoid text, watermark, and modern clothing.
@@ -304,7 +304,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Malam
 
-**Adegan 14 · Narasi (2:07–2:16):** Malam tiba. Pendopo diterangi blencong, lampu minyak di atas kelir. Gamelan ditabuh, dan dalang memulai pertunjukan semalam suntuk.
+**Narasi adegan 14 (2:07–2:16):** Malam tiba. Pendopo diterangi blencong, lampu minyak di atas kelir. Gamelan ditabuh, dan dalang memulai pertunjukan semalam suntuk.
 
 ```
 Same character as the Raden Mas reference image. Night inside a large Javanese pendopo during a wayang kulit shadow puppet performance. A white cloth screen glows under a hanging oil lamp; a puppeteer sits cross-legged in front of it holding carved leather puppets, with gamelan musicians and bronze instruments behind him. In the front row, the young nobleman and his father, an older man with a thin grey mustache in a dark indigo beskap, sit on mats watching. Warm flickering orange lamplight and deep shadows. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm palette of lamplight orange, sogan brown and deep indigo, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, empty space in the top third. Avoid text, watermark, and electric light.
@@ -313,7 +313,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:16–2:26):** Lakonnya Kumbakarna Gugur: ksatria yang tahu rajanya salah, tapi tetap maju membela negerinya. Ayahmu tertawa di adegan lucu. Kamu tidak.
+**Narasi adegan 15 (2:16–2:26):** Lakonnya Kumbakarna Gugur: ksatria yang tahu rajanya salah, tapi tetap maju membela negerinya. Ayahmu tertawa di adegan lucu. Kamu tidak.
 
 ```
 First-person point of view of a young Javanese nobleman watching a wayang kulit performance at night. In the center, an intricately carved leather puppet of the giant warrior Kumbakarna is held up against the glowing white screen, casting a huge dramatic shadow. At the edge of the frame, the profile of an older Javanese man with a thin grey mustache and batik blangkon, laughing. Flickering oil lamplight, deep indigo darkness around. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm palette of lamplight orange, sogan brown and deep indigo, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, the puppet in the middle third, empty space in the top third. Avoid text, watermark, and electric light.
@@ -322,7 +322,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:26–2:37):** Menjelang subuh, kamu duduk sendiri. Kain, keris, gelar, semuanya warisan. Pertanyaannya bukan apa yang kamu warisi, melainkan apa yang akan kamu lakukan dengannya.
+**Narasi adegan 16 (2:26–2:37):** Menjelang subuh, kamu duduk sendiri. Kain, keris, gelar, semuanya warisan. Pertanyaannya bukan apa yang kamu warisi, melainkan apa yang akan kamu lakukan dengannya.
 
 ```
 Same character as the Raden Mas reference image. Before dawn, the young nobleman sits alone on the edge steps of an empty Javanese pendopo, seen from the side, looking out pensively, the keris visible at his back. A single oil lamp still burns beside him. Beyond, a dark village silhouette and rice fields under a deep blue sky with fading stars. Quiet, melancholic mood. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep indigo, sogan brown and a small warm lamplight glow, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, main subject in the middle third, empty space in the top third. Avoid text, watermark, and electric light.
@@ -333,7 +333,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Penutup
 
-**Adegan 17 · Narasi (2:37–2:47):** Dihormati, dilayani, dan terjepit di antara rakyatmu dan penguasa asing. Jika kamu di posisinya, apa yang akan kamu pilih?
+**Narasi adegan 17 (2:37–2:47):** Dihormati, dilayani, dan terjepit di antara rakyatmu dan penguasa asing. Jika kamu di posisinya, apa yang akan kamu pilih?
 
 ```
 Same character as the Raden Mas reference image. Wide establishing shot at sunrise of a large Javanese regency pendopo facing a town square with two banyan trees, light morning mist. The young nobleman is a small figure standing in the center of the pendopo, turning to look back over his shoulder toward the viewer. Soft pink and gold sunrise sky. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, warm earthy palette of sogan brown, indigo, muted gold and ivory, historically accurate 1850s Central Java. Vertical 9:16 aspect ratio, large empty sky in the top third for text. Avoid text, watermark, and modern objects.
@@ -448,9 +448,9 @@ Musik dibagi menjadi tiga cue mengikuti perubahan suasana, lalu disambung di edi
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Pendopo Fajar | 1–3 | ±1:30 | Megah, tenang, sedikit tegang di akhir |
-| 2 · Sore di Pematang | 4 | ±0:45 | Sendu, reflektif, jarang |
-| 3 · Blencong | 5–6 | ±1:00 | Ramai khas wayang, lalu meredup ke satu gong |
+| 1: Pendopo Fajar | 1–3 | ±1:30 | Megah, tenang, sedikit tegang di akhir |
+| 2: Sore di Pematang | 4 | ±0:45 | Sendu, reflektif, jarang |
+| 3: Blencong | 5–6 | ±1:00 | Ramai khas wayang, lalu meredup ke satu gong |
 
 Pengaturan di Suno untuk ketiganya: mode Custom, Instrumental aktif, isi kolom Style of Music di Suno dengan blok di bawah, dan isi Exclude Styles.
 

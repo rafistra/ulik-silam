@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Pengikut Pakpak Sisingamangaraja XII |
 | Slug | pov-pengikut-pakpak-sisingamangaraja |
-| Versi | v2 · 2026-11-07 |
+| Versi | v2, 2026-11-07 |
 | Lapisan | Sejarah |
 | Latar | Tanah Pakpak, Dairi |
 | Durasi | 3:00 maksimum, target ±2:50 (perkiraan 2:52 termasuk ±5 dtk elemen merek, 130 kpm) |
@@ -49,8 +49,8 @@
 
 **Tangan baku "kamu"**
 
-- `Tangan baku · Babak 1–3` (adegan 1, 6, 8, 9, 10): Bare, lean, medium-brown forearms of a Pakpak man in his late twenties, sun-darkened and scratched by thorns, broad calloused palms with short broken nails and dirt in the knuckle creases, a few pale healed scars across the backs of the hands, no rings or bracelets, the frayed edge of a loose dark indigo-black handwoven cotton sleeve rolled up just below each elbow.
-- `Tangan baku · Babak 5` (adegan 13, epilog, "kamu" berusia ±70-an): Thin, deeply wrinkled medium-brown forearms of a Pakpak man in his seventies, loose skin with dark age spots, swollen knuckles and thick yellowed nails, the same pale old scars across the backs of the hands, no rings or bracelets, the frayed edge of a loose faded black handwoven cotton sleeve falling to the wrist.
+- `Tangan baku, Babak 1–3` (adegan 1, 6, 8, 9, 10): Bare, lean, medium-brown forearms of a Pakpak man in his late twenties, sun-darkened and scratched by thorns, broad calloused palms with short broken nails and dirt in the knuckle creases, a few pale healed scars across the backs of the hands, no rings or bracelets, the frayed edge of a loose dark indigo-black handwoven cotton sleeve rolled up just below each elbow.
+- `Tangan baku, Babak 5` (adegan 13, epilog, "kamu" berusia ±70-an): Thin, deeply wrinkled medium-brown forearms of a Pakpak man in his seventies, loose skin with dark age spots, swollen knuckles and thick yellowed nails, the same pale old scars across the backs of the hands, no rings or bracelets, the frayed edge of a loose faded black handwoven cotton sleeve falling to the wrist.
 
 **Figuran:** marsose digambarkan sebagai orang Ambon (mayoritas) dan Minahasa yang beragam usia, tinggi, dan wajah, berseragam lapangan biru tua (seragam biru KNIL sebelum 1911) dengan lencana trisula kecil di kerah dan sapu tangan merah di leher, sebagian besar bertelanjang kaki, karaben Mannlicher pendek, dan klewang; tanpa kain kepala oles dan tanpa unsur busana tokoh berlembar karakter. Kapten Christoffel tidak mendapat lembar (hanya adegan 4 dan 11) dan selalu ditulis dengan kalimat yang sama: "a short, wiry European officer in his early forties, barely 157 centimetres tall, with a sunburnt face, cold pale blue eyes and a long, thick brown moustache, in a dark navy-blue uniform jacket and a dark peaked cap". Penduduk Pakpak memakai oles indigo-hitam polos bergaris tepi merah-putih tipis, berbeda dari "kamu" lewat usia dan wajah. Lopian (adegan 14) wajahnya tersembunyi, lebih muda dan rambutnya terurai, tanpa anting, agar tidak tertukar dengan Rinsan. Setiap prompt dengan figuran memuat kalimat pembeda dan "background figures copying ... face or outfit, identical faces" di Avoid bila perlu.
 
@@ -148,7 +148,7 @@ Cara pakai: buat ketiga lembar karakter dulu dalam satu percakapan Gemini dan si
 
 ### Lembar karakter
 
-**Lembar karakter · Pengikut Pakpak**
+**Lembar karakter: Pengikut Pakpak**
 
 ```
 Character reference sheet of Pengikut Pakpak.
@@ -160,7 +160,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Sisingamangaraja XII**
+**Lembar karakter: Sisingamangaraja XII**
 
 ```
 Character reference sheet of Sisingamangaraja XII.
@@ -172,7 +172,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Rinsan**
+**Lembar karakter: Rinsan**
 
 ```
 Character reference sheet of Rinsan.
@@ -186,7 +186,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Jejak di Hutan Pakpak
 
-**Adegan 1 · Narasi (0:00–0:10):** Tiga tahun kamu ikut menyembunyikan rajamu di hutan Pakpak. Hari ini, marsose menemukan jejak kalian. Dan mereka tidak akan berhenti.
+**Narasi adegan 1 (0:00–0:10):** Tiga tahun kamu ikut menyembunyikan rajamu di hutan Pakpak. Hari ini, marsose menemukan jejak kalian. Dan mereka tidak akan berhenti.
 
 ```
 The viewer is Pengikut Pakpak: the hands and forearms in the foreground match the first-person panel of the Pengikut Pakpak reference image.
@@ -200,7 +200,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:21):** Rajamu adalah Sisingamangaraja XII, raja-imam dari Bakkara. Hampir tiga puluh tahun ia melawan Belanda. Orang bilang, peluru tak mempan di tubuhnya.
+**Narasi adegan 2 (0:10–0:21):** Rajamu adalah Sisingamangaraja XII, raja-imam dari Bakkara. Hampir tiga puluh tahun ia melawan Belanda. Orang bilang, peluru tak mempan di tubuhnya.
 
 ```
 Same character as the Sisingamangaraja XII reference image.
@@ -213,7 +213,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:21–0:31):** Rombongan kalian tinggal sedikit: dua putranya, putrinya, beberapa pengikut. Sebagian keluarganya sudah tertangkap. Lalu siapa yang menuntun para pemburu ke sini?
+**Narasi adegan 3 (0:21–0:31):** Rombongan kalian tinggal sedikit: dua putranya, putrinya, beberapa pengikut. Sebagian keluarganya sudah tertangkap. Lalu siapa yang menuntun para pemburu ke sini?
 
 ```
 Same character as the Rinsan reference image.
@@ -229,7 +229,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Para Pemburu
 
-**Adegan 4 · Narasi (0:31–0:43):** Anehnya, hampir tak ada orang Belanda di antara para pemburu. Kebanyakan orang Ambon, berkulit cokelat sepertimu. Hanya perwiranya orang Eropa, dipimpin Kapten Christoffel.
+**Narasi adegan 4 (0:31–0:43):** Anehnya, hampir tak ada orang Belanda di antara para pemburu. Kebanyakan orang Ambon, berkulit cokelat sepertimu. Hanya perwiranya orang Eropa, dipimpin Kapten Christoffel.
 
 ```
 Medium-wide shot from a low angle on a muddy forest trail in grey afternoon light, a column of soldiers pushing through rattan and ferns.
@@ -241,7 +241,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:43–0:53):** Seorang marsose muda membasuh muka di sungai, jauh dari kampungnya. Mungkin ia pun tak pernah melihat wajah raja yang diburunya.
+**Narasi adegan 5 (0:43–0:53):** Seorang marsose muda membasuh muka di sungai, jauh dari kampungnya. Mungkin ia pun tak pernah melihat wajah raja yang diburunya.
 
 ```
 Medium shot at eye level beside a small clear forest stream in grey late-afternoon light.
@@ -253,7 +253,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:53–1:04):** Lalu kamu melihatnya: penunjuk jalan rajamu sendiri, memimpin barisan mereka. Dua anak bawaannya disandera. Di tengah jalan, ia menolak melangkah lagi.
+**Narasi adegan 6 (0:53–1:04):** Lalu kamu melihatnya: penunjuk jalan rajamu sendiri, memimpin barisan mereka. Dua anak bawaannya disandera. Di tengah jalan, ia menolak melangkah lagi.
 
 ```
 The viewer is Pengikut Pakpak: the hands and forearms in the foreground match the first-person panel of the Pengikut Pakpak reference image.
@@ -267,7 +267,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:04–1:13):** Tapi ranting patah sudah cukup. Mereka membaca jejak, lalu menunjuk ke bawah... ke jurang tempat rajamu bersembunyi.
+**Narasi adegan 7 (1:04–1:13):** Tapi ranting patah sudah cukup. Mereka membaca jejak, lalu menunjuk ke bawah... ke jurang tempat rajamu bersembunyi.
 
 ```
 Low-angle close-medium shot at ground level on a forest slope in fading grey light.
@@ -281,7 +281,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Jurang
 
-**Adegan 8 · Narasi (1:13–1:21):** Kamu punya satu jalan pintas, mungkin hanya beberapa menit. Terlambat. Empat marsose sudah mengepung dasar jurang.
+**Narasi adegan 8 (1:13–1:21):** Kamu punya satu jalan pintas, mungkin hanya beberapa menit. Terlambat. Empat marsose sudah mengepung dasar jurang.
 
 ```
 The viewer is Pengikut Pakpak: the hands and forearms in the foreground match the first-person panel of the Pengikut Pakpak reference image.
@@ -295,7 +295,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:21–1:28):** Dari atas tebing, kamu mendengar suara rajamu. "Ahu Si Singamangaraja!" Akulah Si Singamangaraja.
+**Narasi adegan 9 (1:21–1:28):** Dari atas tebing, kamu mendengar suara rajamu. "Ahu Si Singamangaraja!" Akulah Si Singamangaraja.
 
 ```
 The viewer is Pengikut Pakpak: the hands and forearms in the foreground match the first-person panel of the Pengikut Pakpak reference image.
@@ -310,7 +310,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:28–1:37):** Lalu letusan senapan. Setelah itu... hutan sunyi. Kamu belum tahu siapa yang roboh.
+**Narasi adegan 10 (1:28–1:37):** Lalu letusan senapan. Setelah itu... hutan sunyi. Kamu belum tahu siapa yang roboh.
 
 ```
 The viewer is Pengikut Pakpak: the hands and forearms in the foreground match the first-person panel of the Pengikut Pakpak reference image.
@@ -326,7 +326,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Sesudah Letusan
 
-**Adegan 11 · Narasi (1:37–1:48):** Raja yang konon kebal peluru itu diusung keluar dari jurang, bersama kedua putranya. Seorang putrinya, Rinsan, digiring hidup-hidup ke hadapan sang kapten.
+**Narasi adegan 11 (1:37–1:48):** Raja yang konon kebal peluru itu diusung keluar dari jurang, bersama kedua putranya. Seorang putrinya, Rinsan, digiring hidup-hidup ke hadapan sang kapten.
 
 ```
 Same character as the Rinsan reference image.
@@ -339,7 +339,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:48–1:59):** Jasadnya diarak dari kampung ke kampung, agar orang percaya ia sudah mati. Tapi di kampungmu, orang berbisik: rajamu tidak mati oleh peluru.
+**Narasi adegan 12 (1:48–1:59):** Jasadnya diarak dari kampung ke kampung, agar orang percaya ia sudah mati. Tapi di kampungmu, orang berbisik: rajamu tidak mati oleh peluru.
 
 ```
 Medium-wide shot at eye level at the bamboo-stockade gate of a Pakpak hill village in late afternoon, wooden stilt houses with steep palm-fibre thatched roofs whose ridge ends curve upward behind.
@@ -353,7 +353,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Tuturan Para Tetua
 
-**Adegan 13 · Narasi (1:59–2:08):** Bertahun-tahun kemudian, cucumu bertanya: bagaimana raja yang kebal bisa gugur? Kamu menjawab dengan tuturan para tetua.
+**Narasi adegan 13 (1:59–2:08):** Bertahun-tahun kemudian, cucumu bertanya: bagaimana raja yang kebal bisa gugur? Kamu menjawab dengan tuturan para tetua.
 
 ```
 The viewer is Pengikut Pakpak: the hands and forearms in the foreground match the first-person panel of the Pengikut Pakpak reference image, aged by about forty years as described below.
@@ -367,7 +367,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:08–2:17):** Konon, putrinya, Lopian, tertembak lebih dulu. Sang raja merengkuhnya. Darah itu, katanya, meluruhkan kesaktiannya. Tapi catatan Belanda bercerita lain.
+**Narasi adegan 14 (2:08–2:17):** Konon, putrinya, Lopian, tertembak lebih dulu. Sang raja merengkuhnya. Darah itu, katanya, meluruhkan kesaktiannya. Tapi catatan Belanda bercerita lain.
 
 ```
 Same character as the Sisingamangaraja XII reference image.
@@ -382,7 +382,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Dua Catatan
 
-**Adegan 15 · Narasi (2:17–2:28):** Dalam arsip Belanda, kematian Lopian tak tercatat. Laporan resmi bilang sang raja menyerang dengan rencong. Rinsan bersaksi lain: ayahnya sudah menyerah.
+**Narasi adegan 15 (2:17–2:28):** Dalam arsip Belanda, kematian Lopian tak tercatat. Laporan resmi bilang sang raja menyerang dengan rencong. Rinsan bersaksi lain: ayahnya sudah menyerah.
 
 ```
 Same character as the Rinsan reference image.
@@ -395,7 +395,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:28–2:36):** Marsose asal Minahasa yang disebut menembaknya diganjar bintang Willems-Orde. Tahun 1961, rajamu diangkat menjadi Pahlawan Nasional.
+**Narasi adegan 16 (2:28–2:36):** Marsose asal Minahasa yang disebut menembaknya diganjar bintang Willems-Orde. Tahun 1961, rajamu diangkat menjadi Pahlawan Nasional.
 
 ```
 Close-up still life at a slightly high angle on a dark wooden surface lit by a single oil lamp at night.
@@ -407,7 +407,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:36–2:47):** Belanda memakamkannya di Tarutung, lalu makamnya dipindah ke Balige. Tapi sebagian orang Pakpak percaya... ia tak pernah meninggalkan lembah itu.
+**Narasi adegan 17 (2:36–2:47):** Belanda memakamkannya di Tarutung, lalu makamnya dipindah ke Balige. Tapi sebagian orang Pakpak percaya... ia tak pernah meninggalkan lembah itu.
 
 ```
 Same character as the Pengikut Pakpak reference image.
@@ -515,9 +515,9 @@ Karakter: 501
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Pelarian | 1–2 | 1:20 | Tegang dan senyap, denyut genderang pelan seperti langkah |
-| 2 · Jurang | 3–4 | 0:55 | Hitung mundur yang memuncak lalu patah menjadi sunyi dan ratapan |
-| 3 · Tuturan | 5–6 | 0:55 | Hangat, sedih, dan terbuka seperti cerita di depan perapian |
+| 1: Pelarian | 1–2 | 1:20 | Tegang dan senyap, denyut genderang pelan seperti langkah |
+| 2: Jurang | 3–4 | 0:55 | Hitung mundur yang memuncak lalu patah menjadi sunyi dan ratapan |
+| 3: Tuturan | 5–6 | 0:55 | Hangat, sedih, dan terbuka seperti cerita di depan perapian |
 
 **Cue 1**
 
@@ -770,6 +770,6 @@ Sisingamangaraja XII tidak punya referensi foto (tidak pernah difoto); jangan me
 
 ## Ide cadangan
 
-- sejarah · Gugurnya Sisingamangaraja XII · POV Rinsan, putri yang ditangkap hidup-hidup dan bertahun-tahun kemudian bersaksi bahwa ayahnya sudah menyerah · Hook: "Kamu satu-satunya yang melihat ayahmu menyerahkan pedangnya. Tak ada yang mencatat kesaksianmu." (Ditolak untuk versi ini: menaruh pikiran rekaan pada tokoh nyata yang keluarganya masih hidup.)
-- sejarah · Ekspedisi Christoffel 1907 · POV marsose Minahasa muda dalam ekspedisi 10 minggu, dari Cimahi sampai jurang, lalu menerima bintang yang tidak bisa ia banggakan · Hook: "Kamu dijanjikan bonus bila raja itu tertangkap hidup-hidup. Kaptenmu tidak berniat begitu." (Ditolak: berisiko terbaca sebagai glorifikasi penembak dan menyentuh SARA.)
-- sejarah · Keluarga Sisingamangaraja sesudah 1907 · POV salah satu putra yang selamat, dibaptis di Pea Raja 1911 lalu disekolahkan ke Jawa, rentang 1907–1911 · Hook: "Ayahmu mati melawan zending. Hari ini, kamu dibaptis di depan mereka." (Disimpan untuk seri lanjutan; sumber: Kozok, Paradigma 16(2); Stevens 2008.)
+- sejarah, Gugurnya Sisingamangaraja XII, POV Rinsan, putri yang ditangkap hidup-hidup dan bertahun-tahun kemudian bersaksi bahwa ayahnya sudah menyerah, Hook: "Kamu satu-satunya yang melihat ayahmu menyerahkan pedangnya. Tak ada yang mencatat kesaksianmu." (Ditolak untuk versi ini: menaruh pikiran rekaan pada tokoh nyata yang keluarganya masih hidup.)
+- sejarah, Ekspedisi Christoffel 1907, POV marsose Minahasa muda dalam ekspedisi 10 minggu, dari Cimahi sampai jurang, lalu menerima bintang yang tidak bisa ia banggakan, Hook: "Kamu dijanjikan bonus bila raja itu tertangkap hidup-hidup. Kaptenmu tidak berniat begitu." (Ditolak: berisiko terbaca sebagai glorifikasi penembak dan menyentuh SARA.)
+- sejarah, Keluarga Sisingamangaraja sesudah 1907, POV salah satu putra yang selamat, dibaptis di Pea Raja 1911 lalu disekolahkan ke Jawa, rentang 1907–1911, Hook: "Ayahmu mati melawan zending. Hari ini, kamu dibaptis di depan mereka." (Disimpan untuk seri lanjutan; sumber: Kozok, Paradigma 16(2); Stevens 2008.)

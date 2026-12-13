@@ -47,7 +47,7 @@ export function rencanaBagian(bagianList) {
 /** Teks penanda kartu bab (`i` dari `n`) atau sampul (jumlah `n`). `satuan` = kanal.json `video.satuanGabungan` ("Bagian"). */
 export function teksPenanda(satuan, jenis, i, n) {
   satuan ||= 'Bagian';
-  return jenis === 'sampul' ? `Seri lengkap · ${n} ${satuan.toLowerCase()}` : `${satuan} ${i} dari ${n}`;
+  return jenis === 'sampul' ? `Seri lengkap, ${n} ${satuan.toLowerCase()}` : `${satuan} ${i} dari ${n}`;
 }
 
 /** Daftar masalah gabungan; kosong = lolos. `bagian`: {slug, ada, akun}; akun kosong = `bawaan` (id kanal bawaan). */

@@ -1,6 +1,6 @@
 # Konsep Ulik Malam: Tali Pocong - Episode 1
 
-Nov 30, 2026 · @Rafi
+Nov 30, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Di malam ketujuh, Bayu tertidur saat menjaga makam pamannya yang meninggal hari 
 | --- | --- |
 | Judul | Yang Hilang dari Makam |
 | Slug | malam-tali-pocong-1-makam |
-| Versi | v1 · 2026-11-30 |
+| Versi | v1, 2026-11-30 |
 | Durasi | 1:15 maksimum, target ±1:10 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -23,14 +23,14 @@ Di malam ketujuh, Bayu tertidur saat menjaga makam pamannya yang meninggal hari 
 | Kata kunci | Makam |
 | Warna seri | Biru kelabu cahaya bulan di atas kabut tanah |
 | Motif bunyi | Lolong anjing bersahutan yang berpindah dari rumah ke rumah |
-| Template | F · Benda berpindah |
+| Template | F: Benda berpindah |
 | Latar | Desa rekaan di tepi hutan jati, Jawa Tengah, akhir 1990-an |
 
 **Premis:** Tali pocong seorang lelaki yang meninggal hari Selasa Kliwon diambil dari makamnya, dan sejak malam itu ada yang berkeliling desa mencari siapa yang memegangnya.
 
 Asumsi:
 
-- Episode 1 dari 3 (Template F · Benda berpindah): tali berpindah ke pemilik pertama, Pak Jono. Episode 2 ke Darman, episode 3 kembali ke rumah almarhum.
+- Episode 1 dari 3 (Template F: Benda berpindah): tali berpindah ke pemilik pertama, Pak Jono. Episode 2 ke Darman, episode 3 kembali ke rumah almarhum.
 - Penampakan hanya tanda (bunyi kain, tanah terbuka, lolong anjing, jejak tanah basah), sesuai peta penampakan seri.
 - Bu Warsi (istri almarhum) dan Mbah Sastro (sesepuh desa) muncul sebagai tokoh berdialog di luar tokoh tetap. Bu Warsi kemungkinan muncul lagi di episode 3.
 - "Malam ketujuh" dipilih sebagai waktu cerita, bukan unsur pakem.
@@ -115,7 +115,7 @@ Aspect ratio: 9:16
 
 ### Lembar karakter
 
-**Lembar karakter · Bayu**
+**Lembar karakter: Bayu**
 
 ```
 Character reference sheet of Bayu.
@@ -130,7 +130,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Jaga
 
-**Adegan 1 · Narasi (0:00–0:07):** Pak Warno meninggal hari Selasa Kliwon. Sejak itu, makamnya tidak pernah ditinggal sendirian.
+**Narasi adegan 1 (0:00–0:07):** Pak Warno meninggal hari Selasa Kliwon. Sejak itu, makamnya tidak pernah ditinggal sendirian.
 
 ```
 First-person view from a woven pandanus mat beside a fresh village grave at night in rural Central Java.
@@ -142,7 +142,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:07–0:17):** Kata orang tua, tali pocong orang yang meninggal hari itu diincar. Jadi keluarga berjaga sampai malam keempat puluh. Bu Warsi: "Jangan tidur sebelum subuh."
+**Narasi adegan 2 (0:07–0:17):** Kata orang tua, tali pocong orang yang meninggal hari itu diincar. Jadi keluarga berjaga sampai malam keempat puluh. Bu Warsi: "Jangan tidur sebelum subuh."
 
 ```
 Same character as the Bayu reference image.
@@ -155,7 +155,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:26):** Malam ketujuh, giliran Bayu. Senternya mulai redup. Matanya makin berat...
+**Narasi adegan 3 (0:17–0:26):** Malam ketujuh, giliran Bayu. Senternya mulai redup. Matanya makin berat...
 
 ```
 First-person view looking down from a woven pandanus mat at night: Bayu's own legs in a plain dark-green sarung, his right hand with brown skin and a rolled dark-grey sleeve resting on an old dented metal flashlight in his lap, its beam turning weak and yellowish.
@@ -167,7 +167,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:26–0:29):** -
+**Narasi adegan 4 (0:26–0:29):** -
 
 ```
 Ground-level close-up at the head end of a fresh grave at night: the plain wooden grave marker and scattered flower petals, a few petals slightly pushed aside.
@@ -181,7 +181,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Pagi
 
-**Adegan 5 · Narasi (0:29–0:37):** Bayu terbangun saat azan subuh. Sejak tadi, ia tidak sendirian.
+**Narasi adegan 5 (0:29–0:37):** Bayu terbangun saat azan subuh. Sejak tadi, ia tidak sendirian.
 
 ```
 Same character as the Bayu reference image.
@@ -193,7 +193,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:37–0:44):** Di kepala makam, tanahnya terbuka sejengkal. Rapi, seperti digali tangan.
+**Narasi adegan 6 (0:37–0:44):** Di kepala makam, tanahnya terbuka sejengkal. Rapi, seperti digali tangan.
 
 ```
 First-person close view at dawn of the head end of the fresh grave: beside the wooden marker, a small neat hand-sized gap in the dark earth, only dark shadow inside and nothing visible within it. Flower petals are scattered in one direction away from it. Cold flat dawn light, mist low on the ground.
@@ -204,7 +204,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:44–0:47):** Bayu: "Saya cuma merem sebentar." Mbah Sastro: "Yang diambil talinya."
+**Narasi adegan 7 (0:44–0:47):** Bayu: "Saya cuma merem sebentar." Mbah Sastro: "Yang diambil talinya."
 
 ```
 Same character as the Bayu reference image.
@@ -218,7 +218,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Lolong
 
-**Adegan 8 · Narasi (0:47–0:56):** Malam berikutnya, anjing di ujung desa melolong. Lalu sebelahnya. Lalu sebelahnya lagi...
+**Narasi adegan 8 (0:47–0:56):** Malam berikutnya, anjing di ujung desa melolong. Lalu sebelahnya. Lalu sebelahnya lagi...
 
 ```
 First-person view at night through the wooden window frame of a village house: a misty dirt road in rural Central Java lined with wooden houses and bamboo fences, all dark. A single pale bulb on a wooden electricity pole at the far end of the road is the only light. No people on the road.
@@ -229,7 +229,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (0:56–0:59):** -
+**Narasi adegan 9 (0:56–0:59):** -
 
 ```
 The same empty village dirt road at night under the single pale bulb on a wooden pole, seen at road level: low mist drifting along the bamboo fences in one direction, toward the far end of the road. Dark house shapes on both sides, no people, no animals visible.
@@ -240,7 +240,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (0:59–1:10):** Lolongnya berhenti di rumah Pak Jono. Paginya, ada jejak tanah basah sampai ke pintu. Pak Jono sudah pergi... membawa bungkusan kain.
+**Narasi adegan 10 (0:59–1:10):** Lolongnya berhenti di rumah Pak Jono. Paginya, ada jejak tanah basah sampai ke pintu. Pak Jono sudah pergi... membawa bungkusan kain.
 
 ```
 First-person view on a grey overcast morning in front of a small wooden village house with a bamboo fence: a trail of wet dark earth marks leads from the dirt road across the yard to the front door, which stands slightly open onto darkness inside. On a clothesline on the porch hangs a faded blue-and-white large-check sarung. No people in sight.
@@ -251,7 +251,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Sampul · Adegan dasar:**
+**Sampul adegan dasar:**
 
 ```
 A quiet village cemetery under teak trees at night in rural Central Java, seen from a low angle: a single strip of white cotton cloth tied in a simple knot lies on dark damp earth beside a weathered plain wooden grave marker, caught in a narrow beam of cold moonlight breaking through the leaves. Thin ground mist, old grave markers fading into darkness. No people and no creature in the image.
@@ -327,8 +327,8 @@ Voice khusus Ulik Malam: perempuan atau pria dewasa bernada rendah dan tenang, t
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Jaga | 1–2 | 0:47 | Drone rendah yang menunggu di makam, turun ke nol sebelum bunyi kain, masuk lagi tipis saat fajar |
-| 2 · Lolong | 3 | 0:23 | Dingin dan berjalan, turun ke nol sebelum lolong bersahutan, berhenti mati di bungkusan kain |
+| 1: Jaga | 1–2 | 0:47 | Drone rendah yang menunggu di makam, turun ke nol sebelum bunyi kain, masuk lagi tipis saat fajar |
+| 2: Lolong | 3 | 0:23 | Dingin dan berjalan, turun ke nol sebelum lolong bersahutan, berhenti mati di bungkusan kain |
 
 Pengaturan: Custom, Instrumental. Musik turun ke nol satu detik sebelum adegan 4 dan adegan 9, lalu masuk lagi pelan di adegan sesudahnya.
 
@@ -417,16 +417,16 @@ Episode 1 dari 3 di playlist Tali Pocong.
 ```
 Nama seri: Tali Pocong
 Jenis cerita: Legenda | Pernyataan jenis: "Legenda Jawa: kepercayaan rakyat, bukan ajaran agama."
-Template: F · Benda berpindah | Jumlah episode: 3
+Template: F: Benda berpindah | Jumlah episode: 3
 Sudut pandang: Narator
 Latar: desa rekaan di tepi hutan jati, Jawa Tengah, akhir 1990-an
 Tokoh tetap: Bayu, Lastri, Pak Jono, Darman
 Aturan inti: setiap malam sesuatu berkeliling desa dan berhenti di rumah siapa pun yang memegang tali itu; tali harus kembali ke makam sebelum malam ke-40
 Warna suasana: biru kelabu cahaya bulan di atas kabut tanah | Benda pusat: seutas tali kain putih bersimpul | Motif bunyi: lolong anjing bersahutan yang berpindah dari rumah ke rumah
 Peta episode:
-  Episode 1 · Malam Ketujuh · kata kunci Makam · tali diambil saat Bayu tertidur · cliffhanger Jono pergi membawa bungkusan · detail tersembunyi laki-laki bersarung kotak-kotak di pemakaman · penampakan tanda
-  Episode 2 · Bungkusan Titipan · kata kunci Bungkusan · bungkusan dititipkan ke Darman · cliffhanger isi bungkusan · detail tersembunyi noda putih di spion · penampakan sekilas
-  Episode 3 · Ketukan di Rumah Sendiri · kata kunci Pintu · tali kembali ke rumah almarhum · penutup tali kembali ke makam · detail tersembunyi sandal almarhum menghadap keluar · penampakan jelas
+  Episode 1: Malam Ketujuh; kata kunci Makam; tali diambil saat Bayu tertidur; cliffhanger Jono pergi membawa bungkusan; detail tersembunyi laki-laki bersarung kotak-kotak di pemakaman; penampakan tanda
+  Episode 2: Bungkusan Titipan; kata kunci Bungkusan; bungkusan dititipkan ke Darman; cliffhanger isi bungkusan; detail tersembunyi noda putih di spion; penampakan sekilas
+  Episode 3: Ketukan di Rumah Sendiri; kata kunci Pintu; tali kembali ke rumah almarhum; penutup tali kembali ke makam; detail tersembunyi sandal almarhum menghadap keluar; penampakan jelas
 Hindari: penggalian kubur yang diperlihatkan, jenazah dan wajah pocong dari dekat, mantra atau tata cara pesugihan, motif pencurian yang menuduh profesi atau kelompok, pocong melompat atau lucu, nama desa atau makam nyata, kaitan dengan isu viral pocong keliling 2026, motif batik parang
 ```
 

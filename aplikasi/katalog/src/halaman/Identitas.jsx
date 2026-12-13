@@ -4,7 +4,7 @@ import React from 'react';
 import { useData } from '../data.jsx';
 import { useKanal, useTemaObjek, LabelTaksonomi } from '../kanal.jsx';
 import { Tautan } from '../rute.jsx';
-import { KotakGalat, Kosong, Kerangka } from '../ui.jsx';
+import { KotakGalat, Kosong, Kerangka, Pisah } from '../ui.jsx';
 
 /** Ciri kanal dalam kalimat, dari aturan dan isian kanal.json. */
 export function ciriKanal(k) {
@@ -64,7 +64,7 @@ export default function Identitas({ id }) {
           <h1 className="nama-kanal">{k.nama}</h1>
           {idn.tagline && <p className="redup">{idn.tagline}</p>}
           <p className="kecil redup">
-            <code>kanal/{id}/kanal.json</code> · <code>merek/{id}/</code> · versi merek {versi.merek || k.versiMerek?.merek || '-'}
+            <code>kanal/{id}/kanal.json</code><Pisah /><code>merek/{id}/</code><Pisah />versi merek {versi.merek || k.versiMerek?.merek || '-'}
           </p>
         </div>
       </header>
@@ -105,7 +105,7 @@ export default function Identitas({ id }) {
             return (
               <div key={g.name} className="blok">
                 <span className="label">
-                  {g.name} · {(tokens.type.families?.[g.family] || '').split(',')[0].replace(/"/g, '')}
+                  {g.name}<Pisah />{(tokens.type.families?.[g.family] || '').split(',')[0].replace(/"/g, '')}
                 </span>
                 <p style={{ fontFamily: tokens.type.families?.[g.family], fontSize: 'min(48px, 8vw)', lineHeight: 1.15, fontWeight: contoh?.fontWeight }}>{contoh?.sample || k.nama}</p>
                 {g.note && <p className="kecil redup">{g.note}</p>}

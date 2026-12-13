@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Perempuan Asing di Radio Surabaya, 1945 |
 | Slug | pov-ktut-tantri-surabaya |
-| Versi | v2 · 2026-11-10 |
+| Versi | v2, 2026-11-10 |
 | Lapisan | Sejarah |
 | Latar | Surabaya |
 | Durasi | 3:00 maksimum, target ±2:50 (perkiraan naskah ±2:41 termasuk elemen merek) |
@@ -122,7 +122,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan namanya. Unggah lemb
 
 ### Lembar karakter
 
-**Lembar karakter · K'tut Tantri**
+**Lembar karakter: K'tut Tantri**
 
 ```
 Character reference sheet of K'tut Tantri.
@@ -135,7 +135,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Teknisi Radio**
+**Lembar karakter: Teknisi Radio**
 
 ```
 Character reference sheet of Teknisi Radio.
@@ -150,7 +150,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Suara asing
 
-**Adegan 1 · Narasi (0:00–0:08):** Kamu bukan orang Indonesia. Tapi malam ini, dari pemancar kaum pemberontak... suaramu bicara untuk Surabaya.
+**Narasi adegan 1 (0:00–0:08):** Kamu bukan orang Indonesia. Tapi malam ini, dari pemancar kaum pemberontak... suaramu bicara untuk Surabaya.
 
 ```
 The viewer is K'tut Tantri: the hands and forearms in the foreground match the first-person panel of the K'tut Tantri reference image.
@@ -165,7 +165,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:19):** Kamu lahir di Glasgow, Skotlandia. Kamu datang ke Bali gara-gara sebuah film. Seorang raja Bali mengangkatmu anak, dan memberimu nama: Tantri.
+**Narasi adegan 2 (0:08–0:19):** Kamu lahir di Glasgow, Skotlandia. Kamu datang ke Bali gara-gara sebuah film. Seorang raja Bali mengangkatmu anak, dan memberimu nama: Tantri.
 
 ```
 Same character as the K'tut Tantri reference image.
@@ -179,7 +179,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:30):** Setelah Jepang kalah, kamu memilih pihak republik. Orang-orang Bung Tomo butuh suara yang fasih berbahasa Inggris. Kamu menjadi juru bahasa... sekaligus penyiar.
+**Narasi adegan 3 (0:19–0:30):** Setelah Jepang kalah, kamu memilih pihak republik. Orang-orang Bung Tomo butuh suara yang fasih berbahasa Inggris. Kamu menjadi juru bahasa... sekaligus penyiar.
 
 ```
 Same character as the K'tut Tantri reference image.
@@ -195,7 +195,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Kota yang terbakar
 
-**Adegan 4 · Narasi (0:30–0:39):** Ribuan serdadu Brigade India ke-49 mendarat di Tanjung Perak. Katanya, mereka hanya datang untuk mengurus tawanan perang.
+**Narasi adegan 4 (0:30–0:39):** Ribuan serdadu Brigade India ke-49 mendarat di Tanjung Perak. Katanya, mereka hanya datang untuk mengurus tawanan perang.
 
 ```
 Same character as the K'tut Tantri reference image.
@@ -209,7 +209,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:48):** Dua hari kemudian, selebaran berjatuhan dari pesawat. Semua pejuang diminta menyerahkan senjata mereka. Esoknya, pertempuran pecah.
+**Narasi adegan 5 (0:39–0:48):** Dua hari kemudian, selebaran berjatuhan dari pesawat. Semua pejuang diminta menyerahkan senjata mereka. Esoknya, pertempuran pecah.
 
 ```
 The viewer is K'tut Tantri: the hands and forearms in the foreground match the first-person panel of the K'tut Tantri reference image.
@@ -223,7 +223,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:58):** Soekarno diterbangkan ke Surabaya untuk meredakan keadaan. Tapi di dekat Jembatan Merah... Brigadir Mallaby tewas. Siapa pelakunya, tak pernah pasti.
+**Narasi adegan 6 (0:48–0:58):** Soekarno diterbangkan ke Surabaya untuk meredakan keadaan. Tapi di dekat Jembatan Merah... Brigadir Mallaby tewas. Siapa pelakunya, tak pernah pasti.
 
 ```
 Same character as the K'tut Tantri reference image.
@@ -239,7 +239,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Surabaya Sue
 
-**Adegan 7 · Narasi (0:58–1:09):** Malam demi malam, kamu bicara dalam bahasa Inggris. Kepada dunia di luar sana... dan kepada para serdadu di seberang garis.
+**Narasi adegan 7 (0:58–1:09):** Malam demi malam, kamu bicara dalam bahasa Inggris. Kepada dunia di luar sana... dan kepada para serdadu di seberang garis.
 
 ```
 The viewer is K'tut Tantri: the hands and forearms in the foreground match the first-person panel of the K'tut Tantri reference image.
@@ -254,7 +254,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:09–1:18):** Lalu dari radio Sekutu, kamu mendengar julukan barumu. Surabaya Sue. Julukan itu meniru Tokyo Rose, penyiar propaganda Jepang.
+**Narasi adegan 8 (1:09–1:18):** Lalu dari radio Sekutu, kamu mendengar julukan barumu. Surabaya Sue. Julukan itu meniru Tokyo Rose, penyiar propaganda Jepang.
 
 ```
 Same character as the K'tut Tantri reference image.
@@ -269,7 +269,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:18–1:29):** Di mata Inggris dan Belanda, kamu berdiri di pihak musuh. Wartawan Barat menilai siaranmu serius, bahkan filosofis. Kelak, ada yang menyebutnya terlalu pedas.
+**Narasi adegan 9 (1:18–1:29):** Di mata Inggris dan Belanda, kamu berdiri di pihak musuh. Wartawan Barat menilai siaranmu serius, bahkan filosofis. Kelak, ada yang menyebutnya terlalu pedas.
 
 ```
 Same character as the K'tut Tantri reference image.
@@ -282,7 +282,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:29–1:38):** Studiomu tak pernah lama di satu tempat. Pemancar berpindah dari rumah ke rumah, menghindari pasukan Sekutu.
+**Narasi adegan 10 (1:29–1:38):** Studiomu tak pernah lama di satu tempat. Pemancar berpindah dari rumah ke rumah, menghindari pasukan Sekutu.
 
 ```
 Same character as the K'tut Tantri reference image.
@@ -299,7 +299,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Ultimatum
 
-**Adegan 11 · Narasi (1:38–1:47):** Sembilan November, selebaran jatuh lagi. Kali ini sebuah ultimatum. Serahkan senjata, angkat tangan... paling lambat pukul enam pagi.
+**Narasi adegan 11 (1:38–1:47):** Sembilan November, selebaran jatuh lagi. Kali ini sebuah ultimatum. Serahkan senjata, angkat tangan... paling lambat pukul enam pagi.
 
 ```
 Same character as the K'tut Tantri reference image.
@@ -313,7 +313,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:47–1:59):** Pukul sebelas malam, Gubernur Soerjo bicara di radio: Surabaya menolak menyerah. Bung Tomo memekikkan merdeka atau mati. Malam itu, tak ada yang tidur.
+**Narasi adegan 12 (1:47–1:59):** Pukul sebelas malam, Gubernur Soerjo bicara di radio: Surabaya menolak menyerah. Bung Tomo memekikkan merdeka atau mati. Malam itu, tak ada yang tidur.
 
 ```
 The viewer is K'tut Tantri: the hands and forearms in the foreground match the first-person panel of the K'tut Tantri reference image.
@@ -330,7 +330,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Sepuluh November
 
-**Adegan 13 · Narasi (1:59–2:08):** Pukul enam pagi, batas waktu habis. Meriam kapal perang dan bom pesawat menghujani Surabaya! Tank-tank bergerak masuk kota.
+**Narasi adegan 13 (1:59–2:08):** Pukul enam pagi, batas waktu habis. Meriam kapal perang dan bom pesawat menghujani Surabaya! Tank-tank bergerak masuk kota.
 
 ```
 Same character as the K'tut Tantri reference image.
@@ -343,7 +343,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:08–2:19):** Debu berjatuhan dari langit-langit. Kamu terus bicara. Menurut kisahmu, kamu juga menemui para diplomat asing di kota... agar dunia tahu.
+**Narasi adegan 14 (2:08–2:19):** Debu berjatuhan dari langit-langit. Kamu terus bicara. Menurut kisahmu, kamu juga menemui para diplomat asing di kota... agar dunia tahu.
 
 ```
 The viewer is K'tut Tantri: the hands and forearms in the foreground match the first-person panel of the K'tut Tantri reference image.
@@ -358,7 +358,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:19–2:25):** Dua ratus ribu orang meninggalkan kota yang hancur.
+**Narasi adegan 15 (2:19–2:25):** Dua ratus ribu orang meninggalkan kota yang hancur.
 
 ```
 Same character as the K'tut Tantri reference image.
@@ -372,7 +372,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:25–2:36):** Pertempuran berlangsung berminggu-minggu. Namamu nyaris tak tercatat dalam sejarah resmi. Sebagian kisahmu tak bisa dibuktikan siapa pun. Tapi suaramu... benar-benar mengudara.
+**Narasi adegan 16 (2:25–2:36):** Pertempuran berlangsung berminggu-minggu. Namamu nyaris tak tercatat dalam sejarah resmi. Sebagian kisahmu tak bisa dibuktikan siapa pun. Tapi suaramu... benar-benar mengudara.
 
 ```
 Medium shot at eye level, night, the same makeshift radio studio now empty: an empty wooden chair pushed back from the table, the 1940s chrome desk microphone on its short stand, a few typewritten English sheets left behind, the grey valve transmitter silent with its tubes dark; a single warm desk lamp is the only light.
@@ -470,9 +470,9 @@ Karakter: 619
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Suara di udara | 1–2 | 1:05 | Tegang dan intim, kenangan hangat, lalu kota bergejolak |
-| 2 · Surabaya Sue | 3–4 | 1:10 | Malam yang waspada, getir, ketegangan menjelang ultimatum |
-| 3 · Sepuluh November | 5 | 0:45 | Teror pemboman, lalu elegi sunyi |
+| 1: Suara di udara | 1–2 | 1:05 | Tegang dan intim, kenangan hangat, lalu kota bergejolak |
+| 2: Surabaya Sue | 3–4 | 1:10 | Malam yang waspada, getir, ketegangan menjelang ultimatum |
+| 3: Sepuluh November | 5 | 0:45 | Teror pemboman, lalu elegi sunyi |
 
 **Cue 1**
 

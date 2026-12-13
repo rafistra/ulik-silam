@@ -1,6 +1,6 @@
 # Konsep Video POV: Kelasi Kapal Loudon, Krakatau 1883
 
-Nov 2, 2026 · @Rafi
+Nov 2, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -19,7 +19,7 @@ Nov 2, 2026 · @Rafi
 | Benang merah | Kapal yang sama: dari piknik ke gunung api, ke gelombang yang menelan kota. |
 | Dipilih karena | Dari brainstorming topik berpotensi banyak view: Krakatau dikenal luas, twist piknik-ke-bencana kuat di 3 detik pertama, dan log nakhoda memberi jam demi jam. Posisi 1, alur A (sebelum dan sesudah), akhir 2 (Anak Krakatau) disetujui Rafi. |
 | Asumsi | Susunan awak Loudon tidak tercatat, jadi kelasi pribumi adalah tafsir; durasi default 3:00; Nakhoda Lindeman ditulis dengan ejaan "Lindeman". |
-| Versi | v2 · 2026-11-05 |
+| Versi | v2, 2026-11-05 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -58,13 +58,13 @@ Nakhoda Lindeman is the Dutch captain of the steamer Gouverneur Generaal Loudon 
 
 ### Tangan baku "kamu" (bidikan A)
 
-**Tangan baku · Babak 1–3**
+**Tangan baku babak 1–3**
 
 ```
 Young sailor's hands with sun-darkened brown skin, rope-calloused palms, short cracked nails, sinewy bare forearms below the pushed-up sleeves of a faded indigo cotton jacket, no rings or bracelets.
 ```
 
-**Tangan baku · Babak 4–5**
+**Tangan baku babak 4–5**
 
 ```
 Young sailor's hands with sun-darkened brown skin, rope-calloused palms, short cracked nails, sinewy forearms below the pushed-up sleeves of a faded indigo cotton jacket, hands, nails and sleeves caked with grey volcanic ash and mud, no rings or bracelets.
@@ -175,7 +175,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama tokohnya. Ungga
 
 ### Lembar karakter
 
-**Lembar karakter · Kelasi Loudon**
+**Lembar karakter: Kelasi Loudon**
 
 ```
 Character reference sheet of Kelasi Loudon.
@@ -188,7 +188,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Nakhoda Lindeman**
+**Lembar karakter: Nakhoda Lindeman**
 
 ```
 Character reference sheet of Nakhoda Lindeman.
@@ -203,7 +203,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Piknik ke gunung api
 
-**Adegan 1 · Narasi (0:00–0:08):** Tiga bulan sebelum kiamat itu, kamu mendayung orang-orang kaya ke kaki gunungnya. Mereka menyebutnya piknik.
+**Narasi adegan 1 (0:00–0:08):** Tiga bulan sebelum kiamat itu, kamu mendayung orang-orang kaya ke kaki gunungnya. Mereka menyebutnya piknik.
 
 ```
 The viewer is Kelasi Loudon: the hands and forearms in the foreground match the first-person panel of the Kelasi Loudon reference image.
@@ -217,7 +217,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:19):** Hampir sembilan puluh penumpang dari Batavia datang untuk melihat Krakatau yang baru terbangun. Ada yang memotret, ada yang mendaki ke arah kawah.
+**Narasi adegan 2 (0:08–0:19):** Hampir sembilan puluh penumpang dari Batavia datang untuk melihat Krakatau yang baru terbangun. Ada yang memotret, ada yang mendaki ke arah kawah.
 
 ```
 Same character as the Kelasi Loudon reference image.
@@ -230,7 +230,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:27):** Tanahnya panas. Konon, sol sepatu sebagian penumpang sampai meleleh. Kamu belum tahu, gunung itu baru pemanasan.
+**Narasi adegan 3 (0:19–0:27):** Tanahnya panas. Konon, sol sepatu sebagian penumpang sampai meleleh. Kamu belum tahu, gunung itu baru pemanasan.
 
 ```
 The viewer is Kelasi Loudon: the hands and forearms in the foreground match the first-person panel of the Kelasi Loudon reference image.
@@ -246,7 +246,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Anyer
 
-**Adegan 4 · Narasi (0:27–0:39):** Tiga bulan kemudian, Loudon singgah di Anyer, memuat penumpang dan kuli. Siang itu, dentuman terdengar dari arah Krakatau, dan awan putih membubung tinggi.
+**Narasi adegan 4 (0:27–0:39):** Tiga bulan kemudian, Loudon singgah di Anyer, memuat penumpang dan kuli. Siang itu, dentuman terdengar dari arah Krakatau, dan awan putih membubung tinggi.
 
 ```
 Same character as the Kelasi Loudon reference image.
@@ -259,7 +259,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:39–0:48):** Air laut naik turun tak beraturan. Pukul tiga kurang seperempat, Nakhoda Lindeman memerintahkan kapal berangkat ke Teluk Betung.
+**Narasi adegan 5 (0:39–0:48):** Air laut naik turun tak beraturan. Pukul tiga kurang seperempat, Nakhoda Lindeman memerintahkan kapal berangkat ke Teluk Betung.
 
 ```
 The viewer is Kelasi Loudon: the hands and forearms in the foreground match the first-person panel of the Kelasi Loudon reference image.
@@ -274,7 +274,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:48–0:57):** Malamnya, kapal membuang sauh di depan Teluk Betung. Arus berputar-putar seperti pusaran, dan ombak terlalu besar untuk mendarat.
+**Narasi adegan 6 (0:48–0:57):** Malamnya, kapal membuang sauh di depan Teluk Betung. Arus berputar-putar seperti pusaran, dan ombak terlalu besar untuk mendarat.
 
 ```
 Same character as the Kelasi Loudon reference image.
@@ -289,7 +289,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Gelombang
 
-**Adegan 7 · Narasi (0:57–1:05):** Sekitar pukul tujuh pagi, kamu melihat laut berdiri di mulut teluk. Gelombang raksasa datang menuju kapalmu!
+**Narasi adegan 7 (0:57–1:05):** Sekitar pukul tujuh pagi, kamu melihat laut berdiri di mulut teluk. Gelombang raksasa datang menuju kapalmu!
 
 ```
 The viewer is Kelasi Loudon: the hands and forearms in the foreground match the first-person panel of the Kelasi Loudon reference image.
@@ -303,7 +303,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:05–1:14):** Kapalmu terangkat tinggi, lalu terhempas turun. Gelombang itu terus melaju, menumpahkan laut ke rumah-rumah di tepi pantai.
+**Narasi adegan 8 (1:05–1:14):** Kapalmu terangkat tinggi, lalu terhempas turun. Gelombang itu terus melaju, menumpahkan laut ke rumah-rumah di tepi pantai.
 
 ```
 Dramatic wide shot from the side at low angle of the steamer lifted high on the back of an enormous grey wave in the bay at dawn: an 1870s iron screw steamer with a black hull, a single tall black funnel, two masts with furled sails and rigging, canvas deck awnings and wooden lifeboats on davits, its bow pointing at the sky, foam pouring off its deck. Beyond, the wave rushes on toward the shore, swallowing a row of wooden houses on stilts and coconut palms.
@@ -314,7 +314,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:14–1:25):** Menara isyarat di pelabuhan hilang. Kapal Berouw tergeletak di darat, di antara pohon kelapa. Dan kota itu... tak ada lagi.
+**Narasi adegan 9 (1:14–1:25):** Menara isyarat di pelabuhan hilang. Kapal Berouw tergeletak di darat, di antara pohon kelapa. Dan kota itu... tak ada lagi.
 
 ```
 The viewer is Kelasi Loudon: the hands and forearms in the foreground match the first-person panel of the Kelasi Loudon reference image.
@@ -330,7 +330,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Siang menjadi malam
 
-**Adegan 10 · Narasi (1:25–1:36):** Kapal berlayar ke selatan, tapi hujan batu apung makin deras. Kamu dan kelasi lain menyekop abu dari geladak, supaya kapal tidak terbalik.
+**Narasi adegan 10 (1:25–1:36):** Kapal berlayar ke selatan, tapi hujan batu apung makin deras. Kamu dan kelasi lain menyekop abu dari geladak, supaya kapal tidak terbalik.
 
 ```
 Same character as the Kelasi Loudon reference image.
@@ -344,7 +344,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:36–1:45):** Sekitar pukul sepuluh, terdengar ledakan yang mengguncang dada. Setengah jam kemudian, siang berubah menjadi malam yang pekat.
+**Narasi adegan 11 (1:36–1:45):** Sekitar pukul sepuluh, terdengar ledakan yang mengguncang dada. Setengah jam kemudian, siang berubah menjadi malam yang pekat.
 
 ```
 The viewer is Kelasi Loudon: the hands and forearms in the foreground match the first-person panel of the Kelasi Loudon reference image.
@@ -358,7 +358,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:45–1:54):** Angin badai menderu, dan hujan lumpur turun setengah kaki dalam sepuluh menit. Petir menyambar tiang kapal, berkali-kali!
+**Narasi adegan 12 (1:45–1:54):** Angin badai menderu, dan hujan lumpur turun setengah kaki dalam sepuluh menit. Petir menyambar tiang kapal, berkali-kali!
 
 ```
 Same character as the Kelasi Loudon reference image.
@@ -373,7 +373,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Kelabu
 
-**Adegan 13 · Narasi (1:54–2:03):** Tengah hari, angin tiba-tiba berhenti. Mesin dimatikan. Dalam gelap, tak ada yang berani bicara, bahkan untuk berdoa.
+**Narasi adegan 13 (1:54–2:03):** Tengah hari, angin tiba-tiba berhenti. Mesin dimatikan. Dalam gelap, tak ada yang berani bicara, bahkan untuk berdoa.
 
 ```
 Same character as the Kelasi Loudon reference image.
@@ -387,7 +387,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:03–2:13):** Ketika gelap akhirnya terangkat, laut berwarna kelabu, penuh batu apung. Pantai yang kamu kenal sudah tak ada...
+**Narasi adegan 14 (2:03–2:13):** Ketika gelap akhirnya terangkat, laut berwarna kelabu, penuh batu apung. Pantai yang kamu kenal sudah tak ada...
 
 ```
 The viewer is Kelasi Loudon: the hands and forearms in the foreground match the first-person panel of the Kelasi Loudon reference image.
@@ -403,7 +403,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Gunung yang belum selesai
 
-**Adegan 15 · Narasi (2:13–2:24):** Semua orang di kapalmu selamat. Tapi letusan itu menewaskan lebih dari tiga puluh enam ribu orang, kebanyakan warga pesisir Banten dan Lampung.
+**Narasi adegan 15 (2:13–2:24):** Semua orang di kapalmu selamat. Tapi letusan itu menewaskan lebih dari tiga puluh enam ribu orang, kebanyakan warga pesisir Banten dan Lampung.
 
 ```
 Same character as the Kelasi Loudon reference image.
@@ -415,7 +415,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:24–2:34):** Dentumannya terdengar sampai empat ribu delapan ratus kilometer jauhnya. Di New York, pemadam kebakaran dipanggil karena langit senja dikira kebakaran.
+**Narasi adegan 16 (2:24–2:34):** Dentumannya terdengar sampai empat ribu delapan ratus kilometer jauhnya. Di New York, pemadam kebakaran dipanggil karena langit senja dikira kebakaran.
 
 ```
 Wide shot at eye level of a New York street in late 1883 at sunset: brick and brownstone buildings, gas lamps, a horse-drawn steam fire engine with a polished brass boiler racing down the cobblestones, firemen clinging on; men in bowler hats and women in long bustle dresses stop and point up at a sky glowing an unnatural fiery red.
@@ -426,7 +426,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:34–2:46):** Puluhan tahun kemudian, dari laut tempat Krakatau runtuh, muncul gunung baru: Anak Krakatau. Tahun 2018, longsorannya memicu tsunami lagi. Gunung itu belum selesai.
+**Narasi adegan 17 (2:34–2:46):** Puluhan tahun kemudian, dari laut tempat Krakatau runtuh, muncul gunung baru: Anak Krakatau. Tahun 2018, longsorannya memicu tsunami lagi. Gunung itu belum selesai.
 
 ```
 Wide shot at eye level across the Sunda Strait at dusk: Anak Krakatau, a low dark-grey volcanic cone of ash with a broad crater, sends up a thin plume of grey steam; behind it rises the sheer cliff of Rakata island, the remnant of old Krakatoa, its top green with forest. A small wooden fishing boat with an outrigger drifts in the foreground water.
@@ -532,9 +532,9 @@ Karakter: 525
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Pelayaran | 1–2 | 1:05 | Pelayaran tropis yang ringan, perlahan diselimuti firasat buruk |
-| 2 · Gelombang dan gelap | 3–4 | 1:05 | Dahsyat, berdentum, lalu mencekam dalam gelap |
-| 3 · Kelabu | 5–6 | 1:00 | Sunyi dan berduka, lalu reflektif dengan sisa ketegangan |
+| 1: Pelayaran | 1–2 | 1:05 | Pelayaran tropis yang ringan, perlahan diselimuti firasat buruk |
+| 2: Gelombang dan gelap | 3–4 | 1:05 | Dahsyat, berdentum, lalu mencekam dalam gelap |
+| 3: Kelabu | 5–6 | 1:00 | Sunyi dan berduka, lalu reflektif dengan sisa ketegangan |
 
 **Cue 1**
 

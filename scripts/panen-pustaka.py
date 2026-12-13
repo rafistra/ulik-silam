@@ -149,7 +149,7 @@ def cari_lembar(folder, nama):
 
 
 def urai_foto_rujukan(sisa_md):
-    """Baris "Foto rujukan: [judul](url) · lisensi · unsur" tepat di bawah blok kode lembar, sampai label atau judul
+    """Baris "Foto rujukan: [judul](url); lisensi; unsur" tepat di bawah blok kode lembar, sampai label atau judul
     berikutnya. "Foto rujukan: tidak ada (...)" dilewati. Sama dengan paket/urai-konsep/rujukan.mjs."""
     hasil = []
     for b in sisa_md.split("\n")[1:]:
@@ -158,7 +158,7 @@ def urai_foto_rujukan(sisa_md):
         m = re.match(r"\s*(?:[-*]\s+)?Foto rujukan:\s*(.+?)\s*$", b, re.I)
         if not m or re.match(r"tidak ada\b", m.group(1), re.I):
             continue
-        kepala, *sisa = re.split(r"\s+·\s+", m.group(1))
+        kepala, *sisa = re.split(r"\s+\u00b7\s+|;\s+", m.group(1))
         t = re.match(r"^\[(.+?)\]\((\S+?)\)$", kepala)
         r = {"judul": (t.group(1) if t else kepala).strip('"').strip()}
         if t:
@@ -166,7 +166,7 @@ def urai_foto_rujukan(sisa_md):
         if sisa:
             r["lisensi"] = sisa[0].strip()
         if len(sisa) > 1:
-            r["unsur"] = " · ".join(sisa[1:]).strip()
+            r["unsur"] = "; ".join(sisa[1:]).strip()
         hasil.append(r)
     return hasil
 
@@ -238,7 +238,7 @@ def panen(slug_proyek):
     # tokoh
     akurasi = tabel(bagian(md, "### Catatan akurasi visual"), "Tokoh")
     # Catatan boleh ada di antara judul lembar dan blok prompt, mis. "Sudah ada di pustaka (`sumirah-1978`, ...)".
-    for m in re.finditer(r"^\*\*(?:Lembar karakter · |0[A-Z] · )([^*\n]+?)\*\*[ \t]*\n((?:(?!```|\*\*)[^\n]*\n)*?)```[a-z]*\n(.*?)```", md, re.M | re.S):
+    for m in re.finditer(r"^\*\*(?:Lembar karakter|0[A-Z])\s*[\u00b7:]\s*([^*\n]+?)\*\*[ \t]*\n((?:(?!```|\*\*)[^\n]*\n)*?)```[a-z]*\n(.*?)```", md, re.M | re.S):
         nama, catatan, prompt = m.group(1).strip(), m.group(2), m.group(3).strip()
         rujukan = urai_foto_rujukan(md[m.end():])
         ulang = re.search(r"(?i)sudah ada di pustaka \(`([^`]+)`", catatan)
@@ -289,7 +289,7 @@ def panen(slug_proyek):
         if not n or len(c) < 4:
             continue
         n = n.group(1)
-        nama = c[0].split("·")[-1].strip()
+        nama = re.split(r"[\u00b7:]", c[0], 1)[-1].strip()
         m = re.search(r"\*\*Cue " + n + r"\*\*\s*```[a-z]*\n(.*?)```\s*(?:Exclude Styles:\s*`([^`]*)`)?", mus, re.S)
         if not m or re.match(r"(?i)tidak dibuat", m.group(1).strip()):
             continue  # bukan cue Suno (misalnya lagu berlisensi yang dipasang di aplikasi)

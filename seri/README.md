@@ -18,7 +18,7 @@ Satu kunci per baris; nilai daftar dan objek ditulis sebagai JSON dalam satu bar
 | `nama` | Nama seri, 1–3 kata, sama di semua episode |
 | `slug` | Nama folder seri |
 | `jenis` | `Legenda`, `Urban Legend`, `Kisah Nyata`, atau `Rekaan` |
-| `template` | Template struktur, misalnya `A · Aturan` |
+| `template` | Template struktur, misalnya `A: Aturan` |
 | `jumlah` | Jumlah episode yang direncanakan (3 sampai 7) |
 | `sudutPandang` | `Narator` atau `POV` |
 | `warna` | `{"nama": "<warna suasana>", "contoh": ["#rrggbb", ...]}`; contoh warna hanya untuk pratinjau suasana di katalog, bukan token antarmuka |
@@ -28,7 +28,7 @@ Satu kunci per baris; nilai daftar dan objek ditulis sebagai JSON dalam satu bar
 
 ## SERI.md
 
-- Bagian `## Rencana seri` memuat blok kode dengan templat Tahap S (`Nama seri:`, `Aturan inti:`, `Peta episode:` dengan satu baris `Episode n · judul kerja · kata kunci ... · isi · cliffhanger ... · detail tersembunyi ... · penampakan ...` per episode, `Hindari:`).
+- Bagian `## Rencana seri` memuat blok kode dengan templat Tahap S (`Nama seri:`, `Aturan inti:`, `Peta episode:` dengan satu baris `Episode n, judul kerja, kata kunci ..., isi, cliffhanger ..., detail tersembunyi ..., penampakan ...` per episode, `Hindari:`).
 - Bagian `## Deskripsi playlist` memuat deskripsi playlist TikTok dan YouTube (baris pertama menyatakan jenis cerita) dan baris hashtag seri.
 
 Katalog (`/seri/<slug-seri>`) membaca kedua berkas ini, menampilkan bagian yang sudah ada, dan memeriksa konsistensi antarepisode. Bagian baru ditambahkan dari detail seri (**Tambah Episode** atau **Tambah Part**, sesuai sebutan bagian kanal), yang membuat `proyek/<slug>/proyek.yaml` tahap Bank ide.

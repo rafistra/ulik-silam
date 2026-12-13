@@ -1,6 +1,6 @@
 # Konsep Video POV: Santri Sukamanah
 
-Oct 27, 2026 · @Rafi
+Oct 27, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -10,7 +10,7 @@ Video 3 menit tentang perlawanan Pesantren Sukamanah dari mata santri yang menol
 | --- | --- |
 | Judul | POV: Kamu Santri Sukamanah Saat Pesantrenmu Melawan Jepang |
 | Slug | pov-santri-sukamanah |
-| Versi | v4 · 2026-11-03 |
+| Versi | v4, 2026-11-03 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -53,7 +53,7 @@ KH Zainal Mustafa (tokoh nyata, adegan 3, 5, 6; wajah, sorban, dan baju mengikut
 KH Zainal Mustafa, a Sundanese Muslim cleric about 44 years old, founder and teacher of Pesantren Sukamanah, Singaparna, Tasikmalaya, West Java, in 1943–1944. Slim build, very upright posture, warm light-brown skin; oval youthful face, calm dark eyes under straight thick brows, straight nose, full lips, clean-shaven with no moustache and no beard; black hair at the temples. Wears a white cloth turban (sorban) wound neatly around the head with its loose end hanging down at one side of the neck; a light ochre collarless long-sleeved cotton shirt with thin golden-yellow piping along the neckline and front opening; a dark brown checked cotton sarong; barefoot or in simple leather sandals. No jewelry. Stands and sits very straight and still, gestures with an open palm, gaze steady and unhurried.
 ```
 
-**Tangan baku · Babak 1–4** (bidikan A hanya ada di babak 1–4):
+**Tangan baku babak 1–4** (bidikan A hanya ada di babak 1–4):
 
 ```
 Warm light-brown hands and forearms of a 17-year-old Sundanese village student: slim fingers with light calluses, short clean nails, a small dark mole on the back of the left hand; faded white cotton shirt sleeves rolled up just below the elbows; a small black wooden tasbih wrapped twice around the right wrist; no rings
@@ -136,7 +136,7 @@ Buat dua lembar karakter dulu dan simpan dengan nama tokohnya. Untuk KH Zainal M
 
 ### Lembar karakter
 
-**Lembar karakter · Santri Sukamanah**
+**Lembar karakter: Santri Sukamanah**
 
 ```
 Character reference sheet of Santri Sukamanah.
@@ -149,7 +149,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · KH Zainal Mustafa**
+**Lembar karakter: KH Zainal Mustafa**
 
 ```
 Character reference sheet of KH Zainal Mustafa.
@@ -165,7 +165,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Pesantren di Singaparna
 
-**Adegan 1 · Narasi (0:00–0:10):** Kiaimu menolak membungkuk ke arah Kaisar Jepang. Hari ini, enam kompi tentara Jepang mengepung pesantrenmu. Kamu ada di dalamnya.
+**Narasi adegan 1 (0:00–0:10):** Kiaimu menolak membungkuk ke arah Kaisar Jepang. Hari ini, enam kompi tentara Jepang mengepung pesantrenmu. Kamu ada di dalamnya.
 
 ```
 The viewer is Santri Sukamanah: the hands and forearms in the foreground match the first-person panel of the Santri Sukamanah reference image.
@@ -179,7 +179,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:22):** Pesantren Sukamanah berdiri di antara sawah Singaparna. Kamu datang ke sini untuk mengaji, bukan untuk berperang. Setiap subuh, suara mengajimu bersahutan dengan kokok ayam.
+**Narasi adegan 2 (0:10–0:22):** Pesantren Sukamanah berdiri di antara sawah Singaparna. Kamu datang ke sini untuk mengaji, bukan untuk berperang. Setiap subuh, suara mengajimu bersahutan dengan kokok ayam.
 
 ```
 Same character as the Santri Sukamanah reference image.
@@ -193,7 +193,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:22–0:32):** Tapi zaman sedang berubah. Jepang menarik beras dari lumbung desa, dan para lelaki dikirim menjadi romusha. Kiaimu tidak diam soal itu.
+**Narasi adegan 3 (0:22–0:32):** Tapi zaman sedang berubah. Jepang menarik beras dari lumbung desa, dan para lelaki dikirim menjadi romusha. Kiaimu tidak diam soal itu.
 
 ```
 Same character as the KH Zainal Mustafa reference image.
@@ -210,7 +210,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Tidak Membungkuk
 
-**Adegan 4 · Narasi (0:32–0:41):** Lalu datang perintah upacara di lapangan. Semua orang harus membungkuk ke arah Kaisar di Tokyo. Namanya seikerei.
+**Narasi adegan 4 (0:32–0:41):** Lalu datang perintah upacara di lapangan. Semua orang harus membungkuk ke arah Kaisar di Tokyo. Namanya seikerei.
 
 ```
 Same character as the Santri Sukamanah reference image.
@@ -224,7 +224,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:49):** Barisan di sekitarmu mulai menunduk. Lalu kamu melihat kiaimu tetap berdiri tegak. Kamu pun tidak membungkuk.
+**Narasi adegan 5 (0:41–0:49):** Barisan di sekitarmu mulai menunduk. Lalu kamu melihat kiaimu tetap berdiri tegak. Kamu pun tidak membungkuk.
 
 ```
 The viewer is Santri Sukamanah: the hands and forearms in the foreground match the first-person panel of the Santri Sukamanah reference image.
@@ -239,7 +239,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:49–1:01):** Bagi kiaimu, membungkuk seperti rukuk kepada manusia adalah syirik. Sejak hari itu, Kempeitai mencatat namanya. Itu bukan daftar yang ingin dimasuki siapa pun.
+**Narasi adegan 6 (0:49–1:01):** Bagi kiaimu, membungkuk seperti rukuk kepada manusia adalah syirik. Sejak hari itu, Kempeitai mencatat namanya. Itu bukan daftar yang ingin dimasuki siapa pun.
 
 ```
 Same character as the KH Zainal Mustafa reference image.
@@ -254,7 +254,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:01–1:11):** Berbulan-bulan pesantren diawasi orang-orang yang tak kamu kenal. Malam hari, kamu dan sahabatmu berlatih silat di halaman, dengan suara ditahan.
+**Narasi adegan 7 (1:01–1:11):** Berbulan-bulan pesantren diawasi orang-orang yang tak kamu kenal. Malam hari, kamu dan sahabatmu berlatih silat di halaman, dengan suara ditahan.
 
 ```
 Same character as the Santri Sukamanah reference image.
@@ -270,7 +270,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Hari Itu
 
-**Adegan 8 · Narasi (1:11–1:20):** Siang itu, beberapa orang Kempeitai dan seorang juru bahasa datang ke pesantren. Mereka datang untuk membawa kiaimu.
+**Narasi adegan 8 (1:11–1:20):** Siang itu, beberapa orang Kempeitai dan seorang juru bahasa datang ke pesantren. Mereka datang untuk membawa kiaimu.
 
 ```
 The viewer is Santri Sukamanah: the hands and forearms in the foreground match the first-person panel of the Santri Sukamanah reference image.
@@ -284,7 +284,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:20–1:28):** Halaman pesantren mendadak riuh. Saat keributan reda, tiga orang Jepang tewas, dan yang lain melarikan diri.
+**Narasi adegan 9 (1:20–1:28):** Halaman pesantren mendadak riuh. Saat keributan reda, tiga orang Jepang tewas, dan yang lain melarikan diri.
 
 ```
 Same character as the Santri Sukamanah reference image.
@@ -298,7 +298,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:28–1:37):** Semua orang tahu, mereka akan kembali dengan pasukan lebih besar. Kamu berwudu, lalu berdiri di samping sahabatmu.
+**Narasi adegan 10 (1:28–1:37):** Semua orang tahu, mereka akan kembali dengan pasukan lebih besar. Kamu berwudu, lalu berdiri di samping sahabatmu.
 
 ```
 Same character as the Santri Sukamanah reference image.
@@ -314,7 +314,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Pengepungan
 
-**Adegan 11 · Narasi (1:37–1:45):** Sore itu, tentara Jepang mengepung Sukamanah dari segala arah. Kalian hanya punya tekad dan beberapa senjata rampasan.
+**Narasi adegan 11 (1:37–1:45):** Sore itu, tentara Jepang mengepung Sukamanah dari segala arah. Kalian hanya punya tekad dan beberapa senjata rampasan.
 
 ```
 The viewer is Santri Sukamanah: the hands and forearms in the foreground match the first-person panel of the Santri Sukamanah reference image.
@@ -328,7 +328,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:45–1:53):** Pertempuran itu tidak lama... dan tidak seimbang. Asap menutupi atap-atap asrama.
+**Narasi adegan 12 (1:45–1:53):** Pertempuran itu tidak lama... dan tidak seimbang. Asap menutupi atap-atap asrama.
 
 ```
 Wide shot at eye level of the empty pesantren yard at dusk after the fighting.
@@ -340,7 +340,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:53–2:03):** Esok subuhnya, kalian menyalatkan teman-teman sendiri. Mereka dimakamkan bersama, dalam satu liang besar. Sahabatmu ada di antara mereka.
+**Narasi adegan 13 (1:53–2:03):** Esok subuhnya, kalian menyalatkan teman-teman sendiri. Mereka dimakamkan bersama, dalam satu liang besar. Sahabatmu ada di antara mereka.
 
 ```
 Same character as the Santri Sukamanah reference image.
@@ -354,7 +354,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:03–2:11):** Lalu Kempeitai kembali. Ratusan orang ditangkap dan dibawa ke Tasikmalaya, termasuk kamu. Kabarnya, kiaimu dibawa ke Jakarta.
+**Narasi adegan 14 (2:03–2:11):** Lalu Kempeitai kembali. Ratusan orang ditangkap dan dibawa ke Tasikmalaya, termasuk kamu. Kabarnya, kiaimu dibawa ke Jakarta.
 
 ```
 The viewer is Santri Sukamanah: the hands and forearms in the foreground match the first-person panel of the Santri Sukamanah reference image.
@@ -370,7 +370,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Pulang ke Sukamanah
 
-**Adegan 15 · Narasi (2:11–2:22):** Bertahun-tahun, tak ada kabar tentang kiaimu. Baru pada 1970 keluarganya tahu: ia dieksekusi Jepang pada Oktober 1944, bersama tujuh belas santri.
+**Narasi adegan 15 (2:11–2:22):** Bertahun-tahun, tak ada kabar tentang kiaimu. Baru pada 1970 keluarganya tahu: ia dieksekusi Jepang pada Oktober 1944, bersama tujuh belas santri.
 
 ```
 Same character as the Santri Sukamanah reference image. Now about 43 years old: lines around the eyes, greying temples, slightly fuller face, wearing a black peci, a plain white short-sleeved shirt and a dark checked sarong, with the same black tasbih on the right wrist.
@@ -383,7 +383,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:22–2:32):** Makamnya ditemukan di Ancol, Jakarta, jauh dari kampungnya. Kini, hampir tiga puluh tahun kemudian, jenazahnya dibawa pulang ke Sukamanah.
+**Narasi adegan 16 (2:22–2:32):** Makamnya ditemukan di Ancol, Jakarta, jauh dari kampungnya. Kini, hampir tiga puluh tahun kemudian, jenazahnya dibawa pulang ke Sukamanah.
 
 ```
 Wide shot from a slightly high angle of a village path at midday.
@@ -395,7 +395,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:32–2:43):** Kamu berdiri di antara para pelayat, rambutmu mulai memutih. Dulu kamu tidak membungkuk untuk Kaisar... hari ini, kamu menunduk untuk gurumu.
+**Narasi adegan 17 (2:32–2:43):** Kamu berdiri di antara para pelayat, rambutmu mulai memutih. Dulu kamu tidak membungkuk untuk Kaisar... hari ini, kamu menunduk untuk gurumu.
 
 ```
 Same character as the Santri Sukamanah reference image. Now about 46 years old: greying hair and temples, lines around the eyes, wearing a black peci, a plain white long-sleeved shirt and a dark checked sarong, with the same black tasbih on the right wrist.
@@ -496,9 +496,9 @@ Karakter: 485
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Pesantren | 1–2 | 1:20 | Khusyuk dan hangat, perlahan menegang |
-| 2 · Pengepungan | 3–4 | 1:10 | Mencekam, memuncak, lalu runtuh menjadi sunyi |
-| 3 · Pulang | 5 | 0:40 | Sunyi, haru, menutup tenang |
+| 1: Pesantren | 1–2 | 1:20 | Khusyuk dan hangat, perlahan menegang |
+| 2: Pengepungan | 3–4 | 1:10 | Mencekam, memuncak, lalu runtuh menjadi sunyi |
+| 3: Pulang | 5 | 0:40 | Sunyi, haru, menutup tenang |
 
 **Cue 1**
 

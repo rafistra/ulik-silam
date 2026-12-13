@@ -1,6 +1,6 @@
 # Konsep Video POV: Punan Batu, Lagu dari Ceruk Batu Benau
 
-Des 4, 2026 · @Rafi
+Des 4, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -15,10 +15,10 @@ Satu video narasi tentang orang Punan Batu di karst Gunung Batu Benau, Kalimanta
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
 | Jumlah ilustrasi | 15 ilustrasi adegan + 3 lembar (Nenek Penyanyi, Lelaki Pemburu, lembar rujukan Ceruk Batu Benau); 4 adegan opsional dijadikan klip gerak (1, 7, 12, 15) |
-| Versi | v1 · 2026-12-04 |
+| Versi | v1, 2026-12-04 |
 | Lapisan | Sejarah |
 | Latar | Gunung Batu Benau, Kalimantan Utara |
-| Format | Narasi · pencerita |
+| Format | Narasi, pencerita |
 | Kadar dramatis | Terjaga (komunitas nyata yang masih hidup, kecil, dan ruang hidupnya terancam) |
 | Premis | Garis leluhur yang bercabang setidaknya 7.500 tahun lalu kini menunggu selembar keputusan menteri untuk hutannya. |
 | Tokoh | Komunitas Punan Batu secara kolektif. Tidak ada individu yang masih hidup ditokohkan atau disebut namanya; wajah di ilustrasi adalah rekaan, bukan potret orang tertentu |
@@ -45,11 +45,11 @@ Gaya: detailed vector art dengan identitas Ulik Silam "Pelita & Bayang": dasar g
 - **Ceruk Batu Benau**: lembar rujukan untuk ceruk yang tampil di adegan 1, 2, 5, 12, dan 15.
 - Tokoh lain tampil satu kali atau tanpa wajah: pemandu Punan dan tim peneliti (4), peneliti laboratorium (9), siluet purba (10), pejabat dan tetua (13), sosok di ceruk (15). Deskripsinya ditulis lengkap di prompt masing-masing.
 
-**Deskripsi tokoh baku · Nenek Penyanyi:** Nenek Penyanyi, a fictional Punan Batu woman of about 65, a forest-dwelling hunter-gatherer of the Benau karst hills, North Kalimantan, present day; an invented face, not a portrait of any real person. Small and wiry, slightly stooped, warm medium-brown weathered skin, a broad oval face with high cheekbones, deep-set dark brown eyes with deep crow's-feet, thin greying brows, a low wide nose, full lips, long grey-and-black hair tied loosely at the nape. She wears a salayau, the Punan Batu garment of beaten tree bark: a long sheet of bark cloth wrapped like a kemben from the chest to below the knee, with a narrow strip of the same bark cloth worn diagonally over one shoulder as a sash; the bark cloth is light ochre-tan with darker brown streaks, a rough fibrous texture and soft crinkled folds; barefoot. No jewelry. Sits low, hands in her lap, head tilted slightly up when she sings, unhurried and inward.
+**Deskripsi tokoh baku (Nenek Penyanyi):** Nenek Penyanyi, a fictional Punan Batu woman of about 65, a forest-dwelling hunter-gatherer of the Benau karst hills, North Kalimantan, present day; an invented face, not a portrait of any real person. Small and wiry, slightly stooped, warm medium-brown weathered skin, a broad oval face with high cheekbones, deep-set dark brown eyes with deep crow's-feet, thin greying brows, a low wide nose, full lips, long grey-and-black hair tied loosely at the nape. She wears a salayau, the Punan Batu garment of beaten tree bark: a long sheet of bark cloth wrapped like a kemben from the chest to below the knee, with a narrow strip of the same bark cloth worn diagonally over one shoulder as a sash; the bark cloth is light ochre-tan with darker brown streaks, a rough fibrous texture and soft crinkled folds; barefoot. No jewelry. Sits low, hands in her lap, head tilted slightly up when she sings, unhurried and inward.
 
-**Deskripsi tokoh baku · Lelaki Pemburu:** Lelaki Pemburu, a fictional Punan Batu man of about 40, a forest-dwelling hunter-gatherer of the Benau karst hills, North Kalimantan, present day; an invented face, not a portrait of any real person. Lean and sinewy, medium height, warm medium-brown skin, a narrow angular face with a strong jaw, dark brown eyes under straight thick brows, a broad nose, thin lips, short uneven black hair. Bare-chested; a loincloth of beaten bark cloth, light ochre-tan with darker brown streaks and a rough fibrous texture, wrapped at the waist with a short flap hanging in front; barefoot with calloused feet. A long coil of split rattan over one shoulder; carries a hunting spear with a plain wooden shaft and a narrow iron blade. No jewelry, no tattoos. Moves quietly with his weight low, eyes always reading the forest ahead.
+**Deskripsi tokoh baku (Lelaki Pemburu):** Lelaki Pemburu, a fictional Punan Batu man of about 40, a forest-dwelling hunter-gatherer of the Benau karst hills, North Kalimantan, present day; an invented face, not a portrait of any real person. Lean and sinewy, medium height, warm medium-brown skin, a narrow angular face with a strong jaw, dark brown eyes under straight thick brows, a broad nose, thin lips, short uneven black hair. Bare-chested; a loincloth of beaten bark cloth, light ochre-tan with darker brown streaks and a rough fibrous texture, wrapped at the waist with a short flap hanging in front; barefoot with calloused feet. A long coil of split rattan over one shoulder; carries a hunting spear with a plain wooden shaft and a narrow iron blade. No jewelry, no tattoos. Moves quietly with his weight low, eyes always reading the forest ahead.
 
-**Deskripsi baku · Ceruk Batu Benau:** A shallow limestone rock shelter at the foot of a grey-white karst cliff streaked with black water stains and moss, in dense lowland rainforest of the Benau karst hills, North Kalimantan, present day: an overhanging rock roof about four metres high and twelve metres wide, its ceiling blackened with soot; a packed-earth floor; two low sleeping and sitting platforms of lashed wooden poles; a small hearth of three stones near the mouth with a dented aluminium cooking pot; bamboo tubes and bark containers stored in a dry niche; several pale wild-boar skulls set in a crevice of the back wall; hanging roots and ferns at the edges.
+**Deskripsi baku (Ceruk Batu Benau):** A shallow limestone rock shelter at the foot of a grey-white karst cliff streaked with black water stains and moss, in dense lowland rainforest of the Benau karst hills, North Kalimantan, present day: an overhanging rock roof about four metres high and twelve metres wide, its ceiling blackened with soot; a packed-earth floor; two low sleeping and sitting platforms of lashed wooden poles; a small hearth of three stones near the mouth with a dented aluminium cooking pot; bamboo tubes and bark containers stored in a dry niche; several pale wild-boar skulls set in a crevice of the back wall; hanging roots and ferns at the edges.
 
 **Pembeda antartokoh:**
 
@@ -99,7 +99,7 @@ Narasi orang ketiga, satu tag emosi di awal setiap kalimat. Penonton tidak ditem
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 3 | 0:20–0:32 | B. Sangat lebar, dari ketinggian; pegunungan karst Benau dan aliran Sungai Sajau, Bulungan, masa kini, pagi berkabut; tebing-tebing batu kapur menjulang dari hutan hujan rapat; tenang dan megah; di kejauhan dua sosok kecil berjalan di tepi sungai memikul keranjang; tebing karst berceruk, hutan dataran rendah bertajuk tinggi, sungai berwarna teh; latar depan tajuk pohon, tengah sungai berkelok, belakang tebing karst berlapis kabut, cahaya pagi keemasan dari kiri, kabut bergerak pelan di lembah. | \[calm\] Mereka menyebut diri Punan Batu: tiga puluhan keluarga di hutan karst Gunung Batu Benau, Kalimantan Utara. \[calm\] Hutan itulah dapur dan rumah mereka. | Gunung Batu Benau · Kalimantan Utara | Narator; burung pagi dan air sungai |
+| 3 | 0:20–0:32 | B. Sangat lebar, dari ketinggian; pegunungan karst Benau dan aliran Sungai Sajau, Bulungan, masa kini, pagi berkabut; tebing-tebing batu kapur menjulang dari hutan hujan rapat; tenang dan megah; di kejauhan dua sosok kecil berjalan di tepi sungai memikul keranjang; tebing karst berceruk, hutan dataran rendah bertajuk tinggi, sungai berwarna teh; latar depan tajuk pohon, tengah sungai berkelok, belakang tebing karst berlapis kabut, cahaya pagi keemasan dari kiri, kabut bergerak pelan di lembah. | \[calm\] Mereka menyebut diri Punan Batu: tiga puluhan keluarga di hutan karst Gunung Batu Benau, Kalimantan Utara. \[calm\] Hutan itulah dapur dan rumah mereka. | Gunung Batu Benau, Kalimantan Utara | Narator; burung pagi dan air sungai |
 | 4 | 0:32–0:43 | B. Sedang-lebar, dari belakang rombongan; jalan setapak hutan menuju ceruk batu, Juli 2018, siang lembap; seorang lelaki Punan berjalan di depan menunjukkan jalan dengan tangan terangkat; rombongan tim peneliti kesehatan mengikuti dengan langkah hati-hati; tiga sampai empat orang berpakaian lapangan modern, ransel, dilihat dari belakang tanpa wajah; tebing ceruk batu tampak di ujung jalan; latar depan pakis dan akar, tengah barisan orang, belakang mulut ceruk di kaki tebing, cahaya matahari menembus kanopi berupa berkas-berkas, serangga melayang. | \[curious\] Tahun 2018, tim peneliti kesehatan mendengar kabar tentang mereka dari seorang pemimpin Punan... \[calm\] lalu diantar ke sebuah ceruk batu. | 2018 | Narator; langkah di serasah |
 
 ### Babak 3: Hidup yang berpindah
@@ -139,7 +139,7 @@ Cara pakai: buat ketiga lembar dulu dan simpan dengan namanya. Setiap adegan lal
 
 ### Lembar karakter
 
-**Lembar karakter · Nenek Penyanyi**
+**Lembar karakter: Nenek Penyanyi**
 
 ```
 Character reference sheet of Nenek Penyanyi.
@@ -152,7 +152,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Lelaki Pemburu**
+**Lembar karakter: Lelaki Pemburu**
 
 ```
 Character reference sheet of Lelaki Pemburu.
@@ -165,7 +165,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Ceruk Batu Benau**
+**Lembar karakter: Ceruk Batu Benau**
 
 ```
 Reference sheet of the Ceruk Batu Benau.
@@ -180,7 +180,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Lagu dari ceruk batu
 
-**Adegan 1 · Narasi (0:00–0:09):** Malam hari, di ceruk batu hutan Kalimantan, orang-orang bernyanyi... dalam bahasa yang hanya mereka miliki.
+**Narasi adegan 1 (0:00–0:09):** Malam hari, di ceruk batu hutan Kalimantan, orang-orang bernyanyi... dalam bahasa yang hanya mereka miliki.
 
 ```
 Same character as the Nenek Penyanyi reference image. Same place as the Ceruk Batu Benau reference image.
@@ -193,14 +193,14 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 1:** hook; api, asap, dan bibir yang bergerak pelan menghidupkan pembuka tanpa mengubah wajah.
+**Gerak klip adegan 1:** hook; api, asap, dan bibir yang bergerak pelan menghidupkan pembuka tanpa mengubah wajah.
 
 ```
 The hearth fire flickers and leans, thin smoke curls up toward the blackened rock ceiling; the old woman's lips move slowly as she sings and her shoulders rise with a breath. Very slow camera push-in toward the fire.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 2 · Narasi (0:09–0:20):** Para peneliti mencatat namanya: Latala. Bahasa ini tidak dipakai untuk bercakap; untuk bicara sehari-hari mereka punya bahasa lain. Latala hanya dinyanyikan.
+**Narasi adegan 2 (0:09–0:20):** Para peneliti mencatat namanya: Latala. Bahasa ini tidak dipakai untuk bercakap; untuk bicara sehari-hari mereka punya bahasa lain. Latala hanya dinyanyikan.
 
 ```
 Same character as the Nenek Penyanyi reference image. Same place as the Ceruk Batu Benau reference image.
@@ -215,7 +215,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Orang Gunung Batu Benau
 
-**Adegan 3 · Narasi (0:20–0:32):** Mereka menyebut diri Punan Batu: tiga puluhan keluarga di hutan karst Gunung Batu Benau, Kalimantan Utara. Hutan itulah dapur dan rumah mereka.
+**Narasi adegan 3 (0:20–0:32):** Mereka menyebut diri Punan Batu: tiga puluhan keluarga di hutan karst Gunung Batu Benau, Kalimantan Utara. Hutan itulah dapur dan rumah mereka.
 
 ```
 Very wide high aerial view of the Benau karst hills and the Sajau river in Bulungan, North Kalimantan, on a misty morning. Foreground: the rounded crowns of tall rainforest trees. Middle ground: a tea-brown river winding through dense lowland rainforest; far below on a gravel bank, two tiny adult figures walk in single file carrying woven rattan back baskets. Background: steep grey-white limestone towers and cliffs with dark rock-shelter openings rising out of the forest, layered in drifting mist, with pale open morning sky above.
@@ -227,7 +227,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:32–0:43):** Tahun 2018, tim peneliti kesehatan mendengar kabar tentang mereka dari seorang pemimpin Punan... lalu diantar ke sebuah ceruk batu.
+**Narasi adegan 4 (0:32–0:43):** Tahun 2018, tim peneliti kesehatan mendengar kabar tentang mereka dari seorang pemimpin Punan... lalu diantar ke sebuah ceruk batu.
 
 ```
 Medium-wide shot from behind a small group walking along a narrow forest path toward a limestone cliff, a humid midday in July 2018. Foreground: ferns and tangled roots across the path. Middle ground: a Punan man of about fifty in a faded brown secondhand T-shirt and shorts, barefoot, walks ahead and points the way with a raised arm, seen from behind; following him carefully, three members of a medical research team seen from behind with no faces visible, in modern field clothes, khaki and grey shirts, trousers, hiking boots and backpacks. Background: the dark mouth of a rock shelter at the foot of a grey karst cliff, tall tree trunks rising into the canopy at the top of the frame.
@@ -241,7 +241,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Hidup yang berpindah
 
-**Adegan 5 · Narasi (0:43–0:58):** Para peneliti mencatat, rumah mereka berpindah-pindah: ceruk batu, gua, dan kemah di hutan. Tak satu ceruk pun dimiliki orang tertentu; siapa pun di antara mereka boleh singgah.
+**Narasi adegan 5 (0:43–0:58):** Para peneliti mencatat, rumah mereka berpindah-pindah: ceruk batu, gua, dan kemah di hutan. Tak satu ceruk pun dimiliki orang tertentu; siapa pun di antara mereka boleh singgah.
 
 ```
 Same character as the Lelaki Pemburu reference image. Same place as the Ceruk Batu Benau reference image.
@@ -254,7 +254,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:58–1:10):** Saat diteliti, mereka pindah kemah kira-kira tiap delapan atau sembilan hari. Sebelum berangkat, mereka menancapkan tongkat pesan... panjang dan arahnya menunjukkan tujuan mereka.
+**Narasi adegan 6 (0:58–1:10):** Saat diteliti, mereka pindah kemah kira-kira tiap delapan atau sembilan hari. Sebelum berangkat, mereka menancapkan tongkat pesan... panjang dan arahnya menunjukkan tujuan mereka.
 
 ```
 Close shot at ground level on a muddy forest path in the Benau karst forest, soft morning. Foreground: a pair of adult hands pushing a slender peeled wooden stick into the wet earth so that it leans clearly toward the right; a small notch at the top of the stick holds a tied scrap of faded cloth as the owner's name sign. Middle ground: fresh bare footprints in the mud leading away. Background: the backs of four adults walking away between tall trees, blurred, carrying rattan baskets and a spear, the canopy filling the upper part of the frame. Only adults appear.
@@ -266,7 +266,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (1:10–1:24):** Babi hutan diburu dengan tombak dan anjing. Madu diambil dari pohon raksasa setinggi puluhan meter. Sarang burung, gaharu, dan madu dulu ditukar di tepi Sungai Sajau.
+**Narasi adegan 7 (1:10–1:24):** Babi hutan diburu dengan tombak dan anjing. Madu diambil dari pohon raksasa setinggi puluhan meter. Sarang burung, gaharu, dan madu dulu ditukar di tepi Sungai Sajau.
 
 ```
 Same character as the Lelaki Pemburu reference image.
@@ -279,7 +279,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 7:** gerak api obor, asap, dan lebah memberi rasa ketinggian tanpa memindahkan tubuh pemanjat.
+**Gerak klip adegan 7:** gerak api obor, asap, dan lebah memberi rasa ketinggian tanpa memindahkan tubuh pemanjat.
 
 ```
 The torch flame flickers and trails smoke upward, sparks drift, a few bees circle near the honeycomb; the climber shifts his grip slightly on the rattan line. Very slow upward tilt of the camera.
@@ -288,7 +288,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ### Babak 4: Jejak dalam darah
 
-**Adegan 8 · Narasi (1:24–1:34):** Lama, para ahli memperdebatkan asal orang Punan. Benarkah mereka keturunan petani... yang kemudian kembali ke hutan?
+**Narasi adegan 8 (1:24–1:34):** Lama, para ahli memperdebatkan asal orang Punan. Benarkah mereka keturunan petani... yang kemudian kembali ke hutan?
 
 ```
 Wide shot at dusk at the edge of a rainforest in Borneo, a general scene not tied to one place or date. Foreground: rice stalks of a hill rice field. Middle ground: one adult figure seen from behind stands exactly on the border between the field and the forest, looking into the trees, one hand resting on a tall stalk. To the left: a hill rice field on a slope with a small leaf-thatched field hut on stilts. To the right: a dark wall of forest with a grey limestone cliff and the dark mouth of a rock shelter. A wide dusky sky fills the upper part of the frame.
@@ -300,7 +300,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:34–1:44):** Tim peneliti Indonesia dan mancanegara lalu membaca DNA mereka. Hasilnya, orang Punan Batu sangat kecil kemungkinannya keturunan petani tetangga.
+**Narasi adegan 9 (1:34–1:44):** Tim peneliti Indonesia dan mancanegara lalu membaca DNA mereka. Hasilnya, orang Punan Batu sangat kecil kemungkinannya keturunan petani tetangga.
 
 ```
 Medium shot from beside a laboratory bench in a modern genetics laboratory at night, sometime between 2019 and 2023. Foreground: racks of small labelled-looking sample tubes with blank labels. Middle ground: an Indonesian woman researcher of about thirty-five in a white lab coat, blue nitrile gloves and a plain dark headscarf, seen from the side, holding a small tube and studying a monitor that shows abstract coloured DNA band patterns and graphs with no readable text, brows slightly furrowed in focus. Background: two colleagues, a man and a woman in lab coats, reading printed charts with no readable text by a dark window, the upper frame filled with the dark window and shelving.
@@ -312,7 +312,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:44–1:56):** Menurut penelitian itu, garis leluhur mereka bercabang sebelum garis leluhur para penutur Austronesia... setidaknya tujuh ribu lima ratus tahun lalu.
+**Narasi adegan 10 (1:44–1:56):** Menurut penelitian itu, garis leluhur mereka bercabang sebelum garis leluhur para penutur Austronesia... setidaknya tujuh ribu lima ratus tahun lalu.
 
 ```
 Very wide shot at dusk in an ancient Borneo rainforest, more than seven thousand years ago, in a two-layer time style. Foreground: giant ferns and buttress roots. Middle ground: a small group of four hunter-gatherers walking in single file toward the mouth of a limestone rock shelter, drawn as soft dark silhouettes with no visible faces or detailed clothing, one carrying a long pole; over them, a faint translucent outline of the same rock shelter as it looks today. Background: grey karst cliffs and a glowing orange sky filling the upper part of the frame, a small fire at the shelter mouth.
@@ -326,7 +326,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Hutan yang menyusut
 
-**Adegan 11 · Narasi (1:56–2:08):** Namun hutan itu kian menyempit. Kebun sawit dan penebangan merapat ke batas wilayah mereka. Sarang burung dan gaharu, kata mereka, kini hampir habis.
+**Narasi adegan 11 (1:56–2:08):** Namun hutan itu kian menyempit. Kebun sawit dan penebangan merapat ke batas wilayah mereka. Sarang burung dan gaharu, kata mereka, kini hampir habis.
 
 ```
 Very wide aerial shot on an overcast day over the edge of the Punan Batu forest in the Benau karst hills, present day. Foreground: the dark crowns of dense rainforest and the top of a grey limestone cliff. Middle ground: a sharp straight boundary where the forest ends; beyond it, cleared land with tree stumps, a red earth road, and neat rows of young oil palms; at the forest edge, one tiny bare-backed adult man in a tan bark-cloth loincloth, a rattan coil over his shoulder, stands seen from behind, looking out at the plantation. Background: rows of oil palm stretching to the horizon under a flat grey sky, a thin plume of smoke far away.
@@ -338,7 +338,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (2:08–2:20):** Kepada para peneliti, beberapa dari mereka menyanyikan lagu Latala gubahan sendiri... tentang hutan yang hilang, dan permintaan tolong.
+**Narasi adegan 12 (2:08–2:20):** Kepada para peneliti, beberapa dari mereka menyanyikan lagu Latala gubahan sendiri... tentang hutan yang hilang, dan permintaan tolong.
 
 ```
 Same character as the Nenek Penyanyi reference image. Same place as the Ceruk Batu Benau reference image.
@@ -351,7 +351,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 12:** momen hening; hanya api dan napas yang bergerak.
+**Gerak klip adegan 12:** momen hening; hanya api dan napas yang bergerak.
 
 ```
 The embers pulse softly and a thin line of smoke rises; the two singers breathe slowly and the old woman's lips move faintly. Static camera.
@@ -360,7 +360,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ### Babak 6: Menunggu selembar surat
 
-**Adegan 13 · Narasi (2:20–2:29):** Tahun 2023, Bupati Bulungan mengakui mereka sebagai masyarakat hukum adat. Mereka lalu mengusulkan hutan adat ke kementerian.
+**Narasi adegan 13 (2:20–2:29):** Tahun 2023, Bupati Bulungan mengakui mereka sebagai masyarakat hukum adat. Mereka lalu mengusulkan hutan adat ke kementerian.
 
 ```
 Medium-wide shot from a slight side angle at an outdoor handover ceremony at the foot of the Benau karst hills, a bright day in 2023. Foreground: the shoulders and backs of the gathered audience. Middle ground: a regional government official in a khaki civil-service uniform hands a plain closed document folder to an elderly Punan Batu man, bare-chested in a bark-cloth loincloth; both are seen from the side with simple, undetailed faces; their hands meet over the folder. Around them stand Punan Batu men in bark-cloth loincloths and women in kemben-like bark-cloth wraps and several government staff in khaki, a few clapping. Background: a grey limestone cliff and rainforest under a bright sky filling the upper part of the frame. Only adults appear.
@@ -372,7 +372,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:29–2:40):** Tetapi sampai pertengahan 2026, usulan itu masih menunggu selembar keputusan menteri... sebagian wilayahnya bertumpang-tindih dengan izin perusahaan kehutanan.
+**Narasi adegan 14 (2:29–2:40):** Tetapi sampai pertengahan 2026, usulan itu masih menunggu selembar keputusan menteri... sebagian wilayahnya bertumpang-tindih dengan izin perusahaan kehutanan.
 
 ```
 Close high-angle shot over an office desk in a government office on a late afternoon in 2026. Foreground: the edge of the desk, a pen and an uninked rubber stamp. Middle ground: a closed plain document folder resting on top of a stack of files, waiting. Background: an empty office chair pushed back from the desk, the faint shadow of a person on the wall, and a window showing a pale late-afternoon sky in the upper part of the frame. No person is in the frame.
@@ -384,7 +384,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:40–2:50):** Di ceruk-ceruk batu Benau, lagu Latala masih tersimpan. Pertanyaannya... berapa lama lagi hutan itu bertahan untuk mendengarnya?
+**Narasi adegan 15 (2:40–2:50):** Di ceruk-ceruk batu Benau, lagu Latala masih tersimpan. Pertanyaannya... berapa lama lagi hutan itu bertahan untuk mendengarnya?
 
 ```
 Same place as the Ceruk Batu Benau reference image.
@@ -397,7 +397,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip · Adegan 15:** penutup; kabut dan bara yang meredup menutup video dengan tenang.
+**Gerak klip adegan 15:** penutup; kabut dan bara yang meredup menutup video dengan tenang.
 
 ```
 Mist drifts slowly through the forest outside, the last embers glow and fade, a faint curl of smoke rises. Very slow camera pull-back.
@@ -495,9 +495,9 @@ Karakter: 479
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Lagu dan jejak | 1–3 | 1:30 | Malam yang khusyuk di ceruk, lalu pagi yang lebar dan ritme hidup berpindah yang hangat |
-| 2 · Jejak dalam darah | 4 | 0:40 | Bertanya, lalu takjub yang naik pelan |
-| 3 · Hutan yang menunggu | 5–6 | 1:00 | Getir dan hening, lalu menggantung dan reflektif |
+| 1: Lagu dan jejak | 1–3 | 1:30 | Malam yang khusyuk di ceruk, lalu pagi yang lebar dan ritme hidup berpindah yang hangat |
+| 2: Jejak dalam darah | 4 | 0:40 | Bertanya, lalu takjub yang naik pelan |
+| 3: Hutan yang menunggu | 5–6 | 1:00 | Getir dan hening, lalu menggantung dan reflektif |
 
 **Cue 1**
 
@@ -546,7 +546,7 @@ Bunyi yang sulit: lebah di pohon tinggi pada malam hari (5) jarang ada di pustak
 
 ### Teks dan subtitle
 
-Teks layar penanda: adegan 2 `Latala`, adegan 3 `Gunung Batu Benau · Kalimantan Utara`, adegan 4 `2018`, adegan 6 `Tongkat pesan`, adegan 7 `Sungai Sajau`, adegan 10 `Setidaknya 7.500 tahun`, adegan 13 `2023`, adegan 14 `Hutan adat: masih usulan`. Kata kunci subtitle yang bisa ditebalkan: Latala, Punan Batu, tongkat pesan, DNA, tujuh ribu lima ratus, hutan adat, keputusan menteri.
+Teks layar penanda: adegan 2 `Latala`, adegan 3 `Gunung Batu Benau, Kalimantan Utara`, adegan 4 `2018`, adegan 6 `Tongkat pesan`, adegan 7 `Sungai Sajau`, adegan 10 `Setidaknya 7.500 tahun`, adegan 13 `2023`, adegan 14 `Hutan adat: masih usulan`. Kata kunci subtitle yang bisa ditebalkan: Latala, Punan Batu, tongkat pesan, DNA, tujuh ribu lima ratus, hutan adat, keputusan menteri.
 
 ## Kartu Ulikan
 

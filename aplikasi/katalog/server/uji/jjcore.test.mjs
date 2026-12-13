@@ -97,7 +97,7 @@ test('pembaca hasil: berkas, job, kredit, voice, model', () => {
   assert.deepEqual(infoJob({ job_id: 'j1', status: 'processing' }).jalan, true);
   assert.equal(kreditDari({ estimate: { credits: 120 } }), 120);
   const s = uraiSuara({ favorites: [{ id: 'a', name: 'Budi', gender: 'male', use_case: 'narrative_story' }], my_clones: [], library: [{ id: 'b', name: 'Sari', description: ' hangat ' }], default_model: 'eleven_v4_turbo', models: [{ id: 'eleven_v3', label: 'Eleven v3', credits_per_char: 1 }] });
-  assert.deepEqual(s.suara[0], { id: 'a', nama: 'Budi', grup: 'Favorit', keterangan: 'male · narrative story', deskripsi: '', contoh: null });
+  assert.deepEqual(s.suara[0], { id: 'a', nama: 'Budi', grup: 'Favorit', keterangan: 'male, narrative story', deskripsi: '', contoh: null });
   assert.deepEqual([s.suara[1].grup, s.suara[1].deskripsi], ['Pustaka', 'hangat']);
   assert.deepEqual(s.model, [{ id: 'eleven_v3', label: 'Eleven v3', tarif: 1 }]);
   assert.equal(s.modelBawaan, 'eleven_v4_turbo');
@@ -156,7 +156,7 @@ test('perkiraan memakai dry_run dan menandai berkas yang akan diganti', async ()
   const jj = buatJjcore({ bacaEnv: l.bacaEnv, data: l.data, registri: l.registri, ambil: sv.ambil });
   const p = await jj.perkiraan('p', { jenis: 'sfx', nomor: 2 });
   assert.equal(p.biaya.kredit, 40);
-  assert.deepEqual(p.berkas, [{ label: 'SFX 2 · Ayam kampung', rel: 'sfx/sfx-02-ayam-kampung', ada: true }]);
+  assert.deepEqual(p.berkas, [{ label: 'SFX 2: Ayam kampung', rel: 'sfx/sfx-02-ayam-kampung', ada: true }]);
   // Musik: skema tanpa dry_run → dihitung dari tarif (60 detik × 38 kredit), jjcore tidak dipanggil.
   const m = await jj.perkiraan('p', { jenis: 'musik', nomor: 1 });
   assert.equal(m.biaya.sumber, 'tarif');

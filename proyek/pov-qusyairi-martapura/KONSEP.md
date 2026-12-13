@@ -1,6 +1,6 @@
 # Konsep Video POV: Qusyairi, Masa Kecil Abah Guru Sekumpul
 
-Oct 31, 2026 · @Rafi
+Oct 31, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -20,7 +20,7 @@ Oct 31, 2026 · @Rafi
 | Nada | Sederhana, hangat, khidmat; reflektif di epilog |
 | Asumsi | Satu hari rekaan pada 1949 (usia 7 dihitung dari tahun lahir); wajah Qusyairi sebisa mungkin tak tampak (bidikan orang pertama atau dari belakang); guru di adegan 6 tidak dinamai |
 | Hubungan seri | Bisa menjadi pembuka trilogi Sekumpul bersama pov-jamaah-sekumpul dan pov-santri-guru-zuhdi |
-| Versi | v1 · 2026-10-31 |
+| Versi | v1, 2026-10-31 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -118,7 +118,7 @@ Cara pakai: buat lembar karakter Qusyairi dulu, lalu unggah di setiap adegan yan
 
 ### Lembar karakter
 
-**Lembar karakter · Qusyairi**
+**Lembar karakter: Qusyairi**
 
 ```
 Character reference sheet of Qusyairi. Qusyairi, a seven-year-old Banjar boy from a poor family in Martapura, South Kalimantan, around 1949. Small and slender for his age, warm light-brown skin, a gentle round face, calm attentive dark eyes, short black hair mostly covered by a plain white cotton kopiah skullcap. A plain off-white belacu cotton long-sleeved shirt, buttoned, slightly too big and frayed at the cuffs, over a faded brown-and-dark-green checked tapih kaling sarong reaching his shins; barefoot. His hands are small and thin, warm light-brown skin, short clean nails, slightly chapped knuckles, no rings or bracelets; forearms covered by the loose sleeves of a plain off-white belacu cotton long-sleeved shirt with slightly frayed cuffs. Quiet, careful movements, often holding things close to his chest with both hands.
@@ -132,7 +132,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Subuh di Martapura
 
-**Adegan 1 · Narasi (0:02–0:10):** Subuh di Martapura, azan baru saja selesai. Kamu tujuh tahun, anak sulung, dan orang-orang memanggilmu Qusyairi.
+**Narasi adegan 1 (0:02–0:10):** Subuh di Martapura, azan baru saja selesai. Kamu tujuh tahun, anak sulung, dan orang-orang memanggilmu Qusyairi.
 
 ```
 The viewer is Qusyairi: the hands and forearms in the foreground match the first-person panel of the Qusyairi reference image.
@@ -145,7 +145,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:10–0:20):** Ayahmu sudah duduk menggosok batu intan di bawah cahaya pelita. Intan itu milik orang lain. Upahnya tak pernah benar-benar cukup.
+**Narasi adegan 2 (0:10–0:20):** Ayahmu sudah duduk menggosok batu intan di bawah cahaya pelita. Intan itu milik orang lain. Upahnya tak pernah benar-benar cukup.
 
 ```
 Same character as the Qusyairi reference image.
@@ -158,7 +158,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:30):** Sarapan pagi ini sedikit, nasi dengan sepotong kecil ikan. Tapi orang tuamu selalu mengajarkan: yang sedikit pun harus dibagi.
+**Narasi adegan 3 (0:20–0:30):** Sarapan pagi ini sedikit, nasi dengan sepotong kecil ikan. Tapi orang tuamu selalu mengajarkan: yang sedikit pun harus dibagi.
 
 ```
 The viewer is Qusyairi: the hands and forearms in the foreground match the first-person panel of the Qusyairi reference image.
@@ -174,7 +174,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Sebotol minyak tanah
 
-**Adegan 4 · Narasi (0:30–0:38):** Sebelum berangkat, ayahmu menyerahkan sebotol minyak tanah. Bukan untuk lampu rumahmu. Untuk gurumu, sebagai tanda hormat.
+**Narasi adegan 4 (0:30–0:38):** Sebelum berangkat, ayahmu menyerahkan sebotol minyak tanah. Bukan untuk lampu rumahmu. Untuk gurumu, sebagai tanda hormat.
 
 ```
 The viewer is Qusyairi: the hands and forearms in the foreground match the first-person panel of the Qusyairi reference image.
@@ -188,7 +188,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:38–0:47):** Kamu berjalan menyusuri Kampung Keraton, botol itu didekap di dada. Jalanan masih licin. Jangan sampai tumpah.
+**Narasi adegan 5 (0:38–0:47):** Kamu berjalan menyusuri Kampung Keraton, botol itu didekap di dada. Jalanan masih licin. Jangan sampai tumpah.
 
 ```
 Same character as the Qusyairi reference image.
@@ -201,7 +201,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:47–0:55):** Di depan gurumu, kamu menyerahkannya dengan kedua tangan... lalu mencium tangannya.
+**Narasi adegan 6 (0:47–0:55):** Di depan gurumu, kamu menyerahkannya dengan kedua tangan... lalu mencium tangannya.
 
 ```
 The viewer is Qusyairi: the hands and forearms in the foreground match the first-person panel of the Qusyairi reference image.
@@ -217,7 +217,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Huruf demi huruf
 
-**Adegan 7 · Narasi (0:55–1:04):** Kamu duduk bersila bersama anak-anak kampung. Huruf demi huruf, kamu mengaji. Ada begitu banyak yang ingin kamu tahu.
+**Narasi adegan 7 (0:55–1:04):** Kamu duduk bersila bersama anak-anak kampung. Huruf demi huruf, kamu mengaji. Ada begitu banyak yang ingin kamu tahu.
 
 ```
 Same character as the Qusyairi reference image.
@@ -230,7 +230,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:04–1:12):** Pamanmu, Guru Semman, juga membimbingmu. Kelak, ia membawamu menemui para ulama di Kalimantan, sampai ke Jawa.
+**Narasi adegan 8 (1:04–1:12):** Pamanmu, Guru Semman, juga membimbingmu. Kelak, ia membawamu menemui para ulama di Kalimantan, sampai ke Jawa.
 
 ```
 Same character as the Qusyairi reference image.
@@ -245,7 +245,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Lampu yang dihemat
 
-**Adegan 9 · Narasi (1:12–1:21):** Malamnya, nenekmu Salbiyah bercerita sebelum kamu tidur, seperti setiap malam. Lampu di rumahmu menyala kecil, minyaknya dihemat.
+**Narasi adegan 9 (1:12–1:21):** Malamnya, nenekmu Salbiyah bercerita sebelum kamu tidur, seperti setiap malam. Lampu di rumahmu menyala kecil, minyaknya dihemat.
 
 ```
 The viewer is Qusyairi: the hands and forearms in the foreground match the first-person panel of the Qusyairi reference image.
@@ -259,7 +259,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:21–1:29):** Di rumah ini, minyak tanah pun harus dihitung. Tapi untuk guru, orang tuamu tak pernah berhitung.
+**Narasi adegan 10 (1:21–1:29):** Di rumah ini, minyak tanah pun harus dihitung. Tapi untuk guru, orang tuamu tak pernah berhitung.
 
 ```
 The viewer is Qusyairi: the hands and forearms in the foreground match the first-person panel of the Qusyairi reference image.
@@ -273,7 +273,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:29–1:37):** Kelak, namamu berganti menjadi Muhammad Zaini. Puluhan tahun kemudian, orang-orang memanggilmu Abah Guru Sekumpul.
+**Narasi adegan 11 (1:29–1:37):** Kelak, namamu berganti menjadi Muhammad Zaini. Puluhan tahun kemudian, orang-orang memanggilmu Abah Guru Sekumpul.
 
 ```
 Wide shot at eye level inside a large modest prayer hall, seen from the back of the hall, warm soft light.
@@ -285,7 +285,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:37–1:44):** Setiap haulnya, jutaan orang datang ke Martapura. Dan mungkin, semuanya berawal dari sebotol minyak tanah.
+**Narasi adegan 12 (1:37–1:44):** Setiap haulnya, jutaan orang datang ke Martapura. Dan mungkin, semuanya berawal dari sebotol minyak tanah.
 
 ```
 Wide shot from a slightly high angle at dawn over a crowded road in Martapura, a vast sea of pilgrims in white clothes walking in one direction toward a distant domed prayer hall, golden dawn sky.
@@ -368,9 +368,9 @@ Karakter: 526
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Subuh dan botol | 1–2 | 1:00 | Tenang, sederhana, hati-hati |
-| 2 · Huruf demi huruf | 3 | 0:25 | Ringan, ingin tahu |
-| 3 · Pelita | 4 | 0:40 | Hangat, haru, terbuka di akhir |
+| 1: Subuh dan botol | 1–2 | 1:00 | Tenang, sederhana, hati-hati |
+| 2: Huruf demi huruf | 3 | 0:25 | Ringan, ingin tahu |
+| 3: Pelita | 4 | 0:40 | Hangat, haru, terbuka di akhir |
 
 Pengaturan: Custom, Instrumental. Buat 2 sampai 4 variasi per cue, crossfade 1 sampai 2 detik, dan cek lisensi paket Suno sebelum monetisasi. Tidak ada vokal, termasuk shalawat atau lantunan.
 

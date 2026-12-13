@@ -4,7 +4,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Dialog } from '@base-ui/react/dialog';
 import { Marked } from 'marked';
 import { useData, kirim, dengar, toast, toastTulis, toastGalat } from '../data.jsx';
-import { DialogKonfirmasi } from '../ui.jsx';
+import { DialogKonfirmasi, Pisah } from '../ui.jsx';
 import { ubahKueri } from '../rute.jsx';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -257,7 +257,7 @@ export default function PanelAgen({ jenis, slug, tugasAwal = null, jalankanAwal 
               )}
             </div>
             {berjalan && <p className="kecil redup">Agen sedang bekerja di {jenis === 'seri' ? 'seri' : 'proyek'} ini</p>}
-            <p className="kecil redup">Claude Code · cakupan {ktx?.lingkup || `${jenis}/${slug}/`} · tanpa git</p>
+            <p className="kecil redup">Claude Code<Pisah />cakupan {ktx?.lingkup || `${jenis}/${slug}/`}<Pisah />tanpa git</p>
           </div>
         </Dialog.Popup>
       </Dialog.Portal>

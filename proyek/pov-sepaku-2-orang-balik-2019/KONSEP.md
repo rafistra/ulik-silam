@@ -1,6 +1,6 @@
 # Konsep Video POV: Orang Balik di Sepaku, 1970-an sampai 2019 (Sepaku Part 2)
 
-Nov 1, 2026 · @Rafi
+Nov 1, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -15,7 +15,7 @@ Anak Balik dari Part 1 kini dewasa sampai tua: hutan persembunyian keluarganya d
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Anak Balik dari Part 1 (fiktif), kini hampir 40 tahun di 1970-an dan 85 tahun di 2019 |
 | Jumlah ilustrasi | 19 (16 adegan + 3 lembar karakter: Orang Balik Muda, Orang Balik Tua, Tetangga Transmigran) |
-| Versi | v1 · 2026-11-01 |
+| Versi | v1, 2026-11-01 |
 | Lapisan | Sejarah |
 | Latar | Sepaku |
 | Premis | Hutan yang dulu tempat keluargamu bersembunyi perlahan berubah, sampai suatu siang radio mengumumkan ia akan menjadi pusat negeri. |
@@ -64,19 +64,19 @@ Tetangga Transmigran is a Javanese man of about thirty-five from East Java, a tr
 
 ### Tangan baku "kamu" (bidikan A)
 
-**Tangan baku · Babak 1–3**
+**Tangan baku babak 1–3**
 
 ```
 Adult man's hands with warm brown weathered skin, thick calluses on the palms and fingertips, short clean nails, visible veins, faded khaki short sleeves ending above the elbow, bare forearms, a plain silver ring on the right ring finger.
 ```
 
-**Tangan baku · Babak 4**
+**Tangan baku babak 4**
 
 ```
 Older man's hands with warm brown skin starting to wrinkle, loose skin over the knuckles, a few age spots, short clean nails, the plain silver ring on the right ring finger, faded cream short sleeves ending above the elbow.
 ```
 
-**Tangan baku · Babak 5**
+**Tangan baku babak 5**
 
 ```
 Very old man's thin hands with deeply wrinkled warm brown skin, prominent knuckles and veins, many age spots, slightly trembling fingers, the plain silver ring loose on the right ring finger, cream batik short sleeves with a small brown leaf-and-flower motif.
@@ -181,7 +181,7 @@ Buat tiga lembar karakter lebih dulu dan simpan dengan nama tokohnya. Unggah lem
 
 ### Lembar karakter
 
-**Lembar karakter · Orang Balik Muda**
+**Lembar karakter: Orang Balik Muda**
 
 ```
 Character reference sheet of Orang Balik Muda.
@@ -194,7 +194,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Orang Balik Tua**
+**Lembar karakter: Orang Balik Tua**
 
 ```
 Character reference sheet of Orang Balik Tua.
@@ -207,7 +207,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Lembar karakter · Tetangga Transmigran**
+**Lembar karakter: Tetangga Transmigran**
 
 ```
 Character reference sheet of Tetangga Transmigran.
@@ -222,7 +222,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Raungan di Hutan
 
-**Adegan 1 · Narasi (0:00–0:09):** Raungan itu datang dari arah hutanmu. Bukan suara binatang... Gergaji mesin, dan truk-truk penuh batang pohon raksasa.
+**Narasi adegan 1 (0:00–0:09):** Raungan itu datang dari arah hutanmu. Bukan suara binatang... Gergaji mesin, dan truk-truk penuh batang pohon raksasa.
 
 ```
 The viewer is Orang Balik Muda: the hands and forearms in the foreground match the first-person panel of the Orang Balik Muda reference image.
@@ -236,7 +236,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:09–0:19):** Tiga puluh tahun lalu, hutan ini menyembunyikan keluargamu. Kini kamu hampir empat puluh tahun, dengan anak-anak yang lahir di tepi sungai.
+**Narasi adegan 2 (0:09–0:19):** Tiga puluh tahun lalu, hutan ini menyembunyikan keluargamu. Kini kamu hampir empat puluh tahun, dengan anak-anak yang lahir di tepi sungai.
 
 ```
 Same character as the Orang Balik Muda reference image.
@@ -249,7 +249,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:19–0:30):** Perusahaan kayu datang membawa izin dari kota. Pohon-pohon tua tumbang satu per satu, dan tanaman untuk upacara leluhur makin sulit kamu temukan.
+**Narasi adegan 3 (0:19–0:30):** Perusahaan kayu datang membawa izin dari kota. Pohon-pohon tua tumbang satu per satu, dan tanaman untuk upacara leluhur makin sulit kamu temukan.
 
 ```
 Same character as the Orang Balik Muda reference image.
@@ -264,7 +264,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Tetangga Baru
 
-**Adegan 4 · Narasi (0:30–0:41):** Lalu suatu hari, rombongan orang dari Jawa tiba. Mereka datang membawa tas, cangkul, dan wajah yang sama bingungnya denganmu dulu.
+**Narasi adegan 4 (0:30–0:41):** Lalu suatu hari, rombongan orang dari Jawa tiba. Mereka datang membawa tas, cangkul, dan wajah yang sama bingungnya denganmu dulu.
 
 ```
 Same character as the Tetangga Transmigran reference image.
@@ -278,7 +278,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:41–0:50):** Setiap keluarga mendapat sebidang tanah satu hektare. Dan selembar surat bercap pemerintah, yang menyatakan tanah itu milik mereka.
+**Narasi adegan 5 (0:41–0:50):** Setiap keluarga mendapat sebidang tanah satu hektare. Dan selembar surat bercap pemerintah, yang menyatakan tanah itu milik mereka.
 
 ```
 The viewer is Orang Balik Muda: the hands and forearms in the foreground match the first-person panel of the Orang Balik Muda reference image.
@@ -293,7 +293,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:50–0:58):** Kamu memandangi ladangmu sendiri. Leluhurmu menggarapnya turun-temurun... tapi kamu tidak pernah punya selembar kertas pun.
+**Narasi adegan 6 (0:50–0:58):** Kamu memandangi ladangmu sendiri. Leluhurmu menggarapnya turun-temurun... tapi kamu tidak pernah punya selembar kertas pun.
 
 ```
 The viewer is Orang Balik Muda: the hands and forearms in the foreground match the first-person panel of the Orang Balik Muda reference image.
@@ -309,7 +309,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Radio
 
-**Adegan 7 · Narasi (0:58–1:07):** Tetangga barumu ramah. Ibu-ibu bertukar sayur, anak-anakmu belajar bahasa Jawa, dan kamu belajar menanam dengan cara mereka.
+**Narasi adegan 7 (0:58–1:07):** Tetangga barumu ramah. Ibu-ibu bertukar sayur, anak-anakmu belajar bahasa Jawa, dan kamu belajar menanam dengan cara mereka.
 
 ```
 Same character as the Orang Balik Muda reference image.
@@ -323,7 +323,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:07–1:16):** Suatu sore, tetanggamu sesama orang Balik pulang membawa radio dari Jawa. Harganya satu hektare tanah warisan keluarganya.
+**Narasi adegan 8 (1:07–1:16):** Suatu sore, tetanggamu sesama orang Balik pulang membawa radio dari Jawa. Harganya satu hektare tanah warisan keluarganya.
 
 ```
 The viewer is Orang Balik Muda: the hands and forearms in the foreground match the first-person panel of the Orang Balik Muda reference image.
@@ -337,7 +337,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:16–1:28):** Malam-malam, kampung berkumpul di depan radio itu. Musiknya merdu... Tapi setiap tahun, hutan di sekeliling kalian makin sempit, dan kebun-kebun besar makin dekat.
+**Narasi adegan 9 (1:16–1:28):** Malam-malam, kampung berkumpul di depan radio itu. Musiknya merdu... Tapi setiap tahun, hutan di sekeliling kalian makin sempit, dan kebun-kebun besar makin dekat.
 
 ```
 Same character as the Orang Balik Muda reference image.
@@ -352,7 +352,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Bahasa yang Diam
 
-**Adegan 10 · Narasi (1:28–1:37):** Cucu-cucumu tumbuh di antara banyak suku. Di sekolah, mereka malu dibilang kolot, dan berhenti menjawab dalam bahasa Balik.
+**Narasi adegan 10 (1:28–1:37):** Cucu-cucumu tumbuh di antara banyak suku. Di sekolah, mereka malu dibilang kolot, dan berhenti menjawab dalam bahasa Balik.
 
 ```
 Medium shot at eye level in the yard of a 1990s Indonesian primary school in the afternoon, a single-storey building and a flagpole behind.
@@ -364,7 +364,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:37–1:46):** Kamu masih mengajak mereka bicara dalam bahasa leluhur. Mereka tersenyum, mengangguk... lalu menjawab dalam bahasa lain.
+**Narasi adegan 11 (1:37–1:46):** Kamu masih mengajak mereka bicara dalam bahasa leluhur. Mereka tersenyum, mengangguk... lalu menjawab dalam bahasa lain.
 
 ```
 The viewer is Orang Balik Muda, now about sixty: the silver ring follows the first-person panel of the Orang Balik Muda reference image, but the hands are twenty years older as described below.
@@ -378,7 +378,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:46–1:55):** Kamu mengeluarkan papan kecil dari tahun 1942. Tak ada lagi yang bertanya, untuk apa kamu menyimpannya.
+**Narasi adegan 12 (1:46–1:55):** Kamu mengeluarkan papan kecil dari tahun 1942. Tak ada lagi yang bertanya, untuk apa kamu menyimpannya.
 
 ```
 The viewer is Orang Balik Muda, now about sixty: the silver ring follows the first-person panel of the Orang Balik Muda reference image, but the hands are twenty years older as described below.
@@ -394,7 +394,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Siang Itu
 
-**Adegan 13 · Narasi (1:55–2:05):** Kamu sudah delapan puluh lima tahun. Siang itu, radio tua di rumah tetanggamu menyala, suaranya serak seperti dulu.
+**Narasi adegan 13 (1:55–2:05):** Kamu sudah delapan puluh lima tahun. Siang itu, radio tua di rumah tetanggamu menyala, suaranya serak seperti dulu.
 
 ```
 Same character as the Orang Balik Tua reference image.
@@ -407,7 +407,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:05–2:14):** Dari Jakarta, Presiden mengumumkan ibu kota negara akan pindah. Ke sebagian Penajam Paser Utara, dan sebagian Kutai Kartanegara.
+**Narasi adegan 14 (2:05–2:14):** Dari Jakarta, Presiden mengumumkan ibu kota negara akan pindah. Ke sebagian Penajam Paser Utara, dan sebagian Kutai Kartanegara.
 
 ```
 The viewer is Orang Balik Tua: the hands and forearms in the foreground match the first-person panel of the Orang Balik Tua reference image.
@@ -421,7 +421,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:14–2:23):** Tetangga-tetangga keluar rumah, ada yang bersorak, ada yang termenung. Hutan tempat ayahmu dulu bersembunyi kini akan menjadi pusat negeri.
+**Narasi adegan 15 (2:14–2:23):** Tetangga-tetangga keluar rumah, ada yang bersorak, ada yang termenung. Hutan tempat ayahmu dulu bersembunyi kini akan menjadi pusat negeri.
 
 ```
 Same character as the Orang Balik Tua reference image.
@@ -434,7 +434,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:23–2:34):** Kamu menggenggam papan kecil itu. Dulu, tak ada yang mencari kalian di sini... Kini, apa yang akan kamu wariskan?
+**Narasi adegan 16 (2:23–2:34):** Kamu menggenggam papan kecil itu. Dulu, tak ada yang mencari kalian di sini... Kini, apa yang akan kamu wariskan?
 
 ```
 The viewer is Orang Balik Tua: the hands and forearms in the foreground match the first-person panel of the Orang Balik Tua reference image.
@@ -534,9 +534,9 @@ Karakter: 589
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Hutan yang Berubah | 1–2 | 1:05 | Gelisah dan mekanis, lalu ingin tahu dan canggung |
-| 2 · Radio dan Bahasa | 3–4 | 1:05 | Hangat bernostalgia, lalu sepi dan getir |
-| 3 · Siang Itu | 5 | 0:45 | Tenang, terangkat sebentar, lalu reflektif dan menggantung |
+| 1: Hutan yang Berubah | 1–2 | 1:05 | Gelisah dan mekanis, lalu ingin tahu dan canggung |
+| 2: Radio dan Bahasa | 3–4 | 1:05 | Hangat bernostalgia, lalu sepi dan getir |
+| 3: Siang Itu | 5 | 0:45 | Tenang, terangkat sebentar, lalu reflektif dan menggantung |
 
 **Cue 1**
 

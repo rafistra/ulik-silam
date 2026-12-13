@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | POV: Kamu Tawanan Sultan Aceh Tahun 1599 |
 | Slug | pov-frederick-de-houtman-aceh |
-| Versi | v1 · 2026-11-08 |
+| Versi | v1, 2026-11-08 |
 | Lapisan | Sejarah |
 | Latar | Aceh Darussalam, masa kesultanan |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -38,13 +38,13 @@
 
 **Bidikan B (sorotan tokoh):** Frederick tampil di adegan 2 (dari belakang), 9 (dari belakang, pakaian tawanan), 12 (samping), 15 (berlutut), dan 16 (Amsterdam, lebih tua). Adegan 6 dan 17 tanpa Frederick.
 
-**Deskripsi tokoh baku · Frederick de Houtman:** Frederick de Houtman, a Dutch navigator and merchant skipper from Gouda, about 28 years old, in Aceh, northern Sumatra, in 1599. Lean, wiry build of medium height, fair skin reddened and lightly freckled by the tropical sun, long oval face with a high forehead, pale grey-blue eyes, straight light-brown eyebrows, a long straight nose, thin lips, a short neatly trimmed light-brown pointed beard and moustache, short light-brown hair brushed back from the forehead. A small soft white linen ruff at the neck; a close-fitting dark brown wool doublet with a single row of small round buttons, a slightly pointed waist and narrow white linen wrist ruffles; full dark brown wool slops gathered just below the knee; grey knitted wool stockings; low black leather shoes. A narrow plain leather belt with a short sword in a hanger at the left hip; a small gold bosun's whistle hanging on a fine gold chain at his chest; a plain gold signet ring on the left little finger. Often carries a small leather-bound notebook. Watchful, attentive eyes, head often tilted slightly as if listening closely to every word.
+**Deskripsi tokoh baku (Frederick de Houtman):** Frederick de Houtman, a Dutch navigator and merchant skipper from Gouda, about 28 years old, in Aceh, northern Sumatra, in 1599. Lean, wiry build of medium height, fair skin reddened and lightly freckled by the tropical sun, long oval face with a high forehead, pale grey-blue eyes, straight light-brown eyebrows, a long straight nose, thin lips, a short neatly trimmed light-brown pointed beard and moustache, short light-brown hair brushed back from the forehead. A small soft white linen ruff at the neck; a close-fitting dark brown wool doublet with a single row of small round buttons, a slightly pointed waist and narrow white linen wrist ruffles; full dark brown wool slops gathered just below the knee; grey knitted wool stockings; low black leather shoes. A narrow plain leather belt with a short sword in a hanger at the left hip; a small gold bosun's whistle hanging on a fine gold chain at his chest; a plain gold signet ring on the left little finger. Often carries a small leather-bound notebook. Watchful, attentive eyes, head often tilted slightly as if listening closely to every word.
 
 **Varian tawanan (adegan 9, 12, 15):** the same face grown thinner with hollow cheeks, light-brown hair grown shaggy to the collar, beard grown long and untrimmed; a torn, sweat-stained once-white linen shirt with ragged sleeves torn off below the elbows, the same dark brown slops now frayed and faded, barefoot, a thick iron bar fetter with two rings riveted around both ankles; no ruff, no doublet, no gold whistle, no ring.
 
-**Tangan baku · tamu (adegan 3, 4, 5, 7):** Hands and forearms of a Dutch man of about twenty-eight: fair skin reddened and lightly freckled by the tropical sun, fine light-brown hair on the forearms, long bony fingers with short clean nails, a faint ink stain on the right middle finger, a plain gold signet ring on the left little finger, close-fitting dark brown wool doublet sleeves ending in narrow white linen wrist ruffles.
+**Tangan baku (tamu (adegan 3, 4, 5, 7)):** Hands and forearms of a Dutch man of about twenty-eight: fair skin reddened and lightly freckled by the tropical sun, fine light-brown hair on the forearms, long bony fingers with short clean nails, a faint ink stain on the right middle finger, a plain gold signet ring on the left little finger, close-fitting dark brown wool doublet sleeves ending in narrow white linen wrist ruffles.
 
-**Tangan baku · tawanan (adegan 1, 8, 10, 11, 13, 14):** Hands and forearms of a Dutch man of about twenty-nine: fair skin tanned, peeling and blotched by the tropical sun, thin wrists marked with faded rope scars, fine light-brown hair on the forearms, long bony fingers with cracked, dirt-rimmed nails, a pale band of skin on the left little finger where a ring used to be, ragged sleeves of a once-white linen shirt torn off just below the elbows.
+**Tangan baku (tawanan (adegan 1, 8, 10, 11, 13, 14)):** Hands and forearms of a Dutch man of about twenty-nine: fair skin tanned, peeling and blotched by the tropical sun, thin wrists marked with faded rope scars, fine light-brown hair on the forearms, long bony fingers with cracked, dirt-rimmed nails, a pale band of skin on the left little finger where a ring used to be, ragged sleeves of a once-white linen shirt torn off just below the elbows.
 
 **Figuran:** orang Aceh berkulit sawo matang sampai cokelat gelap; kaum bangsawan dan hakim bersorban kain kapas putih (*tuke*) dan berjubah kapas putih berpinggiran benang emas, keris berbilah luk di pinggang; rakyat dan penjaga bertopi pipih bundar dari beludru, taf, atau kapas (merah, hijau tua, gelap), bertelanjang dada atau berbaju kapas pendek, kain polos atau kotak di pinggul, gigi hitam karena pinang; pendayung galai bertelanjang dada. Perempuan istana berambut sanggul rendah tanpa penutup kepala, bergelang dan berkelat bahu emas. Orang Belanda lain (Cornelis, pelaut, utusan) dibedakan dari Frederick: Cornelis lebih kekar, janggut sekop pirang gelap, topi capotain hitam; pelaut berkemeja linen longgar dan topi wol; utusan berdoublet hitam dan ruff, satu beruban, satu tanpa janggut. Tidak ada figuran yang memakai peluit emas, cincin stempel, atau doublet cokelat milik Frederick. Sultan Alauddin hanya tampil dua kali (adegan 4 dan 15) sehingga tidak diberi lembar karakter; deskripsinya disalin hampir sama di kedua prompt.
 
@@ -119,7 +119,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Frederick de Houtm
 
 ### Lembar karakter
 
-**Lembar karakter · Frederick de Houtman**
+**Lembar karakter: Frederick de Houtman**
 
 ```
 Character reference sheet of Frederick de Houtman.
@@ -134,7 +134,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Tamu pemburu lada
 
-**Adegan 1 · Narasi (0:00–0:08):** Kakakmu tewas dalam serangan Aceh. Kini kamu tawanan sultan. Satu-satunya senjatamu... adalah bahasa mereka.
+**Narasi adegan 1 (0:00–0:08):** Kakakmu tewas dalam serangan Aceh. Kini kamu tawanan sultan. Satu-satunya senjatamu... adalah bahasa mereka.
 
 ```
 The viewer is Frederick de Houtman: the hands and forearms in the foreground match the first-person panel of the Frederick de Houtman reference image.
@@ -148,7 +148,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:08–0:18):** Kalian datang dari Zeeland dengan dua kapal, Leeuw dan Leeuwin. Cornelis, kakakmu, memimpin armada. Yang kalian buru hanya lada.
+**Narasi adegan 2 (0:08–0:18):** Kalian datang dari Zeeland dengan dua kapal, Leeuw dan Leeuwin. Cornelis, kakakmu, memimpin armada. Yang kalian buru hanya lada.
 
 ```
 Same character as the Frederick de Houtman reference image.
@@ -162,7 +162,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:18–0:27):** Kamu diarak ke istana di punggung gajah. Sultan Alauddin menjanjikan lada sepenuh kapal, asal kalian membantunya menyerang Johor.
+**Narasi adegan 3 (0:18–0:27):** Kamu diarak ke istana di punggung gajah. Sultan Alauddin menjanjikan lada sepenuh kapal, asal kalian membantunya menyerang Johor.
 
 ```
 The viewer is Frederick de Houtman: the hands and forearms in the foreground match the first-person panel of the Frederick de Houtman reference image.
@@ -176,7 +176,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 4 · Narasi (0:27–0:37):** Sultan menghadiahimu sebilah keris. Hari berangkat ke Johor pun ditetapkan. Kamu belum tahu... hari itu akan menjadi hari terakhir kakakmu.
+**Narasi adegan 4 (0:27–0:37):** Sultan menghadiahimu sebilah keris. Hari berangkat ke Johor pun ditetapkan. Kamu belum tahu... hari itu akan menjadi hari terakhir kakakmu.
 
 ```
 The viewer is Frederick de Houtman: the hands and forearms in the foreground match the first-person panel of the Frederick de Houtman reference image.
@@ -192,7 +192,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Sebelas September
 
-**Adegan 5 · Narasi (0:37–0:45):** Sebelas September, sebuah tangan mencengkeram lehermu dari belakang. Peluit emasmu direnggut! Punggung pedang menghantam kepalamu.
+**Narasi adegan 5 (0:37–0:45):** Sebelas September, sebuah tangan mencengkeram lehermu dari belakang. Peluit emasmu direnggut! Punggung pedang menghantam kepalamu.
 
 ```
 The viewer is Frederick de Houtman: the hands and forearms in the foreground match the first-person panel of the Frederick de Houtman reference image.
@@ -206,7 +206,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:45–0:55):** Di teluk, orang Aceh naik ke kapal membawa makanan. Lalu mereka menyerang. Kapal-kapal itu lolos, tapi puluhan awak tak kembali.
+**Narasi adegan 6 (0:45–0:55):** Di teluk, orang Aceh naik ke kapal membawa makanan. Lalu mereka menyerang. Kapal-kapal itu lolos, tapi puluhan awak tak kembali.
 
 ```
 Wide shot from high in the rigging looking down onto the main deck of a Dutch merchant ship anchored in the bay, hard midday light, grey smoke drifting across a pale sky and the furled sails.
@@ -218,7 +218,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 7 · Narasi (0:55–1:04):** Terikat di lantai, kamu mendengar kabar dari penawanmu. Cornelis sudah mati. Dan kapal-kapalmu berlayar pergi... tanpamu.
+**Narasi adegan 7 (0:55–1:04):** Terikat di lantai, kamu mendengar kabar dari penawanmu. Cornelis sudah mati. Dan kapal-kapalmu berlayar pergi... tanpamu.
 
 ```
 The viewer is Frederick de Houtman: the hands and forearms in the foreground match the first-person panel of the Frederick de Houtman reference image.
@@ -234,7 +234,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Tawanan sultan
 
-**Adegan 8 · Narasi (1:04–1:14):** Kini besi dipaku melingkari kakimu, dan tak ada yang tahu sampai kapan. Di Pidie, makananmu hanya sedikit nasi kering.
+**Narasi adegan 8 (1:04–1:14):** Kini besi dipaku melingkari kakimu, dan tak ada yang tahu sampai kapan. Di Pidie, makananmu hanya sedikit nasi kering.
 
 ```
 The viewer is Frederick de Houtman: the hands and forearms in the foreground match the first-person panel of the Frederick de Houtman reference image.
@@ -248,7 +248,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:14–1:23):** Pejabat tertinggi raja datang. Seorang perempuan. Ia bertanya, bisakah kamu mengecor meriam? Laksamana raja ini pun perempuan.
+**Narasi adegan 9 (1:14–1:23):** Pejabat tertinggi raja datang. Seorang perempuan. Ia bertanya, bisakah kamu mengecor meriam? Laksamana raja ini pun perempuan.
 
 ```
 Same character as the Frederick de Houtman reference image, in his captive state from the reference sheet.
@@ -262,7 +262,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:23–1:32):** Kamu memungut kata dari mulut penjagamu. Kampung. Perahu. Orang kaya. Cap raja. Sampai satu kalimat datang... bersama pedang.
+**Narasi adegan 10 (1:23–1:32):** Kamu memungut kata dari mulut penjagamu. Kampung. Perahu. Orang kaya. Cap raja. Sampai satu kalimat datang... bersama pedang.
 
 ```
 The viewer is Frederick de Houtman: the hands and forearms in the foreground match the first-person panel of the Frederick de Houtman reference image.
@@ -278,7 +278,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Pedang dan pertanyaan
 
-**Adegan 11 · Narasi (1:32–1:42):** Sebilah pedang berayun di depan wajahmu. Mau Islam? Di depan hakim, kamu menjawab dalam bahasa Melayu: hatimu belum merasakannya.
+**Narasi adegan 11 (1:32–1:42):** Sebilah pedang berayun di depan wajahmu. Mau Islam? Di depan hakim, kamu menjawab dalam bahasa Melayu: hatimu belum merasakannya.
 
 ```
 The viewer is Frederick de Houtman: the hands and forearms in the foreground match the first-person panel of the Frederick de Houtman reference image.
@@ -292,7 +292,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:42–1:52):** Mereka ingin kamu beristri di sini. Kamu menolak; istrimu menunggu di negerimu. Ancaman pun datang: tangan kirimu akan dipotong lebih dulu.
+**Narasi adegan 12 (1:42–1:52):** Mereka ingin kamu beristri di sini. Kamu menolak; istrimu menunggu di negerimu. Ancaman pun datang: tangan kirimu akan dipotong lebih dulu.
 
 ```
 Same character as the Frederick de Houtman reference image, in his captive state from the reference sheet.
@@ -305,7 +305,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:52–2:04):** Kamu menatap bintang selatan yang dulu kamu catat dari geladak. Di negerimu, seorang pangeran menulis surat... untuk sultan.
+**Narasi adegan 13 (1:52–2:04):** Kamu menatap bintang selatan yang dulu kamu catat dari geladak. Di negerimu, seorang pangeran menulis surat... untuk sultan.
 
 ```
 The viewer is Frederick de Houtman: the hands and forearms in the foreground match the first-person panel of the Frederick de Houtman reference image.
@@ -321,7 +321,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Terompet dari laut
 
-**Adegan 14 · Narasi (2:04–2:13):** Hampir dua tahun sejak kamu ditangkap, terompet Belanda terdengar dari laut. Utusan Pangeran Maurits datang membawa suratnya untuk sultan.
+**Narasi adegan 14 (2:04–2:13):** Hampir dua tahun sejak kamu ditangkap, terompet Belanda terdengar dari laut. Utusan Pangeran Maurits datang membawa suratnya untuk sultan.
 
 ```
 The viewer is Frederick de Houtman: the hands and forearms in the foreground match the first-person panel of the Frederick de Houtman reference image.
@@ -335,7 +335,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:13–2:22):** Besi di kakimu dilepas. Sultan sendiri yang memberimu kebebasan. Utusan Aceh pun berlayar menemui Pangeran Maurits.
+**Narasi adegan 15 (2:13–2:22):** Besi di kakimu dilepas. Sultan sendiri yang memberimu kebebasan. Utusan Aceh pun berlayar menemui Pangeran Maurits.
 
 ```
 Same character as the Frederick de Houtman reference image, in his captive state from the reference sheet.
@@ -349,7 +349,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:22–2:33):** Dua tahun kemudian, catatanmu terbit di Amsterdam. Buku pelajaran bahasa Melayu pertama dalam bahasa Belanda. Penutupnya, daftar sekitar tiga ratus bintang selatan.
+**Narasi adegan 16 (2:22–2:33):** Dua tahun kemudian, catatanmu terbit di Amsterdam. Buku pelajaran bahasa Melayu pertama dalam bahasa Belanda. Penutupnya, daftar sekitar tiga ratus bintang selatan.
 
 ```
 Same character as the Frederick de Houtman reference image, now about 32 years old in Amsterdam: the same face, healthier and fuller, a fuller trimmed light-brown pointed beard, a black wool doublet, a larger white starched linen ruff, black slops and black stockings, low black shoes, no gold whistle.
@@ -362,7 +362,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:33–2:45):** Hari ini, laksamana perempuan Aceh dikenang dengan nama Malahayati, pahlawan nasional. Kakakmu datang untuk lada. Kamu pulang membawa bahasa... dari para penawanmu.
+**Narasi adegan 17 (2:33–2:45):** Hari ini, laksamana perempuan Aceh dikenang dengan nama Malahayati, pahlawan nasional. Kakakmu datang untuk lada. Kamu pulang membawa bahasa... dari para penawanmu.
 
 ```
 Close-medium still-life shot at table height, a dark wooden table at night, deep darkness above, a single warm oil lamp glowing.
@@ -462,9 +462,9 @@ Karakter: 701
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Negeri lada | 1–2 | 1:10 | Megah dan asing di pelabuhan, lalu pecah menjadi kacau di serangan |
-| 2 · Besi dan bahasa | 3–4 | 1:05 | Sesak, sunyi, lalu mencekam, turun ke hening di bawah bintang |
-| 3 · Terompet dari laut | 5 | 0:50 | Lega, hangat, reflektif |
+| 1: Negeri lada | 1–2 | 1:10 | Megah dan asing di pelabuhan, lalu pecah menjadi kacau di serangan |
+| 2: Besi dan bahasa | 3–4 | 1:05 | Sesak, sunyi, lalu mencekam, turun ke hening di bawah bintang |
+| 3: Terompet dari laut | 5 | 0:50 | Lega, hangat, reflektif |
 
 **Cue 1**
 
@@ -725,6 +725,6 @@ Gambar di bawah belum dilihat langsung (halaman katalog dibuka, gambarnya tidak)
 
 ## Ide cadangan
 
-- sejarah · Aceh 1599 · POV pendayung galai Aceh yang ikut naik ke kapal Belanda membawa keranjang makanan pada 11 September; alurnya satu hari. Hook: "Keranjangmu berisi buah. Di bawah buahnya, sebilah keris." Ditolak karena posisi pelaku serangan membuat video mudah terbaca sebagai glorifikasi kekerasan, dan detail kejadian di kapal hanya bersumber dari Davis.
-- sejarah · Aceh 1601–1602 · POV utusan Aceh yang berlayar ke Belanda membawa hadiah untuk Pangeran Maurits, termasuk beo yang fasih berbahasa Melayu. Hook: "Kamu membawa seekor beo yang pandai berbahasa Melayu... untuk pangeran di negeri yang dingin." Ditolak untuk sekarang karena beo baru 1 sumber (Universiteit Leiden 2012) dan nama serta nasib utusannya belum diverifikasi di sesi ini; sangat kuat sebagai seri lanjutan.
-- sejarah · Aceh 1599 · POV John Davis, pilot Inggris di armada Belanda yang curiga pada jamuan hari itu dan mengisi pos tiang dengan batu. Hook: "Kamu orang Inggris di kapal Belanda... dan satu-satunya yang tidak percaya pada jamuan sultan." Ditolak karena menjadikan Aceh latar belakang orang asing kedua kalinya; konsep Frederick lebih kuat menampilkan Aceh yang berdaulat.
+- sejarah, Aceh 1599, POV pendayung galai Aceh yang ikut naik ke kapal Belanda membawa keranjang makanan pada 11 September; alurnya satu hari. Hook: "Keranjangmu berisi buah. Di bawah buahnya, sebilah keris." Ditolak karena posisi pelaku serangan membuat video mudah terbaca sebagai glorifikasi kekerasan, dan detail kejadian di kapal hanya bersumber dari Davis.
+- sejarah, Aceh 1601–1602, POV utusan Aceh yang berlayar ke Belanda membawa hadiah untuk Pangeran Maurits, termasuk beo yang fasih berbahasa Melayu. Hook: "Kamu membawa seekor beo yang pandai berbahasa Melayu... untuk pangeran di negeri yang dingin." Ditolak untuk sekarang karena beo baru 1 sumber (Universiteit Leiden 2012) dan nama serta nasib utusannya belum diverifikasi di sesi ini; sangat kuat sebagai seri lanjutan.
+- sejarah, Aceh 1599, POV John Davis, pilot Inggris di armada Belanda yang curiga pada jamuan hari itu dan mengisi pos tiang dengan batu. Hook: "Kamu orang Inggris di kapal Belanda... dan satu-satunya yang tidak percaya pada jamuan sultan." Ditolak karena menjadikan Aceh latar belakang orang asing kedua kalinya; konsep Frederick lebih kuat menampilkan Aceh yang berdaulat.

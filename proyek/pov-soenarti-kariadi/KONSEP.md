@@ -1,6 +1,6 @@
 # Konsep Video POV: drg. Soenarti, istri dr. Kariadi
 
-Oct 19, 2026 · @Rafi
+Oct 19, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -23,7 +23,7 @@ Malam 14 Oktober 1945 dilihat dari dalam rumah: kamu melarang suamimu pergi meme
 | Hindari | Adegan penembakan dan darah; racun disebut sebagai fakta; tentara Jepang yang karikatural; motif batik parang |
 | Asumsi | Durasi 3:00, alur 5 babak, momen wajib (larangan sebelum pergi, dering telepon pembuka), dan akhir berupa pertanyaan diisi default; brief disetujui Rafi 19 Oktober 2026. |
 | Dipilih karena | Dari bank ide 19 Oktober 2026: pertempuran besar dilihat dari rumah, oleh orang yang paling dulu kehilangan dan tak bisa mencegahnya. |
-| Versi | v1 · 2026-10-19 |
+| Versi | v1, 2026-10-19 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -154,7 +154,7 @@ Cara pakai:
 
 ### Lembar karakter
 
-**Lembar karakter · dr. Kariadi**
+**Lembar karakter: dr. Kariadi**
 
 ```
 Character reference sheet of dr. Kariadi, an Indonesian Javanese doctor about 40 years old in 1945: slim build, short neat black hair, calm composed face, warm brown skin. He wears a white long-sleeved shirt, dark trousers and a dark single-breasted jacket, and holds a worn brown leather doctor's bag. Use the attached historical photograph of dr. Kariadi as the reference for his face. Three full-body views side by side: front, side and back, neutral standing pose, plain warm off-white background, soft even lighting.
@@ -168,7 +168,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Dering Selepas Magrib
 
-**Adegan 1 · Narasi (0:02–0:11):** Minggu malam, selepas magrib, telepon di rumahmu berdering. Kamu belum tahu, dering inilah yang akan membawa suamimu pergi.
+**Narasi adegan 1 (0:02–0:11):** Minggu malam, selepas magrib, telepon di rumahmu berdering. Kamu belum tahu, dering inilah yang akan membawa suamimu pergi.
 
 ```
 First-person view of a woman seated at a dining table at night. Her hands, in a plain off-white long-sleeved kebaya, pause while pouring tea from a porcelain teapot into a cup, at the lower edge of the middle third. Across the room, on a teak sideboard, a black 1930s desk telephone is ringing. Dutch colonial-era living room with white plastered walls, patterned tegel floor tiles and a tall louvred window showing a deep blue evening sky.
@@ -182,7 +182,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:11–0:22):** Di ujung telepon, pimpinan Rumah Sakit Purusara. Ada kabar, tandon air Siranda ditebar racun oleh tentara Jepang. Suamimu, kepala laboratorium, diminta memeriksanya.
+**Narasi adegan 2 (0:11–0:22):** Di ujung telepon, pimpinan Rumah Sakit Purusara. Ada kabar, tandon air Siranda ditebar racun oleh tentara Jepang. Suamimu, kepala laboratorium, diminta memeriksanya.
 
 ```
 Same character as the dr. Kariadi reference image.
@@ -197,7 +197,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:22–0:32):** Kamu dokter gigi lulusan STOVIT Surabaya. Kamu paham artinya: air minum seluruh kota. Tapi kamu juga tahu, jalanan sedang genting.
+**Narasi adegan 3 (0:22–0:32):** Kamu dokter gigi lulusan STOVIT Surabaya. Kamu paham artinya: air minum seluruh kota. Tapi kamu juga tahu, jalanan sedang genting.
 
 ```
 First-person view looking down at a wooden work desk. A woman's hands in a plain off-white kebaya rest on a closed wooden dental instrument case and an open notebook, at the lower edge of the middle third. On the white wall behind, a framed diploma with unreadable lettering. A single warm table lamp, a dark window to the side.
@@ -213,7 +213,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Pamit
 
-**Adegan 4 · Narasi (0:32–0:42):** Kamu memintanya tetap di rumah. Sejak kemarin kota memanas. Jepang menolak menyerahkan senjata kepada para pemuda. Malam ini terlalu berbahaya.
+**Narasi adegan 4 (0:32–0:42):** Kamu memintanya tetap di rumah. Sejak kemarin kota memanas. Jepang menolak menyerahkan senjata kepada para pemuda. Malam ini terlalu berbahaya.
 
 ```
 Same character as the dr. Kariadi reference image.
@@ -228,7 +228,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:42–0:51):** Akhir-akhir ini ia sering termenung. Tapi malam ini jawabannya tegas. Ini soal nyawa ribuan warga. Ini tanggung jawabnya.
+**Narasi adegan 5 (0:42–0:51):** Akhir-akhir ini ia sering termenung. Tapi malam ini jawabannya tegas. Ini soal nyawa ribuan warga. Ini tanggung jawabnya.
 
 ```
 Same character as the dr. Kariadi reference image.
@@ -243,7 +243,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:51–1:01):** Ia pamit di pintu rumah dinas di Karangtempel. Mobil sudah menunggu. Lalu deru mesinnya menjauh... dan hilang.
+**Narasi adegan 6 (0:51–1:01):** Ia pamit di pintu rumah dinas di Karangtempel. Mobil sudah menunggu. Lalu deru mesinnya menjauh... dan hilang.
 
 ```
 Same character as the dr. Kariadi reference image.
@@ -260,7 +260,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Menunggu
 
-**Adegan 7 · Narasi (1:01–1:11):** Kamu menidurkan anak-anak. Kamera kesayangannya tergeletak di rak. Tapi matamu tak mau terpejam. Telingamu menunggu satu suara saja: mobil itu kembali.
+**Narasi adegan 7 (1:01–1:11):** Kamu menidurkan anak-anak. Kamera kesayangannya tergeletak di rak. Tapi matamu tak mau terpejam. Telingamu menunggu satu suara saja: mobil itu kembali.
 
 ```
 First-person view in a dim bedroom. A woman's hands in an off-white kebaya pull a light cotton blanket over sleeping children, seen only from behind with faces not visible, at the lower edge of the middle third. On a wall shelf above them, an old 1930s folding camera beside a few books. A single warm lamp turned low.
@@ -274,7 +274,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:22):** Malam makin larut, dan mobil itu belum juga kembali. Dari arah kota, sesekali terdengar letusan. Semoga bukan di jalan yang ia lewati.
+**Narasi adegan 8 (1:11–1:22):** Malam makin larut, dan mobil itu belum juga kembali. Dari arah kota, sesekali terdengar letusan. Semoga bukan di jalan yang ia lewati.
 
 ```
 First-person view through a louvred wooden window at night. A woman's hand in an off-white kebaya sleeve pulls aside a thin curtain at the lower edge of the middle third. Beyond, the dark tile rooftops of Semarang and a few tiny, distant flashes of light low on the horizon, under a wide ink-blue night sky.
@@ -288,7 +288,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:22–1:33):** Tengah malam, kabar itu datang. Suamimu ditembak dalam perjalanan menuju Siranda. Ia sempat dibawa ke rumah sakit... tapi nyawanya tak tertolong.
+**Narasi adegan 9 (1:22–1:33):** Tengah malam, kabar itu datang. Suamimu ditembak dalam perjalanan menuju Siranda. Ia sempat dibawa ke rumah sakit... tapi nyawanya tak tertolong.
 
 ```
 First-person view looking down at a dining table at midnight. A woman's hand in an off-white kebaya grips the edge of the table; a porcelain teacup lies tipped over, pale amber tea spreading across a white tablecloth, at the lower edge of the middle third. The table lamp's shadow trembles on the wall. No other person in view.
@@ -302,7 +302,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 10 · Narasi (1:33–1:42):** Lampu di meja masih menyala. Kursinya masih kosong. Rumah ini terasa terlalu sunyi.
+**Narasi adegan 10 (1:33–1:42):** Lampu di meja masih menyala. Kursinya masih kosong. Rumah ini terasa terlalu sunyi.
 
 ```
 First-person view of an empty rattan chair beside a small table with a lit table lamp, the closed front door behind it, in the middle third. The rest of the room falls into deep darkness. Still and silent, no people.
@@ -318,7 +318,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Kota yang Bertempur
 
-**Adegan 11 · Narasi (1:42–1:52):** Dini hari, tembakan pecah di berbagai penjuru kota. Kabar kematiannya menyebar dari mulut ke mulut, menyulut amarah. Pertempuran telah dimulai.
+**Narasi adegan 11 (1:42–1:52):** Dini hari, tembakan pecah di berbagai penjuru kota. Kabar kematiannya menyebar dari mulut ke mulut, menyulut amarah. Pertempuran telah dimulai.
 
 ```
 First-person view through the gaps of closed louvred krepyak window shutters before dawn. Through the slats, in the middle third, a reddish sky lit by distant fires and thick gray smoke rising above Semarang's tile rooftops. Dark interior wall around the window.
@@ -332,7 +332,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:52–2:02):** Kamu ingin ke rumah sakit, melihat wajahnya sekali lagi. Tapi tembakan terus terdengar di luar. Pintu itu tak bisa kamu buka.
+**Narasi adegan 12 (1:52–2:02):** Kamu ingin ke rumah sakit, melihat wajahnya sekali lagi. Tapi tembakan terus terdengar di luar. Pintu itu tak bisa kamu buka.
 
 ```
 First-person view at a locked tall wooden front door in early morning. A woman's hand in an off-white kebaya rests on the iron door bolt, hesitating, at the lower edge of the middle third. Pale light and thin smoke seep through the gaps around the door.
@@ -346,7 +346,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (2:02–2:12):** Tiga hari kemudian, ia baru bisa dimakamkan, di halaman rumah sakit tempatnya bekerja. Di luar pagar, kota masih bertempur.
+**Narasi adegan 13 (2:02–2:12):** Tiga hari kemudian, ia baru bisa dimakamkan, di halaman rumah sakit tempatnya bekerja. Di luar pagar, kota masih bertempur.
 
 ```
 Wide view of the courtyard of a Dutch colonial hospital with white walls, red-tiled roofs and covered walkways. In the middle third, a small group of people stand quietly as soft silhouettes around a simple fresh grave. Gray smoke drifts across the dim late-afternoon sky above the roofs.
@@ -362,7 +362,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Nama yang Tinggal
 
-**Adegan 14 · Narasi (2:12–2:24):** Kamu tak sanggup lagi tinggal di rumah itu. Kamu membawa anak-anak pergi dari Semarang. Ke Salatiga dulu... lalu akhirnya menetap di Bandung.
+**Narasi adegan 14 (2:12–2:24):** Kamu tak sanggup lagi tinggal di rumah itu. Kamu membawa anak-anak pergi dari Semarang. Ke Salatiga dulu... lalu akhirnya menetap di Bandung.
 
 ```
 First-person view looking down at a bed. A woman's hands in an off-white kebaya close a worn leather suitcase; a framed photograph of a man with a blurred, indistinct face lies on top of it. On the left of the middle third, a small child's hand, seen from above, holds the hem of her kebaya. Soft morning light through a window.
@@ -376,7 +376,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:24–2:33):** Pada 1964, rumah sakit itu berganti nama: Rumah Sakit Dokter Kariadi. Salah satu putrimu pun menjadi dokter, seperti ayahnya.
+**Narasi adegan 15 (2:24–2:33):** Pada 1964, rumah sakit itu berganti nama: Rumah Sakit Dokter Kariadi. Salah satu putrimu pun menjadi dokter, seperti ayahnya.
 
 ```
 Street-level view of the front of a Dutch colonial hospital building with white walls, a red-tiled roof and a covered entrance; a large signboard above the entrance with unreadable lettering. A few small figures in 1960s Indonesian clothing walk past, one pushing a bicycle. Bright midday light.
@@ -390,7 +390,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 16 · Narasi (2:33–2:45):** Kota mengenangnya sebagai pahlawan. Kamu mengenangnya sebagai suami yang pamit di pintu. Kalau malam itu terulang... kamu tetap melarangnya, atau membiarkannya pergi?
+**Narasi adegan 16 (2:33–2:45):** Kota mengenangnya sebagai pahlawan. Kamu mengenangnya sebagai suami yang pamit di pintu. Kalau malam itu terulang... kamu tetap melarangnya, atau membiarkannya pergi?
 
 ```
 First-person view from inside the same colonial house at dusk, looking toward the open front doorway in the middle third. The doorway is empty; beyond it, a golden dusk sky over the tree-lined street. In the foreground, a warm table lamp glows beside the empty rattan chair. No people.
@@ -494,9 +494,9 @@ Karakter: 502
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Rumah yang Gelisah | 1–2 | ±60 dtk | Hangat dan intim, perlahan gelisah |
-| 2 · Menunggu Kabar | 3 | ±41 dtk | Tegang tertahan, lalu runtuh ke hening |
-| 3 · Kota dan Kenangan | 4–5 | ±67 dtk | Kelabu dan genting, lalu reflektif dan hangat |
+| 1: Rumah yang Gelisah | 1–2 | ±60 dtk | Hangat dan intim, perlahan gelisah |
+| 2: Menunggu Kabar | 3 | ±41 dtk | Tegang tertahan, lalu runtuh ke hening |
+| 3: Kota dan Kenangan | 4–5 | ±67 dtk | Kelabu dan genting, lalu reflektif dan hangat |
 
 **Cue 1**
 

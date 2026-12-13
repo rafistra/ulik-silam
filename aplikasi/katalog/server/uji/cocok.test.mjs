@@ -17,7 +17,7 @@ describe('daftarSlot', () => {
   it('17 slot adegan, adegan-09 berlabel dan berteks visual', () => {
     assert.equal(slot.filter((s) => s.jenis === 'adegan').length, 17);
     const s = ada('adegan-09');
-    assert.match(s.label, /^Adegan 9 · /);
+    assert.match(s.label, /^Adegan 9: /);
     assert.equal(s.folder, 'ilustrasi');
     assert.ok(s.teks.includes(k.adegan.find((a) => a.nomor === 9).visual));
   });

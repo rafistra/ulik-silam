@@ -76,7 +76,7 @@
 - [ ] Penanda `**Bunyi kunci**` (wajib Narasi `-` dan Teks layar) dan `**Penampakan**`; keduanya dibuang dari `visual`.
 - [ ] Dialog `Nama: "kalimat"` di kolom Narasi: dipisah dari narasi narator, tidak dihitung kata; dialog di tengah narasi narator = masalah.
 - [ ] `### Dialog tokoh` dan `**Voice <Tokoh>:**`; cocokkan dengan dialog di naskah.
-- [ ] `**Sampul · Adegan dasar:**` + blok kode = `promptSampul`; wajib diakhiri penutup prompt.
+- [ ] `**Sampul adegan dasar:**` + blok kode = `promptSampul`; wajib diakhiri penutup prompt.
 - [ ] Perkiraan durasi Ulik Malam: kpm 125/130, ditambah durasi adegan bunyi kunci.
 - [ ] Peringatan caption: baris pertama tidak menyatakan jenis cerita; "kisah nyata" di judul/caption padahal jenisnya bukan Kisah Nyata.
 - [ ] Tulis contoh uji KONSEP.md Ulik Malam (dari skill) di `paket/urai-konsep/contoh/`.
@@ -112,7 +112,7 @@
 - [ ] `TeksLayar`: gaya `kutipan` merek aktif.
 - [ ] `Tanda`: logo dari `dirMerek(akun)` (Nyala Pucat untuk Ulik Malam).
 - [ ] `Sampul` Ulik Malam: label seri (`labelSeri`) tepat di atas judul (jarak 18 px); judul Oswald kapital 124/124, maks. 3 baris, bawah 520 px; kata kunci diwarnai aksen; tanpa `LabelLapisan`, tanpa `Tanda`; posisi aman untuk potongan 3:4 TikTok di kedua platform.
-- [ ] Verifikasi: proyek contoh Ulik Malam (aset tiruan: ilustrasi polos, narasi sintetis `ffmpeg -f lavfi sine`) dirender; bandingkan visual dengan kanvas "Fokus · Penanda A" (sampul, label seri, kartu Bersambung); proyek acuan Ulik Silam identik.
+- [ ] Verifikasi: proyek contoh Ulik Malam (aset tiruan: ilustrasi polos, narasi sintetis `ffmpeg -f lavfi sine`) dirender; bandingkan visual dengan kanvas "Fokus, Penanda A" (sampul, label seri, kartu Bersambung); proyek acuan Ulik Silam identik.
 
 ### Task 6: Adegan bunyi kunci (tanpa narasi)
 
@@ -150,10 +150,10 @@
 - Consumes: `akun`, `seri`, `episode` dari `proyek.yaml`; hasil urai Task 3.
 - Produces: `/api/proyek` + `akun`, `seri`, `episode`, `jenisCerita`, `kataKunci`; `/api/merek?akun=`; status akun di `localStorage` dan `?akun=`.
 
-Acuan tampilan: kanvas "Alternatif Logo Ulik Malam", halaman Katalog Ulik Malam, papan "Katalog · Papan (akun Ulik Malam)".
+Acuan tampilan: kanvas "Alternatif Logo Ulik Malam", halaman Katalog Ulik Malam, papan "Katalog, Papan (akun Ulik Malam)".
 
-- [ ] Pemilih akun di header (Semua · Ulik Silam · Ulik Malam), disimpan di `localStorage` dan alamat.
-- [ ] Papan: kartu Ulik Malam (sampul mini 3:4, `NAMA SERI · EP n/N`, judul Oswald, pil jenis cerita, pilihan tahap); lencana akun di "Semua"; saringan seri; batas gabungan di `Aset` dan `Rakit & render`.
+- [ ] Pemilih akun di header (Semua, Ulik Silam, Ulik Malam), disimpan di `localStorage` dan alamat.
+- [ ] Papan: kartu Ulik Malam (sampul mini 3:4, `NAMA SERI, EP n/N`, judul Oswald, pil jenis cerita, pilihan tahap); lencana akun di "Semua"; saringan seri; batas gabungan di `Aset` dan `Rakit & render`.
 - [ ] Katalog: saringan Akun, Jenis cerita, Seri; tampilan per seri.
 - [ ] Konsep: blok Seri di Ringkasan; lencana Bunyi kunci/Penampakan/Dialog di Naskah; dialog di Audio; tab "Kartu penutup dan caption"; Aset dengan `narasi/dialog/`; Render memakai merek akun.
 - [ ] Identitas: pemilih akun, membaca `merek/<akun>/`.
@@ -167,7 +167,7 @@ Acuan tampilan: kanvas "Alternatif Logo Ulik Malam", halaman Katalog Ulik Malam,
 **Interfaces:**
 - Produces: `seri/<slug-seri>/seri.yaml` (`nama`, `slug`, `jenis`, `template`, `jumlah`, `sudutPandang`, `warna`, `motifBunyi`, `tokohBaku`, `status`); `/api/seri`, `/api/seri/<slug>`; halaman `#/seri` dan `#/seri/<slug>`.
 
-Acuan tampilan: papan "Katalog · Halaman seri".
+Acuan tampilan: papan "Katalog, Halaman seri".
 
 - [ ] Struktur `seri/` dan contoh Kos Putri; `proyek.yaml` episode memuat `seri` dan `episode`.
 - [ ] Halaman Seri: kepala seri, tabel episode, rencana seri, grid profil 3:4, konsistensi antarepisode, deskripsi playlist; tombol "Episode baru" membuat `proyek.yaml` tahap Bank ide.

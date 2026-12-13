@@ -1,6 +1,6 @@
 # Konsep Video POV: Rumphius, Naturalis Buta di Ambon
 
-Oct 25, 2026 · @Rafi
+Oct 25, 2026 oleh @Rafi
 
 ## Ringkasan konsep
 
@@ -22,7 +22,7 @@ Seorang naturalis buta di Ambon kehilangan matanya, keluarganya, perpustakaannya
 | Struktur | 6 babak, 18 adegan, 324 kata narasi (2.701 karakter bertag, 2.235 tanpa tag) |
 | Asumsi | Akhir berupa pertanyaan ke penonton; panjang narasi dipangkas dari permintaan 2.939 karakter agar tetap di bawah 3:00; putra (Paul August) tampil sebagai tokoh pendukung |
 | Dipilih karena | Paling cocok untuk narasi panjang: empat pukulan berurutan memberi struktur alami tiap babak |
-| Versi | v2 · 2026-10-25 |
+| Versi | v2, 2026-10-25 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -39,19 +39,19 @@ Gaya vektor detail dengan palet tanah yang hangat; satu sumber cahaya hangat (pe
 
 **Bidikan.** A = orang pertama: hanya tangan dan lengan Rumphius yang terlihat. Karena "kamu" buta, bidikan A selalu menonjolkan sentuhan (meraba daun, kusen, bunga, ambang jendela, naskah). B = sorotan tokoh. Utamakan bidikan sedang atau sedang-lebar; adegan berteks layar (1, 4, 9, 10, 13, 17, 18) memakai isi adegan yang wajar memberi ruang di atas (kegelapan ruangan, langit malam, menara, jendela).
 
-**Deskripsi tokoh baku · Rumphius**
+**Deskripsi tokoh baku: Rumphius**
 
 ```
 Georg Eberhard Rumphius, a German-born Dutch East India Company merchant and naturalist living on Ambon in the late 17th century, shown in his mid-forties to sixties. Tall, lean frame slightly stooped at the shoulders; pale skin weathered and tanned by tropical sun; long narrow face, high forehead, deep-set eyes clouded milky grey from glaucoma, heavy brows, straight nose, thin lips; shoulder-length wavy greying-brown hair, clean-shaven with light stubble. Wears a soft round dark-brown cloth skullcap; a plain loose white linen shirt with a simple falling collar and full sleeves gathered at the wrist; a long unbuttoned dark-brown wool-and-linen house coat reaching below the knee; dark knee breeches, pale stockings, and plain black leather shoes with low heels. No jewelry except a plain brass ring on the left hand; often holds a leaf, shell or plant sprig. Carries himself with head tilted slightly upward as if listening, fingertips always reaching to touch what is near him.
 ```
 
-**Tangan baku · Babak 1–3** (adegan 1, 5, 7)
+**Tangan baku babak 1–3** (adegan 1, 5, 7)
 
 ```
 Two pale, sun-weathered male hands of a man in his forties to fifties, long bony fingers with light calluses and short clean nails, a plain brass ring on the left ring finger, full white linen shirt cuffs gathered at the wrist peeking out from the loose dark-brown sleeves of a long house coat
 ```
 
-**Tangan baku · Babak 4–6** (adegan 10, 13)
+**Tangan baku babak 4–6** (adegan 10, 13)
 
 ```
 Two pale, sun-weathered male hands of a man around sixty, thin and visibly veined with age spots and swollen knuckles, long bony fingers and short clean nails, a plain brass ring on the left ring finger, frayed white linen shirt cuffs gathered at the wrist peeking out from the loose worn dark-brown sleeves of a long house coat
@@ -139,7 +139,7 @@ Buat lembar karakter Rumphius dulu (unggah ukiran potret Rumphius dari Wikimedia
 
 ### Lembar karakter
 
-**Lembar karakter · Rumphius**
+**Lembar karakter: Rumphius**
 
 ```
 Character reference sheet of Rumphius.
@@ -155,7 +155,7 @@ Aspect ratio: 9:16
 
 ### Babak 1: Gelap
 
-**Adegan 1 · Narasi (0:02–0:11):** Daun ini panjang, tepinya bergerigi. Ujung jarimu mengenalinya lebih cepat daripada matamu dulu. Karena matamu sudah tidak melihat apa-apa.
+**Narasi adegan 1 (0:02–0:11):** Daun ini panjang, tepinya bergerigi. Ujung jarimu mengenalinya lebih cepat daripada matamu dulu. Karena matamu sudah tidak melihat apa-apa.
 
 ```
 The viewer is Rumphius: the hands and forearms in the foreground match the first-person panel of the Rumphius reference image.
@@ -169,7 +169,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 2 · Narasi (0:11–0:20):** Tahun ini, dalam tiga bulan saja, cahaya di matamu meredup. Lalu padam. Usiamu baru empat puluh dua.
+**Narasi adegan 2 (0:11–0:20):** Tahun ini, dalam tiga bulan saja, cahaya di matamu meredup. Lalu padam. Usiamu baru empat puluh dua.
 
 ```
 Same character as the Rumphius reference image.
@@ -183,7 +183,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:20–0:32):** Bukumu ditulis dalam bahasa Latin. Tapi tak seorang pun di sini bisa mencatat Latin dari mulutmu. Maka kamu mulai lagi, kali ini dalam bahasa Belanda.
+**Narasi adegan 3 (0:20–0:32):** Bukumu ditulis dalam bahasa Latin. Tapi tak seorang pun di sini bisa mencatat Latin dari mulutmu. Maka kamu mulai lagi, kali ini dalam bahasa Belanda.
 
 ```
 Same character as the Rumphius reference image.
@@ -200,7 +200,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Lonceng
 
-**Adegan 4 · Narasi (0:32–0:42):** Lonceng kastil berdentang sendiri. Tak satu tangan pun menariknya. Malam itu, orang-orang Tionghoa di kota sedang merayakan Tahun Baru.
+**Narasi adegan 4 (0:32–0:42):** Lonceng kastil berdentang sendiri. Tak satu tangan pun menariknya. Malam itu, orang-orang Tionghoa di kota sedang merayakan Tahun Baru.
 
 ```
 Wide shot from a low angle at night, the stone walls and bell tower of a Dutch colonial castle by the sea, starlit sky above.
@@ -214,7 +214,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 5 · Narasi (0:42–0:51):** Tanah terangkat di bawah kakimu. Kamu memanggil nama istrimu! Yang menjawab hanya suara tembok batu yang runtuh.
+**Narasi adegan 5 (0:42–0:51):** Tanah terangkat di bawah kakimu. Kamu memanggil nama istrimu! Yang menjawab hanya suara tembok batu yang runtuh.
 
 ```
 The viewer is Rumphius: the hands and forearms in the foreground match the first-person panel of the Rumphius reference image.
@@ -228,7 +228,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 6 · Narasi (0:51–1:00):** Suzanna dan putri bungsumu tertimpa tembok itu. Kamu meraba wajah mereka... satu-satunya cara melihat mereka, untuk terakhir kalinya.
+**Narasi adegan 6 (0:51–1:00):** Suzanna dan putri bungsumu tertimpa tembok itu. Kamu meraba wajah mereka... satu-satunya cara melihat mereka, untuk terakhir kalinya.
 
 ```
 Same character as the Rumphius reference image.
@@ -245,7 +245,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Anggrek
 
-**Adegan 7 · Narasi (1:00–1:11):** Ada satu bunga di bukumu yang tidak kamu temukan sendiri. Suzanna yang pertama menunjukkannya. Anggrek putih itu kamu namai Flos Susannae.
+**Narasi adegan 7 (1:00–1:11):** Ada satu bunga di bukumu yang tidak kamu temukan sendiri. Suzanna yang pertama menunjukkannya. Anggrek putih itu kamu namai Flos Susannae.
 
 ```
 The viewer is Rumphius: the hands and forearms in the foreground match the first-person panel of the Rumphius reference image.
@@ -260,7 +260,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 8 · Narasi (1:11–1:20):** Rumahmu sunyi. Lalu kamu memanggil juru tulis... dan mendikte halaman berikutnya.
+**Narasi adegan 8 (1:11–1:20):** Rumahmu sunyi. Lalu kamu memanggil juru tulis... dan mendikte halaman berikutnya.
 
 ```
 Same character as the Rumphius reference image.
@@ -275,7 +275,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:20–1:29):** Lalu Adipati Agung Toskana menginginkan kerang-kerangmu. Tiga ratus enam puluh jenis, hasil hampir tiga puluh tahun. Kamu terpaksa melepasnya.
+**Narasi adegan 9 (1:20–1:29):** Lalu Adipati Agung Toskana menginginkan kerang-kerangmu. Tiga ratus enam puluh jenis, hasil hampir tiga puluh tahun. Kamu terpaksa melepasnya.
 
 ```
 Same character as the Rumphius reference image.
@@ -292,7 +292,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Api
 
-**Adegan 10 · Narasi (1:29–1:38):** Kamu mencium asap, sebelum ada yang berteriak kebakaran. Api melompat dari atap ke atap, menuju rumahmu.
+**Narasi adegan 10 (1:29–1:38):** Kamu mencium asap, sebelum ada yang berteriak kebakaran. Api melompat dari atap ke atap, menuju rumahmu.
 
 ```
 The viewer is Rumphius: the hands and forearms in the foreground match the first-person panel of the Rumphius reference image.
@@ -306,7 +306,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 11 · Narasi (1:38–1:45):** Perpustakaanmu terbakar. Catatan-catatanmu. Gambar-gambar tumbuhan yang dilukis bertahun-tahun, jadi abu. Naskah bukumu selamat, nyaris saja.
+**Narasi adegan 11 (1:38–1:45):** Perpustakaanmu terbakar. Catatan-catatanmu. Gambar-gambar tumbuhan yang dilukis bertahun-tahun, jadi abu. Naskah bukumu selamat, nyaris saja.
 
 ```
 Medium-wide shot at eye level inside a burning library at night.
@@ -320,7 +320,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 12 · Narasi (1:45–1:55):** Usiamu hampir enam puluh, dan kamu buta. Tapi putramu, Paul August, mengangkat pena gambar. Dan kalian menggambar ulang semuanya.
+**Narasi adegan 12 (1:45–1:55):** Usiamu hampir enam puluh, dan kamu buta. Tapi putramu, Paul August, mengangkat pena gambar. Dan kalian menggambar ulang semuanya.
 
 ```
 Same character as the Rumphius reference image.
@@ -337,7 +337,7 @@ Aspect ratio: 9:16
 
 ### Babak 5: Laut
 
-**Adegan 13 · Narasi (1:55–2:02):** Tahun 1690, enam kitab pertama bukumu akhirnya selesai. Kamu belum tahu, laut sedang menunggunya.
+**Narasi adegan 13 (1:55–2:02):** Tahun 1690, enam kitab pertama bukumu akhirnya selesai. Kamu belum tahu, laut sedang menunggunya.
 
 ```
 The viewer is Rumphius: the hands and forearms in the foreground match the first-person panel of the Rumphius reference image.
@@ -351,7 +351,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:02–2:13):** Gubernur jenderal memerintahkan satu salinan dibuat lebih dulu. Halaman demi halaman, selama dua tahun. Baru setelah itu, naskahmu berlayar ke Belanda.
+**Narasi adegan 14 (2:02–2:13):** Gubernur jenderal memerintahkan satu salinan dibuat lebih dulu. Halaman demi halaman, selama dua tahun. Baru setelah itu, naskahmu berlayar ke Belanda.
 
 ```
 Medium-wide shot at eye level inside a Dutch East India Company office at night lit by candles.
@@ -365,7 +365,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 15 · Narasi (2:13–2:21):** Di tengah laut, kapal itu diserang Prancis. Tenggelam, bersama naskahmu. Yang tersisa hanya salinan di Ambon.
+**Narasi adegan 15 (2:13–2:21):** Di tengah laut, kapal itu diserang Prancis. Tenggelam, bersama naskahmu. Yang tersisa hanya salinan di Ambon.
 
 ```
 Wide shot from a low angle at sea at night.
@@ -380,7 +380,7 @@ Aspect ratio: 9:16
 
 ### Babak 6: Majikan
 
-**Adegan 16 · Narasi (2:21–2:31):** Bukumu tiba di Belanda. Kali ini yang menahannya bukan api, bukan laut, tapi majikanmu sendiri. VOC takut rahasia rempahnya terbongkar.
+**Narasi adegan 16 (2:21–2:31):** Bukumu tiba di Belanda. Kali ini yang menahannya bukan api, bukan laut, tapi majikanmu sendiri. VOC takut rahasia rempahnya terbongkar.
 
 ```
 Medium shot at eye level inside a dark-paneled meeting room in the Netherlands, lit by a tall window.
@@ -394,7 +394,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:31–2:39):** Kamu wafat tahun 1702, di pulau ini. Tanpa sekali pun memegang bukumu dalam bentuk cetak.
+**Narasi adegan 17 (2:31–2:39):** Kamu wafat tahun 1702, di pulau ini. Tanpa sekali pun memegang bukumu dalam bentuk cetak.
 
 ```
 Same character as the Rumphius reference image.
@@ -408,7 +408,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 18 · Narasi (2:39–2:51):** Tiga puluh sembilan tahun kemudian, jilid pertamanya terbit. Kamu kehilangan matamu, istrimu, dan karyamu. Kalau itu kamu... apa kamu akan mulai lagi?
+**Narasi adegan 18 (2:39–2:51):** Tiga puluh sembilan tahun kemudian, jilid pertamanya terbit. Kamu kehilangan matamu, istrimu, dan karyamu. Kalau itu kamu... apa kamu akan mulai lagi?
 
 ```
 Medium shot at eye level inside an Amsterdam print shop by day.
@@ -519,9 +519,9 @@ Karakter: 466
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1 · Pelita dan Lonceng | 1–2 | 1:05 | Tenang dan sunyi, berubah tegang dan pecah saat gempa |
-| 2 · Anggrek dan Abu | 3–4 | 1:00 | Duka lembut, hening, lalu cemas dan membara |
-| 3 · Laut dan Laci | 5–6 | 1:05 | Harap yang tenggelam, getir, lalu reflektif di akhir |
+| 1: Pelita dan Lonceng | 1–2 | 1:05 | Tenang dan sunyi, berubah tegang dan pecah saat gempa |
+| 2: Anggrek dan Abu | 3–4 | 1:00 | Duka lembut, hening, lalu cemas dan membara |
+| 3: Laut dan Laci | 5–6 | 1:05 | Harap yang tenggelam, getir, lalu reflektif di akhir |
 
 **Cue 1**
 

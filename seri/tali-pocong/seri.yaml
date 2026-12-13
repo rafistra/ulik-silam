@@ -1,7 +1,7 @@
 nama: "Tali Pocong"
 slug: tali-pocong
 jenis: "Legenda"
-template: "F · Benda berpindah"
+template: "F: Benda berpindah"
 jumlah: 3
 sudutPandang: Narator
 warna: {"nama": "Biru kelabu cahaya bulan di atas kabut tanah", "contoh": ["#c9d3dc", "#7d8c99", "#2b333b", "#11161b"]}
