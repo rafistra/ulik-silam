@@ -3,6 +3,7 @@
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { kirim, toastTulis, toastGalat } from '../data.jsx';
 import { Salin } from '../komponen.jsx';
+import { TombolJjcore } from './Jjcore.jsx';
 
 // Tag audio Eleven v3 yang lazim; tag yang sudah dipakai di konsep ditampilkan lebih dulu.
 const TAG_UMUM = ['whispers', 'sighs', 'exhales', 'laughs', 'sad', 'tense', 'calm', 'serious', 'curious', 'excited', 'nervous', 'short pause', 'long pause'];
@@ -55,7 +56,7 @@ export function StatusRekamanBabak({ data, babak }) {
   );
 }
 
-export function NarasiBabak({ data, babak }) {
+export function NarasiBabak({ data, babak, jj }) {
   const k = data.konsep;
   const ganti = data.narasiSuara || {};
   const adegan = useMemo(() => adeganNarasi(k, babak), [k, babak]);
@@ -166,9 +167,18 @@ export function NarasiBabak({ data, babak }) {
               ) : (
                 <p className="kecil status-kurang">Rekaman adegan belum ada</p>
               )}
-              {usang(data, a) && <p className="kecil teks-peringatan">Rekaman ini dibuat dari teks lama. Buat ulang narasi babak {babak} agar suaranya sesuai teks sekarang.</p>}
+              {usang(data, a) && <p className="kecil teks-peringatan">Rekaman ini dibuat dari teks lama. Buat ulang narasi adegan ini agar suaranya sesuai teks sekarang.</p>}
               {bedaKata && <p className="kecil teks-peringatan">Kata-katanya berbeda dari naskah. Subtitle tetap memakai naskah KONSEP.md, jadi suara dan subtitle bisa tidak cocok.</p>}
-              {(kotor || diubah) && <div className="baris-tombol">
+              <div className="baris-tombol">
+                <TombolJjcore
+                  data={data}
+                  status={jj}
+                  jenis="narasi-adegan"
+                  nomor={a.nomor}
+                  label={`Buat narasi adegan ${a.nomor}`}
+                  perluSuara
+                  nonaktif={kotor ? 'Simpan atau batalkan perubahan teks dulu' : null}
+                />
                 {kotor && (
                   <>
                     <button type="button" className="kecil utama" disabled={!v.trim() || sibuk === a.nomor} onClick={() => simpan(a, v)}>
@@ -184,7 +194,7 @@ export function NarasiBabak({ data, babak }) {
                     Kembalikan ke naskah
                   </button>
                 )}
-              </div>}
+              </div>
             </div>
           );
         })}

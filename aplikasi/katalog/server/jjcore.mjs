@@ -215,13 +215,21 @@ const teksSuara = (a, ganti = {}) => (ganti[a.nomor] || a.narasiSuara).trim();
 
 /**
  * Rencana satu pembuatan: alat, argumen (sebelum disesuaikan skema), dan berkas keluaran relatif ke folder aset proyek.
- * jenis: narasi (nomor = babak), musik (nomor = cue), sfx (nomor = baris SFX).
+ * jenis: narasi (nomor = babak), narasi-adegan (nomor = adegan), musik (nomor = cue), sfx (nomor = baris SFX).
  */
 export function rencana(k, meta, jenis, nomor, ganti = {}) {
   if (!k?.adegan) throw galat('KONSEP.md belum ada atau tidak terbaca.');
-  if (jenis === 'narasi') {
-    const adegan = adeganNarasi(k, nomor);
-    if (!adegan.length) throw galat(`Babak ${nomor} tidak punya narasi narator.`);
+  if (jenis === 'narasi' || jenis === 'narasi-adegan') {
+    let adegan;
+    if (jenis === 'narasi') {
+      adegan = adeganNarasi(k, nomor);
+      if (!adegan.length) throw galat(`Babak ${nomor} tidak punya narasi narator.`);
+    } else {
+      const a = k.adegan.find((x) => String(x.nomor) === String(nomor));
+      if (!a) throw galat(`Adegan ${nomor} tidak ada di KONSEP.md.`);
+      adegan = adeganNarasi(k, a.babak).filter((x) => x.nomor === a.nomor);
+      if (!adegan.length) throw galat(`Adegan ${nomor} tidak punya narasi narator.`);
+    }
     const voice = meta.jjcore_voice_id;
     if (!voice) throw galat('Pilih voice jjcore dulu.');
     const model = meta.jjcore_model || modelDariKonsep(k.suara?.model) || undefined;
@@ -229,7 +237,7 @@ export function rencana(k, meta, jenis, nomor, ganti = {}) {
     const stab = model === 'eleven_v3' ? STABILITAS[String(k.suara?.stability || '').trim().toLowerCase()] : undefined;
     return {
       alat: 'generate_speech',
-      judul: `Narasi babak ${nomor}`,
+      judul: jenis === 'narasi' ? `Narasi babak ${nomor}` : `Narasi adegan ${nomor}`,
       args: {
         lines: adegan.map((a) => teksSuara(a, ganti)),
         voice_id: voice,
@@ -238,7 +246,7 @@ export function rencana(k, meta, jenis, nomor, ganti = {}) {
         // Tanpa language: kode bahasa yang dipaksa mengubah warna suara voice pustaka (uji Citra, Desember 2026);
         // bahasa otomatis dari naskah, sama dengan pilihan bawaan di situs jjcore.
         voice_settings: stab != null ? { stability: stab } : undefined,
-        prefix: `babak-${nomor}`,
+        prefix: jenis === 'narasi' ? `babak-${nomor}` : `adegan-${dua(nomor)}`,
       },
       keluaran: adegan.map((a) => ({ rel: `narasi/adegan-${dua(a.nomor)}`, kata: `narasi/kata/adegan-${dua(a.nomor)}.words.json`, label: `Adegan ${a.nomor}` })),
       karakter: adegan.reduce((n, a) => n + teksSuara(a, ganti).length, 0),
@@ -458,6 +466,12 @@ export function buatJjcore({ bacaEnv, data, registri, folderAset = null, ambil =
       const r = rencana(k, meta, jenis, nomor, ganti);
       const kunci = `jjcore:${slug}:${jenis}:${nomor}`;
       if (registri.berjalan(kunci)) throw galat(`${r.judul} masih dibuat.`, 409);
+      // Narasi babak dan narasi adegan di babak yang sama menulis berkas yang sama: jangan berjalan bersamaan.
+      if (jenis === 'narasi' || jenis === 'narasi-adegan') {
+        const babak = jenis === 'narasi' ? nomor : k.adegan.find((a) => String(a.nomor) === String(nomor))?.babak;
+        const lain = [`jjcore:${slug}:narasi:${babak}`, ...adeganNarasi(k, babak).map((a) => `jjcore:${slug}:narasi-adegan:${a.nomor}`)].filter((x) => x !== kunci);
+        if (lain.some((x) => registri.berjalan(x))) throw galat(`Narasi babak ${babak} sedang dibuat; tunggu selesai dulu.`, 409);
+      }
       const h = registri.daftarkan({ jenis: 'jjcore', nama: `jjcore: ${r.judul}`, slug, kunci, tautan: `/proyek/${slug}/audio` });
       (async () => {
         try {

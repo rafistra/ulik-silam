@@ -634,7 +634,7 @@ function Audio({ data }) {
           <div>
             <TombolJjcore data={data} status={jj} jenis="narasi" nomor={n} label={`Buat narasi babak ${n} dengan jjcore`} perluSuara />
           </div>
-          <NarasiBabak data={data} babak={n} />
+          <NarasiBabak data={data} babak={n} jj={jj} />
         </div>
       ))}
       <div className="blok">

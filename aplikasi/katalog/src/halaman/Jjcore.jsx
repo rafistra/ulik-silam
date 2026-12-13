@@ -112,7 +112,7 @@ function PilihSuara({ data, onTutup }) {
 }
 
 /** Tombol "Buat dengan jjcore": minta perkiraan, tampilkan konfirmasi, lalu jalankan sebagai tugas latar. */
-export function TombolJjcore({ data, status, jenis, nomor, label = 'Buat dengan jjcore', perluSuara = false }) {
+export function TombolJjcore({ data, status, jenis, nomor, label = 'Buat dengan jjcore', perluSuara = false, nonaktif = null }) {
   const tugas = useTugas();
   const [perkiraan, setPerkiraan] = useState(null);
   const [sibuk, setSibuk] = useState(false);
@@ -146,7 +146,7 @@ export function TombolJjcore({ data, status, jenis, nomor, label = 'Buat dengan 
   const ditimpa = p?.berkas.filter((b) => b.ada) || [];
   return (
     <>
-      <button type="button" className="kecil" disabled={sibuk || jalan || tanpaSuara} title={tanpaSuara ? 'Pilih voice jjcore dulu' : undefined} onClick={minta}>
+      <button type="button" className="kecil" disabled={sibuk || jalan || tanpaSuara || !!nonaktif} title={tanpaSuara ? 'Pilih voice jjcore dulu' : nonaktif || undefined} onClick={minta}>
         {jalan ? 'Sedang dibuat…' : sibuk && !p ? 'Menghitung…' : label}
       </button>
       {p && (
