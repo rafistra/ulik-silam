@@ -6,12 +6,12 @@ lapisan: ["Sejarah"]
 latar: Ende dan Bengkulu, masa Hindia Belanda
 seri: narasi-inggit-garnasih
 part: 2
-tahap: Aset
+tahap: Tayang
 prioritas: null
 platform: ["TikTok","YouTube Shorts"]
-render: ""
-tanggal_render: null
-tanggal_tayang: null
+render: render/narasi-inggit-garnasih-part-2-2026-12-13-v2.mp4
+tanggal_render: 2026-12-13
+tanggal_tayang: 2026-12-14
 tautan: {"tiktok":null,"shorts":null}
 asal_ide: seri/narasi-inggit-garnasih/SERI.md
 catatan: ""
@@ -21,3 +21,4 @@ lembar_karakter: 3
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
 jjcore_model: eleven_v4_turbo
+sampul: {"adegan":10,"tiktok":{"x":-5.1,"y":-12.6,"skala":1.28},"youtube":{"x":-2.1,"y":-8.9,"skala":1.19}}

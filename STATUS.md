@@ -2,16 +2,16 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-13, 94 proyek
+Diperbarui: 2026-12-14, 94 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 29 | - |
-| Aset | 1 | 1 / 2 |
+| Aset | 0 | 0 / 2 |
 | Rakit & render | 1 | 0 / 2 |
-| Tayang | 62 | - |
+| Tayang | 63 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
@@ -50,12 +50,6 @@ Diperbarui: 2026-12-13, 94 proyek
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
 
-### Aset
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| narasi-inggit-garnasih-part-2 | Harga yang Inggit Bayar karena Ikut Soekarno Dibuang (Part 2) | Narasi, pencerita, Part 2 dari 3 | Sejarah | - | - | - |
-
 ### Rakit & render
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
@@ -73,6 +67,7 @@ Diperbarui: 2026-12-13, 94 proyek
 | pov-buruh-minyak-sangasanga | POV: Kamu Buruh Minyak di Sangasanga 1947 (prioritas 5) | POV | Sejarah | 2026-11-29 | - | - |
 | pov-kuli-deli-rhemrev | POV: Kamu Kuli Kontrak di Kebun Tembakau Deli (prioritas 6) | POV | Sejarah | 2026-12-03 | - | - |
 | narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi, pencerita, Part 1 dari 3 | Sejarah | 2026-12-13 | - | - |
+| narasi-inggit-garnasih-part-2 | Harga yang Inggit Bayar karena Ikut Soekarno Dibuang (Part 2) | Narasi, pencerita, Part 2 dari 3 | Sejarah | 2026-12-13 | - | - |
 | pov-20-tahun | POV: Kamu Baru Tahu Masa Lalu Ibumu, Surabaya 1998 | POV | Rekaan | 2026-12-08 | - | - |
 | pov-satu-musim | POV: Suami yang Menyangkalmu Datang Meminta Maaf, Surabaya 1983 | POV | Rekaan | 2026-12-07 | - | - |
 | pov-7-hari | POV: Kamu Mencari Suamimu di Surabaya, 1979 | POV | Rekaan | 2026-12-06 | - | - |
