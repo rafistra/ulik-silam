@@ -17,9 +17,9 @@
 | Kadar dramatis | Bebas (tanpa dialog karangan; kutipan hanya yang tercatat) |
 | Premis | Ditawari tetap menjadi istri pertama, Inggit memilih bercerai, pulang ke Bandung, dan hidup sederhana; ia tak hadir saat kemerdekaan yang ikut ia perjuangkan, tetapi memaafkan semuanya. |
 | Sudut cerita | Dari sudut Inggit: perceraian sebagai pilihannya sendiri (menolak dimadu), hidup tanpa menuntut, dan pengampunan; dibuka dengan surat cerai bertanda tangan para pendiri bangsa |
-| Dipilih karena | Peta seri dari brief yang disetujui; Rafi memilih hook opsi 1(a): empat tanda tangan di surat cerai 1943 |
+| Dipilih karena | Peta seri dari brief yang disetujui; Rafi memilih hook opsi 1(a): empat tanda tangan di surat cerai 1943; v3: menjadi "tiga saksi" karena salinan surat menunjukkan Soekarno dan Inggit sebagai penanda tangan |
 | Asumsi | Klaim yang hanya bersumber dari otobiografi Soekarno dipakai dengan penanda "kenang Soekarno" (seperti Part 1 dan 2). Waktu pertama kali Soekarno meminta izin beristri lagi diperdebatkan (Bengkulu menurut Adams hlm. 82, Jakarta menurut Tirto), jadi narasi tidak menyebut kapan permintaan itu diajukan. Kutipan Sunda tahun 1970 dan 1980 dibacakan dalam terjemahan Indonesia; aslinya dipasang di subtitle (2B). Kutipan Inggit tahun 1980 ("tidak mau seperti kucing") dipindah dari Part 1 ke adegan 10 sebagai suara Inggit sendiri tentang hidup mandiri |
-| Versi | v2 · 2026-12-12 (v1: judul "Inggit Memilih Cerai daripada Dimadu Soekarno"; v2: judul menjaga kejutan pembuka, klausa rekap di adegan 3, kutipan 1980 dari Part 1 masuk adegan 10, isi adegan 9 dan 10 lama digabung di adegan 9, kalimat wafatnya Fatmawati di adegan 16 dihapus) |
+| Versi | v3 · 2026-12-13 (v1: judul "Inggit Memilih Cerai daripada Dimadu Soekarno"; v2: judul menjaga kejutan pembuka, klausa rekap di adegan 3, kutipan 1980 dari Part 1 masuk adegan 10, isi adegan 9 dan 10 lama digabung di adegan 9, kalimat wafatnya Fatmawati di adegan 16 dihapus); v3: verifikasi ulang, hook menjadi "tiga saksi", bedak dan pengiring Fatmawati dihapus, penanda sumber ditambahkan) |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -29,9 +29,9 @@ Keluarga palet "Pelita & Bayang", sama dengan Part 1 dan 2: dasar gelap, warna t
 
 | Babak | Suasana | Palet | Cahaya |
 | --- | --- | --- | --- |
-| 1 Empat Tanda Tangan | Dingin, formal, menahan | Krem kertas, hitam tinta, abu-biru, cokelat kayu | Cahaya siang dingin dari jendela samping |
+| 1 Tiga Saksi | Dingin, formal, menahan | Krem kertas, hitam tinta, abu-biru, cokelat kayu | Cahaya siang dingin dari jendela samping |
 | 2 Pilihan di Jakarta | Lelah, lalu retak dan tegang | Oker, hijau laut keruh, cokelat tua, kuning lampu | Sore keemasan di pelabuhan; satu lampu meja di malam hari, bayangan dalam |
-| 3 Pulang ke Bandung | Sunyi, tegar | Krem pucat, hijau pudar, putih bedak, jingga senja | Pagi pucat berkabut; siang dari jendela kecil; satu lampu minyak; senja memudar |
+| 3 Pulang ke Bandung | Sunyi, tegar | Krem pucat, hijau pudar, putih kapur, jingga senja | Pagi pucat berkabut; siang dari jendela kecil; satu lampu minyak; senja memudar |
 | 4 Tiga Pertemuan | Lembut, duka, lalu haru | Krem hangat, putih, abu pucat, amber lembut | Siang lembut dari jendela; cahaya pucat ruang duka; siang terang dari pintu |
 | 5 Gerbang | Hening, lalu lapang | Krem pucat, hijau, emas sore, jingga dan ungu senja | Pagi pucat miring; sore keemasan; senja hangat dari balik gerbang |
 
@@ -83,9 +83,9 @@ Aspect ratio: 9:16
 
 | Babak | Fungsi dramatis | Rentang kisah | Adegan | Waktu |
 | --- | --- | --- | --- | --- |
-| 1 Empat Tanda Tangan | Pembuka: hook in medias res (surat cerai dan para saksinya) | Jakarta, 29 Januari 1943 | 1–3 | 0:00–0:31 |
+| 1 Tiga Saksi | Pembuka: hook in medias res (surat cerai dan para saksinya) | Jakarta, 29 Januari 1943 | 1–3 | 0:00–0:31 |
 | 2 Pilihan di Jakarta | Latar dan ketegangan: pulang ke Jawa, keinginan Soekarno, tawaran tetap jadi istri pertama, jawaban Inggit | 1942–1943 | 4–7 | 0:31–1:03 |
-| 3 Pulang ke Bandung | Akibat: diantar pulang, tak menuntut, hidup dari bedak, suara Inggit sendiri, Proklamasi tanpa dirinya | 1943–1945 | 8–11 | 1:03–1:40 |
+| 3 Pulang ke Bandung | Akibat: diantar pulang, tak menuntut, hidup sederhana, suara Inggit sendiri, Proklamasi tanpa dirinya | 1943–1945 | 8–11 | 1:03–1:40 |
 | 4 Tiga Pertemuan | Puncak emosi: kunjungan 1960, Wisma Yaso 1970, Fatmawati meminta maaf 1980 | 1960–1980 | 12–15 | 1:40–2:21 |
 | 5 Gerbang | Akhir: wafat 1984, jejak hari ini, gelar yang tertunda, renungan | 1980–2026 | 16–18 | 2:21–2:51 |
 
@@ -97,19 +97,19 @@ Revisi v2 (retensi seri): klausa rekap "dari penjara sampai pembuangan" di adega
 
 ## Naskah adegan
 
-### Babak 1: Empat Tanda Tangan
+### Babak 1: Tiga Saksi
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0:00–0:10 | B. Close-up dari atas; meja kayu di sebuah ruang di Jakarta, Januari 1943, siang; selembar surat berketik ejaan lama yang tidak terbaca, sebuah pena celup bergerak menorehkan tanda tangan; empat tangan lelaki bergiliran masuk bingkai, lengan berkemeja putih dan berjas gelap, tanpa wajah; tinta, pena, kertas pengering; latar depan tepi surat, tengah tangan dan pena, belakang permukaan meja dan bayangan para lelaki, cahaya siang dari jendela samping | [whispers] Satu surat, empat tanda tangan. [serious] Soekarno... Mohammad Hatta... Ki Hajar Dewantara... dan K.H. Mas Mansur. | Part 3 · Gerbang yang Tak Ia Masuki | Narator pelan, nama disebut satu per satu |
-| 2 | 0:10–0:17 | B. Sedang dari belakang para saksi; ruang yang sama; tiga lelaki berjas dan berpeci berdiri di sekitar meja, dilihat dari belakang, wajah tidak tampak; di seberang meja Inggit duduk tegak, wajah samping, tangan terlipat di pangkuan; latar depan punggung para saksi, tengah meja dan surat, belakang Inggit dan dinding polos, cahaya jendela yang dingin | [tense] Tiga pendiri bangsa menjadi saksi. [whispers] Bukan untuk kemerdekaan... tapi untuk sebuah perceraian. | - | Tegang, lalu berbisik |
-| 3 | 0:17–0:31 | B. Close-up tiga perempat; Inggit menatap surat di depannya; mata kering, rahang tegas, dagu sedikit terangkat; kebaya polos, selendang krem (lembar Inggit Garnasih (1930-an)); latar depan tepi surat, tengah wajah Inggit, belakang ruang yang kabur, cahaya jendela menyapu separuh wajahnya | [serious] Tanggalnya 29 Januari 1943. [calm] Di surat itu, Inggit Garnasih melepaskan suami yang ia dampingi hampir dua puluh tahun, dari penjara sampai pembuangan. | Jakarta · 29 Januari 1943 | Tenang, berat |
+| 1 | 0:00–0:10 | B. Close-up dari atas; meja kayu di sebuah ruang di Jakarta, Januari 1943, siang; selembar surat berketik ejaan lama yang tidak terbaca, sebuah pena celup bergerak menorehkan tanda tangan; tangan Soekarno lalu tangan Inggit bergiliran menandatangani, tiga tangan lelaki berjas gelap menunggu di tepi bingkai, tanpa wajah; tinta, pena, kertas pengering; latar depan tepi surat, tengah tangan dan pena, belakang permukaan meja dan bayangan para lelaki, cahaya siang dari jendela samping | [whispers] Satu surat, tiga saksi. [serious] Mohammad Hatta... Ki Hajar Dewantara... dan K.H. Mas Mansur. | Part 3 · Gerbang yang Tak Ia Masuki | Narator pelan, nama disebut satu per satu |
+| 2 | 0:10–0:17 | B. Sedang dari belakang para saksi; ruang yang sama; tiga lelaki berjas dan berpeci berdiri di sekitar meja, dilihat dari belakang, wajah tidak tampak; di seberang meja Inggit duduk tegak, wajah samping, tangan terlipat di pangkuan; latar depan punggung para saksi, tengah meja dan surat, belakang Inggit dan dinding polos, cahaya jendela yang dingin | [tense] Tiga pendiri bangsa. [whispers] Bukan menyaksikan kemerdekaan... tapi sebuah perceraian. | - | Tegang, lalu berbisik |
+| 3 | 0:17–0:31 | B. Close-up tiga perempat; Inggit menatap surat di depannya; mata kering, rahang tegas, dagu sedikit terangkat; kebaya polos, selendang krem (lembar Inggit Garnasih (1930-an)); latar depan tepi surat, tengah wajah Inggit, belakang ruang yang kabur, cahaya jendela menyapu separuh wajahnya | [serious] Menurut salinan surat itu, Soekarno dan Inggit menandatanganinya pada 29 Januari 1943. [calm] Inggit Garnasih melepaskan suami yang ia dampingi hampir dua puluh tahun, dari penjara sampai pembuangan. | Jakarta · 29 Januari 1943 | Tenang, berat |
 
 ### Babak 2: Pilihan di Jakarta
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 4 | 0:31–0:40 | B. Lebar, sudut tinggi; pelabuhan ikan di Jakarta, 1942, sore panas; sebuah perahu motor kecil merapat di antara perahu layar nelayan; Soekarno melangkah ke tangga batu dermaga, Inggit di belakangnya dibantu turun; wajah lelah setelah berhari-hari di laut; nelayan dan pedagang ikan, pasar ikan yang ramai; latar depan air dan perahu, tengah rombongan, belakang los pasar ikan dan atap-atap rendah, cahaya sore keemasan | [calm] Tahun 1942, Jepang membawa Soekarno pulang ke Jawa. [serious] Inggit ikut, seperti selama ini. | Jakarta · 1942 | Datar, sedikit hangat |
+| 4 | 0:31–0:40 | B. Lebar, sudut tinggi; pelabuhan ikan di Jakarta, 1942, sore panas; sebuah perahu motor kecil merapat di antara perahu layar nelayan; Soekarno melangkah ke tangga batu dermaga, Inggit di belakangnya dibantu turun; wajah lelah setelah berhari-hari di laut; nelayan dan pedagang ikan, pasar ikan yang ramai; latar depan air dan perahu, tengah rombongan, belakang los pasar ikan dan atap-atap rendah, cahaya sore keemasan | [calm] Tahun 1942, Jepang mengirim Soekarno pulang ke Jawa. [serious] Dalam kenangannya, Inggit ikut, seperti selama ini. | Jakarta · 1942 | Datar, sedikit hangat |
 | 5 | 0:40–0:48 | B. Sedang, setinggi mata; ruang tengah sebuah rumah di Jakarta, 1942–1943, malam; Soekarno berdiri di dekat jendela membelakangi Inggit, satu tangan di kusen; Inggit duduk di kursi rotan, menatap punggungnya; jarak lebar di antara keduanya; perabot kayu, lampu meja; latar depan kursi kosong, tengah keduanya, belakang jendela gelap, cahaya lampu kuning dari satu sisi | [serious] Di Jakarta, keretakan itu memuncak. [calm] Soekarno ingin anak... dan ingin menikahi Fatmawati. | - | Tenang, menahan |
 | 6 | 0:48–0:55 | B. Close-up dari bahu Inggit; Soekarno duduk berhadapan, mencondongkan badan, berbicara sungguh-sungguh dengan satu tangan terbuka; wajah bersungguh-sungguh, alis terangkat; bahu dan sanggul Inggit kabur di latar depan; latar belakang dinding polos, cahaya lampu dari bawah | [calm] Kenang Soekarno, ia berjanji Inggit tetap jadi istri pertama... dengan segala kehormatannya. | - | Datar, sedikit getir |
 | 7 | 0:55–1:03 | B. Close-up tiga perempat, sedikit dari bawah; Inggit berdiri dari kursinya, menoleh ke arah Soekarno di luar bingkai; mata tajam dan basah, bibir terkatup, kepala tegak; latar depan tepi meja, tengah wajah Inggit, belakang ruang gelap, satu cahaya kuning menyapu wajahnya **Momen hening** | [whispers] Inggit menolak dimadu. [serious] Jawabnya, kenang Soekarno, singkat: "Aku minta cerai." | - | Berbisik; musik turun, hening 1,5 dtk sebelum kutipan |
@@ -118,9 +118,9 @@ Revisi v2 (retensi seri): klausa rekap "dari penjara sampai pembuangan" di adega
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 8 | 1:03–1:10 | B. Lebar, setinggi mata; halaman rumah sederhana di Bandung, 1943, pagi; Soekarno berlutut membuka peti kayu dan koper di serambi, mengeluarkan barang-barang; Inggit berdiri di ambang pintu, menatap; mobil sedan hitam awal 1940-an menunggu di jalan; latar depan pagar dan tanaman, tengah serambi dan keduanya, belakang rumah beratap genteng, cahaya pagi pucat | [sad] Soekarno sendiri yang mengantarnya pulang ke Bandung, membongkar barang-barangnya... lalu berpamitan. | Bandung · 1943 | Pelan, getir |
-| 9 | 1:10–1:19 | B. Sedang, sedikit dari atas; dapur sederhana di Bandung, 1940-an, siang; Inggit menggiling bahan bedak dengan batu pipisan, lalu membungkusnya dalam kertas kecil; wajah tekun, tenang; deretan bungkusan bedak, mangkuk dan saringan; latar depan bungkusan bedak, tengah Inggit dan pipisan, belakang dinding bilik bambu dan rak kayu, cahaya siang dari jendela kecil, debu bedak berkilau | [serious] Menurut penulis biografinya, Inggit tak pernah menuntut tunjangan yang dijanjikan. [calm] Ia hidup dari berjualan bedak racikannya sendiri. | - | Tegas, lalu hangat dan tegar |
-| 10 | 1:19–1:29 | B. Close-up; meja kayu, malam; tangan Inggit menghitung beberapa keping uang receh di samping bungkusan bedak; sebuah surat terlipat tertutup di sudut meja, tidak disentuh; lampu minyak kecil; latar depan uang receh, tengah tangan Inggit, belakang surat dan lampu, cahaya kuning kecil | [serious] Kepada seorang wartawan, Inggit pernah berkata: [calm] "Inggit tidak mau seperti kucing, diberi makan lantas tidur. Kita mesti bekerja." | - | Kutipan dibaca tegas dan hangat |
+| 8 | 1:03–1:10 | B. Lebar, setinggi mata; halaman rumah sederhana di Bandung, 1943, pagi; Soekarno berlutut membuka peti kayu dan koper di serambi, mengeluarkan barang-barang; Inggit berdiri di ambang pintu, menatap; mobil sedan hitam awal 1940-an menunggu di jalan; latar depan pagar dan tanaman, tengah serambi dan keduanya, belakang rumah beratap genteng, cahaya pagi pucat | [sad] Kenang Soekarno, ia sendiri yang mengantar Inggit pulang ke Bandung, membongkar barang-barangnya... lalu berpamitan. | Bandung · 1943 | Pelan, getir |
+| 9 | 1:10–1:19 | B. Sedang, sedikit dari atas; dapur sederhana di Bandung, 1940-an, siang; Inggit duduk di dingklik menampi beras dengan nyiru bambu; wajah tekun, tenang; tanpa orang lain; nyiru, bakul, tungku tanah liat; latar depan bakul beras, tengah Inggit dan nyiru, belakang dinding bilik bambu dan rak kayu, cahaya siang dari jendela kecil, sekam beterbangan pelan | [serious] Menurut penulis biografinya, Inggit tak pernah menuntut tunjangan yang dijanjikan. [calm] Ia kembali hidup sederhana di Bandung. | - | Tegas, lalu hangat dan tegar |
+| 10 | 1:19–1:29 | B. Close-up; meja kayu, malam; tangan Inggit menghitung beberapa keping uang receh di samping sebuah keranjang anyaman kecil; sebuah surat terlipat tertutup di sudut meja, tidak disentuh; lampu minyak kecil; latar depan uang receh, tengah tangan Inggit, belakang surat dan lampu, cahaya kuning kecil | [serious] Kepada seorang wartawan, Inggit pernah berkata: [calm] "Inggit tidak mau seperti kucing, diberi makan lantas tidur. Kita mesti bekerja." | - | Kutipan dibaca tegas dan hangat |
 | 11 | 1:29–1:40 | B. Lebar dari samping; beranda rumah di Bandung, 17 Agustus 1945, senja; Inggit duduk sendiri di kursi kayu beranda, memandang jalan yang sepi; tidak ada orang lain; latar depan tiang beranda, tengah Inggit, belakang jalan kampung dan pepohonan, langit senja jingga yang memudar | [tense] 17 Agustus 1945, Soekarno memproklamasikan kemerdekaan. [sad] Perempuan yang mengantarnya sampai ke gerbang... tak ada di sana. | 17 Agustus 1945 | Naik, lalu jatuh pelan |
 
 ### Babak 4: Tiga Pertemuan
@@ -128,16 +128,16 @@ Revisi v2 (retensi seri): klausa rekap "dari penjara sampai pembuangan" di adega
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 12 | 1:40–1:52 | B. Sedang, sedikit dari belakang Soekarno; ruang tamu rumah Inggit di Jalan Ciateul, Bandung, 1960, siang; Presiden Soekarno berjas kebesaran dan berpeci berdiri, dilihat dari belakang dan samping; Inggit tua (lembar Inggit Garnasih (masa tua)) berdiri di hadapannya, memegang bahunya, menatapnya lembut tapi tegas; perabot kayu tua, foto berbingkai di dinding tanpa wajah jelas (lembar rujukan Rumah Inggit di Ciateul); latar depan punggung Soekarno, tengah wajah Inggit, belakang jendela berkisi, cahaya siang lembut | [calm] Tahun 1960, Presiden Soekarno datang ke rumah Inggit di Bandung. [serious] Menurut keluarganya, Inggit hanya berpesan: jangan lupakan rakyat. | Bandung · 1960 | Tenang, berwibawa |
-| 13 | 1:52–2:05 | B. Sedang dari samping; ruang duka di Jakarta, Juni 1970, siang redup; Inggit tua duduk di kursi di sisi pembaringan yang tertutup kain putih, jenazah tidak terlihat; satu tangannya menyentuh tepi kain, kepala tertunduk, bibir bergetar; pelayat hanya siluet di latar belakang; karangan bunga melati; latar depan tepi kain putih, tengah Inggit, belakang siluet pelayat, cahaya pucat dari jendela tinggi | [sad] Juni 1970, Soekarno wafat. [whispers] Inggit yang renta datang ke Jakarta dan berbisik di sisinya: "Kus... ternyata Kus mendahului. Inggit mendoakanmu..." | Jakarta · 1970 | Berbisik, nyaris pecah |
-| 14 | 2:05–2:14 | B. Lebar, setinggi mata; ruang tamu rumah Ciateul, Februari 1980, siang; Fatmawati, perempuan setengah baya berkerudung putih, melangkah masuk perlahan, wajah tertunduk dan tidak tampak jelas; dua orang dewasa mengiringinya, samar di ambang pintu; Inggit tua duduk di kursi, menoleh ke arahnya; latar depan sandaran kursi, tengah Fatmawati, belakang pintu terang dan pengiring, cahaya siang dari pintu | [calm] Februari 1980, Fatmawati datang ke rumah Inggit di Bandung untuk meminta maaf, diantar anak-anaknya. | Bandung · 1980 | Tenang, hati-hati |
+| 13 | 1:52–2:05 | B. Sedang dari samping; ruang duka di Jakarta, Juni 1970, siang redup; Inggit tua duduk di kursi di sisi pembaringan yang tertutup kain putih, jenazah tidak terlihat; satu tangannya menyentuh tepi kain, kepala tertunduk, bibir bergetar; pelayat hanya siluet di latar belakang; karangan bunga melati; latar depan tepi kain putih, tengah Inggit, belakang siluet pelayat, cahaya pucat dari jendela tinggi | [sad] Juni 1970, Soekarno wafat. [whispers] Menurut penulis biografinya, Inggit yang renta datang ke Jakarta dan berkata di sisi jenazahnya: "Kus... ternyata Kus mendahului. Inggit mendoakanmu..." | Jakarta · 1970 | Berbisik, nyaris pecah |
+| 14 | 2:05–2:14 | B. Lebar, setinggi mata; ruang tamu rumah Ciateul, awal 1980, siang; Fatmawati, perempuan setengah baya berkerudung putih, melangkah masuk perlahan, wajah tertunduk dan tidak tampak jelas; tidak ada orang lain yang tampak; Inggit tua duduk di kursi, menoleh ke arahnya; latar depan sandaran kursi, tengah Fatmawati, belakang pintu terang, cahaya siang dari pintu | [calm] Awal 1980, Fatmawati datang ke rumah Inggit di Bandung untuk meminta maaf. | Bandung · 1980 | Tenang, hati-hati |
 | 15 | 2:14–2:21 | B. Close-up; Inggit tua memeluk Fatmawati dan mengelus kepalanya yang berkerudung; wajah Fatmawati tersembunyi di bahu Inggit; mata Inggit basah, senyum tipis; latar depan bahu Fatmawati, tengah wajah Inggit, belakang ruang yang kabur, cahaya hangat dari samping | [whispers] Menurut biografi Fatmawati, Inggit memeluknya dan berkata: [calm] "Seorang ibu adalah lautan maaf." | Indung mah lautan hampura | Lembut, hangat |
 
 ### Babak 5: Gerbang
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 16 | 2:21–2:32 | B. Sedang; kamar sederhana di rumah Ciateul, 1984, pagi; sebuah kursi kayu kosong di dekat jendela, kebaya terlipat rapi di atasnya, selendang krem tersampir; tidak ada orang; latar depan meja kecil dengan cangkir, tengah kursi kosong, belakang jendela berkisi dan pohon, cahaya pagi pucat yang masuk miring | [sad] Inggit hidup empat tahun lagi... [serious] dan wafat di Bandung tahun 1984, dalam usia 96 tahun. | 13 April 1984 | Pelan, berat |
-| 17 | 2:32–2:43 | B. Lebar dari seberang jalan; rumah Inggit di Bandung hari ini, 2026, sore; rumah tua yang terawat seadanya, pagar rendah, halaman kecil; papan nama jalan dan papan cagar budaya tanpa tulisan terbaca; satu-dua pejalan kaki masa kini melintas kecil di kejauhan; latar depan trotoar, tengah rumah, belakang pepohonan dan langit sore | [serious] Namanya kini jadi nama jalan, rumahnya cagar budaya. [tense] Tapi gelar pahlawan nasional... yang diusulkan sejak 2009, belum juga ia terima. | Bandung · 2026 | Tegas, menggantung |
+| 16 | 2:21–2:32 | B. Sedang; kamar sederhana di rumah Ciateul, 1984, pagi; sebuah kursi kayu kosong di dekat jendela, kebaya terlipat rapi di atasnya, selendang krem tersampir; tidak ada orang; latar depan meja kecil dengan cangkir, tengah kursi kosong, belakang jendela berkisi dan pohon, cahaya pagi pucat yang masuk miring | [sad] Inggit hidup empat tahun lagi... [serious] dan wafat di Bandung tahun 1984, dalam usia 96 tahun. | Bandung · 1984 | Pelan, berat |
+| 17 | 2:32–2:43 | B. Lebar dari seberang jalan; rumah Inggit di Bandung hari ini, 2026, sore; rumah tua yang terawat seadanya, pagar rendah, halaman kecil; papan nama jalan dan papan cagar budaya tanpa tulisan terbaca; satu-dua pejalan kaki masa kini melintas kecil di kejauhan; latar depan trotoar, tengah rumah, belakang pepohonan dan langit sore | [serious] Namanya kini jadi nama jalan, rumahnya cagar budaya. [tense] Tapi gelar pahlawan nasional... yang sudah berkali-kali diusulkan, belum juga ia terima. | Bandung · 2026 | Tegas, menggantung |
 | 18 | 2:43–2:51 | B. Lebar dari belakang, simbolik; Inggit (lembar Inggit Garnasih (1930-an)) berjalan menjauh di sebuah jalan tanah, meninggalkan sebuah gerbang besar yang terbuka dengan cahaya hangat di baliknya (lembar rujukan Gerbang Sukamiskin dari Part 1, dipakai sebagai gerbang simbolik, tanpa cat merah); kepala tegak, langkah tenang, selendang tertiup angin; latar depan gerbang yang terbuka, tengah jalan, belakang Inggit yang mengecil, cahaya senja hangat | [calm] Ia mengantar Soekarno sampai ke gerbang kemerdekaan... [whispers] lalu memilih pergi, dengan kepala tegak. | - | Hangat, menutup; musik naik lalu berhenti |
 
 ## Prompt ilustrasi untuk Gemini
@@ -178,12 +178,12 @@ Aspect ratio: 9:16
 
 **Lembar dipakai ulang:** Inggit Garnasih (1930-an) dari `bagian-2/KONSEP.md`, Soekarno (1920-an) dan Gerbang Sukamiskin dari `bagian-1/KONSEP.md`. Pakai gambar lembar yang sudah dibuat; prompt lengkapnya ada di berkas masing-masing.
 
-### Babak 1: Empat Tanda Tangan
+### Babak 1: Tiga Saksi
 
-**Adegan 1 · Narasi (0:00–0:10):** Satu surat, empat tanda tangan. Soekarno... Mohammad Hatta... Ki Hajar Dewantara... dan K.H. Mas Mansur.
+**Adegan 1 · Narasi (0:00–0:10):** Satu surat, tiga saksi. Mohammad Hatta... Ki Hajar Dewantara... dan K.H. Mas Mansur.
 
 ```
-Overhead close-up of a wooden desk in a room in Jakarta in January 1943, at midday. Foreground: the edge of a typed sheet of paper in old-style typewriting, the lines too small and blurred to read. Middle ground: a man's hand in a white shirt cuff and dark jacket sleeve signs at the bottom of the sheet with a dip pen; three other men's hands wait at the edges of the frame, one holding a second pen, one resting beside an inkwell, one with fingers lightly drumming on the wood; no faces are visible. Background: the polished desk surface, a glass inkwell, a blotter and the soft shadows of the men standing around the desk. Cool daylight from a side window falls across the paper, and the wet ink glints.
+Overhead close-up of a wooden desk in a room in Jakarta in January 1943, at midday. Foreground: the edge of a typed sheet of paper in old-style typewriting, the lines too small and blurred to read. Middle ground: a man's hand in a white shirt cuff and dark jacket sleeve signs at the bottom of the sheet with a dip pen, while a woman's hand in a plain cream kebaya sleeve rests beside the sheet holding a second pen, waiting her turn; three other men's hands in dark jacket sleeves wait at the edges of the frame, one resting beside an inkwell, one with fingers lightly drumming on the wood, one holding a third pen; no faces are visible. Background: the polished desk surface, a glass inkwell, a blotter and the soft shadows of the men standing around the desk. Cool daylight from a side window falls across the paper, and the wet ink glints.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of cream paper, black ink, cool grey-blue window light and warm wood brown, historically accurate 1943 office interior in Jakarta during the Japanese occupation.
 Avoid faces, readable writing on the paper, ballpoint pens, modern stationery, flags, extra or malformed hands and fingers, text, watermarks.
 
@@ -199,7 +199,7 @@ An 8-second clip: slow, continuous motion, with the key movement in the first 2 
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Adegan 2 · Narasi (0:10–0:17):** Tiga pendiri bangsa menjadi saksi. Bukan untuk kemerdekaan... tapi untuk sebuah perceraian.
+**Adegan 2 · Narasi (0:10–0:17):** Tiga pendiri bangsa. Bukan menyaksikan kemerdekaan... tapi sebuah perceraian.
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image, now in her mid-fifties.
@@ -211,7 +211,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 3 · Narasi (0:17–0:31):** Tanggalnya 29 Januari 1943. Di surat itu, Inggit Garnasih melepaskan suami yang ia dampingi hampir dua puluh tahun, dari penjara sampai pembuangan.
+**Adegan 3 · Narasi (0:17–0:31):** Menurut salinan surat itu, Soekarno dan Inggit menandatanganinya pada 29 Januari 1943. Inggit Garnasih melepaskan suami yang ia dampingi hampir dua puluh tahun, dari penjara sampai pembuangan.
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image, now in her mid-fifties.
@@ -225,7 +225,7 @@ Aspect ratio: 9:16
 
 ### Babak 2: Pilihan di Jakarta
 
-**Adegan 4 · Narasi (0:31–0:40):** Tahun 1942, Jepang membawa Soekarno pulang ke Jawa. Inggit ikut, seperti selama ini.
+**Adegan 4 · Narasi (0:31–0:40):** Tahun 1942, Jepang mengirim Soekarno pulang ke Jawa. Dalam kenangannya, Inggit ikut, seperti selama ini.
 
 ```
 Same character as the Soekarno (1920-an) reference image, now in his early forties, in a crumpled white suit and black velvet peci.
@@ -286,7 +286,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ### Babak 3: Pulang ke Bandung
 
-**Adegan 8 · Narasi (1:03–1:10):** Soekarno sendiri yang mengantarnya pulang ke Bandung, membongkar barang-barangnya... lalu berpamitan.
+**Adegan 8 · Narasi (1:03–1:10):** Kenang Soekarno, ia sendiri yang mengantar Inggit pulang ke Bandung, membongkar barang-barangnya... lalu berpamitan.
 
 ```
 Same character as the Soekarno (1920-an) reference image, now in his early forties, in a white shirt with rolled sleeves and black velvet peci.
@@ -299,13 +299,13 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 9 · Narasi (1:10–1:19):** Menurut penulis biografinya, Inggit tak pernah menuntut tunjangan yang dijanjikan. Ia hidup dari berjualan bedak racikannya sendiri.
+**Adegan 9 · Narasi (1:10–1:19):** Menurut penulis biografinya, Inggit tak pernah menuntut tunjangan yang dijanjikan. Ia kembali hidup sederhana di Bandung.
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image, now in her late fifties.
-Medium shot from slightly above in a simple kitchen in Bandung in the 1940s, at midday. Foreground: a row of small paper packets of face powder tied with string, and a fine bamboo sieve. Middle ground: Inggit Garnasih kneels at a low flat grinding stone, rolling a stone pestle over white powder with steady hands, her face calm and focused; one freshly folded packet rests beside the stone. No other people. Background: a woven bamboo wall, a wooden shelf with clay jars and a small window. Midday light from the window catches fine powder dust floating in the air.
-Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of cream, warm brown and soft white powder in midday light, historically accurate 1940s Sundanese home kitchen in Bandung.
-Avoid modern cosmetics packaging, plastic, brand labels, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
+Medium shot from slightly above in a simple kitchen in Bandung in the 1940s, at midday. Foreground: a woven bamboo rice basket half full of rice. Middle ground: Inggit Garnasih sits on a low wooden stool, winnowing rice on a round flat woven bamboo tray with steady hands, her face calm and focused, eyes on the grains. No other people. Background: a woven bamboo wall, a clay wood-fired stove, a wooden shelf with clay jars and a small window. Midday light from the window catches a few light husks drifting in the air.
+Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of cream, warm brown and pale straw in midday light, historically accurate 1940s Sundanese home kitchen in Bandung.
+Avoid plastic, metal pots with brand labels, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -315,7 +315,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Inggit Garnasih (1930-an) reference image, now in her late fifties.
-Close-up from above of a small wooden table in a simple house in Bandung in the 1940s, at night. Foreground: a few worn coins and a small stack of tied paper powder packets. Middle ground: Inggit Garnasih's hands, with fine wrinkles, count the coins slowly into a small cloth pouch; only her hands and the sleeves of her ochre kebaya are visible. Background: a folded, sealed letter lies untouched at the far corner of the table beside a small oil lamp. No other people. The oil lamp gives a small circle of warm yellow light, and the edges of the table fall into darkness.
+Close-up from above of a small wooden table in a simple house in Bandung in the 1940s, at night. Foreground: a few worn coins beside a small woven bamboo basket. Middle ground: Inggit Garnasih's hands, with fine wrinkles, count the coins slowly into a small cloth pouch; only her hands and the sleeves of her ochre kebaya are visible. Background: a folded, sealed letter lies untouched at the far corner of the table beside a small oil lamp. No other people. The oil lamp gives a small circle of warm yellow light, and the edges of the table fall into darkness.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of deep brown, brass and lamp yellow, one oil lamp as the only light source, historically accurate 1940s Sundanese home in Bandung.
 Avoid readable writing on the letter or coins, paper banknotes, faces, extra or malformed hands and fingers, text, watermarks.
 
@@ -350,7 +350,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 13 · Narasi (1:52–2:05):** Juni 1970, Soekarno wafat. Inggit yang renta datang ke Jakarta dan berbisik di sisinya: "Kus... ternyata Kus mendahului. Inggit mendoakanmu..."
+**Adegan 13 · Narasi (1:52–2:05):** Juni 1970, Soekarno wafat. Menurut penulis biografinya, Inggit yang renta datang ke Jakarta dan berkata di sisi jenazahnya: "Kus... ternyata Kus mendahului. Inggit mendoakanmu..."
 
 ```
 Same character as the Inggit Garnasih (masa tua) reference image, in her early eighties.
@@ -362,14 +362,14 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 14 · Narasi (2:05–2:14):** Februari 1980, Fatmawati datang ke rumah Inggit di Bandung untuk meminta maaf, diantar anak-anaknya.
+**Adegan 14 · Narasi (2:05–2:14):** Awal 1980, Fatmawati datang ke rumah Inggit di Bandung untuk meminta maaf.
 
 ```
 Same character as the Inggit Garnasih (masa tua) reference image, in her early nineties.
 Same building as the Rumah Inggit di Ciateul reference image.
-Wide shot at eye level in the front room of Inggit's house in Bandung in February 1980, at midday. Foreground: the back of an old wooden armchair. Middle ground: Fatmawati, a dignified Indonesian woman in her late fifties wearing a long white kerudung draped loosely over her head and shoulders, a pale long kebaya and a dark batik sarong, steps slowly into the room with her head bowed so that her face is not clearly visible. Two adults, a man and a woman in plain 1980 clothes, follow her, soft and indistinct in the bright doorway. Inggit Garnasih sits in the armchair and turns toward the visitor with a calm, attentive face. Fatmawati and her companions are different people from Inggit, with no floral kebaya and no cream shawl. Background: the bright open door and a white wall. Daylight streams in from the doorway.
+Wide shot at eye level in the front room of Inggit's house in Bandung in early 1980, at midday. Foreground: the back of an old wooden armchair. Middle ground: Fatmawati, a dignified Indonesian woman in her late fifties wearing a long white kerudung draped loosely over her head and shoulders, a pale long kebaya and a dark batik sarong, steps slowly into the room with her head bowed so that her face is not clearly visible. Inggit Garnasih sits in the armchair and turns toward the visitor with a calm, attentive face. Fatmawati is a different person from Inggit, with no floral kebaya and no cream shawl. Background: the bright open door and a white wall. Daylight streams in from the doorway.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of warm cream, white and soft wood brown in bright daylight, historically accurate 1980 Bandung home interior.
-Avoid a clear face on Fatmawati or the companions, kneeling, television, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
+Avoid a clear face on Fatmawati, other people, kneeling, television, characters looking at the camera, extra or malformed hands and fingers, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -379,7 +379,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Inggit Garnasih (masa tua) reference image, in her early nineties.
-Close-up in the front room of Inggit's house in Bandung in February 1980, at midday. Foreground: the shoulder of a visitor in a long white kerudung, her face hidden against Inggit's shoulder. Middle ground: Inggit Garnasih, seated, embraces the visitor and gently strokes the back of her covered head with one wrinkled hand; Inggit's eyes are wet and soft, with a faint, forgiving smile. Both women are seated side by side. Background: a softly blurred white wall and a wooden casement window. Warm side light from the window wraps around them.
+Close-up in the front room of Inggit's house in Bandung in early 1980, at midday. Foreground: the shoulder of a visitor in a long white kerudung, her face hidden against Inggit's shoulder. Middle ground: Inggit Garnasih, seated, embraces the visitor and gently strokes the back of her covered head with one wrinkled hand; Inggit's eyes are wet and soft, with a faint, forgiving smile. Both women are seated side by side. Background: a softly blurred white wall and a wooden casement window. Warm side light from the window wraps around them.
 Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, palette of white, warm cream and soft amber, historically accurate 1980 Bandung home interior.
 Avoid the visitor's face, kneeling, other people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, text, watermarks.
 
@@ -401,7 +401,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Adegan 17 · Narasi (2:32–2:43):** Namanya kini jadi nama jalan, rumahnya cagar budaya. Tapi gelar pahlawan nasional... yang diusulkan sejak 2009, belum juga ia terima.
+**Adegan 17 · Narasi (2:32–2:43):** Namanya kini jadi nama jalan, rumahnya cagar budaya. Tapi gelar pahlawan nasional... yang sudah berkali-kali diusulkan, belum juga ia terima.
 
 ```
 Same building as the Rumah Inggit di Ciateul reference image.
@@ -446,7 +446,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 Pakai voice yang sama dengan Part 1 dan 2 (keputusan seri).
 
-- Babak 1 (hook): berbisik di "Satu surat, empat tanda tangan", lalu menyebut empat nama satu per satu dengan jeda; "sebuah perceraian" jatuh pelan.
+- Babak 1 (hook): berbisik di "Satu surat, tiga saksi", lalu menyebut tiga nama satu per satu dengan jeda; "sebuah perceraian" jatuh pelan.
 - Babak 2 (latar dan ketegangan): datar dan lelah di adegan 4; menahan di adegan 5–6; adegan 7 berbisik, hening, lalu kutipan "Aku minta cerai" dibaca tegas dan pendek.
 - Babak 3 (akibat): pelan dan getir di adegan 8; adegan 9 tegas lalu hangat; kutipan adegan 10 dibaca tegas dan hangat, seperti suara Inggit sendiri; adegan 11 naik di "memproklamasikan kemerdekaan", lalu jatuh pelan di "tak ada di sana".
 - Babak 4 (tiga pertemuan): tenang dan berwibawa di adegan 12; adegan 13 berbisik, nyaris pecah; adegan 14–15 lembut dan hangat.
@@ -455,22 +455,22 @@ Pakai voice yang sama dengan Part 1 dan 2 (keputusan seri).
 
 ### Narasi lengkap (ElevenLabs)
 
-**Babak 1: Empat Tanda Tangan**
+**Babak 1: Tiga Saksi**
 
 ```
-[whispers] Satu surat, empat tanda tangan. [serious] Soekarno... Mohammad Hatta... Ki Hajar Dewantara... dan K.H. Mas Mansur...
+[whispers] Satu surat, tiga saksi. [serious] Mohammad Hatta... Ki Hajar Dewantara... dan K.H. Mas Mansur...
 
-[tense] Tiga pendiri bangsa menjadi saksi. [whispers] Bukan untuk kemerdekaan... tapi untuk sebuah perceraian...
+[tense] Tiga pendiri bangsa. [whispers] Bukan menyaksikan kemerdekaan... tapi sebuah perceraian...
 
-[serious] Tanggalnya 29 Januari 1943. [calm] Di surat itu, Inggit Garnasih melepaskan suami yang ia dampingi hampir dua puluh tahun, dari penjara sampai pembuangan...
+[serious] Menurut salinan surat itu, Soekarno dan Inggit menandatanganinya pada 29 Januari 1943. [calm] Inggit Garnasih melepaskan suami yang ia dampingi hampir dua puluh tahun, dari penjara sampai pembuangan...
 ```
 
-Karakter: ±420 (hitungan manual)
+Karakter: 420
 
 **Babak 2: Pilihan di Jakarta**
 
 ```
-[calm] Tahun 1942, Jepang membawa Soekarno pulang ke Jawa. [serious] Inggit ikut, seperti selama ini...
+[calm] Tahun 1942, Jepang mengirim Soekarno pulang ke Jawa. [serious] Dalam kenangannya, Inggit ikut, seperti selama ini...
 
 [serious] Di Jakarta, keretakan itu memuncak. [calm] Soekarno ingin anak... dan ingin menikahi Fatmawati...
 
@@ -479,49 +479,49 @@ Karakter: ±420 (hitungan manual)
 [whispers] Inggit menolak dimadu. [serious] Jawabnya, kenang Soekarno, singkat: "Aku minta cerai."...
 ```
 
-Karakter: ±440 (hitungan manual)
+Karakter: 438
 
 **Babak 3: Pulang ke Bandung**
 
 ```
-[sad] Soekarno sendiri yang mengantarnya pulang ke Bandung, membongkar barang-barangnya... lalu berpamitan...
+[sad] Kenang Soekarno, ia sendiri yang mengantar Inggit pulang ke Bandung, membongkar barang-barangnya... lalu berpamitan...
 
-[serious] Menurut penulis biografinya, Inggit tak pernah menuntut tunjangan yang dijanjikan. [calm] Ia hidup dari berjualan bedak racikannya sendiri...
+[serious] Menurut penulis biografinya, Inggit tak pernah menuntut tunjangan yang dijanjikan. [calm] Ia kembali hidup sederhana di Bandung...
 
 [serious] Kepada seorang wartawan, Inggit pernah berkata: [calm] "Inggit tidak mau seperti kucing, diberi makan lantas tidur. Kita mesti bekerja."...
 
 [tense] 17 Agustus 1945, Soekarno memproklamasikan kemerdekaan. [sad] Perempuan yang mengantarnya sampai ke gerbang... tak ada di sana...
 ```
 
-Karakter: ±520 (hitungan manual)
+Karakter: 556
 
 **Babak 4: Tiga Pertemuan**
 
 ```
 [calm] Tahun 1960, Presiden Soekarno datang ke rumah Inggit di Bandung. [serious] Menurut keluarganya, Inggit hanya berpesan: jangan lupakan rakyat...
 
-[sad] Juni 1970, Soekarno wafat. [whispers] Inggit yang renta datang ke Jakarta dan berbisik di sisinya: "Kus... ternyata Kus mendahului. Inggit mendoakanmu..."
+[sad] Juni 1970, Soekarno wafat. [whispers] Menurut penulis biografinya, Inggit yang renta datang ke Jakarta dan berkata di sisi jenazahnya: "Kus... ternyata Kus mendahului. Inggit mendoakanmu..."
 
-[calm] Februari 1980, Fatmawati datang ke rumah Inggit di Bandung untuk meminta maaf, diantar anak-anaknya...
+[calm] Awal 1980, Fatmawati datang ke rumah Inggit di Bandung untuk meminta maaf...
 
 [whispers] Menurut biografi Fatmawati, Inggit memeluknya dan berkata: [calm] "Seorang ibu adalah lautan maaf."...
 ```
 
-Karakter: ±560 (hitungan manual)
+Karakter: 548
 
 **Babak 5: Gerbang**
 
 ```
 [sad] Inggit hidup empat tahun lagi... [serious] dan wafat di Bandung tahun 1984, dalam usia 96 tahun...
 
-[serious] Namanya kini jadi nama jalan, rumahnya cagar budaya. [tense] Tapi gelar pahlawan nasional... yang diusulkan sejak 2009, belum juga ia terima...
+[serious] Namanya kini jadi nama jalan, rumahnya cagar budaya. [tense] Tapi gelar pahlawan nasional... yang sudah berkali-kali diusulkan, belum juga ia terima...
 
 [calm] Ia mengantar Soekarno sampai ke gerbang kemerdekaan... [whispers] lalu memilih pergi, dengan kepala tegak...
 ```
 
-Karakter: ±380 (hitungan manual)
+Karakter: 384
 
-Jumlah karakter dihitung manual karena skrip tidak tersedia di sesi ini; pov-produksi menghitung ulang.
+Jumlah karakter dihitung skrip (v3).
 
 ### Musik (Suno)
 
@@ -587,7 +587,7 @@ Volume SFX di bawah narasi. Tidak ada bunyi tembakan atau benturan; adegan 7 tan
 
 - Subtitle adegan 13 menampilkan kutipan asli berbahasa Sunda dengan terjemahan narasi di bawahnya; teks layar adegan 15 "Indung mah lautan hampura" adalah kutipan asli dari kalimat yang dibacakan dalam terjemahan.
 - Teks layar ditulis dengan EYD sekarang.
-- Kata kunci subtitle: Inggit Garnasih, Soekarno, Mohammad Hatta, Ki Hajar Dewantara, K.H. Mas Mansur, 29 Januari 1943, Fatmawati, Bandung, 17 Agustus 1945, 1960, 1970, 1980, 13 April 1984, pahlawan nasional.
+- Kata kunci subtitle: Inggit Garnasih, Soekarno, Mohammad Hatta, Ki Hajar Dewantara, K.H. Mas Mansur, 29 Januari 1943, Fatmawati, Bandung, 17 Agustus 1945, 1960, 1970, 1980, 1984, pahlawan nasional.
 - Teks layar adegan 1 "Part 3 · Gerbang yang Tak Ia Masuki" tampil di awal sebagai penanda seri.
 
 ## Kartu Ulikan
@@ -607,9 +607,9 @@ Alternatif judul: Inggit Memilih Cerai daripada Dimadu Soekarno (Part 3) / Gerba
 Judul sengaja tidak menyebut perceraian agar kejutan di adegan 2 tetap utuh (revisi v2).
 
 ```
-Satu surat, empat tanda tangan: Soekarno, Hatta, Ki Hajar Dewantara, Mas Mansur. Surat apa?
+Satu surat, tiga saksi: Hatta, Ki Hajar Dewantara, Mas Mansur. Surat apa?
 
-Jakarta dan Bandung, 1942–1984. Ditawari tetap menjadi istri pertama, Inggit Garnasih menolak dimadu, pulang ke Bandung, hidup dari berjualan bedak, lalu memaafkan Soekarno dan Fatmawati.
+Jakarta dan Bandung, 1942–1984. Ditawari tetap menjadi istri pertama, Inggit Garnasih menolak dimadu, pulang ke Bandung dan hidup sederhana, lalu memaafkan Soekarno dan Fatmawati.
 
 Bagian mana dari kisah Inggit yang paling membekas buatmu?
 
@@ -639,7 +639,7 @@ Dituturkan ulang dari sumber sejarah; ilustrasi adalah rekonstruksi. Sumber utam
 Tingkat sama dengan Part 1 dan 2: A primer, B kajian, C lembaga atau kronik bereditor, D media populer (petunjuk saja). Media yang mengutip sumber primer atau kajian ditandai "lewat media".
 
 Sumber utama yang dibuka:
-- **Adams**: Soekarno dan Cindy Adams, *Bung Karno Penjambung Lidah Rakjat Indonesia* (edisi Indonesia; PDF di luk.staff.ugm.ac.id), hlm. 82, 98–108. Tingkat A.
+- **Adams**: Soekarno dan Cindy Adams, *Bung Karno Penjambung Lidah Rakjat Indonesia* (edisi Indonesia; PDF di luk.staff.ugm.ac.id, nomor halaman sesuai header "Halaman N"), hlm. 46, 82, 97–108. Tingkat A.
 - **Jawa Pos/Nuryanti**: "Inggit Garnasih, Ratu dalam Hidup Soekarno", naskah Reni Nuryanti (penulis *Biografi Inggit Garnasih: Perempuan dalam Hidup Sukarno*, 2007), Jawa Pos 27 September 2020. Tingkat B lewat media.
 - **JPNN 2010**: "Ada Tanda Tangan Empat Pejuang, Ditawar Rp 2 Miliar", Iman Herdi (Radar Bandung), 2 September 2010; kesaksian cucu angkat Inggit, Tito Zeni Asmarahadi, yang menyimpan surat cerai. Tingkat A lewat media (kesaksian pemegang dokumen).
 - **Detik 2020**: "Sosok Inggit Garnasih, Perempuan yang Surat Cerainya dengan Soekarno Viral", 24 September 2020. Tingkat D.
@@ -651,53 +651,61 @@ Sumber utama yang dibuka:
 - **BandungBergerak 2024**: "Menggantung Gelar Pahlawan Nasional untuk Inggit Garnasih", Muhammad Akmal Firmansyah, 19 Februari 2024; mengutip Dinas Sosial Jawa Barat dan surat Kemensos 11 Januari 2024. Tingkat C lewat media.
 - **PR 2026**: "Dua Tokoh dari Jawa Barat Dianugrahi Gelar Pahlawan Nasional pada 2026", Pikiran Rakyat, November 2026; mengutip pejabat Pemprov Jabar. Tingkat C lewat media.
 - **Safitri & Musa 2025**: seperti Part 2. Tingkat B.
+- **iNews 2020**: "Heboh Surat Cerai Soekarno dan Inggit Garnasih Dijual di Medsos", 24 September 2020; memuat transkripsi surat perjanjian cerai dari foto dokumen. Tingkat A lewat media.
+- **Nirdi 2017**: Novrin Putri Nirdi, skripsi "Ratu Tahta Mahkota: Inggit Garnasih dalam Panggung Politik Indonesia Tahun 1923-1943", Universitas Diponegoro. Tingkat B.
+- **Yunita UPI 2015**: skripsi "Pengembangan Rumah Bersejarah Inggit Garnasih", Universitas Pendidikan Indonesia, Bab 1. Tingkat B.
+- **Atrat**: Suciati, Agus Sachari, Kahfiati Kahdar, "Karakter Visual Busana Kebaya Inggit Garnasih", jurnal *Atrat* (ISBI Bandung). Tingkat B.
+- **Oltmans**: Willem Oltmans, *Den vaderland getrouwe. Uit het dagboek van een journalist* (1973), catatan 21–22 Juni 1970, DBNL. Tingkat A.
 - **Mahbub/PR**: wawancara Mahbub Djunaidi dengan Inggit, 27 September 1980 (dalam *Humor Jurnalistik*), dikutip Pikiran Rakyat Koran, "Inggit Garnasih, Perempuan di Balik Perjuangan Kemerdekaan Soekarno", November 2026. Tingkat A lewat media.
 
 | # | Klaim | Adegan | Status | Sumber 1 (tingkat) | Sumber 2 (tingkat) | Bukti dari sumber | Catatan |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Surat cerai Soekarno–Inggit ditandatangani empat orang: Soekarno, Hatta, Ki Hajar Dewantara, K.H. Mas Mansur | 1 | Terverifikasi | JPNN 2010 (A lewat media): "ditandatangani empat tokoh pejuang kemerdekaan. Mereka adalah ... Mohammad Hatta, Ki Hajar Dewantara, KH Mas Mansur, dan Soekarno" | Detik 2020 (D): unggahan yang memperlihatkan dokumen, saksinya "Bung Hatta, Ki Hadjar Dewantara & KH. Mas Mansoer" | Jawa Pos/Nuryanti (B lewat media): surat cerai ditandatangani Hatta, Mas Mansyur, Ki Hajar, dan Soekarno | - |
-| 2 | Hatta, Ki Hajar, dan Mas Mansur adalah saksi | 2 | Terverifikasi | JPNN 2010 (A lewat media): "Hatta, Ki Hajar, dan Mas Mansur saat itu menjadi saksi perceraian" | Detik 2020 (D) | - | "Pendiri bangsa" adalah sebutan narator; ketiganya tokoh pergerakan nasional dan Empat Serangkai Putera bersama Soekarno |
-| 3 | Tanggal surat: 29 Januari 1943 | 3 | Terverifikasi | JPNN 2010 (A lewat media): tertulis "tanggal 29 bulan 1 tahun 2603" (tahun Jepang 2603 = 1943) | Detik 2020 (D): "resmi bercerai pada 29 Januari 1943"; Wikipedia EN (petunjuk, Yasmin 2020) | - | Tito menyebut 2603 sama dengan 1942; itu keliru hitung (tahun Kōki 2603 = 1943). Tirto menulis "pertengahan 1943" |
+| 1 | Surat perjanjian cerai ditandatangani Soekarno dan Inggit | 1, 3 | 1 sumber | Salinan surat (A lewat media; iNews, "Heboh Surat Cerai Soekarno dan Inggit Garnasih Dijual di Medsos", 24 September 2020): "ditandatangani oleh Ir Soekarno dan Inggit Garnasih dan disaksikan Drs Mohammad Hatta, Kihadjar Dewantara dan KH Mas Mansoer" | Jawa Pos/Nuryanti (B lewat media): menyebut Hatta, Mas Mansyur, Ki Hajar, dan Soekarno; Inggit tidak disebut | - | v3: dulu "empat tanda tangan". Transkripsi surat menunjukkan Inggit ikut menandatangani, jadi hook diubah menjadi "tiga saksi" dan penanda "Menurut salinan surat itu" di adegan 3. JPNN 2010 dibuka ulang 13 Des: tidak menyebut nama penanda tangan. Dokumen asli belum dibuka; kemungkinan dimuat Intisari Maret 1984 |
+| 2 | Hatta, Ki Hajar Dewantara, dan K.H. Mas Mansur adalah saksi | 1, 2 | 1 sumber | Salinan surat (A lewat media; iNews, "Heboh Surat Cerai Soekarno dan Inggit Garnasih Dijual di Medsos", 24 September 2020) | Detik 2020 (D): saksi "Bung Hatta, Ki Hadjar Dewantara & KH. Mas Mansoer" | "disaksikan Drs Mohammad Hatta, Kihadjar Dewantara dan KH Mas Mansoer" | Hook memakai klaim 1 sumber dengan persetujuan Rafi (13 Des 2026); penanda di adegan 3. "Pendiri bangsa" adalah sebutan narator; ketiganya tokoh Empat Serangkai Putera bersama Soekarno |
+| 3 | Tanggal surat: 29 Januari 1943 | 3 | 1 sumber | Salinan surat (A lewat media; iNews, "Heboh Surat Cerai Soekarno dan Inggit Garnasih Dijual di Medsos", 24 September 2020): "diboeat di Djakarta, pada Djoemat tanggal 29 Boelan I tahun 2603" | Detik 2020 (D): "resmi bercerai pada 29 Januari 1943" | Tahun Kōki 2603 = 1943; 29 Januari 1943 jatuh pada hari Jumat, cocok dengan "Djoemat" | Penanda "Menurut salinan surat itu". HaiBunda menulis 29 Februari 1942, tanggal yang tidak ada |
 | 4 | Pernikahan berlangsung hampir dua puluh tahun | 3 | Terverifikasi | Part 1: menikah 24 Maret 1923 (Adams; Detik 2020) | Tirto 2020 (D): "Setelah hampir 20 tahun bersama" | - | 1923–1943 |
-| 5 | Tahun 1942 Jepang membawa Soekarno pulang ke Jawa; Inggit ikut | 4 | Terverifikasi | Adams hlm. 97–99 (A): perintah militer memberangkatkan Soekarno; perahu motor berisi "Inggit dan aku sendiri, Sukarti, Riwu" | Tirto 2020 (D): "Sukarno dibebaskan dan dikirim ke Jakarta" | - | Detail empat hari di laut dan tiba di Pasar Ikan (Adams hlm. 99–100) hanya untuk visual |
+| 5 | Tahun 1942 Jepang membawa Soekarno pulang ke Jawa; Inggit ikut | 4 | 1 sumber | Adams hlm. 97–99 (A): perintah militer memberangkatkan Soekarno dengan perahu motor berisi "Inggit dan aku sendiri, Sukarti, Riwu", setelah lima setengah bulan menunggu di Sumatra | Tirto 2020 (D): "Sukarno dibebaskan dan dikirim ke Jakarta" | - | v3: penanda "Dalam kenangannya" ditambahkan; "membawa" diganti "mengirim" sesuai Adams (perintah militer memberangkatkan Soekarno dengan perahu Jepang). Detail empat hari di laut dan tiba di Pasar Ikan (Adams hlm. 99–100) hanya untuk visual |
 | 6 | Di Jakarta keretakan memuncak | 5 | 1 sumber | Adams hlm. 108 (A): "Hubungan Inggit denganku tidak baik", pertengkaran makin sering | Tirto 2020 (D): permintaan menikahi Fatmawati diajukan di Jakarta | - | Penanda tidak perlu karena pernyataan umum; Tirto mendukung latarnya |
 | 7 | Soekarno ingin anak | 5 | Terverifikasi | Adams hlm. 79, 82 (A) | Naredi dkk. 2020 hlm. 99 (B, Part 2) | Detik 2020 (D) | - |
 | 8 | Soekarno ingin menikahi Fatmawati | 5 | Terverifikasi | Adams hlm. 82, 108 (A) | Legge 1972 hlm. 142 (B, lewat Wikipedia EN): meminta izin mengambil Fatmawati sebagai istri kedua | Tirto 2020; Detik 2020 (D) | Waktu permintaan diperdebatkan (Bengkulu atau Jakarta); narasi tidak menyebut kapan |
 | 9 | Ia berjanji Inggit tetap istri pertama dengan segala kehormatannya | 6 | 1 sumber | Adams (A), dikutip Tirto 2020 dari edisi 1965: "engkau tetap sebagai istri yang pertama ... memegang segala kehormatan" | Detik 2020 (D): "berjanji menjadikan Inggit sebagai first lady" | - | Penanda "Kenang Soekarno" |
 | 10 | Inggit menolak dimadu | 7 | Terverifikasi | Adams hlm. 82 (A) | Jawa Pos/Nuryanti (B lewat media): menolak poligami, "sangat tabu" | Detik 2020; Merdeka 2013 (D) | Inti sudut "pilihan, bukan nasib" |
 | 11 | Kutipan: "Aku minta cerai." | 7 | 1 sumber | Adams hlm. 82 (A): "Aku tidak bisa menerima isteri kedua. Aku minta tjerai." | - | - | Penanda "kenang Soekarno"; dipotong pada kalimat kedua |
-| 12 | Soekarno sendiri mengantar Inggit ke Bandung, membongkar barangnya, lalu berpamitan | 8 | Terverifikasi | Adams hlm. 108 (A): "aku mengiringkan Inggit ke Bandung, membongkar barang-barangnja ... lalu aku mengutjapkan selamat tinggal" | Detik 2020 (D): Inggit "meminta untuk dipulangkan ke Bandung"; Merdeka 2013 (D) | - | Bagian "sendiri yang mengantar" hanya Adams; dibiarkan tanpa penanda karena pulang ke Bandung didukung banyak sumber |
+| 12 | Soekarno sendiri mengantar Inggit ke Bandung, membongkar barangnya, lalu berpamitan | 8 | 1 sumber | Adams hlm. 108 (A): "aku mengiringkan Inggit ke Bandung, membongkar barang-barangnja ... lalu aku mengutjapkan selamat tinggal kepadanja" | Detik 2020 (D): Inggit "meminta untuk dipulangkan ke Bandung" | - | 13 Des: dicek langsung ke teks. v3: penanda "Kenang Soekarno" ditambahkan karena tidak ada sumber kedua |
 | 13 | Inggit menumpang di rumah kawan lama | (tidak dipakai, v2) | 1 sumber | Merdeka 2022 (D), mengutip *Kuantar ke Gerbang*: "Diantar ke rumah Haji Anda, di Jl. Lengkong Besar. Dia teman baik saya" | - | - | Kutipan dari roman biografi; dipakai tanpa nama dan tanpa kutipan langsung. Kandidat dibuang bila sumber kedua tak ditemukan |
-| 14 | Inggit hidup dari berjualan bedak racikannya sendiri | 9 | Terverifikasi | Merdeka 2013 (D): "hidup sederhana dengan menjual kosmetik buatan sendiri"; Merdeka 2022 (D): bedak saripohatji | BandungBergerak 2024 (D): berjualan bedak dan jamu | JPNN 2010 (A lewat media): batu pipisan peninggalan Inggit untuk membuat bedak | Tiga sumber media yang saling cocok plus benda peninggalan |
+| 14 | Inggit hidup dari berjualan bedak racikannya sendiri setelah bercerai | (tidak dipakai, v3) | Diperbaiki | Adams hlm. 46 (A): di masa PNI, "Inggit mentjari penghasilan dengan mendjual bedak dan bahan ketjantikan jang dibuatnja sendiri didapur kami" | Nirdi hlm. 4–5 (B): di masa PNI Inggit menerima pondokan, menjahit, dan membuat bedak dingin, lulur, dan beras kencur | - | Bedak tercatat di masa 1920-an, bukan setelah cerai; untuk masa setelah cerai hanya media (Merdeka 2013, D). Adegan 9 diganti "kembali hidup sederhana di Bandung". Kandidat untuk Part 1 bila direvisi |
 | 15 | Inggit tak pernah menuntut tunjangan yang dijanjikan | 9 | 1 sumber | Jawa Pos/Nuryanti (B lewat media): Soekarno wajib memberi uang dan harta, tetapi "Inggit tidak pernah menuntut" | Detik 2020 (D): perjanjian "jaminan hidup dan tunjangan" | - | Penanda "Menurut penulis biografinya" |
 | 16 | 17 Agustus 1945 Soekarno memproklamasikan kemerdekaan | 11 | Terverifikasi | Pengetahuan umum terdokumentasi | Tirto 2020 (D) | - | - |
-| 17 | Inggit tidak ada di sana (sudah bercerai dan tinggal di Bandung) | 11 | Terverifikasi | Tirto 2020 (D): berpisah dua tahun sebelum Soekarno menjadi presiden; "Inggit tetap sendiri dan masih tinggal di Bandung" | Safitri & Musa 2025 (B): Fatmawati menikah dengan Soekarno Juni 1943 | Wikipedia EN (petunjuk): Inggit tinggal di Bandung sampai wafat | "Mengantarnya sampai ke gerbang" adalah kiasan narator (lihat #31) |
+| 17 | Inggit tidak ada di sana (sudah bercerai dan tinggal di Bandung) | 11 | Terverifikasi | Safitri & Musa 2025 (B): Fatmawati menikah dengan Soekarno Juni 1943 | Nirdi hlm. 16 (B): Inggit "hanya mengantarnya hingga gerbang istana" dan memilih bercerai | Tirto 2020 (D): "Inggit tetap sendiri dan masih tinggal di Bandung" | Disimpulkan dari perceraian 1943; tidak ada sumber yang mencatat Inggit di Pegangsaan. "Mengantarnya sampai ke gerbang" adalah kiasan narator (lihat #31) |
 | 18 | Tahun 1960 Presiden Soekarno datang ke rumah Inggit di Bandung | 12 | Terverifikasi | Merdeka 2013 (A lewat media, pengantar Tito Zeni Asmara Hadi): "Soekarno mengunjungi Inggit tahun 1960" | Jawa Pos/Nuryanti (B lewat media): Soekarno menjenguk pada 1960, percakapan terakhir mereka | Tirto 2020 (D): "Sukarno mendatangi rumah Inggit di Bandung" pada 1960 | - |
 | 19 | Inggit berpesan: jangan lupakan rakyat | 12 | 1 sumber | Merdeka 2013 (A lewat media): "Kus, ini baju pemberian rakyat. Kus harus ingat dan harus bisa menjaganya. Jangan sampai melupakan mereka" | Tirto 2020 (D): versi lain, "Pimpinlah negara dengan baik, seperti cita-cita kita dahulu" | - | Versi kutipan berbeda, jadi diparafrasakan dengan penanda "Menurut keluarganya" |
-| 20 | Juni 1970 Soekarno wafat | 13 | Terverifikasi | Tirto 2020 (D): 21 Juni 1970 | Merdeka 2013 (D) | Kompas TV (D) | Pengetahuan umum terdokumentasi |
-| 21 | Inggit yang renta datang ke Jakarta melihat jenazahnya | 13 | Terverifikasi | Jawa Pos/Nuryanti (B lewat media): Inggit yang sudah renta datang ke Jakarta untuk melihat jenazah Soekarno (parafrasa) | Tirto 2020 (D): ke Wisma Yaso | Merdeka 2013 (D) | Nama Wisma Yaso hanya teks layar bila 2B memutuskan; kini cukup "Jakarta" |
-| 22 | Kutipan: "Kus... ternyata Kus mendahului. Inggit mendoakanmu..." | 13 | Terverifikasi | Jawa Pos/Nuryanti (B lewat media): "Ngkus, geuning Ngkus teh miheulaan, ku Nggit didoakeun…" | Merdeka 2013 (D): "Kus, gening kus teh miheulaan, ku Inggit didoakeun..." | Tirto 2020 (D): "Kus, kiranya Kus mendahului, Inggit doakan..." | Terjemahan Indonesia; aslinya Sunda di subtitle (2B) |
-| 23 | Februari 1980 Fatmawati datang ke rumah Inggit di Bandung untuk meminta maaf | 14 | Terverifikasi | Detik 2013 (B lewat media, Nugroho): Ali Sadikin menemui Inggit 7 Februari 1980; Fatmawati datang ke Jalan Ciateul 8 | Tirto 2020 (D): Fatmawati menemui Inggit dengan mediasi Ali Sadikin | - | Tirto menulis 7 Februari 1984; mustahil karena Fatmawati wafat 14 Mei 1980. Dipakai 1980 |
-| 24 | Fatmawati diantar anak-anaknya | 14 | 1 sumber | Detik 2023 (D): ditemani Megawati dan Guntur | - | - | Penulis sama dengan Detik 2013; nama anak tidak disebut di narasi |
-| 25 | Inggit memeluk dan berkata: "Seorang ibu adalah lautan maaf" | 15 | 1 sumber | Detik 2013 (B lewat media, Nugroho): "Indung mah lautan hampura (seorang ibu adalah lautan maaf)", sambil memeluk dan mengelus kepala Fatmawati | Detik 2023 (D, penulis sama) | - | Penanda "Menurut biografi Fatmawati". Adegan Fatmawati bersimpuh dan mencium kaki tidak dipakai (Hindari) |
+| 20 | Juni 1970 Soekarno wafat | 13 | Terverifikasi | Willem Oltmans, *Den vaderland getrouwe* (1973), catatan harian 21 dan 22 Juni 1970 (A, DBNL): "Sukarno, die stierf op 21 juni 1970" | Kompas 22 Juni 1970 (A lewat Antara): dinyatakan wafat pukul 07.00 di RSPAD | - | 13 Des: dua sumber primer. Tirto menulis pukul 07.07; jam tidak disebut di narasi |
+| 21 | Inggit yang renta datang ke Jakarta melihat jenazahnya | 13 | 1 sumber | Jawa Pos/Nuryanti (B lewat media): Inggit yang sudah renta datang ke Jakarta untuk melihat jenazah Soekarno | Tirto 2020 (D): ke Wisma Yaso | - | v3: diturunkan dari Terverifikasi; Oltmans (A) mencatat jenazah dibawa ke Wisma Yaso tetapi tidak menyebut Inggit. Penanda "Menurut penulis biografinya" ditambahkan. "Berbisik" diganti "berkata di sisi jenazahnya" karena sumber tidak menyebut berbisik |
+| 22 | Kutipan: "Kus... ternyata Kus mendahului. Inggit mendoakanmu..." | 13 | 1 sumber | Jawa Pos/Nuryanti (B lewat media): "Ngkus, geuning Ngkus teh miheulaan, ku Nggit didoakeun…" | Merdeka 2013 (D): "Kus, gening kus teh miheulaan, ku Inggit didoakeun..." | Tirto 2020 (D): "Kus, kiranya Kus mendahului, Inggit doakan..." | v3: diturunkan dari Terverifikasi; penanda "Menurut penulis biografinya". Ejaan berbeda antarsumber; subtitle memakai ejaan Nuryanti. Cek ke buku Nuryanti bila tersedia |
+| 23 | Awal 1980 Fatmawati datang ke rumah Inggit di Bandung untuk meminta maaf | 14 | 1 sumber | Detik 2013 (B lewat media, Nugroho): Ali Sadikin menemui Inggit 7 Februari 1980 untuk menjajaki pertemuan; Fatmawati datang ke Jalan Ciateul 8; Fatmawati wafat 14 Mei 1980 | Detik 2023 (D, penulis sama): Februari 1980 | - | v3: "Februari" menjadi "awal 1980", karena 7 Februari adalah tanggal Ali Sadikin menjajaki, bukan tanggal kunjungan. Kunjungan jatuh antara 7 Februari dan 14 Mei 1980. HaiBunda dan Tirto menulis 1984; mustahil |
+| 24 | Fatmawati diantar anak-anaknya | (tidak dipakai, v3) | Tidak ditemukan | Detik 2023 (D): ditemani Megawati dan Guntur | HaiBunda 2023 (D): "bersama putra dan putrinya" | - | Detik 2013 tidak menyebut pengiring. Dihapus dari narasi dan visual |
+| 25 | Inggit memeluk dan berkata: "Seorang ibu adalah lautan maaf" | 15 | 1 sumber | Detik 2013 (B lewat media, Nugroho): "Indung mah lautan hampura (seorang ibu adalah lautan maaf)"; Inggit "membalas sambil memeluk dan mengelus kepala Fatmawati" | HaiBunda 2023 (D): "Mereka saling berpelukan" | - | Penanda "Menurut biografi Fatmawati". Adegan Fatmawati bersimpuh dan mencium kaki tidak dipakai (Hindari) |
 | 26 | Tiga bulan kemudian Fatmawati wafat | (tidak dipakai, v2) | Terverifikasi | Detik 2013 (B lewat media): wafat 14 Mei 1980 | Wikipedia EN Fatmawati (petunjuk) | - | Februari ke Mei ≈ tiga bulan |
-| 27 | Inggit wafat di Bandung, 13 April 1984, usia 96 tahun | 16 | Terverifikasi | Tirto 2020 (D) | BandungBergerak 2024 (D) | Merdeka 2013; Detik 2020 (D); Wikipedia EN (Tempo 1984) | Lahir 17 Februari 1888, jadi 96 tahun. Lokasi makam berbeda sebutan (TPU Caringin, Babakan Ciparay, Porib), jadi tidak disebut |
-| 28 | Namanya kini jadi nama jalan | 17 | Terverifikasi | Detik 2023 (D): nama jalan diganti November 2017 | Wikipedia EN (petunjuk, Yasmin 2020) | JPNN 2010 (D): keterangan foto "Jalan Inggit Garnasih" | - |
-| 29 | Rumahnya cagar budaya | 17 | Terverifikasi | Detik 2023 (D): ditetapkan Pemprov Jabar 23 Desember 2010 | Part 1: Metro TV dan Koran Jakarta 2025 (D) | - | Peringkat tidak disebut di narasi |
-| 30 | Gelar pahlawan nasional diusulkan sejak 2009 dan belum diterima (per Desember 2026) | 17 | Terverifikasi | BandungBergerak 2024 (C lewat media): usulan 2009, 2012, 2023; surat Kemensos 11 Januari 2024 belum memenuhi syarat | PR 2026 (C lewat media): Inggit masih "berproses", tidak termasuk penerima 10 November 2026 | RMOL April 2026 (D): GMNI mendesak | - |
+| 27 | Inggit wafat di Bandung tahun 1984, usia 96 tahun | 16 | 1 sumber | Suciati, Sachari, Kahdar, "Karakter Visual Busana Kebaya Inggit Garnasih", *Atrat* (ISBI), hlm. 88 (B): lahir 17 Februari 1888 di Kamasan, Banjaran | Tirto 2020; Detik 2020 (D): wafat 13 April 1984 | - | v3: teks layar "13 April 1984" diganti "Bandung · 1984" karena tanggal wafat hanya dari media. Judul kajian Unpad (Lubis dkk.) memakai "1888–1984" tetapi isinya belum dibuka. Nirdi (B) mengutip akta nikah 1923 yang menulis usia Inggit 33 tahun, sehingga tahun lahir sedikit diperdebatkan; narasi tetap memakai 96 |
+| 28 | Namanya kini jadi nama jalan | 17 | 1 sumber | Yunita, skripsi "Pengembangan Rumah Bersejarah Inggit Garnasih", UPI 2015, hlm. 2 (B): alamat "jalan Inggit Garnasih No. 8, Ciateul" | Detik Edu 2023 (D): "Sejak November 1997 nama jalan Ciateul itu diubah menjadi Jalan Inggit Garnasih" | - | v3: tahun di catatan diperbaiki dari 2017 menjadi 1997; narasi tidak menyebut tahun |
+| 29 | Rumahnya cagar budaya | 17 | 1 sumber | Yunita UPI 2015, hlm. 2–3 (B): diresmikan sebagai Rumah Bersejarah Inggit Garnasih 23 Desember 2010, disebut cagar budaya yang ditetapkan pemerintah | Metro TV, Media Indonesia, Koran Jakarta, September 2025 (D): ditetapkan cagar budaya peringkat nasional | - | Nomor SK belum ditemukan (registrasi cagarbudaya.kemdikbud.go.id tidak terbuka). Narasi tidak menyebut tahun atau peringkat |
+| 30 | Gelar pahlawan nasional sudah berkali-kali diusulkan dan belum diterima (per Desember 2026) | 17 | Terverifikasi | BandungBergerak 2024 (C lewat media): usulan 2009, 2012, 2023; surat Kemensos 11 Januari 2024 belum memenuhi syarat | Setkab, daftar 19 pahlawan nasional 10 November 2026 (C): Inggit tidak termasuk | Republika 2012 (D): usulan pertama 2007, kedua 2009, ketiga 2012 | v3: "sejak 2009" diganti "sudah berkali-kali diusulkan" karena tahun usulan pertama berbeda antarsumber (2007 atau 2009) |
 | 31 | "Ia mengantar Soekarno sampai ke gerbang kemerdekaan" | 18 | Tafsir | Kiasan narator dari judul *Kuantar ke Gerbang* (Ramadhan K.H.) | Tirto 2020 (D): "Mengantarkan Sukarno sampai Gerbang Kemerdekaan" | - | Renungan, bukan klaim fakta |
-| 32 | Teks layar "Jakarta · 29 Januari 1943", "Jakarta · 1942", "Bandung · 1943", "17 Agustus 1945", "Bandung · 1960", "Jakarta · 1970", "Bandung · 1980", "13 April 1984", "Bandung · 2026", "Indung mah lautan hampura" | 3, 4, 8, 11–17 | Terverifikasi | Lihat #3, 5, 12, 16, 18, 21, 23, 25, 27, 30 | - | - | - |
+| 32 | Teks layar "Jakarta · 29 Januari 1943", "Jakarta · 1942", "Bandung · 1943", "17 Agustus 1945", "Bandung · 1960", "Jakarta · 1970", "Bandung · 1980", "Bandung · 1984", "Bandung · 2026", "Indung mah lautan hampura" | 3, 4, 8, 11–17 | Terverifikasi | Lihat #3, 5, 12, 16, 18, 21, 23, 25, 27, 30 | - | - | - |
 | 33 | Polisi militer Jepang menampar Soekarno di depan Inggit | (tidak dipakai) | 1 sumber | Adams hlm. 106 (A) | - | - | Kuat secara dramatis, tetapi bukan tentang pilihan Inggit |
 | 34 | Inggit mengungsi ke Garut saat revolusi dan bersikap nonkooperatif | (tidak dipakai) | 1 sumber | BandungBergerak 2024 (D) | Suwirta 2009 hlm. 80 (B, lewat Wikipedia EN): melarikan diri saat Bandung dibakar Maret 1946 | - | Sumber kajian belum dibuka langsung (jurnal UPI terhalang). Ide cadangan |
 | 35 | Isi perjanjian: rumah di Bandung dan utang uang | (tidak dipakai) | Diperdebatkan | Detik 2020 (D): "jaminan hidup dan tunjangan" | Hasil pencarian skripsi UIN SGD (belum dibuka): jumlah f 6280 atau f 6230 | - | Angka berbeda; hanya "tunjangan yang dijanjikan" dipakai (#15) |
 | 36 | Inggit menolak dimakamkan di TMP Cikutra | (tidak dipakai) | Tidak ditemukan | Wikipedia EN (petunjuk, Tempo 1984) | - | - | Pencarian khusus tidak menemukan sumber lain |
 | 37 | Satyalancana Perintis Kemerdekaan 1961 dan Bintang Mahaputra Utama 1997 | (tidak dipakai) | 1 sumber | BandungBergerak 2024 (D) | Detik 2023 (D) | - | Keppres belum dibuka. Detik 2020 keliru menyebutnya "pahlawan nasional 1997-1998". Kandidat kartu Ulikan bila diverifikasi |
 | 38 | Kutipan: "Inggit tidak mau seperti kucing, diberi makan lantas tidur. Kita mesti bekerja." | 10 | 1 sumber | Mahbub/PR (A lewat media): wawancara Mahbub Djunaidi dengan Inggit, 27 September 1980, di Jl. Ciateul 8 (dalam *Humor Jurnalistik*), dikutip Pikiran Rakyat November 2026: "Sebagai istri, Inggit tidak mau seperti kucing, diberi makan lantas tidur. Kita mesti bekerja." | - | - | Dipindah dari Part 1 (#36–37) pada revisi v2. Penanda "Kepada seorang wartawan, Inggit pernah berkata"; "Sebagai istri" dipotong. Konteksnya prinsip hidup Inggit, bukan khusus masa setelah cerai, jadi narasi tidak mengaitkannya dengan tahun tertentu |
+| 40 | Inggit kembali hidup sederhana di Bandung | 9 | 1 sumber | Jawa Pos/Nuryanti (B lewat media): Inggit tidak pernah menuntut harta yang dijanjikan | Merdeka 2013 (D): "hidup sederhana" | - | v3: pengganti klaim bedak (#14); berada di bawah penanda "Menurut penulis biografinya" di kalimat sebelumnya |
 | 39 | Inggit mendampingi Soekarno "dari penjara sampai pembuangan" | 3 | Terverifikasi | Part 1 (#21–23, #35): Inggit membesuk Soekarno di Banceuy dan Sukamiskin; Adams (A) dan Mahbub/PR (A lewat media) | Part 2: Inggit ikut ke Ende dan Bengkulu; Adams (A) dan Naredi dkk. 2020 (B) | - | Klausa rekap revisi v2 |
 
-Ringkasan status di naskah: Terverifikasi 23, 1 sumber 8, Tafsir 1, Diperdebatkan 0, Tidak ditemukan 0. Tidak dipakai: 7 (termasuk #13 dan #26 yang dikeluarkan di revisi v2).
+Ringkasan status di naskah (v3): Terverifikasi 11, 1 sumber 19, Tafsir 1, Diperdebatkan 0, Tidak ditemukan 0. Tidak dipakai: 9 (termasuk #14 dan #24 yang dikeluarkan di revisi v3).
 
 Pengecualian, sama dengan opsi 1(a) yang Rafi setujui untuk Part 1 dan 2: klaim 1 sumber yang menopang alur memakai penanda atribusi: janji tetap istri pertama (#9, "Kenang Soekarno"), "Aku minta cerai" (#11, "kenang Soekarno"), tak menuntut tunjangan (#15, "Menurut penulis biografinya"), pesan 1960 (#19, "Menurut keluarganya"), "lautan maaf" (#25, "Menurut biografi Fatmawati"), dan kutipan 1980 (#38, "Kepada seorang wartawan, Inggit pernah berkata"). Klaim #6 dan #24 bersifat latar dan tidak dikutip langsung.
+
+Revisi v3 (13 Desember 2026, disetujui Rafi): hook surat cerai (#1–3) dan kisah 1970 dan 1980 (#21–23) kini juga berstatus 1 sumber karena sumber keduanya hanya media. Penanda yang ditambahkan: "Menurut salinan surat itu" (adegan 3), "Dalam kenangannya" (adegan 4), "Kenang Soekarno" (adegan 8), "Menurut penulis biografinya" (adegan 13). Buku yang bisa menaikkan status: *Kuantar ke Gerbang* (Ramadhan K.H.), biografi Inggit karya Reni Nuryanti, *Fatmawati Sukarno: The First Lady* (Arifin Suryo Nugroho), dan Intisari Maret 1984 (salinan surat).
 
 ### Pemeriksaan silang
 
@@ -715,6 +723,17 @@ Cara: alat Agent tidak tersedia, jadi dipakai cadangan skill: klaim kunci dicari
 - **Dikonfirmasi ulang:** para saksi surat cerai (JPNN, Detik), kutipan 1970 (Jawa Pos/Nuryanti, Merdeka, Tirto), kunjungan 1960 (tiga sumber), status gelar per November 2026 (Pikiran Rakyat).
 - **Belum selesai:** kutipan "Aku minta cerai" dan janji tetap istri pertama hanya bersumber dari otobiografi Soekarno; "lautan maaf" hanya dari biografi Fatmawati karya Nugroho lewat Detik. Biografi Nuryanti dan *Kuantar ke Gerbang* belum bisa dibuka langsung.
 
+**Revisi v3 (13 Desember 2026).** Cara: subagen terpisah, hanya diberi narasi dan 14 klaim bernomor tanpa tabel verifikasi. Ia membuka sendiri otobiografi Adams edisi Inggris (archive.org), iNews 2020, Jawa Pos/Nuryanti, Merdeka 2013, Detik 2013 dan 2023, HaiBunda, Republika 2012, Antara 2023, Setkab 2026, dan Metro TV 2025.
+
+- **Sejalan dengan tabel:** penanda tangan dan saksi surat, serta tanggal 29 Januari 1943, bersandar pada satu rantai salinan surat (1 sumber); kunjungan Fatmawati jatuh antara 7 Februari dan 14 Mei 1980 ("awal 1980"); kutipan 1970 dan 1980 masing-masing satu rantai buku; "empat tahun lagi" cocok dengan 1980–1984.
+- **Perbedaan dan keputusan:**
+  - Tahun usulan pertama gelar pahlawan: Republika 2012 menyebut 2007, BandungBergerak 2009. Narasi adegan 17 diganti "sudah berkali-kali diusulkan" (#30).
+  - "Berbisik di sisinya" tidak ada di sumber (Jawa Pos: berkata atau mendoakan di depan jenazah). Diganti "berkata di sisi jenazahnya" (#22).
+  - "Jepang membawa Soekarno pulang" sedikit melebihkan; di Adams militer Jepang memberangkatkannya dengan perahu motor. Diganti "mengirim" (#5).
+  - Nuryanti menulis Inggit pulang ke Bandung sendiri, berbeda dengan kenangan Soekarno bahwa ia mengantarnya. Penanda "Kenang Soekarno" di adegan 8 dipertahankan (#12).
+  - Subagen menilai *Kuantar ke Gerbang* sebagai roman biografi, bukan kajian. Penanda "Menurut penulis biografinya" merujuk Reni Nuryanti, penulis biografi Inggit, jadi tetap dipakai.
+  - Status #16 dan #20 (Proklamasi, wafat Soekarno) dan nama jalan serta cagar budaya (#28–29) sama dengan tabel; tidak ada perubahan narasi.
+
 ### Catatan akurasi visual
 
 Foto Inggit yang bisa dibuka hitam-putih, jadi warna busana berstatus Rekaan dan mengikuti lembar Part 1–2 agar seri konsisten.
@@ -727,18 +746,18 @@ Foto Inggit yang bisa dibuka hitam-putih, jadi warna busana berstatus Rekaan dan
 | Lembar | Rumah Inggit di Ciateul | Gedung tinggi di belakang | Hanya di adegan 17 (2026) | Foto Detik 2023 (D) | Terverifikasi (masa kini); Dihindari di adegan 1960–1984 |
 | 1–3 | Surat cerai | Kertas berketik ejaan lama, tanda tangan, pena celup | JPNN 2010 (A lewat media): "tulisan itu menggunakan bahasa Indonesia tempo doeloe" | Tafsir (bentuk fisik); tulisan dibuat tak terbaca |
 | 1–2 | Tiga saksi | Jas gelap dan peci, tanpa wajah | Busana tokoh pergerakan 1943 | Rekaan (netral); wajah Dihindari |
-| 1–3 | Ruang penandatanganan | Ruang polos di Jakarta | Tempat penandatanganan tidak disebut sumber | Rekaan (netral) |
+| 1–3 | Ruang penandatanganan | Ruang polos di Jakarta; tangan Soekarno dan Inggit menandatangani, tiga tangan saksi menunggu (v3) | Tempat penandatanganan tidak disebut sumber | Rekaan (netral) |
 | 4 | Tiba di Jakarta | Pelabuhan ikan, perahu motor, tangga batu, Soekarno lelah dan kurus | Adams hlm. 99–100 (A): perahu motor, empat hari di laut, masuk pelabuhan Pasar Ikan, Soekarno "letih dan kurus" berjas putih | Terverifikasi (1 sumber); busana figuran Tafsir |
 | 5–7 | Rumah di Jakarta | Ruang tengah, kursi rotan, lampu meja | Adams hlm. 101, 108 (A): rumah dari Jepang, lalu pindah karena tak suka rumah bertingkat; rupa ruang tidak disebut | Rekaan (netral) |
 | 8 | Diantar ke Bandung | Peti dan koper dibongkar, mobil menunggu | Adams hlm. 108 (A): "membongkar barang-barangnja" | Terverifikasi (1 sumber); mobil dan rumah Rekaan |
 | 8–11 | Rumah pertama di Bandung | Rumah sederhana beratap genteng, bukan rumah Ciateul | Merdeka 2022 (D): menumpang di rumah Haji Anda di Lengkong Besar sebelum membeli rumah di Ciateul | Tafsir; rupa rumah Rekaan |
-| 9 | Membuat bedak | Batu pipisan, bungkusan bedak kertas | JPNN 2010 (A lewat media): batu pipisan peninggalan Inggit untuk membuat bedak; Merdeka 2022 (D): bedak saripohatji | Terverifikasi; kemasan Rekaan |
+| 9 | Pekerjaan sehari-hari | Menampi beras dengan nyiru bambu di dapur | Kegiatan rumah tangga umum di dapur Sunda; tidak diklaim di narasi. v3: adegan membuat bedak dihapus karena bedak tercatat di masa PNI, bukan setelah cerai (Adams hlm. 46; Nirdi hlm. 4–5) | Rekaan |
 | 10 | Surat tertutup dan uang logam | Surat lambang tunjangan yang tak dituntut; uang logam hasil kerja sendiri (sejalan dengan kutipan 1980, v2) | Simbol visual, bukan peristiwa | Rekaan (simbolik) |
 | 11 | 17 Agustus 1945 | Inggit sendiri di beranda saat senja | Tempatnya saat Proklamasi tidak tercatat; ia tinggal di Bandung (Tirto) | Tafsir; suasana Rekaan |
 | 12 | Kunjungan 1960 | Jas kebesaran Soekarno, Inggit memegang bahunya | Merdeka 2013 (A lewat media): "berdiri dengan jas kebesarannya ... memegang bahu Soekarno" | Terverifikasi (1 sumber); warna jas Tafsir |
 | 13 | Ruang duka 1970 | Pembaringan berselubung kain putih, melati, pelayat siluet | Tirto 2020 (D): Wisma Yaso; Detik 2025 (D): jenazah disemayamkan di Wisma Yaso | Tafsir (rupa ruang); jenazah Dihindari |
 | 14–15 | Fatmawati, 1980 | Kerudung putih panjang, kebaya pucat, wajah tersembunyi | Kerudung putih khas foto-foto Fatmawati (pengetahuan umum, belum ada sumber dibuka) | Tafsir; bersimpuh Dihindari |
-| 14 | Pengiring Fatmawati | Seorang lelaki dan seorang perempuan dewasa, samar | Detik 2023 (D): Guntur dan Megawati; wajah tidak digambar | Tafsir |
+| 14 | Pengiring Fatmawati | Tidak digambar (v3) | Detik 2023 (D) menyebut Guntur dan Megawati, HaiBunda (D) "putra dan putrinya", Detik 2013 tidak menyebut pengiring | Dihindari |
 | 16 | Kursi kosong | Lambang kepergian Inggit | Simbol visual; tempat wafat di rumahnya (Wikipedia EN, Tempo 1984) | Rekaan (simbolik) |
 | 17 | Rumah hari ini | Rumah putih, prasasti batu, bendera, gedung tinggi di belakang | Foto Detik 2023 (D) | Terverifikasi (masa kini); tulisan Dihindari |
 | 18 | Gerbang simbolik | Lembar Gerbang Sukamiskin dipakai sebagai kiasan | Gema adegan 13 Part 1 (Inggit menunggu di gerbang Sukamiskin) | Rekaan (simbolik); cat merah Dihindari |
@@ -770,9 +789,15 @@ Checklist:
 - [ ] Subtitle adegan 13 memakai kutipan asli bahasa Sunda
 - [ ] Durasi akhir ≤ 3:00 termasuk kartu Ulikan
 
+### Riwayat revisi
+
+| Versi | Tanggal | Perubahan | Dampak ke produksi |
+| --- | --- | --- | --- |
+| v3 | 2026-12-13 | Verifikasi ulang klaim: hook menjadi "tiga saksi" (Soekarno dan Inggit menandatangani, tiga tokoh menjadi saksi) dengan penanda di adegan 3; bedak dihapus dari adegan 9 dan 10; pengiring Fatmawati dihapus dari adegan 14; "Februari 1980" menjadi "awal 1980"; penanda di adegan 4, 8, 13; "berbisik" menjadi "berkata di sisi jenazahnya"; "sejak 2009" menjadi "sudah berkali-kali diusulkan"; teks layar adegan 16 "Bandung · 1984" | Belum ada aset; ilustrasi adegan 1, 9, 10, 14 dan rekaman semua babak memakai teks v3 |
+
 ## Sumber
 
-Diakses 12 Desember 2026.
+Diakses 12 Desember 2026; tambahan revisi v3 diakses 13 Desember 2026.
 
 - Soekarno dan Cindy Adams, *Bung Karno Penjambung Lidah Rakjat Indonesia* (edisi Indonesia; PDF di luk.staff.ugm.ac.id), hlm. 79–82, 97–108.
 - Hari Naredi dkk., "Pengasingan Soekarno Tahun 1938-1942 di Bengkulu", *Historis* 5(2), Desember 2020, hlm. 94–101.
@@ -788,6 +813,15 @@ Diakses 12 Desember 2026.
 - BandungBergerak, "Menggantung Gelar Pahlawan Nasional untuk Inggit Garnasih", Muhammad Akmal Firmansyah, 19 Februari 2024.
 - Pikiran Rakyat, "Dua Tokoh dari Jawa Barat Dianugrahi Gelar Pahlawan Nasional pada 2026", November 2026.
 - Pikiran Rakyat, "Inggit Garnasih, Perempuan di Balik Perjuangan Kemerdekaan Soekarno", November 2026 (mengutip wawancara Mahbub Djunaidi dengan Inggit, 27 September 1980, dalam *Humor Jurnalistik*).
+- iNews, "Heboh Surat Cerai Soekarno dan Inggit Garnasih Dijual di Medsos", 24 September 2020.
+- HaiBunda, "Usaha Keras Fatmawati Minta Maaf kepada Inggit Garnasih", 18 Agustus 2023 (petunjuk).
+- Novrin Putri Nirdi, "Ratu Tahta Mahkota: Inggit Garnasih dalam Panggung Politik Indonesia Tahun 1923-1943", skripsi Universitas Diponegoro, 2017 (eprints2.undip.ac.id).
+- Yunita, "Pengembangan Rumah Bersejarah Inggit Garnasih", skripsi Universitas Pendidikan Indonesia, 2015, Bab 1 (repository.upi.edu).
+- Suciati, Agus Sachari, Kahfiati Kahdar, "Karakter Visual Busana Kebaya Inggit Garnasih", *Atrat* (jurnal.isbi.ac.id).
+- Willem Oltmans, *Den vaderland getrouwe. Uit het dagboek van een journalist*, 1973, catatan 21–22 Juni 1970 (dbnl.org).
+- Antara, "Bung Karno tidak pernah mati" (mengutip Kompas 22 Juni 1970).
+- Detik Edu, foto Rumah Inggit Garnasih, 2023 (petunjuk: nama jalan sejak November 1997).
+- Metro TV, Media Indonesia, dan Koran Jakarta, September 2025 (petunjuk: penetapan cagar budaya nasional).
 - RMOL, "Inggit Garnasih Didorong jadi Pahlawan Nasional, Ini Alasannya", 20 April 2026 (petunjuk).
 - Wikipedia bahasa Inggris, "Inggit Garnasih" (petunjuk ke Legge 1972, Suwirta 2009, Tempo 1984).
 - Rujukan visual: Detik, "Foto: Menengok Rumah Bersejarah Inggit Garnasih", 30 Januari 2023; Detik Jatim, "Akhir Hayat Soekarno, Lengser hingga Wafat Dimakamkan di Blitar", 2025; foto "Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)", Wikimedia Commons (domain publik).
