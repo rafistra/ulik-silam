@@ -38,6 +38,9 @@ const MIME = {
   '.mp4': 'video/mp4', '.mov': 'video/quicktime', '.webm': 'video/webm', '.woff2': 'font/woff2', '.json': 'application/json',
 };
 
+/** Alamat Remotion Studio (render.mjs --studio memakai port bawaan Remotion). */
+const STUDIO_URL = 'http://localhost:3000';
+
 /** Permintaan tulis hanya boleh dari halaman katalog sendiri (NFR-002); tanpa Origin (alat baris perintah) diizinkan. */
 export function originSah(req) {
   const origin = req.headers.origin;
@@ -310,6 +313,8 @@ export default function katalogPlugin() {
     }, 400);
   };
   const pengamat = [];
+  // Proyek yang terakhir dibuka di Remotion Studio lewat katalog (null bila Studio dibuka dari luar katalog).
+  let studioSlug = null;
 
   return {
     name: 'katalog-ulik',
@@ -610,6 +615,7 @@ export default function katalogPlugin() {
           if (m && m[2] === 'studio' && req.method === 'POST') {
             // Studio lama (proyek lain, terminal, atau sesi lain) menahan port 3000; tanpa dihentikan, Studio baru gagal diam-diam.
             const lama = hentikanStudio();
+            studioSlug = m[1];
             // Keluaran Studio disimpan agar galatnya bisa dibaca bila Studio tidak terbuka.
             const log = path.join(data.asetDir(), '_cache', m[1], 'studio.log');
             fs.mkdirSync(path.dirname(log), { recursive: true });
@@ -621,6 +627,11 @@ export default function katalogPlugin() {
               ok: true,
               pesan: `Remotion Studio dibuka di jendela browser baru (port 3000)${lama ? `; ${lama} proses Studio lama dihentikan` : ''}. Log: ${path.relative(data.AKAR, log)}`,
             });
+          }
+          // Studio yang sedang berjalan (port 3000) dan proyek yang terakhir dibuka di sana, untuk tombol Ke Remotion Studio.
+          if (p === '/api/studio' && req.method === 'GET') {
+            const jalan = await fetch(STUDIO_URL, { signal: AbortSignal.timeout(1500) }).then((r) => r.ok, () => false);
+            return kirimJson(res, 200, { jalan, url: STUDIO_URL, slug: jalan ? studioSlug : null });
           }
           if (p === '/api/antrean' && req.method === 'POST') {
             const body = await bacaBody(req);

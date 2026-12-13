@@ -1192,6 +1192,32 @@ const KARTU_RENDER = [
   ['video', 'Final', 'Render final', 'Butuh semua berkas wajib.'],
   ['sampul', 'Sampul', 'Render sampul', 'PNG TikTok dan YouTube dari posisi sampul di bawah.'],
 ];
+/** Status Remotion Studio (port 3000). cek(true) memeriksa ulang tiap 2 detik sampai Studio menyala (paling lama 90 detik). */
+function useStudio() {
+  const [s, setS] = useState(null);
+  const tunggu = useRef(null);
+  const cek = async (sampaiJalan = false) => {
+    clearTimeout(tunggu.current);
+    const batas = Date.now() + 90000;
+    const sekali = async () => {
+      const h = await fetch('/api/studio').then((r) => r.json(), () => null);
+      setS(h);
+      if (sampaiJalan && !h?.jalan && Date.now() < batas) tunggu.current = setTimeout(sekali, 2000);
+    };
+    await sekali();
+  };
+  useEffect(() => {
+    cek();
+    const fokus = () => cek();
+    window.addEventListener('focus', fokus);
+    return () => {
+      clearTimeout(tunggu.current);
+      window.removeEventListener('focus', fokus);
+    };
+  }, []);
+  return [s, cek];
+}
+
 function Render({ data, dataVideo }) {
   const t = useRender(data.slug);
   const r = data.aset.render;
@@ -1211,22 +1237,36 @@ function Render({ data, dataVideo }) {
       toast(`Gagal: ${e.message}`, { galat: true });
     }
   };
+  const [studioJalan, cekStudio] = useStudio();
   const studio = async () => {
     try {
       const h = await kirim(`/api/proyek/${data.slug}/studio`, {}, 'POST');
       toast(h.pesan);
+      cekStudio(true);
     } catch (e) {
       toast(`Gagal membuka Studio: ${e.message}`, { galat: true });
     }
   };
+  const studioIni = studioJalan?.jalan && (!studioJalan.slug || studioJalan.slug === data.slug);
   const tontonan = terakhir.video || terakhir.draf;
   return (
     <>
       <div className="baris-judul-proyek">
         <p className="kecil redup">Hasil disimpan di aset/proyek/{data.slug}/render/. Hanya satu render berjalan sekaligus; render lain menunggu.</p>
-        <button type="button" onClick={studio}>
-          Buka Remotion Studio
-        </button>
+        <div className="baris-tombol">
+          <button type="button" onClick={studio} title="Menyalakan Studio baru untuk proyek ini; Studio lain di port 3000 dihentikan">
+            {studioIni ? 'Buka ulang Remotion Studio' : 'Buka Remotion Studio'}
+          </button>
+          {studioIni ? (
+            <a className="tombol utama" href={studioJalan.url} target="_blank" rel="noreferrer">
+              Ke Remotion Studio
+            </a>
+          ) : (
+            <button type="button" disabled title={studioJalan?.jalan ? `Studio sedang memuat proyek lain (${studioJalan.slug}). Klik Buka Remotion Studio.` : 'Studio belum berjalan. Klik Buka Remotion Studio dulu.'}>
+              Ke Remotion Studio
+            </button>
+          )}
+        </div>
       </div>
       <div className="kisi-render">
         {KARTU_RENDER.map(([jenis, nama, tombol, ket]) => {
