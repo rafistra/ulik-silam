@@ -238,6 +238,21 @@ function cariDi(sumber, sub, re) {
   return null;
 }
 
+/** Teks rekaman narasi satu adegan dari narasi/kata/adegan-NN.words.json (sumber pertama yang punya), atau null. */
+function teksKata(sumber, n) {
+  for (const s of sumber) {
+    const f = path.join(s.akar, 'narasi', 'kata', `adegan-${n}.words.json`);
+    if (!fs.existsSync(f)) continue;
+    try {
+      const t = JSON.parse(fs.readFileSync(f, 'utf8'))?.text;
+      return typeof t === 'string' ? t.trim() : null;
+    } catch {
+      return null;
+    }
+  }
+  return null;
+}
+
 export function asetProyek(slug, meta, k) {
   const sumber = sumberBerkas(slug, meta);
   const adegan = {};
@@ -249,6 +264,8 @@ export function asetProyek(slug, meta, k) {
         cariDi(sumber, 'ilustrasi', new RegExp(`^adegan-${n}\\.(mp4|webm|mov|m4v)$`, 'i')) ||
         cariDi(sumber, 'ilustrasi', new RegExp(`^adegan-${n}\\.(png|jpe?g|webp)$`, 'i')),
       narasi: cariDi(sumber, 'narasi', new RegExp(`^adegan-${n}\\.`, 'i')) || cariDi(sumber, 'narasi/potongan', new RegExp(`^adegan-${n}\\.`, 'i')),
+      // Teks yang dipakai saat rekaman dibuat (jjcore menulisnya di words.json); untuk menandai rekaman usang.
+      teksRekaman: teksKata(sumber, n),
     };
   }
   const babak = {};

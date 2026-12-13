@@ -11,7 +11,7 @@ import { useKanal } from '../kanal.jsx';
 import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, BATAS_SKALA } from '../../../../paket/video/src/pemutar';
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
 import { PanelJjcore, TombolJjcore, useJjcore } from './Jjcore.jsx';
-import { NarasiBabak } from './NarasiSuara.jsx';
+import { NarasiBabak, StatusRekamanBabak } from './NarasiSuara.jsx';
 import { useFlowProyek, AksiFlowAdegan } from './Flow.jsx';
 import { SesiFlow } from './FlowManual.jsx';
 
@@ -630,7 +630,7 @@ function Audio({ data }) {
             Narasi babak {n}: {nama}
           </h2>
           {s.arahanBabak?.[n] && <p className="redup kecil">Arahan: {s.arahanBabak[n]}</p>}
-          {data.aset.babak[n] ? <audio controls preload="none" src={data.aset.babak[n]} /> : <p className="status-kurang kecil">Rekaman babak belum ada</p>}
+          <StatusRekamanBabak data={data} babak={n} />
           <div>
             <TombolJjcore data={data} status={jj} jenis="narasi" nomor={n} label={`Buat narasi babak ${n} dengan jjcore`} perluSuara />
           </div>

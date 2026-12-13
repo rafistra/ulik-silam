@@ -21,12 +21,46 @@ export function tagKonsep(k) {
   return [...new Set([...dariKonsep, ...TAG_UMUM])];
 }
 
+/** Adegan ber-narator di satu babak (sama dengan adeganNarasi di server/jjcore.mjs). */
+const adeganNarasi = (k, babak) => (k.adegan || []).filter((a) => String(a.babak) === String(babak) && !a.bunyiKunci && a.narasiSuara?.trim() && a.narasiSuara.trim() !== '-');
+const teksTersimpan = (data, a) => (data.narasiSuara?.[a.nomor] || a.narasiSuara).trim();
+/** Rekaman adegan dibuat dari teks lain dari teks tersimpan sekarang (hanya bisa dicek bila words.json ada). */
+const usang = (data, a) => {
+  const r = data.aset.adegan?.[a.nomor];
+  return !!(r?.narasi && r.teksRekaman && r.teksRekaman !== teksTersimpan(data, a));
+};
+
+/** Status rekaman satu babak: rekaman per adegan (jjcore, potongan) atau satu berkas babak dari alur lama. */
+export function StatusRekamanBabak({ data, babak }) {
+  const adegan = adeganNarasi(data.konsep, babak);
+  const ada = adegan.filter((a) => data.aset.adegan?.[a.nomor]?.narasi).length;
+  const nUsang = adegan.filter((a) => usang(data, a)).length;
+  const fileBabak = data.aset.babak?.[babak];
+  const lengkap = adegan.length > 0 && ada === adegan.length;
+  return (
+    <>
+      <p className="kecil">
+        {adegan.length ? (
+          <span className={lengkap ? 'status-ada' : 'status-kurang'}>
+            Rekaman {ada}/{adegan.length} adegan
+          </span>
+        ) : (
+          <span className="redup">Babak tanpa narasi narator</span>
+        )}
+        {nUsang > 0 && <span className="teks-peringatan"> · {nUsang} adegan direkam dari teks lama</span>}
+        {!lengkap && fileBabak && <span className="redup"> · ada rekaman babak utuh, belum dipotong per adegan</span>}
+      </p>
+      {fileBabak && <audio controls preload="none" src={fileBabak} />}
+    </>
+  );
+}
+
 export function NarasiBabak({ data, babak }) {
   const k = data.konsep;
   const ganti = data.narasiSuara || {};
-  const adegan = useMemo(() => k.adegan.filter((a) => String(a.babak) === String(babak) && !a.bunyiKunci && a.narasiSuara?.trim() && a.narasiSuara.trim() !== '-'), [k, babak]);
+  const adegan = useMemo(() => adeganNarasi(k, babak), [k, babak]);
   const asli = (a) => a.narasiSuara.trim();
-  const tersimpan = (a) => ganti[a.nomor] || asli(a);
+  const tersimpan = (a) => teksTersimpan(data, a);
   const [draf, setDraf] = useState({});
   const [sibuk, setSibuk] = useState(null);
   const fokus = useRef(null); // { nomor, el }
@@ -83,7 +117,7 @@ export function NarasiBabak({ data, babak }) {
   };
 
   return (
-    <details open={adaGanti || undefined}>
+    <details open={adaGanti || adegan.some((a) => usang(data, a)) || undefined}>
       <summary>
         Teks ElevenLabs · {teks.length.toLocaleString('id-ID')} karakter
         {adaGanti ? ` · ${adegan.filter((a) => ganti[a.nomor]).length} adegan diubah` : ''}
@@ -125,6 +159,14 @@ export function NarasiBabak({ data, babak }) {
                   }
                 }}
               />
+              {data.aset.adegan?.[a.nomor]?.narasi ? (
+                <audio controls preload="none" src={data.aset.adegan[a.nomor].narasi} />
+              ) : data.aset.babak?.[babak] ? (
+                <p className="kecil redup">Belum ada rekaman per adegan; tercakup rekaman babak utuh.</p>
+              ) : (
+                <p className="kecil status-kurang">Rekaman adegan belum ada</p>
+              )}
+              {usang(data, a) && <p className="kecil teks-peringatan">Rekaman ini dibuat dari teks lama. Buat ulang narasi babak {babak} agar suaranya sesuai teks sekarang.</p>}
               {bedaKata && <p className="kecil teks-peringatan">Kata-katanya berbeda dari naskah. Subtitle tetap memakai naskah KONSEP.md, jadi suara dan subtitle bisa tidak cocok.</p>}
               {(kotor || diubah) && <div className="baris-tombol">
                 {kotor && (
