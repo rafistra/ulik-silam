@@ -1,0 +1,156 @@
+{
+  "EFEK_ADEGAN": {
+    "2": [
+      {
+        "efek": "kedip-pelita",
+        "x": 54,
+        "y": 36,
+        "kuat": 0.8
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "3": [
+      {
+        "efek": "debu-cahaya",
+        "x": 80,
+        "y": 35,
+        "lebar": 35,
+        "tinggi": 40,
+        "kuat": 0.4
+      }
+    ],
+    "5": [
+      {
+        "efek": "kedip-pelita",
+        "x": 43,
+        "y": 35,
+        "kuat": 0.8
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "6": [
+      {
+        "efek": "kedip-pelita",
+        "x": 15,
+        "y": 81,
+        "kuat": 0.8
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.5
+      }
+    ],
+    "7": [
+      {
+        "efek": "kabut",
+        "y": 38,
+        "tinggi": 25,
+        "kuat": 0.4
+      }
+    ],
+    "8": [
+      {
+        "efek": "debu-cahaya",
+        "x": 45,
+        "y": 55,
+        "lebar": 50,
+        "tinggi": 35,
+        "kuat": 0.4
+      }
+    ],
+    "9": [
+      {
+        "efek": "kabut",
+        "y": 33,
+        "tinggi": 15,
+        "kuat": 0.3
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.5
+      }
+    ],
+    "10": [
+      {
+        "efek": "debu-cahaya",
+        "x": 82,
+        "y": 28,
+        "lebar": 30,
+        "tinggi": 35,
+        "kuat": 0.6
+      }
+    ],
+    "11": [
+      {
+        "efek": "debu-cahaya",
+        "x": 20,
+        "y": 30,
+        "lebar": 35,
+        "tinggi": 35,
+        "kuat": 0.5
+      }
+    ],
+    "13": [
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.7
+      }
+    ],
+    "14": [
+      {
+        "efek": "kedip-pelita",
+        "x": 53,
+        "y": 57,
+        "kuat": 0.8
+      }
+    ],
+    "15": [
+      {
+        "efek": "kedip-pelita",
+        "x": 30,
+        "y": 37,
+        "kuat": 0.7
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "16": [
+      {
+        "efek": "kabut",
+        "y": 45,
+        "tinggi": 22,
+        "kuat": 0.4
+      }
+    ],
+    "17": [
+      {
+        "efek": "debu-cahaya",
+        "x": 75,
+        "y": 38,
+        "lebar": 30,
+        "tinggi": 30,
+        "kuat": 0.5
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.5
+      }
+    ],
+    "18": [
+      {
+        "efek": "kedip-pelita",
+        "x": 65,
+        "y": 33,
+        "kuat": 0.7
+      }
+    ]
+  }
+}
