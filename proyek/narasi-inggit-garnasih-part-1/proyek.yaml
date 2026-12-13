@@ -6,13 +6,13 @@ lapisan: ["Sejarah"]
 latar: Bandung, masa Hindia Belanda
 seri: narasi-inggit-garnasih
 part: 1
-tahap: Rakit & render
+tahap: Tayang
 prioritas: null
 platform: ["TikTok","YouTube Shorts"]
 render: render/narasi-inggit-garnasih-part-1-2026-12-13-v3.mp4
 tanggal_render: 2026-12-13
-tanggal_tayang: null
-tautan: {"tiktok":null,"shorts":null}
+tanggal_tayang: 2026-12-13
+tautan: {"tiktok":"https://www.tiktok.com/@ulik.silam/video/7718744547622145300?is_from_webapp=1&sender_device=pc&web_id=7710822344777221652","shorts":"https://youtube.com/shorts/7M7kumc-8Rw"}
 asal_ide: seri/narasi-inggit-garnasih/SERI.md
 catatan: ""
 versi_konsep: v3.5, 2026-12-13

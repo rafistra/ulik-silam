@@ -10,8 +10,8 @@ Diperbarui: 2026-12-13, 94 proyek
 | Brief | 0 | - |
 | Naskah terverifikasi | 30 | - |
 | Aset | 0 | 0 / 2 |
-| Rakit & render | 2 | 1 / 2 |
-| Tayang | 61 | - |
+| Rakit & render | 1 | 0 / 2 |
+| Tayang | 62 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
@@ -55,7 +55,6 @@ Diperbarui: 2026-12-13, 94 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi, pencerita, Part 1 dari 3 | Sejarah | 2026-12-13 | - | - |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
 
 ### Tayang
@@ -68,6 +67,7 @@ Diperbarui: 2026-12-13, 94 proyek
 | pov-roehana-koeddoes | POV: Kamu Roehana Koeddoes di Koto Gadang, 1912 (prioritas 4) | POV | Sejarah | 2026-11-23 | 1.047 | 1.248 |
 | pov-buruh-minyak-sangasanga | POV: Kamu Buruh Minyak di Sangasanga 1947 (prioritas 5) | POV | Sejarah | 2026-11-29 | - | - |
 | pov-kuli-deli-rhemrev | POV: Kamu Kuli Kontrak di Kebun Tembakau Deli (prioritas 6) | POV | Sejarah | 2026-12-03 | - | - |
+| narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi, pencerita, Part 1 dari 3 | Sejarah | 2026-12-13 | - | - |
 | pov-20-tahun | POV: Kamu Baru Tahu Masa Lalu Ibumu, Surabaya 1998 | POV | Rekaan | 2026-12-08 | - | - |
 | pov-satu-musim | POV: Suami yang Menyangkalmu Datang Meminta Maaf, Surabaya 1983 | POV | Rekaan | 2026-12-07 | - | - |
 | pov-7-hari | POV: Kamu Mencari Suamimu di Surabaya, 1979 | POV | Rekaan | 2026-12-06 | - | - |
