@@ -6,7 +6,7 @@ lapisan: ["Sejarah"]
 latar: Jakarta dan Bandung, pendudukan Jepang sampai Orde Baru
 seri: narasi-inggit-garnasih
 part: 3
-tahap: Naskah terverifikasi
+tahap: Aset
 prioritas: null
 platform: ["TikTok","YouTube Shorts"]
 render: ""
@@ -15,7 +15,7 @@ tanggal_tayang: null
 tautan: {"tiktok":null,"shorts":null}
 asal_ide: seri/narasi-inggit-garnasih/SERI.md
 catatan: ""
-versi_konsep: v3.2, 2026-12-13
+versi_konsep: v3.3, 2026-12-14
 adegan: 18
 lembar_karakter: 2
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
