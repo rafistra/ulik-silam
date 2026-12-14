@@ -65,9 +65,14 @@ function pecahKalimat(k: string): string[] {
   return hasil;
 }
 
+// Singkatan bertitik (K.H., R.A., Ir., Dr.) bukan akhir kalimat: titiknya disamarkan sementara saat memecah kalimat.
+const SINGKATAN = /(?<![\p{L}\p{N}])((?:\p{Lu}\.){1,3}|(?:Ir|Dr|Drs|Prof|Hj|KH|Tn|Ny|Sdr|St)\.)(?=\s+\p{L})/gu;
+const TITIK_SAMAR = '․';
+
 export function pecahSubtitle(narasi: string): string[] {
-  const kalimat = (narasi.match(/[^.!?…]+(?:\.\.\.|[.!?…])+["”’)]*|[^.!?…]+$/g) || [narasi]).map((s) => s.trim()).filter(Boolean);
-  return kalimat.flatMap((k) => (muatDuaBaris(k) ? [k] : pecahKalimat(k)));
+  const samar = narasi.replace(SINGKATAN, (m) => m.replaceAll('.', TITIK_SAMAR));
+  const kalimat = (samar.match(/[^.!?…]+(?:\.\.\.|[.!?…])+["”’)]*|[^.!?…]+$/g) || [samar]).map((s) => s.trim()).filter(Boolean);
+  return kalimat.flatMap((k) => (muatDuaBaris(k) ? [k] : pecahKalimat(k))).map((s) => s.replaceAll(TITIK_SAMAR, '.'));
 }
 
 const lepas = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

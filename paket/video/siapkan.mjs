@@ -110,7 +110,7 @@ function bagianMentah(md, judul, level) {
 export function dataKonsep(k, konsepMd, peringatan = [], akun = k.akun || AKUN_BAWAAN) {
   const kn = kanal(akun);
   const reUtuh = (s) => new RegExp(`(?<![\\p{L}\\p{N}])${lepas(s)}(?![\\p{L}\\p{N}])`, 'iu');
-  const kataKunciKonsep = ((bagianMentah(konsepMd, 'Teks dan subtitle', 3).match(/Kata kunci[^:\n]*:\s*(.+?)\.?(?=\.\s|\n|$)/i) || [])[1] || '')
+  const kataKunciKonsep = ((bagianMentah(konsepMd, 'Teks dan subtitle', 3).match(/[Kk]ata [Kk]unci[^:\n]*:\s*(.+?)\.?(?=(?<!(?:^|[^\p{L}])\p{Lu})\.\s|\n|$)/u) || [])[1] || '')
     .split(/,\s*(?![^()]*\))/)
     .map((s) => s.replace(/[*_"“”]/g, '').trim())
     .filter(Boolean)
