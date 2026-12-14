@@ -1,0 +1,176 @@
+{
+  "SETELAN_SFX": {
+    "1": {
+      "durasi": 3,
+      "fadeKeluar": 0.5
+    },
+    "4": {
+      "durasi": 7.6,
+      "fadeKeluar": 1
+    },
+    "5": {
+      "durasi": 7,
+      "fadeKeluar": 1
+    },
+    "6": {
+      "durasi": 3,
+      "fadeKeluar": 0.5
+    },
+    "8": {
+      "durasi": 3,
+      "fadeKeluar": 0.5
+    },
+    "10": {
+      "durasi": 3,
+      "fadeKeluar": 0.5
+    },
+    "12": {
+      "durasi": 3,
+      "fadeKeluar": 0.5
+    }
+  },
+  "EFEK_ADEGAN": {
+    "2": [
+      {
+        "efek": "debu-cahaya",
+        "x": 25,
+        "y": 25,
+        "lebar": 35,
+        "tinggi": 35,
+        "kuat": 0.5
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "4": [
+      {
+        "efek": "kedip-pelita",
+        "x": 8,
+        "y": 43,
+        "kuat": 0.8
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "5": [
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "6": [
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.7
+      }
+    ],
+    "7": [
+      {
+        "efek": "debu-cahaya",
+        "x": 82,
+        "y": 30,
+        "lebar": 30,
+        "tinggi": 40,
+        "kuat": 0.5
+      }
+    ],
+    "8": [
+      {
+        "efek": "kabut",
+        "y": 45,
+        "tinggi": 20,
+        "kuat": 0.3
+      }
+    ],
+    "9": [
+      {
+        "efek": "debu-cahaya",
+        "x": 25,
+        "y": 20,
+        "lebar": 35,
+        "tinggi": 30,
+        "kuat": 0.6
+      }
+    ],
+    "10": [
+      {
+        "efek": "kedip-pelita",
+        "x": 78,
+        "y": 20,
+        "kuat": 0.8
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "11": [
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "13": [
+      {
+        "efek": "debu-cahaya",
+        "x": 83,
+        "y": 23,
+        "lebar": 30,
+        "tinggi": 35,
+        "kuat": 0.5
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.5
+      }
+    ],
+    "14": [
+      {
+        "efek": "debu-cahaya",
+        "x": 88,
+        "y": 35,
+        "lebar": 18,
+        "tinggi": 30,
+        "kuat": 0.5
+      }
+    ],
+    "15": [
+      {
+        "efek": "debu-cahaya",
+        "x": 20,
+        "y": 15,
+        "lebar": 35,
+        "tinggi": 25,
+        "kuat": 0.5
+      }
+    ],
+    "16": [
+      {
+        "efek": "debu-cahaya",
+        "x": 30,
+        "y": 35,
+        "lebar": 40,
+        "tinggi": 40,
+        "kuat": 0.6
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "18": [
+      {
+        "efek": "debu-cahaya",
+        "x": 50,
+        "y": 45,
+        "lebar": 40,
+        "tinggi": 35,
+        "kuat": 0.4
+      }
+    ]
+  }
+}
