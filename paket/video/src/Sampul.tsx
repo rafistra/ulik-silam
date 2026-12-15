@@ -3,7 +3,7 @@ import { AbsoluteFill } from 'remotion';
 import { DAFTAR_ADEGAN } from './data/adegan';
 import { pasangData, type DataVideo } from './data/pasang';
 import { SAMPUL_ADEGAN, TEPI_GELAP } from './data/setelan';
-import { BAGIAN_SERI, JUDUL_SAMPUL, KATA_KUNCI, LAPISAN, LATAR, SERI } from './data/proyek';
+import { BAGIAN_SERI, JUDUL_SAMPUL, KATA_KUNCI, LABEL_SAMPUL, LAPISAN, LATAR, SERI } from './data/proyek';
 import { TepiGelap } from './komponen/Efek';
 import { Ilustrasi } from './komponen/Ilustrasi';
 import { LabelLapisan } from './komponen/LabelLapisan';
@@ -45,30 +45,33 @@ function judulBerkunci(judul: string, kunci: string | null): React.ReactNode {
  * dari bawah, kiri `aman-kiri`, kanan `aman-kanan`. Tanpa label lapisan dan tanpa logo. Sama untuk TikTok dan YouTube:
  * teks berada di antara 1020 dan 1400 px, di dalam potongan 3:4 grid profil TikTok (POTONG_TIKTOK, 240–1680 px).
  */
-const TeksSampulMalam: React.FC = () => (
-  <>
-    {TEPI_GELAP > 0 ? <TepiGelap kuat={TEPI_GELAP} /> : null}
-    {/* Gradasi pratinjau Thumbnail: transparan sampai 45% tinggi, lalu ke latar 0,9 (E6) di bawah. */}
-    <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(to bottom, transparent 45%, ${WARNA.latar}E6)` }} />
-    <div style={{ position: 'absolute', left: ZONA.kiri, right: ZONA.kanan, bottom: 520, display: 'flex', flexDirection: 'column', gap: 18 }}>
-      {SERI?.nama ? <div style={{ ...TIPE.labelSeri, color: WARNA.tinta }}>{teksLabelSeri(SERI)}</div> : null}
-      <div
-        style={{
-          ...TIPE.judulSampul,
-          color: WARNA.tinta,
-          textShadow: BAYANGAN_TEKS,
-          textWrap: 'balance',
-          display: '-webkit-box',
-          WebkitLineClamp: 3,
-          WebkitBoxOrient: 'vertical',
-          overflow: 'hidden',
-        }}
-      >
-        {judulBerkunci(JUDUL_SAMPUL, KATA_KUNCI)}
+const TeksSampulMalam: React.FC = () => {
+  const label = LABEL_SAMPUL ?? (SERI?.nama ? teksLabelSeri(SERI) : '');
+  return (
+    <>
+      {TEPI_GELAP > 0 ? <TepiGelap kuat={TEPI_GELAP} /> : null}
+      {/* Gradasi pratinjau Thumbnail: transparan sampai 45% tinggi, lalu ke latar 0,9 (E6) di bawah. */}
+      <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(to bottom, transparent 45%, ${WARNA.latar}E6)` }} />
+      <div style={{ position: 'absolute', left: ZONA.kiri, right: ZONA.kanan, bottom: 520, display: 'flex', flexDirection: 'column', gap: 18 }}>
+        {label ? <div style={{ ...TIPE.labelSeri, color: WARNA.tinta }}>{label}</div> : null}
+        <div
+          style={{
+            ...TIPE.judulSampul,
+            color: WARNA.tinta,
+            textShadow: BAYANGAN_TEKS,
+            textWrap: 'balance',
+            display: '-webkit-box',
+            WebkitLineClamp: 3,
+            WebkitBoxOrient: 'vertical',
+            overflow: 'hidden',
+          }}
+        >
+          {judulBerkunci(JUDUL_SAMPUL, KATA_KUNCI)}
+        </div>
       </div>
-    </div>
-  </>
-);
+    </>
+  );
+};
 
 export const Sampul: React.FC<{ data: DataVideo; platform?: PlatformSampul; posisi?: PosisiSampul }> = ({ data, platform = 'youtube', posisi = POSISI_BAWAAN }) => {
   pasangData(data);

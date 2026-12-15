@@ -27,6 +27,8 @@ export interface DataProyek {
   ulikan: { teks: string; sumber: string };
   /** Ulik Malam: seri dan episode (label `NAMA SERI - EPISODE N`); null = bukan seri atau Ulik Silam. */
   seri: { nama: string; episode: number | null; total: number | null } | null;
+  /** Ulik Malam: label di atas judul sampul (bisa diedit di katalog); kosong = tidak tampil, tidak ada = label seri. */
+  labelSampul?: string;
   /** Ulik Malam: jenis cerita (pengganti lapisan); null di Ulik Silam. */
   jenisCerita: JenisCerita | null;
   /** Ulik Malam: satu kata kunci judul (diwarnai bara-teks di sampul); null di Ulik Silam. */
@@ -50,6 +52,7 @@ export let LATAR = '';
 export let BAGIAN_SERI = '';
 export let ULIKAN = { teks: '', sumber: '' };
 export let SERI: DataProyek['seri'] = null;
+export let LABEL_SAMPUL: string | undefined;
 export let JENIS_CERITA: DataProyek['jenisCerita'] = null;
 export let KATA_KUNCI: DataProyek['kataKunci'] = null;
 export let KARTU_PENUTUP: DataProyek['kartuPenutup'] = null;
@@ -69,6 +72,7 @@ export function pasangProyek(d: DataProyek) {
   BAGIAN_SERI = d.bagianSeri;
   ULIKAN = d.ulikan;
   SERI = d.seri ?? null;
+  LABEL_SAMPUL = d.labelSampul;
   JENIS_CERITA = d.jenisCerita ?? null;
   KATA_KUNCI = d.kataKunci ?? null;
   KARTU_PENUTUP = d.kartuPenutup ?? null;

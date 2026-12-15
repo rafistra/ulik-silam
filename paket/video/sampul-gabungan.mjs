@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { uraiKonsep } from '../urai-konsep/index.mjs';
-import { AKAR, bacaYaml, dataKonsep, jepitPosisi, siapkan } from './siapkan.mjs';
+import { AKAR, bacaYaml, dataKonsep, jepitPosisi, siapkan, teksSampul } from './siapkan.mjs';
 import { kanal, AKUN_BAWAAN } from './merek.mjs';
 import { lapisanSampul, teksPenanda, uraiGabungan } from './gabungan.mjs';
 
@@ -16,12 +16,6 @@ export function pasangAdeganSampul(data, adegan) {
   }
   data.setelan.SAMPUL_ADEGAN = adegan;
   data.aset.sampul = {};
-}
-
-/** Tiga tulisan sampul: nilai tersimpan mengalahkan bawaan. Penanda dan latar boleh dikosongkan (tidak tampil); judul tidak. */
-export function teksSampul(simpan, bawaan) {
-  const ambil = (k) => (typeof simpan?.[k] === 'string' ? simpan[k].trim() : bawaan[k]);
-  return { penanda: ambil('penanda'), latar: ambil('latar'), judul: ambil('judul') || bawaan.judul };
 }
 
 /**
@@ -53,8 +47,7 @@ export function siapkanSampulGabungan(slug, { bagian = null, basisFont = null } 
   const teksBawaan = { penanda: teksPenanda(kn.video?.satuanGabungan, 'sampul', 0, daftar.length), latar: urai.latarSampul, judul: urai.judulSampul };
   const teks = teksSampul(simpan, teksBawaan);
   Object.assign(data.proyek, { judulSampul: teks.judul, latar: teks.latar, kataKunci: urai.kataKunciSampul, lapisan });
-  // Varian kontrak episode menampilkan label seri dari proyek.seri; varian lain dari bagianSeri.
-  if (episode) data.proyek.seri = { nama: teks.penanda, episode: null, total: daftar.length };
+  if (episode) data.proyek.labelSampul = teks.penanda;
   else data.proyek.bagianSeri = teks.penanda;
   const milikSimpanan = asal === tersimpan;
   return {

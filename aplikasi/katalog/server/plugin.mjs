@@ -677,8 +677,8 @@ export default function katalogPlugin() {
               prioritas: (v) => v === null || Number.isInteger(v),
               catatan: (v) => typeof v === 'string',
               // pilihan sampul: adegan (nomor atau "khusus" untuk ilustrasi/sampul.*), judul di layar sampul, dan posisi gambar
-              // per platform (tiktok/youtube: {x, y, skala} angka; dijepit saat dibaca); null = bawaan. Hanya proyek
-              // gabungan: `bagian` (slug sumber gambar), `penanda`, dan `latar` (tulisan kecil di atas judul; kosong = tidak tampil).
+              // per platform (tiktok/youtube: {x, y, skala} angka; dijepit saat dibaca); null = bawaan. `penanda` dan `latar`
+              // = tulisan kecil di atas judul (kosong = tidak tampil). `bagian` (slug sumber gambar) hanya untuk proyek gabungan.
               sampul: (v) =>
                 v === null ||
                 (typeof v === 'object' &&

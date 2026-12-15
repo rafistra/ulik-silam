@@ -9,6 +9,12 @@ import { uraiKonsep } from '../urai-konsep/index.mjs';
 import { ffmpeg } from './ffmpeg.mjs';
 import { dirMerek, kanal, AKUN_BAWAAN } from './merek.mjs';
 
+/** Tiga tulisan sampul: nilai tersimpan mengalahkan bawaan. Penanda dan latar boleh dikosongkan (tidak tampil); judul tidak. */
+export function teksSampul(simpan, bawaan) {
+  const ambil = (k) => (typeof simpan?.[k] === 'string' ? simpan[k].trim() : bawaan[k]);
+  return { penanda: ambil('penanda'), latar: ambil('latar'), judul: ambil('judul') || bawaan.judul };
+}
+
 /** Posisi gambar sampul sah: x, y −50…50 (% kanvas), skala 1–1,5. Sama dengan jepitPosisi di src/lib/sampul.ts. */
 export function jepitPosisi(p) {
   const o = p && typeof p === 'object' ? p : {};
@@ -507,21 +513,29 @@ export function siapkan(slug, { basis = null, basisFont = null, gabungan = null 
   const fileSetelan = path.join(folder, 'setelan.json');
   const setelan = fs.existsSync(fileSetelan) ? JSON.parse(fs.readFileSync(fileSetelan, 'utf8')) : {};
 
-  // Pilihan sampul dari katalog (proyek.yaml `sampul: {"adegan": n|"khusus", "judul": "..."}`) mengalahkan bawaan.
-  // Bawaan: ilustrasi/sampul.* bila ada, selain itu SAMPUL_ADEGAN di setelan.json (atau adegan 1); judul dari KONSEP.md.
+  // Pilihan sampul dari katalog (proyek.yaml `sampul: {"adegan": n|"khusus", "penanda", "latar", "judul"}`) mengalahkan bawaan.
+  // Bawaan: ilustrasi/sampul.* bila ada, selain itu SAMPUL_ADEGAN di setelan.json (atau adegan 1); tulisan dari KONSEP.md.
   const bawaan = { adegan: aset.sampul.gambar ? 'khusus' : setelan.SAMPUL_ADEGAN ?? 1, judul: d.proyek.judulSampul };
   const pilih = bacaYaml(path.join(folder, 'proyek.yaml')).sampul || {};
   const adeganSampul = pilih.adegan === 'khusus' && !aset.sampul.gambar ? bawaan.adegan : pilih.adegan ?? bawaan.adegan;
-  const judulSampul = typeof pilih.judul === 'string' && pilih.judul.trim() ? pilih.judul.trim() : bawaan.judul;
+  // Varian kontrak episode: penanda = label seri, tanpa baris latar. `seri` tidak diubah karena juga dipakai di dalam video.
+  const episode = kanal(d.proyek.akun).kontrak?.varian === 'episode';
+  const seri = d.proyek.seri;
+  const labelSeri = seri?.nama ? (seri.episode != null ? `${seri.nama} - Episode ${seri.episode}` : seri.nama) : '';
+  const teksBawaan = { penanda: episode ? labelSeri : d.proyek.bagianSeri, latar: d.proyek.latar || '', judul: bawaan.judul };
+  const teks = teksSampul(pilih, teksBawaan);
   if (adeganSampul !== 'khusus') {
     setelan.SAMPUL_ADEGAN = adeganSampul;
     aset.sampul = {};
   }
-  d.proyek.judulSampul = judulSampul;
+  d.proyek.judulSampul = teks.judul;
+  d.proyek.latar = teks.latar;
+  if (episode) d.proyek.labelSampul = teks.penanda;
+  else d.proyek.bagianSeri = teks.penanda;
   d.proyek.gabungan = gabungan;
   // Posisi gambar per platform (`sampul.tiktok`, `sampul.youtube`: {x, y, skala}); tidak ada = bawaan. Dijepit sama dengan src/lib/sampul.ts.
   const posisi = Object.fromEntries(['tiktok', 'youtube'].map((pl) => [pl, jepitPosisi(pilih[pl])]));
-  const sampul = { adegan: adeganSampul, judul: judulSampul, bawaan, adaKhusus: bawaan.adegan === 'khusus', posisi };
+  const sampul = { adegan: adeganSampul, judul: teks.judul, teks, teksBawaan, adaLatar: !episode, bawaan, adaKhusus: bawaan.adegan === 'khusus', posisi };
 
   const data = { ...d, warnaPeta, setelan, aset, jeda, kataNarasi, petaTerbangun, basis, basisFont, sampul };
   return { data, kurang, peringatan, lokasi, konsep: k };

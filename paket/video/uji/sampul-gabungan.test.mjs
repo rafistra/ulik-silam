@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { teksSampul } from '../sampul-gabungan.mjs';
+import { teksSampul } from '../siapkan.mjs';
 
 const BAWAAN = { penanda: 'Seri lengkap', latar: 'Kisah Inggit', judul: 'Sampai ke Gerbang' };
 

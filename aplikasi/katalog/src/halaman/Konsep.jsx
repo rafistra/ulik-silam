@@ -1185,6 +1185,40 @@ function SampulGabungan({ data, bagian, judulDari }) {
 }
 
 const KUNCI_TEKS_SAMPUL = ['penanda', 'latar', 'judul'];
+/** Tulisan sampul tanpa spasi tepi; judul kosong kembali ke bawaan (penanda dan latar boleh kosong). */
+const rapikanTeksSampul = (teks, bawaan) => ({ penanda: teks.penanda.trim(), latar: teks.latar.trim(), judul: teks.judul.trim() || bawaan.judul });
+/** Hanya tulisan yang berbeda dari bawaan, untuk disimpan di proyek.yaml. */
+const teksSampulDiubah = (bersih, bawaan) => Object.fromEntries(KUNCI_TEKS_SAMPUL.filter((k) => bersih[k] !== bawaan[k]).map((k) => [k, bersih[k]]));
+/** Bagian `proyek` data pratinjau untuk tulisan sampul; tanpa latar = varian episode (label seri). */
+const proyekSampul = (proyek, bersih, adaLatar) => ({ ...proyek, judulSampul: bersih.judul, latar: bersih.latar, ...(adaLatar ? { bagianSeri: bersih.penanda } : { labelSampul: bersih.penanda }) });
+
+/** Isian penanda, baris kecil, dan judul sampul; dipakai proyek biasa dan gabungan. */
+function TulisanSampul({ teks, bawaan, adaLatar, ubahTeks }) {
+  const bersih = rapikanTeksSampul(teks, bawaan);
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+      <span className="label">Tulisan di sampul</span>
+      {[['penanda', 'Penanda'], ...(adaLatar ? [['latar', 'Baris kecil']] : [])].map(([k, nama]) => (
+        <label key={k} className="kecil" style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+          {nama}
+          <input type="text" value={teks[k]} maxLength={80} onChange={(e) => ubahTeks(k, e.target.value)} />
+        </label>
+      ))}
+      <label className="kecil" style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+        Judul
+        <textarea value={teks.judul} rows={2} maxLength={160} onChange={(e) => ubahTeks('judul', e.target.value)} style={{ minHeight: 64, fontFamily: 'var(--serif)', fontSize: 20, lineHeight: '26px' }} />
+      </label>
+      <p className="redup kecil">
+        Judul maksimal tiga baris. {adaLatar ? 'Penanda dan baris kecil' : 'Penanda'} boleh dikosongkan agar tidak tampil. Hanya mengubah sampul, bukan tulisan di dalam video.{' '}
+        {KUNCI_TEKS_SAMPUL.some((k) => bersih[k] !== bawaan[k]) && (
+          <button type="button" onClick={() => KUNCI_TEKS_SAMPUL.forEach((k) => ubahTeks(k, bawaan[k]))} style={{ minHeight: 28, padding: '0 8px' }}>
+            Kembalikan tulisan
+          </button>
+        )}
+      </p>
+    </div>
+  );
+}
 
 /** Pratinjau, tulisan, pilihan gambar, dan tombol; `children` = status dan hasil render di bawah tombol. */
 function PilihSampulGabungan({ slug, d, teks, ubahTeks, sibuk, onRender, children }) {
@@ -1194,16 +1228,15 @@ function PilihSampulGabungan({ slug, d, teks, ubahTeks, sibuk, onRender, childre
   const [posisi, setPosisi] = useState(d.posisi);
   useEffect(() => setAdegan(d.adegan), [d.adegan]);
   useEffect(() => setPosisi(d.posisi), [kunciPosisi]); // eslint-disable-line react-hooks/exhaustive-deps
-  const bersih = { penanda: teks.penanda.trim(), latar: teks.latar.trim(), judul: teks.judul.trim() || d.teksBawaan.judul };
+  const bersih = rapikanTeksSampul(teks, d.teksBawaan);
   const berubah = KUNCI_TEKS_SAMPUL.some((k) => bersih[k] !== d.teks[k]) || d.bagian !== d.tersimpan || adegan !== d.adegan || !posisiSama(posisi, d.posisi);
   const url = (rel) => (rel ? `${dv.basis}/${rel.split('/').map(encodeURIComponent).join('/')}` : null);
   const pilihan = [...(dv.aset.sampul.gambar ? ['khusus'] : []), ...dv.adegan.map((a) => a.nomor)];
   const pratinjau = useMemo(() => {
-    const penanda = d.adaLatar ? { bagianSeri: bersih.penanda } : { seri: { ...dv.proyek.seri, nama: bersih.penanda } };
-    const x = { ...dv, proyek: { ...dv.proyek, judulSampul: bersih.judul, latar: bersih.latar, ...penanda } };
+    const x = { ...dv, proyek: proyekSampul(dv.proyek, bersih, d.adaLatar) };
     return adegan === 'khusus' ? x : { ...x, setelan: { ...dv.setelan, SAMPUL_ADEGAN: adegan }, aset: { ...dv.aset, sampul: {} } };
   }, [dv, adegan, bersih.penanda, bersih.latar, bersih.judul]); // eslint-disable-line react-hooks/exhaustive-deps
-  const simpan = () => kirim(`/api/proyek/${slug}`, { sampul: { bagian: d.bagian, adegan, ...Object.fromEntries(KUNCI_TEKS_SAMPUL.filter((k) => bersih[k] !== d.teksBawaan[k]).map((k) => [k, bersih[k]])), tiktok: posisi } });
+  const simpan = () => kirim(`/api/proyek/${slug}`, { sampul: { bagian: d.bagian, adegan, ...teksSampulDiubah(bersih, d.teksBawaan), tiktok: posisi } });
   const simpanSaja = async () => {
     try {
       await simpan();
@@ -1227,30 +1260,7 @@ function PilihSampulGabungan({ slug, d, teks, ubahTeks, sibuk, onRender, childre
         <AturPosisi platform="tiktok" posisi={posisi} onPosisi={setPosisi} />
       </div>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-          <span className="label">Tulisan di sampul</span>
-          {[
-            ['penanda', 'Penanda'],
-            ...(d.adaLatar ? [['latar', 'Baris kecil']] : []),
-          ].map(([k, nama]) => (
-            <label key={k} className="kecil" style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-              {nama}
-              <input type="text" value={teks[k]} maxLength={80} onChange={(e) => ubahTeks(k, e.target.value)} />
-            </label>
-          ))}
-          <label className="kecil" style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-            Judul
-            <textarea value={teks.judul} rows={2} maxLength={160} onChange={(e) => ubahTeks('judul', e.target.value)} style={{ minHeight: 64, fontFamily: 'var(--serif)', fontSize: 20, lineHeight: '26px' }} />
-          </label>
-          <p className="redup kecil">
-            Judul maksimal tiga baris. {d.adaLatar ? 'Penanda dan baris kecil' : 'Penanda'} boleh dikosongkan agar tidak tampil. Hanya mengubah sampul, bukan tulisan di dalam video.{' '}
-            {KUNCI_TEKS_SAMPUL.some((k) => bersih[k] !== d.teksBawaan[k]) && (
-              <button type="button" onClick={() => KUNCI_TEKS_SAMPUL.forEach((k) => ubahTeks(k, d.teksBawaan[k]))} style={{ minHeight: 28, padding: '0 8px' }}>
-                Kembalikan tulisan
-              </button>
-            )}
-          </p>
-        </div>
+        <TulisanSampul teks={teks} bawaan={d.teksBawaan} adaLatar={d.adaLatar} ubahTeks={ubahTeks} />
         <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
           <span className="label" id="label-adegan-sampul">
             Gambar
@@ -1274,32 +1284,33 @@ function PilihSampulGabungan({ slug, d, teks, ubahTeks, sibuk, onRender, childre
 
 /** Pilihan adegan, judul, dan posisi gambar per platform, disimpan di proyek.yaml (`sampul`), dengan pratinjau langsung. */
 function PilihSampul({ data, dv, sibuk, onRender }) {
-  const s = dv.sampul || { adegan: 1, judul: dv.proyek.judulSampul, bawaan: { adegan: 1, judul: dv.proyek.judulSampul } };
+  const s = dv.sampul;
   const kunciPosisi = JSON.stringify(s.posisi || {});
   const posisiTersimpan = useMemo(() => ({ tiktok: jepitPosisi(s.posisi?.tiktok), youtube: jepitPosisi(s.posisi?.youtube) }), [kunciPosisi]);
   const [adegan, setAdegan] = useState(s.adegan);
-  const [judul, setJudul] = useState(s.judul);
+  const [teks, setTeks] = useState(s.teks);
+  const ubahTeks = (k, v) => setTeks((x) => ({ ...x, [k]: v }));
+  const bersih = rapikanTeksSampul(teks, s.teksBawaan);
   const [platform, setPlatform] = useState('tiktok');
   const [posisi, setPosisi] = useState(posisiTersimpan);
   useEffect(() => {
     setAdegan(s.adegan);
-    setJudul(s.judul);
-  }, [s.adegan, s.judul]);
+    setTeks(s.teks);
+  }, [s.adegan, s.teks.penanda, s.teks.latar, s.teks.judul]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => setPosisi(posisiTersimpan), [posisiTersimpan]);
   const ubahPosisi = useMemo(() => (p) => setPosisi((lama) => ({ ...lama, [platform]: p })), [platform]);
   const posisiBerubah = ['tiktok', 'youtube'].some((pl) => !posisiSama(posisi[pl], posisiTersimpan[pl]));
-  const berubah = adegan !== s.adegan || judul.trim() !== s.judul || posisiBerubah;
+  const berubah = adegan !== s.adegan || KUNCI_TEKS_SAMPUL.some((k) => bersih[k] !== s.teks[k]) || posisiBerubah;
   const adaKhusus = !!data.aset.sampul || s.bawaan.adegan === 'khusus';
   const pratinjau = useMemo(() => {
-    const d = { ...dv, proyek: { ...dv.proyek, judulSampul: judul.trim() || s.bawaan.judul } };
+    const d = { ...dv, proyek: proyekSampul(dv.proyek, bersih, s.adaLatar) };
     if (adegan === 'khusus') return d;
     return { ...d, setelan: { ...dv.setelan, SAMPUL_ADEGAN: adegan }, aset: { ...dv.aset, sampul: {} } };
-  }, [dv, adegan, judul]);
+  }, [dv, adegan, bersih.penanda, bersih.latar, bersih.judul]); // eslint-disable-line react-hooks/exhaustive-deps
   const simpan = async () => {
-    const judulBersih = judul.trim();
     const isi = {
       adegan: adegan === s.bawaan.adegan ? null : adegan,
-      judul: !judulBersih || judulBersih === s.bawaan.judul ? null : judulBersih,
+      ...teksSampulDiubah(bersih, s.teksBawaan),
       tiktok: posisiSama(posisi.tiktok, POSISI_BAWAAN) ? null : posisi.tiktok,
       youtube: posisiSama(posisi.youtube, POSISI_BAWAAN) ? null : posisi.youtube,
     };
@@ -1340,20 +1351,7 @@ function PilihSampul({ data, dv, sibuk, onRender }) {
           <AturPosisi platform={platform} posisi={p} onPosisi={ubahPosisi} />
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-            <label htmlFor="judul-sampul" className="label">
-              Judul di sampul
-            </label>
-            <textarea id="judul-sampul" value={judul} rows={2} maxLength={160} onChange={(e) => setJudul(e.target.value)} style={{ minHeight: 64, fontFamily: 'var(--serif)', fontSize: 20, lineHeight: '26px' }} />
-            <p className="redup kecil">
-              Maksimal tiga baris di sampul; yang lebih panjang terpotong. Sama untuk TikTok dan YouTube. Bawaan dari KONSEP.md: “{s.bawaan.judul}”.{' '}
-              {judul.trim() !== s.bawaan.judul && (
-                <button type="button" onClick={() => setJudul(s.bawaan.judul)} style={{ minHeight: 28, padding: '0 8px' }}>
-                  Kembalikan
-                </button>
-              )}
-            </p>
-          </div>
+          <TulisanSampul teks={teks} bawaan={s.teksBawaan} adaLatar={s.adaLatar} ubahTeks={ubahTeks} />
           <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
             <span className="label" id="label-adegan-sampul">
               Gambar
