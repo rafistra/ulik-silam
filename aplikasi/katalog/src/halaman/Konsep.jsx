@@ -1111,11 +1111,11 @@ function KisiAdegan({ pilihan, adegan, onPilih, srcDari }) {
 
 /**
  * Sampul TikTok proyek gabungan: gambar dari adegan bagian mana pun, posisi, dan render. Pilihan disimpan di proyek.yaml
- * gabungan (`sampul: {bagian, adegan, judul, tiktok}`); judul bawaan dan baris kecilnya dari GABUNGAN.md.
+ * gabungan (`sampul: {bagian, adegan, penanda, latar, judul, tiktok}`); tulisan bawaannya dari GABUNGAN.md.
  */
 function SampulGabungan({ data, bagian, judulDari }) {
   const [dipilih, setDipilih] = useState(null); // slug bagian yang dilihat; null = pilihan tersimpan
-  const [judul, setJudul] = useState(null); // judul yang sedang diketik (tetap saat berpindah bagian); null = tersimpan
+  const [ketikan, setKetikan] = useState({}); // tulisan yang sedang diubah (tetap saat berpindah bagian)
   const { data: d, galat } = useData(`/api/proyek/${data.slug}/sampul-gabungan${dipilih ? `?bagian=${dipilih}` : ''}`, { jenis: ['proyek', 'aset'] });
   const tugas = useRender(data.slug);
   const jalan = !!tugas && ['jalan', 'tunggu'].includes(tugas.status);
@@ -1170,7 +1170,7 @@ function SampulGabungan({ data, bagian, judulDari }) {
         </div>
       </div>
       {d ? (
-        <PilihSampulGabungan key={d.bagian} slug={data.slug} d={d} judul={judul ?? d.judul} onJudul={setJudul} sibuk={jalan} onRender={mulai}>
+        <PilihSampulGabungan key={d.bagian} slug={data.slug} d={d} teks={{ ...d.teks, ...ketikan }} ubahTeks={(k, v) => setKetikan((x) => ({ ...x, [k]: v }))} sibuk={jalan} onRender={mulai}>
           {hasil}
         </PilihSampulGabungan>
       ) : galat ? (
@@ -1184,23 +1184,26 @@ function SampulGabungan({ data, bagian, judulDari }) {
   );
 }
 
-/** Pratinjau, pilihan gambar, dan tombol; `children` = status dan hasil render di bawah tombol. */
-function PilihSampulGabungan({ slug, d, judul, onJudul, sibuk, onRender, children }) {
+const KUNCI_TEKS_SAMPUL = ['penanda', 'latar', 'judul'];
+
+/** Pratinjau, tulisan, pilihan gambar, dan tombol; `children` = status dan hasil render di bawah tombol. */
+function PilihSampulGabungan({ slug, d, teks, ubahTeks, sibuk, onRender, children }) {
   const dv = d.data;
   const kunciPosisi = JSON.stringify(d.posisi);
   const [adegan, setAdegan] = useState(d.adegan);
   const [posisi, setPosisi] = useState(d.posisi);
   useEffect(() => setAdegan(d.adegan), [d.adegan]);
   useEffect(() => setPosisi(d.posisi), [kunciPosisi]); // eslint-disable-line react-hooks/exhaustive-deps
-  const judulBersih = judul.trim() || d.judulBawaan;
-  const berubah = judulBersih !== d.judul || d.bagian !== d.tersimpan || adegan !== d.adegan || !posisiSama(posisi, d.posisi);
+  const bersih = { penanda: teks.penanda.trim(), latar: teks.latar.trim(), judul: teks.judul.trim() || d.teksBawaan.judul };
+  const berubah = KUNCI_TEKS_SAMPUL.some((k) => bersih[k] !== d.teks[k]) || d.bagian !== d.tersimpan || adegan !== d.adegan || !posisiSama(posisi, d.posisi);
   const url = (rel) => (rel ? `${dv.basis}/${rel.split('/').map(encodeURIComponent).join('/')}` : null);
   const pilihan = [...(dv.aset.sampul.gambar ? ['khusus'] : []), ...dv.adegan.map((a) => a.nomor)];
   const pratinjau = useMemo(() => {
-    const x = { ...dv, proyek: { ...dv.proyek, judulSampul: judulBersih } };
+    const penanda = d.adaLatar ? { bagianSeri: bersih.penanda } : { seri: { ...dv.proyek.seri, nama: bersih.penanda } };
+    const x = { ...dv, proyek: { ...dv.proyek, judulSampul: bersih.judul, latar: bersih.latar, ...penanda } };
     return adegan === 'khusus' ? x : { ...x, setelan: { ...dv.setelan, SAMPUL_ADEGAN: adegan }, aset: { ...dv.aset, sampul: {} } };
-  }, [dv, adegan, judulBersih]);
-  const simpan = () => kirim(`/api/proyek/${slug}`, { sampul: { bagian: d.bagian, adegan, ...(judulBersih !== d.judulBawaan ? { judul: judulBersih } : {}), tiktok: posisi } });
+  }, [dv, adegan, bersih.penanda, bersih.latar, bersih.judul]); // eslint-disable-line react-hooks/exhaustive-deps
+  const simpan = () => kirim(`/api/proyek/${slug}`, { sampul: { bagian: d.bagian, adegan, ...Object.fromEntries(KUNCI_TEKS_SAMPUL.filter((k) => bersih[k] !== d.teksBawaan[k]).map((k) => [k, bersih[k]])), tiktok: posisi } });
   const simpanSaja = async () => {
     try {
       await simpan();
@@ -1225,15 +1228,25 @@ function PilihSampulGabungan({ slug, d, judul, onJudul, sibuk, onRender, childre
       </div>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-          <label htmlFor="judul-sampul" className="label">
-            Judul di sampul
+          <span className="label">Tulisan di sampul</span>
+          {[
+            ['penanda', 'Penanda'],
+            ...(d.adaLatar ? [['latar', 'Baris kecil']] : []),
+          ].map(([k, nama]) => (
+            <label key={k} className="kecil" style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+              {nama}
+              <input type="text" value={teks[k]} maxLength={80} onChange={(e) => ubahTeks(k, e.target.value)} />
+            </label>
+          ))}
+          <label className="kecil" style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+            Judul
+            <textarea value={teks.judul} rows={2} maxLength={160} onChange={(e) => ubahTeks('judul', e.target.value)} style={{ minHeight: 64, fontFamily: 'var(--serif)', fontSize: 20, lineHeight: '26px' }} />
           </label>
-          <textarea id="judul-sampul" value={judul} rows={2} maxLength={160} onChange={(e) => onJudul(e.target.value)} style={{ minHeight: 64, fontFamily: 'var(--serif)', fontSize: 20, lineHeight: '26px' }} />
           <p className="redup kecil">
-            Maksimal tiga baris di sampul; yang lebih panjang terpotong. Hanya mengubah sampul; judul di dalam video tetap dari GABUNGAN.md: “{d.judulBawaan}”.{' '}
-            {judulBersih !== d.judulBawaan && (
-              <button type="button" onClick={() => onJudul(d.judulBawaan)} style={{ minHeight: 28, padding: '0 8px' }}>
-                Kembalikan
+            Judul maksimal tiga baris. {d.adaLatar ? 'Penanda dan baris kecil' : 'Penanda'} boleh dikosongkan agar tidak tampil. Hanya mengubah sampul, bukan tulisan di dalam video.{' '}
+            {KUNCI_TEKS_SAMPUL.some((k) => bersih[k] !== d.teksBawaan[k]) && (
+              <button type="button" onClick={() => KUNCI_TEKS_SAMPUL.forEach((k) => ubahTeks(k, d.teksBawaan[k]))} style={{ minHeight: 28, padding: '0 8px' }}>
+                Kembalikan tulisan
               </button>
             )}
           </p>

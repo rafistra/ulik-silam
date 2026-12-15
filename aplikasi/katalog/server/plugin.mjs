@@ -621,7 +621,7 @@ export default function katalogPlugin() {
             const r = siapkanSampulGabungan(msg[1], { bagian: url.searchParams.get('bagian') || null });
             r.data.basisFont = `/media/merek/${r.data.proyek.akun}/font`;
             r.data.basis = basisMedia(r.asal, r.lokasi.aset);
-            return kirimJson(res, 200, { data: r.data, bagian: r.asal, tersimpan: r.tersimpan, judul: r.judul, judulBawaan: r.judulBawaan, adegan: r.adegan, posisi: r.posisi });
+            return kirimJson(res, 200, { data: r.data, bagian: r.asal, tersimpan: r.tersimpan, teks: r.teks, teksBawaan: r.teksBawaan, adaLatar: r.adaLatar, adegan: r.adegan, posisi: r.posisi });
           }
           if (m && m[2] === 'render' && req.method === 'POST') {
             const body = await bacaBody(req);
@@ -677,16 +677,16 @@ export default function katalogPlugin() {
               prioritas: (v) => v === null || Number.isInteger(v),
               catatan: (v) => typeof v === 'string',
               // pilihan sampul: adegan (nomor atau "khusus" untuk ilustrasi/sampul.*), judul di layar sampul, dan posisi gambar
-              // per platform (tiktok/youtube: {x, y, skala} angka; dijepit saat dibaca); null = bawaan. `bagian` hanya untuk
-              // proyek gabungan: slug bagian sumber gambar.
+              // per platform (tiktok/youtube: {x, y, skala} angka; dijepit saat dibaca); null = bawaan. Hanya proyek
+              // gabungan: `bagian` (slug sumber gambar), `penanda`, dan `latar` (tulisan kecil di atas judul; kosong = tidak tampil).
               sampul: (v) =>
                 v === null ||
                 (typeof v === 'object' &&
-                  Object.keys(v).every((k) => ['bagian', 'adegan', 'judul', 'tiktok', 'youtube'].includes(k)) &&
+                  Object.keys(v).every((k) => ['bagian', 'adegan', 'penanda', 'latar', 'judul', 'tiktok', 'youtube'].includes(k)) &&
                   (v.bagian == null || (data.bacaYaml(path.join(data.AKAR, 'proyek', m[1], 'proyek.yaml')).bagian || []).includes(v.bagian)) &&
                   ['tiktok', 'youtube'].every((pl) => v[pl] == null || (typeof v[pl] === 'object' && ['x', 'y', 'skala'].every((k) => Number.isFinite(v[pl][k])))) &&
                   (v.adegan == null || v.adegan === 'khusus' || Number.isInteger(v.adegan)) &&
-                  (v.judul == null || (typeof v.judul === 'string' && v.judul.length <= 160))),
+                  ['penanda', 'latar', 'judul'].every((k) => v[k] == null || (typeof v[k] === 'string' && v[k].length <= 160))),
             };
             const kunci = Object.keys(body);
             if (!kunci.length || kunci.some((k) => !boleh[k] || !boleh[k](body[k]))) return kirimJson(res, 400, { galat: body.tautan && typeof body.tautan === 'object' && Object.values(body.tautan).some(Boolean) && periksaTautan(body.tautan) ? periksaTautan(body.tautan) : 'Hanya tahap, prioritas, catatan, tautan, tanggal tayang, dan pilihan sampul yang boleh diubah dari katalog.' });

@@ -18,6 +18,12 @@ export function pasangAdeganSampul(data, adegan) {
   data.aset.sampul = {};
 }
 
+/** Tiga tulisan sampul: nilai tersimpan mengalahkan bawaan. Penanda dan latar boleh dikosongkan (tidak tampil); judul tidak. */
+export function teksSampul(simpan, bawaan) {
+  const ambil = (k) => (typeof simpan?.[k] === 'string' ? simpan[k].trim() : bawaan[k]);
+  return { penanda: ambil('penanda'), latar: ambil('latar'), judul: ambil('judul') || bawaan.judul };
+}
+
 /**
  * Data komposisi Sampul untuk proyek gabungan. `bagian` = slug bagian sumber gambar (bawaan: `sampul.bagian` di proyek.yaml,
  * selain itu bagian 1). Adegan dan posisi tersimpan hanya berlaku untuk bagian yang tersimpan; bagian lain memakai
@@ -42,21 +48,23 @@ export function siapkanSampulGabungan(slug, { bagian = null, basisFont = null } 
       return dataKonsep(uraiKonsep(md), md).proyek.lapisan;
     }),
   );
-  // Judul pilihan di katalog hanya untuk sampul; kartu judul di video tetap memakai GABUNGAN.md.
-  const judul = typeof simpan.judul === 'string' && simpan.judul.trim() ? simpan.judul.trim() : urai.judulSampul;
-  Object.assign(data.proyek, { judulSampul: judul, latar: urai.latarSampul, kataKunci: urai.kataKunciSampul, lapisan });
+  // Teks pilihan di katalog hanya untuk sampul; kartu judul di video tetap memakai GABUNGAN.md.
+  const episode = kn.kontrak?.varian === 'episode';
+  const teksBawaan = { penanda: teksPenanda(kn.video?.satuanGabungan, 'sampul', 0, daftar.length), latar: urai.latarSampul, judul: urai.judulSampul };
+  const teks = teksSampul(simpan, teksBawaan);
+  Object.assign(data.proyek, { judulSampul: teks.judul, latar: teks.latar, kataKunci: urai.kataKunciSampul, lapisan });
   // Varian kontrak episode menampilkan label seri dari proyek.seri; varian lain dari bagianSeri.
-  const penanda = teksPenanda(kn.video?.satuanGabungan, 'sampul', 0, daftar.length);
-  if (kn.kontrak?.varian === 'episode') data.proyek.seri = { nama: penanda, episode: null, total: daftar.length };
-  else data.proyek.bagianSeri = penanda;
+  if (episode) data.proyek.seri = { nama: teks.penanda, episode: null, total: daftar.length };
+  else data.proyek.bagianSeri = teks.penanda;
   const milikSimpanan = asal === tersimpan;
   return {
     data,
     lokasi,
     asal,
     tersimpan,
-    judul,
-    judulBawaan: urai.judulSampul,
+    teks,
+    teksBawaan,
+    adaLatar: !episode, // sampul varian episode hanya punya label seri dan judul
     adegan: (milikSimpanan ? simpan.adegan : null) ?? data.sampul.adegan,
     posisi: milikSimpanan && simpan.tiktok ? jepitPosisi(simpan.tiktok) : data.sampul.posisi.tiktok,
   };
