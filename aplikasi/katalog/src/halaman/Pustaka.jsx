@@ -59,7 +59,7 @@ export default function Pustaka() {
 
   return (
     <div className={terpilih ? 'pustaka dengan-panel' : 'pustaka'}>
-      <div>
+      <div className="kolom-pustaka">
         <div className="judul-halaman">
           <h1>Pustaka</h1>
         </div>
@@ -71,7 +71,7 @@ export default function Pustaka() {
               <Tautan key={j} href={`/pustaka?jenis=${j}`} aria-current={jenis === j ? 'page' : undefined}>
                 {nama} <span className="redup">{isi.length}</span>
                 {draf > 0 && (
-                  <span className="lencana" title={`${draf} draf`}>
+                  <span className="lencana" title={`${draf} draf`} aria-label={`${draf} draf`}>
                     {draf}
                   </span>
                 )}
@@ -91,7 +91,7 @@ export default function Pustaka() {
             Cari pustaka
           </label>
           <input id="cari-pustaka" type="search" placeholder="Cari nama, id, kata kunci…" value={cari} onChange={(e) => setCari(e.target.value)} />
-          <span className="kecil redup">{hasil.length} kartu</span>
+          <span className="kecil redup jumlah-saringan">{hasil.length} kartu</span>
         </div>
         {!hasil.length ? (
           <Kosong judul={kueri.get('cari') || status ? 'Tidak ada kartu yang cocok' : `Belum ada kartu ${namaJenis.toLowerCase()}`} />
@@ -99,7 +99,8 @@ export default function Pustaka() {
           <div className="kisi-kartu kisi-pustaka-baru">
             {hasil.map((a) => {
               const g = gambar(a);
-              const kanal = kanalKartu(a);
+              // Lencana kanal hanya berguna saat semua kanal tampil; di satu kanal isinya selalu sama.
+              const kanal = aktif === 'semua' ? kanalKartu(a) : [];
               return (
                 <button key={a.id} type="button" className={`kartu-pustaka${g ? '' : ' tanpa-gambar'}${terpilih?.id === a.id ? ' aktif' : ''}`} aria-pressed={terpilih?.id === a.id} onClick={() => ubahKueri({ kartu: terpilih?.id === a.id ? null : a.id }, { ganti: false })}>
                   {g ? (
@@ -112,10 +113,10 @@ export default function Pustaka() {
                     </span>
                   )}
                   <span className="badan-pustaka">
-                    <b>{a.judul || a.id}</b>
-                    <span className="baris-label">
+                    <b className="nama-pustaka">{a.judul || a.id}</b>
+                    <span className="meta-pustaka">
                       <span className={`pil-status ${a.status}`}>{a.status}</span>
-                      <span className="kecil redup">{(a.dipakai_di || []).length} proyek</span>
+                      <span className="redup">{(a.dipakai_di || []).length} proyek</span>
                     </span>
                     {kanal.length > 0 && (
                       <span className="baris-label">
