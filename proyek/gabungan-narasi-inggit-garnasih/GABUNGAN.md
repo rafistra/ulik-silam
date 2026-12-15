@@ -24,16 +24,18 @@
 **Judul:** Sampai ke Gerbang: kisah lengkap Inggit Garnasih, 1921–1984
 
 ```
-Ia menemani Soekarno dari penjara sampai pembuangan, lalu pergi sebelum Indonesia merdeka.
+Sebelum dikenal seluruh negeri, Soekarno adalah mahasiswa yang menumpang di rumah Inggit.
 
-Kisah lengkap Inggit Garnasih, ketiga Part dalam satu video: kabar rahasia lewat sebutir telur, makam ibunya di Ende, dan surat cerai yang disaksikan Hatta, Ki Hajar Dewantara, dan K.H. Mas Mansur.
+Bandung, 1920-an. Mereka menikah saat Soekarno masih kuliah dan nyaris tak punya uang. Inggit Garnasih yang mencari nafkah: anak kos, jahitan, dan bedak racikannya sendiri. Ketika suaminya dipenjara, menurut cerita Soekarno, kabar rahasia sampai ke selnya lewat sebutir telur. Ketika suaminya dibuang ke Ende, lalu ke Bengkulu, Inggit ikut.
 
-Bab:
-00:00 1. Telur Berlubang Jarum, Bandung 1921–1933
-02:58 2. Makam di Ende, Ende dan Bengkulu 1934–1942
-05:47 3. Gerbang yang Tak Ia Masuki, Jakarta dan Bandung 1942–1984
+Di tanah buangan, tulis Soekarno, Inggit tak pernah mengeluh. Namun di Bengkulu, sesuatu di rumah mereka mulai berubah. Sampai di mana Inggit akan terus mengantar?
 
-Menurutmu, pantaskah Inggit Garnasih bergelar pahlawan nasional?
+Kisah lengkap, ketiga Part dalam satu video:
+00:00 Bandung, 1921–1933
+02:58 Ende dan Bengkulu, 1934–1942
+05:47 Jakarta dan Bandung, 1942–1984
+
+Kalau kamu di posisi Inggit, apa yang akan kamu lakukan?
 
 Dituturkan ulang dari sumber sejarah; ilustrasi adalah rekonstruksi. Sumber utama: otobiografi Soekarno (Cindy Adams); Nirdi, skripsi Undip 2017; Naredi dkk., jurnal Historis 2020; Reni Nuryanti, Jawa Pos 2020.
 
