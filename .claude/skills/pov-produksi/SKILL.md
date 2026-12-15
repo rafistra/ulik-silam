@@ -1,6 +1,6 @@
 ---
 name: "pov-produksi"
-description: "Gunakan saat Rafi ingin memproduksi video 9:16 Ulik Silam atau Ulik Malam dari KONSEP.md (POV, narasi, daftar, episode seri horor; genre apa pun) di repo ulik-silam: menyiapkan proyek dan aset, memotong narasi, data peta, pemeriksaan aset, render lewat komposisi Remotion bersama (katalog atau npm run render), dan pembaruan dari KONSEP.md versi baru. Bukan untuk brainstorming atau menulis naskah."
+description: "Gunakan saat Rafi ingin memproduksi video 9:16 Ulik Silam atau Ulik Malam dari KONSEP.md (POV, narasi, daftar, episode seri horor; genre apa pun) di repo ulik-silam: menyiapkan proyek dan aset, memotong narasi, data peta, pemeriksaan aset, render lewat komposisi Remotion bersama (katalog atau npm run render), video gabungan seri lengkap untuk TikTok (GABUNGAN.md, kartu judul, sampul), dan pembaruan dari KONSEP.md versi baru. Bukan untuk brainstorming atau menulis naskah."
 ---
 
 # POV Produksi: dari KONSEP.md sampai video jadi
@@ -256,6 +256,29 @@ Laporkan hasilnya, ubah `tahap` menjadi `Rakit & render`, dan akhiri dengan "Ren
 ## Gabungan seri (TikTok)
 
 Setelah seri tamat, Rafi mengunggah **satu video gabungan hanya di TikTok** (playlist dan penonton baru yang ingin menonton dari awal sampai tamat). YouTube tetap per bagian; tidak ada versi gabungan di sana. Gabungan tidak membuat aset kreatif baru, hanya merender ulang bagian yang sudah tayang dalam mode gabungan lalu menyambungnya; karena itu tidak dihitung dalam batas 2 proyek di Aset dan Rakit & render. Isi tidak diubah: narasi, teks layar, dan kartu Ulikan tetap dari KONSEP.md tiap bagian.
+
+**Alur kerja.** Kerjakan berurutan dan berhenti di titik yang disebut. Contoh acuan: `proyek/gabungan-narasi-inggit-garnasih/` (disetujui Rafi, Desember 2026); tampilan seri berikutnya mengikuti contoh ini, dan penyimpangan hanya atas permintaan Rafi.
+
+1. **Siapkan.** Semua bagian sudah tayang (atau Rafi meminta lebih awal) dan punya render final. Buat proyeknya lewat tombol "Buat video gabungan" di halaman seri katalog, atau tulis `proyek.yaml` sendiri; slug selalu `gabungan-<slug-seri>`. Urutan `bagian` sama dengan `seri.yaml`.
+2. **Tulis GABUNGAN.md.** Usulkan judul seri, `Keterangan judul`, judul dan keterangan tiap bagian, judul TikTok, caption, dan hashtag. Aturannya:
+   - Judul seri dan judul bagian pendek (± 2 sampai 5 kata), diambil dari `SERI.md`, judul, atau benda dan momen kunci bagian itu. Keterangan berisi tempat dan rentang tahun (`Ende dan Bengkulu, 1934–1942`); Ulik Malam mengikuti `seri.yaml` dan tidak memakai tahun bila ceritanya rekaan.
+   - Tidak ada klaim baru: semua fakta sudah ada di KONSEP.md bagian-bagiannya. Judul bagian tidak membocorkan puncak bagian itu.
+   - Caption: kalimat pembuka, isi seri dalam satu kalimat, daftar bab (waktunya diisi di langkah 5), satu pertanyaan ke penonton, catatan sumber, lalu hashtag.
+
+   **Berhenti dan tunggu persetujuan Rafi**, karena mengubah judul setelah render berarti merender ulang bagiannya.
+3. **Cek sebelum render.** Jalankan `npm run gabung -- <slug> --cek`. Periksa musik yang akan terdengar di bawah setiap kartu judul: ukur beberapa detik awal cue pertama tiap bagian (`ffmpeg -ss <detik> -t 2 -i <cue> -af volumedetect -f null -`) di posisi yang jatuh di bawah kartu. Bila sepi atau masih fade masuk, isi `SETELAN_MUSIK.<cue>.dariGabungan` di setelan.json bagian itu agar bagian lagu yang penuh jatuh di bawah kartu. Nilainya berbeda untuk tiap lagu; jangan menyalin angka dari seri lain.
+4. **Render video** (`npm run gabung -- <slug>`, di latar belakang karena ± 10 menit per bagian), lalu periksa hasilnya, bukan hanya pesan selesai:
+   - ambil still di setiap kartu judul (sesudah hook di bagian 1; di awal bagian 2 dan seterusnya) dan lihat tulisannya;
+   - `freezedetect` di sekitar tiap kartu tidak menemukan gambar beku;
+   - volume di bawah kartu jelas terdengar (di proyek Inggit ± −14 sampai −22 dB rata-rata; ± −40 dB berarti nyaris hening dan `dariGabungan` perlu diatur);
+   - tidak ada `PERINGATAN` kenyaringan dan seluruh berkas terbaca sampai akhir.
+
+   Perbaikan satu bagian memakai `--bagian=N`, perbaikan lain memakai `--lanjut`.
+5. **Lengkapi data.** Salin waktu mulai bab yang dicetak perintah ke caption di GABUNGAN.md (bab 1 selalu 00:00; perbarui setiap kali durasi berubah), isi `render` dan `tanggal_render` di proyek.yaml, lalu buat ulang `STATUS.md`.
+6. **Sampul.** Di tab Render katalog (blok Sampul TikTok) pilih bagian dan adegan sumber gambar, posisi, penanda, baris kecil, dan judul, lalu render. Usulkan gambar yang mewakili seluruh seri, bukan hanya bagian 1. Render sampul sesudah video final, karena nomor versinya mengikuti video.
+
+   Kirim video dan sampul, sebutkan apa yang belum diperiksa (misalnya belum ditonton utuh), lalu **berhenti dan tunggu persetujuan Rafi**.
+7. **Sesudah tayang.** Isi `tautan.tiktok`, `tanggal_tayang`, dan `tahap: Tayang`, catat slug gabungan di `SERI.md` atau `seri.yaml`, buat ulang `STATUS.md`, lalu commit dan push.
 
 **Berkas.** `proyek/gabungan-<slug-seri>/proyek.yaml` dan `GABUNGAN.md`, ditulis bersama Rafi dari `SERI.md` atau judul tiap bagian, bukan dikarang saat produksi:
 

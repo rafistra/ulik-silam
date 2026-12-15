@@ -48,7 +48,7 @@ function ringkas(slug, proyek) {
     return { slug: p.slug, judul: p.judul, tahap: p.tahap, part: p.part, tanggalTayang: p.tanggalTayang, renderFinal: r ? new Date(r.waktu).toISOString() : null };
   });
   const tayang = bagian.filter((b) => TAYANG.includes(b.tahap)).length;
-  const gabungan = proyek.find((p) => p.format === 'Gabungan' && (p.dariSeri === slug || p.slug === `${slug}-gabungan`));
+  const gabungan = proyek.find((p) => p.format === 'Gabungan' && (p.dariSeri === slug || p.slug === `gabungan-${slug}` || p.slug === `${slug}-gabungan`)); // pola kedua: nama dari versi lama
   let videoUtuh = null;
   if (m.gabungan || gabungan) {
     const rg = gabungan ? renderFinal(gabungan.slug, data.bacaYaml(fileProyek(gabungan.slug))) : null;
@@ -279,7 +279,7 @@ export function buatGabungan(slugSeri) {
   if (d.videoUtuh?.proyek) throw galat('Video gabungan sudah ada.', 409);
   const belum = d.bagian.filter((b) => !b.renderFinal).length + Math.max(0, d.jumlah - d.bagian.length);
   if (belum) throw galat(`${belum} ${d.sebutanBagian} belum render final`, 409);
-  const slug = `${slugSeri}-gabungan`;
+  const slug = `gabungan-${slugSeri}`;
   if (fs.existsSync(path.dirname(fileProyek(slug)))) throw galat(`Slug ${slug} sudah dipakai`, 409);
   fs.mkdirSync(path.dirname(fileProyek(slug)), { recursive: true });
   data.tulisKunciBerkas(fileProyek(slug), {
@@ -292,10 +292,11 @@ export function buatGabungan(slugSeri) {
     bagian: d.bagian.map((b) => b.slug),
     tahap: 'Rakit & render',
     prioritas: null,
+    platform: ['TikTok'],
     render: '',
     tanggal_render: null,
     tanggal_tayang: null,
-    tautan: { tiktok: null, shorts: null },
+    tautan: { tiktok: null },
     catatan: '',
   });
   if (!d.gabungan) data.tulisKunciBerkas(fileSeri(slugSeri), { gabungan: true });
