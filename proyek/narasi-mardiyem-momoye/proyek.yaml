@@ -1,0 +1,21 @@
+judul: "Mereka Memanggilnya Momoye"
+slug: narasi-mardiyem-momoye
+format: Narasi
+lapisan: ["Sejarah"]
+latar: "Yogyakarta, Banjarmasin, dan Tokyo"
+seri: ""
+tahap: Naskah terverifikasi
+prioritas: null
+platform: ["TikTok", "YouTube Shorts"]
+versi_konsep: "v1, 2026-12-15"
+merek: null
+adegan: 17
+lembar_karakter: []
+aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
+render: ""
+tanggal_render: null
+tanggal_tayang: null
+tautan: {tiktok: null, shorts: null}
+metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
+asal_ide: ""
+catatan: "Tahap 2B belum dikerjakan: prompt Gemini, panduan audio, kartu Ulikan, judul dan caption"
