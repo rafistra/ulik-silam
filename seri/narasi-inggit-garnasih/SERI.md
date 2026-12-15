@@ -40,3 +40,7 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 3 Part. Ketiga konsep disetu
 - (B) Seri dibuka dari ruang perceraian 1943 di tiap Part, lalu mundur ke satu babak hidup.
 - (C) Benda dari tangan ke tangan: apa yang Inggit sembunyikan di balik kebaya, dan benda-benda di pengasingan (2 Part).
 - (D) Satu video ±2:30 tentang seluruh hidup Inggit.
+
+## Video gabungan
+
+Ketiga Part sudah tayang (2026-12-13 sampai 2026-12-15). Gabungan seri lengkap untuk TikTok: proyek `gabungan-narasi-inggit-garnasih` (`proyek/gabungan-narasi-inggit-garnasih/`). Teks layar "Bersambung ke Part 2/3" dan judul Part 2 dan 3 disembunyikan otomatis di mode gabungan; judulnya dibawa kartu bab.

@@ -2,7 +2,7 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-15, 96 proyek
+Diperbarui: 2026-12-15, 97 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
@@ -10,7 +10,7 @@ Diperbarui: 2026-12-15, 96 proyek
 | Brief | 0 | - |
 | Naskah terverifikasi | 30 | - |
 | Aset | 0 | 0 / 2 |
-| Rakit & render | 1 | 0 / 2 |
+| Rakit & render | 2 | 0 / 2 |
 | Tayang | 64 | - |
 | Evaluasi | 0 | - |
 
@@ -55,6 +55,7 @@ Diperbarui: 2026-12-15, 96 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| gabungan-narasi-inggit-garnasih | Sampai ke Gerbang: Inggit Garnasih (seri lengkap) | Gabungan | Gabungan, 3 bagian | 2026-12-15 | - | - |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
 
 ### Tayang

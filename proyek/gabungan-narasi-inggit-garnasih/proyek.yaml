@@ -1,0 +1,18 @@
+judul: "Sampai ke Gerbang: Inggit Garnasih (seri lengkap)"
+slug: gabungan-narasi-inggit-garnasih
+format: Gabungan
+akun: ulik-silam
+lapisan: ["Sejarah"]
+latar: "Bandung, Ende, Bengkulu, Jakarta"
+seri: narasi-inggit-garnasih
+dari_seri: narasi-inggit-garnasih
+bagian: ["narasi-inggit-garnasih-part-1","narasi-inggit-garnasih-part-2","narasi-inggit-garnasih-part-3"]
+tahap: Rakit & render
+prioritas: null
+platform: ["TikTok"]
+sampul: {"bagian":"narasi-inggit-garnasih-part-3","adegan":18,"tiktok":{"x":-0.5,"y":-21.6,"skala":1.5}}
+render: "render/gabungan-narasi-inggit-garnasih-2026-12-15-v1.mp4"
+tanggal_render: 2026-12-15
+tanggal_tayang: null
+tautan: {"tiktok":null}
+catatan: "Video gabungan tiga Part seri Inggit Garnasih, hanya untuk TikTok (seri/narasi-inggit-garnasih/SERI.md)."
