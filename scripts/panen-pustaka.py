@@ -361,8 +361,10 @@ def daftarkan(k):
         return "pakai-ulang"
     if k["jenis"] == "tokoh":
         for v in ADA.values():
-            if v["kartu"]["jenis"] == "tokoh" and v["kartu"].get("judul") == k["judul"] and k["_proyek"] not in v["kartu"]["dipakai_di"] \
+            if v["kartu"]["jenis"] == "tokoh" and v["kartu"].get("judul") == k["judul"] \
                     and difflib.SequenceMatcher(None, v["prompt"], k["_prompt"]).ratio() >= 0.6:
+                if k["_proyek"] in v["kartu"]["dipakai_di"]:
+                    return "sama"  # sudah dipanen, walau id kartunya diganti tangan
                 v["kartu"]["dipakai_di"].append(k["_proyek"])
                 v["ubah"] = True
                 return "tambah-proyek"
