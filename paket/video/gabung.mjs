@@ -8,12 +8,13 @@
 //         --json (progres sebagai baris JSON), --browser=<path Chrome>
 import fs from 'node:fs';
 import path from 'node:path';
-import { siapkan, bacaYaml, jepitPosisi, asetDir, AKAR } from './siapkan.mjs';
+import { siapkan, bacaYaml, asetDir, AKAR } from './siapkan.mjs';
 import { kanal, AKUN_BAWAAN } from './merek.mjs';
 import { jalankanRemotion } from './remotion.mjs';
 import { normalkan, ukurKenyaringan } from './kenyaringan.mjs';
 import { ffmpeg } from './ffmpeg.mjs';
-import { detikKlipJudul, kartuJudul, lapisanSampul, uraiGabungan, rencanaBagian, teksPenanda, periksaGabungan, segmenMutakhir, perluNormalUlang, versiBerikut } from './gabungan.mjs';
+import { pasangAdeganSampul, siapkanSampulGabungan } from './sampul-gabungan.mjs';
+import { detikKlipJudul, kartuJudul, uraiGabungan, rencanaBagian, teksPenanda, periksaGabungan, segmenMutakhir, perluNormalUlang, versiBerikut } from './gabungan.mjs';
 
 const arg = process.argv.slice(2);
 const slug = arg.find((a) => !a.startsWith('--'));
@@ -146,22 +147,14 @@ fs.mkdirSync(cache, { recursive: true });
 
 // ---------- Langkah 6: --sampul ----------
 if (opsi.sampul) {
-  const asal = sy.bagian ?? daftarSlug[0];
-  const { data, lokasi } = siapkan(asal);
-  const lapisan = lapisanSampul(siap.map((s) => s.data.proyek.lapisan));
-  Object.assign(data.proyek, { judulSampul: urai.judulSampul, latar: urai.latarSampul, kataKunci: urai.kataKunciSampul, lapisan });
-  // Varian kontrak episode menampilkan label seri dari proyek.seri; varian lain dari bagianSeri.
-  if (kn.kontrak?.varian === 'episode') data.proyek.seri = { nama: teksPenanda(satuan, 'sampul', 0, n), episode: null, total: n };
-  else data.proyek.bagianSeri = teksPenanda(satuan, 'sampul', 0, n);
-  if (sy.adegan != null) {
-    if (sy.adegan === 'khusus') {
-      if (!data.aset.sampul.gambar) gagal(`Bagian ${asal} tidak punya ilustrasi/sampul.* untuk adegan "khusus".`);
-    } else {
-      data.setelan.SAMPUL_ADEGAN = sy.adegan;
-      data.aset.sampul = {};
-    }
+  let s;
+  try {
+    s = siapkanSampulGabungan(slug);
+    pasangAdeganSampul(s.data, s.adegan);
+  } catch (e) {
+    gagal(e.message);
   }
-  const posisi = sy.tiktok ? jepitPosisi(sy.tiktok) : data.sampul.posisi.tiktok;
+  const { data, lokasi, asal, posisi } = s;
   fs.mkdirSync(hasilDir, { recursive: true });
   const v = versiBerikut(fs.readdirSync(hasilDir), slug);
   const vSampul = v === 'v1' ? 'v1' : `v${Number(v.slice(1)) - 1}`;

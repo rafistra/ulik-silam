@@ -222,6 +222,20 @@ const enc = (p) => p.split('/').map(encodeURIComponent).join('/');
 const daftar = (dir, re) => (fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => re.test(f)).sort() : []);
 const dua = (n) => String(n).padStart(2, '0');
 
+/** Berkas hasil render proyek, terurut: bukan mentah dulu, video dulu, lalu yang terbaru. */
+function daftarRender(sumber) {
+  const render = [];
+  for (const s of sumber) {
+    const dir = s.renderAkar || path.join(s.akar, s.render || 'render');
+    const url = s.renderUrl || `${s.url}/render`;
+    for (const f of daftar(dir, new RegExp(`${VIDEO.source}|${GAMBAR.source}`, 'i'))) {
+      const st = fs.statSync(path.join(dir, f));
+      render.push({ nama: f, url: `${url}/${encodeURIComponent(f)}`, jenis: VIDEO.test(f) ? 'video' : 'gambar', ukuran: st.size, tanggal: new Date(st.mtimeMs).toISOString(), mentah: /mentah/i.test(f), draf: /-(draf|uji-[\d-]+)\.\w+$/i.test(f) });
+    }
+  }
+  return render.sort((a, b) => (a.mentah - b.mentah) || (b.jenis === 'video') - (a.jenis === 'video') || b.tanggal.localeCompare(a.tanggal));
+}
+
 /** Slug nama tokoh untuk nama berkas (sama dengan slug() di scripts/panen-pustaka.py). */
 export function slugNama(s) {
   return s
@@ -305,16 +319,7 @@ export function asetProyek(slug, meta, k) {
     rujukan[n] = semuaDi(sumber, 'ilustrasi', new RegExp(`^rujukan-${n}(-\\d+)?\\.(png|jpe?g|webp)$`, 'i'));
   }
 
-  const render = [];
-  for (const s of sumber) {
-    const dir = s.renderAkar || path.join(s.akar, s.render || 'render');
-    const url = s.renderUrl || `${s.url}/render`;
-    for (const f of daftar(dir, new RegExp(`${VIDEO.source}|${GAMBAR.source}`, 'i'))) {
-      const st = fs.statSync(path.join(dir, f));
-      render.push({ nama: f, url: `${url}/${encodeURIComponent(f)}`, jenis: VIDEO.test(f) ? 'video' : 'gambar', ukuran: st.size, tanggal: new Date(st.mtimeMs).toISOString(), mentah: /mentah/i.test(f), draf: /-(draf|uji-[\d-]+)\.\w+$/i.test(f) });
-    }
-  }
-  render.sort((a, b) => (a.mentah - b.mentah) || (b.jenis === 'video') - (a.jenis === 'video') || b.tanggal.localeCompare(a.tanggal));
+  const render = daftarRender(sumber);
 
   const hitung = (o) => ({ ada: Object.values(o).filter(Boolean).length, total: Object.keys(o).length });
   const kelengkapan = {
@@ -614,7 +619,7 @@ export function detailProyek(slug) {
   const meta = bacaYaml(path.join(AKAR, 'proyek', slug, 'proyek.yaml'));
   if (meta.format === 'Gabungan') {
     const md = path.join(AKAR, 'proyek', slug, 'GABUNGAN.md');
-    return { slug, akun: akunProyek(meta), meta, versi: versiBerkas(path.join(AKAR, 'proyek', slug, 'proyek.yaml')), jenis: 'gabungan', konsep: null, gabunganMd: fs.existsSync(md) ? fs.readFileSync(md, 'utf8') : '' };
+    return { slug, akun: akunProyek(meta), meta, versi: versiBerkas(path.join(AKAR, 'proyek', slug, 'proyek.yaml')), jenis: 'gabungan', konsep: null, render: daftarRender(sumberBerkas(slug, meta)), gabunganMd: fs.existsSync(md) ? fs.readFileSync(md, 'utf8') : '' };
   }
   if (adalahCarousel(slug, meta)) {
     const cc = carousel(slug);

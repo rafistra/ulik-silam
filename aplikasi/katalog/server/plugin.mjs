@@ -7,6 +7,7 @@ import * as data from './data.mjs';
 import { buatPenjalan, skemaAlat } from './alat.mjs';
 import { buatPemeriksa, perintahClaude, pembandingClaude, programClaude } from './claude.mjs';
 import { siapkan, folderProyek } from '../../../paket/video/siapkan.mjs';
+import { siapkanSampulGabungan } from '../../../paket/video/sampul-gabungan.mjs';
 import { muatUlangKanal, ringkasRegistri, cssKanal, kanalProyek, cariKanal, semuaKanal } from './kanal.mjs';
 import { bacaPengaturan, ubahPengaturan } from './pengaturan.mjs';
 import { statusGit } from './git.mjs';
@@ -23,6 +24,7 @@ import { buatIde, PENANDA_BROWSER } from './ide.mjs';
 import { skillProyek } from '../src/skill.js';
 
 const RENDER = path.join(data.AKAR, 'paket', 'video', 'render.mjs');
+const GABUNG = path.join(data.AKAR, 'paket', 'video', 'gabung.mjs');
 const RENDER_CAROUSEL = path.join(data.AKAR, 'paket', 'carousel', 'render.mjs');
 
 /** Awalan URL /media untuk folder aset proyek yang dipakai komposisi. */
@@ -190,6 +192,9 @@ export default function katalogPlugin() {
   const mulaiRender = (slug, jenis) => {
     const ada = tugas.get(slug);
     if (ada && ['jalan', 'tunggu'].includes(ada.status)) throw new Error('Render proyek ini masih berjalan atau menunggu.');
+    const gabungan = data.bacaYaml(path.join(data.AKAR, 'proyek', slug, 'proyek.yaml')).format === 'Gabungan';
+    // render.mjs tidak mengenal proyek gabungan; videonya dirender gabung.mjs dari terminal.
+    if (gabungan && jenis !== 'sampul') throw Object.assign(new Error('Proyek gabungan hanya bisa merender sampul dari katalog. Render videonya lewat perintah npm run gabung.'), { status: 400 });
     if (jenis === 'video') {
       const f = faktaProyek(slug);
       if (f && f.asetKurang > 0) throw Object.assign(new Error(`Render final butuh semua berkas wajib. Kurang ${f.asetKurang} berkas.`), { status: 409 });
@@ -219,7 +224,9 @@ export default function katalogPlugin() {
       },
     });
     const tanggal = new Date().toISOString().slice(0, 10);
-    const args = jenis.startsWith('carousel')
+    const args = gabungan
+      ? [GABUNG, slug, '--sampul', '--json']
+      : jenis.startsWith('carousel')
       ? [RENDER_CAROUSEL, slug, '--json', ...(jenis === 'carousel-draf' ? ['--draf'] : [])]
       : jenis === 'draf'
         ? [RENDER, slug, '--json', `--keluar=${path.join(data.asetDir(), 'proyek', slug, 'render', `${slug}-${tanggal}-draf.mp4`)}`]
@@ -607,6 +614,15 @@ export default function katalogPlugin() {
             r.data.basis = basisMedia(m[1], r.lokasi.aset);
             return kirimJson(res, 200, { data: r.data, kurang: r.kurang, peringatan: r.peringatan });
           }
+          // Pratinjau sampul proyek gabungan: `bagian` = sumber gambar yang sedang dilihat (bawaan: pilihan tersimpan).
+          const msg = p.match(/^\/api\/proyek\/([a-z0-9-]+)\/sampul-gabungan$/);
+          if (msg && req.method === 'GET') {
+            if (!data.slugProyek().includes(msg[1])) return kirimJson(res, 404, { galat: 'Proyek tidak ditemukan' });
+            const r = siapkanSampulGabungan(msg[1], { bagian: url.searchParams.get('bagian') || null });
+            r.data.basisFont = `/media/merek/${r.data.proyek.akun}/font`;
+            r.data.basis = basisMedia(r.asal, r.lokasi.aset);
+            return kirimJson(res, 200, { data: r.data, bagian: r.asal, tersimpan: r.tersimpan, judul: r.judul, judulBawaan: r.judulBawaan, adegan: r.adegan, posisi: r.posisi });
+          }
           if (m && m[2] === 'render' && req.method === 'POST') {
             const body = await bacaBody(req);
             // Jenis yang tidak dikenal ditolak; dulu jatuh ke render final dan langsung memulai render panjang.
@@ -661,11 +677,13 @@ export default function katalogPlugin() {
               prioritas: (v) => v === null || Number.isInteger(v),
               catatan: (v) => typeof v === 'string',
               // pilihan sampul: adegan (nomor atau "khusus" untuk ilustrasi/sampul.*), judul di layar sampul, dan posisi gambar
-              // per platform (tiktok/youtube: {x, y, skala} angka; dijepit saat dibaca); null = bawaan
+              // per platform (tiktok/youtube: {x, y, skala} angka; dijepit saat dibaca); null = bawaan. `bagian` hanya untuk
+              // proyek gabungan: slug bagian sumber gambar.
               sampul: (v) =>
                 v === null ||
                 (typeof v === 'object' &&
-                  Object.keys(v).every((k) => ['adegan', 'judul', 'tiktok', 'youtube'].includes(k)) &&
+                  Object.keys(v).every((k) => ['bagian', 'adegan', 'judul', 'tiktok', 'youtube'].includes(k)) &&
+                  (v.bagian == null || (data.bacaYaml(path.join(data.AKAR, 'proyek', m[1], 'proyek.yaml')).bagian || []).includes(v.bagian)) &&
                   ['tiktok', 'youtube'].every((pl) => v[pl] == null || (typeof v[pl] === 'object' && ['x', 'y', 'skala'].every((k) => Number.isFinite(v[pl][k])))) &&
                   (v.adegan == null || v.adegan === 'khusus' || Number.isInteger(v.adegan)) &&
                   (v.judul == null || (typeof v.judul === 'string' && v.judul.length <= 160))),

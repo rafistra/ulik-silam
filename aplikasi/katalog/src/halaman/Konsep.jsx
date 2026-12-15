@@ -39,12 +39,12 @@ const ukuran = (b) => (b > 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.round(b 
 /** Isi satu bagian proyek di bawah kepala proyek (Detail.jsx). Ringkasan, Caption, dan Metrik ditangani Detail. */
 export default function IsiBagian({ slug, bagian, data, info, muatUlang }) {
   if (data.jenis === 'carousel') return <KonsepCarousel slug={slug} tab={bagian} data={data} info={info} muatUlang={muatUlang} />;
-  if (data.jenis === 'gabungan') return <KonsepGabungan data={data} info={info} muatUlang={muatUlang} />;
+  if (data.jenis === 'gabungan') return <KonsepGabungan data={data} tab={bagian} />;
   return <KonsepVideo slug={slug} tab={bagian} data={data} info={info} muatUlang={muatUlang} />;
 }
 
-/** Proyek gabungan seri: bagian yang digabung, isi GABUNGAN.md, dan perintah render. */
-function KonsepGabungan({ data, info, muatUlang }) {
+/** Proyek gabungan seri: bagian yang digabung, isi GABUNGAN.md, perintah render video, dan render sampul (tab Render). */
+function KonsepGabungan({ data, tab }) {
   const { data: semua } = useData('/api/proyek');
   const m = data.meta;
   const bagian = Array.isArray(m.bagian) ? m.bagian : [];
@@ -67,13 +67,14 @@ function KonsepGabungan({ data, info, muatUlang }) {
         )}
       </div>
       <div className="blok">
-        <h2 className="label">Render</h2>
+        <h2 className="label">Render video</h2>
         <p className="kecil redup">Jalankan di terminal untuk menyiapkan paket dan merender video gabungan.</p>
         <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
           <code>{perintah}</code>
           <Salin teks={perintah} label="Salin perintah" />
         </div>
       </div>
+      {tab === 'render' && bagian.length > 0 && <SampulGabungan data={data} bagian={bagian} judulDari={judulDari} />}
       <div className="blok">
         <h2 className="label">GABUNGAN.md</h2>
         {data.gabunganMd ? <div className="md" dangerouslySetInnerHTML={{ __html: marked.parse(data.gabunganMd) }} /> : <p className="redup">GABUNGAN.md belum ada.</p>}
@@ -1068,6 +1069,196 @@ function LayarSampul({ data, platform, posisi, onPosisi }) {
   );
 }
 
+/** Penggeser zoom, petunjuk seret, dan tombol kembalikan posisi di bawah LayarSampul. */
+function AturPosisi({ platform, posisi, onPosisi }) {
+  return (
+    <>
+      <label className="kecil" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+        Zoom
+        <input type="range" min={BATAS_SKALA[0]} max={BATAS_SKALA[1]} step={0.01} value={posisi.skala} onChange={(e) => onPosisi(jepitPosisi({ ...posisi, skala: +e.target.value }))} style={{ flex: 1 }} />
+        <span style={{ minWidth: 40, textAlign: 'right' }}>{Math.round(posisi.skala * 100)}%</span>
+      </label>
+      <p className="redup kecil" style={{ margin: 0 }}>
+        Seret gambar untuk menggeser, gulir untuk zoom.
+        {platform === 'tiktok' && ' Area gelap terpotong di grid profil TikTok (3:4).'}{' '}
+        {!posisiSama(posisi, POSISI_BAWAAN) && (
+          <button type="button" onClick={() => onPosisi(POSISI_BAWAAN)} style={{ minHeight: 28, padding: '0 8px' }}>
+            Kembalikan posisi
+          </button>
+        )}
+      </p>
+    </>
+  );
+}
+
+/** Kisi gambar sampul (nomor adegan atau "khusus"); label grupnya elemen ber-id `label-adegan-sampul`. */
+function KisiAdegan({ pilihan, adegan, onPilih, srcDari }) {
+  return (
+    <div className="kisi-sampul" role="radiogroup" aria-labelledby="label-adegan-sampul">
+      {pilihan.map((n) => {
+        const src = srcDari(n);
+        const nama = n === 'khusus' ? 'Sampul khusus' : `Adegan ${n}`;
+        return (
+          <button key={n} type="button" role="radio" aria-checked={adegan === n} aria-label={nama} className={`opsi-sampul${adegan === n ? ' aktif' : ''}`} onClick={() => onPilih(n)} disabled={!src}>
+            {src ? <MediaIlustrasi src={src} /> : <span className="redup kecil">belum ada</span>}
+            <span className="nomor">{n === 'khusus' ? 'Khusus' : n}</span>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+/**
+ * Sampul TikTok proyek gabungan: gambar dari adegan bagian mana pun, posisi, dan render. Pilihan disimpan di proyek.yaml
+ * gabungan (`sampul: {bagian, adegan, judul, tiktok}`); judul bawaan dan baris kecilnya dari GABUNGAN.md.
+ */
+function SampulGabungan({ data, bagian, judulDari }) {
+  const [dipilih, setDipilih] = useState(null); // slug bagian yang dilihat; null = pilihan tersimpan
+  const [judul, setJudul] = useState(null); // judul yang sedang diketik (tetap saat berpindah bagian); null = tersimpan
+  const { data: d, galat } = useData(`/api/proyek/${data.slug}/sampul-gabungan${dipilih ? `?bagian=${dipilih}` : ''}`, { jenis: ['proyek', 'aset'] });
+  const tugas = useRender(data.slug);
+  const jalan = !!tugas && ['jalan', 'tunggu'].includes(tugas.status);
+  const terakhir = (data.render || []).find((x) => x.jenis === 'gambar' && /sampul/i.test(x.nama));
+  const aktif = dipilih || d?.bagian;
+  const mulai = async () => {
+    try {
+      await kirim(`/api/proyek/${data.slug}/render`, { jenis: 'sampul' }, 'POST');
+      toast('Render sampul dimulai');
+    } catch (e) {
+      toast(`Gagal: ${e.message}`, { galat: true });
+    }
+  };
+  const hasil = (
+    <>
+      {tugas && (
+        <p className={`kecil ${tugas.status === 'gagal' ? 'teks-bahaya' : tugas.status === 'selesai' ? 'teks-sukses' : ''}`} role="status" style={{ wordBreak: 'break-word' }}>
+          {tugas.status === 'tunggu' ? 'Menunggu render lain selesai' : tugas.pesan}
+        </p>
+      )}
+      {terakhir && (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 8, maxWidth: 220 }}>
+          <span className="label">Hasil terakhir</span>
+          <img src={`${terakhir.url}?v=${encodeURIComponent(terakhir.tanggal)}`} alt="Sampul gabungan hasil render terakhir" style={{ width: '100%', borderRadius: 6 }} />
+          <span className="redup kecil" style={{ wordBreak: 'break-all' }}>
+            {terakhir.nama}
+            <br />
+            {tanggal(terakhir.tanggal)}
+            <Pisah />
+            {ukuran(terakhir.ukuran)}
+          </span>
+          <a className="kecil" href={terakhir.url} download>
+            Unduh sampul
+          </a>
+        </div>
+      )}
+    </>
+  );
+  return (
+    <div className="blok">
+      <h2 className="label">Sampul TikTok</h2>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+        <span className="label" id="label-bagian-sampul">
+          Ambil gambar dari
+        </span>
+        <div className="sakelar-sampul" role="radiogroup" aria-labelledby="label-bagian-sampul">
+          {bagian.map((s, i) => (
+            <button key={s} type="button" role="radio" aria-checked={aktif === s} title={judulDari(s) || s} className={aktif === s ? 'aktif' : ''} onClick={() => setDipilih(s)}>
+              Bagian {i + 1}
+            </button>
+          ))}
+        </div>
+      </div>
+      {d ? (
+        <PilihSampulGabungan key={d.bagian} slug={data.slug} d={d} judul={judul ?? d.judul} onJudul={setJudul} sibuk={jalan} onRender={mulai}>
+          {hasil}
+        </PilihSampulGabungan>
+      ) : galat ? (
+        <p className="kecil teks-bahaya" role="alert">
+          {galat}
+        </p>
+      ) : (
+        <Memuat />
+      )}
+    </div>
+  );
+}
+
+/** Pratinjau, pilihan gambar, dan tombol; `children` = status dan hasil render di bawah tombol. */
+function PilihSampulGabungan({ slug, d, judul, onJudul, sibuk, onRender, children }) {
+  const dv = d.data;
+  const kunciPosisi = JSON.stringify(d.posisi);
+  const [adegan, setAdegan] = useState(d.adegan);
+  const [posisi, setPosisi] = useState(d.posisi);
+  useEffect(() => setAdegan(d.adegan), [d.adegan]);
+  useEffect(() => setPosisi(d.posisi), [kunciPosisi]); // eslint-disable-line react-hooks/exhaustive-deps
+  const judulBersih = judul.trim() || d.judulBawaan;
+  const berubah = judulBersih !== d.judul || d.bagian !== d.tersimpan || adegan !== d.adegan || !posisiSama(posisi, d.posisi);
+  const url = (rel) => (rel ? `${dv.basis}/${rel.split('/').map(encodeURIComponent).join('/')}` : null);
+  const pilihan = [...(dv.aset.sampul.gambar ? ['khusus'] : []), ...dv.adegan.map((a) => a.nomor)];
+  const pratinjau = useMemo(() => {
+    const x = { ...dv, proyek: { ...dv.proyek, judulSampul: judulBersih } };
+    return adegan === 'khusus' ? x : { ...x, setelan: { ...dv.setelan, SAMPUL_ADEGAN: adegan }, aset: { ...dv.aset, sampul: {} } };
+  }, [dv, adegan, judulBersih]);
+  const simpan = () => kirim(`/api/proyek/${slug}`, { sampul: { bagian: d.bagian, adegan, ...(judulBersih !== d.judulBawaan ? { judul: judulBersih } : {}), tiktok: posisi } });
+  const simpanSaja = async () => {
+    try {
+      await simpan();
+      toast('Pilihan sampul disimpan di proyek.yaml');
+    } catch (e) {
+      toast(`Gagal: ${e.message}`, { galat: true });
+    }
+  };
+  const render = async () => {
+    try {
+      if (berubah) await simpan();
+    } catch (e) {
+      return toast(`Gagal: ${e.message}`, { galat: true });
+    }
+    await onRender();
+  };
+  return (
+    <div className="pilih-sampul">
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 10, minWidth: 0 }}>
+        <LayarSampul data={pratinjau} platform="tiktok" posisi={posisi} onPosisi={setPosisi} />
+        <AturPosisi platform="tiktok" posisi={posisi} onPosisi={setPosisi} />
+      </div>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+          <label htmlFor="judul-sampul" className="label">
+            Judul di sampul
+          </label>
+          <textarea id="judul-sampul" value={judul} rows={2} maxLength={160} onChange={(e) => onJudul(e.target.value)} style={{ minHeight: 64, fontFamily: 'var(--serif)', fontSize: 20, lineHeight: '26px' }} />
+          <p className="redup kecil">
+            Maksimal tiga baris di sampul; yang lebih panjang terpotong. Hanya mengubah sampul; judul di dalam video tetap dari GABUNGAN.md: “{d.judulBawaan}”.{' '}
+            {judulBersih !== d.judulBawaan && (
+              <button type="button" onClick={() => onJudul(d.judulBawaan)} style={{ minHeight: 28, padding: '0 8px' }}>
+                Kembalikan
+              </button>
+            )}
+          </p>
+        </div>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+          <span className="label" id="label-adegan-sampul">
+            Gambar
+          </span>
+          <KisiAdegan pilihan={pilihan} adegan={adegan} onPilih={setAdegan} srcDari={(n) => url(n === 'khusus' ? dv.aset.sampul.gambar : dv.aset.ilustrasi[n])} />
+        </div>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center' }}>
+          <button type="button" className="utama" disabled={sibuk} onClick={render}>
+            {berubah ? 'Simpan dan render sampul' : 'Render sampul'}
+          </button>
+          <button type="button" disabled={!berubah} onClick={simpanSaja}>
+            Simpan pilihan
+          </button>
+          {berubah && <span className="pil pelita">Belum disimpan</span>}
+        </div>
+        {children}
+      </div>
+    </div>
+  );
+}
+
 /** Pilihan adegan, judul, dan posisi gambar per platform, disimpan di proyek.yaml (`sampul`), dengan pratinjau langsung. */
 function PilihSampul({ data, dv, sibuk, onRender }) {
   const s = dv.sampul || { adegan: 1, judul: dv.proyek.judulSampul, bawaan: { adegan: 1, judul: dv.proyek.judulSampul } };
@@ -1133,20 +1324,7 @@ function PilihSampul({ data, dv, sibuk, onRender }) {
             ))}
           </div>
           <LayarSampul data={pratinjau} platform={platform} posisi={p} onPosisi={ubahPosisi} />
-          <label className="kecil" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            Zoom
-            <input type="range" min={BATAS_SKALA[0]} max={BATAS_SKALA[1]} step={0.01} value={p.skala} onChange={(e) => ubahPosisi(jepitPosisi({ ...p, skala: +e.target.value }))} style={{ flex: 1 }} />
-            <span style={{ minWidth: 40, textAlign: 'right' }}>{Math.round(p.skala * 100)}%</span>
-          </label>
-          <p className="redup kecil" style={{ margin: 0 }}>
-            Seret gambar untuk menggeser, gulir untuk zoom.
-            {platform === 'tiktok' && ' Area gelap terpotong di grid profil TikTok (3:4).'}{' '}
-            {!posisiSama(p, POSISI_BAWAAN) && (
-              <button type="button" onClick={() => ubahPosisi(POSISI_BAWAAN)} style={{ minHeight: 28, padding: '0 8px' }}>
-                Kembalikan posisi
-              </button>
-            )}
-          </p>
+          <AturPosisi platform={platform} posisi={p} onPosisi={ubahPosisi} />
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
@@ -1167,18 +1345,7 @@ function PilihSampul({ data, dv, sibuk, onRender }) {
             <span className="label" id="label-adegan-sampul">
               Gambar
             </span>
-            <div className="kisi-sampul" role="radiogroup" aria-labelledby="label-adegan-sampul">
-              {pilihan.map((n) => {
-                const src = n === 'khusus' ? data.aset.sampul : data.aset.adegan[n]?.ilustrasi;
-                const nama = n === 'khusus' ? 'Sampul khusus' : `Adegan ${n}`;
-                return (
-                  <button key={n} type="button" role="radio" aria-checked={adegan === n} aria-label={nama} className={`opsi-sampul${adegan === n ? ' aktif' : ''}`} onClick={() => setAdegan(n)} disabled={!src}>
-                    {src ? <MediaIlustrasi src={src} /> : <span className="redup kecil">belum ada</span>}
-                    <span className="nomor">{n === 'khusus' ? 'Khusus' : n}</span>
-                  </button>
-                );
-              })}
-            </div>
+            <KisiAdegan pilihan={pilihan} adegan={adegan} onPilih={setAdegan} srcDari={(n) => (n === 'khusus' ? data.aset.sampul : data.aset.adegan[n]?.ilustrasi)} />
             {s.bawaan.adegan !== 'khusus' && <p className="redup kecil">Bawaan: adegan {s.bawaan.adegan}. Pilih gambar yang memperlihatkan sudut pandang tokoh, bukan wajah dari depan.</p>}
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center' }}>
