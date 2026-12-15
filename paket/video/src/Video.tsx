@@ -15,7 +15,7 @@ import { LabelSeri } from './komponen/LabelSeri';
 import { Subtitle } from './komponen/Subtitle';
 import { TeksLayar } from './komponen/TeksLayar';
 import { ASET, JEDA_NARASI, KATA_NARASI } from './lib/data';
-import { sembunyikanSebelumnya, tampilLabel } from './lib/gabungan';
+import { saringTeksLayar, sembunyikanSebelumnya, tampilLabel } from './lib/gabungan';
 import { muatFont } from './lib/font';
 import { hitungLini, jedaTerakhir, keWaktuNarasi, type AdeganLini } from './lib/lini';
 import { ADEGAN, GAYA, KANVAS, KARTU, LABEL_LAPISAN, WARNA } from './lib/merek';
@@ -138,7 +138,7 @@ const TeksAdegan: React.FC<{ a: AdeganLini; kunciProyek?: string | null }> = ({ 
   const opSebelumnya = sebelumnya
     ? interpolate(f, [0, pudarSebelumnya, lamaSebelumnya - pudarSebelumnya, lamaSebelumnya], [0, 1, 1, 0], jepit)
     : 0;
-  const sisaTeks = adaSebelumnya ? a.teksLayar.slice(1) : a.teksLayar;
+  const sisaTeks = saringTeksLayar(adaSebelumnya ? a.teksLayar.slice(1) : a.teksLayar, GABUNGAN);
   // teks layar: berurutan, dibagi rata sepanjang adegan; atau satu teks di akhir adegan (setelan teksLayarAkhir).
   // Adegan di TEKS_LAYAR_BAIT menampilkan semua barisnya bersama sebagai satu bait (mis. gurindam dua baris).
   // Teks layar lain sesudah "Sebelumnya: …" baru mulai setelah kalimat itu hilang (`lamaSebelumnya`; 0 di Ulik Silam).

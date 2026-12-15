@@ -22,6 +22,13 @@ export const tampilLabel = (g: Gabungan | null): boolean => !g || g.label;
 
 export const sembunyikanSebelumnya = (g: Gabungan | null): boolean => g?.posisi === 'tengah' || g?.posisi === 'akhir';
 
+/**
+ * Teks layar yang hanya masuk akal di video lepasan dibuang di video gabungan: "Bersambung ke Part 2" di setiap bagian,
+ * dan penanda "Part 2: <judul>" di bagian tengah/akhir (sudah ada di kartu bab). Render normal tidak berubah.
+ */
+export const saringTeksLayar = (teks: string[], g: Gabungan | null): string[] =>
+  !g ? teks : teks.filter((t) => !/^Bersambung ke (Part|Bagian)\b/i.test(t) && !(g.posisi !== 'awal' && /^(Part|Bagian) \d+\s*[:·]/i.test(t)));
+
 export const masukPelan = (g: Gabungan | null): boolean => sembunyikanSebelumnya(g);
 
 /** Kartu bab antarbagian: 2 detik (frame) dan frame pudar masuk/keluar. */

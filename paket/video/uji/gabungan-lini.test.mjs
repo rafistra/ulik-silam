@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ujungGabungan, tampilLabel, sembunyikanSebelumnya, masukPelan, PUDAR_GABUNGAN, MASUK_GABUNGAN } from '../src/lib/gabungan.ts';
+import { ujungGabungan, tampilLabel, sembunyikanSebelumnya, masukPelan, saringTeksLayar, PUDAR_GABUNGAN, MASUK_GABUNGAN } from '../src/lib/gabungan.ts';
 
 const g = (posisi, label = true) => ({ posisi, label });
 
@@ -32,4 +32,14 @@ test('sembunyikanSebelumnya dan masukPelan', () => {
     assert.equal(fn(g('tengah')), true);
     assert.equal(fn(g('akhir')), true);
   }
+});
+
+test('saringTeksLayar: teks Bersambung dan penanda Part hanya untuk video lepasan', () => {
+  const buka = ['Part 2: Makam di Ende', 'Ende, Flores, 1934'];
+  const tutup = ['Bersambung ke Part 3'];
+  assert.deepEqual(saringTeksLayar(buka, null), buka);
+  assert.deepEqual(saringTeksLayar(tutup, null), tutup);
+  assert.deepEqual(saringTeksLayar(buka, g('tengah')), ['Ende, Flores, 1934']);
+  assert.deepEqual(saringTeksLayar(['Part 1: Telur'], g('awal')), ['Part 1: Telur']);
+  for (const p of ['awal', 'tengah']) assert.deepEqual(saringTeksLayar(tutup, g(p)), []);
 });
