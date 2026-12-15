@@ -6,12 +6,12 @@ lapisan: ["Sejarah"]
 latar: Jakarta dan Bandung, pendudukan Jepang sampai Orde Baru
 seri: narasi-inggit-garnasih
 part: 3
-tahap: Aset
+tahap: Tayang
 prioritas: null
 platform: ["TikTok","YouTube Shorts"]
-render: ""
-tanggal_render: null
-tanggal_tayang: null
+render: render/narasi-inggit-garnasih-part-3-2026-12-14-v3.mp4
+tanggal_render: 2026-12-14
+tanggal_tayang: 2026-12-15
 tautan: {"tiktok":null,"shorts":null}
 asal_ide: seri/narasi-inggit-garnasih/SERI.md
 catatan: ""
@@ -21,3 +21,4 @@ lembar_karakter: 2
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
 jjcore_model: eleven_v4_turbo
+sampul: {"adegan":18,"judul":"Sampai ke Gerbang","tiktok":{"x":-0.5,"y":-21.6,"skala":1.5},"youtube":{"x":1.1,"y":-20,"skala":1.5}}
