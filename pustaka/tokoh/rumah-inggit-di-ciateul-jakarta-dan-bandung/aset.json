@@ -1,0 +1,24 @@
+{
+  "id": "rumah-inggit-di-ciateul-jakarta-dan-bandung",
+  "jenis": "tokoh",
+  "judul": "Rumah Inggit di Ciateul",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta dan Bandung, pendudukan Jepang sampai Orde Baru",
+  "tokoh": [
+    "Rumah Inggit di Ciateul"
+  ],
+  "file": [
+    "lembar-rumah-inggit-di-ciateul.jpeg"
+  ],
+  "alat": "Gemini",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-3",
+      "berkas": "ilustrasi/lembar-rumah-inggit-di-ciateul.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-3"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "surat-dan-pilihan-inggit-garnasih-part-3",
+  "jenis": "musik",
+  "judul": "Surat dan Pilihan (Dingin dan formal, lalu lelah, retak, dan tegang; nyaris hening di adegan 6)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta dan Bandung, pendudukan Jepang sampai Orde Baru",
+  "file": [
+    "cue-1-surat-dan-pilihan.m4a"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-3",
+      "berkas": "musik/cue-1-surat-dan-pilihan.m4a"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-3"
+  ]
+}

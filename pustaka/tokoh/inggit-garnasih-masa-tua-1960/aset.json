@@ -1,0 +1,33 @@
+{
+  "id": "inggit-garnasih-masa-tua-1960",
+  "jenis": "tokoh",
+  "judul": "Inggit Garnasih (masa tua)",
+  "versi": 1,
+  "status": "draf",
+  "era": "1960",
+  "wilayah": "Jakarta dan Bandung, pendudukan Jepang sampai Orde Baru",
+  "tokoh": [
+    "Inggit Garnasih (masa tua)"
+  ],
+  "file": [
+    "lembar-inggit-garnasih-masa-tua.jpeg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Koleksi Foto Inggit Garnasih (umur 25 & 70 tahun)",
+      "url": "https://commons.wikimedia.org/wiki/File:Koleksi_Foto_Inggit_Garnasih_(umur_25_%26_70_tahun).jpg",
+      "lisensi": "domain publik (Disparbud Jawa Barat)",
+      "unsur": "wajah di usia tua dan potongan kebaya"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-3",
+      "berkas": "ilustrasi/lembar-inggit-garnasih-masa-tua.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-3"
+  ]
+}

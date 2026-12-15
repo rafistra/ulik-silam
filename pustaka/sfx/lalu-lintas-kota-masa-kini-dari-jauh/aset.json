@@ -1,0 +1,21 @@
+{
+  "id": "lalu-lintas-kota-masa-kini-dari-jauh",
+  "jenis": "sfx",
+  "judul": "Lalu lintas kota masa kini dari jauh",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta dan Bandung, pendudukan Jepang sampai Orde Baru",
+  "file": [
+    "sfx-12-lalu-lintas-kota-masa-kini-dari-jauh.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-3",
+      "berkas": "sfx/sfx-12-lalu-lintas-kota-masa-kini-dari-jauh.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-3"
+  ]
+}

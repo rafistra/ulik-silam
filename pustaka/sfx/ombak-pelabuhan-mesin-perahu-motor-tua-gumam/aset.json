@@ -1,0 +1,21 @@
+{
+  "id": "ombak-pelabuhan-mesin-perahu-motor-tua-gumam",
+  "jenis": "sfx",
+  "judul": "Ombak pelabuhan, mesin perahu motor tua, gumam pasar ikan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta dan Bandung, pendudukan Jepang sampai Orde Baru",
+  "file": [
+    "sfx-02-ombak-pelabuhan-mesin-perahu-motor-tua-gumam-pasar-ikan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-3",
+      "berkas": "sfx/sfx-02-ombak-pelabuhan-mesin-perahu-motor-tua-gumam-pasar-ikan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-3"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "gerbang-inggit-garnasih-part-3",
+  "jenis": "musik",
+  "judul": "Gerbang (Hening dan berat, lalu lapang, hangat, dan selesai)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta dan Bandung, pendudukan Jepang sampai Orde Baru",
+  "file": [
+    "cue-3-gerbang.m4a"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-3",
+      "berkas": "musik/cue-3-gerbang.m4a"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-3"
+  ]
+}

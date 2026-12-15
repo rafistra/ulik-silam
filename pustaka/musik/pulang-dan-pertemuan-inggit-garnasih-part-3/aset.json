@@ -1,0 +1,22 @@
+{
+  "id": "pulang-dan-pertemuan-inggit-garnasih-part-3",
+  "jenis": "musik",
+  "judul": "Pulang dan Pertemuan (Sunyi dan tegar, getir di Proklamasi, lalu duka dan haru yang lembut)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta dan Bandung, pendudukan Jepang sampai Orde Baru",
+  "file": [
+    "cue-2-pulang-dan-pertemuan.m4a"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-inggit-garnasih-part-3",
+      "berkas": "musik/cue-2-pulang-dan-pertemuan.m4a"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-inggit-garnasih-part-3"
+  ]
+}
