@@ -10,7 +10,7 @@ bagian: ["narasi-inggit-garnasih-part-1","narasi-inggit-garnasih-part-2","narasi
 tahap: Rakit & render
 prioritas: null
 platform: ["TikTok"]
-sampul: {"bagian":"narasi-inggit-garnasih-part-3","adegan":18,"judul":"Kuantar ke Gerbang","tiktok":{"x":-1,"y":-17.4,"skala":1.5}}
+sampul: {"bagian":"narasi-inggit-garnasih-part-3","adegan":18,"penanda":"","latar":"Inggit Garnasih","tiktok":{"x":-1,"y":-17.4,"skala":1.5}}
 render: "render/gabungan-narasi-inggit-garnasih-2026-12-15-v4.mp4"
 tanggal_render: 2026-12-16
 tanggal_tayang: null
