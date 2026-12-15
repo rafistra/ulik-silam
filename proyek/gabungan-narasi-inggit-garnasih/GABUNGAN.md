@@ -26,18 +26,11 @@
 ```
 Sebelum dikenal seluruh negeri, Soekarno adalah mahasiswa yang menumpang di rumah Inggit.
 
-Bandung, 1920-an. Mereka menikah saat Soekarno masih kuliah dan nyaris tak punya uang. Inggit Garnasih yang mencari nafkah: anak kos, jahitan, dan bedak racikannya sendiri. Ketika suaminya dipenjara, menurut cerita Soekarno, kabar rahasia sampai ke selnya lewat sebutir telur. Ketika suaminya dibuang ke Ende, lalu ke Bengkulu, Inggit ikut.
-
-Di tanah buangan, tulis Soekarno, Inggit tak pernah mengeluh. Namun di Bengkulu, sesuatu di rumah mereka mulai berubah. Sampai di mana Inggit akan terus mengantar?
-
-Kisah lengkap, ketiga Part dalam satu video:
-00:00 Bandung, 1921–1933
-02:58 Ende dan Bengkulu, 1934–1942
-05:47 Jakarta dan Bandung, 1942–1984
+Inggit Garnasih menikah dengannya saat ia nyaris tak punya uang, mencari nafkah untuk mereka, dan ikut sampai ke tanah buangan. Namun di Bengkulu, sesuatu di rumah mereka mulai berubah. Sampai di mana Inggit akan terus mengantar?
 
 Kalau kamu di posisi Inggit, apa yang akan kamu lakukan?
 
-Dituturkan ulang dari sumber sejarah; ilustrasi adalah rekonstruksi. Sumber utama: otobiografi Soekarno (Cindy Adams); Nirdi, skripsi Undip 2017; Naredi dkk., jurnal Historis 2020; Reni Nuryanti, Jawa Pos 2020.
+Dituturkan ulang dari sumber sejarah; ilustrasi adalah rekonstruksi. Sumber utama: otobiografi Soekarno (Cindy Adams); Nirdi, skripsi Undip 2017.
 
 #UlikSilam #sejarahindonesia #inggitgarnasih #soekarno #ceritasejarah
 ```
