@@ -92,7 +92,10 @@ export const Sampul: React.FC<{ data: DataVideo; platform?: PlatformSampul; posi
   );
 };
 
-/** Bagian teks sampul Ulik Silam (tidak berubah): gradasi bayang, label lapisan, bagian seri + latar, judul, tanda logo. */
+/**
+ * Bagian teks sampul Ulik Silam: gradasi bayang, label lapisan, bagian seri + latar, judul, tanda logo. Margin kanan sama dengan
+ * kiri (bukan `aman-kanan`): kolom tombol TikTok dan Shorts hanya ada saat video diputar, tidak di sampul.
+ */
 const TeksSampulSilam: React.FC<{ platform: PlatformSampul }> = ({ platform }) => (
   <>
     <div
@@ -106,7 +109,7 @@ const TeksSampulSilam: React.FC<{ platform: PlatformSampul }> = ({ platform }) =
       }}
     />
     <LabelLapisan lapisan={LAPISAN} atas={platform === 'tiktok' ? POTONG_TIKTOK.labelAtas : undefined} />
-    <div style={{ position: 'absolute', left: ZONA.kiri, right: ZONA.kanan, bottom: 520, display: 'flex', flexDirection: 'column', gap: 16 }}>
+    <div style={{ position: 'absolute', left: ZONA.kiri, right: ZONA.kiri, bottom: 520, display: 'flex', flexDirection: 'column', gap: 16 }}>
       {BAGIAN_SERI || LATAR ? (
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 8 }}>
           {BAGIAN_SERI ? <span style={{ ...TIPE.label, color: WARNA.pelita }}>{BAGIAN_SERI}</span> : null}
