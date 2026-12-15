@@ -7,6 +7,7 @@
 | Judul sampul | Sampai ke Gerbang |
 | Latar sampul | Kisah Inggit Garnasih |
 | Kata kunci sampul | - |
+| Keterangan judul | Kisah Inggit Garnasih, 1921–1984 |
 
 ## Kartu bab
 
@@ -29,8 +30,8 @@ Kisah lengkap Inggit Garnasih, ketiga Part dalam satu video: kabar rahasia lewat
 
 Bab:
 00:00 1. Telur Berlubang Jarum, Bandung 1921–1933
-02:56 2. Makam di Ende, Ende dan Bengkulu 1934–1942
-05:45 3. Gerbang yang Tak Ia Masuki, Jakarta dan Bandung 1942–1984
+02:58 2. Makam di Ende, Ende dan Bengkulu 1934–1942
+05:47 3. Gerbang yang Tak Ia Masuki, Jakarta dan Bandung 1942–1984
 
 Menurutmu, pantaskah Inggit Garnasih bergelar pahlawan nasional?
 

@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   uraiGabungan,
+  kartuJudul,
   rencanaBagian,
   teksPenanda,
   periksaGabungan,
@@ -58,14 +59,21 @@ test('rencanaBagian: posisi dan label', () => {
 test('teksPenanda', () => {
   assert.equal(teksPenanda('Bagian', 'bab', 2, 5), 'Bagian 2 dari 5');
   assert.equal(teksPenanda('Episode', 'bab', 2, 3), 'Episode 2 dari 3');
-  assert.equal(teksPenanda('Bagian', 'sampul', 0, 5), 'Seri lengkap, 5 bagian');
-  assert.equal(teksPenanda('Episode', 'sampul', 0, 3), 'Seri lengkap, 3 episode');
+  assert.equal(teksPenanda('Bagian', 'sampul', 0, 5), 'Seri lengkap');
+});
+
+test('kartuJudul: judul seri sesudah hook di bagian 1, judul bab di depan bagian berikutnya', () => {
+  const u = uraiGabungan(CONTOH);
+  assert.deepEqual(kartuJudul(u, 0), { tempat: 'sesudahHook', penanda: 'Seri lengkap', judul: 'Sehelai Sarung', keterangan: 'Surabaya' });
+  assert.deepEqual(kartuJudul(u, 1), { tempat: 'depan', penanda: '', judul: 'Tujuh Hari', keterangan: 'Surabaya, 1979' });
+  const k = uraiGabungan(CONTOH.replace('| Kata kunci sampul | - |', '| Kata kunci sampul | - |\n| Keterangan judul | Surabaya, 1978–1998 |'));
+  assert.equal(kartuJudul(k, 0).keterangan, 'Surabaya, 1978–1998');
 });
 
 test('periksaGabungan', () => {
   const meta = { akun: 'ulik-silam' };
   const ada = (s, akun = 'ulik-silam') => ({ slug: s, ada: true, akun });
-  const urai = { bab: [{ nomor: 1 }, { nomor: 2 }] };
+  const urai = { judulSampul: 'X', bab: [{ nomor: 1 }, { nomor: 2 }] };
   assert.deepEqual(periksaGabungan(meta, [ada('a'), ada('b')], urai), []);
   assert.ok(periksaGabungan(meta, [ada('a')], { bab: [{ nomor: 1 }] }).join().includes('minimal 2'));
   const m = periksaGabungan(meta, [ada('a'), { slug: 'zzz', ada: false, akun: 'ulik-silam' }], urai).join();
@@ -93,7 +101,7 @@ test('perluNormalUlang: ukuran tak terbaca (-inf) berarti normalisasi ulang', ()
 });
 
 test('periksaGabungan: akun kosong dianggap ulik-silam', () => {
-  const urai = { bab: [{ nomor: 1 }, { nomor: 2 }] };
+  const urai = { judulSampul: 'X', bab: [{ nomor: 1 }, { nomor: 2 }] };
   const dua = (akun) => [{ slug: 'a', ada: true, akun }, { slug: 'b', ada: true, akun }];
   assert.deepEqual(periksaGabungan({}, dua('ulik-silam'), urai, 'ulik-silam'), []);
   assert.deepEqual(periksaGabungan({}, dua(undefined), urai), []);

@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-// Gabungkan beberapa video bagian satu seri menjadi satu video (kartu bab di antaranya), atau render sampul gabungan.
+// Gabungkan beberapa video bagian satu seri menjadi satu video (kartu judul di dalam tiap bagian), atau render sampul gabungan.
 //
-//   node paket/video/gabung.mjs <slug-gabungan>            semua bagian → kartu bab → sambung → normalisasi
-//   node paket/video/gabung.mjs <slug-gabungan> --cek      hanya pemeriksaan (bagian, posisi, label, kartu bab)
+//   node paket/video/gabung.mjs <slug-gabungan>            semua bagian → sambung → normalisasi
+//   node paket/video/gabung.mjs <slug-gabungan> --cek      hanya pemeriksaan (bagian, posisi, label, kartu judul)
 //   node paket/video/gabung.mjs <slug-gabungan> --sampul   sampul TikTok gabungan
 //   opsi: --lanjut (lewati segmen yang masih mutakhir), --bagian=N (render segmen bagian N saja),
 //         --json (progres sebagai baris JSON), --browser=<path Chrome>
@@ -13,7 +13,7 @@ import { kanal, AKUN_BAWAAN } from './merek.mjs';
 import { jalankanRemotion } from './remotion.mjs';
 import { normalkan, ukurKenyaringan } from './kenyaringan.mjs';
 import { ffmpeg } from './ffmpeg.mjs';
-import { lapisanSampul, uraiGabungan, rencanaBagian, teksPenanda, periksaGabungan, segmenMutakhir, perluNormalUlang, versiBerikut } from './gabungan.mjs';
+import { kartuJudul, lapisanSampul, uraiGabungan, rencanaBagian, teksPenanda, periksaGabungan, segmenMutakhir, perluNormalUlang, versiBerikut } from './gabungan.mjs';
 
 const arg = process.argv.slice(2);
 const slug = arg.find((a) => !a.startsWith('--'));
@@ -89,11 +89,10 @@ const durasi = (f) => {
   return m ? +m[1] * 3600 + +m[2] * 60 + +m[3] : NaN;
 };
 const mdt = (d) => `${Math.floor(d / 60)}:${String(Math.floor(d % 60)).padStart(2, '0')}`;
-const sumberBab = [mtime(fileMd)];
 const segmen = rencana.map((r, i) => path.join(kerja, `${nn(i)}-${r.slug}.mkv`));
 const sidecar = (i) => segmen[i].replace(/\.mkv$/, '.json');
-const rencanaI = (i) => ({ slug: rencana[i].slug, posisi: rencana[i].posisi, label: rencana[i].label });
-/** Segmen mutakhir: sidecar {slug,posisi,label} cocok dengan rencana DAN tidak lebih tua dari sumbernya (bagian: KONSEP/setelan/proyek.yaml, src, aset). */
+const rencanaI = (i) => ({ slug: rencana[i].slug, posisi: rencana[i].posisi, label: rencana[i].label, kartu: kartuJudul(urai, i) });
+/** Segmen mutakhir: sidecar {slug,posisi,label,kartu} cocok dengan rencana DAN tidak lebih tua dari sumbernya (bagian: KONSEP/setelan/proyek.yaml, src, aset). */
 const segmenMasihMutakhir = (i) => {
   let sc = null;
   try { sc = JSON.parse(fs.readFileSync(sidecar(i), 'utf8')); } catch { /* tanpa sidecar = basi */ }
@@ -114,7 +113,7 @@ if (sy.bagian && !daftarSlug.includes(sy.bagian)) gagal(`sampul.bagian (${sy.bag
 
 if (opsi.cek) {
   lapor('lengkap', { pesan: `Gabungan ${slug} (${akun}) lengkap: ${n} bagian.` });
-  rencana.forEach((r, i) => lapor('bagian', { pesan: `  ${nn(i)} ${r.slug}: posisi ${r.posisi}, label ${r.label ? 'tampil' : 'sembunyi'}${i ? `, kartu bab "${urai.bab[i].judul}" (${teksPenanda(satuan, 'bab', i + 1, n)})` : ''}` }));
+  rencana.forEach((r, i) => lapor('bagian', { pesan: `  ${nn(i)} ${r.slug}: posisi ${r.posisi}, label ${r.label ? 'tampil' : 'sembunyi'}, judul "${kartuJudul(urai, i).judul}" ${i ? 'di depan' : 'sesudah hook'} (${teksPenanda(satuan, 'bab', i + 1, n)})` }));
   if (opsi.lanjut) rencana.forEach((r, i) => lapor('bagian', { pesan: `  ${nn(i)} ${r.slug}: --lanjut ${segmenMasihMutakhir(i) ? 'akan dilewati' : 'akan dirender'}` }));
   process.exit(0);
 }
@@ -162,7 +161,7 @@ for (let i = 0; i < n; i++) {
     continue;
   }
   fs.rmSync(sidecar(i), { force: true }); // segmen sedang dirender ulang: sidecar lama tak boleh menemani .mkv setengah jadi
-  const { data, lokasi } = siapkan(r.slug, { gabungan: { posisi: r.posisi, label: r.label } });
+  const { data, lokasi } = siapkan(r.slug, { gabungan: { posisi: r.posisi, label: r.label, kartu: kartuJudul(urai, i) } });
   const fileProps = path.join(cache, `props-${nn(i)}.json`);
   fs.writeFileSync(fileProps, JSON.stringify({ data, durasiNarasi: [] }));
   const mentah = path.join(kerja, `${nn(i)}-${r.slug}-mentah.mp4`);
@@ -174,33 +173,8 @@ for (let i = 0; i < n; i++) {
   fs.writeFileSync(sidecar(i), JSON.stringify(rencanaI(i)));
 }
 
-// ---------- Langkah 3: kartu bab ----------
-const kartu = [];
-for (let i = 1; i < n; i++) {
-  const akhirBab = path.join(kerja, `bab-${nn(i)}.mkv`);
-  kartu[i] = akhirBab;
-  if (opsi.lanjut && segmenMutakhir(fs.existsSync(akhirBab) ? mtime(akhirBab) : null, [...sumberBab, srcMtime])) {
-    lapor('info', { pesan: `Kartu bab ${nn(i)}: dilewati (masih mutakhir).` });
-    continue;
-  }
-  const bab = urai.bab[i];
-  const props = { gaya: kn.komponen?.video || 'pelita', penanda: teksPenanda(satuan, 'bab', i + 1, n), judul: bab.judul, keterangan: bab.keterangan, basisFont: null };
-  const fileProps = path.join(cache, `props-bab-${nn(i)}.json`);
-  fs.writeFileSync(fileProps, JSON.stringify(props));
-  const bisu = path.join(kerja, `bab-${nn(i)}-bisu.mp4`);
-  lapor('mulai', { keluar: bisu, pesan: `Render kartu bab ${nn(i)}: ${props.penanda}` });
-  const kode = await jalankan(['render', 'src/index.ts', 'KartuBab', bisu, `--props=${fileProps}`, `--public-dir=${siap[0].lokasi.aset}`, '--codec=h264', '--crf=18']);
-  if (kode !== 0) gagal(`Render kartu bab ${nn(i)} gagal (kode ${kode}).`, kode || 1);
-  const r = ffmpeg(['-hide_banner', '-y', '-i', bisu, '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-shortest', '-c:v', 'copy', '-c:a', 'pcm_s16le', '-ar', '48000', akhirBab]);
-  if (r.kode !== 0) gagal(`Menambah audio hening ke kartu bab ${nn(i)} gagal:\n${r.stderr.slice(-800)}`);
-}
-
 // ---------- Langkah 4: sambung ----------
-const urutan = [];
-for (let i = 0; i < n; i++) {
-  if (i) urutan.push(kartu[i]);
-  urutan.push(segmen[i]);
-}
+const urutan = segmen;
 for (const f of urutan) if (!fs.existsSync(f)) gagal(`Segmen belum ada: ${f}`);
 fs.mkdirSync(hasilDir, { recursive: true });
 const v = versiBerikut(fs.readdirSync(hasilDir), slug);
@@ -209,16 +183,14 @@ const akhir = path.join(hasilDir, `${slug}-${tanggal}-${v}.mp4`);
 lapor('info', { pesan: `Menyambung ${urutan.length} segmen → ${mentah}` });
 const masuk = urutan.flatMap((f) => ['-i', f]);
 // Audio ujung bagian: bagian yang bukan terakhir dipudarkan keluar 1 dtk (= PUDAR_GABUNGAN 30 frame) agar SFX/bunyi yang masih jalan
-// tidak terpotong di kartu bab; bagian 2.. dipudarkan masuk 0,4 dtk (= MASUK_GABUNGAN 12 frame). Bagian 1 tidak disentuh di awalnya.
+// tidak terpotong di sambungan; bagian 2.. dipudarkan masuk 0,4 dtk (= MASUK_GABUNGAN 12 frame). Bagian 1 tidak disentuh di awalnya.
 const PUDAR_KELUAR = 1.0;
 const PUDAR_MASUK = 0.4;
-const rantai = urutan.map((f, k) => {
-  const i = segmen.indexOf(f); // -1 = kartu bab (bisu)
-  if (i < 0) return `[${k}:a]anull[a${k}]`;
+const rantai = urutan.map((f, i) => {
   const fx = [];
   if (i > 0) fx.push(`afade=t=in:st=0:d=${PUDAR_MASUK}`);
   if (i < n - 1) fx.push(`afade=t=out:st=${Math.max(0, durasi(f) - PUDAR_KELUAR).toFixed(3)}:d=${PUDAR_KELUAR}`);
-  return `[${k}:a]${fx.length ? fx.join(',') : 'anull'}[a${k}]`;
+  return `[${i}:a]${fx.length ? fx.join(',') : 'anull'}[a${i}]`;
 });
 const filter = `${rantai.join(';')};${urutan.map((_, k) => `[${k}:v][a${k}]`).join('')}concat=n=${urutan.length}:v=1:a=1[v][a]`;
 const sam = ffmpeg(['-hide_banner', '-y', ...masuk, '-filter_complex', filter, '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-movflags', '+faststart', mentah]);
@@ -238,8 +210,7 @@ const total = durasi(akhir);
 let t = 0;
 const baris = [];
 for (let i = 0; i < n; i++) {
-  if (i) baris.push(`  ${mdt(t)}  Bab ${i + 1}: ${urai.bab[i].judul}`), (t += durasi(kartu[i]));
-  else baris.push(`  0:00  Bab 1: ${urai.bab[0].judul}`);
+  baris.push(`  ${mdt(t)}  Bab ${i + 1}: ${urai.bab[i].judul}`);
   t += durasi(segmen[i]);
 }
 lapor('selesai', {

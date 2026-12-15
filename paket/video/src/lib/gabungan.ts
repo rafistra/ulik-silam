@@ -1,10 +1,21 @@
 // Mode gabungan: satu bagian dirender untuk disambung dengan bagian lain di video gabungan seri.
 // Murni (hanya `import type`) agar bisa diuji `node --test`.
 
+/** Kartu judul 2 detik di atas ilustrasi pembuka bagian. */
+export interface KartuJudulGabungan {
+  /** `sesudahHook` = sesudah adegan pertama (bagian pembuka, judul seri); `depan` = sebelum adegan pertama (bagian 2 dst.). */
+  tempat: 'sesudahHook' | 'depan';
+  /** Baris kecil di atas judul; kosong = tidak ditampilkan. */
+  penanda: string;
+  judul: string;
+  keterangan: string;
+}
+
 export interface Gabungan {
   posisi: 'awal' | 'tengah' | 'akhir';
   /** Tampilkan label lapisan/seri di video ini. */
   label: boolean;
+  kartu?: KartuJudulGabungan | null;
 }
 
 /** Frame pudar keluar ke latar pada ujung bagian yang tidak memakai kartu akhir. */
@@ -24,13 +35,13 @@ export const sembunyikanSebelumnya = (g: Gabungan | null): boolean => g?.posisi 
 
 /**
  * Teks layar yang hanya masuk akal di video lepasan dibuang di video gabungan: "Bersambung ke Part 2" di setiap bagian,
- * dan penanda "Part 2: <judul>" di bagian tengah/akhir (sudah ada di kartu bab). Render normal tidak berubah.
+ * dan penanda "Part 2: <judul>" (judulnya dibawa kartu judul). Render normal tidak berubah.
  */
 export const saringTeksLayar = (teks: string[], g: Gabungan | null): string[] =>
-  !g ? teks : teks.filter((t) => !/^Bersambung ke (Part|Bagian)\b/i.test(t) && !(g.posisi !== 'awal' && /^(Part|Bagian) \d+\s*[:·]/i.test(t)));
+  !g ? teks : teks.filter((t) => !/^Bersambung ke (Part|Bagian)\b/i.test(t) && !/^(Part|Bagian) \d+\s*[:·]/i.test(t));
 
 export const masukPelan = (g: Gabungan | null): boolean => sembunyikanSebelumnya(g);
 
-/** Kartu bab antarbagian: 2 detik (frame) dan frame pudar masuk/keluar. */
-export const DURASI_BAB = 60;
-export const PUDAR_BAB = 9;
+/** Kartu judul: 2 detik (frame), dan frame pudar masuk/keluar tulisannya. */
+export const DURASI_KARTU_JUDUL = 60;
+export const PUDAR_JUDUL = 9;

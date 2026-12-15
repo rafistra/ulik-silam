@@ -126,13 +126,14 @@ export const LapisanAudio: React.FC<{ lini: Lini }> = ({ lini }) => {
         const adeganSunyi = lini.adegan.find((a) => a.nomor === setelan.sunyiMulaiAdegan);
         const pertama = i === 0;
         const terakhir = i === CUE_MUSIK.length - 1;
-        const dari = pertama ? adegan[0].mulai : adegan[0].mulai - setengah;
+        // Kartu judul di depan (mode gabungan): musik pertama sudah mulai di bawah kartunya.
+        const dari = pertama ? (lini.judulMulai === 0 && adegan[0].indeks === 0 ? 0 : adegan[0].mulai) : adegan[0].mulai - setengah;
         const sampai = adeganSunyi
           ? adeganSunyi.mulai
           : terakhir
             ? lini.total
             : adegan[adegan.length - 1].akhir + setengah;
-        const masuk = pertama ? 15 : xf;
+        const masuk = pertama ? (lini.judulMulai === 0 ? 30 : 15) : xf;
         const keluar = adeganSunyi ? Math.round((setelan.fadeSunyi ?? 1) * KANVAS.fps) : terakhir ? KANVAS.fps : xf;
         const durasi = sampai - dari;
         if (durasi <= 0) return null;

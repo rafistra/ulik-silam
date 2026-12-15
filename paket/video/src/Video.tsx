@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { AbsoluteFill, Easing, interpolate, random, Sequence, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Easing, Freeze, interpolate, random, Sequence, useCurrentFrame } from 'remotion';
 import { pasangData, type DataVideo } from './data/pasang';
 import { GABUNGAN, KATA_KUNCI, LAPISAN, SERI, ULIKAN } from './data/proyek';
 import { LapisanAudio } from './komponen/Audio';
@@ -8,6 +8,7 @@ import { Ilustrasi, kenBurns } from './komponen/Ilustrasi';
 import { ButiranFilm, Efek, EFEK_MENEMPEL, TepiGelap } from './komponen/Efek';
 import { DATA_PETA } from './data/peta';
 import { PetaRute } from './peta/PetaRute';
+import { KartuJudul } from './komponen/KartuJudul';
 import { KartuPenutup } from './komponen/KartuPenutup';
 import { KartuUlikan } from './komponen/KartuUlikan';
 import { LabelLapisan } from './komponen/LabelLapisan';
@@ -15,7 +16,7 @@ import { LabelSeri } from './komponen/LabelSeri';
 import { Subtitle } from './komponen/Subtitle';
 import { TeksLayar } from './komponen/TeksLayar';
 import { ASET, JEDA_NARASI, KATA_NARASI } from './lib/data';
-import { saringTeksLayar, sembunyikanSebelumnya, tampilLabel } from './lib/gabungan';
+import { DURASI_KARTU_JUDUL, MASUK_GABUNGAN, PUDAR_JUDUL, saringTeksLayar, sembunyikanSebelumnya, tampilLabel } from './lib/gabungan';
 import { muatFont } from './lib/font';
 import { hitungLini, jedaTerakhir, keWaktuNarasi, type AdeganLini } from './lib/lini';
 import { ADEGAN, GAYA, KANVAS, KARTU, LABEL_LAPISAN, WARNA } from './lib/merek';
@@ -26,7 +27,11 @@ export type PropsVideo = { data: DataVideo; durasiNarasi: (number | null)[] };
 
 const jepit = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
-const LapisanIlustrasi: React.FC<{ a: AdeganLini }> = ({ a }) => {
+/** Peredup ilustrasi di bawah kartu judul gabungan: sedikit lebih terang dari kartu akhir agar gambarnya tetap terbaca. */
+const peredupJudul = () => KARTU.peredup - 0.1;
+
+/** `redup` 0..1: ilustrasi diburamkan dan digelapkan sebagai latar kartu judul (mode gabungan). */
+const LapisanIlustrasi: React.FC<{ a: AdeganLini; redup?: number }> = ({ a, redup = 0 }) => {
   const f = useCurrentFrame();
   const panjang = a.vAkhir - a.vMulai;
   const masuk = a.masuk === 'crossfade' ? ADEGAN.crossfade : ADEGAN.pudarBabak;
@@ -93,7 +98,7 @@ const LapisanIlustrasi: React.FC<{ a: AdeganLini }> = ({ a }) => {
           transformOrigin: kejutan?.zoom ? asal : undefined,
         }}
       >
-      <Ilustrasi nomor={a.nomor} src={ASET.ilustrasi(a.nomor)} gerak={a.gerak} kenBurnsKhusus={a.kenBurns} utuh={utuh} visual={a.visual} kemajuan={kemajuan} klip={klip} />
+      <Ilustrasi nomor={a.nomor} src={ASET.ilustrasi(a.nomor)} gerak={a.gerak} kenBurnsKhusus={a.kenBurns} utuh={utuh} visual={a.visual} kemajuan={kemajuan} klip={klip} blur={KARTU.blur * redup} />
       {/* Efek berposisi ikut transform Ken Burns ilustrasi agar tetap di benda yang sama (foto utuh: tanpa transform). */}
       {menempel.length ? (
         <AbsoluteFill style={{ overflow: 'hidden' }}>
@@ -108,6 +113,26 @@ const LapisanIlustrasi: React.FC<{ a: AdeganLini }> = ({ a }) => {
       {layar.map((e, i) => (
         <Efek key={`l${i}`} e={e} seed={`${a.nomor}-l${i}`} durasi={a.vAkhir - a.vMulai} />
       ))}
+      {redup > 0 ? <AbsoluteFill style={{ background: WARNA.latar, opacity: peredupJudul() * redup }} /> : null}
+    </AbsoluteFill>
+  );
+};
+
+/** Judul sesudah hook: ilustrasi hook meredup begitu adegannya selesai, lalu ditahan sampai adegan berikutnya masuk. */
+const IlustrasiHook: React.FC<{ a: AdeganLini }> = ({ a }) => {
+  const f = useCurrentFrame();
+  return <LapisanIlustrasi a={a} redup={interpolate(f, [a.durasi, a.durasi + KARTU.framePeredup], [0, 1], jepit)} />;
+};
+
+/** Judul di depan: frame pertama adegan 1 diam, buram, dan gelap, lalu menjernih tepat saat adegannya mulai. */
+const LatarJudulDepan: React.FC<{ a: AdeganLini }> = ({ a }) => {
+  const f = useCurrentFrame();
+  const redup = interpolate(f, [DURASI_KARTU_JUDUL - PUDAR_JUDUL * 2, DURASI_KARTU_JUDUL], [1, 0], jepit);
+  return (
+    <AbsoluteFill style={{ opacity: interpolate(f, [0, MASUK_GABUNGAN], [0, 1], jepit) }}>
+      <Freeze frame={0}>
+        <LapisanIlustrasi a={a} redup={redup} />
+      </Freeze>
     </AbsoluteFill>
   );
 };
@@ -224,6 +249,7 @@ export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
   muatFont(data.basisFont, data.proyek.gaya);
   const lini = useMemo(() => hitungLini(durasiNarasi), [data, durasiNarasi]);
   const terakhir = lini.adegan[lini.adegan.length - 1];
+  const judul = GABUNGAN?.kartu ?? null;
   const malam = GAYA === 'nyala-pucat';
   // Ulik Malam: kata kunci episode (judul) diwarnai bara-teks sekali saja, di adegan pertama yang menyebutnya.
   const kunci = malam ? KATA_KUNCI : null;
@@ -242,9 +268,14 @@ export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
     <AbsoluteFill style={{ background: WARNA.latar }}>
       {lini.adegan.map((a) => (
         <Sequence key={`v${a.nomor}`} from={a.vMulai} durationInFrames={a.vAkhir - a.vMulai} name={`Ilustrasi ${a.nomor}`}>
-          <LapisanIlustrasi a={a} />
+          {a.indeks === 0 && judul?.tempat === 'sesudahHook' ? <IlustrasiHook a={a} /> : <LapisanIlustrasi a={a} />}
         </Sequence>
       ))}
+      {judul?.tempat === 'depan' ? (
+        <Sequence from={0} durationInFrames={DURASI_KARTU_JUDUL} name="Latar kartu judul">
+          <LatarJudulDepan a={lini.adegan[0]} />
+        </Sequence>
+      ) : null}
       {TEPI_GELAP > 0 ? <TepiGelap kuat={TEPI_GELAP} /> : null}
       <Sequence from={0} durationInFrames={lini.adaKartu ? lini.kartuMulai : lini.total} name="Gradasi">
         <Gradasi />
@@ -261,6 +292,11 @@ export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
           <TeksAdegan a={a} kunciProyek={a.nomor === adeganKunci ? kunci : null} />
         </Sequence>
       ))}
+      {judul && lini.judulMulai != null ? (
+        <Sequence from={lini.judulMulai} durationInFrames={DURASI_KARTU_JUDUL} name="Kartu judul">
+          <KartuJudul kartu={judul} />
+        </Sequence>
+      ) : null}
       {tampilLabel(GABUNGAN) ? (
         <Sequence from={lini.adegan[0].mulai} durationInFrames={LABEL_LAPISAN.durasi} name={malam ? 'Label seri' : 'Label lapisan'}>
           <Label seri={malam} />

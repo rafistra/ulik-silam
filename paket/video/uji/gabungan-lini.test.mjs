@@ -40,6 +40,6 @@ test('saringTeksLayar: teks Bersambung dan penanda Part hanya untuk video lepasa
   assert.deepEqual(saringTeksLayar(buka, null), buka);
   assert.deepEqual(saringTeksLayar(tutup, null), tutup);
   assert.deepEqual(saringTeksLayar(buka, g('tengah')), ['Ende, Flores, 1934']);
-  assert.deepEqual(saringTeksLayar(['Part 1: Telur'], g('awal')), ['Part 1: Telur']);
+  assert.deepEqual(saringTeksLayar(['Part 1: Telur'], g('awal')), []);
   for (const p of ['awal', 'tengah']) assert.deepEqual(saringTeksLayar(tutup, g(p)), []);
 });

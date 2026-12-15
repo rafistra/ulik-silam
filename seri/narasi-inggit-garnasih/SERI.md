@@ -43,4 +43,4 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 3 Part. Ketiga konsep disetu
 
 ## Video gabungan
 
-Ketiga Part sudah tayang (2026-12-13 sampai 2026-12-15). Gabungan seri lengkap untuk TikTok: proyek `gabungan-narasi-inggit-garnasih` (`proyek/gabungan-narasi-inggit-garnasih/`). Teks layar "Bersambung ke Part 2/3" dan judul Part 2 dan 3 disembunyikan otomatis di mode gabungan; judulnya dibawa kartu bab.
+Ketiga Part sudah tayang (2026-12-13 sampai 2026-12-15). Gabungan seri lengkap untuk TikTok: proyek `gabungan-narasi-inggit-garnasih` (`proyek/gabungan-narasi-inggit-garnasih/`). Teks layar "Bersambung ke Part 2/3" dan penanda "Part n: judul" disembunyikan otomatis di mode gabungan; judulnya dibawa kartu judul. Video dibuka hook Part 1, lalu judul seri; Part 2 dan 3 dibuka judulnya di atas gambar adegan pertamanya.

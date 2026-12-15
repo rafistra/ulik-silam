@@ -2,7 +2,7 @@
 import { ADEGAN as ADEGAN_MEREK, KANVAS, KARTU } from './merek';
 import { ADEGAN_TERPAKAI, type AdeganTerpakai } from './data';
 import { GABUNGAN } from '../data/proyek';
-import { masukPelan, PUDAR_GABUNGAN, ujungGabungan } from './gabungan';
+import { DURASI_KARTU_JUDUL, masukPelan, PUDAR_GABUNGAN, ujungGabungan } from './gabungan';
 import { GELAP_SESUDAH, JEDA_ADEGAN, KEJUTAN, SISIP_JEDA } from '../data/setelan';
 
 /** Jeda sisipan dalam frame: `pada` dihitung dari awal rekaman narasi adegan (tanpa geseran jeda sebelumnya). */
@@ -75,6 +75,8 @@ export interface Lini {
   total: number;
   /** false di mode gabungan awal/tengah: tidak ada kartu akhir. */
   adaKartu: boolean;
+  /** Mode gabungan: frame mulai kartu judul; null bila tidak ada. */
+  judulMulai: number | null;
 }
 
 const f = (detik: number) => Math.round(detik * KANVAS.fps);
@@ -82,7 +84,9 @@ const f = (detik: number) => Math.round(detik * KANVAS.fps);
 export function hitungLini(durasiNarasi: (number | null)[]): Lini {
   // Jeda adegan: nilai merek, ditimpa JEDA_ADEGAN di setelan.json proyek.
   const ADEGAN = { ...ADEGAN_MEREK, ...JEDA_ADEGAN };
-  let t = 0;
+  const tempatJudul = GABUNGAN?.kartu?.tempat ?? null;
+  let judulMulai: number | null = tempatJudul === 'depan' ? 0 : null;
+  let t = tempatJudul === 'depan' ? DURASI_KARTU_JUDUL : 0;
   const adegan: AdeganLini[] = ADEGAN_TERPAKAI.map((a, i) => {
     const n = durasiNarasi[i] ?? null;
     const sisip: Sisip[] =
@@ -122,6 +126,10 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
       keluar: 'latar' as AdeganLini['keluar'],
     };
     t += durasi;
+    if (i === 0 && tempatJudul === 'sesudahHook') {
+      judulMulai = t;
+      t += DURASI_KARTU_JUDUL;
+    }
     return x;
   });
   const kartuMulai = t;
@@ -129,7 +137,8 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
   adegan.forEach((a, i) => {
     const sebelum = adegan[i - 1];
     const sesudah = adegan[i + 1];
-    if (!sebelum) a.masuk = masukPelan(GABUNGAN) ? 'latar' : 'langsung';
+    // Kartu judul di depan sudah menampilkan ilustrasi ini (dan pudar masuknya sendiri): adegan menyambung langsung.
+    if (!sebelum) a.masuk = masukPelan(GABUNGAN) && tempatJudul !== 'depan' ? 'latar' : 'langsung';
     else if (sebelum.babak === a.babak) a.masuk = 'crossfade';
     if (!sesudah) {
       a.kbAkhir = total;
@@ -143,6 +152,11 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
       a.keluar = 'crossfade';
       // ilustrasi ditahan di bawah adegan berikutnya selama crossfade
       a.vAkhir = a.akhir + ADEGAN.crossfade;
+      a.kbAkhir = a.vAkhir;
+    }
+    // Judul sesudah hook: ilustrasi hook ditahan sebagai latar kartu.
+    if (i === 0 && tempatJudul === 'sesudahHook') {
+      a.vAkhir += DURASI_KARTU_JUDUL;
       a.kbAkhir = a.vAkhir;
     }
   });
@@ -159,5 +173,5 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
     a.vMulai = a.muncul;
     a.masuk = 'langsung';
   });
-  return { adegan, kartuMulai, total, adaKartu };
+  return { adegan, kartuMulai, total, adaKartu, judulMulai };
 }

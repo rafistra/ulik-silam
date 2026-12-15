@@ -30,6 +30,7 @@ export function uraiGabungan(md) {
     judulSampul: nilai(ring.get('judul sampul')) ?? '',
     latarSampul: nilai(ring.get('latar sampul')) ?? '',
     kataKunciSampul: nilai(ring.get('kata kunci sampul')),
+    keteranganJudul: nilai(ring.get('keterangan judul')) ?? nilai(ring.get('latar sampul')) ?? '',
     bab,
   };
 }
@@ -44,10 +45,19 @@ export function rencanaBagian(bagianList) {
   }));
 }
 
-/** Teks penanda kartu bab (`i` dari `n`) atau sampul (jumlah `n`). `satuan` = kanal.json `video.satuanGabungan` ("Bagian"). */
+/**
+ * Kartu judul bagian ke-`i` (0..): bagian pertama membawa judul seri sesudah hook, bagian berikutnya judul babnya di depan.
+ * Tanpa tulisan "Bagian x dari y".
+ */
+export function kartuJudul(urai, i) {
+  if (i === 0) return { tempat: 'sesudahHook', penanda: 'Seri lengkap', judul: urai.judulSampul, keterangan: urai.keteranganJudul };
+  return { tempat: 'depan', penanda: '', judul: urai.bab[i].judul, keterangan: urai.bab[i].keterangan };
+}
+
+/** Sebutan bagian di laporan (`i` dari `n`) atau penanda sampul. `satuan` = kanal.json `video.satuanGabungan` ("Bagian"). */
 export function teksPenanda(satuan, jenis, i, n) {
   satuan ||= 'Bagian';
-  return jenis === 'sampul' ? `Seri lengkap, ${n} ${satuan.toLowerCase()}` : `${satuan} ${i} dari ${n}`;
+  return jenis === 'sampul' ? 'Seri lengkap' : `${satuan} ${i} dari ${n}`;
 }
 
 /** Daftar masalah gabungan; kosong = lolos. `bagian`: {slug, ada, akun}; akun kosong = `bawaan` (id kanal bawaan). */
@@ -60,6 +70,7 @@ export function periksaGabungan(meta, bagianList, urai, bawaan) {
   if (akun.size > 1 || (bagianList.length && !akun.has(akunGab))) {
     masalah.push(`Semua bagian harus satu akun yang sama dengan gabungan (${akunGab}).`);
   }
+  if (!urai.judulSampul) masalah.push('GABUNGAN.md: baris "Judul sampul" kosong (dipakai sampul dan kartu judul seri).');
   const bab = urai.bab;
   if (bab.length !== bagianList.length || bab.some((b, k) => b.nomor !== k + 1)) {
     masalah.push(`Kartu bab harus ${bagianList.length} baris bernomor 1..${bagianList.length}.`);
