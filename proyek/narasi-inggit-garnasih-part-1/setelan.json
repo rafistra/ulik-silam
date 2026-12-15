@@ -1,4 +1,9 @@
 {
+  "SETELAN_MUSIK": {
+    "1": {
+      "dariGabungan": 2.2
+    }
+  },
   "JEDA_ADEGAN": {
     "jedaAkhir": 0.5
   },

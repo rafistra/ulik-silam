@@ -1,9 +1,11 @@
 import React from 'react';
 import { Html5Audio, interpolate, Sequence } from 'remotion';
 import { CUE_MUSIK } from '../data/audio';
+import { GABUNGAN } from '../data/proyek';
 import { SETELAN_AUDIO, SETELAN_MUSIK } from '../data/setelan';
 import { ASET, SFX_TERPAKAI } from '../lib/data';
 import type { Lini } from '../lib/lini';
+import { DURASI_KARTU_JUDUL } from '../lib/gabungan';
 import { KANVAS } from '../lib/merek';
 
 const RAMPA_HENING = 15;
@@ -61,7 +63,15 @@ function levelMusik(lini: Lini, t: number): number {
     });
     faktor = Math.min(faktor, 1 - x * (1 - SETELAN_AUDIO.musikHening / SETELAN_AUDIO.musik));
   }
-  return SETELAN_AUDIO.musik * faktor;
+  // Kartu judul gabungan: musik naik selama narator diam, lalu turun lagi tepat saat narator masuk.
+  let dasar = SETELAN_AUDIO.musik;
+  if (lini.judulMulai != null) {
+    const m = lini.judulMulai;
+    const masuk = lini.adegan.find((a) => a.mulai >= m + DURASI_KARTU_JUDUL)?.narasiMulai ?? m + DURASI_KARTU_JUDUL;
+    const x = interpolate(t, [m, m + RAMPA_HENING, masuk - RAMPA_HENING, masuk], [0, 1, 1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+    dasar += x * (SETELAN_AUDIO.musikJudul - SETELAN_AUDIO.musik);
+  }
+  return dasar * faktor;
 }
 
 export const LapisanAudio: React.FC<{ lini: Lini }> = ({ lini }) => {
@@ -133,7 +143,7 @@ export const LapisanAudio: React.FC<{ lini: Lini }> = ({ lini }) => {
           : terakhir
             ? lini.total
             : adegan[adegan.length - 1].akhir + setengah;
-        const masuk = pertama ? (lini.judulMulai === 0 ? 30 : 15) : xf;
+        const masuk = pertama ? 15 : xf;
         const keluar = adeganSunyi ? Math.round((setelan.fadeSunyi ?? 1) * KANVAS.fps) : terakhir ? KANVAS.fps : xf;
         const durasi = sampai - dari;
         if (durasi <= 0) return null;
@@ -141,6 +151,7 @@ export const LapisanAudio: React.FC<{ lini: Lini }> = ({ lini }) => {
           <Sequence key={`m${c.nomor}`} from={dari} durationInFrames={durasi} name={`Musik cue ${c.nomor}`}>
             <Html5Audio
               src={src}
+              trimBefore={GABUNGAN && setelan.dariGabungan ? Math.round(setelan.dariGabungan * KANVAS.fps) : undefined}
               loop={setelan.ulang !== false}
               volume={(f) =>
                 levelMusik(lini, dari + f) *

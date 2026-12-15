@@ -1,4 +1,9 @@
 {
+  "SETELAN_MUSIK": {
+    "1": {
+      "dariGabungan": 1.75
+    }
+  },
   "SETELAN_SFX": {
     "1": {
       "durasi": 3,

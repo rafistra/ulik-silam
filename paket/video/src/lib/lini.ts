@@ -137,9 +137,10 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
   adegan.forEach((a, i) => {
     const sebelum = adegan[i - 1];
     const sesudah = adegan[i + 1];
-    // Kartu judul di depan sudah menampilkan ilustrasi ini (dan pudar masuknya sendiri): adegan menyambung langsung.
-    if (!sebelum) a.masuk = masukPelan(GABUNGAN) && tempatJudul !== 'depan' ? 'latar' : 'langsung';
+    if (!sebelum) a.masuk = masukPelan(GABUNGAN) ? 'latar' : 'langsung';
     else if (sebelum.babak === a.babak) a.masuk = 'crossfade';
+    // Judul di depan: ilustrasi (dan klipnya) sudah berjalan di bawah kartu.
+    if (i === 0 && tempatJudul === 'depan') a.vMulai = 0;
     if (!sesudah) {
       a.kbAkhir = total;
       if (adaKartu) a.keluar = 'kartu';
@@ -154,7 +155,7 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
       a.vAkhir = a.akhir + ADEGAN.crossfade;
       a.kbAkhir = a.vAkhir;
     }
-    // Judul sesudah hook: ilustrasi hook ditahan sebagai latar kartu.
+    // Judul sesudah hook: ilustrasi hook (dan klipnya) terus berjalan sebagai latar kartu.
     if (i === 0 && tempatJudul === 'sesudahHook') {
       a.vAkhir += DURASI_KARTU_JUDUL;
       a.kbAkhir = a.vAkhir;

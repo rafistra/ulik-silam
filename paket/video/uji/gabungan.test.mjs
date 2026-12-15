@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   uraiGabungan,
+  detikKlipJudul,
   kartuJudul,
   rencanaBagian,
   teksPenanda,
@@ -82,6 +83,11 @@ test('periksaGabungan', () => {
   assert.ok(periksaGabungan(meta, [ada('a', 'ulik-malam'), ada('b', 'ulik-malam')], urai).join().includes('akun'));
   assert.ok(periksaGabungan(meta, [ada('a'), ada('b')], { bab: [{ nomor: 1 }] }).join().includes('Kartu bab'));
   assert.ok(periksaGabungan(meta, [ada('a'), ada('b')], { bab: [{ nomor: 1 }, { nomor: 3 }] }).join().includes('Kartu bab'));
+});
+
+test('detikKlipJudul: adegan, kartu judul, crossfade, dan jeda setelan', () => {
+  assert.equal(detikKlipJudul(10).toFixed(2), '13.50');
+  assert.equal(detikKlipJudul(10, { jedaAkhir: 0.5 }, true).toFixed(2), '14.90');
 });
 
 test('segmenMutakhir', () => {

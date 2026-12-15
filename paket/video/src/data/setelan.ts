@@ -47,8 +47,9 @@ export let SETELAN_SFX: Record<number, { detik?: number; volume?: number; ulang?
 /**
  * Timpa perilaku per nomor cue musik: `ulang: false` agar cue tidak diulang bila lebih pendek dari rentangnya,
  * `sunyiMulaiAdegan` agar cue memudar habis (`fadeSunyi` detik, bawaan 1) tepat saat adegan itu mulai dan sesudahnya sunyi.
+ * `dariGabungan` (detik, hanya mode gabungan): cue diputar mulai detik ini, agar bagian lagu yang penuh (bukan jedanya) jatuh di bawah kartu judul.
  */
-export let SETELAN_MUSIK: Record<number, { ulang?: boolean; sunyiMulaiAdegan?: number; fadeSunyi?: number }> = {};
+export let SETELAN_MUSIK: Record<number, { ulang?: boolean; sunyiMulaiAdegan?: number; fadeSunyi?: number; dariGabungan?: number }> = {};
 
 /**
  * Penyamaran kata di subtitle saja (tampilan), misalnya { memerkosamu: 'memerk*samu' }.
@@ -122,6 +123,8 @@ export let SETELAN_AUDIO = {
   musikHening: 0.04,
   /** Ulik Malam: volume musik selama kalimat dialog tokoh (± 3 dB di bawah musik biasa), agar kalimat pendek dan datar tidak tertutup. */
   musikDialog: 0.07,
+  /** Mode gabungan: volume musik di bawah kartu judul (narator diam; ± 7 dB di atas musik biasa), agar musik jelas terus berjalan. */
+  musikJudul: 0.22,
   /** Crossfade musik di pergantian babak, detik. */
   crossfadeMusik: 1.5,
   /** Pengali semua SFX adegan. */

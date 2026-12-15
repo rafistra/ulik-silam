@@ -280,12 +280,13 @@ Segmen bagian disimpan sebagai PCM `.mkv` di `$ASET_DIR/proyek/<slug-gabungan>/r
 **Kartu judul** (`KartuJudul`, 2 dtk, sejak 15 Desember 2026; menggantikan kartu bab hitam tanpa suara). Kartu tampil di atas ilustrasi yang diburamkan dan digelapkan, dengan musik tetap berjalan, dan tanpa tulisan "Bagian x dari y":
 
 - Bagian 1: hook (adegan 1) dulu dengan label seperti biasa, lalu ilustrasinya meredup dan kartu judul seri tampil (`SERI LENGKAP`, `Judul sampul`, `Keterangan judul`), lalu adegan 2.
-- Bagian 2 dan seterusnya: kartu tampil di depan, di atas frame pertama adegan 1 bagian itu (judul dan keterangan dari tabel Kartu bab); tulisannya memudar, gambar menjernih, lalu narator masuk. Musik bagian itu mulai pelan di bawah kartu.
+- Bagian 2 dan seterusnya: kartu tampil di depan, di atas adegan 1 bagian itu (judul dan keterangan dari tabel Kartu bab); tulisannya memudar, gambar menjernih, lalu narator masuk. Musik bagian itu sudah mulai di bawah kartu.
+- **Klip dan musik tidak pernah berhenti di bawah kartu** (permintaan Rafi, 15 Desember 2026). Klip video adegan 1 terus diputar; bila lebih pendek dari adegan + kartu, `gabung` membuat versi renggangnya di `ilustrasi/gabungan/adegan-NN.mp4` (klip video per bagian tidak diubah; berkas yang sudah ada, lebih baru dari klipnya, dan cukup panjang dipakai lagi, jadi boleh dibuat tangan dari `ilustrasi/asli/` agar lebih tajam). Musik naik ke `SETELAN_AUDIO.musikJudul` (0,22) selama narator diam. Bila lagunya sedang sepi tepat di bawah kartu, majukan awal lagu dengan `SETELAN_MUSIK.<cue>.dariGabungan` (detik) di setelan.json bagian itu; hanya berlaku di mode gabungan.
 
 **Pemeriksaan sebelum tayang.**
 
 - [ ] `gabung -- <slug> --cek` lolos; bagian lama dirender ulang dengan kode terbaru, jadi cek tiap bagian di titik pentingnya.
-- [ ] Label hanya di awal; setiap sambungan (pudar, kartu judul, bagian berikut) tanpa kedip atau letupan audio; kartu Ulikan atau Jejak hanya di akhir; kenyaringan rata antarbagian dan tidak ada `PERINGATAN` kenyaringan.
+- [ ] Label hanya di awal; setiap sambungan (pudar, kartu judul, bagian berikut) tanpa kedip, klip dan musik tetap berjalan di bawah kartu judul, tanpa gambar beku atau letupan audio; kartu Ulikan atau Jejak hanya di akhir; kenyaringan rata antarbagian dan tidak ada `PERINGATAN` kenyaringan.
 - [ ] Ditonton di ponsel sebelum unggah. Sesudah tayang, catat slug gabungan di `SERI.md` atau `seri.yaml`.
 
 Halaman Proyek di katalog dan STATUS.md menampilkan gabungan seperti proyek lain (`Gabungan, M bagian`); detail proyeknya menampilkan bagian, isi GABUNGAN.md, dan perintah yang bisa disalin. Ingatkan Rafi mengunggah ulang skill ini ke claude.ai bila diubah.

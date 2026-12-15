@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { AbsoluteFill, Easing, Freeze, interpolate, random, Sequence, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Easing, interpolate, random, Sequence, useCurrentFrame } from 'remotion';
 import { pasangData, type DataVideo } from './data/pasang';
 import { GABUNGAN, KATA_KUNCI, LAPISAN, SERI, ULIKAN } from './data/proyek';
 import { LapisanAudio } from './komponen/Audio';
@@ -16,7 +16,7 @@ import { LabelSeri } from './komponen/LabelSeri';
 import { Subtitle } from './komponen/Subtitle';
 import { TeksLayar } from './komponen/TeksLayar';
 import { ASET, JEDA_NARASI, KATA_NARASI } from './lib/data';
-import { DURASI_KARTU_JUDUL, MASUK_GABUNGAN, PUDAR_JUDUL, saringTeksLayar, sembunyikanSebelumnya, tampilLabel } from './lib/gabungan';
+import { DURASI_KARTU_JUDUL, PUDAR_JUDUL, saringTeksLayar, sembunyikanSebelumnya, tampilLabel } from './lib/gabungan';
 import { muatFont } from './lib/font';
 import { hitungLini, jedaTerakhir, keWaktuNarasi, type AdeganLini } from './lib/lini';
 import { ADEGAN, GAYA, KANVAS, KARTU, LABEL_LAPISAN, WARNA } from './lib/merek';
@@ -51,9 +51,9 @@ const LapisanIlustrasi: React.FC<{ a: AdeganLini; redup?: number }> = ({ a, redu
           nomor={a.nomor}
           aset={asetPeta}
           narasi={a.narasi}
-          narasiMulai={a.narasiMulai - a.mulai}
+          narasiMulai={a.narasiMulai - (a.muncul == null ? a.vMulai : a.mulai)}
           narasiDurasi={a.narasiDurasi}
-          durasi={a.durasi}
+          durasi={a.durasi + (a.muncul == null ? a.mulai - a.vMulai : 0)}
         />
       </AbsoluteFill>
     );
@@ -118,23 +118,14 @@ const LapisanIlustrasi: React.FC<{ a: AdeganLini; redup?: number }> = ({ a, redu
   );
 };
 
-/** Judul sesudah hook: ilustrasi hook meredup begitu adegannya selesai, lalu ditahan sampai adegan berikutnya masuk. */
-const IlustrasiHook: React.FC<{ a: AdeganLini }> = ({ a }) => {
+/** Ilustrasi pembuka bagian di bawah kartu judul gabungan: terus bergerak, hanya diburamkan dan digelapkan selama kartu tampil. */
+const IlustrasiJudul: React.FC<{ a: AdeganLini; tempat: 'sesudahHook' | 'depan' }> = ({ a, tempat }) => {
   const f = useCurrentFrame();
-  return <LapisanIlustrasi a={a} redup={interpolate(f, [a.durasi, a.durasi + KARTU.framePeredup], [0, 1], jepit)} />;
-};
-
-/** Judul di depan: frame pertama adegan 1 diam, buram, dan gelap, lalu menjernih tepat saat adegannya mulai. */
-const LatarJudulDepan: React.FC<{ a: AdeganLini }> = ({ a }) => {
-  const f = useCurrentFrame();
-  const redup = interpolate(f, [DURASI_KARTU_JUDUL - PUDAR_JUDUL * 2, DURASI_KARTU_JUDUL], [1, 0], jepit);
-  return (
-    <AbsoluteFill style={{ opacity: interpolate(f, [0, MASUK_GABUNGAN], [0, 1], jepit) }}>
-      <Freeze frame={0}>
-        <LapisanIlustrasi a={a} redup={redup} />
-      </Freeze>
-    </AbsoluteFill>
-  );
+  const redup =
+    tempat === 'depan'
+      ? interpolate(f, [DURASI_KARTU_JUDUL - PUDAR_JUDUL * 2, DURASI_KARTU_JUDUL], [1, 0], jepit)
+      : interpolate(f, [a.durasi, a.durasi + KARTU.framePeredup], [0, 1], jepit);
+  return <LapisanIlustrasi a={a} redup={redup} />;
 };
 
 /** Layar gelap di awal adegan (GELAP_AWAL), menutup ilustrasi sebelumnya yang masih ditahan, lalu memudar. */
@@ -268,14 +259,9 @@ export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
     <AbsoluteFill style={{ background: WARNA.latar }}>
       {lini.adegan.map((a) => (
         <Sequence key={`v${a.nomor}`} from={a.vMulai} durationInFrames={a.vAkhir - a.vMulai} name={`Ilustrasi ${a.nomor}`}>
-          {a.indeks === 0 && judul?.tempat === 'sesudahHook' ? <IlustrasiHook a={a} /> : <LapisanIlustrasi a={a} />}
+          {a.indeks === 0 && judul ? <IlustrasiJudul a={a} tempat={judul.tempat} /> : <LapisanIlustrasi a={a} />}
         </Sequence>
       ))}
-      {judul?.tempat === 'depan' ? (
-        <Sequence from={0} durationInFrames={DURASI_KARTU_JUDUL} name="Latar kartu judul">
-          <LatarJudulDepan a={lini.adegan[0]} />
-        </Sequence>
-      ) : null}
       {TEPI_GELAP > 0 ? <TepiGelap kuat={TEPI_GELAP} /> : null}
       <Sequence from={0} durationInFrames={lini.adaKartu ? lini.kartuMulai : lini.total} name="Gradasi">
         <Gradasi />

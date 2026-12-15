@@ -78,6 +78,14 @@ export function periksaGabungan(meta, bagianList, urai, bawaan) {
   return masalah;
 }
 
+/**
+ * Panjang klip (detik) yang dibutuhkan adegan pertama di mode gabungan: jeda + narasi + jeda, ditambah kartu judul 2 dtk,
+ * crossfade 0,5 dtk, dan cadangan kecil, agar klip terus bergerak di bawah kartu (frame terakhir tidak ditahan).
+ */
+export function detikKlipJudul(narasi, { jedaAwal = 0.3, jedaAkhir = 0.6, jedaHening = 1.5 } = {}, hening = false) {
+  return jedaAwal + narasi + jedaAkhir + (hening ? jedaHening : 0) + 2 + 0.5 + 0.1;
+}
+
 /** Segmen simpanan masih mutakhir bila ada dan tidak lebih tua dari semua sumbernya. */
 export function segmenMutakhir(mtimeSegmen, mtimeSumber) {
   return mtimeSegmen != null && mtimeSumber.every((m) => m <= mtimeSegmen);
