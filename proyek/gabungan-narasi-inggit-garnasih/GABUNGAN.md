@@ -1,10 +1,10 @@
-# Gabungan: Sampai ke Gerbang, Inggit Garnasih
+# Gabungan: Kuantar ke Gerbang, Inggit Garnasih
 
 ## Ringkasan
 
 | Kunci | Nilai |
 | --- | --- |
-| Judul sampul | Sampai ke Gerbang |
+| Judul sampul | Kuantar ke Gerbang |
 | Latar sampul | Kisah Inggit Garnasih |
 | Kata kunci sampul | - |
 | Keterangan judul | Kisah Inggit Garnasih, 1921–1984 |
@@ -21,7 +21,7 @@
 
 ### TikTok
 
-**Judul:** Sampai ke Gerbang: kisah lengkap Inggit Garnasih, 1921–1984
+**Judul:** Kuantar ke Gerbang: kisah lengkap Inggit Garnasih, 1921–1984
 
 ```
 Sebelum dikenal seluruh negeri, Soekarno adalah mahasiswa yang menumpang di rumah Inggit.
