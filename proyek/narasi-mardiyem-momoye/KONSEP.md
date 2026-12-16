@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | Mereka Memanggilnya Momoye |
 | Slug | narasi-mardiyem-momoye |
-| Versi | v1.1, 2026-12-17 |
+| Versi | v1.2, 2026-12-17 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -38,7 +38,7 @@ Keluarga palet "Pelita & Bayang": dasar gelap, warna tanah hangat, bayangan dala
 
 ### Panduan bidikan 9:16
 
-Utamakan bidikan sedang dan sedang-lebar dengan wajah di sekitar tengah. Adegan berteks layar (1, 2, 4, 7, 9, 11, 14, 15, 16) punya isi yang wajar di bagian atas: langit-langit, langit, atap, dinding, atau kegelapan. Wajah Mardiyem tampil di 6 dari 17 adegan (7, 8, 10, 14, 15, 17); di adegan 2 dan 9 Mardiyem hanya terlihat dari belakang.
+Utamakan bidikan sedang dan sedang-lebar dengan wajah di sekitar tengah. Adegan berteks layar (2, 4, 7, 9, 11, 14, 15, 16) punya isi yang wajar di bagian atas: langit-langit, langit, atap, dinding, atau kegelapan. Wajah Mardiyem tampil di 6 dari 17 adegan (7, 8, 10, 14, 15, 17); di adegan 2 dan 9 Mardiyem hanya terlihat dari belakang.
 
 **Batas gambar untuk kisah ini:**
 
@@ -104,7 +104,7 @@ Perkiraan durasi (dasar kolom Waktu: kecepatan suara Citra yang terukur per suku
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0:00–0:07 | B. Sedang, sejajar mata, dari ujung lorong; lorong asrama papan di Telawang, 1942, malam; deretan pintu kayu tertutup, satu pintu di tengah diterangi lampu gantung; suasana sunyi dan menekan; tanpa orang sama sekali; dinding papan kasar, sekitar 24 kamar berderet, papan kecil kosong di samping setiap pintu; latar depan kusen yang gelap, tengah pintu yang diterangi, belakang lorong yang tenggelam dalam bayangan, lampu berayun pelan | [calm] Ia dijanjikan naik panggung. [serious] Yang diterimanya: nama baru... dan kamar nomor sebelas. | Kisah nyata | Lampu berderit, senyap |
+| 1 | 0:00–0:07 | B. Sedang, sejajar mata, dari ujung lorong; lorong asrama papan di Telawang, 1942, malam; deretan pintu kayu tertutup, satu pintu di tengah diterangi lampu gantung; suasana sunyi dan menekan; tanpa orang sama sekali; dinding papan kasar, sekitar 24 kamar berderet, papan kecil kosong di samping setiap pintu; latar depan kusen yang gelap, tengah pintu yang diterangi, belakang lorong yang tenggelam dalam bayangan, lampu berayun pelan | [calm] Ia dijanjikan naik panggung. [serious] Yang diterimanya: nama baru... dan kamar nomor sebelas. | - | Lampu berderit, senyap |
 | 2 | 0:07–0:17 | B. Sedang-lebar dari belakang; halaman kampung abdi dalem Suryotarunan di Yogyakarta, 1942, sore cerah; Mardiyem muda tampak dari belakang di ujung bangku bambu, ikut bersenandung, wajahnya tidak terlihat; tubuhnya condong ke arah suara musik; seorang perempuan bergitar, pemain biola, dan pemain ukulele berlatih keroncong di serambi; kebaya dan kain sederhana tahun 1940-an; latar depan daun pisang dan tiang bambu, tengah bangku dan pendengar, belakang serambi dan para pemusik, cahaya sore keemasan dari kiri | [calm] Namanya Mardiyem, anak abdi dalem di Yogyakarta. [sad] Ayah dan ibunya sudah tiada, dan umurnya baru sekitar tiga belas tahun. | Yogyakarta, 1942 | Keroncong latihan, jauh |
 | 3 | 0:17–0:26 | B. Lebar, dari belakang rombongan; dermaga Surabaya, 1942, pagi berkabut; serombongan perempuan membawa buntalan kain berjalan menuju kapal kayu, semuanya membelakangi kamera; langkah ringan, beberapa saling menoleh; dua awak kapal menata tali; kapal kayu besar dengan papan titian, buntalan dan koper anyaman; latar depan tali tambat di tonggak, tengah rombongan, belakang lambung kapal dan laut, cahaya pagi pucat menembus kabut | [calm] Tahun 1942, Mardiyem, yang gemar menyanyi, ditawari naik panggung di Borneo. [calm] Mardiyem berangkat. | - | Ombak kecil, kayu kapal berderit |
 
@@ -577,7 +577,9 @@ Yang sulit: keroncong latihan (adegan 2), karena generator SFX sering gagal memb
 
 **Ejaan di subtitle:** Suharto → Soeharto
 
-- Teks layar: 1 "Kisah nyata", 2 "Yogyakarta, 1942", 4 "Telawang, Borneo", 7 "Yogyakarta, 1953", 9 "1993", 11 "Maret 1997", 14 "Agustus 2000", 15 "Tokyo, Desember 2000", 16 "1929–2007".
+**Keterangan judul:** Kisah Mardiyem, 1942–2007
+
+- Teks layar: 2 "Yogyakarta, 1942", 4 "Telawang, Borneo", 7 "Yogyakarta, 1953", 9 "1993", 11 "Maret 1997", 14 "Agustus 2000", 15 "Tokyo, Desember 2000", 16 "1929–2007".
 - Kata kunci subtitle: Mardiyem, Momoye, nomor sebelas, Telawang, jugun ianfu, Malioboro, Lembaga Bantuan Hukum, diboikot, tiga ratus delapan puluh juta yen, panti wreda, Soeharto, korban, Tokyo.
 
 ## Kartu Ulikan
@@ -753,6 +755,7 @@ Checklist:
 
 | Versi | Tanggal | Perubahan | Dampak ke produksi |
 | --- | --- | --- | --- |
+| v1.2 | 2026-12-17 | Teks layar "Kisah nyata" di adegan 1 dihapus atas permintaan Rafi; baris Keterangan judul dicatat untuk kartu judul sesudah hook. Narasi dan audio tidak berubah | Tidak ada aset yang dibuat ulang |
 | v1.1 | 2026-12-17 | Tahi lalat di sisi kiri hidung Mardiyem ditambahkan ke deskripsi baku, dua lembar karakter, prompt adegan 7, 8, 10, 14, 15, 17, dan catatan akurasi visual. Narasi, teks layar, dan audio tidak berubah | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
 
 ## Sumber

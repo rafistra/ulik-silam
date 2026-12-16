@@ -54,9 +54,9 @@ Diperbarui: 2026-12-17, 97 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-mardiyem-momoye | Mereka Memanggilnya Momoye | Narasi | Sejarah | 2026-12-17 | - | - |
 | gabungan-narasi-inggit-garnasih | Kuantar ke Gerbang: Inggit Garnasih (seri lengkap) | Gabungan | Gabungan, 3 bagian | 2026-12-16 | - | - |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
-| narasi-mardiyem-momoye | Mereka Memanggilnya Momoye | Narasi | Sejarah | - | - | - |
 
 ### Tayang
 

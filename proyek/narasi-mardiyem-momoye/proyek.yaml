@@ -7,18 +7,18 @@ seri: ""
 tahap: Rakit & render
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
-versi_konsep: "v1.1, 2026-12-17"
+versi_konsep: "v1.2, 2026-12-17"
 merek: null
 adegan: 17
 lembar_karakter: ["Mardiyem (1950-an)", "Mardiyem (lansia)", "Lorong Telawang"]
 aset: {ilustrasi: 17, narasi: 17, musik: 3, sfx: 16}
-render: ""
-tanggal_render: null
+render: "render/narasi-mardiyem-momoye-2026-12-16-v1.mp4"
+tanggal_render: 2026-12-17
 tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep disetujui. Durasi dihitung dengan suara Citra, sisa ±2 dtk dari 3:00"
+catatan: "Video final dan sampul dirender, durasi 2:58,8; menunggu ditonton dan diunggah"
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
 jjcore_model: eleven_v4_turbo
