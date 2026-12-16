@@ -12,7 +12,8 @@ export interface KartuJudulGabungan {
 }
 
 export interface Gabungan {
-  posisi: 'awal' | 'tengah' | 'akhir';
+  /** `lepas` = video satu bagian yang memakai kartu judul (setelan KARTU_JUDUL); selain kartu itu sama dengan render normal. */
+  posisi: 'awal' | 'tengah' | 'akhir' | 'lepas';
   /** Tampilkan label lapisan/seri di video ini. */
   label: boolean;
   kartu?: KartuJudulGabungan | null;
@@ -25,7 +26,7 @@ export const MASUK_GABUNGAN = 12;
 
 /** Total frame bagian: kartu akhir hanya ada di render normal dan bagian akhir. */
 export function ujungGabungan(kartuMulai: number, kartuDurasi: number, g: Gabungan | null): { total: number; adaKartu: boolean } {
-  const adaKartu = !g || g.posisi === 'akhir';
+  const adaKartu = !g || g.posisi === 'akhir' || g.posisi === 'lepas';
   return { total: adaKartu ? kartuMulai + kartuDurasi : kartuMulai + PUDAR_GABUNGAN, adaKartu };
 }
 
@@ -38,7 +39,7 @@ export const sembunyikanSebelumnya = (g: Gabungan | null): boolean => g?.posisi 
  * dan penanda "Part 2: <judul>" (judulnya dibawa kartu judul). Render normal tidak berubah.
  */
 export const saringTeksLayar = (teks: string[], g: Gabungan | null): string[] =>
-  !g ? teks : teks.filter((t) => !/^Bersambung ke (Part|Bagian)\b/i.test(t) && !/^(Part|Bagian) \d+\s*[:·]/i.test(t));
+  !g || g.posisi === 'lepas' ? teks : teks.filter((t) => !/^Bersambung ke (Part|Bagian)\b/i.test(t) && !/^(Part|Bagian) \d+\s*[:·]/i.test(t));
 
 export const masukPelan = (g: Gabungan | null): boolean => sembunyikanSebelumnya(g);
 

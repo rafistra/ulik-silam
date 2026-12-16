@@ -12,6 +12,7 @@ import path from 'node:path';
 import { siapkan, AKAR } from './siapkan.mjs';
 import { jalankanRemotion } from './remotion.mjs';
 import { normalkan } from './kenyaringan.mjs';
+import { renggangkanKlipPertama } from './klip-judul.mjs';
 
 const arg = process.argv.slice(2);
 const slug = arg.find((a) => !a.startsWith('--'));
@@ -35,6 +36,7 @@ if (opsi.cek) {
 }
 
 fs.mkdirSync(lokasi.cache, { recursive: true });
+if (!opsi.sampul && data.proyek.gabungan?.kartu) renggangkanKlipPertama(data, lokasi.aset, (pesan) => lapor('info', { pesan }));
 const fileProps = path.join(lokasi.cache, 'props.json');
 const PLATFORM = ['tiktok', 'youtube'];
 if (opsi.sampul && opsi.sampul !== true && !PLATFORM.includes(opsi.sampul)) {

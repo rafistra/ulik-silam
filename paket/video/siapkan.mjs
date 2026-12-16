@@ -532,7 +532,9 @@ export function siapkan(slug, { basis = null, basisFont = null, gabungan = null 
   d.proyek.latar = teks.latar;
   if (episode) d.proyek.labelSampul = teks.penanda;
   else d.proyek.bagianSeri = teks.penanda;
-  d.proyek.gabungan = gabungan;
+  // Kartu judul sesudah hook di video lepasan (setelan KARTU_JUDUL); mode gabungan membawa kartunya sendiri.
+  const kj = setelan.KARTU_JUDUL;
+  d.proyek.gabungan = gabungan ?? (kj ? { posisi: 'lepas', label: true, kartu: { tempat: 'sesudahHook', penanda: kj.penanda ?? '', judul: bawaan.judul, keterangan: kj.keterangan ?? '' } } : null);
   // Posisi gambar per platform (`sampul.tiktok`, `sampul.youtube`: {x, y, skala}); tidak ada = bawaan. Dijepit sama dengan src/lib/sampul.ts.
   const posisi = Object.fromEntries(['tiktok', 'youtube'].map((pl) => [pl, jepitPosisi(pilih[pl])]));
   const sampul = { adegan: adeganSampul, judul: teks.judul, teks, teksBawaan, adaLatar: !episode, bawaan, adaKhusus: bawaan.adegan === 'khusus', posisi };

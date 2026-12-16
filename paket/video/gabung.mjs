@@ -14,7 +14,8 @@ import { jalankanRemotion } from './remotion.mjs';
 import { normalkan, ukurKenyaringan } from './kenyaringan.mjs';
 import { ffmpeg } from './ffmpeg.mjs';
 import { pasangAdeganSampul, siapkanSampulGabungan } from './sampul-gabungan.mjs';
-import { detikKlipJudul, kartuJudul, uraiGabungan, rencanaBagian, teksPenanda, periksaGabungan, segmenMutakhir, perluNormalUlang, versiBerikut } from './gabungan.mjs';
+import { renggangkanKlipPertama } from './klip-judul.mjs';
+import { kartuJudul, uraiGabungan, rencanaBagian, teksPenanda, periksaGabungan, segmenMutakhir, perluNormalUlang, versiBerikut } from './gabungan.mjs';
 
 const arg = process.argv.slice(2);
 const slug = arg.find((a) => !a.startsWith('--'));
@@ -107,29 +108,6 @@ const segmenMasihMutakhir = (i) => {
   return segmenMutakhir(fs.existsSync(segmen[i]) ? mtime(segmen[i]) : null, sumber);
 };
 
-/**
- * Klip adegan pertama harus cukup panjang untuk adegannya plus kartu judul. Bila kurang, dibuat versi renggang di
- * `ilustrasi/gabungan/adegan-NN.mp4` (klip video per bagian tidak diubah); versi yang sudah ada dan cukup panjang dipakai lagi.
- */
-const renggangkanKlipPertama = (i, data, akar) => {
-  const a = data.adegan[0];
-  const detik = data.aset.klip[a.nomor];
-  if (!detik || !data.aset.narasi[a.nomor]) return;
-  const butuh = detikKlipJudul(durasi(path.join(akar, data.aset.narasi[a.nomor])), data.setelan.JEDA_ADEGAN, a.hening);
-  if (!(detik < butuh)) return;
-  const sumber = path.join(akar, data.aset.ilustrasi[a.nomor]);
-  const rel = `ilustrasi/gabungan/adegan-${String(a.nomor).padStart(2, '0')}.mp4`;
-  const tujuan = path.join(akar, rel);
-  if (!(mtime(tujuan) > mtime(sumber) && durasi(tujuan) >= butuh - 0.1)) {
-    fs.mkdirSync(path.dirname(tujuan), { recursive: true });
-    lapor('info', { pesan: `Bagian ${nn(i)}: klip adegan ${a.nomor} direnggangkan ${detik.toFixed(1)} → ${butuh.toFixed(1)} dtk untuk kartu judul.` });
-    const r = ffmpeg(['-hide_banner', '-y', '-i', sumber, '-an', '-vf', `setpts=${(butuh / detik).toFixed(4)}*PTS,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1`, '-c:v', 'libx264', '-crf', '17', '-pix_fmt', 'yuv420p', tujuan]);
-    if (r.kode !== 0) gagal(`Merenggangkan klip adegan ${a.nomor} gagal:\n${r.stderr.slice(-800)}`);
-  }
-  data.aset.ilustrasi[a.nomor] = rel;
-  data.aset.klip[a.nomor] = durasi(tujuan);
-};
-
 const pilihan = opsi.bagian === undefined ? null : opsi.bagian === true || opsi.bagian === '' ? NaN : Number(opsi.bagian);
 if (pilihan !== null && !(Number.isInteger(pilihan) && pilihan >= 1 && pilihan <= n)) gagal(`--bagian butuh nomor bulat 1..${n}: --bagian=N.`);
 const sy = meta.sampul || {};
@@ -178,7 +156,11 @@ for (let i = 0; i < n; i++) {
   }
   fs.rmSync(sidecar(i), { force: true }); // segmen sedang dirender ulang: sidecar lama tak boleh menemani .mkv setengah jadi
   const { data, lokasi } = siapkan(r.slug, { gabungan: { posisi: r.posisi, label: r.label, kartu: kartuJudul(urai, i) } });
-  renggangkanKlipPertama(i, data, lokasi.aset);
+  try {
+    renggangkanKlipPertama(data, lokasi.aset, (pesan) => lapor('info', { pesan: `Bagian ${nn(i)}: ${pesan}` }));
+  } catch (e) {
+    gagal(e.message);
+  }
   const fileProps = path.join(cache, `props-${nn(i)}.json`);
   fs.writeFileSync(fileProps, JSON.stringify({ data, durasiNarasi: [] }));
   const mentah = path.join(kerja, `${nn(i)}-${r.slug}-mentah.mp4`);

@@ -105,6 +105,13 @@ export let TEPI_GELAP = 0;
  */
 export let JEDA_ADEGAN: { jedaAwal?: number; jedaAkhir?: number; jedaHening?: number } = {};
 
+/**
+ * Kartu judul 2 dtk sesudah hook (adegan 1) di video lepasan, sama dengan bagian pertama video gabungan. Judulnya dari
+ * KONSEP.md; `keterangan` baris kecil di bawahnya. Dibaca siapkan.mjs (menjadi GABUNGAN.kartu); null = tanpa kartu.
+ * Awal lagu di bawah kartu bisa dimajukan dengan SETELAN_MUSIK.<cue>.dariGabungan. `gabung` mengabaikan setelan ini.
+ */
+export let KARTU_JUDUL: { keterangan?: string; penanda?: string } | null = null;
+
 /** Nomor adegan yang ilustrasinya dipakai di sampul (bawaan skill: 1). */
 export let SAMPUL_ADEGAN = 1;
 
@@ -131,7 +138,7 @@ export let SETELAN_AUDIO = {
   sfx: 1,
 };
 
-const BAWAAN = structuredClone({ SETELAN_ADEGAN, ADEGAN_FOTO_UTUH, GELAP_AWAL, GELAP_SESUDAH, KEJUTAN, SETELAN_SFX, SETELAN_MUSIK, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT, POTONG_SUBTITLE, FRASA_NARASI, SISIP_JEDA, SAMPUL_ADEGAN, SETELAN_PETA, SETELAN_AUDIO, EFEK_ADEGAN, BUTIRAN_FILM, TEPI_GELAP, JEDA_ADEGAN });
+const BAWAAN = structuredClone({ SETELAN_ADEGAN, ADEGAN_FOTO_UTUH, GELAP_AWAL, GELAP_SESUDAH, KEJUTAN, SETELAN_SFX, SETELAN_MUSIK, SAMARKAN_SUBTITLE, TEKS_LAYAR_BAIT, POTONG_SUBTITLE, FRASA_NARASI, SISIP_JEDA, SAMPUL_ADEGAN, SETELAN_PETA, SETELAN_AUDIO, EFEK_ADEGAN, BUTIRAN_FILM, TEPI_GELAP, JEDA_ADEGAN, KARTU_JUDUL });
 export type Setelan = Partial<{ [K in keyof typeof BAWAAN]: (typeof BAWAAN)[K] }>;
 
 /** Pasang setelan proyek; kunci yang tidak diisi kembali ke bawaan. */
@@ -153,6 +160,7 @@ export function pasangSetelan(d: Setelan = {}) {
   BUTIRAN_FILM = d.BUTIRAN_FILM ?? BAWAAN.BUTIRAN_FILM;
   TEPI_GELAP = d.TEPI_GELAP ?? BAWAAN.TEPI_GELAP;
   JEDA_ADEGAN = d.JEDA_ADEGAN ?? BAWAAN.JEDA_ADEGAN;
+  KARTU_JUDUL = d.KARTU_JUDUL ?? BAWAAN.KARTU_JUDUL;
   SETELAN_PETA = d.SETELAN_PETA ?? BAWAAN.SETELAN_PETA;
   SETELAN_AUDIO = { ...BAWAAN.SETELAN_AUDIO, ...(d.SETELAN_AUDIO || {}) };
 }

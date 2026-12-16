@@ -4,7 +4,224 @@
   },
   "SETELAN_ADEGAN": {
     "13": {
-      "kataKunci": ["Soeharto", "Mardiyem"]
+      "kataKunci": [
+        "Soeharto",
+        "Mardiyem"
+      ]
     }
+  },
+  "KARTU_JUDUL": {
+    "keterangan": "Kisah Mardiyem, 1942–2007"
+  },
+  "JEDA_ADEGAN": {
+    "jedaAkhir": 0.45
+  },
+  "EFEK_ADEGAN": {
+    "1": [
+      {
+        "efek": "debu-cahaya",
+        "x": 45,
+        "y": 45,
+        "lebar": 40,
+        "tinggi": 35,
+        "kuat": 0.4
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "2": [
+      {
+        "efek": "debu-cahaya",
+        "x": 25,
+        "y": 30,
+        "lebar": 40,
+        "tinggi": 35,
+        "kuat": 0.5
+      }
+    ],
+    "3": [
+      {
+        "efek": "kabut",
+        "y": 38,
+        "tinggi": 22,
+        "kuat": 0.4
+      }
+    ],
+    "4": [
+      {
+        "efek": "kedip-pelita",
+        "x": 52,
+        "y": 50,
+        "kuat": 0.5
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "5": [
+      {
+        "efek": "debu-cahaya",
+        "x": 62,
+        "y": 42,
+        "lebar": 40,
+        "tinggi": 40,
+        "kuat": 0.4
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "6": [
+      {
+        "efek": "debu-cahaya",
+        "x": 72,
+        "y": 44,
+        "lebar": 25,
+        "tinggi": 30,
+        "kuat": 0.3
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.7
+      }
+    ],
+    "7": [
+      {
+        "efek": "kedip-pelita",
+        "x": 89,
+        "y": 48,
+        "kuat": 0.7
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "8": [
+      {
+        "efek": "debu-cahaya",
+        "x": 30,
+        "y": 30,
+        "lebar": 45,
+        "tinggi": 30,
+        "kuat": 0.4
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "9": [
+      {
+        "efek": "debu-cahaya",
+        "x": 20,
+        "y": 32,
+        "lebar": 30,
+        "tinggi": 35,
+        "kuat": 0.5
+      }
+    ],
+    "10": [
+      {
+        "efek": "debu-cahaya",
+        "x": 80,
+        "y": 35,
+        "lebar": 30,
+        "tinggi": 40,
+        "kuat": 0.5
+      }
+    ],
+    "11": [
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "12": [
+      {
+        "efek": "debu-cahaya",
+        "x": 35,
+        "y": 28,
+        "lebar": 40,
+        "tinggi": 30,
+        "kuat": 0.4
+      }
+    ],
+    "13": [
+      {
+        "efek": "kedip-pelita",
+        "x": 21,
+        "y": 52,
+        "kuat": 0.5
+      },
+      {
+        "efek": "debu-cahaya",
+        "x": 78,
+        "y": 32,
+        "lebar": 35,
+        "tinggi": 40,
+        "kuat": 0.5
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "14": [
+      {
+        "efek": "kedip-pelita",
+        "x": 60,
+        "y": 12,
+        "kuat": 0.4
+      },
+      {
+        "efek": "kedip-pelita",
+        "x": 22,
+        "y": 15,
+        "kuat": 0.35
+      }
+    ],
+    "15": [
+      {
+        "efek": "debu-cahaya",
+        "x": 60,
+        "y": 22,
+        "lebar": 40,
+        "tinggi": 35,
+        "kuat": 0.5
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.6
+      }
+    ],
+    "16": [
+      {
+        "efek": "debu-cahaya",
+        "x": 45,
+        "y": 18,
+        "lebar": 50,
+        "tinggi": 25,
+        "kuat": 0.3
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "17": [
+      {
+        "efek": "debu-cahaya",
+        "x": 25,
+        "y": 40,
+        "lebar": 40,
+        "tinggi": 45,
+        "kuat": 0.5
+      }
+    ]
   }
 }
