@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | Mereka Memanggilnya Momoye |
 | Slug | narasi-mardiyem-momoye |
-| Versi | v1, 2026-12-16 |
+| Versi | v1.1, 2026-12-17 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -20,7 +20,7 @@
 | Benang merah | Nama: diganti di Telawang (adegan 5), menghantui di Malioboro (8), tercatat utuh di putusan tribunal (15), dan diucapkan terakhir oleh narator (17). |
 | Hindari | Gambaran atau rincian kekerasan seksual; sosok Mardiyem kecil di Telawang; isi grafis putusan tribunal; kata yang menghakimi penyintas; karikatur orang Jepang; cliffhanger; judul yang menjual luka |
 | Dipilih karena | Rafi memilih Mardiyem dari lima ide bertema penderitaan. Polanya dekat dengan *Nyai* (nama yang dihapus), bukan dengan *Jan O'Herne* yang tayang Oktober 2026 dengan retensi 19,3%. |
-| Asumsi | Usia ditulis "sekitar tiga belas tahun" karena sumber menyebut 12 atau 13. Isi memoar dibaca lewat kajian dan liputan, bukan dari bukunya langsung, sehingga adegan 8 dan 14 memakai penanda memoar. Wajah Mardiyem digambar sebagai rekaan karena tidak ditemukan foto berlisensi terbuka. |
+| Asumsi | Usia ditulis "sekitar tiga belas tahun" karena sumber menyebut 12 atau 13. Isi memoar dibaca lewat kajian dan liputan, bukan dari bukunya langsung, sehingga adegan 8 dan 14 memakai penanda memoar. Wajah Mardiyem digambar sebagai rekaan karena tidak ditemukan foto berlisensi terbuka, kecuali tahi lalat di sisi kiri hidungnya, yang terlihat di tiga foto. |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -51,11 +51,11 @@ Utamakan bidikan sedang dan sedang-lebar dengan wajah di sekitar tengah. Adegan 
 
 **Mardiyem (1950-an)**
 
-Mardiyem, a Javanese woman aged twenty-four in 1953, living in an ordinary kampung in Yogyakarta and earning her living by selling cloth. Small and slim, with warm medium-brown skin, a soft oval face with broad cheekbones, gently curved dark eyebrows, large dark eyes, a short rounded nose and full lips; a guarded, watchful expression. Thick black hair combed straight back from the forehead into a low round bun at the nape. She wears a fitted long-sleeved Javanese kebaya of plain thin cotton in muted dusty rose, closed at the front; an ankle-length wrapped brown batik kain with a kawung pattern, a repeating grid of four overlapping oval petals; a plain dark green selendang over one shoulder; simple flat leather sandals. Tiny plain gold stud earrings and no other jewelry. Shoulders slightly drawn in, hands usually holding or folding cloth, quick to glance behind her.
+Mardiyem, a Javanese woman aged twenty-four in 1953, living in an ordinary kampung in Yogyakarta and earning her living by selling cloth. Small and slim, with warm medium-brown skin, a soft oval face with broad cheekbones, gently curved dark eyebrows, large dark eyes, a short rounded nose and full lips, with one small flat dark mole beside her own left nostril (on the right side of the image when she faces the viewer); a guarded, watchful expression. Thick black hair combed straight back from the forehead into a low round bun at the nape. She wears a fitted long-sleeved Javanese kebaya of plain thin cotton in muted dusty rose, closed at the front; an ankle-length wrapped brown batik kain with a kawung pattern, a repeating grid of four overlapping oval petals; a plain dark green selendang over one shoulder; simple flat leather sandals. Tiny plain gold stud earrings and no other jewelry. Shoulders slightly drawn in, hands usually holding or folding cloth, quick to glance behind her.
 
 **Mardiyem (lansia)**
 
-Mardiyem in old age, a Javanese woman from her mid-sixties to her late seventies between 1993 and 2007, living in a small kampung house in Yogyakarta. Small, sturdy and upright, with warm medium-brown wrinkled skin, a soft oval face with broad cheekbones, gently curved thin eyebrows, dark eyes with deep lines at the corners, a short rounded nose and full lips; a calm, steady, determined expression. Dark hair with a few grey strands combed straight back from the forehead into a low round bun at the nape. She wears a long-sleeved cream lace kebaya with a small floral openwork pattern, closed at the front; an ankle-length brown batik kain with a kawung pattern, a repeating grid of four overlapping oval petals; flat sandals. A thin gold necklace with a tiny pendant and small round pearl earrings; on public occasions also large glasses with thin metal frames and lightly tinted lenses. Unhurried movements, expressive hands.
+Mardiyem in old age, a Javanese woman from her mid-sixties to her late seventies between 1993 and 2007, living in a small kampung house in Yogyakarta. Small, sturdy and upright, with warm medium-brown wrinkled skin, a soft oval face with broad cheekbones, gently curved thin eyebrows, dark eyes with deep lines at the corners, a short rounded nose and full lips, with one prominent dark raised mole beside her own left nostril at the top of the cheek fold (on the right side of the image when she faces the viewer); a calm, steady, determined expression. Dark hair with a few grey strands combed straight back from the forehead into a low round bun at the nape. She wears a long-sleeved cream lace kebaya with a small floral openwork pattern, closed at the front; an ankle-length brown batik kain with a kawung pattern, a repeating grid of four overlapping oval petals; flat sandals. A thin gold necklace with a tiny pendant and small round pearl earrings; on public occasions also large glasses with thin metal frames and lightly tinted lenses. Unhurried movements, expressive hands.
 
 **Lorong Telawang**
 
@@ -65,11 +65,11 @@ The interior corridor of a large, long wartime wooden boarding house in Telawang
 
 | Tokoh | Usia digambarkan | Perawakan dan wajah | Busana dan warna dominan | Benda khas |
 | --- | --- | --- | --- | --- |
-| Mardiyem (1950-an) | 24 sampai akhir 20-an | Kecil, ramping, rambut hitam disanggul rendah | Kebaya polos merah muda kusam, selendang hijau tua | Kain batik yang dilipat |
-| Mardiyem (lansia) | 64 sampai 78 | Kecil, tegap, rambut gelap beruban tipis | Kebaya renda krem, kain kawung cokelat | Kacamata berlensa agak gelap, kalung emas tipis |
+| Mardiyem (1950-an) | 24 sampai akhir 20-an | Kecil, ramping, rambut hitam disanggul rendah, tahi lalat kecil di sisi kiri hidung | Kebaya polos merah muda kusam, selendang hijau tua | Kain batik yang dilipat |
+| Mardiyem (lansia) | 64 sampai 78 | Kecil, tegap, rambut gelap beruban tipis, tahi lalat menonjol di sisi kiri hidung | Kebaya renda krem, kain kawung cokelat | Kacamata berlensa agak gelap, kalung emas tipis |
 
 - Suami Mardiyem (adegan 7) tampil sekali tanpa lembar: 46 tahun, kurus, rambut pendek mulai beruban, kemeja putih dan sarung kotak. Namanya tidak disebut.
-- Figuran perempuan tidak memakai kebaya renda krem, kebaya merah muda kusam, atau selendang hijau tua.
+- Figuran perempuan tidak memakai kebaya renda krem, kebaya merah muda kusam, atau selendang hijau tua, dan tidak punya tahi lalat di dekat hidung.
 - Hakim dan hadirin di adegan 15 kecil dan tidak jelas; mereka tidak digambar mirip orang yang sebenarnya.
 - Potret di adegan 16 adalah wajah rekaan, bukan salinan foto penyintas di WAM.
 
@@ -153,7 +153,7 @@ Cara pakai: buat tiga lembar lebih dulu (Mardiyem (lansia), lalu Mardiyem (1950-
 ```
 Character reference sheet of Mardiyem (1950-an).
 Use the uploaded Mardiyem (lansia) reference image only for her face shape and features; she is now about forty to fifty years younger.
-Mardiyem, a Javanese woman aged twenty-four in 1953, living in an ordinary kampung in Yogyakarta and earning her living by selling cloth. Small and slim, with warm medium-brown skin, a soft oval face with broad cheekbones, gently curved dark eyebrows, large dark eyes, a short rounded nose and full lips; a guarded, watchful expression. Thick black hair combed straight back from the forehead into a low round bun at the nape. She wears a fitted long-sleeved Javanese kebaya of plain thin cotton in muted dusty rose, closed at the front; an ankle-length wrapped brown batik kain with a kawung pattern, a repeating grid of four overlapping oval petals; a plain dark green selendang over one shoulder; simple flat leather sandals. Tiny plain gold stud earrings and no other jewelry. Shoulders slightly drawn in, hands usually holding or folding cloth, quick to glance behind her.
+Mardiyem, a Javanese woman aged twenty-four in 1953, living in an ordinary kampung in Yogyakarta and earning her living by selling cloth. Small and slim, with warm medium-brown skin, a soft oval face with broad cheekbones, gently curved dark eyebrows, large dark eyes, a short rounded nose and full lips, with one small flat dark mole beside her own left nostril (on the right side of the image when she faces the viewer); a guarded, watchful expression. Thick black hair combed straight back from the forehead into a low round bun at the nape. She wears a fitted long-sleeved Javanese kebaya of plain thin cotton in muted dusty rose, closed at the front; an ankle-length wrapped brown batik kain with a kawung pattern, a repeating grid of four overlapping oval petals; a plain dark green selendang over one shoulder; simple flat leather sandals. Tiny plain gold stud earrings and no other jewelry. Shoulders slightly drawn in, hands usually holding or folding cloth, quick to glance behind her.
 Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of her face, and one detail panel of the plain kebaya, the kawung batik kain and the dark green selendang, on a plain light background.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate everyday Javanese women's dress in Yogyakarta in the 1950s.
 Avoid parang batik motif, diagonal batik bands, glasses, grey hair, lace, headscarf, heavy makeup, glamorous styling, white border, frame or margin around the image, text, labels, watermarks.
@@ -168,7 +168,7 @@ Foto rujukan: tidak ada (wajah rekaan)
 
 ```
 Character reference sheet of Mardiyem (lansia).
-Mardiyem in old age, a Javanese woman from her mid-sixties to her late seventies between 1993 and 2007, living in a small kampung house in Yogyakarta. Small, sturdy and upright, with warm medium-brown wrinkled skin, a soft oval face with broad cheekbones, gently curved thin eyebrows, dark eyes with deep lines at the corners, a short rounded nose and full lips; a calm, steady, determined expression. Dark hair with a few grey strands combed straight back from the forehead into a low round bun at the nape. She wears a long-sleeved cream lace kebaya with a small floral openwork pattern, closed at the front; an ankle-length brown batik kain with a kawung pattern, a repeating grid of four overlapping oval petals; flat sandals. A thin gold necklace with a tiny pendant and small round pearl earrings; on public occasions also large glasses with thin metal frames and lightly tinted lenses. Unhurried movements, expressive hands.
+Mardiyem in old age, a Javanese woman from her mid-sixties to her late seventies between 1993 and 2007, living in a small kampung house in Yogyakarta. Small, sturdy and upright, with warm medium-brown wrinkled skin, a soft oval face with broad cheekbones, gently curved thin eyebrows, dark eyes with deep lines at the corners, a short rounded nose and full lips, with one prominent dark raised mole beside her own left nostril at the top of the cheek fold (on the right side of the image when she faces the viewer); a calm, steady, determined expression. Dark hair with a few grey strands combed straight back from the forehead into a low round bun at the nape. She wears a long-sleeved cream lace kebaya with a small floral openwork pattern, closed at the front; an ankle-length brown batik kain with a kawung pattern, a repeating grid of four overlapping oval petals; flat sandals. A thin gold necklace with a tiny pendant and small round pearl earrings; on public occasions also large glasses with thin metal frames and lightly tinted lenses. Unhurried movements, expressive hands.
 Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of her face without glasses, one smaller three-quarter portrait with the tinted glasses, and one detail panel of the cream lace, the kawung batik kain and the small pendant, on a plain light background.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate older Javanese women's formal everyday dress in Yogyakarta in the 1990s and early 2000s.
 Avoid parang batik motif, diagonal batik bands, headscarf, walking stick, white hair, hunched back, heavy makeup, white border, frame or margin around the image, text, labels, watermarks.
@@ -286,7 +286,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 **Narasi adegan 7 (0:54–1:05):** Tahun 1953, Mardiyem pulang ke Yogyakarta bersama suaminya. Puluhan tahun, hanya suaminya yang tahu.
 
 ```
-Same character as the Mardiyem (1950-an) reference image.
+Same character as the Mardiyem (1950-an) reference image. Keep the single dark mole beside her own left nostril, never on the other side; if that side of her face is turned away, it is simply not visible.
 Medium-wide shot from the side, on the small front porch of a family house in a Yogyakarta kampung in 1953, at dusk. Foreground: a low bamboo fence and two clay pots of leafy plants in shadow. Middle ground: Mardiyem sits on a wooden chair with an enamel cup held in both hands, head half bowed, eyes fixed on the surface of the tea, shoulders stiff. Beside her sits her husband, a lean man of forty-six with short greying hair and a thin weathered face, in a plain white shirt and checked sarong, turned toward her and watching her quietly, brows soft, one hand open on the arm of his chair. Background: through the open doorway, in a lamplit room with limewashed walls, an older female relative in a dark brown kebaya lays plates on a table, her back half turned. She is a different person from Mardiyem, older and heavier. Warm oil-lamp light spills from the doorway across the porch floor, while the sky outside fades to violet.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of dusky violet-brown, limewash cream and warm lamp amber, historically accurate 1953 modest kampung house in Yogyakarta.
 Avoid characters looking at the camera, physical contact, children, military uniform, parang batik motif, background figures copying Mardiyem's face or outfit, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
@@ -298,7 +298,7 @@ Aspect ratio: 9:16
 **Narasi adegan 8 (1:05–1:17):** Menurut memoar Mardiyem, seorang teman lama menyapanya di Malioboro: Momoye. Sejak itu Mardiyem berjualan berpindah-pindah... takut dikenali.
 
 ```
-Same character as the Mardiyem (1950-an) reference image.
+Same character as the Mardiyem (1950-an) reference image. Keep the single dark mole beside her own left nostril, never on the other side; if that side of her face is turned away, it is simply not visible.
 Medium shot over the shoulder of a passer-by, on the shaded pavement of Malioboro street in Yogyakarta in the 1950s at a busy midday. Foreground: the blurred dark shoulder and straw hat of a man walking past. Middle ground: Mardiyem kneels behind a mat spread with folded batik cloths in brown, indigo and cream; she has just looked up, eyes wide, brows raised, lips pressed shut, both hands frozen halfway through folding a cloth. In front of her stands a woman about her own age in a yellow kebaya and dark blue kain, seen from the side, one hand lifted in friendly greeting, mouth open as she calls out; she is a different person, taller, with a rounder face. Shoppers of different ages pass behind them, paying no attention. Background: two-storey shops with awnings, a bicycle leaning on a post, a horse-drawn four-wheeled andong carriage and large shade trees. Hard midday sun from the right breaks through the leaves in bright patches.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of warm brown, indigo, cream cloth and bright dappled midday gold, historically accurate 1950s Malioboro street in Yogyakarta.
 Avoid characters looking at the camera, shop signs with writing, parang batik motif, motorcycles, modern cars, background figures copying Mardiyem's face or outfit, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
@@ -324,7 +324,7 @@ Aspect ratio: 9:16
 **Narasi adegan 10 (1:28–1:38):** Keberanian itu ada harganya. Usaha katering Mardiyem diboikot. Tapi Mardiyem justru mencari teman-temannya dari Telawang.
 
 ```
-Same character as the Mardiyem (lansia) reference image.
+Same character as the Mardiyem (lansia) reference image. Keep the single dark mole beside her own left nostril, never on the other side; if that side of her face is turned away, it is simply not visible.
 Medium shot at eye level, in the narrow kitchen of a small kampung house in Yogyakarta in the mid-1990s, in the early morning. Foreground: large aluminium steaming pots, wide woks and long wooden ladles for feast cooking, washed, stacked and unused. Middle ground: Mardiyem stands at the open back door, weight on her forward foot, drawing a plain brown selendang over one shoulder with one hand and lifting a small plain handbag with the other; her jaw is set, her brows level, her eyes fixed on the lane outside. Background: beyond the doorway, a narrow kampung lane with a low wall, and two neighbours seen only as soft silhouettes behind a fence, one turning away. Clear early sunlight pours in through the doorway, outlining her shoulder and leaving the idle pots in cool shade.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of cool aluminium grey, soot brown and warm morning gold, historically accurate 1990s modest kitchen in a Yogyakarta kampung.
 Avoid characters looking at the camera, steam or cooking food, gas company labels, plastic packaging, mobile phones, parang batik motif, background figures copying Mardiyem's face or outfit, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
@@ -371,7 +371,7 @@ Aspect ratio: 9:16
 **Narasi adegan 14 (2:12–2:21):** Agustus 2000, menurut memoarnya, Mardiyem berkata di depan warga kampung, ia bukan perempuan nakal. Ia korban.
 
 ```
-Same character as the Mardiyem (lansia) reference image, wearing her lightly tinted glasses.
+Same character as the Mardiyem (lansia) reference image, wearing her lightly tinted glasses. Keep the single dark mole beside her own left nostril, never on the other side; if that side of her face is turned away, it is simply not visible.
 Medium-wide shot from a slightly low angle, in a kampung yard in Yogyakarta on an evening of independence celebrations in August 2000. Foreground: the backs and shoulders of neighbours sitting cross-legged on woven mats, dark against the light. Middle ground: Mardiyem stands before them, one palm pressed to her chest, the other hand open at her side; her chin is raised, eyes shining behind the lenses, brows drawn together, lips parted mid-sentence, as she looks from face to face. Among the listeners a middle-aged woman in a purple blouse lowers her head, and an old man in a batik shirt holds his black cap in his lap, his eyes on Mardiyem. The neighbours are different people from Mardiyem, varied in age. Background: tiled kampung houses, strings of small red and white paper pennants and a row of bare light bulbs. Warm bulb light falls on her face from above left, and the pennants flutter in the night breeze.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of warm bulb amber, deep night brown and small muted accents of red and white paper, historically accurate neighbourhood independence celebration in a Yogyakarta kampung in 2000.
 Avoid characters looking at the camera, banners with writing, stage, mobile phones, parang batik motif, background figures copying Mardiyem's face or outfit, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
@@ -383,7 +383,7 @@ Aspect ratio: 9:16
 **Narasi adegan 15 (2:21–2:33):** Desember tahun itu, Mardiyem bersaksi di tribunal rakyat di Tokyo. Dalam putusan akhirnya, yang tertulis bukan Momoye... melainkan Mardiyem.
 
 ```
-Same character as the Mardiyem (lansia) reference image, wearing her lightly tinted glasses.
+Same character as the Mardiyem (lansia) reference image, wearing her lightly tinted glasses. Keep the single dark mole beside her own left nostril, never on the other side; if that side of her face is turned away, it is simply not visible.
 Medium shot, slightly from the side at eye level, in a large old assembly hall in Tokyo during a people's tribunal in December 2000, utterly still. Foreground: the edge of a plain witness table covered with a dark cloth, a glass of water and a slim table microphone. Middle ground: Mardiyem sits upright behind the table, both hands resting flat and steady on the cloth; brows level, mouth just closed after speaking, jaw firm, her clear dark eyes look straight across the hall toward the judges. Background: on a raised bench to the far left sit four judges, three women and one man in dark formal clothing, small and indistinct; behind her, rows of listeners of many ages melt into darkness. They are different people from Mardiyem. One warm light falls from above onto her face, her cream lace kebaya and her hands, while everything around her stays in deep shadow.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of near-black brown, deep wood tones and one warm beam of light on cream lace, historically accurate public people's tribunal in a Tokyo assembly hall in 2000.
 Avoid characters looking at the camera, flags, emblems, banners, crying, background figures copying Mardiyem's face or outfit, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
@@ -406,7 +406,7 @@ Aspect ratio: 9:16
 **Narasi adegan 17 (2:44–2:54):** Memoar itu berjudul Momoye: Mereka Memanggilku. Tapi hari ini, kita bisa memanggilnya dengan nama yang benar... Mardiyem.
 
 ```
-Same character as the Mardiyem (lansia) reference image, without glasses.
+Same character as the Mardiyem (lansia) reference image, without glasses. Keep the single dark mole beside her own left nostril, never on the other side; if that side of her face is turned away, it is simply not visible.
 Medium close-up at eye level, in the tiny front yard of a small kampung house in Yogyakarta in the early 2000s, at dusk. Foreground: the blurred leaves and pale purple and white blossoms of potted orchids, close to the viewer on one side. Middle ground: Mardiyem stands among her orchids with one hand still cupped under a flower stem; she has just turned her head, as if someone had called her by name, her gaze going to the garden gate at the side; brows lifted and soft, the lines at her eyes deepening, a small warm smile on her lips, shoulders loose. She is alone. Background: clay pots on simple wooden racks, hanging orchids, and the open door of her narrow limewashed house with one lamp glowing inside. Warm sunset light from the left rims her hair and cheek and sinks into deep brown shade behind her, and a few petals stir in the evening air.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of warm amber, soft orchid purple, leaf green and deep brown shadow, historically accurate early 2000s modest house and orchid pots in a Yogyakarta kampung.
 Avoid looking straight at the camera, motorcycles, satellite dishes, parang batik motif, exaggerated smile, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
@@ -698,11 +698,13 @@ Cara: satu subagen terpisah, hanya diberi narasi dan teks layar, tanpa tabel ver
 
 ### Catatan akurasi visual
 
-Foto Mardiyem yang dibuka (seminar di Jepang, 1996, di blog AWHN) berasal dari koleksi Katharine McGregor dan tidak berlisensi terbuka. Foto itu hanya dipakai untuk mencatat busana, kacamata, perhiasan, dan tatanan rambut. Wajah di ilustrasi tetap rekaan, dan fotonya tidak diunggah ke Gemini.
+Foto Mardiyem yang dibuka (seminar di Jepang, 1996, di blog AWHN) berasal dari koleksi Katharine McGregor dan tidak berlisensi terbuka. Foto itu hanya dipakai untuk mencatat busana, kacamata, perhiasan, tatanan rambut, dan tahi lalat di sisi kiri hidung. Pada 17 Desember 2026 tahi lalat itu dicocokkan dengan foto di profil Jurnal Perempuan dan di halaman film Kana Tomoko: letaknya sama di ketiganya. Selain tanda itu, wajah di ilustrasi tetap rekaan, dan tidak ada foto yang diunggah ke Gemini.
 
 | Adegan | Tokoh atau benda | Unsur | Pilihan di prompt | Dasar dan sumber (tingkat) | Status |
 | --- | --- | --- | --- | --- | --- |
 | Lembar | Mardiyem (lansia) | Wajah | Wajah lansia Jawa umum | Tidak ada foto berlisensi terbuka | Rekaan |
+| Lembar | Mardiyem (lansia) | Tahi lalat | Satu, gelap dan menonjol, di samping lubang hidung kirinya | Foto 1996 di McGregor 2023 (A lewat B); foto di Jurnal Perempuan (A lewat C); foto di Kana 2001 (A) | Terverifikasi |
+| Lembar | Mardiyem (1950-an) | Tahi lalat | Tempat yang sama, lebih kecil dan rata | Diturunkan dari foto lansia; tidak ada foto masa muda | Tafsir |
 | Lembar | Mardiyem (lansia) | Busana dan perhiasan | Kebaya renda krem, kalung tipis berliontin kecil, anting bulat, kacamata besar berlensa agak gelap, rambut disisir ke belakang | Foto 1996 di McGregor 2023 (A lewat B) | Terverifikasi; dipakai juga untuk 1993–2000-an (Tafsir) |
 | Lembar | Mardiyem (lansia) | Kain | Batik cokelat bermotif kawung | Bagian bawah tidak terlihat di foto; kawung lazim di Jawa | Tafsir |
 | Lembar | Mardiyem (1950-an) | Wajah dan busana | Versi muda dari lembar lansia; kebaya katun polos, kain kawung, selendang | Tidak ada foto masa itu; kebaya katun dan kain adalah busana umum perempuan Jawa | Rekaan (wajah), Tafsir (busana) |
@@ -743,8 +745,15 @@ Checklist:
 - [ ] Mardiyem kecil di adegan 2 hanya terlihat dari belakang
 - [ ] Papan di pintu, dokumen, surat, dan potret tanpa tulisan terbaca
 - [ ] Wajah Mardiyem (1950-an) dan Mardiyem (lansia) terbaca sebagai orang yang sama
+- [ ] Tahi lalat Mardiyem hanya satu dan selalu di sisi kiri hidungnya (kanan gambar bila menghadap penonton), termasuk di klip
 - [ ] Tidak ada bendera, lambang, atau wajah pejabat yang jelas
 - [ ] Durasi akhir 3:00 atau kurang, termasuk kartu Ulikan
+
+### Riwayat revisi
+
+| Versi | Tanggal | Perubahan | Dampak ke produksi |
+| --- | --- | --- | --- |
+| v1.1 | 2026-12-17 | Tahi lalat di sisi kiri hidung Mardiyem ditambahkan ke deskripsi baku, dua lembar karakter, prompt adegan 7, 8, 10, 14, 15, 17, dan catatan akurasi visual. Narasi, teks layar, dan audio tidak berubah | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
 
 ## Sumber
 
