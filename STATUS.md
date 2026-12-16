@@ -2,14 +2,14 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-16, 97 proyek
+Diperbarui: 2026-12-17, 97 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 30 | - |
-| Aset | 0 | 0 / 2 |
+| Naskah terverifikasi | 29 | - |
+| Aset | 1 | 1 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 64 | - |
 | Evaluasi | 0 | - |
@@ -20,7 +20,6 @@ Diperbarui: 2026-12-16, 97 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| narasi-mardiyem-momoye | Mereka Memanggilnya Momoye | Narasi | Sejarah | - | - | - |
 | pov-awak-benares-tambora | POV: Kamu Awak Kapal Inggris saat Tambora Meletus 1815 | POV | Sejarah | - | - | - |
 | pov-awak-jung-pati-unus | POV: Kamu Awak Jung Pati Unus di Malaka 1513 | POV | Sejarah | - | - | - |
 | pov-awak-macan-tutul-laut-aru | POV: Kamu Awak Kapal Macan Tutul di Laut Aru | POV | Sejarah | - | - | - |
@@ -50,6 +49,12 @@ Diperbarui: 2026-12-16, 97 proyek
 | pov-ratu-kalinyamat | POV: Kamu Ratu Kalinyamat di Jepara 1574 | POV | Sejarah | - | - | - |
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
+
+### Aset
+
+| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| narasi-mardiyem-momoye | Mereka Memanggilnya Momoye | Narasi | Sejarah | - | - | - |
 
 ### Rakit & render
 
