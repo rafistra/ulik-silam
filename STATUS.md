@@ -9,8 +9,8 @@ Diperbarui: 2026-12-17, 97 proyek
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 29 | - |
-| Aset | 1 | 1 / 2 |
-| Rakit & render | 2 | 0 / 2 |
+| Aset | 0 | 0 / 2 |
+| Rakit & render | 3 | 1 / 2 |
 | Tayang | 64 | - |
 | Evaluasi | 0 | - |
 
@@ -50,18 +50,13 @@ Diperbarui: 2026-12-17, 97 proyek
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
 
-### Aset
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| narasi-mardiyem-momoye | Mereka Memanggilnya Momoye | Narasi | Sejarah | - | - | - |
-
 ### Rakit & render
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
 | gabungan-narasi-inggit-garnasih | Kuantar ke Gerbang: Inggit Garnasih (seri lengkap) | Gabungan | Gabungan, 3 bagian | 2026-12-16 | - | - |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
+| narasi-mardiyem-momoye | Mereka Memanggilnya Momoye | Narasi | Sejarah | - | - | - |
 
 ### Tayang
 
