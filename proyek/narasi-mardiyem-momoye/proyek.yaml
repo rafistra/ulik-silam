@@ -7,10 +7,10 @@ seri: ""
 tahap: Naskah terverifikasi
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
-versi_konsep: "v1, 2026-12-15"
+versi_konsep: "v1, 2026-12-16"
 merek: null
 adegan: 17
-lembar_karakter: []
+lembar_karakter: ["Mardiyem (1950-an)", "Mardiyem (lansia)", "Lorong Telawang"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
 render: ""
 tanggal_render: null
@@ -18,4 +18,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Tahap 2B belum dikerjakan: prompt Gemini, panduan audio, kartu Ulikan, judul dan caption"
+catatan: "Konsep disetujui. Durasi dihitung dengan suara Citra, sisa ±2 dtk dari 3:00"
