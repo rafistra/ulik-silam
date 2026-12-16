@@ -49,7 +49,7 @@ Batas cakupan:
 6. **Asal cerita selalu dinyatakan.** Caption dan `Sumber` kartu Ulikan menyebut tradisi atau versinya. Mitos dan legenda tidak ditulis sebagai fakta sejarah di judul, kartu Ulikan, maupun caption. Kisah makhluk juga menyatakan bahwa kejadiannya rekaan, dan tidak pernah dijual sebagai "kisah nyata".
 7. **Motif batik parang tidak dipakai** di prompt ilustrasi mana pun dan selalu masuk kalimat "Avoid ..." bila tokohnya berkain batik atau berlatar Jawa. Batik motif lain boleh, asal sesuai dunia cerita.
 8. **Berhenti di setiap akhir tahap.** Tahap 1, 2A, 2B, dan R masing-masing diakhiri pemeriksaan, penyerahan, lalu menunggu Rafi bilang lanjut. Jangan mengerjakan tahap berikutnya tanpa persetujuan.
-9. **Durasi 2 sampai 3 menit.** Setiap video berdurasi antara 2:00 dan 3:00, termasuk 3,5 detik kartu Ulikan yang ditambahkan pov-produksi (pembuka nyala tidak dipakai lagi sejak Oktober 2026). Jumlah adegan dan kata diturunkan dari durasi yang dipilih (tabel di 2A.2).
+9. **Durasi 2 sampai 3 menit.** Setiap video berdurasi antara 2:00 dan 3:00, termasuk 2 detik kartu judul sesudah hook dan 3,5 detik kartu Ulikan yang ditambahkan pov-produksi (pembuka nyala tidak dipakai lagi sejak Oktober 2026). Jumlah adegan dan kata diturunkan dari durasi yang dipilih (tabel di 2A.2).
 
 ## Alat dan cadangannya
 
@@ -182,10 +182,10 @@ Panjang naskah diturunkan dari durasi yang dipilih:
 | 2:30 | ±2:20 | 13 sampai 15 | 4 sampai 5 | ±260 sampai 270 |
 | 3:00 | ±2:50 | 15 sampai 18 | 5 sampai 6 | ±320 sampai 335 |
 
-Durasi di antara baris tabel dihitung dengan rumus yang sama. pov-produksi menambahkan jeda 0,9 detik di setiap adegan, 1,5 detik di setiap adegan hening, dan 3,5 detik kartu Ulikan, jadi batas kata dihitung dari waktu yang tersisa untuk narasi:
+Durasi di antara baris tabel dihitung dengan rumus yang sama. pov-produksi menambahkan jeda 0,9 detik di setiap adegan, 1,5 detik di setiap adegan hening, 2 detik kartu judul sesudah hook, dan 3,5 detik kartu Ulikan, jadi batas kata dihitung dari waktu yang tersisa untuk narasi:
 
 ```
-kata maksimum = (target detik − 3,5 − 0,9 × jumlah adegan − 1,5 × jumlah adegan hening) × kpm / 60
+kata maksimum = (target detik − 5,5 − 0,9 × jumlah adegan − 1,5 × jumlah adegan hening) × kpm / 60
 ```
 
 dengan kpm 130 sampai 135. Angka bawah (130 kpm) adalah batas aman, terutama untuk narator AI yang diberi emosi dan cenderung lebih lambat. Tag suara tidak dihitung sebagai kata, tetapi tag bunyi (misalnya `[sighs]`, `[exhales]`, `[laughs]`) dan setiap elipsis diperkirakan menambah ± 0,5 detik; kurangi waktu narasi sebanyak itu. Hitung dengan skrip bila shell tersedia.
@@ -194,6 +194,10 @@ Aturan lain:
 
 - Hook maksimal 10 detik yang menaruh penonton di posisi tokoh ("Kamu ..."). Karena banyak penonton sudah tahu akhir ceritanya, hook menjual sudut pandangnya, bukan sekadar kejadiannya.
 - **Hook harus jelas sekali dengar.** Penonton hanya mendengarnya sekali dalam 3 detik pertama, jadi hindari frasa bermakna ganda dan kontras yang tidak diucapkan. Contoh dari pov-roehana-koeddoes: "anak gadis cukup pandai menyulam" terdengar sebagai pujian ("lumayan pandai"), padahal maksudnya prasangka; diperbaiki menjadi "Kata orang di kampungmu, anak gadis cukup bisa menyulam, tak perlu pandai membaca." Prasangka atau anggapan ditandai sebagai anggapan ("kata orang", "konon"), bukan fakta. Bila penutup menggemakan hook, ubah keduanya bersama.
+- **Hook lalu judul (sejak 17 Desember 2026, permintaan Rafi).** Setiap video baru dibuka dengan hook di adegan 1, lalu pov-produksi menampilkan kartu judul 2 detik di atas ilustrasi adegan 1 yang meredup, baru adegan 2. Karena itu:
+  - Adegan 1 hanya berisi hook (seluruh hook, satu adegan) dan berakhir di kalimat yang utuh; perkenalan tokoh, tempat, dan tahun di narasi mulai di adegan 2. Narator tidak membacakan judul.
+  - Baris `Judul` di Ringkasan konsep tampil di kartu: ±2 sampai 5 kata, muat 3 baris, dan tidak membocorkan akhir. Judul panjang untuk pencarian ditaruh di baris `**Judul:**` per platform.
+  - Baris kecil di bawah judul ditulis di `### Teks dan subtitle` sebagai `**Keterangan judul:** <teks>`, paling panjang ±35 karakter: asal ceritanya, misalnya `Legenda dari <daerah>`, tanpa tahun yang tidak ada di tradisinya. Isinya hanya hal yang sudah ada dan terverifikasi di konsep.
 - Setiap adegan 8 sampai 12 detik.
 - Narasi orang kedua, kalimat pendek dengan kalimat menohok yang bisa diberi jeda.
 - **Yang gaib dinyatakan sebagai kejadian.** Tidak perlu "konon" di setiap kalimat dan tidak ada kedipan mata yang mengejek. Keraguan hanya boleh datang dari tokoh di dalam cerita.
@@ -280,6 +284,7 @@ Sebelum menyerahkan naskah, pastikan:
 - [ ] Setiap kalimat narasi diawali satu tag emosi berformat `[kata]` huruf kecil bahasa Inggris, alurnya wajar, tag bunyi paling banyak satu per adegan dan sudah diperhitungkan dalam durasi; penanda teks layar ada di awal babak yang melompat waktu atau tempat.
 - [ ] Hook dan kalimat penutup jelas sekali dengar (tidak bermakna ganda, kontrasnya diucapkan); anggapan ditandai sebagai anggapan.
 - [ ] Nama berejaan lama di narasi ditulis sesuai cara bacanya, dan pasangan ejaan aslinya tercatat di `**Ejaan di subtitle:**`.
+- [ ] Adegan 1 hanya hook; `Judul` ±2 sampai 5 kata dan tanpa bocoran akhir; baris `**Keterangan judul:**` terisi (≤ ±35 karakter) di `### Teks dan subtitle`, atau sudah disiapkan untuk diisi di 2B.
 - [ ] Baris `Lapisan`, `Latar`, `Tradisi`, `Versi acuan`, dan `Kesakralan` terisi di Ringkasan konsep.
 - [ ] Semua detail dari brief yang mengikat masih ada dan urutannya tidak berubah.
 
@@ -444,7 +449,7 @@ Sebagian adegan boleh dijadikan klip video pendek dari ilustrasinya sendiri (ima
   5. Kalimat penjaga, persis: "Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing."
 - Prompt gerak tidak memakai baris penutup Gemini (Aturan tetap 1 hanya untuk prompt ilustrasi).
 - **Estimasi durasi klip** (sejak 4 Desember 2026):
-  - Durasi adegan = rentang kolom Waktu adegan itu, yang sudah memuat jeda. Di adegan terakhir tambahkan 3,5 dtk, karena klip berlanjut di bawah kartu penutup. Angka ini perkiraan; durasi akhir mengikuti rekaman narasi.
+  - Durasi adegan = rentang kolom Waktu adegan itu, yang sudah memuat jeda. Di adegan 1 tambahkan 2,5 dtk, karena klip terus berjalan di bawah kartu judul (bila klipnya kurang panjang, pov-produksi merenggangkannya sedikit, bukan menahan frame terakhir). Di adegan terakhir tambahkan 3,5 dtk, karena klip berlanjut di bawah kartu penutup. Angka ini perkiraan; durasi akhir mengikuti rekaman narasi.
   - Panjang klip: Frames to Video di Flow menawarkan beberapa pilihan panjang (saat ditulis 4, 6, dan 8 dtk; cek di aplikasi karena bisa berbeda per model). Pilih yang terpendek tetapi tidak lebih pendek dari durasi adegan. Bila adegan lebih dari 8 dtk, pilih 8 dtk: pov-produksi menahan frame terakhir selama sisa adegan sementara Ken Burns tetap berjalan. Tulis lamanya frame ditahan (durasi adegan dikurangi panjang klip).
   - Bila frame ditahan lebih dari ±4 dtk, buat gerak yang pelan dan merata sepanjang klip dan hindari gerak yang berhenti mendadak di akhir, supaya peralihan ke frame diam tidak terasa. Extend di Flow boleh dipakai bila tersedia di paket Rafi.
   - Panjang klip yang sama ditulis di kalimat Waktu prompt dan di baris `Gerak klip`.
@@ -635,7 +640,7 @@ Pemutakhiran menambah bagian yang belum ada tanpa mengubah narasi, prompt, atau 
 2. **Catatan genre:** susun `### Peta versi`, `### Cek kesakralan`, dan `### Verifikasi sumber` dari isi konsep. Bila ditemukan pelanggaran pagar, laporkan dan usulkan perubahan lewat R.4.
 3. **Lembar karakter:** ganti label lama `**0A: <Nama tokoh>**` menjadi `**Lembar karakter: <Nama tokoh>**`, dan sesuaikan rujukannya di prompt adegan.
 4. **Kartu Ulikan dan caption:** tambahkan bila belum ada (2B.5, 2B.6), tawarkan 2 pilihan kartu, dan tunggu Rafi memilih.
-5. **Durasi:** hitung ulang dengan tambahan 3,5 detik kartu Ulikan. Jika lewat batas, usulkan pemangkasan; Rafi yang memilih.
+5. **Durasi:** hitung ulang dengan tambahan 2 detik kartu judul dan 3,5 detik kartu Ulikan. Jika lewat batas, usulkan pemangkasan; Rafi yang memilih.
 6. **Suara dan narasi:** tambahkan baris `**Model:**`, `**Voice:**`, `**Stability:**` serta `### Narasi lengkap (ElevenLabs)`, disalin dari kolom Narasi apa adanya.
 7. Naikkan `Versi` dan isi Riwayat revisi dengan "Pemutakhiran ke kontrak v1.5". Dampak ke produksi: tidak ada aset yang perlu dibuat ulang.
 

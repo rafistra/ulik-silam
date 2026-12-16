@@ -38,6 +38,7 @@ Kedua akun:
 Ulik Silam:
 
 - Label lapisan Rekaan tidak boleh disembunyikan atau dikecilkan.
+- Setiap video baru dibuka dengan hook (adegan 1), lalu kartu judul 2 detik, baru cerita (`KARTU_JUDUL` di `setelan.json`; aturannya di skill `pov-produksi`).
 
 Ulik Malam:
 

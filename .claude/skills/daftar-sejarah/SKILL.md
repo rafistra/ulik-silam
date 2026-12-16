@@ -35,7 +35,7 @@ Skill ini berhenti di dokumen konsep. Produksi dikerjakan skill **pov-produksi**
 3. **Verifikasi ketat.** Setiap klaim sejarah di narasi, teks layar, kartu Ulikan, judul, dan caption, serta setiap unsur sejarah di prompt (busana, arsitektur, senjata, kapal, benda, lanskap), wajib bersumber menurut aturan bukti di 2A.4: sumber dibuka langsung, mengikuti hierarki sumber, dan minimal dua sumber independen. Klaim yang tidak lolos tidak tampil sebagai fakta. Ini termasuk **alasan peringkat**: setiap entri punya bukti untuk posisinya. Sumber, halaman, atau kutipan tidak pernah dikarang; bila tidak ditemukan, tulis "Tidak ditemukan".
 4. **Peringkat adalah pilihan editorial, bukan fakta.** Kriteria ditulis eksplisit dan sama untuk semua entri. Narasi dan caption tidak mengklaim peringkat sebagai kebenaran mutlak; peringkat disebut sebagai versi Ulik Silam menurut kriteria itu. Urutan akhir diputuskan Rafi.
 5. **Berhenti di setiap akhir tahap.** Tahap 1, 2A, 2B, dan R masing-masing diakhiri pemeriksaan, penyerahan, lalu menunggu Rafi bilang lanjut.
-6. **Durasi 2 sampai 3 menit.** Termasuk 3,5 detik kartu Ulikan, satu-satunya elemen merek Ulik Silam (pembuka nyala tidak dipakai lagi sejak Oktober 2026). Jumlah entri, adegan, dan kata diturunkan dari durasi (tabel di 2A.2).
+6. **Durasi 2 sampai 3 menit.** Termasuk 2 detik kartu judul sesudah hook dan 3,5 detik kartu Ulikan (pembuka nyala tidak dipakai lagi sejak Oktober 2026). Jumlah entri, adegan, dan kata diturunkan dari durasi (tabel di 2A.2).
 
 ## Alat dan cadangannya
 
@@ -170,10 +170,10 @@ Bagian lain diberi tanda "Dikerjakan di Tahap 2B". `KONSEP.md` belum diekspor.
 
 Pola yang disarankan: pembuka 1 sampai 2 adegan, setiap entri 3 adegan (6 entri: 2 sampai 3 adegan). Entri nomor 1 boleh mendapat satu adegan lebih bila durasi masih cukup. Panjang antarentri dibuat seimbang; selisih kata antarentri paling banyak ± 30%, kecuali nomor 1.
 
-pov-produksi menambahkan jeda 0,9 detik di setiap adegan, 1,5 detik di setiap adegan hening, dan 3,5 detik kartu Ulikan, jadi:
+pov-produksi menambahkan jeda 0,9 detik di setiap adegan, 1,5 detik di setiap adegan hening, 2 detik kartu judul sesudah hook, dan 3,5 detik kartu Ulikan, jadi:
 
 ```
-kata maksimum = (target detik − 3,5 − 0,9 × jumlah adegan − 1,5 × jumlah adegan hening) × kpm / 60
+kata maksimum = (target detik − 5,5 − 0,9 × jumlah adegan − 1,5 × jumlah adegan hening) × kpm / 60
 ```
 
 dengan kpm 130 sampai 135; angka bawah adalah batas aman. Tag suara tidak dihitung sebagai kata, tetapi setiap tag bunyi (`[sighs]`, `[exhales]`) dan setiap elipsis diperkirakan menambah ± 0,5 detik. Hitung dengan skrip bila shell tersedia.
@@ -182,6 +182,10 @@ dengan kpm 130 sampai 135; angka bawah adalah batas aman. Tag suara tidak dihitu
 
 - **Hook (maksimal 10 detik):** pertanyaan atau kontras yang memancing, plus janji daftarnya. Contoh: "[serious] Mataram melahirkan belasan raja. [curious] Tapi hanya lima yang benar-benar mengubah wajah Jawa." Boleh menyapa penonton ("menurutmu ..."), tetapi tidak menaruh penonton di posisi tokoh. Kriteria disebut singkat di hook atau adegan kedua pembuka. Jangan menyebut nomor 1; bila ingin memancing penasaran, hanya dengan klaim yang benar dan didukung naskah.
 - **Hook harus jelas sekali dengar.** Penonton hanya mendengarnya sekali dalam 3 detik pertama, jadi hindari frasa bermakna ganda dan kontras yang tidak diucapkan. Contoh dari pov-roehana-koeddoes: "anak gadis cukup pandai menyulam" terdengar sebagai pujian ("lumayan pandai"), padahal maksudnya prasangka; diperbaiki menjadi "Kata orang di kampungmu, anak gadis cukup bisa menyulam, tak perlu pandai membaca." Prasangka atau anggapan ditandai sebagai anggapan ("kata orang", "konon"), bukan fakta. Bila penutup menggemakan hook, ubah keduanya bersama.
+- **Hook lalu judul (sejak 17 Desember 2026, permintaan Rafi).** Setiap video baru dibuka dengan hook di adegan 1, lalu pov-produksi menampilkan kartu judul 2 detik di atas ilustrasi adegan 1 yang meredup, baru adegan 2. Karena itu:
+  - Adegan 1 hanya berisi hook (seluruh hook, satu adegan) dan berakhir di kalimat yang utuh; perkenalan tokoh, tempat, dan tahun di narasi mulai di adegan 2. Narator tidak membacakan judul.
+  - Baris `Judul` di Ringkasan konsep tampil di kartu: ±2 sampai 5 kata, muat 3 baris, dan tidak membocorkan akhir. Judul panjang untuk pencarian ditaruh di baris `**Judul:**` per platform.
+  - Baris kecil di bawah judul ditulis di `### Teks dan subtitle` sebagai `**Keterangan judul:** <teks>`, paling panjang ±35 karakter: cakupan daftarnya, misalnya wilayah dan rentang tahun, tanpa membocorkan nomor 1. Isinya hanya hal yang sudah ada dan terverifikasi di konsep.
 - **Setiap entri, pola dasar tiga adegan sesuai jenisnya:**
 
   | Jenis entri | Adegan 1 (penanda entri) | Adegan 2 | Adegan 3 |
@@ -328,6 +332,7 @@ Dikerjakan setelah tabel verifikasi selesai dan sebelum menyerahkan 2A, supaya v
 - [ ] Setiap "ia", "dia", dan "-nya" di narasi merujuk ke subjek kalimat tepat sebelumnya tanpa tokoh lain di antaranya; setiap pergantian subjek (termasuk di awal adegan dan entri) menyebut nama.
 - [ ] Hook dan kalimat penutup jelas sekali dengar (tidak bermakna ganda, kontrasnya diucapkan); anggapan ditandai sebagai anggapan.
 - [ ] Nama berejaan lama di narasi ditulis sesuai cara bacanya, dan pasangan ejaan aslinya tercatat di `**Ejaan di subtitle:**`.
+- [ ] Adegan 1 hanya hook; `Judul` ±2 sampai 5 kata dan tanpa bocoran akhir; baris `**Keterangan judul:**` terisi (≤ ±35 karakter) di `### Teks dan subtitle`, atau sudah disiapkan untuk diisi di 2B.
 - [ ] Bagian Sumber hanya berisi halaman yang benar-benar dibuka; isi kolom Hindari tidak muncul.
 - [ ] Baris `Posisi "kamu"`, `Lapisan`, `Latar`, `Format`, `Jumlah entri`, dan `Kriteria` terisi.
 
@@ -531,7 +536,7 @@ Sebagian adegan boleh dijadikan klip video pendek dari ilustrasinya sendiri (ima
   5. Kalimat penjaga, persis: "Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing."
 - Prompt gerak tidak memakai baris penutup Gemini (Aturan tetap 1 hanya untuk prompt ilustrasi).
 - **Estimasi durasi klip** (sejak 4 Desember 2026):
-  - Durasi adegan = rentang kolom Waktu adegan itu, yang sudah memuat jeda. Di adegan terakhir tambahkan 3,5 dtk, karena klip berlanjut di bawah kartu penutup. Angka ini perkiraan; durasi akhir mengikuti rekaman narasi.
+  - Durasi adegan = rentang kolom Waktu adegan itu, yang sudah memuat jeda. Di adegan 1 tambahkan 2,5 dtk, karena klip terus berjalan di bawah kartu judul (bila klipnya kurang panjang, pov-produksi merenggangkannya sedikit, bukan menahan frame terakhir). Di adegan terakhir tambahkan 3,5 dtk, karena klip berlanjut di bawah kartu penutup. Angka ini perkiraan; durasi akhir mengikuti rekaman narasi.
   - Panjang klip: Frames to Video di Flow menawarkan beberapa pilihan panjang (saat ditulis 4, 6, dan 8 dtk; cek di aplikasi karena bisa berbeda per model). Pilih yang terpendek tetapi tidak lebih pendek dari durasi adegan. Bila adegan lebih dari 8 dtk, pilih 8 dtk: pov-produksi menahan frame terakhir selama sisa adegan sementara Ken Burns tetap berjalan. Tulis lamanya frame ditahan (durasi adegan dikurangi panjang klip).
   - Bila frame ditahan lebih dari ±4 dtk, buat gerak yang pelan dan merata sepanjang klip dan hindari gerak yang berhenti mendadak di akhir, supaya peralihan ke frame diam tidak terasa. Extend di Flow boleh dipakai bila tersedia di paket Rafi.
   - Panjang klip yang sama ditulis di kalimat Waktu prompt dan di baris `Gerak klip`.

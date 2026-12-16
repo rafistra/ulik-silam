@@ -200,18 +200,22 @@ Narator pencerita memakai lebih banyak jeda daripada narator dokumenter, jadi ke
 | 2:30 | ±2:20 | 5 | 13 sampai 15 | ±240 sampai 260 |
 | 3:00 | ±2:50 | 5 sampai 6 | 15 sampai 18 | ±295 sampai 320 |
 
-Angka di tabel memakai elemen merek ±5 detik (perhitungan lama yang masih memasukkan pembuka; kini 3,5 detik, jadi angka tabel sedikit lebih aman) dan satu adegan hening. pov-produksi menambahkan jeda 0,9 detik di setiap adegan dan 1,5 detik di setiap adegan hening, jadi untuk angka pasti:
+Angka di tabel memakai elemen merek ±5 detik (kini 5,5 detik, selisih ±1 kata) dan satu adegan hening. pov-produksi menambahkan jeda 0,9 detik di setiap adegan dan 1,5 detik di setiap adegan hening, jadi untuk angka pasti:
 
 ```
 kata maksimum = (target detik − M − 0,9 × jumlah adegan − 1,5 × jumlah adegan hening) × kpm / 60
 ```
 
-dengan M = durasi elemen merek yang dipasang pov-produksi (saat ini 3,5 detik: kartu Ulikan saja, karena pembuka nyala tidak dipakai lagi sejak Oktober 2026) dan kpm 120 sampai 130; angka bawah adalah batas aman. Tag suara tidak dihitung sebagai kata, tetapi setiap tag bunyi (`[sighs]`, `[exhales]`) dan setiap elipsis diperkirakan menambah ± 0,5 detik. Hitung dengan skrip bila shell tersedia.
+dengan M = durasi elemen merek yang dipasang pov-produksi (saat ini 5,5 detik: kartu judul 2 detik sesudah hook dan kartu Ulikan 3,5 detik; pembuka nyala tidak dipakai lagi sejak Oktober 2026) dan kpm 120 sampai 130; angka bawah adalah batas aman. Tag suara tidak dihitung sebagai kata, tetapi setiap tag bunyi (`[sighs]`, `[exhales]`) dan setiap elipsis diperkirakan menambah ± 0,5 detik. Hitung dengan skrip bila shell tersedia.
 
 **Teknik pencerita**
 
 - **Hook (maksimal 10 detik):** buka dengan satu detail konkret bersumber, kontras, atau momen genting, lalu tunda penjelasannya. Contoh: "[tense] Malam itu, keraton yang dibangun dengan tangan ribuan orang ... [whispers] ditinggalkan rajanya sendiri." Narator boleh menyapa penonton sebagai pendengar ("bayangkan ...", "kamu mungkin pernah mendengar ..."), tetapi tidak menaruh penonton di posisi tokoh.
 - **Hook harus jelas sekali dengar.** Penonton hanya mendengarnya sekali dalam 3 detik pertama, jadi hindari frasa bermakna ganda dan kontras yang tidak diucapkan. Contoh dari pov-roehana-koeddoes: "anak gadis cukup pandai menyulam" terdengar sebagai pujian ("lumayan pandai"), padahal maksudnya prasangka; diperbaiki menjadi "Kata orang di kampungmu, anak gadis cukup bisa menyulam, tak perlu pandai membaca." Prasangka atau anggapan ditandai sebagai anggapan ("kata orang", "konon"), bukan fakta. Bila penutup menggemakan hook, ubah keduanya bersama.
+- **Hook lalu judul (sejak 17 Desember 2026, permintaan Rafi).** Setiap video baru dibuka dengan hook di adegan 1, lalu pov-produksi menampilkan kartu judul 2 detik di atas ilustrasi adegan 1 yang meredup, baru adegan 2. Karena itu:
+  - Adegan 1 hanya berisi hook (seluruh hook, satu adegan) dan berakhir di kalimat yang utuh; perkenalan tokoh, tempat, dan tahun di narasi mulai di adegan 2. Narator tidak membacakan judul.
+  - Baris `Judul` di Ringkasan konsep tampil di kartu: ±2 sampai 5 kata, muat 3 baris, dan tidak membocorkan akhir. Judul panjang untuk pencarian ditaruh di baris `**Judul:**` per platform.
+  - Baris kecil di bawah judul ditulis di `### Teks dan subtitle` sebagai `**Keterangan judul:** <teks>`, paling panjang ±35 karakter: `Kisah <tokoh>, <tahun>–<tahun>` atau tempat dan tahun peristiwanya (contoh: `Kisah Mardiyem, 1942–2007`). Isinya hanya hal yang sudah ada dan terverifikasi di konsep.
 - **Ketegangan dari urutan pengungkapan, bukan dari karangan.** Tahan informasi, ungkap bertahap, dan pakai pertanyaan retoris. Isyarat ke depan ("ia belum tahu, surat itu akan mengubah segalanya") hanya untuk hal yang benar terjadi menurut sumber.
 - **Detail indrawi.** Detail yang tercatat (hujan pada hari itu, jumlah kapal, bau rempah di gudang VOC menurut catatan) boleh dituturkan sebagai fakta setelah diverifikasi. Detail yang tidak tercatat hanya boleh dibingkai jelas sebagai bayangan ("bayangkan ..."), harus masuk akal menurut riset latar, dan tidak memuat klaim spesifik (nama, angka, tindakan tokoh). Bayangan dicatat di tabel verifikasi dengan status Bayangan.
 - **Dialog dan isi pikiran (Aturan tetap 4).** Kutipan terdokumentasi boleh dibacakan dengan nada berbeda dan ditandai di kolom Suara. Bila isi pikiran tidak tercatat, jadikan kekosongan arsip itu bagian cerita: "[curious] Apa yang ada di benaknya malam itu? [calm] Tak satu pun catatan menyimpannya."
@@ -355,6 +359,7 @@ Dikerjakan setelah tabel verifikasi selesai dan sebelum menyerahkan 2A.
 - [ ] Setiap "ia", "dia", dan "-nya" di narasi merujuk ke subjek kalimat tepat sebelumnya tanpa tokoh lain di antaranya; setiap pergantian subjek (termasuk di awal adegan) menyebut nama.
 - [ ] Hook dan kalimat penutup jelas sekali dengar (tidak bermakna ganda, kontrasnya diucapkan); anggapan ditandai sebagai anggapan.
 - [ ] Nama berejaan lama di narasi ditulis sesuai cara bacanya, dan pasangan ejaan aslinya tercatat di `**Ejaan di subtitle:**`.
+- [ ] Adegan 1 hanya hook; `Judul` ±2 sampai 5 kata dan tanpa bocoran akhir; baris `**Keterangan judul:**` terisi (≤ ±35 karakter) di `### Teks dan subtitle`, atau sudah disiapkan untuk diisi di 2B.
 - [ ] Bagian Sumber hanya berisi halaman yang benar-benar dibuka; isi kolom Hindari tidak muncul.
 - [ ] Baris `Slug`, `Posisi "kamu"`, `Lapisan`, `Latar`, `Format`, dan `Kadar dramatis` terisi.
 
@@ -525,7 +530,7 @@ Sebagian adegan boleh dijadikan klip video pendek dari ilustrasinya sendiri (ima
   5. Kalimat penjaga, persis: "Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing."
 - Prompt gerak tidak memakai baris penutup Gemini (Aturan tetap 1 hanya untuk prompt ilustrasi).
 - **Estimasi durasi klip** (sejak 4 Desember 2026):
-  - Durasi adegan = rentang kolom Waktu adegan itu, yang sudah memuat jeda. Di adegan terakhir tambahkan 3,5 dtk, karena klip berlanjut di bawah kartu penutup. Angka ini perkiraan; durasi akhir mengikuti rekaman narasi.
+  - Durasi adegan = rentang kolom Waktu adegan itu, yang sudah memuat jeda. Di adegan 1 tambahkan 2,5 dtk, karena klip terus berjalan di bawah kartu judul (bila klipnya kurang panjang, pov-produksi merenggangkannya sedikit, bukan menahan frame terakhir). Di adegan terakhir tambahkan 3,5 dtk, karena klip berlanjut di bawah kartu penutup. Angka ini perkiraan; durasi akhir mengikuti rekaman narasi.
   - Panjang klip: Frames to Video di Flow menawarkan beberapa pilihan panjang (saat ditulis 4, 6, dan 8 dtk; cek di aplikasi karena bisa berbeda per model). Pilih yang terpendek tetapi tidak lebih pendek dari durasi adegan. Bila adegan lebih dari 8 dtk, pilih 8 dtk: pov-produksi menahan frame terakhir selama sisa adegan sementara Ken Burns tetap berjalan. Tulis lamanya frame ditahan (durasi adegan dikurangi panjang klip).
   - Bila frame ditahan lebih dari ±4 dtk, buat gerak yang pelan dan merata sepanjang klip dan hindari gerak yang berhenti mendadak di akhir, supaya peralihan ke frame diam tidak terasa. Extend di Flow boleh dipakai bila tersedia di paket Rafi.
   - Panjang klip yang sama ditulis di kalimat Waktu prompt dan di baris `Gerak klip`.
