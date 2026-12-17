@@ -10,7 +10,7 @@ platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1, 2026-12-17"
 merek: null
 adegan: 14
-lembar_karakter: []
+lembar_karakter: ["G.J. Resink", "Peta Sumatra"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
 render: ""
 tanggal_render: null
@@ -18,7 +18,7 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Naskah dan verifikasi (Tahap 2A) menunggu persetujuan Rafi; Tahap 2B belum dikerjakan"
+catatan: "Konsep lengkap (Tahap 2B) menunggu persetujuan Rafi; perkiraan 2:29 termasuk kartu Ulikan"
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
 jjcore_model: eleven_v4_turbo
