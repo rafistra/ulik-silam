@@ -87,13 +87,13 @@ Aspect ratio: 9:16
 | --- | --- | --- | --- | --- |
 | 1. Peta yang Ganjil | Pembuka | 1902 | 1–2 | 0:00–0:21 |
 | 2. Tiga Ratus Lima Puluh | Latar | 1596–1946 | 3–5 | 0:21–0:56 |
-| 3. Ahli Hukum dari Yogyakarta | Ketegangan | 1911–1968 | 6–9 | 0:56–1:32 |
-| 4. Negeri yang Belum Takluk | Puncak | 1873–1942 | 10–12 | 1:32–2:04 |
-| 5. Sejak Kapan Dihitung | Akhir | 1605 dan renungan | 13–14 | 2:04–2:27 |
+| 3. Ahli Hukum dari Yogyakarta | Ketegangan | 1911–1968 | 6–9 | 0:56–1:33 |
+| 4. Negeri yang Belum Takluk | Puncak | 1873–1942 | 10–12 | 1:33–2:05 |
+| 5. Sejak Kapan Dihitung | Akhir | 1605 dan renungan | 13–14 | 2:05–2:28 |
 
-Kartu judul 2 dtk tampil sesudah hook (sudah dihitung di adegan 1). Kartu Ulikan 3,5 dtk setelah adegan 14 (sampai ±2:30).
+Kartu judul 2 dtk tampil sesudah hook (sudah dihitung di adegan 1). Kartu Ulikan 3,5 dtk setelah adegan 14 (sampai ±2:32).
 
-Perkiraan durasi: 235 kata, ±2:27 sampai akhir adegan 14, ±2:30 dengan kartu Ulikan. Dihitung per suku kata dengan kecepatan suara Citra yang terukur.
+Perkiraan durasi: 238 kata, ±2:28 sampai akhir adegan 14, ±2:32 dengan kartu Ulikan. Dihitung per suku kata dengan kecepatan suara Citra yang terukur.
 
 ## Naskah adegan
 
@@ -118,23 +118,23 @@ Perkiraan durasi: 235 kata, ±2:27 sampai akhir adegan 14, ±2:30 dengan kartu U
 | --- | --- | --- | --- | --- | --- |
 | 6 | 0:56–1:04 | B. Sedang, sejajar mata dari samping; ruang kerja penuh buku di sebuah rumah, 1950-an, sore hari; Resink mengangkat wajah dari halaman buku, satu tangan menahan halaman; dahi sedikit berkerut, sorot mata tenang tetapi teliti; tidak ada orang lain, hanya sebuah kursi kosong di seberang meja; kacamata kawat bundar, kemeja putih, arca batu kecil, bejana perunggu, dan rak buku; latar depan tumpukan buku, tengah Resink, belakang jendela berjalusi dan arca di atas rak, cahaya sore hangat dari kanan, tirai tipis bergerak. | [calm] Seorang ahli hukum membantah angka itu. [calm] Namanya Resink, lahir di Yogyakarta dari keluarga Indo-Belanda. | G.J. Resink, 1911–1997 | Halaman buku dibalik |
 | 7 | 1:04–1:12 | B. Sedang-lebar, dari belakang sedikit ke samping; kantor pemerintah, 1950, pagi hari; Resink menandatangani berkas di meja petugas, badannya condong ke depan; bahunya tenang, wajahnya hanya terlihat sebagian dari samping; seorang petugas Indonesia menunggu sambil memegang stempel, dua orang lain mengantre; jas katun terang, map karton, stempel kayu, dan bendera merah putih, berkas tanpa tulisan terbaca; latar depan sudut meja dengan map, tengah Resink dan petugas, belakang pintu terbuka ke jalan yang terang, cahaya pagi dari pintu, kipas angin berputar pelan. | [serious] Begitu kedaulatan Indonesia diakui, Resink memilih menjadi warga negara Indonesia. | 1950 | Stempel, kipas angin |
-| 8 | 1:12–1:22 | B. Sangat dekat, dari atas bahu; meja kerja Resink, 1950-an, malam hari; tangan Resink menelusuri tepi daerah yang dibiarkan tak berwarna di selembar peta Sumatra; gerakannya pelan dan teliti, suasana seperti menemukan sesuatu; tidak ada orang lain, hanya bayangan Resink di dinding; peta 1902, buku undang-undang tua, dan salinan perjanjian berstempel lilin merah tua, semuanya tanpa tulisan terbaca; latar depan kaca pembesar, tengah jari di atas peta, belakang tumpukan dokumen, cahaya satu lampu meja dari kanan, uap tipis teh naik. | [curious] Resink membaca peta, undang-undang, dan perjanjian buatan Belanda sendiri. [serious] Di sana masih tertulis raja dan negeri yang merdeka. | - | Gesekan jari di kertas |
-| 9 | 1:22–1:32 | B. Lebar, sejajar mata dari seberang jalan; tembok sebuah jalan kota di Jawa, 1946, sore hari; dua pemuda mengecat semboyan besar di tembok, kuas terangkat di tengah sapuan; rahang mengeras, gerak tangan mereka cepat dan mantap; seorang perempuan membawa kaleng cat, beberapa orang lewat menoleh, seorang tukang becak berhenti memandang; kemeja khaki pudar, ikat kepala merah putih, dan cat dinding hitam, goresan cat tidak terbaca; latar depan kaleng dan tetesan cat, tengah kedua pemuda di depan tembok, belakang deretan toko dan langit jingga, cahaya matahari rendah dari kanan, debu jalan dan bendera bergerak. | [serious] Bagi Resink, kekuasaan Belanda berabad-abad itu mitos kolonial. [calm] Mitos yang berbalik menjadi senjata melawan Belanda. | - | Sapuan kuas, langkah orang lewat |
+| 8 | 1:12–1:23 | B. Sangat dekat, dari atas bahu; meja kerja Resink, 1950-an, malam hari; tangan Resink menelusuri tepi daerah yang dibiarkan tak berwarna di selembar peta Sumatra; gerakannya pelan dan teliti, suasana seperti menemukan sesuatu; tidak ada orang lain, hanya bayangan Resink di dinding; peta 1902, buku undang-undang tua, dan salinan perjanjian berstempel lilin merah tua, semuanya tanpa tulisan terbaca; latar depan kaca pembesar, tengah jari di atas peta, belakang tumpukan dokumen, cahaya satu lampu meja dari kanan, uap tipis teh naik. | [curious] Resink membaca peta dan undang-undang buatan Belanda, juga perjanjiannya dengan para raja. [serious] Di sana masih tertulis raja dan negeri yang merdeka. | - | Gesekan jari di kertas |
+| 9 | 1:23–1:33 | B. Lebar, sejajar mata dari seberang jalan; tembok sebuah jalan kota di Jawa, 1946, sore hari; dua pemuda mengecat semboyan besar di tembok, kuas terangkat di tengah sapuan; rahang mengeras, gerak tangan mereka cepat dan mantap; seorang perempuan membawa kaleng cat, beberapa orang lewat menoleh, seorang tukang becak berhenti memandang; kemeja khaki pudar, ikat kepala merah putih, dan cat dinding hitam, goresan cat tidak terbaca; latar depan kaleng dan tetesan cat, tengah kedua pemuda di depan tembok, belakang deretan toko dan langit jingga, cahaya matahari rendah dari kanan, debu jalan dan bendera bergerak. | [serious] Bagi Resink, kekuasaan Belanda berabad-abad itu mitos kolonial. [calm] Mitos yang berbalik menjadi senjata melawan Belanda. | - | Sapuan kuas, langkah orang lewat |
 
 ### Babak 4: Negeri yang Belum Takluk
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 1:32–1:42 | B. Sangat lebar, dari ketinggian; lembah berhutan di pedalaman Sumatra, awal 1900-an, pagi mendung; iring-iringan tentara kolonial berjalan di jalan setapak menuju sebuah kampung; langkah mereka berat, suasana menekan; di tepi hutan beberapa penduduk mengamati dari balik pepohonan, seorang menahan yang lain agar diam; seragam gelap, karabin pendek, kelewang, rumah panggung beratap rumbia, dan pagar bambu, tanpa pertempuran; latar depan daun dan punggung para pengamat, tengah barisan di jalan setapak, belakang kampung dan bukit berkabut, cahaya redup dari atas, kabut bergerak. | [calm] Sebagian besar Jawa lebih dulu dikuasai. [tense] Tetapi di luar Jawa, tentara kolonial masih berperang sampai awal abad kedua puluh. | Perang Aceh, sejak 1873 | Langkah kaki di tanah basah, angin hutan |
-| 11 | 1:42–1:55 | B. **Momen hening** Lebar, dari belakang rombongan; depan puri Klungkung, Bali, 28 April 1908, siang berdebu; raja dan pengikutnya yang berpakaian putih melangkah keluar dari gerbang; kepala tegak, langkah mereka pelan dan tenang; puluhan pengikut berjalan rapat, lelaki dan perempuan dewasa, tidak ada tentara yang tampak jelas, hanya bayangan samar di ujung jalan; gerbang bata merah berukir dengan atap ijuk lebar, kain putih polos, payung kebesaran putih, dan keris bersarung di punggung, tanpa luka atau korban; latar depan bunga yang jatuh di tanah, tengah rombongan putih, belakang debu yang menyilaukan, cahaya dari depan, kain tertiup angin. | [sad] Di Klungkung, Bali, raja, keluarga, dan pengikutnya berpakaian putih... maju menghadapi tembakan. [sad] Di sanalah kemerdekaan Bali berakhir. | Klungkung, 28 April 1908 | Musik turun, angin pelan |
-| 12 | 1:55–2:04 | B. Lebar, dari atas; pelabuhan besar di Jawa, awal 1942, senja; bendera Belanda diturunkan dari tiang oleh seorang petugas, kainnya sudah separuh jalan; suasana sunyi dan berakhir; beberapa buruh pelabuhan berhenti bekerja dan menengadah, seorang pegawai kolonial mengangkat kopernya; gudang panjang, derek besi, dan kapal uap; latar depan peti kayu dan tali tambang, tengah tiang bendera, belakang laut dengan bayangan kapal-kapal di cakrawala, cahaya senja jingga dari kiri, asap tipis dan kain bendera bergerak. | [calm] Baru sekitar waktu itu, hampir seluruh Nusantara dikuasai Belanda. [serious] Tiga puluhan tahun kemudian, Jepang datang. | 1942 | Tali tiang bendera, ombak pelabuhan |
+| 10 | 1:33–1:44 | B. Sangat lebar, dari ketinggian; lembah berhutan di pedalaman Sumatra, awal 1900-an, pagi mendung; iring-iringan tentara kolonial berjalan di jalan setapak menuju sebuah kampung; langkah mereka berat, suasana menekan; di tepi hutan beberapa penduduk mengamati dari balik pepohonan, seorang menahan yang lain agar diam; seragam gelap, karabin pendek, kelewang, rumah panggung beratap rumbia, dan pagar bambu, tanpa pertempuran; latar depan daun dan punggung para pengamat, tengah barisan di jalan setapak, belakang kampung dan bukit berkabut, cahaya redup dari atas, kabut bergerak. | [calm] Sebagian besar Jawa lebih dulu dikuasai. [tense] Tetapi di luar Jawa, tentara kolonial masih berperang sampai awal abad kedua puluh. | Perang Aceh, sejak 1873 | Langkah kaki di tanah basah, angin hutan |
+| 11 | 1:44–1:56 | B. **Momen hening** Lebar, dari belakang rombongan; depan puri Klungkung, Bali, 28 April 1908, siang berdebu; raja dan pengikutnya yang berpakaian putih melangkah keluar dari gerbang; kepala tegak, langkah mereka pelan dan tenang; puluhan pengikut berjalan rapat, lelaki dan perempuan dewasa, tidak ada tentara yang tampak jelas, hanya bayangan samar di ujung jalan; gerbang bata merah berukir dengan atap ijuk lebar, kain putih polos, payung kebesaran putih, dan keris bersarung di punggung, tanpa luka atau korban; latar depan bunga yang jatuh di tanah, tengah rombongan putih, belakang debu yang menyilaukan, cahaya dari depan, kain tertiup angin. | [sad] Di Klungkung, Bali, raja, keluarga, dan pengikutnya berpakaian putih... maju menghadapi tembakan. [sad] Di sanalah kemerdekaan Bali berakhir. | Klungkung, 28 April 1908 | Musik turun, angin pelan |
+| 12 | 1:56–2:05 | B. Lebar, dari atas; pelabuhan besar di Jawa, awal 1942, senja; bendera Belanda diturunkan dari tiang oleh seorang petugas, kainnya sudah separuh jalan; suasana sunyi dan berakhir; beberapa buruh pelabuhan berhenti bekerja dan menengadah, seorang pegawai kolonial mengangkat kopernya; gudang panjang, derek besi, dan kapal uap; latar depan peti kayu dan tali tambang, tengah tiang bendera, belakang laut dengan bayangan kapal-kapal di cakrawala, cahaya senja jingga dari kiri, asap tipis dan kain bendera bergerak. | [calm] Baru sekitar waktu itu, hampir seluruh Nusantara dikuasai Belanda. [serious] Tiga puluhan tahun kemudian, Jepang datang. | 1942 | Tali tiang bendera, ombak pelabuhan |
 
 ### Babak 5: Sejak Kapan Dihitung
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 13 | 2:04–2:15 | B. Sedang-lebar, dari bawah; benteng tepi laut di Ambon, 1605, pagi berawan; beberapa orang kongsi dagang Belanda berjalan masuk lewat gerbang batu yang terbuka; langkah mereka pasti, suasana tegang tanpa pertempuran; di pantai, sekelompok penduduk Ambon berdiri mengamati, seorang perempuan tua memeluk keranjang cengkih; dinding batu kasar, topi lebar dan jas wol gelap, cengkih kering, dan perahu dayung bercadik; latar depan keranjang cengkih dan bahu para penduduk, tengah gerbang benteng, belakang bukit hijau, cahaya pagi pucat dari kanan, ombak kecil dan bendera bergerak. | [serious] Tetapi kisah Ambon lebih panjang. [sad] Kongsi dagang Belanda mengambil alih benteng Portugis di sana... lebih dari tiga abad sebelum Jepang datang. | Ambon, 1605 | Ombak kecil, burung laut |
-| 14 | 2:15–2:27 | B. Sedang, dari belakang; meja kerja Resink, 1968, malam hari; Resink yang sudah berumur duduk membelakangi kamera, menatap bentangan peta Nusantara di dinding; kepalanya sedikit miring, kedua tangannya diam di atas meja; tidak ada orang lain, ruangan hening; peta bergaya lama tanpa tulisan, buku baru bersampul polos, dan pelita kuningan berkaca; latar depan pelita dan buku tertutup, tengah punggung Resink, belakang peta yang pulau-pulaunya terang tidak merata, cahaya pelita dari bawah kiri, nyala api bergoyang. | [serious] Membantah angka itu bukan berarti meringankan penjajahan. [curious] Penjajahan itu dihitung sejak tanah pertama direbut... atau sejak tanah terakhir ditaklukkan? | - | Nyala pelita, malam hening |
+| 13 | 2:05–2:16 | B. Sedang-lebar, dari bawah; benteng tepi laut di Ambon, 1605, pagi berawan; beberapa orang kongsi dagang Belanda berjalan masuk lewat gerbang batu yang terbuka; langkah mereka pasti, suasana tegang tanpa pertempuran; di pantai, sekelompok penduduk Ambon berdiri mengamati, seorang perempuan tua memeluk keranjang cengkih; dinding batu kasar, topi lebar dan jas wol gelap, cengkih kering, dan perahu dayung bercadik; latar depan keranjang cengkih dan bahu para penduduk, tengah gerbang benteng, belakang bukit hijau, cahaya pagi pucat dari kanan, ombak kecil dan bendera bergerak. | [serious] Tetapi kisah Ambon lebih panjang. [sad] Kongsi dagang Belanda mengambil alih benteng Portugis di sana... lebih dari tiga abad sebelum Jepang datang. | Ambon, 1605 | Ombak kecil, burung laut |
+| 14 | 2:16–2:28 | B. Sedang, dari belakang; meja kerja Resink, 1968, malam hari; Resink yang sudah berumur duduk membelakangi kamera, menatap bentangan peta Nusantara di dinding; kepalanya sedikit miring, kedua tangannya diam di atas meja; tidak ada orang lain, ruangan hening; peta bergaya lama tanpa tulisan, buku baru bersampul polos, dan pelita kuningan berkaca; latar depan pelita dan buku tertutup, tengah punggung Resink, belakang peta yang pulau-pulaunya terang tidak merata, cahaya pelita dari bawah kiri, nyala api bergoyang. | [serious] Membantah angka itu bukan berarti meringankan penjajahan. [curious] Penjajahan itu dihitung sejak tanah pertama direbut... atau sejak tanah terakhir ditaklukkan? | - | Nyala pelita, malam hening |
 
 ## Prompt ilustrasi untuk Gemini
 
@@ -286,7 +286,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 8 (1:12–1:22):** Resink membaca peta, undang-undang, dan perjanjian buatan Belanda sendiri. Di sana masih tertulis raja dan negeri yang merdeka.
+**Narasi adegan 8 (1:12–1:23):** Resink membaca peta dan undang-undang buatan Belanda, juga perjanjiannya dengan para raja. Di sana masih tertulis raja dan negeri yang merdeka.
 
 ```
 Same character as the G.J. Resink reference image.
@@ -299,7 +299,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 9 (1:22–1:32):** Bagi Resink, kekuasaan Belanda berabad-abad itu mitos kolonial. Mitos yang berbalik menjadi senjata melawan Belanda.
+**Narasi adegan 9 (1:23–1:33):** Bagi Resink, kekuasaan Belanda berabad-abad itu mitos kolonial. Mitos yang berbalik menjadi senjata melawan Belanda.
 
 ```
 Wide shot at eye level from across the street, a whitewashed wall on a city street in Java, 1946, late afternoon. Two young men in their early twenties paint a huge slogan on the wall, caught mid-stroke: one, lean, with a red-and-white headband and a faded khaki shirt, sweeps a broad brush upward; the other, broad-shouldered in a white singlet, drags a dripping stroke sideways. Jaws set, brows low, eyes on the wall. The black strokes are unfinished and form no readable letters. A young woman in a plain blue kebaya steps up with a paint tin; two passers-by turn their heads, and a pedicab driver in a straw hat has stopped his becak to watch. Foreground: an open paint tin and drops on the ground; middle ground: the two painters at the wall; background: low shophouses with tiled roofs under an orange sky, a small red-and-white flag. Low sun from the right, street dust and the flag moving.
@@ -312,7 +312,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Negeri yang Belum Takluk
 
-**Narasi adegan 10 (1:32–1:42):** Sebagian besar Jawa lebih dulu dikuasai. Tetapi di luar Jawa, tentara kolonial masih berperang sampai awal abad kedua puluh.
+**Narasi adegan 10 (1:33–1:44):** Sebagian besar Jawa lebih dulu dikuasai. Tetapi di luar Jawa, tentara kolonial masih berperang sampai awal abad kedua puluh.
 
 ```
 Very wide shot from a high hillside, a forested valley in the highlands of northern Sumatra, early 1900s, an overcast morning. A long column of colonial troops winds along a narrow muddy path toward a village: Indonesian soldiers and a few European officers in dark tunics, small dark brimmed hats and pale leggings, with short carbines on their shoulders and curved sabres at their belts; heads down, steps heavy. In the foreground four adult villagers watch from behind the trees, seen from behind, in plain dark wrapped cloths and headcloths; one man holds out an arm to keep the others still, eyes fixed on the column, jaw tight. Only these adults appear. Foreground: wet leaves and the backs of the watchers; middle ground: the column on the path; background: wooden houses on tall posts with steep thatched roofs behind a bamboo fence, and misty hills. Dim grey light from above, mist crawling through the valley.
@@ -323,7 +323,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 11 (1:42–1:55):** Di Klungkung, Bali, raja, keluarga, dan pengikutnya berpakaian putih... maju menghadapi tembakan. Di sanalah kemerdekaan Bali berakhir.
+**Narasi adegan 11 (1:44–1:56):** Di Klungkung, Bali, raja, keluarga, dan pengikutnya berpakaian putih... maju menghadapi tembakan. Di sanalah kemerdekaan Bali berakhir.
 
 ```
 Wide shot from behind a procession, the outer gateway of the royal palace of Klungkung, Bali, 28 April 1908, a dusty bright day. The raja and dozens of his family and followers, adult men and women, walk slowly out through the gateway, seen from behind, close together, heads high, steps calm. All wear plain white cloth: the men bare-shouldered in wrapped kain and headcloths, a sheathed keris tucked at the back of the waist; the women wrapped from chest to ankles. A tall white ceremonial umbrella is carried above the raja at the front. Only these adults appear. The gateway has two massive carved red-brick pillars under one wide thatched roof. Foreground: white and yellow frangipani flowers fallen on the bare ground; middle ground: the white procession; background: glowing pale dust with faint blurred shapes far down the road. Light comes from the front, outlining the figures, cloth stirring in the wind.
@@ -334,7 +334,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 12 (1:55–2:04):** Baru sekitar waktu itu, hampir seluruh Nusantara dikuasai Belanda. Tiga puluhan tahun kemudian, Jepang datang.
+**Narasi adegan 12 (1:56–2:05):** Baru sekitar waktu itu, hampir seluruh Nusantara dikuasai Belanda. Tiga puluhan tahun kemudian, Jepang datang.
 
 ```
 Wide shot from above, a large harbour on the north coast of Java, early 1942, dusk. A middle-aged Indonesian harbour guard in khaki shorts and a peaked cap lowers a red-white-blue Dutch flag on a tall white pole, the cloth already halfway down; his head is tilted back, eyes on the flag. Around him five dock workers of different ages, in faded shirts and straw hats, have stopped working and look up. A Dutch official in a creased white suit, heavy-set with thinning blond hair, lifts his suitcase and glances back at the pole, shoulders sunk. Foreground: wooden crates and coiled mooring rope; middle ground: the flagpole and the men; background: long warehouses, iron cranes, an old steamship, and dark outlines of distant ships on the horizon. Orange dusk light from the left, thin smoke drifting and the flag rippling.
@@ -355,7 +355,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ### Babak 5: Sejak Kapan Dihitung
 
-**Narasi adegan 13 (2:04–2:15):** Tetapi kisah Ambon lebih panjang. Kongsi dagang Belanda mengambil alih benteng Portugis di sana... lebih dari tiga abad sebelum Jepang datang.
+**Narasi adegan 13 (2:05–2:16):** Tetapi kisah Ambon lebih panjang. Kongsi dagang Belanda mengambil alih benteng Portugis di sana... lebih dari tiga abad sebelum Jepang datang.
 
 ```
 Medium-wide shot from a low angle, a seaside stone fort on the island of Ambon, Maluku, February 1605, a pale cloudy morning. Six men of the Dutch trading company walk in through the open gate, mid-stride: broad-brimmed felt hats, dark wool doublets, white collars and knee breeches; their leader, grey-bearded, looks up at the wall, chin raised. On the sand seven Ambonese men and women of different ages, in plain brown and indigo wrapped cloths, stand watching; an old woman with white hair hugs a woven basket of dried brown cloves to her chest, brows knotted, eyes following the men. The islanders are different people from the company men. Foreground: the clove basket and the shoulders of the islanders; middle ground: the fort gate in a plain thick wall of rough grey stone; background: green hills with clove trees and a long rowing boat with outriggers on the shore. Pale light from the right, small waves and a plain pennant moving.
@@ -366,7 +366,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 14 (2:15–2:27):** Membantah angka itu bukan berarti meringankan penjajahan. Penjajahan itu dihitung sejak tanah pertama direbut... atau sejak tanah terakhir ditaklukkan?
+**Narasi adegan 14 (2:16–2:28):** Membantah angka itu bukan berarti meringankan penjajahan. Penjajahan itu dihitung sejak tanah pertama direbut... atau sejak tanah terakhir ditaklukkan?
 
 ```
 Same character as the G.J. Resink reference image.
@@ -436,12 +436,12 @@ Karakter: 487
 
 [serious] Begitu kedaulatan Indonesia diakui, Resink memilih menjadi warga negara Indonesia....
 
-[curious] Resink membaca peta, undang-undang, dan perjanjian buatan Belanda sendiri. [serious] Di sana masih tertulis raja dan negeri yang merdeka....
+[curious] Resink membaca peta dan undang-undang buatan Belanda, juga perjanjiannya dengan para raja. [serious] Di sana masih tertulis raja dan negeri yang merdeka....
 
 [serious] Bagi Resink, kekuasaan Belanda berabad-abad itu mitos kolonial. [calm] Mitos yang berbalik menjadi senjata melawan Belanda....
 ```
 
-Karakter: 507
+Karakter: 523
 
 **Babak 4: Negeri yang Belum Takluk**
 
@@ -473,7 +473,7 @@ Karakter: 337
 | 2: Membaca Ulang | 3 | 0:45 | Dekat dan teliti, makin yakin |
 | 3: Tanah Terakhir | 4–5 | 1:05 | Berat, hampir senyap di Klungkung, lalu merenung dan terbuka |
 
-Durasi target (dihitung skrip dari kolom Waktu; cue 3 termasuk kartu Ulikan): cue 1 = 56 dtk + 5 → 1:05; cue 2 = 36 dtk + 5 → 0:45; cue 3 = 59 dtk + 5 → 1:05. Pengaturan Suno: Custom, Instrumental; isi blok di bawah ke kolom Style of Music.
+Durasi target (dihitung skrip dari kolom Waktu; cue 3 termasuk kartu Ulikan): cue 1 = 56 dtk + 5 → 1:05; cue 2 = 37 dtk + 5 → 0:45; cue 3 = 59 dtk + 5 → 1:05. Pengaturan Suno: Custom, Instrumental; isi blok di bawah ke kolom Style of Music.
 
 **Cue 1**
 
@@ -695,7 +695,7 @@ Sesudah pemeriksaan silang, hook diganti atas permintaan Rafi (17 Desember 2026)
 
 | Bagian | Temuan | Keputusan |
 | --- | --- | --- |
-| Caption | "Perjanjian buatan Belanda sendiri" kurang tepat, karena perjanjian dibuat dua pihak | Diperbaiki di caption. Adegan 8 memakai frasa yang sama; naskahnya terkunci, jadi perubahannya diusulkan ke Rafi |
+| Caption | "Perjanjian buatan Belanda sendiri" kurang tepat, karena perjanjian dibuat dua pihak | Diperbaiki di caption. Narasi adegan 8 memakai frasa yang sama dan ikut diubah, disetujui Rafi (17 Desember 2026) |
 | Caption TikTok | "Baru jatuh" mengabaikan kontrak Klungkung dengan Belanda sejak 1840-an | Diperbaiki: "baru dikuasai penuh" |
 | Caption YouTube Shorts | Kalimat tentang tidak meringankan penjajahan bisa dikira ucapan Resink | Diperbaiki: "Bagi kami, ..." |
 | Kartu Ulikan | Situs Leiden sedang pindah katalog | Tautan tetap dicatat di Sumber |
@@ -710,7 +710,7 @@ Sesudah pemeriksaan silang, hook diganti atas permintaan Rafi (17 Desember 2026)
 5. **ElevenLabs:** lima blok narasi, satu babak sekali rekam. Dengarkan Resink, de Houtman, dan de Yonge lebih dulu.
 6. **Suno:** tiga cue sesuai tabel.
 7. **SFX:** ambil dulu yang sudah ada di pustaka.
-8. **pov-produksi:** pasang kartu judul sesudah hook, `SAMARKAN_SUBTITLE` untuk de Jonge, dan `jedaAkhir` 0,45 bila durasinya lewat 2:30.
+8. **pov-produksi:** pasang kartu judul sesudah hook, `SAMARKAN_SUBTITLE` untuk de Jonge, dan `JEDA_ADEGAN.jedaAkhir` 0,45 (perkiraan ±2:32 tanpa ini, ±2:30 dengan ini).
 
 - [ ] Dua lembar disetujui, wajah Resink konsisten
 - [ ] 14 ilustrasi vertikal, tanpa bingkai, tanpa huruf di peta dan dokumen
