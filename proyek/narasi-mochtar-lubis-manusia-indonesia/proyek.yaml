@@ -7,7 +7,7 @@ seri: ""
 tahap: Naskah terverifikasi
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
-versi_konsep: "v1, 2026-12-17"
+versi_konsep: "v1.1, 2026-12-18"
 merek: null
 adegan: 17
 lembar_karakter: ["Mochtar Lubis (1956)", "Mochtar Lubis (1970-an)", "Margono Djojohadikusumo", "Cermin Ajaib"]
@@ -18,7 +18,7 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep v1 disetujui Rafi 2026-12-17 (judul 1, kartu Ulikan 1, suara Citra). Perkiraan dengan Citra lewat 3:00; menunggu keputusan pemangkasan narasi sebelum tahap Aset"
+catatan: "Konsep v1.1 (2026-12-18): narasi adegan 2, 3, 5, 6 dipangkas atas persetujuan Rafi. Perkiraan ±2:56 dengan suara Citra, kartu judul, dan jedaAkhir 0,45; siap ke tahap Aset"
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
 jjcore_model: eleven_v4_turbo
