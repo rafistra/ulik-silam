@@ -102,7 +102,7 @@ Aspect ratio: 9:16
 
 Kartu judul 2 dtk tampil sesudah hook (sudah dihitung di adegan 1). Kartu Ulikan 3,5 dtk setelah adegan 17 (sampai ±2:57).
 
-Perkiraan durasi: 289 kata, ±2:54 sampai akhir adegan 17, ±2:57 dengan kartu Ulikan. Dasarnya kecepatan suara Citra yang terukur dari 71 adegan (±115 kata per menit). Bila rekaman lewat 3:00, kalimat kedua adegan 4 (Pertamina) yang pertama dipangkas, karena bukan momen wajib.
+Perkiraan durasi: 289 kata, ±3:07 dengan kartu judul dan kartu Ulikan (dihitung per suku kata dari 71 rekaman Citra, `jedaAkhir` 0,45). Angka 2:57 sebelumnya dihitung per kata dan terlalu rendah; pemangkasan menunggu keputusan Rafi. Bila rekaman lewat 3:00, kalimat kedua adegan 4 (Pertamina) yang pertama dipangkas, karena bukan momen wajib.
 
 ## Naskah adegan
 
@@ -454,11 +454,11 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 **Model:** Eleven v3
 
-**Voice:** -
+**Voice:** Citra - Gentle, Inviting and Calm
 
 **Stability:** Natural
 
-Voice yang disarankan: Citra, suara yang sama dengan seri Inggit, karena perkiraan durasi dihitung dari kecepatannya. Suara yang lebih pelan bisa melewati 3:00.
+Citra dipilih Rafi (17 Desember 2026), suara yang sama dengan seri Inggit; perkiraan durasi dihitung dari kecepatannya. Suara yang lebih pelan bisa melewati 3:00.
 
 - Babak 1: hook tegas dan rendah, jeda nyata sebelum "munafik"; jangan terdengar menuduh. Adegan 2 dan 3 lebih tenang, seperti membuka berkas lama.
 - Babak 2: adegan 4 bersemangat tipis, adegan 5 turun; "tak pernah terbit lagi" jatuh pelan. Adegan 6 dekat dan sunyi.

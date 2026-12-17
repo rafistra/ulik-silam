@@ -18,4 +18,7 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep lengkap (Tahap 2B), menunggu persetujuan Rafi. Voice belum dipilih; perkiraan 2:57 memakai kecepatan suara Citra"
+catatan: "Konsep v1 disetujui Rafi 2026-12-17 (judul 1, kartu Ulikan 1, suara Citra). Perkiraan dengan Citra lewat 3:00; menunggu keputusan pemangkasan narasi sebelum tahap Aset"
+jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
+jjcore_voice: Citra - Gentle, Inviting and Calm
+jjcore_model: eleven_v4_turbo
