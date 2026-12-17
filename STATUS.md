@@ -2,13 +2,13 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-17, 98 proyek
+Diperbarui: 2026-12-17, 99 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 30 | - |
+| Naskah terverifikasi | 31 | - |
 | Aset | 0 | 0 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 65 | - |
@@ -20,6 +20,7 @@ Diperbarui: 2026-12-17, 98 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-350-tahun-dijajah | Benarkah Kita Dijajah Selama 350 Tahun? | Narasi | Sejarah | - | - | - |
 | narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin | Narasi | Sejarah | - | - | - |
 | pov-awak-benares-tambora | POV: Kamu Awak Kapal Inggris saat Tambora Meletus 1815 | POV | Sejarah | - | - | - |
 | pov-awak-jung-pati-unus | POV: Kamu Awak Jung Pati Unus di Malaka 1513 | POV | Sejarah | - | - | - |
