@@ -17,7 +17,7 @@
 | Format | Narasi, pencerita |
 | Kadar dramatis | Terjaga |
 | Premis | Wartawan yang pernah dipenjarakan dua pemerintahan mengajak bangsanya bercermin, dan yang mengaku terluka justru kawan dekatnya sendiri. |
-| Benang merah | Cermin: dibayangkan Mochtar di podium (adegan 8), diisi yang pahit (9) dan yang dipuji (10), melukai seorang kawan (13), lalu diarahkan ke penonton dengan pertanyaan yang sama (17). |
+| Benang merah | Cermin: dibayangkan Mochtar di podium (adegan 8), diisi yang pahit (9) dan yang dipuji (10), melukai seorang kawan (13), lalu diarahkan ke penonton (17), yang menggemakan pertanyaan pembuka ceramah (7). |
 | Hindari | Menyajikan ciri-ciri itu sebagai fakta; memutuskan siapa yang benar; mengaitkan Margono dengan politik atau tokoh masa kini; surat cucu Margono dari Timor Timur (hlm. 100); kutipan panjang dari buku; tuduhan korupsi terhadap orang tertentu |
 | Dipilih karena | Rafi memilih sudut "malam pidatonya" dari tiga sudut, dan memiliki bukunya. Kisah di balik buku lebih kuat daripada membacakan enam ciri, yang sudah banyak dibuat orang. |
 | Asumsi | Kata "malam" bertumpu pada naskah ceramah sendiri ("malam ini", hlm. 53). Wajah dan busana tokoh belum diriset (Tahap 2B). |
@@ -82,7 +82,7 @@ Perkiraan durasi: 289 kata, ±2:54 sampai akhir adegan 17, ±2:57 dengan kartu U
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 16 | 2:33–2:42 | B. Sedang, sejajar mata; meja kerja Mochtar di Jakarta, 1977, larut malam; Mochtar mengetik di mesin tik, kedua tangan di tuts, sebuah koran terlipat di sampingnya; dahi berkerut, mata mantap ke kertas; tanpa orang lain; mesin tik, asbak, rak buku, dan lampu meja sesuai riset; latar depan mesin tik dan tumpukan kertas, tengah Mochtar, belakang jendela gelap dengan garis fajar yang mulai terang, cahaya hangat lampu meja dari kiri bertemu biru fajar, tirai tipis bergerak | [serious] Tapi Mochtar tidak menarik pendapatnya. [calm] Gambarannya memang suram, tulisnya, tetapi ia yakin bangsa ini bisa memperbaiki diri. | - | Mesin tik, pelan dan mantap |
-| 17 | 2:42–2:54 | B. Lebar, sejajar mata; trotoar sebuah kota Indonesia, masa kini, petang sesudah hujan; orang-orang dari berbagai usia berhenti di depan etalase toko buku yang gelap, dan kacanya memantulkan wajah mereka samar-samar; ekspresi mereka beragam: tersenyum, ragu, merenung; seorang perempuan muda menyentuh kaca, seorang bapak memandangi pantulannya sendiri; busana masa kini yang wajar dan deretan buku tanpa tulisan terbaca; latar depan punggung para pejalan, tengah kaca dan pantulan, belakang isi toko yang temaram, lampu jalan hangat dari kiri, sisa air menetes di kaca | [calm] Ceramah itu dibukukan, dan puluhan tahun kemudian masih dicetak. [curious] Kalau hari ini kita bercermin... apa yang akan kita lihat? | - | Hujan reda, kota jauh |
+| 17 | 2:42–2:54 | B. Lebar, sejajar mata; trotoar sebuah kota Indonesia, masa kini, petang sesudah hujan; orang-orang dari berbagai usia berhenti di depan etalase toko buku yang gelap, dan kacanya memantulkan wajah mereka samar-samar; ekspresi mereka beragam: tersenyum, ragu, merenung; seorang perempuan muda menyentuh kaca, seorang bapak memandangi pantulannya sendiri; busana masa kini yang wajar dan deretan buku tanpa tulisan terbaca; latar depan punggung para pejalan, tengah kaca dan pantulan, belakang isi toko yang temaram, lampu jalan hangat dari kiri, sisa air menetes di kaca | [calm] Ceramah itu dibukukan, dan puluhan tahun kemudian masih dicetak. [curious] Kalau hari ini kita bercermin... manusia Indonesia itu seperti apa? | - | Hujan reda, kota jauh |
 
 ## Prompt ilustrasi untuk Gemini
 
@@ -173,7 +173,7 @@ Dikerjakan satu subagen terpisah pada 17 Desember 2026. Subagen hanya menerima n
 | 13–14 | Urutan terbalik: Margono membaca naskah lengkap sebelum menulis di Kompas, bukan sesudahnya | Diperbaiki: "mengaku semula tersinggung" dan "Sebelum menulis, ..." |
 | 14 | Hanya bagian akhir yang disetujui; contoh di bagian awal tetap ditolak | Diperbaiki: kedua sikapnya disebut |
 | 12 | Kalimat sesudah titik dua bisa terdengar sebagai pendapat Mochtar; "memukul rata" bukan istilah Sarlito | Diperbaiki: "terlalu menggeneralisasi" dan "Menurut Sarlito, ..." |
-| 17 | "Masih samakah wajah kita?" mengandaikan Mochtar benar | Diganti pertanyaan netral yang menggemakan adegan 8 |
+| 17 | "Masih samakah wajah kita?" mengandaikan Mochtar benar | Diganti pertanyaan netral yang menggemakan adegan 7 (kalimat pilihan Rafi) |
 | 9 | Terdengar seolah Mochtar hanya melihat yang buruk | Diperbaiki: "Di antara yang Mochtar lihat" |
 | 16 | "Lukisannya" bisa dikira lukisan sungguhan | Diganti "Gambarannya" |
 | 3 | Tahun 1956–1961 sebagian besar berupa tahanan rumah | Diperbaiki: "bebas dari tahanan rumah" |
