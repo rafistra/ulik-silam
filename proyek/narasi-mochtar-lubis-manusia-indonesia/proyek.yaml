@@ -10,7 +10,7 @@ platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1, 2026-12-17"
 merek: null
 adegan: 17
-lembar_karakter: []
+lembar_karakter: ["Mochtar Lubis (1956)", "Mochtar Lubis (1970-an)", "Margono Djojohadikusumo", "Cermin Ajaib"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
 render: ""
 tanggal_render: null
@@ -18,4 +18,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Tahap 2B belum dikerjakan: prompt Gemini, panduan audio, kartu Ulikan, judul dan caption"
+catatan: "Konsep lengkap (Tahap 2B), menunggu persetujuan Rafi. Voice belum dipilih; perkiraan 2:57 memakai kecepatan suara Citra"
