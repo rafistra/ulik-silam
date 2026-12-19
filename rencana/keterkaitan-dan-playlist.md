@@ -2,7 +2,7 @@
 
 Disetujui Rafi pada 18 Desember 2026 untuk video Ulik Silam yang sudah tayang. Usulan untuk konsep yang belum diproduksi dan daftar video terkait masih usulan dan bisa berubah.
 
-Mockup peta keterkaitan: https://claude.ai/artifact/6tpVH1SFupP92evE1N5e2K (masih memakai 10 jalur lama dan 45 proyek; belum diperbarui ke pembagian di bawah).
+Mockup peta keterkaitan: https://claude.ai/artifact/6tpVH1SFupP92evE1N5e2K (sudah memakai 18 playlist di bawah, diperbarui 19 Desember 2026; konsep yang belum dipetakan belum ditampilkan).
 
 ## Aturan
 
@@ -263,3 +263,9 @@ Diambil dari mockup. Tanda (belum) berarti salah satu proyek belum tayang.
 | `pov-mahasiswa-blangguan` | `pov-mahasiswa-hilang-1998-1` | Tema sama | Mahasiswa yang turun tangan, 1993 dan 1998. |
 | `pov-mahasiswa-hilang-1998-1` | `pov-ibu-korban-1998-2` | Kelanjutan kisah | Anak yang hilang, lalu ibu yang terus mencarinya. |
 | `pov-pemuda-bertato-petrus` | `pov-mahasiswa-hilang-1998-1` | Tema sama | Orang yang lenyap tanpa proses hukum pada masa Orde Baru. |
+| `pov-nyai-1-surat-pengakuan` | `pov-nyai-2-nama-yang-tak-tercatat` | Kelanjutan kisah | Surat pengakuan seorang nyai, lalu namanya yang tak tercatat. |
+| `pov-3600-detik` | `pov-7-hari` | Kelanjutan kisah | Sehelai Sarung: dari emper toko ke pencarian seorang suami. |
+| `pov-7-hari` | `pov-satu-malam` | Kelanjutan kisah | Sehelai Sarung: tujuh hari mencari, lalu satu malam yang menyakitkan. |
+| `pov-satu-malam` | `pov-satu-musim` | Kelanjutan kisah | Sehelai Sarung: anak yang memanggil orang lain, lalu suami yang datang meminta maaf. |
+| `pov-satu-musim` | `pov-20-tahun` | Kelanjutan kisah | Sehelai Sarung: penutup kisah, dua puluh tahun kemudian. |
+| `narasi-perpindahan-kayan-miau-baru-part-1` | `narasi-perpindahan-kayan-miau-baru-part-2` | Kelanjutan kisah | Orang Kayan meninggalkan Apau Kayan, lalu membangun Miau Baru. |
