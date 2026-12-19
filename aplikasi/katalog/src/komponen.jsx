@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 
 // ---------- data dan toast (dari data.jsx) ----------
 export { useData, useRender, kirim, toast, dengarAlat, dengarRapikanClaude } from './data.jsx';
@@ -65,6 +65,41 @@ export function JudulKataKunci({ judul, kataKunci }) {
 // ---------- angka ----------
 export const angka = (v) => (typeof v === 'number' ? v.toLocaleString('id-ID') : '-');
 export const tanggal = (s) => (s ? new Date(s).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : '-');
+
+/** 80 dtk → "1 menit 20 detik". */
+export const lamaWaktu = (ms) => {
+  const d = Math.max(0, Math.floor(ms / 1000));
+  return d < 60 ? `${d} detik` : `${Math.floor(d / 60)} menit ${d % 60} detik`;
+};
+
+/**
+ * Pesan dan bilah satu tugas render (dari useRender). Sebelum jumlah frame diketahui (merenggangkan klip, bundling)
+ * bilahnya bergerak tanpa persentase, dan lama waktu terus berdetak supaya terlihat bahwa render berjalan.
+ */
+export function ProgresRender({ t }) {
+  const jalan = t.status === 'jalan';
+  const [kini, setKini] = useState(Date.now());
+  useEffect(() => {
+    if (!jalan) return undefined;
+    setKini(Date.now());
+    const id = setInterval(() => setKini(Date.now()), 1000);
+    return () => clearInterval(id);
+  }, [jalan, t.mulai]);
+  const persen = t.total > 0 ? Math.round((100 * t.selesai) / t.total) : null;
+  const siap = jalan && persen === null;
+  const pesan = t.status === 'tunggu' ? 'Menunggu' : siap && !/^menyiapkan/i.test(t.pesan) ? `Menyiapkan: ${t.pesan}` : t.pesan;
+  return (
+    <div className="form-tegak">
+      <p className={`kecil ${t.status === 'gagal' ? 'teks-bahaya' : t.status === 'selesai' ? 'teks-sukses' : ''}`} role="status">{pesan}</p>
+      {jalan && (
+        <div className={`batang${siap ? ' tak-tentu' : ''}`} role="progressbar" aria-label="Progres render" aria-valuemin={0} aria-valuemax={100} aria-valuenow={persen ?? undefined}>
+          <i style={siap ? undefined : { width: `${persen}%` }} />
+        </div>
+      )}
+      {jalan && <p className="kecil redup" style={{ fontVariantNumeric: 'tabular-nums' }}>{lamaWaktu(kini - t.mulai)} sejak tombol ditekan</p>}
+    </div>
+  );
+}
 
 export function Salin({ teks, label = 'Salin' }) {
   return (

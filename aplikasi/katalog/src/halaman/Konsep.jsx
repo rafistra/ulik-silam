@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { marked } from 'marked';
-import { useData, useRender, kirim, toast, Memuat, Salin, JenisCerita, JudulKataKunci, angka, tanggal } from '../komponen.jsx';
+import { useData, useRender, kirim, toast, ProgresRender, Memuat, Salin, JenisCerita, JudulKataKunci, angka, tanggal } from '../komponen.jsx';
 import { Player } from '@remotion/player';
 import Pemutar from '../Pemutar.jsx';
 import KonsepCarousel from './Carousel.jsx';
@@ -1468,16 +1468,7 @@ function Render({ data, dataVideo }) {
               <h2 className="label">{nama}</h2>
               <p className="kecil">{x ? <>{tanggal(x.tanggal)}<Pisah />{ukuran(x.ukuran)}</> : 'Belum ada'}</p>
               {x && <p className="kecil redup nama-berkas">{x.nama}</p>}
-              {tugasIni && (
-                <div className="form-tegak">
-                  <p className={`kecil ${tugasIni.status === 'gagal' ? 'teks-bahaya' : tugasIni.status === 'selesai' ? 'teks-sukses' : ''}`}>{tugasIni.status === 'tunggu' ? 'Menunggu' : tugasIni.pesan}</p>
-                  {tugasIni.total > 0 && tugasIni.status === 'jalan' && (
-                    <div className="batang" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round((100 * tugasIni.selesai) / tugasIni.total)}>
-                      <i style={{ width: `${(100 * tugasIni.selesai) / tugasIni.total}%` }} />
-                    </div>
-                  )}
-                </div>
-              )}
+              {tugasIni && <ProgresRender t={tugasIni} />}
               {tolak ? (
                 <p className="kecil teks-bahaya">
                   Render final butuh semua berkas wajib. Kurang {kurang} berkas. <a href={`/proyek/${data.slug}/aset`}>Buka aset</a>

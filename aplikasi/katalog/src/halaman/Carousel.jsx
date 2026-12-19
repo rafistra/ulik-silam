@@ -2,7 +2,7 @@
 // Pratinjau di sini adalah perkiraan tata letak dari mockup; hasil final dibuat paket/carousel.
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { marked } from 'marked';
-import { Salin, tanggal, kirim, toast, useRender } from '../komponen.jsx';
+import { Salin, tanggal, kirim, toast, useRender, ProgresRender } from '../komponen.jsx';
 import { Slide as SlideBersama, ZonaAman, PLATFORM } from '../../../../paket/carousel/src/Slide.jsx';
 import { Pisah, selaPisah } from '../ui.jsx';
 
@@ -596,16 +596,7 @@ function Render({ c, aset, pilih, setMode, slug }) {
             </ul>
           </div>
         )}
-        {t && (
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-            <p className={`kecil ${t.status === 'gagal' ? 'status-kurang' : t.status === 'selesai' ? 'status-ada' : ''}`}>{t.pesan}</p>
-            {t.total > 0 && (
-              <div className="batang">
-                <i style={{ width: `${(100 * t.selesai) / t.total}%` }} />
-              </div>
-            )}
-          </div>
-        )}
+        {t && <ProgresRender t={t} />}
       </div>
       {galeri('Final', 'render', aset.lembarKontak)}
       {galeri('Draf', 'draf', aset.lembarKontakDraf)}

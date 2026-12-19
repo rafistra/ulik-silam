@@ -463,6 +463,9 @@ div.rp-gbr { cursor: default; }
 .kartu-slot.kosong { border-style: dashed; background: transparent; justify-content: center; min-height: 160px; }
 .batang { height: 6px; border-radius: 999px; background: var(--color-border); overflow: hidden; }
 .batang i { display: block; height: 100%; background: var(--color-primary); }
+.batang.tak-tentu i { width: 35%; border-radius: 999px; animation: batang-jalan 1.6s ease-in-out infinite alternate; }
+@keyframes batang-jalan { from { transform: translateX(0); } to { transform: translateX(186%); } }
+@media (prefers-reduced-motion: reduce) { .batang.tak-tentu i { width: 35%; animation: denyut 1.6s ease-in-out infinite; } }
 
 /* ringkasan tahap */
 .ringkasan-tahap { display: flex; flex-wrap: wrap; gap: var(--space-2); }
