@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | Lahirnya Hari Ibu |
 | Slug | pov-sukaptinah-hari-ibu |
-| Versi | v1, 2026-12-22 |
+| Versi | v2, 2026-12-22 |
 | Lapisan | Sejarah |
 | Latar | Yogyakarta dan Bandung |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -42,13 +42,13 @@ Ilustrasi vektor rinci dengan palet tanah yang hangat dan satu sumber cahaya uta
 **Deskripsi tokoh baku: Siti Sukaptinah** (disalin persis ke lembar karakter)
 
 ```
-Siti Sukaptinah, a 30-year-old Javanese woman from Yogyakarta in 1938, chairwoman of a women's organisation. Medium height, sturdy and upright, medium-brown skin; a broad oval face with a high wide forehead, full cheeks, thin arched black eyebrows set wide apart, steady dark eyes, a broad rounded nose and full lips. Black hair combed straight back from the forehead into a low smooth bun. A plain cream cotton kebaya with a simple V-shaped neckline, long narrow sleeves and a hem at the hips, closed at the chest with one small plain gold brooch. A wrapped ankle-length batik kain in the truntum pattern: tiny star-shaped blossoms scattered evenly on a deep indigo-brown ground. Plain dark closed-toe slippers. Small gold stud earrings, no other jewelry. She holds her chin level and keeps her hands close to the paper she carries, composed even when nervous.
+Siti Sukaptinah, a 30-year-old Javanese woman from Yogyakarta in 1938, chairwoman of a women's organisation. Medium height, sturdy and upright, medium-brown skin; a broad oval face with a high wide forehead, full cheeks, thin arched black eyebrows set wide apart, steady dark eyes, a broad rounded nose and full lips. One small flat dark mole on her right cheek, between the right nostril and the right corner of her mouth (on the left side of the image when she faces the viewer). Black hair combed straight back from the forehead into a low smooth bun. A plain cream cotton kebaya with a simple V-shaped neckline, long narrow sleeves and a hem at the hips, closed at the chest with one small plain gold brooch. A wrapped ankle-length batik kain in the truntum pattern: tiny star-shaped blossoms scattered evenly on a deep indigo-brown ground. Plain dark closed-toe slippers. Small gold stud earrings, no other jewelry. She holds her chin level and keeps her hands close to the paper she carries, composed even when nervous.
 ```
 
 **Deskripsi tokoh baku: Siti Sukaptinah Muda** (disalin persis ke lembar karakter)
 
 ```
-Siti Sukaptinah Muda, the same Javanese woman at 20 years old in Yogyakarta in 1928, a young teacher and secretary of the first women's congress. Medium height, slimmer than in later years, medium-brown skin; a youthful broad oval face with a high wide forehead, soft cheeks, thin arched black eyebrows set wide apart, bright dark eyes, a broad rounded nose and full lips. Black hair combed straight back into a low simple bun, no head covering. A plain white cotton kebaya with a V-shaped neckline and long narrow sleeves, closed with one small dark brooch. A narrow plain moss-green cotton selendang over her left shoulder. A wrapped ankle-length brown batik kain in the small kawung pattern: a repeating grid of four overlapping oval petals in cream on brown. Plain dark slippers. Tiny gold stud earrings, no other jewelry. She leans slightly forward, quick and attentive, a pen never far from her hand.
+Siti Sukaptinah Muda, the same Javanese woman at 20 years old in Yogyakarta in 1928, a young teacher and secretary of the first women's congress. Medium height, slimmer than in later years, medium-brown skin; a youthful broad oval face with a high wide forehead, soft cheeks, thin arched black eyebrows set wide apart, bright dark eyes, a broad rounded nose and full lips. One small flat dark mole on her right cheek, between the right nostril and the right corner of her mouth (on the left side of the image when she faces the viewer). Black hair combed straight back into a low simple bun, no head covering. A plain white cotton kebaya with a V-shaped neckline and long narrow sleeves, closed with one small dark brooch. A narrow plain moss-green cotton selendang over her left shoulder. A wrapped ankle-length brown batik kain in the small kawung pattern: a repeating grid of four overlapping oval petals in cream on brown. Plain dark slippers. Tiny gold stud earrings, no other jewelry. She leans slightly forward, quick and attentive, a pen never far from her hand.
 ```
 
 **Deskripsi tokoh baku: Emma Poeradiredja** (disalin persis ke lembar karakter)
@@ -157,33 +157,33 @@ Buat empat lembar karakter lebih dulu, dimulai dari Siti Sukaptinah, lalu Siti S
 
 ```
 Character reference sheet of Siti Sukaptinah.
-Siti Sukaptinah, a 30-year-old Javanese woman from Yogyakarta in 1938, chairwoman of a women's organisation. Medium height, sturdy and upright, medium-brown skin; a broad oval face with a high wide forehead, full cheeks, thin arched black eyebrows set wide apart, steady dark eyes, a broad rounded nose and full lips. Black hair combed straight back from the forehead into a low smooth bun. A plain cream cotton kebaya with a simple V-shaped neckline, long narrow sleeves and a hem at the hips, closed at the chest with one small plain gold brooch. A wrapped ankle-length batik kain in the truntum pattern: tiny star-shaped blossoms scattered evenly on a deep indigo-brown ground. Plain dark closed-toe slippers. Small gold stud earrings, no other jewelry. She holds her chin level and keeps her hands close to the paper she carries, composed even when nervous.
+Siti Sukaptinah, a 30-year-old Javanese woman from Yogyakarta in 1938, chairwoman of a women's organisation. Medium height, sturdy and upright, medium-brown skin; a broad oval face with a high wide forehead, full cheeks, thin arched black eyebrows set wide apart, steady dark eyes, a broad rounded nose and full lips. One small flat dark mole on her right cheek, between the right nostril and the right corner of her mouth (on the left side of the image when she faces the viewer). Black hair combed straight back from the forehead into a low smooth bun. A plain cream cotton kebaya with a simple V-shaped neckline, long narrow sleeves and a hem at the hips, closed at the chest with one small plain gold brooch. A wrapped ankle-length batik kain in the truntum pattern: tiny star-shaped blossoms scattered evenly on a deep indigo-brown ground. Plain dark closed-toe slippers. Small gold stud earrings, no other jewelry. She holds her chin level and keeps her hands close to the paper she carries, composed even when nervous.
 Full-body front, side and back views in a relaxed natural standing pose, one three-quarter portrait of her face, one detail panel of the kain pattern and brooch, and one first-person panel showing only her hands and forearms as she would see them herself. Her hands: medium-brown hands of a 30-year-old Javanese woman, smooth skin, short clean nails, a faint ink stain on the right middle finger, long narrow cream cotton kebaya sleeves ending neatly at the wrists, no rings or bracelets. Plain light background.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate dress of an educated Javanese woman in 1938.
-Use the uploaded photograph only as a reference for her face shape, forehead, brows, nose and hairstyle, not for the pose or photographic style; draw her about sixteen years younger than in the photograph.
+Use the uploaded photograph only as a reference for her face shape, forehead, brows, nose, cheek mole and hairstyle, not for the pose or photographic style; draw her about sixteen years younger than in the photograph.
 Avoid parang batik motif, head veil, eyeglasses, floral lace trimming, heavy makeup, labels, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-Foto rujukan: [Njonja Sunarjo Mangunpuspito, Kami Perkenalkan (1954)](https://commons.wikimedia.org/wiki/File:Njonja_Sunarjo_Mangunpuspito,_Kami_Perkenalkan_%281954%29,_p141.jpg); domain publik di Indonesia (terbitan pemerintah); bentuk wajah, dahi, alis, hidung, dan rambut (usia 46, dibuat lebih muda)
+Foto rujukan: [Njonja Sunarjo Mangunpuspito, Kami Perkenalkan (1954)](https://commons.wikimedia.org/wiki/File:Njonja_Sunarjo_Mangunpuspito,_Kami_Perkenalkan_%281954%29,_p141.jpg); domain publik di Indonesia (terbitan pemerintah); bentuk wajah, dahi, alis, hidung, tahi lalat pipi kanan, dan rambut (usia 46, dibuat lebih muda)
 
 **Lembar karakter: Siti Sukaptinah Muda**
 
 ```
 Character reference sheet of Siti Sukaptinah Muda.
-Siti Sukaptinah Muda, the same Javanese woman at 20 years old in Yogyakarta in 1928, a young teacher and secretary of the first women's congress. Medium height, slimmer than in later years, medium-brown skin; a youthful broad oval face with a high wide forehead, soft cheeks, thin arched black eyebrows set wide apart, bright dark eyes, a broad rounded nose and full lips. Black hair combed straight back into a low simple bun, no head covering. A plain white cotton kebaya with a V-shaped neckline and long narrow sleeves, closed with one small dark brooch. A narrow plain moss-green cotton selendang over her left shoulder. A wrapped ankle-length brown batik kain in the small kawung pattern: a repeating grid of four overlapping oval petals in cream on brown. Plain dark slippers. Tiny gold stud earrings, no other jewelry. She leans slightly forward, quick and attentive, a pen never far from her hand.
+Siti Sukaptinah Muda, the same Javanese woman at 20 years old in Yogyakarta in 1928, a young teacher and secretary of the first women's congress. Medium height, slimmer than in later years, medium-brown skin; a youthful broad oval face with a high wide forehead, soft cheeks, thin arched black eyebrows set wide apart, bright dark eyes, a broad rounded nose and full lips. One small flat dark mole on her right cheek, between the right nostril and the right corner of her mouth (on the left side of the image when she faces the viewer). Black hair combed straight back into a low simple bun, no head covering. A plain white cotton kebaya with a V-shaped neckline and long narrow sleeves, closed with one small dark brooch. A narrow plain moss-green cotton selendang over her left shoulder. A wrapped ankle-length brown batik kain in the small kawung pattern: a repeating grid of four overlapping oval petals in cream on brown. Plain dark slippers. Tiny gold stud earrings, no other jewelry. She leans slightly forward, quick and attentive, a pen never far from her hand.
 Full-body front, side and back views in a relaxed natural standing pose, one three-quarter portrait of her face, one detail panel of the kain pattern and brooch, and one first-person panel showing only her hands and forearms as she would see them herself. Her hands: slender medium-brown hands of a 20-year-old Javanese woman, smooth skin, short clean nails, a fresh ink stain on the right middle finger, long narrow white cotton kebaya sleeves ending neatly at the wrists, no rings or bracelets. Plain light background.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate dress of an educated Javanese woman in 1928.
-Use the uploaded photographs and the Siti Sukaptinah reference image only as a reference for her face shape, brows, nose, hairstyle and light kebaya, not for the pose or photographic style; draw her as a twenty-year-old.
+Use the uploaded photographs and the Siti Sukaptinah reference image only as a reference for her face shape, brows, nose, cheek mole, hairstyle and light kebaya, not for the pose or photographic style; draw her as a twenty-year-old.
 Avoid parang batik motif, head veil, eyeglasses, floral lace trimming, heavy makeup, labels, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-Foto rujukan: [Njonja Sunarjo Mangunpuspito, Kami Perkenalkan (1954)](https://commons.wikimedia.org/wiki/File:Njonja_Sunarjo_Mangunpuspito,_Kami_Perkenalkan_%281954%29,_p141.jpg); domain publik di Indonesia (terbitan pemerintah); bentuk wajah, dahi, alis, hidung, dan rambut (usia 46, dibuat lebih muda)
+Foto rujukan: [Njonja Sunarjo Mangunpuspito, Kami Perkenalkan (1954)](https://commons.wikimedia.org/wiki/File:Njonja_Sunarjo_Mangunpuspito,_Kami_Perkenalkan_%281954%29,_p141.jpg); domain publik di Indonesia (terbitan pemerintah); bentuk wajah, dahi, alis, hidung, tahi lalat pipi kanan, dan rambut (usia 46, dibuat lebih muda)
 Foto rujukan: [Congres Perempoean Indonesia (1928)](https://commons.wikimedia.org/wiki/File:Congres_Perempoean_Indonesia_%281928%29.jpg); domain publik (pembuat anonim, 1928); kebaya terang dan sanggul rendah tanpa kerudung. Sukaptinah diperkirakan orang ketiga dari kiri di gambar
 
 **Lembar karakter: Emma Poeradiredja**
@@ -727,6 +727,7 @@ Singkatan sumber: **BP** = Buku Peringatan 30 Tahun Kesatuan Pergerakan Wanita I
 | Tokoh | Unsur | Pilihan di prompt | Dasar dan sumber | Status |
 | --- | --- | --- | --- | --- |
 | Siti Sukaptinah | Wajah dan rambut | Dahi tinggi lebar, alis tipis melengkung, hidung lebar, rambut disisir ke belakang | [Potret 1954](https://commons.wikimedia.org/wiki/File:Njonja_Sunarjo_Mangunpuspito,_Kami_Perkenalkan_%281954%29,_p141.jpg), dibuat lebih muda | Terverifikasi untuk 1954, Tafsir untuk 1928 dan 1938 |
+| Siti Sukaptinah dan Siti Sukaptinah Muda | Tahi lalat kecil di pipi kanan | Satu titik gelap di antara cuping hidung kanan dan sudut bibir kanan | Bintik di [potret 1954](https://commons.wikimedia.org/wiki/File:Njonja_Sunarjo_Mangunpuspito,_Kami_Perkenalkan_%281954%29,_p141.jpg); tidak terlihat di potret masa tua yang buram dan foto 1928 yang terlalu kecil, jadi noda cetak masih mungkin | Tafsir |
 | Siti Sukaptinah | Kebaya polos terang berleher V | Krem (1938), putih (1928) | Potret 1954; kebaya terang di [foto panitia 1928](https://commons.wikimedia.org/wiki/File:Congres_Perempoean_Indonesia_%281928%29.jpg) | Terverifikasi bentuknya, warna Tafsir |
 | Siti Sukaptinah Muda | Tanpa kerudung | Sanggul rendah terbuka | Foto panitia 1928. Keterangannya menulis "dari kanan ke kiri", tetapi letak dua perempuan berkerudung dari Aisyiyah hanya cocok bila dibaca dari kiri gambar, jadi Sukaptinah diperkirakan orang ketiga dari kiri | Tafsir |
 | Siti Sukaptinah | Kain batik | Truntum (1938), kawung kecil (1928) | Batik klasik Yogyakarta; motif kainnya tidak tercatat | Tafsir |
@@ -755,10 +756,17 @@ Singkatan sumber: **BP** = Buku Peringatan 30 Tahun Kesatuan Pergerakan Wanita I
 
 Checklist:
 - [ ] Sukaptinah muda dan dewasa terbaca sebagai orang yang sama; keduanya tidak berkacamata
+- [ ] Tahi lalat Sukaptinah selalu di pipi kanannya (sebelah kiri gambar bila menghadap penonton), tidak tercermin atau berpindah
 - [ ] Kebaya krem hanya dipakai Sukaptinah di Bandung
 - [ ] Tidak ada motif parang, mikrofon, atau bendera di adegan sebelum 1945
 - [ ] Notulen, catatan, dan berkas tanpa tulisan terbaca
 - [ ] Durasi akhir 3:00 atau kurang, termasuk kartu judul dan kartu Ulikan
+
+### Riwayat revisi
+
+| Versi | Tanggal | Perubahan | Dampak ke produksi |
+| --- | --- | --- | --- |
+| v2 | 2026-12-22 | Tahi lalat kecil di pipi kanan ditambahkan ke deskripsi baku dan lembar Siti Sukaptinah serta Siti Sukaptinah Muda | Belum ada aset, tidak ada yang dibuat ulang |
 
 ## Sumber
 
