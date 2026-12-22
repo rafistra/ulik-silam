@@ -4,7 +4,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Dialog } from '@base-ui/react/dialog';
 import { Marked } from 'marked';
 import { useData, kirim, dengar, toast, toastTulis, toastGalat } from '../data.jsx';
-import { DialogKonfirmasi, Pisah } from '../ui.jsx';
+import { DialogKonfirmasi, Pisah, Pengalih, TombolTutup } from '../ui.jsx';
 import { ubahKueri } from '../rute.jsx';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -134,11 +134,9 @@ export default function PanelAgen({ jenis, slug, tugasAwal = null, jalankanAwal 
           <div className="kepala-agen">
             <div className="baris-judul-proyek">
               <Dialog.Title render={<h2 />} className="judul-agen">
-                <span aria-hidden="true">✦</span> Agen
+                Agen
               </Dialog.Title>
-              <button type="button" className="tombol-ikon" aria-label="Tutup panel agen" onClick={mintaTutup}>
-                ✕
-              </button>
+              <TombolTutup label="Tutup panel agen" onClick={mintaTutup} />
             </div>
             {ktx && (
               <div className="baris-label">
@@ -148,18 +146,17 @@ export default function PanelAgen({ jenis, slug, tugasAwal = null, jalankanAwal 
                 {ktx.skill && <span className="pil-tahap">{ktx.skill}</span>}
               </div>
             )}
-            <fieldset className="pilih-izin" disabled={berjalan}>
-              <legend className="sr-only">Izin agen</legend>
-              {[
+            <Pengalih
+              label="Izin agen"
+              pilihan={[
                 ['baca', 'Baca-saja'],
                 ['usul', 'Boleh mengusulkan perubahan'],
-              ].map(([id, label]) => (
-                <label key={id} className={izin === id ? 'aktif' : ''}>
-                  <input type="radio" name="izin-agen" value={id} checked={izin === id} onChange={() => setIzin(id)} />
-                  {label}
-                </label>
-              ))}
-            </fieldset>
+              ]}
+              nilai={izin}
+              onPilih={setIzin}
+              disabled={berjalan}
+              penuh
+            />
             <p className="kecil redup">{KET_IZIN[izin]}</p>
           </div>
 

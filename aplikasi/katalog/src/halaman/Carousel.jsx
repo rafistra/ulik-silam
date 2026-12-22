@@ -4,7 +4,7 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { markdownKeHtml } from '../markdown.js';
 import { Salin, tanggal, kirim, toast, useRender, ProgresRender } from '../komponen.jsx';
 import { Slide as SlideBersama, ZonaAman, PLATFORM } from '../../../../paket/carousel/src/Slide.jsx';
-import { Pisah, selaPisah } from '../ui.jsx';
+import { Pisah, selaPisah, Pengalih, Kosong } from '../ui.jsx';
 
 const TAB = [
   ['ringkasan', 'Ringkasan'],
@@ -58,13 +58,9 @@ export default function KonsepCarousel({ slug, tab: tabMasuk, data, info, muatUl
               </a>
             ))}
           </div>
-          <div className="baris-chip" role="group" aria-label="Platform">
-            {Object.entries(PLATFORM).map(([id, p]) => (
-              <button key={id} type="button" className={pl === id ? 'utama' : ''} aria-pressed={pl === id} onClick={() => setPl(id)}>
-                {p.nama}
-              </button>
-            ))}
-            <button type="button" aria-pressed={zona} onClick={() => setZona(!zona)}>
+          <div className="baris-tombol">
+            <Pengalih label="Platform" pilihan={Object.entries(PLATFORM).map(([id, p]) => [id, p.nama])} nilai={pl} onPilih={setPl} />
+            <button type="button" className="sakelar" aria-pressed={zona} onClick={() => setZona(!zona)}>
               Zona aman
             </button>
           </div>
@@ -117,9 +113,9 @@ export default function KonsepCarousel({ slug, tab: tabMasuk, data, info, muatUl
         </aside>
 
         <section>
-          <div className="panel" style={{ paddingTop: 0 }}>
-            {!c && <p className="kosong">CAROUSEL.md belum ada untuk proyek ini.</p>}
-            {c?.galat && <p className="kosong">Gagal mengurai CAROUSEL.md: {c.galat}</p>}
+          <div className="panel">
+            {!c && <Kosong judul="CAROUSEL.md belum ada" keterangan="Tulis konsepnya dengan skill carousel; isinya muncul di sini." />}
+            {c?.galat && <Kosong judul="CAROUSEL.md gagal dibaca" keterangan={c.galat} />}
             {c && !c.galat && t === 'ringkasan' && <RingkasanCarousel data={data} />}
             {c && !c.galat && t === 'slide' && <DaftarSlide c={c} aset={data.aset} aktif={aktif} pilih={setAktif} />}
             {c && !c.galat && t === 'prompt' && <Prompt c={c} aset={data.aset} pilih={setAktif} />}
@@ -247,7 +243,7 @@ function Kata({ n, batas }) {
 
 function DaftarSlide({ c, aset, aktif, pilih }) {
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+    <div className="tumpuk sedang">
       {c.slide.map((s) => {
         const a = aset.slide[s.nomor] || {};
         return (
@@ -266,7 +262,7 @@ function DaftarSlide({ c, aset, aktif, pilih }) {
                 {dua(s.nomor)}
               </button>
               <span className="pil">{s.jenis}</span>
-              <h3 style={{ fontSize: 17 }}>{s.nama || s.judul || <span className="redup">tanpa judul</span>}</h3>
+              <h3 className="judul-kartu">{s.nama || s.judul || <span className="redup">tanpa judul</span>}</h3>
               <span className="kecil" style={{ marginLeft: 'auto' }}>
                 {s.kata.judul > 0 && (
                   <>
@@ -322,7 +318,7 @@ function DaftarSlide({ c, aset, aktif, pilih }) {
 // ---------- Prompt ----------
 function Prompt({ c, aset, pilih }) {
   const { lembar, ilustrasi } = c.prompt;
-  if (!lembar.length && !ilustrasi.length) return <p className="kosong">Belum ada prompt ilustrasi baru.</p>;
+  if (!lembar.length && !ilustrasi.length) return <Kosong judul="Belum ada prompt ilustrasi baru" keterangan="Prompt diambil dari CAROUSEL.md." />;
   return (
     <>
       {c.flow.length > 0 && (
@@ -399,14 +395,14 @@ function Ulikan({ c, hanyaKartu = false }) {
           <p className="redup kecil">{c.ulikan.kata} kata</p>
         </div>
       ) : (
-        <p className="kosong">Kartu Ulikan belum diisi.</p>
+        <Kosong judul="Kartu Ulikan belum diisi" keterangan="Isinya diambil dari CAROUSEL.md." />
       )}
       {!hanyaKartu && c.caption.map((x) => (
         <div key={x.platform} className="blok">
           <h2 className="label">{x.platform}</h2>
           {x.judul && (
-            <div style={{ display: 'flex', gap: 10, alignItems: 'center', flexWrap: 'wrap' }}>
-              <p style={{ fontFamily: 'var(--serif)', fontSize: 22, fontWeight: 600 }}>{x.judul}</p>
+            <div className="baris-tombol">
+              <p className="judul-kartu">{x.judul}</p>
               <Salin teks={x.judul} label="Salin judul" />
             </div>
           )}
@@ -464,7 +460,7 @@ function Verifikasi({ data }) {
           </div>
         ))}
       </div>
-      {data.catatanGenre ? <div className="blok md" dangerouslySetInnerHTML={{ __html: markdownKeHtml(data.catatanGenre) }} /> : <p className="kosong">Bagian Catatan genre tidak ada.</p>}
+      {data.catatanGenre ? <div className="blok md" dangerouslySetInnerHTML={{ __html: markdownKeHtml(data.catatanGenre) }} /> : <Kosong judul="Catatan genre belum ada" keterangan="Bagian Catatan genre diambil dari CAROUSEL.md." />}
       {data.sumberMd && (
         <div className="blok md">
           <h2 className="label">Sumber</h2>
@@ -479,7 +475,7 @@ function Verifikasi({ data }) {
 function Aset({ c, aset, pilih }) {
   const k = aset.kelengkapan;
   const batang = (nama, { ada, total }) => (
-    <div key={nama} style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+    <div key={nama} className="tumpuk">
       <p className="kecil">
         <b>{nama}</b> <span className={ada === total ? 'status-ada' : 'status-kurang'}>{ada} / {total}</span>
       </p>
@@ -599,7 +595,7 @@ function Render({ c, aset, pilih, setMode, slug }) {
     <>
       <div className="blok">
         <h2 className="label">Render carousel</h2>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+        <div className="baris-tombol">
           <button type="button" className="utama" disabled={jalan || !siap.ok} onClick={() => mulai('carousel')}>
             Render final
           </button>

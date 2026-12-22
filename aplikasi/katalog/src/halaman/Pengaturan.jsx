@@ -56,7 +56,7 @@ export default function Pengaturan() {
           </select>
         </label>
         <div className="wadah-tabel">
-          <table className="tabel-proyek">
+          <table className="tabel tabel-proyek">
             <thead>
               <tr>
                 <th scope="col">Kanal</th>

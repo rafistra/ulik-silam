@@ -11,7 +11,7 @@ export function useSfxPustaka(slug) {
 /** Tombol buka/tutup di kolom Berkas, dengan jumlah kartu yang cocok. */
 export function TombolSfxPustaka({ jumlah, buka, onUbah }) {
   return (
-    <button type="button" className={buka ? 'utama' : ''} onClick={onUbah} title="Lihat SFX pustaka yang mirip">
+    <button type="button" className={buka ? 'kecil utama' : 'kecil'} onClick={onUbah} title="Lihat SFX pustaka yang mirip">
       Pustaka{jumlah ? ` (${jumlah})` : ''}
     </button>
   );

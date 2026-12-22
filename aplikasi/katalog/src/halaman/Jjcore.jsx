@@ -73,8 +73,8 @@ function PilihSuara({ data, onTutup }) {
           </label>
           <input id="cari-suara" type="search" placeholder="Cari nama, aksen, atau sifat suara…" value={cari} onChange={(e) => setCari(e.target.value)} />
           {hasil?.model?.length > 0 && (
-            <label className="kecil">
-              Model{' '}
+            <label>
+              <span>Model</span>
               <select value={model} onChange={(e) => setModel(e.target.value)}>
                 <option value="">Dari konsep ({data.konsep?.suara?.model || 'bawaan jjcore'})</option>
                 {hasil.model.map((x) => (
@@ -165,7 +165,7 @@ export function TombolJjcore({ data, status, jenis, nomor, label = 'Buat dengan 
   const ditimpa = p?.berkas.filter((b) => b.ada) || [];
   return (
     <>
-      <button type="button" className="kecil" disabled={sibuk || jalan || tanpaSuara || !!nonaktif} title={tanpaSuara ? 'Pilih voice jjcore dulu' : nonaktif || undefined} onClick={minta}>
+      <button type="button" className={jenis === 'musik' ? '' : 'kecil'} disabled={sibuk || jalan || tanpaSuara || !!nonaktif} title={tanpaSuara ? 'Pilih voice jjcore dulu' : nonaktif || undefined} onClick={minta}>
         {jalan ? 'Sedang dibuat…' : sibuk && !p ? 'Menghitung…' : label}
       </button>
       {p && (

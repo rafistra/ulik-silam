@@ -3,7 +3,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useData } from '../data.jsx';
 import { useKanal, cocokKanal, DaftarTaksonomi, LencanaKanal, cariNilaiTaksonomi } from '../kanal.jsx';
 import { Tautan, pergi, useLokasi, ubahKueri } from '../rute.jsx';
-import { TAHAP, BATAS_SLOT, idTahap, tahapDariId, diSlot, waktuRelatif, tanggalLengkap, ribuan, usePindahTahap, MenuPindahTahap, KotakGalat, Kosong, Kerangka, Pisah } from '../ui.jsx';
+import { Pengalih, TAHAP, BATAS_SLOT, idTahap, tahapDariId, diSlot, waktuRelatif, tanggalLengkap, ribuan, usePindahTahap, MenuPindahTahap, KotakGalat, Kosong, Kerangka, Pisah } from '../ui.jsx';
 import { urutAntrean } from './Beranda.jsx';
 
 const SIMPAN = 'katalog-proyek';
@@ -107,13 +107,7 @@ export default function Proyek() {
         <h1>
           Proyek <span className="redup jumlah-judul">{milik.length}</span>
         </h1>
-        <div role="radiogroup" aria-label="Tampilan" className="pengalih">
-          {TAMPILAN.map(([id, nama]) => (
-            <button key={id} type="button" role="radio" aria-checked={tampilan === id} className={tampilan === id ? 'aktif' : ''} onClick={() => ubahKueri({ tampilan: id === 'tabel' ? null : id })}>
-              {nama}
-            </button>
-          ))}
-        </div>
+        <Pengalih label="Tampilan" pilihan={TAMPILAN} nilai={tampilan} onPilih={(id) => ubahKueri({ tampilan: id === 'tabel' ? null : id })} />
         <Tautan href="/proyek/baru" className="tombol utama">
           Ide baru
         </Tautan>

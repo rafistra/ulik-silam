@@ -4,7 +4,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
 import { useKanal, cocokKanal } from '../kanal.jsx';
 import { Tautan, useLokasi, ubahKueri } from '../rute.jsx';
-import { TombolSalin, DialogKonfirmasi, KotakGalat, Kosong, Kerangka, Pisah, selaPisah } from '../ui.jsx';
+import { TombolSalin, TombolTutup, Pengalih, DialogKonfirmasi, KotakGalat, Kosong, Kerangka, Pisah, selaPisah } from '../ui.jsx';
 
 const JENIS = [
   ['tokoh', 'Tokoh'],
@@ -57,6 +57,43 @@ export default function Pustaka() {
   const terpilih = kartuId ? data.find((a) => a.jenis === jenis && a.id === kartuId) : null;
   const namaJenis = JENIS.find(([j]) => j === jenis)[1];
 
+  // Kartu bergambar dikelompokkan lebih dulu supaya kartu pendek tidak meregang setinggi gambar di barisnya.
+  const bergambar = hasil.filter(gambar);
+  const tanpaGambar = hasil.filter((a) => !gambar(a));
+  const kartu = (a) => {
+    const g = gambar(a);
+    // Lencana kanal hanya berguna saat semua kanal tampil; di satu kanal isinya selalu sama.
+    const kanal = aktif === 'semua' ? kanalKartu(a) : [];
+    return (
+      <button key={a.id} type="button" className={`kartu-pustaka${g ? '' : ' tanpa-gambar'}${terpilih?.id === a.id ? ' aktif' : ''}`} aria-pressed={terpilih?.id === a.id} onClick={() => ubahKueri({ kartu: terpilih?.id === a.id ? null : a.id }, { ganti: false })}>
+        {g ? (
+          <span className="sampul-pustaka">
+            <img src={g.url} alt="" loading="lazy" />
+          </span>
+        ) : (
+          <span className="ikon-pustaka" aria-hidden="true">
+            {IKON[a.jenis] || '•'}
+          </span>
+        )}
+        <span className="badan-pustaka">
+          <b className="nama-pustaka">{a.judul || a.id}</b>
+          <span className="meta-pustaka">
+            <span className={`pil-status ${a.status}`}>{a.status}</span>
+            <span className="redup">{(a.dipakai_di || []).length} proyek</span>
+          </span>
+          {kanal.length > 0 && (
+            <span className="baris-label">
+              {kanal.map((k) => (
+                <span key={k} className="lencana-kanal">
+                  {cariKanal(k)?.nama || k}
+                </span>
+              ))}
+            </span>
+          )}
+        </span>
+      </button>
+    );
+  };
   return (
     <div className={terpilih ? 'pustaka dengan-panel' : 'pustaka'}>
       <div className="kolom-pustaka">
@@ -80,13 +117,7 @@ export default function Pustaka() {
           })}
         </nav>
         <div className="bilah-saringan">
-          <div className="pengalih" role="radiogroup" aria-label="Status">
-            {STATUS.map(([id, label]) => (
-              <button key={id} type="button" role="radio" aria-checked={status === id} className={status === id ? 'aktif' : ''} onClick={() => ubahKueri({ status: id, kartu: null })}>
-                {label}
-              </button>
-            ))}
-          </div>
+          <Pengalih label="Status" pilihan={STATUS} nilai={status} onPilih={(id) => ubahKueri({ status: id, kartu: null })} />
           <label className="sr-only" htmlFor="cari-pustaka">
             Cari pustaka
           </label>
@@ -96,42 +127,15 @@ export default function Pustaka() {
         {!hasil.length ? (
           <Kosong judul={kueri.get('cari') || status ? 'Tidak ada kartu yang cocok' : `Belum ada kartu ${namaJenis.toLowerCase()}`} />
         ) : (
-          <div className="kisi-kartu kisi-pustaka-baru">
-            {hasil.map((a) => {
-              const g = gambar(a);
-              // Lencana kanal hanya berguna saat semua kanal tampil; di satu kanal isinya selalu sama.
-              const kanal = aktif === 'semua' ? kanalKartu(a) : [];
-              return (
-                <button key={a.id} type="button" className={`kartu-pustaka${g ? '' : ' tanpa-gambar'}${terpilih?.id === a.id ? ' aktif' : ''}`} aria-pressed={terpilih?.id === a.id} onClick={() => ubahKueri({ kartu: terpilih?.id === a.id ? null : a.id }, { ganti: false })}>
-                  {g ? (
-                    <span className="sampul-pustaka">
-                      <img src={g.url} alt="" loading="lazy" />
-                    </span>
-                  ) : (
-                    <span className="ikon-pustaka" aria-hidden="true">
-                      {IKON[a.jenis] || '•'}
-                    </span>
-                  )}
-                  <span className="badan-pustaka">
-                    <b className="nama-pustaka">{a.judul || a.id}</b>
-                    <span className="meta-pustaka">
-                      <span className={`pil-status ${a.status}`}>{a.status}</span>
-                      <span className="redup">{(a.dipakai_di || []).length} proyek</span>
-                    </span>
-                    {kanal.length > 0 && (
-                      <span className="baris-label">
-                        {kanal.map((k) => (
-                          <span key={k} className="lencana-kanal">
-                            {cariKanal(k)?.nama || k}
-                          </span>
-                        ))}
-                      </span>
-                    )}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
+          <>
+            {bergambar.length > 0 && <div className="kisi-kartu kisi-pustaka-baru bergambar">{bergambar.map(kartu)}</div>}
+            {bergambar.length > 0 && tanpaGambar.length > 0 && (
+              <h2 className="judul-seksi">
+                Tanpa gambar di komputer ini <span className="redup">({tanpaGambar.length})</span>
+              </h2>
+            )}
+            {tanpaGambar.length > 0 && <div className="kisi-kartu kisi-pustaka-baru">{tanpaGambar.map(kartu)}</div>}
+          </>
         )}
       </div>
       {terpilih && <PanelKartu a={terpilih} peta={peta} asetDir={info?.asetDir} onTutup={() => ubahKueri({ kartu: null }, { ganti: false })} muatUlang={muatUlang} />}
@@ -171,9 +175,7 @@ function PanelKartu({ a, peta, asetDir, onTutup, muatUlang }) {
     <aside className="panel-pustaka" aria-label={`Detail ${a.judul || a.id}`}>
       <div className="baris-judul-proyek">
         <h2 className="h3">{a.judul || a.id}</h2>
-        <button type="button" className="tombol-ikon" aria-label="Tutup detail kartu" onClick={onTutup}>
-          ✕
-        </button>
+        <TombolTutup label="Tutup detail kartu" onClick={onTutup} />
       </div>
       {gagal && <KotakGalat pesan={`Status tidak tersimpan: ${gagal}`} />}
       {g && <img className="gbr-pustaka" src={g.url} alt={a.judul || a.id} />}

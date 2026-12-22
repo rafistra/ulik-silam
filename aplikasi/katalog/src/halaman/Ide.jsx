@@ -429,10 +429,12 @@ export default function BuatProyek() {
   const id = kueri.get('ide');
   return (
     <>
-      <nav aria-label="Remah" className="remah kecil">
-        <Tautan href="/proyek">Proyek</Tautan> <span aria-hidden="true">›</span> <span>Ide baru</span>
-      </nav>
-      <h1>Ide baru</h1>
+      <header className="kepala-proyek">
+        <nav aria-label="Remah" className="remah kecil">
+          <Tautan href="/proyek">Proyek</Tautan> <span aria-hidden="true">›</span> <span>Ide baru</span>
+        </nav>
+        <h1>Ide baru</h1>
+      </header>
       {id ? <DrafProyek key={id} id={id} /> : <MulaiIde jenis="proyek" />}
     </>
   );

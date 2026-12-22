@@ -236,6 +236,30 @@ export function Pegangan({ aktif = true }) {
   );
 }
 
+/** Tombol tutup panel dan pemberitahuan. */
+export function TombolTutup({ label = 'Tutup', onClick }) {
+  return (
+    <button type="button" className="tombol-ikon tombol-tutup" aria-label={label} onClick={onClick}>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </svg>
+    </button>
+  );
+}
+
+/** Pilihan satu dari beberapa: `pilihan` = [[id, label, title?], ...]. */
+export function Pengalih({ label, labelledby, pilihan, nilai, onPilih, penuh = false, disabled = false }) {
+  return (
+    <div role="radiogroup" aria-label={label} aria-labelledby={labelledby} className={`pengalih${penuh ? ' penuh' : ''}`}>
+      {pilihan.map(([id, nama, title]) => (
+        <button key={id} type="button" role="radio" aria-checked={nilai === id} title={title} disabled={disabled} className={nilai === id ? 'aktif' : ''} onClick={() => onPilih(id)}>
+          {nama}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 /** Muat, kosong, galat baku (§2.4). */
 export function KotakGalat({ pesan, onCoba }) {
   return (

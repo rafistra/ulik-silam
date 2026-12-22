@@ -137,10 +137,12 @@ function BuatSeri() {
   if (!dari && !idIde && !manual)
     return (
       <>
-        <nav aria-label="Remah" className="remah kecil">
-          <Tautan href="/seri">Seri</Tautan> <span aria-hidden="true">›</span> <span>Buat seri</span>
-        </nav>
-        <h1>Buat seri</h1>
+        <header className="kepala-proyek">
+          <nav aria-label="Remah" className="remah kecil">
+            <Tautan href="/seri">Seri</Tautan> <span aria-hidden="true">›</span> <span>Buat seri</span>
+          </nav>
+          <h1>Buat seri</h1>
+        </header>
         <MulaiIde jenis="seri" onManual={() => setManual(true)} />
       </>
     );
@@ -336,10 +338,12 @@ function FormSeri({ dari, idIde }) {
   );
   return (
     <>
-      <nav aria-label="Remah" className="remah kecil">
-        <Tautan href="/seri">Seri</Tautan> <span aria-hidden="true">›</span> <span>Buat seri</span>
-      </nav>
-      <h1>{g ? 'Jadikan seri' : 'Buat seri'}</h1>
+      <header className="kepala-proyek">
+        <nav aria-label="Remah" className="remah kecil">
+          <Tautan href="/seri">Seri</Tautan> <span aria-hidden="true">›</span> <span>Buat seri</span>
+        </nav>
+        <h1>{g ? 'Jadikan seri' : 'Buat seri'}</h1>
+      </header>
       {galatKirim && <KotakGalat pesan={galatKirim} />}
       <div className={idIde ? 'kisi-ide' : 'ringkasan-proyek'}>
         {idIde && (ide ? <ObrolanIde st={ide} /> : <p className="redup">Memuat draf…</p>)}

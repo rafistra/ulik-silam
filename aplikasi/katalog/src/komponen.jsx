@@ -37,7 +37,7 @@ export const IKON_JENIS = {
 export function JenisCerita({ nama }) {
   if (!nama) return null;
   return (
-    <span className="chip" style={{ color: WARNA_JENIS[nama] || 'var(--redup)' }}>
+    <span className="chip" style={{ color: WARNA_JENIS[nama] || 'var(--color-text-muted)' }}>
       {IKON_JENIS[nama] && (
         <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style={{ fill: 'none', stroke: 'currentColor', strokeWidth: 1.9, strokeLinecap: 'round', strokeLinejoin: 'round' }}>
           {IKON_JENIS[nama]}

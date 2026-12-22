@@ -399,10 +399,10 @@ function Catatan({ data }) {
   };
   return (
     <div className="blok">
-      <label htmlFor="catatan-proyek" className="label">
+      <h2 id="j-catatan-proyek" className="label">
         Catatan
-      </label>
-      <textarea id="catatan-proyek" value={isi} onChange={(e) => setIsi(e.target.value)} onBlur={simpan} rows={3} />
+      </h2>
+      <textarea aria-labelledby="j-catatan-proyek" value={isi} onChange={(e) => setIsi(e.target.value)} onBlur={simpan} rows={3} />
       <p className="kecil redup">Disimpan ke proyek.yaml saat fokus keluar.</p>
     </div>
   );
@@ -517,7 +517,7 @@ function Caption({ data }) {
           <section key={c.platform} className="blok" aria-label={c.platform}>
             <h2 className="label">{c.platform}</h2>
             <div>
-              <p className="judul-caption">{judul}</p>
+              <p className="judul-kartu">{judul}</p>
               <p className={`kecil ${bt.judul && judul.length > bt.judul ? 'teks-bahaya' : 'redup'}`}>
                 {judul.length} karakter{bt.judul ? <><Pisah />batas {bt.judul}</> : ''}
                 {!c.judul ? <><Pisah />Judul diambil dari ringkasan</> : ''}

@@ -3,6 +3,7 @@ import React, { useEffect, useRef } from 'react';
 import { useToast, tutupToast, useKoneksi, sambungUlang } from '../data.jsx';
 import { Tautan } from '../rute.jsx';
 import { useKanal } from '../kanal.jsx';
+import { TombolTutup } from '../ui.jsx';
 
 function SatuToast({ t }) {
   const timer = useRef(null);
@@ -26,9 +27,7 @@ function SatuToast({ t }) {
           </Tautan>
         )}
       </div>
-      <button type="button" className="tutup" aria-label="Tutup" onClick={() => tutupToast(t.id)}>
-        ×
-      </button>
+      <TombolTutup onClick={() => tutupToast(t.id)} />
     </div>
   );
 }

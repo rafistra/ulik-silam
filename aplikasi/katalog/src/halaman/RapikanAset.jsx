@@ -386,9 +386,9 @@ export default function RapikanAset({ slug, muatUlang, data }) {
     <section className="blok rp" aria-label="Rapikan folder aset">
       <audio ref={audioRef} onEnded={() => setMemutar(null)} />
       <div className="rp-kepala">
-        <div style={{ flex: '1 1 480px', display: 'flex', flexDirection: 'column', gap: 4 }}>
+        <div className="tumpuk rapat" style={{ flex: '1 1 480px' }}>
           <span className="label">Rapikan folder aset</span>
-          <h2 className="rp-judul">
+          <h2 className="judul-kartu">
             {r.berkas.length ? `${r.berkas.length} berkas belum bernama baku` : 'Semua berkas sudah bernama baku'}
           </h2>
           <p className="kecil redup">
@@ -455,7 +455,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
 
       {ilustrasi.length > 0 && (
         <div className="rp-bagian">
-          <h3 className="serif">
+          <h3 className="judul-seksi">
             ilustrasi/ <span className="kecil redup">{ilustrasi.length} berkas</span>
           </h3>
           <div className="rp-kisi">
@@ -481,7 +481,7 @@ export default function RapikanAset({ slug, muatUlang, data }) {
 
       {audio.length > 0 && (
         <div className="rp-bagian">
-          <h3 className="serif">
+          <h3 className="judul-seksi">
             narasi/, musik/, sfx/ <span className="kecil redup">{audio.length} berkas</span>
           </h3>
           <div className="rp-tabel">

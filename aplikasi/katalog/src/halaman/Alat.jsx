@@ -131,7 +131,7 @@ export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = 
   return (
     <article id={`alat-${alat.id}`} className={`blok kartu-alat${sorot ? ' sorot' : ''}`}>
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, alignItems: 'baseline' }}>
-        <h3 className="jdl-alat">{alat.judul}</h3>
+        <h3 className="judul-kartu">{alat.judul}</h3>
         {tugas && <span className={`pil ${tugas.status === 'gagal' ? 'bahaya' : tugas.status === 'jalan' ? 'pelita' : ''}`}>{{ jalan: 'Berjalan', selesai: 'Selesai', gagal: 'Gagal' }[tugas.status]}</span>}
       </div>
       <p className="kecil redup">{alat.keterangan}</p>
@@ -150,8 +150,8 @@ export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = 
         }}
       >
         {alat.isian.filter((i) => !(slugTetap && i.jenis === 'proyek')).map((i) => (
-          <div key={i.nama} style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-            <label htmlFor={idIsian(i.nama)} className="kecil" style={{ fontWeight: 700 }}>
+          <div key={i.nama} className="tumpuk rapat">
+            <label htmlFor={idIsian(i.nama)} className="label-isian">
               {i.label}
               {i.opsional ? <span className="redup"> (opsional)</span> : null}
             </label>
@@ -192,7 +192,7 @@ export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = 
             )}
           </div>
         ))}
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+        <div className="baris-tombol">
           {alat.tulis ? (
             <>
               <button type="submit" disabled={tahan}>
@@ -212,7 +212,7 @@ export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = 
         {kurangBerkas && <p className="kecil redup">Isi minimal satu berkas ekspor.</p>}
       </form>}
       {tugas && (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+        <div className="tumpuk">
           {tugas.perintah && (
             <p className="kecil redup" style={{ wordBreak: 'break-all' }}>
               <code>{tugas.perintah}</code>

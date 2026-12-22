@@ -1,12 +1,12 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { markdownKeHtml } from '../markdown.js';
+import { markdownKeHtml, arahanKeHtml } from '../markdown.js';
 import { useData, useRender, kirim, toast, ProgresRender, Memuat, Salin, JenisCerita, JudulKataKunci, angka, tanggal } from '../komponen.jsx';
 import { Player } from '@remotion/player';
 import Pemutar from '../Pemutar.jsx';
 import KonsepCarousel from './Carousel.jsx';
 import RapikanAset from './RapikanAset.jsx';
 import AlatProyek from './AlatProyek.jsx';
-import { TombolSalin, Pisah, selaPisah } from '../ui.jsx';
+import { TombolSalin, Pisah, selaPisah, Pengalih, Kosong } from '../ui.jsx';
 import { useKanal } from '../kanal.jsx';
 import { Sampul, KANVAS, jepitPosisi, posisiSama, POSISI_BAWAAN, POTONG_TIKTOK, BATAS_SKALA } from '../../../../paket/video/src/pemutar';
 import { promptFlow, namaAsetFlow } from '../../../../paket/urai-konsep/flow.mjs';
@@ -51,11 +51,11 @@ function KonsepGabungan({ data, tab }) {
   const perintah = `npm run gabung -- ${data.slug}`;
   const judulDari = (s) => (semua || []).find((p) => p.slug === s)?.judul;
   return (
-    <div className="halaman-konsep" style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+    <div className="tumpuk lega">
       <div className="blok">
         <h2 className="label">Bagian yang digabung ({bagian.length})</h2>
         {bagian.length ? (
-          <ol style={{ margin: 0, paddingLeft: 22, display: 'flex', flexDirection: 'column', gap: 4 }}>
+          <ol className="tumpuk rapat" style={{ margin: 0, paddingLeft: 22 }}>
             {bagian.map((s) => (
               <li key={s}>
                 <a href={`/proyek/${s}`}>{judulDari(s) || s}</a> <span className="redup kecil">{s}</span>
@@ -69,7 +69,7 @@ function KonsepGabungan({ data, tab }) {
       <div className="blok">
         <h2 className="label">Render video</h2>
         <p className="kecil redup">Jalankan di terminal untuk menyiapkan paket dan merender video gabungan.</p>
-        <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
+        <div className="baris-tombol">
           <code>{perintah}</code>
           <Salin teks={perintah} label="Salin perintah" />
         </div>
@@ -107,7 +107,7 @@ function KonsepVideo({ slug, tab, data, info, muatUlang }) {
   };
   const gambarAktif = data.aset.adegan[aktif]?.ilustrasi || data.aset.sampul;
 
-  if (!k && tab !== 'render') return <p className="kosong">KONSEP.md belum ada untuk proyek ini.</p>;
+  if (!k && tab !== 'render') return <Kosong judul="KONSEP.md belum ada" keterangan="Tulis konsepnya dengan skill genre; isinya muncul di sini." />;
   const isi = (
     <>
       {tab === 'naskah' && <Naskah data={data} aktif={aktif} lompat={lompat} />}
@@ -183,7 +183,7 @@ function KonsepVideo({ slug, tab, data, info, muatUlang }) {
         </aside>
 
         <section>
-          <div className="panel" style={{ paddingTop: 0 }}>{isi}</div>
+          <div className="panel">{isi}</div>
         </section>
       </div>
     </>
@@ -401,7 +401,7 @@ function Naskah({ data, aktif, lompat }) {
       {data.petaKail?.length > 0 && <PetaKail kail={data.petaKail} adegan={k.adegan} lompat={lompat} />}
       {flow.adegan.length > 0 && <BlokFlow flow={flow} />}
       {Object.entries(perBabak).map(([b, daftar]) => (
-        <div key={b} style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+        <div key={b} className="tumpuk sedang">
           <h2 className="babak-judul">
             Babak {b}: {k.namaBabak[b]}
           </h2>
@@ -412,7 +412,7 @@ function Naskah({ data, aktif, lompat }) {
             return (
               <article key={a.nomor} className={`adegan${aktif === a.nomor ? ' aktif' : ''}`} onClick={() => lompat(a)}>
                 <div className="gbr">{il ? <MediaIlustrasi src={il} /> : 'Belum ada ilustrasi'}</div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 8, minWidth: 0 }}>
+                <div className="tumpuk">
                   <div className="baris-chip">
                     <button
                       type="button"
@@ -563,7 +563,7 @@ function BarisDialog({ d }) {
 
 // ---------- Lembar karakter ----------
 function Lembar({ data }) {
-  if (!data.lembar.length) return <p className="kosong">Tidak ada lembar karakter di konsep ini.</p>;
+  if (!data.lembar.length) return <Kosong judul="Tidak ada lembar karakter" keterangan="Konsep ini tidak memuat prompt lembar karakter." />;
   return data.lembar.map((l) => (
     <div key={l.nama} className="blok lembar">
       <div className="gbr">
@@ -577,8 +577,8 @@ function Lembar({ data }) {
           </span>
         )}
       </div>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 10, minWidth: 0 }}>
-        <h2 className="serif">{l.nama}</h2>
+      <div className="tumpuk sedang">
+        <h2 className="judul-seksi">{l.nama}</h2>
         <p className="kecil">
           Nama aset Flow: <code>{namaAsetFlow(l.nama)}</code> <Salin teks={namaAsetFlow(l.nama)} label="Salin nama" />
         </p>
@@ -586,7 +586,7 @@ function Lembar({ data }) {
           Berkas: <code>{l.berkas}</code> {l.gambar ? <span className="status-ada">ada</span> : <span className="status-kurang">belum ada</span>}
           {l.kartu && (
             <>
-              <Pisah />Pustaka: <a href={`/pustaka?jenis=tokoh&kartu=${l.kartu.id}`}>{l.kartu.id}</a> <span className="pil">{l.kartu.status}</span>
+              <Pisah />Pustaka: <a href={`/pustaka?jenis=tokoh&kartu=${l.kartu.id}`}>{l.kartu.id}</a> <span className={`pil-status ${l.kartu.status}`}>{l.kartu.status}</span>
             </>
           )}
         </p>
@@ -653,7 +653,7 @@ function Audio({ data }) {
         <p className="kecil">
           Model {s.model || '-'}<Pisah />Voice {s.voice || '-'}<Pisah />Stability {s.stability || '-'}
         </p>
-        {s.arahan && <p>{s.arahan}</p>}
+        {s.arahan && <div className="md" dangerouslySetInnerHTML={{ __html: arahanKeHtml(s.arahan) }} />}
       </div>
       {varianEpisode(kanal) && <DialogTokoh data={data} />}
       {Object.entries(k.namaBabak).map(([n, nama]) => (
@@ -672,7 +672,7 @@ function Audio({ data }) {
       <div className="blok">
         <h2 className="label">Musik (Suno)</h2>
         {k.cueMusik.map((c) => (
-          <div key={c.nomor} style={{ display: 'flex', flexDirection: 'column', gap: 6, paddingBottom: 12, borderBottom: '1px solid var(--garis)' }}>
+          <div key={c.nomor} className="tumpuk cue">
             <p>
               <b>
                 Cue {c.nomor}: {c.nama}
@@ -821,7 +821,7 @@ function Ulikan({ k }) {
       <p className={`kecil ${k.ulikan.kata > 15 ? 'teks-bahaya' : 'redup'}`}>{k.ulikan.kata} kata<Pisah />batas ±15</p>
     </div>
   ) : (
-    <p className="kosong">Kartu Ulikan belum diisi.</p>
+    <Kosong judul="Kartu Ulikan belum diisi" keterangan="Isinya diambil dari KONSEP.md." />
   );
 }
 
@@ -848,7 +848,7 @@ function KartuPenutup({ data, kanal }) {
           {kanal?.logo?.gelap && <img src={kanal.logo.gelap} alt="" width="48" height="48" className="pendar-mata" />}
         </div>
       ) : (
-        <p className="kosong">Kartu penutup belum diisi.</p>
+        <Kosong judul="Kartu penutup belum diisi" keterangan="Isinya diambil dari KONSEP.md." />
       )}
       {urutanSalah && (
         <p className="kecil status-kurang">
@@ -869,7 +869,7 @@ function Verifikasi({ data }) {
       {data.catatanGenre ? (
         <div className="blok md" dangerouslySetInnerHTML={{ __html: markdownKeHtml(data.catatanGenre) }} />
       ) : (
-        <p className="kosong">Bagian Catatan genre tidak ada.</p>
+        <Kosong judul="Catatan genre belum ada" keterangan="Bagian Catatan genre diambil dari KONSEP.md." />
       )}
       {data.sumberMd && (
         <div className="blok md">
@@ -944,11 +944,10 @@ function Aset({ data, info, lompat, muatUlang }) {
       </div>
       <AlatProyek data={data} />
       {!a.adaFolder ? (
-        <div className="kosong-baku">
-          <p className="h3">Folder aset belum dibuat</p>
+        <Kosong judul="Folder aset belum dibuat">
           <code className="kecil">{folder}</code>
           <TombolSalin teks={folder} label="Salin path" />
-        </div>
+        </Kosong>
       ) : (
         <RapikanAset slug={data.slug} data={data} muatUlang={muatUlang} />
       )}
@@ -1093,7 +1092,7 @@ function LayarSampul({ data, platform, posisi, onPosisi }) {
 function AturPosisi({ platform, posisi, onPosisi }) {
   return (
     <>
-      <label className="kecil" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+      <label className="baris-geser kecil">
         Zoom
         <input type="range" min={BATAS_SKALA[0]} max={BATAS_SKALA[1]} step={0.01} value={posisi.skala} onChange={(e) => onPosisi(jepitPosisi({ ...posisi, skala: +e.target.value }))} style={{ flex: 1 }} />
         <span style={{ minWidth: 40, textAlign: 'right' }}>{Math.round(posisi.skala * 100)}%</span>
@@ -1102,7 +1101,7 @@ function AturPosisi({ platform, posisi, onPosisi }) {
         Seret gambar untuk menggeser, gulir untuk zoom.
         {platform === 'tiktok' && ' Area gelap terpotong di grid profil TikTok (3:4).'}{' '}
         {!posisiSama(posisi, POSISI_BAWAAN) && (
-          <button type="button" onClick={() => onPosisi(POSISI_BAWAAN)} style={{ minHeight: 28, padding: '0 8px' }}>
+          <button type="button" onClick={() => onPosisi(POSISI_BAWAAN)} className="kecil">
             Kembalikan posisi
           </button>
         )}
@@ -1157,7 +1156,7 @@ function SampulGabungan({ data, bagian, judulDari }) {
         </p>
       )}
       {terakhir && (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 8, maxWidth: 220 }}>
+        <div className="tumpuk" style={{ maxWidth: 220 }}>
           <span className="label">Hasil terakhir</span>
           <img src={`${terakhir.url}?v=${encodeURIComponent(terakhir.tanggal)}`} alt="Sampul gabungan hasil render terakhir" style={{ width: '100%', borderRadius: 6 }} />
           <span className="redup kecil" style={{ wordBreak: 'break-all' }}>
@@ -1177,17 +1176,11 @@ function SampulGabungan({ data, bagian, judulDari }) {
   return (
     <div className="blok">
       <h2 className="label">Sampul TikTok</h2>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+      <div className="tumpuk">
         <span className="label" id="label-bagian-sampul">
           Ambil gambar dari
         </span>
-        <div className="sakelar-sampul" role="radiogroup" aria-labelledby="label-bagian-sampul">
-          {bagian.map((s, i) => (
-            <button key={s} type="button" role="radio" aria-checked={aktif === s} title={judulDari(s) || s} className={aktif === s ? 'aktif' : ''} onClick={() => setDipilih(s)}>
-              Bagian {i + 1}
-            </button>
-          ))}
-        </div>
+        <Pengalih labelledby="label-bagian-sampul" pilihan={bagian.map((s, i) => [s, `Bagian ${i + 1}`, judulDari(s) || s])} nilai={aktif} onPilih={setDipilih} penuh />
       </div>
       {d ? (
         <PilihSampulGabungan key={d.bagian} slug={data.slug} d={d} teks={{ ...d.teks, ...ketikan }} ubahTeks={(k, v) => setKetikan((x) => ({ ...x, [k]: v }))} sibuk={jalan} onRender={mulai}>
@@ -1216,22 +1209,22 @@ const proyekSampul = (proyek, bersih, adaLatar) => ({ ...proyek, judulSampul: be
 function TulisanSampul({ teks, bawaan, adaLatar, ubahTeks }) {
   const bersih = rapikanTeksSampul(teks, bawaan);
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+    <div className="tumpuk">
       <span className="label">Tulisan di sampul</span>
       {[['penanda', 'Penanda'], ...(adaLatar ? [['latar', 'Baris kecil']] : [])].map(([k, nama]) => (
-        <label key={k} className="kecil" style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-          {nama}
+        <label key={k} className="form-tegak">
+          <span>{nama}</span>
           <input type="text" value={teks[k]} maxLength={80} onChange={(e) => ubahTeks(k, e.target.value)} />
         </label>
       ))}
-      <label className="kecil" style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-        Judul
-        <textarea value={teks.judul} rows={2} maxLength={160} onChange={(e) => ubahTeks('judul', e.target.value)} style={{ minHeight: 64, fontFamily: 'var(--serif)', fontSize: 20, lineHeight: '26px' }} />
+      <label className="form-tegak">
+        <span>Judul</span>
+        <textarea value={teks.judul} rows={2} maxLength={160} onChange={(e) => ubahTeks('judul', e.target.value)} style={{ minHeight: 64, fontFamily: 'var(--font-display)', fontSize: 20, lineHeight: '26px' }} />
       </label>
       <p className="redup kecil">
         Judul maksimal tiga baris. {adaLatar ? 'Penanda dan baris kecil' : 'Penanda'} boleh dikosongkan agar tidak tampil. Hanya mengubah sampul, bukan tulisan di dalam video.{' '}
         {KUNCI_TEKS_SAMPUL.some((k) => bersih[k] !== bawaan[k]) && (
-          <button type="button" onClick={() => KUNCI_TEKS_SAMPUL.forEach((k) => ubahTeks(k, bawaan[k]))} style={{ minHeight: 28, padding: '0 8px' }}>
+          <button type="button" onClick={() => KUNCI_TEKS_SAMPUL.forEach((k) => ubahTeks(k, bawaan[k]))} className="kecil">
             Kembalikan tulisan
           </button>
         )}
@@ -1275,19 +1268,19 @@ function PilihSampulGabungan({ slug, d, teks, ubahTeks, sibuk, onRender, childre
   };
   return (
     <div className="pilih-sampul">
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 10, minWidth: 0 }}>
+      <div className="tumpuk sedang">
         <LayarSampul data={pratinjau} platform="tiktok" posisi={posisi} onPosisi={setPosisi} />
         <AturPosisi platform="tiktok" posisi={posisi} onPosisi={setPosisi} />
       </div>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
+      <div className="tumpuk lega">
         <TulisanSampul teks={teks} bawaan={d.teksBawaan} adaLatar={d.adaLatar} ubahTeks={ubahTeks} />
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+        <div className="tumpuk">
           <span className="label" id="label-adegan-sampul">
             Gambar
           </span>
           <KisiAdegan pilihan={pilihan} adegan={adegan} onPilih={setAdegan} srcDari={(n) => url(n === 'khusus' ? dv.aset.sampul.gambar : dv.aset.ilustrasi[n])} />
         </div>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center' }}>
+        <div className="baris-tombol">
           <button type="button" className="utama" disabled={sibuk} onClick={render}>
             {berubah ? 'Simpan dan render sampul' : 'Render sampul'}
           </button>
@@ -1359,27 +1352,21 @@ function PilihSampul({ data, dv, sibuk, onRender }) {
     <div className="blok">
       <h2 className="label">Sampul</h2>
       <div className="pilih-sampul">
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 10, minWidth: 0 }}>
-          <div className="sakelar-sampul" role="radiogroup" aria-label="Platform sampul">
-            {['tiktok', 'youtube'].map((pl) => (
-              <button key={pl} type="button" role="radio" aria-checked={platform === pl} className={platform === pl ? 'aktif' : ''} onClick={() => setPlatform(pl)}>
-                {NAMA_PLATFORM[pl]}
-              </button>
-            ))}
-          </div>
+        <div className="tumpuk sedang">
+          <Pengalih label="Platform sampul" pilihan={['tiktok', 'youtube'].map((pl) => [pl, NAMA_PLATFORM[pl]])} nilai={platform} onPilih={setPlatform} penuh />
           <LayarSampul data={pratinjau} platform={platform} posisi={p} onPosisi={ubahPosisi} />
           <AturPosisi platform={platform} posisi={p} onPosisi={ubahPosisi} />
         </div>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
+        <div className="tumpuk lega">
           <TulisanSampul teks={teks} bawaan={s.teksBawaan} adaLatar={s.adaLatar} ubahTeks={ubahTeks} />
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+          <div className="tumpuk">
             <span className="label" id="label-adegan-sampul">
               Gambar
             </span>
             <KisiAdegan pilihan={pilihan} adegan={adegan} onPilih={setAdegan} srcDari={(n) => (n === 'khusus' ? data.aset.sampul : data.aset.adegan[n]?.ilustrasi)} />
             {s.bawaan.adegan !== 'khusus' && <p className="redup kecil">Bawaan: adegan {s.bawaan.adegan}. Pilih gambar yang memperlihatkan sudut pandang tokoh, bukan wajah dari depan.</p>}
           </div>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center' }}>
+          <div className="baris-tombol">
             <button type="button" className="utama" disabled={sibuk} onClick={() => renderSampul('tiktok')}>
               {berubah ? 'Simpan dan render sampul TikTok' : 'Render sampul TikTok'}
             </button>
