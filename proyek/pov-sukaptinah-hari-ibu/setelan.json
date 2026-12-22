@@ -26,5 +26,10 @@
   },
   "KARTU_JUDUL": {
     "keterangan": "Kisah Siti Sukaptinah, 1928–1938"
+  },
+  "SETELAN_MUSIK": {
+    "1": {
+      "dariGabungan": 4.5
+    }
   }
 }
