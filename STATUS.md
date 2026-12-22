@@ -2,13 +2,13 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-19, 99 proyek
+Diperbarui: 2026-12-22, 100 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 30 | - |
+| Naskah terverifikasi | 31 | - |
 | Aset | 1 | 1 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 65 | - |
@@ -48,6 +48,7 @@ Diperbarui: 2026-12-19, 99 proyek
 | pov-prajurit-portugis-gamlamo | POV: Kamu Prajurit Portugis di Benteng Ternate | POV | Sejarah | - | - | - |
 | pov-prajurit-sabu-penfui | POV: Kamu Prajurit Sabu di Pertempuran Penfui 1749 | POV | Sejarah | - | - | - |
 | pov-ratu-kalinyamat | POV: Kamu Ratu Kalinyamat di Jepara 1574 | POV | Sejarah | - | - | - |
+| pov-sukaptinah-hari-ibu | Lahirnya Hari Ibu | POV | Sejarah | - | - | - |
 | pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang | POV | Sejarah | - | - | - |
 | pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 | POV | Sejarah | - | - | - |
 
