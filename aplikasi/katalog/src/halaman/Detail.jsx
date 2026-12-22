@@ -11,7 +11,7 @@ import Pemutar from '../Pemutar.jsx';
 import IsiBagian, { RingkasanKonsep } from './Konsep.jsx';
 import PanelAgen from './Agen.jsx';
 import { RingkasanCarousel } from './Carousel.jsx';
-import { hariSejak, ribuan, usePindahTahap, MenuPindahTahap, TombolSalin, KotakGalat, Kosong, Kerangka, perintahSkill, Pisah } from '../ui.jsx';
+import { hariSejak, sejakHari, ribuan, usePindahTahap, MenuPindahTahap, TombolSalin, KotakGalat, Kosong, Kerangka, perintahSkill, Pisah } from '../ui.jsx';
 
 const JEDA_METRIK = 7;
 const URL_OK = /^https:\/\/\S+$/;
@@ -237,7 +237,7 @@ function LangkahBerikutnya({ data, kanal, r, strip = false }) {
   } else if (tahap === 'Tayang') {
     const hari = hariSejak(m.tanggal_tayang);
     const kosong = !m.metrik_tiktok && !m.metrik_shorts;
-    teks = kosong ? (hari != null ? `Tayang ${hari} hari lalu, metrik belum ada.` : 'Tanggal tayang belum diisi.') : 'Metrik sudah ada. Pindahkan ke Evaluasi bila sudah ditinjau.';
+    teks = kosong ? (hari != null ? `Tayang ${sejakHari(hari)}, metrik belum ada.` : 'Tanggal tayang belum diisi.') : 'Metrik sudah ada. Pindahkan ke Evaluasi bila sudah ditinjau.';
     if (kosong && hari != null && hari >= JEDA_METRIK)
       aksi = [
         <Tautan key="metrik" href="/alat?alat=impor-metrik" className="tombol utama">

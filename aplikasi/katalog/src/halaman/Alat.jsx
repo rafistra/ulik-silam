@@ -137,7 +137,7 @@ export function KartuAlat({ alat, tugas, slugs, awal, sorot, catat, slugTetap = 
       <p className="kecil redup">{alat.keterangan}</p>
       {!terbuka && (
         <div>
-          <button type="button" className="utama" onClick={onBuka}>
+          <button type="button" onClick={onBuka}>
             Jalankan
           </button>
         </div>

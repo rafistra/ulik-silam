@@ -18,7 +18,7 @@
   --latar: var(--color-bg);
   --naik: var(--color-surface);
   --garis: var(--color-border);
-  --garis-kuat: color-mix(in srgb, var(--color-border) 55%, var(--color-text-muted));
+  --garis-kuat: color-mix(in srgb, var(--color-border) 50%, var(--color-text-muted));
   --tinta: var(--color-text);
   --redup: var(--color-text-muted);
   --pelita: var(--color-sorot);
@@ -67,8 +67,8 @@ code { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-siz
 .md pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 
 /* ---------- kontrol ---------- */
-input[type='search'], input[type='text'], input[type='url'], input[type='number'], select, textarea {
-  min-height: var(--target-min); padding: 0 var(--space-3); border-radius: var(--radius-sm); border: 1px solid var(--color-border);
+input[type='search'], input[type='text'], input[type='url'], input[type='number'], input[type='date'], select, textarea {
+  min-height: var(--target-min); padding: 0 var(--space-3); border-radius: var(--radius-sm); border: 1px solid var(--garis-kuat);
   background: var(--color-surface); color: var(--color-text); font: var(--text-small); font-size: 14px;
 }
 ::placeholder { color: var(--color-text-muted); opacity: 1; }
@@ -519,7 +519,7 @@ div.rp-gbr { cursor: default; }
 .cari-proyek input { width: 240px; }
 .jumlah-hasil { margin-left: auto; }
 .pilih-banyak { position: relative; }
-.pilih-banyak summary { list-style: none; cursor: pointer; display: inline-flex; gap: var(--space-2); align-items: center; min-height: 36px; padding: 0 var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); }
+.pilih-banyak summary { list-style: none; cursor: pointer; display: inline-flex; gap: var(--space-2); align-items: center; min-height: 36px; padding: 0 var(--space-3); border: 1px solid var(--garis-kuat); border-radius: var(--radius-md); background: var(--color-surface); }
 .pilih-banyak summary::-webkit-details-marker { display: none; }
 .pilih-banyak summary span { color: var(--color-text-muted); }
 .pilih-banyak fieldset { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; min-width: 220px; margin: 0; padding: var(--space-3); display: flex; flex-direction: column; gap: var(--space-2); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); box-shadow: var(--shadow-md); }

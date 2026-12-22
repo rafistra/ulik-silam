@@ -1,7 +1,7 @@
 // Daftar Proyek (PRD §6): tampilan Tabel, Papan, Kisi dengan saringan yang sama dan tersimpan di alamat.
 import React, { useEffect, useMemo, useState } from 'react';
 import { useData } from '../data.jsx';
-import { useKanal, cocokKanal, DaftarTaksonomi, cariNilaiTaksonomi } from '../kanal.jsx';
+import { useKanal, cocokKanal, DaftarTaksonomi, LencanaKanal, cariNilaiTaksonomi } from '../kanal.jsx';
 import { Tautan, pergi, useLokasi, ubahKueri } from '../rute.jsx';
 import { TAHAP, BATAS_SLOT, idTahap, tahapDariId, diSlot, waktuRelatif, tanggalLengkap, ribuan, usePindahTahap, MenuPindahTahap, KotakGalat, Kosong, Kerangka, Pisah } from '../ui.jsx';
 import { urutAntrean } from './Beranda.jsx';
@@ -191,10 +191,6 @@ function PilihBanyak({ label, pilihan, nilai, onUbah }) {
   );
 }
 
-function LencanaKanal({ id, cari }) {
-  return <span className="lencana-kanal">{cari(id)?.nama || id}</span>;
-}
-
 function Tabel({ hasil, q, aktif, cari, taksonomi, namaSeri, pindah }) {
   const urut = KOLOM[q.urut] ? q.urut : 'diubah';
   const arah = q.arah === 'naik' ? 1 : q.arah === 'turun' ? -1 : KOLOM[q.urut] ? 1 : -1;
@@ -249,7 +245,7 @@ function Tabel({ hasil, q, aktif, cari, taksonomi, namaSeri, pindah }) {
                 </td>
                 {aktif === 'semua' && (
                   <td>
-                    <LencanaKanal id={p.kanal} cari={cari} />
+                    <LencanaKanal id={p.kanal} />
                   </td>
                 )}
                 <td>
@@ -360,7 +356,7 @@ function Papan({ hasil, semua, cari, pindah }) {
                       {p.judul}
                     </Tautan>
                     <span className="baris-label">
-                      <LencanaKanal id={p.kanal} cari={cari} />
+                      <LencanaKanal id={p.kanal} />
                       <DaftarTaksonomi kanal={cari(p.kanal)} nilai={p.taksonomi} />
                     </span>
                     {p.masalah > 0 && (
@@ -415,7 +411,7 @@ function KartuKisi({ daftar, cari, bergambar = false }) {
           <div className="badan">
             <span className="jdl">{p.judul}</span>
             <span className="baris-label">
-              <LencanaKanal id={p.kanal} cari={cari} />
+              <LencanaKanal id={p.kanal} />
               <span className="pil-tahap">{p.tahap}</span>
               <DaftarTaksonomi kanal={cari(p.kanal)} nilai={p.taksonomi} />
             </span>

@@ -2,7 +2,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { markdownKeHtml } from '../markdown.js';
 import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
-import { useKanal, useTemaObjek, cocokKanal } from '../kanal.jsx';
+import { useKanal, useTemaObjek, cocokKanal, LencanaKanal } from '../kanal.jsx';
 import { Tautan, pergi, useLokasi } from '../rute.jsx';
 import { idTahap, DialogKonfirmasi, KotakGalat, Kosong, Kerangka, Pegangan, Pisah } from '../ui.jsx';
 import SeriRencana from './SeriRencana.jsx';
@@ -76,7 +76,7 @@ function DaftarSeri() {
         <div className="kisi-kartu">
           {seri.map((s) => (
             <Tautan key={s.slug} href={`/seri/${s.slug}`} className="kartu-seri-baru">
-              <span className="lencana-kanal">{cari(s.kanal)?.nama || s.kanal}</span>
+              <LencanaKanal id={s.kanal} />
               <span className="h3">{s.nama}</span>
               <span className="kecil redup">
                 {s.jumlah} {s.sebutanBagian}
@@ -99,11 +99,11 @@ function DaftarSeri() {
             <div key={g.kunci} className="blok">
               <div className="baris-judul-proyek">
                 <div>
-                  <b>{g.nama}</b> <span className="lencana-kanal">{cari(g.kanal)?.nama || g.kanal}</span>
+                  <b>{g.nama}</b> <LencanaKanal id={g.kanal} />
                   <p className="kecil redup">{g.alasan}</p>
                 </div>
                 <div className="baris-chip">
-                  <Tautan href={`/seri/baru?dari=${encodeURIComponent(g.kunci)}`} className="tombol utama">
+                  <Tautan href={`/seri/baru?dari=${encodeURIComponent(g.kunci)}`} className="tombol">
                     Jadikan seri
                   </Tautan>
                   <button type="button" onClick={() => bukanSeri(g.kunci)}>

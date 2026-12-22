@@ -139,6 +139,13 @@ export function useTemaObjek(id) {
 /** Proyek cocok dengan kanal aktif ('semua' = semua). */
 export const cocokKanal = (p, aktif) => aktif === 'semua' || p.kanal === aktif;
 
+/** Lencana kanal di kartu dan daftar. Kosong bila kanalnya sama dengan pilihan di kepala, karena tidak menambah informasi. */
+export function LencanaKanal({ id }) {
+  const { aktif, cari } = useKanal();
+  if (id === aktif) return null;
+  return <span className="lencana-kanal">{cari(id)?.nama || id}</span>;
+}
+
 /** Tanda kanal (logo) sesuai mode. */
 export function TandaKanal({ kanal, ukuran = 32 }) {
   const { modeTerurai } = useKanal();

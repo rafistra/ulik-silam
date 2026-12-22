@@ -1,7 +1,7 @@
 // Beranda (PRD §5): slot kerja, antrean produksi, ringkasan tahap, belum ada metrik, terlaris, seri berjalan.
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
-import { useKanal, cocokKanal, DaftarTaksonomi } from '../kanal.jsx';
+import { useKanal, cocokKanal, DaftarTaksonomi, LencanaKanal } from '../kanal.jsx';
 import { Tautan, pergi } from '../rute.jsx';
 import { TAHAP, BATAS_SLOT, idTahap, diSlot, waktuRelatif, tanggalLengkap, hariSejak, ribuan, usePindahTahap, KotakGalat, Kosong, Kerangka, Pegangan, Pisah } from '../ui.jsx';
 
@@ -33,7 +33,7 @@ export default function Beranda() {
     <>
       {galat && <KotakGalat pesan={`Data mungkin usang: ${galat}`} onCoba={muatUlang} />}
       <h1 className="sr-only">Beranda</h1>
-      <SlotKerja proyek={proyek} adaAntrean={milik.some(diAntrean)} cari={cari} />
+      <SlotKerja proyek={proyek} adaAntrean={milik.some(diAntrean)} />
       <RingkasanTahap proyek={milik} />
       {!milik.length ? (
         <Kosong judul="Belum ada proyek di kanal ini" keterangan="Proyek baru muncul di sini setelah skill menulis proyek.yaml." />
@@ -42,7 +42,7 @@ export default function Beranda() {
           <Antrean proyek={proyek} milik={milik} aktif={aktif} cari={cari} />
           <div className="kolom-samping">
             <SeriBerjalan proyek={milik} seri={seri || []} cari={cari} />
-            <BelumMetrik proyek={milik} cari={cari} />
+            <BelumMetrik proyek={milik} />
             <Terlaris proyek={milik} />
           </div>
         </div>
@@ -51,12 +51,7 @@ export default function Beranda() {
   );
 }
 
-function LencanaKanal({ id, cari }) {
-  const k = cari(id);
-  return <span className="lencana-kanal">{k?.nama || id}</span>;
-}
-
-function SlotKerja({ proyek, adaAntrean, cari }) {
+function SlotKerja({ proyek, adaAntrean }) {
   const slot = proyek.filter(diSlot);
   const kosong = Math.max(0, BATAS_SLOT - slot.length);
   return (
@@ -75,7 +70,7 @@ function SlotKerja({ proyek, adaAntrean, cari }) {
           return (
             <article key={p.slug} className="kartu-slot">
               <div className="baris-label">
-                <LencanaKanal id={p.kanal} cari={cari} />
+                <LencanaKanal id={p.kanal} />
                 <span className="pil-tahap">{p.tahap}</span>
               </div>
               <h3 className="h3">{p.judul}</h3>
@@ -207,7 +202,7 @@ function Antrean({ proyek, milik, aktif, cari }) {
                     {p.judul}
                   </Tautan>
                   <span className="baris-label">
-                    <LencanaKanal id={p.kanal} cari={cari} />
+                    <LencanaKanal id={p.kanal} />
                     <DaftarTaksonomi kanal={cari(p.kanal)} nilai={p.taksonomi} />
                     <span className="kecil redup">{p.adegan ? `${p.adegan} adegan` : p.slide ? `${p.slide} slide` : ''}</span>
                     {p.masalah > 0 && (
@@ -224,7 +219,7 @@ function Antrean({ proyek, milik, aktif, cari }) {
                   <button type="button" className="kecil tombol-ikon" aria-label="Turunkan" disabled={i === daftar.length - 1 || i === tampil.length - 1} onClick={() => geser(i, 1)}>
                     ↓
                   </button>
-                  <button type="button" className="kecil utama" disabled={!!alasan} title={alasan || undefined} onClick={() => pindah(p, 'Aset', { sesudah: () => pergi(`/proyek/${p.slug}/aset`) })}>
+                  <button type="button" className={`kecil${i === 0 ? ' utama' : ''}`} disabled={!!alasan} title={alasan || undefined} onClick={() => pindah(p, 'Aset', { sesudah: () => pergi(`/proyek/${p.slug}/aset`) })}>
                     Mulai produksi
                   </button>
                   {alasan && <span className="kecil redup">{alasan}</span>}
@@ -241,7 +236,7 @@ function Antrean({ proyek, milik, aktif, cari }) {
   );
 }
 
-function BelumMetrik({ proyek, cari }) {
+function BelumMetrik({ proyek }) {
   const d = proyek
     .filter((p) => p.tahap === 'Tayang' && p.tanggalTayang && !p.metrikTiktok && !p.metrikShorts && hariSejak(p.tanggalTayang) >= JEDA_METRIK)
     .sort((a, b) => a.tanggalTayang.localeCompare(b.tanggalTayang));
@@ -256,7 +251,7 @@ function BelumMetrik({ proyek, cari }) {
           <li key={p.slug}>
             <Tautan href={`/proyek/${p.slug}/metrik`}>{p.judul}</Tautan>
             <span className="baris-label">
-              <LencanaKanal id={p.kanal} cari={cari} />
+              <LencanaKanal id={p.kanal} />
               <span className="kecil redup">Tayang {hariSejak(p.tanggalTayang)} hari lalu</span>
             </span>
           </li>

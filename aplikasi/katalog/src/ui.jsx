@@ -28,6 +28,8 @@ export function waktuRelatif(iso, kini = Date.now()) {
 export const tanggalLengkap = (iso) => (iso ? new Date(iso).toLocaleString('id-ID', { dateStyle: 'long', timeStyle: 'short' }) : '');
 /** Selisih hari dari tanggal YYYY-MM-DD ke hari ini. */
 export const hariSejak = (tgl, kini = Date.now()) => (tgl ? Math.floor((kini - new Date(`${tgl}T00:00:00`).getTime()) / 86400000) : null);
+/** Keterangan sejak tayang: "hari ini", "kemarin", "5 hari lalu", atau "3 hari lagi" bila tanggalnya belum tiba. */
+export const sejakHari = (n) => (n === 0 ? 'hari ini' : n === 1 ? 'kemarin' : n > 0 ? `${n} hari lalu` : `${-n} hari lagi`);
 /** Angka dengan pemisah ribuan titik ("12.480"). */
 /** Pemisah tipis antarinformasi dalam satu baris (garis tegak, bukan karakter). */
 export const Pisah = () => <span className="pisah" aria-hidden="true" />;
