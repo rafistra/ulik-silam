@@ -15,7 +15,7 @@ export const diSlot = (p) => TAHAP_SLOT.includes(p.tahap) && p.format !== 'Gabun
 
 /** "3 hari lalu" dan sejenisnya. */
 export function waktuRelatif(iso, kini = Date.now()) {
-  if (!iso) return '—';
+  if (!iso) return 'belum ada';
   const d = (kini - new Date(iso).getTime()) / 1000;
   if (d < 60) return 'baru saja';
   if (d < 3600) return `${Math.floor(d / 60)} menit lalu`;
@@ -33,7 +33,7 @@ export const hariSejak = (tgl, kini = Date.now()) => (tgl ? Math.floor((kini - n
 export const Pisah = () => <span className="pisah" aria-hidden="true" />;
 /** Untuk flatMap: selipkan Pisah di antara butir larik. */
 export const selaPisah = (x, i) => (i ? [<Pisah key={`pisah-${i}`} />, x] : [x]);
-export const ribuan = (v) => (v == null ? '—' : Number(v).toLocaleString('id-ID'));
+export const ribuan = (v) => (v == null ? 'belum ada' : Number(v).toLocaleString('id-ID'));
 
 /** Tombol salin: label "Tersalin" 2 detik; gagal → toast petunjuk salin manual. */
 export function TombolSalin({ teks, label = 'Salin', className = '', ...sisa }) {

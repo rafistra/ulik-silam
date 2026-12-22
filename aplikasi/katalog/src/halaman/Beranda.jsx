@@ -11,6 +11,18 @@ const JEDA_SERI = 14;
 /** Urutan antrean: prioritas naik, tanpa prioritas di bawah menurut judul. */
 export const urutAntrean = (a, b) => (a.prioritas ?? Infinity) - (b.prioritas ?? Infinity) || a.judul.localeCompare(b.judul, 'id');
 
+/** Naskah siap produksi, yang tampil di Antrean. */
+const diAntrean = (p) => p.tahap === 'Naskah terverifikasi';
+
+/** Dari slot kosong: gulir ke antrean lalu fokus ke naskah pertama; barisnya disorot lewat CSS selama terfokus. */
+function keAntrean() {
+  const judul = document.querySelector('.baris-antrean .judul-antrean');
+  if (!judul) return;
+  const tenang = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  judul.focus({ preventScroll: true });
+  judul.closest('.baris-antrean').scrollIntoView({ block: 'center', behavior: tenang ? 'auto' : 'smooth' });
+}
+
 export default function Beranda() {
   const { data: proyek, galat, muatUlang } = useData('/api/proyek', { jenis: ['proyek', 'aset', 'kanal'] });
   const { data: seri } = useData('/api/seri', { jenis: ['seri', 'proyek'] });
@@ -21,7 +33,7 @@ export default function Beranda() {
     <>
       {galat && <KotakGalat pesan={`Data mungkin usang: ${galat}`} onCoba={muatUlang} />}
       <h1 className="sr-only">Beranda</h1>
-      <SlotKerja proyek={proyek} cari={cari} />
+      <SlotKerja proyek={proyek} adaAntrean={milik.some(diAntrean)} cari={cari} />
       <RingkasanTahap proyek={milik} />
       {!milik.length ? (
         <Kosong judul="Belum ada proyek di kanal ini" keterangan="Proyek baru muncul di sini setelah skill menulis proyek.yaml." />
@@ -44,7 +56,7 @@ function LencanaKanal({ id, cari }) {
   return <span className="lencana-kanal">{k?.nama || id}</span>;
 }
 
-function SlotKerja({ proyek, cari }) {
+function SlotKerja({ proyek, adaAntrean, cari }) {
   const slot = proyek.filter(diSlot);
   const kosong = Math.max(0, BATAS_SLOT - slot.length);
   return (
@@ -91,11 +103,15 @@ function SlotKerja({ proyek, cari }) {
         {Array.from({ length: kosong }, (_, i) => (
           <article key={`kosong-${i}`} className="kartu-slot kosong">
             <p className="h3 redup">Slot kosong</p>
-            <div>
-              <button type="button" onClick={() => document.querySelector('.baris-antrean .judul-antrean')?.focus()}>
-                Ambil dari antrean
-              </button>
-            </div>
+            {adaAntrean ? (
+              <div>
+                <button type="button" onClick={keAntrean}>
+                  Ambil dari antrean
+                </button>
+              </div>
+            ) : (
+              <p className="kecil redup">Belum ada naskah di antrean kanal ini.</p>
+            )}
           </article>
         ))}
       </div>
@@ -117,7 +133,7 @@ function RingkasanTahap({ proyek }) {
 }
 
 function Antrean({ proyek, milik, aktif, cari }) {
-  const asli = useMemo(() => milik.filter((p) => p.tahap === 'Naskah terverifikasi').sort(urutAntrean), [milik]);
+  const asli = useMemo(() => milik.filter(diAntrean).sort(urutAntrean), [milik]);
   const [urutan, setUrutan] = useState(null); // urutan lokal saat seret atau menunggu simpan
   const [seret, setSeret] = useState(null);
   const sibuk = useRef(false);

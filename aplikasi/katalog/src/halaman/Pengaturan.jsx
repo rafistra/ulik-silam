@@ -55,50 +55,52 @@ export default function Pengaturan() {
             ))}
           </select>
         </label>
-        <table className="tabel-proyek">
-          <thead>
-            <tr>
-              <th scope="col">Kanal</th>
-              <th scope="col">Id</th>
-              <th scope="col">Proyek</th>
-              <th scope="col">Versi merek</th>
-              <th scope="col">Status</th>
-              <th scope="col">
-                <span className="sr-only">Identitas</span>
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            {daftar.map((k) => (
-              <tr key={k.id}>
-                <td>
-                  <span className="baris-label">
-                    <TandaKanal kanal={k} ukuran={24} /> {k.nama}
-                  </span>
-                </td>
-                <td>
-                  <code>{k.id}</code>
-                </td>
-                <td>{proyek ? jumlah(k.id) : '…'}</td>
-                <td>{k.versiMerek?.merek || '-'}</td>
-                <td className="teks-sukses">Valid</td>
-                <td>
-                  <Tautan href={`/kanal/${k.id}`}>Identitas</Tautan>
-                </td>
+        <div className="wadah-tabel">
+          <table className="tabel-proyek">
+            <thead>
+              <tr>
+                <th scope="col">Kanal</th>
+                <th scope="col">Id</th>
+                <th scope="col">Proyek</th>
+                <th scope="col">Versi merek</th>
+                <th scope="col">Status</th>
+                <th scope="col">
+                  <span className="sr-only">Identitas</span>
+                </th>
               </tr>
-            ))}
-            {galat.map((g) => (
-              <tr key={g.id || g.pesan}>
-                <td colSpan={4}>
-                  <code>{g.id || g.berkas || '-'}</code>
-                </td>
-                <td colSpan={2} className="teks-bahaya">
-                  {g.pesan}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {daftar.map((k) => (
+                <tr key={k.id}>
+                  <td>
+                    <span className="baris-label">
+                      <TandaKanal kanal={k} ukuran={24} /> {k.nama}
+                    </span>
+                  </td>
+                  <td>
+                    <code>{k.id}</code>
+                  </td>
+                  <td>{proyek ? jumlah(k.id) : '…'}</td>
+                  <td>{k.versiMerek?.merek || '-'}</td>
+                  <td className="teks-sukses">Valid</td>
+                  <td>
+                    <Tautan href={`/kanal/${k.id}`}>Identitas</Tautan>
+                  </td>
+                </tr>
+              ))}
+              {galat.map((g) => (
+                <tr key={g.id || g.pesan}>
+                  <td colSpan={4}>
+                    <code>{g.id || g.berkas || '-'}</code>
+                  </td>
+                  <td colSpan={2} className="teks-bahaya">
+                    {g.pesan}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
         <p className="kecil redup">
           Kanal baru ditambahkan dengan membuat <code>kanal/{'{id}'}/kanal.json</code> dan <code>merek/{'{id}'}/</code>.
         </p>

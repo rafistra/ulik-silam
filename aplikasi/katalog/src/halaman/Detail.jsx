@@ -606,15 +606,15 @@ function Metrik({ data }) {
                 <dt>Views</dt>
                 <dd>{ribuan(x?.views)}</dd>
                 <dt>Rata-rata ditonton</dt>
-                <dd>{x?.rata_tonton_detik != null ? `${x.rata_tonton_detik} dtk` : '—'}</dd>
+                <dd>{x?.rata_tonton_detik != null ? `${x.rata_tonton_detik} dtk` : 'belum ada'}</dd>
                 <dt>Persen ditonton</dt>
-                <dd>{x?.persen_ditonton != null ? `${x.persen_ditonton}%` : '—'}</dd>
+                <dd>{x?.persen_ditonton != null ? `${x.persen_ditonton}%` : 'belum ada'}</dd>
                 <dt>Simpan</dt>
                 <dd>{ribuan(x?.simpan)}</dd>
                 <dt>Bagikan</dt>
                 <dd>{ribuan(x?.bagikan)}</dd>
                 <dt>Diperbarui</dt>
-                <dd>{x?.diperbarui || '—'}</dd>
+                <dd>{x?.diperbarui || 'belum ada'}</dd>
               </dl>
             </section>
           ))}

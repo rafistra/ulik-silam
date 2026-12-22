@@ -515,7 +515,7 @@ export function daftarProyek() {
       ? sampulRender(sumber) || gambarBagianPertama(meta)
       : c
       ? cariDi(sumber, 'ilustrasi', /^slide-01\.(png|jpe?g|webp)$/i)
-      : cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i) || cariDi(sumber, 'ilustrasi', /^adegan-01\.(png|jpe?g|webp)$/i);
+      : gambarKartu(sumber, meta);
     const akun = akunProyek(meta, k);
     const kn = cariKanal(akun);
     const episode = kn?.kontrak?.varian === 'episode';
@@ -568,17 +568,22 @@ export function tingkatPenampakan(k) {
   return TINGKAT_PENAMPAKAN[t] || '-';
 }
 
-/** Gambar kartu proyek biasa: sampul.* lalu adegan-01.* di folder ilustrasi. */
-function gambarKartu(slug, meta) {
-  const sumber = sumberBerkas(slug, meta);
-  return cariDi(sumber, 'ilustrasi', /^sampul\.(png|jpe?g|webp)$/i) || cariDi(sumber, 'ilustrasi', /^adegan-01\.(png|jpe?g|webp)$/i);
+/**
+ * Gambar kartu proyek biasa, menurut urutan: sampul.*, adegan yang dipilih untuk sampul (proyek.yaml `sampul.adegan`),
+ * adegan-01.*, sampul hasil render, lalu gambar adegan pertama yang ada. Adegan 1 bisa berupa klip tanpa gambar.
+ */
+function gambarKartu(sumber, meta) {
+  const ilustrasi = (nama) => cariDi(sumber, 'ilustrasi', new RegExp(`^${nama}\\.(png|jpe?g|webp)$`, 'i'));
+  const n = Number(meta.sampul?.adegan);
+  const pilihan = Number.isInteger(n) && n > 0 ? ilustrasi(`adegan-${String(n).padStart(2, '0')}`) : null;
+  return ilustrasi('sampul') || pilihan || ilustrasi('adegan-01') || sampulRender(sumber) || ilustrasi('adegan-\\d+');
 }
 
 function gambarBagianPertama(meta) {
   const bagian = Array.isArray(meta.bagian) ? meta.bagian[0] : null;
   if (!bagian || !slugProyek().includes(bagian)) return null;
   const m = bacaYaml(path.join(AKAR, 'proyek', bagian, 'proyek.yaml'));
-  return gambarKartu(bagian, m);
+  return gambarKartu(sumberBerkas(bagian, m), m);
 }
 
 /** Sampul render terakhir di folder render proyek: TikTok didahulukan (potongan 3:4 grid profil), lalu YouTube. */

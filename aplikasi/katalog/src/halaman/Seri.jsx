@@ -1,6 +1,6 @@
 // Seri semua kanal (PRD §10): daftar seri dan kandidat, buat seri, detail seri dengan atur bagian dan video utuh.
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { marked } from 'marked';
+import { markdownKeHtml } from '../markdown.js';
 import { useData, kirim, toastTulis, toastGalat } from '../data.jsx';
 import { useKanal, useTemaObjek, cocokKanal } from '../kanal.jsx';
 import { Tautan, pergi, useLokasi } from '../rute.jsx';
@@ -436,7 +436,7 @@ function DetailSeri({ slug, agen }) {
         </div>
       </header>
       {s.urutanBermasalah.length > 0 && <p className="peringatan">Urutan bagian tidak lengkap: {s.urutanBermasalah.join(', ')}</p>}
-      {bukaMd && <div className="blok md" dangerouslySetInnerHTML={{ __html: marked.parse(s.md) }} />}
+      {bukaMd && <div className="blok md" dangerouslySetInnerHTML={{ __html: markdownKeHtml(s.md) }} />}
       <div className="ringkasan-proyek">
         <section className="kolom-utama" aria-labelledby="j-bagian">
           <div className="baris-judul-proyek">

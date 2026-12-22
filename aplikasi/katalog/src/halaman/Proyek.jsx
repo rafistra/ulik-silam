@@ -255,7 +255,7 @@ function Tabel({ hasil, q, aktif, cari, taksonomi, namaSeri, pindah }) {
                 <td>
                   <DaftarTaksonomi kanal={k} nilai={p.taksonomi} />
                 </td>
-                <td className={`kecil${p.format ? '' : ' sel-kosong'}`}>{p.format || '—'}</td>
+                <td className={`kecil${p.format ? '' : ' sel-kosong'}`}>{p.format}</td>
                 <td>
                   <span className="pil-tahap">{p.tahap}</span>
                 </td>
@@ -265,18 +265,16 @@ function Tabel({ hasil, q, aktif, cari, taksonomi, namaSeri, pindah }) {
                       {namaSeri(p.seri)}
                       {p.part != null ? <><Pisah />{k?.sebutanBagian || 'Part'} {p.part}</> : ''}
                     </Tautan>
-                  ) : (
-                    '—'
-                  )}
+                  ) : null}
                 </td>
                 <td className={`kecil angka-sel${p.prioritas == null ? ' sel-kosong' : ''}`} data-label="Prioritas">
-                  {p.prioritas ?? '—'}
+                  {p.prioritas}
                 </td>
                 <td className="kecil sel-diubah" title={tanggalLengkap(p.diubah)}>
                   {waktuRelatif(p.diubah)}
                 </td>
                 <td className={`kecil angka-sel${p.views == null ? ' sel-kosong' : ''}`} data-label="Views">
-                  {ribuan(p.views)}
+                  {p.views != null && ribuan(p.views)}
                 </td>
                 <td className="sel-aksi" onClick={(e) => e.stopPropagation()}>
                   <MenuPindahTahap proyek={p} onPilih={(t) => pindah(p, t)} ikon />
@@ -384,12 +382,36 @@ function Papan({ hasil, semua, cari, pindah }) {
   );
 }
 
+/** Kisi: proyek bergambar di atas; yang tanpa gambar di laptop ini tampil sebagai kartu pendek, bukan kotak 9:16 kosong. */
 function Kisi({ hasil, cari }) {
+  const urut = [...hasil].sort(KOLOM.diubah).reverse();
+  const bergambar = urut.filter((p) => p.gambar);
+  const tanpa = urut.filter((p) => !p.gambar);
   return (
-    <div className="kisi-kartu">
-      {[...hasil].sort(KOLOM.diubah).reverse().map((p) => (
+    <>
+      {bergambar.length > 0 && <KartuKisi daftar={bergambar} cari={cari} bergambar />}
+      {tanpa.length > 0 && (
+        <section className="seksi" aria-labelledby="j-tanpa-gambar">
+          <h2 id="j-tanpa-gambar" className="judul-seksi">
+            Tanpa gambar di komputer ini <span className="redup">({tanpa.length})</span>
+          </h2>
+          <KartuKisi daftar={tanpa} cari={cari} />
+        </section>
+      )}
+    </>
+  );
+}
+
+function KartuKisi({ daftar, cari, bergambar = false }) {
+  return (
+    <div className={`kisi-kartu${bergambar ? ' bergambar' : ''}`}>
+      {daftar.map((p) => (
         <Tautan key={p.slug} href={`/proyek/${p.slug}`} className="kartu-sampul">
-          <div className="sampul-9-16">{p.gambar ? <img src={p.gambar} alt="" loading="lazy" /> : <span className="judul-sampul">{p.judul}</span>}</div>
+          {p.gambar && (
+            <div className="sampul-9-16">
+              <img src={p.gambar} alt="" loading="lazy" />
+            </div>
+          )}
           <div className="badan">
             <span className="jdl">{p.judul}</span>
             <span className="baris-label">

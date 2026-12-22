@@ -1,4 +1,4 @@
-// Toast bertumpuk dan banner (koneksi putus, kanal tidak valid) — §2.4, FR-KRG-005, FR-KRG-008, FR-KNL-001.
+// Toast bertumpuk dan banner (koneksi putus, kanal tidak valid): §2.4, FR-KRG-005, FR-KRG-008, FR-KNL-001.
 import React, { useEffect, useRef } from 'react';
 import { useToast, tutupToast, useKoneksi, sambungUlang } from '../data.jsx';
 import { Tautan } from '../rute.jsx';

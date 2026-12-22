@@ -235,7 +235,7 @@ function Ringkasan({ slug, fp, sesi, sibuk, lanjutkan, tutup, setVariasi }) {
             {baris.map(({ n, fa, st, masuk }) => (
               <tr key={n}>
                 <td>{nn(n)}</td>
-                <td>{masuk ? `${masuk} gambar` : <span className="redup">—</span>}</td>
+                <td>{masuk ? `${masuk} gambar` : <span className="redup">belum ada</span>}</td>
                 <td className={WARNA[st.kode]}>{st.label}</td>
                 <td className="sel-aksi">
                   {fa?.variasi.length > 0 && (

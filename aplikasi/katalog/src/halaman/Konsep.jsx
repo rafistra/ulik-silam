@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { marked } from 'marked';
+import { markdownKeHtml } from '../markdown.js';
 import { useData, useRender, kirim, toast, ProgresRender, Memuat, Salin, JenisCerita, JudulKataKunci, angka, tanggal } from '../komponen.jsx';
 import { Player } from '@remotion/player';
 import Pemutar from '../Pemutar.jsx';
@@ -77,7 +77,7 @@ function KonsepGabungan({ data, tab }) {
       {tab === 'render' && bagian.length > 0 && <SampulGabungan data={data} bagian={bagian} judulDari={judulDari} />}
       <div className="blok">
         <h2 className="label">GABUNGAN.md</h2>
-        {data.gabunganMd ? <div className="md" dangerouslySetInnerHTML={{ __html: marked.parse(data.gabunganMd) }} /> : <p className="redup">GABUNGAN.md belum ada.</p>}
+        {data.gabunganMd ? <div className="md" dangerouslySetInnerHTML={{ __html: markdownKeHtml(data.gabunganMd) }} /> : <p className="redup">GABUNGAN.md belum ada.</p>}
       </div>
     </div>
   );
@@ -257,43 +257,47 @@ export function RingkasanKonsep({ data }) {
 
       <div className="blok">
         <h2 className="label">Ringkasan konsep</h2>
-        <table className="tabel">
-          <tbody>
-            {Object.entries(k.ringkasan).map(([a, b]) => (
-              <tr key={a}>
-                <th style={{ width: 180 }}>{a}</th>
-                <td>{b}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <div className="wadah-tabel">
+          <table className="tabel">
+            <tbody>
+              {Object.entries(k.ringkasan).map(([a, b]) => (
+                <tr key={a}>
+                  <th style={{ width: 180 }}>{a}</th>
+                  <td>{b}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
 
       {k.palet?.length > 0 && (
         <div className="blok">
           <h2 className="label">Gaya visual per babak</h2>
-          <table className="tabel">
-            <thead>
-              <tr>
-                <th>Babak</th>
-                <th>Suasana</th>
-                <th>Palet</th>
-                <th>Cahaya</th>
-              </tr>
-            </thead>
-            <tbody>
-              {k.palet.map((p) => (
-                <tr key={p.babak}>
-                  <td>
-                    {p.babak} {p.nama}
-                  </td>
-                  <td>{p.suasana}</td>
-                  <td>{p.palet}</td>
-                  <td>{p.cahaya}</td>
+          <div className="wadah-tabel">
+            <table className="tabel">
+              <thead>
+                <tr>
+                  <th>Babak</th>
+                  <th>Suasana</th>
+                  <th>Palet</th>
+                  <th>Cahaya</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {k.palet.map((p) => (
+                  <tr key={p.babak}>
+                    <td>
+                      {p.babak} {p.nama}
+                    </td>
+                    <td>{p.suasana}</td>
+                    <td>{p.palet}</td>
+                    <td>{p.cahaya}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </div>
       )}
       {data.pustakaDipakai.length > 0 && (
@@ -332,16 +336,18 @@ function BlokSeri({ data }) {
   return (
     <div className="blok">
       <h2 className="label">Seri</h2>
-      <table className="tabel">
-        <tbody>
-          {baris.map(([a, b]) => (
-            <tr key={a}>
-              <th style={{ width: 180 }}>{a}</th>
-              <td>{b}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+      <div className="wadah-tabel">
+        <table className="tabel">
+          <tbody>
+            {baris.map(([a, b]) => (
+              <tr key={a}>
+                <th style={{ width: 180 }}>{a}</th>
+                <td>{b}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
       {m.seri && k.seri && m.episode != null && m.episode !== k.seri.episode && (
         <p className="kecil status-kurang">
           Nomor episode di proyek.yaml ({m.episode}) berbeda dengan KONSEP.md ({k.seri.episode}).
@@ -408,7 +414,17 @@ function Naskah({ data, aktif, lompat }) {
                 <div className="gbr">{il ? <MediaIlustrasi src={il} /> : 'Belum ada ilustrasi'}</div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 8, minWidth: 0 }}>
                   <div className="baris-chip">
-                    <span className="pil">Adegan {a.nomor}</span>
+                    <button
+                      type="button"
+                      className="pil tombol-lompat"
+                      aria-current={aktif === a.nomor || undefined}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        lompat(a);
+                      }}
+                    >
+                      <span className="sr-only">Lompat ke </span>Adegan {a.nomor}
+                    </button>
                     <span className="pil">{a.waktu}</span>
                     <span className="pil">{a.bidikan === 'A' ? 'A: orang pertama' : 'B: sorotan'}</span>
                     {a.hening && <span className="pil pelita">Momen hening</span>}
@@ -686,48 +702,50 @@ function Audio({ data }) {
       </div>
       <div className="blok">
         <h2 className="label">Efek suara</h2>
-        <table className="tabel">
-          <thead>
-            <tr>
-              <th>#</th>
-              <th>Adegan</th>
-              <th>Bunyi</th>
-              <th>Prompt</th>
-              <th style={{ width: 240 }}>Berkas</th>
-            </tr>
-          </thead>
-          <tbody>
-            {k.sfx.map((x) => (
-              <React.Fragment key={x.nomor}>
+        <div className="wadah-tabel">
+          <table className="tabel">
+            <thead>
               <tr>
-                <td>{x.nomor}</td>
-                <td>{x.adegan}</td>
-                <td>
-                  {x.bunyi}
-                  <div className="redup kecil">{x.kataKunci}</div>
-                </td>
-                <td className="kecil">{x.prompt}</td>
-                <td>
-                  {data.aset.sfx[x.nomor] ? <audio controls preload="none" src={data.aset.sfx[x.nomor]} /> : <span className="status-kurang kecil">belum ada</span>}
-                  <div>
-                    <div className="baris-tombol">
-                      <TombolJjcore data={data} status={jj} jenis="sfx" nomor={x.nomor} label="Buat" />
-                      <TombolSfxPustaka jumlah={pustakaSfx.data?.baris?.[x.nomor]?.length || 0} buka={bukaSfx === x.nomor} onUbah={() => setBukaSfx(bukaSfx === x.nomor ? null : x.nomor)} />
-                    </div>
-                  </div>
-                </td>
+                <th>#</th>
+                <th>Adegan</th>
+                <th>Bunyi</th>
+                <th>Prompt</th>
+                <th style={{ width: 240 }}>Berkas</th>
               </tr>
-              {bukaSfx === x.nomor && (
+            </thead>
+            <tbody>
+              {k.sfx.map((x) => (
+                <React.Fragment key={x.nomor}>
                 <tr>
-                  <td colSpan={5}>
-                    <PanelSfxPustaka data={data} sfx={x} cocok={pustakaSfx.data?.baris?.[x.nomor]} adaBerkas={!!data.aset.sfx[x.nomor]} />
+                  <td>{x.nomor}</td>
+                  <td>{x.adegan}</td>
+                  <td>
+                    {x.bunyi}
+                    <div className="redup kecil">{x.kataKunci}</div>
+                  </td>
+                  <td className="kecil">{x.prompt}</td>
+                  <td>
+                    {data.aset.sfx[x.nomor] ? <audio controls preload="none" src={data.aset.sfx[x.nomor]} /> : <span className="status-kurang kecil">belum ada</span>}
+                    <div>
+                      <div className="baris-tombol">
+                        <TombolJjcore data={data} status={jj} jenis="sfx" nomor={x.nomor} label="Buat" />
+                        <TombolSfxPustaka jumlah={pustakaSfx.data?.baris?.[x.nomor]?.length || 0} buka={bukaSfx === x.nomor} onUbah={() => setBukaSfx(bukaSfx === x.nomor ? null : x.nomor)} />
+                      </div>
+                    </div>
                   </td>
                 </tr>
-              )}
-              </React.Fragment>
-            ))}
-          </tbody>
-        </table>
+                {bukaSfx === x.nomor && (
+                  <tr>
+                    <td colSpan={5}>
+                      <PanelSfxPustaka data={data} sfx={x} cocok={pustakaSfx.data?.baris?.[x.nomor]} adaBerkas={!!data.aset.sfx[x.nomor]} />
+                    </td>
+                  </tr>
+                )}
+                </React.Fragment>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
     </>
   );
@@ -755,38 +773,40 @@ function DialogTokoh({ data }) {
           </span>
         ))}
       </p>
-      <table className="tabel">
-        <thead>
-          <tr>
-            <th>Adegan</th>
-            <th>Tokoh</th>
-            <th>Kalimat</th>
-            <th>Arahan suara</th>
-            <th style={{ width: 240 }}>Rekaman</th>
-          </tr>
-        </thead>
-        <tbody>
-          {daftar.map((d) => {
-            const url = data.aset.dialog?.[`${d.adegan}-${d.ke}`];
-            return (
-              <tr key={`${d.adegan}-${d.ke}`}>
-                <td>
-                  {d.adegan}<Pisah /><span className="redup kecil">{d.posisi}</span>
-                </td>
-                <td>{d.tokoh}</td>
-                <td>“{d.teks}”</td>
-                <td className="kecil">{arahan(d) || '-'}</td>
-                <td>
-                  {url ? <audio controls preload="none" src={url} /> : <span className="status-kurang kecil">belum ada</span>}
-                  <div className="redup kecil">
-                    adegan-{nn(d.adegan)}-{d.ke}
-                  </div>
-                </td>
-              </tr>
-            );
-          })}
-        </tbody>
-      </table>
+      <div className="wadah-tabel">
+        <table className="tabel">
+          <thead>
+            <tr>
+              <th>Adegan</th>
+              <th>Tokoh</th>
+              <th>Kalimat</th>
+              <th>Arahan suara</th>
+              <th style={{ width: 240 }}>Rekaman</th>
+            </tr>
+          </thead>
+          <tbody>
+            {daftar.map((d) => {
+              const url = data.aset.dialog?.[`${d.adegan}-${d.ke}`];
+              return (
+                <tr key={`${d.adegan}-${d.ke}`}>
+                  <td>
+                    {d.adegan}<Pisah /><span className="redup kecil">{d.posisi}</span>
+                  </td>
+                  <td>{d.tokoh}</td>
+                  <td>“{d.teks}”</td>
+                  <td className="kecil">{arahan(d) || '-'}</td>
+                  <td>
+                    {url ? <audio controls preload="none" src={url} /> : <span className="status-kurang kecil">belum ada</span>}
+                    <div className="redup kecil">
+                      adegan-{nn(d.adegan)}-{d.ke}
+                    </div>
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }
@@ -847,14 +867,14 @@ function Verifikasi({ data }) {
     <>
       {varianEpisode(kanal) && <PakemJenis k={data.konsep} />}
       {data.catatanGenre ? (
-        <div className="blok md" dangerouslySetInnerHTML={{ __html: marked.parse(data.catatanGenre) }} />
+        <div className="blok md" dangerouslySetInnerHTML={{ __html: markdownKeHtml(data.catatanGenre) }} />
       ) : (
         <p className="kosong">Bagian Catatan genre tidak ada.</p>
       )}
       {data.sumberMd && (
         <div className="blok md">
           <h2 className="label">Sumber</h2>
-          <div dangerouslySetInnerHTML={{ __html: marked.parse(data.sumberMd) }} />
+          <div dangerouslySetInnerHTML={{ __html: markdownKeHtml(data.sumberMd) }} />
         </div>
       )}
     </>

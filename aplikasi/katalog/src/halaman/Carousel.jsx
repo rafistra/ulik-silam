@@ -1,7 +1,7 @@
 // Halaman proyek carousel: membaca CAROUSEL.md (lewat paket/urai-carousel) dan berkas di $ASET_DIR/proyek/<slug>/.
 // Pratinjau di sini adalah perkiraan tata letak dari mockup; hasil final dibuat paket/carousel.
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { marked } from 'marked';
+import { markdownKeHtml } from '../markdown.js';
 import { Salin, tanggal, kirim, toast, useRender, ProgresRender } from '../komponen.jsx';
 import { Slide as SlideBersama, ZonaAman, PLATFORM } from '../../../../paket/carousel/src/Slide.jsx';
 import { Pisah, selaPisah } from '../ui.jsx';
@@ -222,18 +222,20 @@ export function RingkasanCarousel({ data }) {
 
       <div className="blok">
         <h2 className="label">Ringkasan carousel</h2>
-        <table className="tabel">
-          <tbody>
-            {Object.entries(c.ringkasan).map(([a, b]) => (
-              <tr key={a}>
-                <th style={{ width: 180 }}>{a}</th>
-                <td>{b}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <div className="wadah-tabel">
+          <table className="tabel">
+            <tbody>
+              {Object.entries(c.ringkasan).map(([a, b]) => (
+                <tr key={a}>
+                  <th style={{ width: 180 }}>{a}</th>
+                  <td>{b}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
-      {data.gayaVisualMd && <div className="blok md" dangerouslySetInnerHTML={{ __html: marked.parse(data.gayaVisualMd) }} />}
+      {data.gayaVisualMd && <div className="blok md" dangerouslySetInnerHTML={{ __html: markdownKeHtml(data.gayaVisualMd) }} />}
     </>
   );
 }
@@ -251,9 +253,18 @@ function DaftarSlide({ c, aset, aktif, pilih }) {
         return (
           <article key={s.nomor} className={`kartu-slide${s.nomor === aktif ? ' aktif' : ''}`} onClick={() => pilih(s.nomor)}>
             <header>
-              <b className="serif" style={{ fontSize: 26 }}>
+              <button
+                type="button"
+                className="tombol-lompat nomor-slide"
+                aria-current={s.nomor === aktif || undefined}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  pilih(s.nomor);
+                }}
+              >
+                <span className="sr-only">Lihat slide </span>
                 {dua(s.nomor)}
-              </b>
+              </button>
               <span className="pil">{s.jenis}</span>
               <h3 style={{ fontSize: 17 }}>{s.nama || s.judul || <span className="redup">tanpa judul</span>}</h3>
               <span className="kecil" style={{ marginLeft: 'auto' }}>
@@ -453,11 +464,11 @@ function Verifikasi({ data }) {
           </div>
         ))}
       </div>
-      {data.catatanGenre ? <div className="blok md" dangerouslySetInnerHTML={{ __html: marked.parse(data.catatanGenre) }} /> : <p className="kosong">Bagian Catatan genre tidak ada.</p>}
+      {data.catatanGenre ? <div className="blok md" dangerouslySetInnerHTML={{ __html: markdownKeHtml(data.catatanGenre) }} /> : <p className="kosong">Bagian Catatan genre tidak ada.</p>}
       {data.sumberMd && (
         <div className="blok md">
           <h2 className="label">Sumber</h2>
-          <div dangerouslySetInnerHTML={{ __html: marked.parse(data.sumberMd) }} />
+          <div dangerouslySetInnerHTML={{ __html: markdownKeHtml(data.sumberMd) }} />
         </div>
       )}
     </>
@@ -489,36 +500,49 @@ function Aset({ c, aset, pilih }) {
       </div>
       <div className="blok">
         <h2 className="label">Per slide</h2>
-        <table className="tabel">
-          <thead>
-            <tr>
-              <th>Slide</th>
-              <th>Ilustrasi</th>
-              <th>Foto</th>
-              <th>Lisensi</th>
-              <th>TikTok</th>
-              <th>Instagram</th>
-            </tr>
-          </thead>
-          <tbody>
-            {c.slide.map((s) => {
-              const a = aset.slide[s.nomor] || {};
-              const pakai = s.sumber.jenis === 'pakai-ulang' || s.sumber.jenis === 'pustaka';
-              return (
-                <tr key={s.nomor} style={{ cursor: 'pointer' }} onClick={() => pilih(s.nomor)}>
-                  <td>
-                    {dua(s.nomor)} <span className="redup kecil">{s.jenis}</span>
-                  </td>
-                  {pakai ? <td className={a.ilustrasi ? 'status-ada' : 'status-kurang'}>{a.ilustrasi ? 'pakai ulang' : 'sumber belum ada'}</td> : sel(a.ilustrasi, a.berkasIlustrasi)}
-                  {sel(a.arsip, a.berkasArsip)}
-                  <td className={`kecil ${s.foto?.lisensi === 'Belum dicek' ? 'status-kurang' : ''}`}>{s.foto?.lisensi || (s.sumber.jenis === 'arsip' ? s.sumber.lisensi : '-')}</td>
-                  {sel(a.render.tiktok, true)}
-                  {sel(a.render.instagram, true)}
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
+        <div className="wadah-tabel">
+          <table className="tabel">
+            <thead>
+              <tr>
+                <th>Slide</th>
+                <th>Ilustrasi</th>
+                <th>Foto</th>
+                <th>Lisensi</th>
+                <th>TikTok</th>
+                <th>Instagram</th>
+              </tr>
+            </thead>
+            <tbody>
+              {c.slide.map((s) => {
+                const a = aset.slide[s.nomor] || {};
+                const pakai = s.sumber.jenis === 'pakai-ulang' || s.sumber.jenis === 'pustaka';
+                return (
+                  <tr key={s.nomor} style={{ cursor: 'pointer' }} onClick={() => pilih(s.nomor)}>
+                    <td>
+                      <button
+                        type="button"
+                        className="tombol-lompat"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          pilih(s.nomor);
+                        }}
+                      >
+                        <span className="sr-only">Lihat slide </span>
+                        {dua(s.nomor)}
+                      </button>{' '}
+                      <span className="redup kecil">{s.jenis}</span>
+                    </td>
+                    {pakai ? <td className={a.ilustrasi ? 'status-ada' : 'status-kurang'}>{a.ilustrasi ? 'pakai ulang' : 'sumber belum ada'}</td> : sel(a.ilustrasi, a.berkasIlustrasi)}
+                    {sel(a.arsip, a.berkasArsip)}
+                    <td className={`kecil ${s.foto?.lisensi === 'Belum dicek' ? 'status-kurang' : ''}`}>{s.foto?.lisensi || (s.sumber.jenis === 'arsip' ? s.sumber.lisensi : '-')}</td>
+                    {sel(a.render.tiktok, true)}
+                    {sel(a.render.instagram, true)}
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
         <p className="redup kecil">
           Berkas dicari di <code>{aset.folder}</code>: ilustrasi/slide-XX, arsip/slide-XX (png, jpg, webp), render/tiktok/NN.png, dan render/instagram/NN.png.
         </p>
