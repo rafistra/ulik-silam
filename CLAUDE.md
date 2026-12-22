@@ -14,6 +14,7 @@ Komunikasi dengan Rafi dalam Bahasa Indonesia. Prompt untuk generator AI (Gemini
 - **Tampilan**: `merek/<akun>/` (`merek/ulik-silam/`, `merek/ulik-malam/`; salinan beku sistem desain tiap akun). Token, warna, huruf, dan logo hanya diambil dari sini; jangan hard-code nilai lain.
 - **Aset pakai ulang**: `pustaka/`. Sebelum menulis prompt atau riset busana baru, cek dulu apakah tokoh, busana, latar, musik, atau SFX-nya sudah ada di pustaka.
 - **Aturan genre dan produksi**: skill di `.claude/skills/`. Di repo ini selalu pakai versi project ini (misalnya `pov-sejarah`), bukan skill akun claude.ai yang bernama sama (misalnya `pov-sejarah:pov-sejarah`); versi akun hanya untuk Claude Chat dan bisa tertinggal. Skill diubah di sini lebih dulu, lalu diunggah ulang ke claude.ai.
+- **Skill antislop** (`antislop` dan `antislop-*`, dari `miqdadbadjuber/anti-slop`): hanya untuk antarmuka katalog (`aplikasi/katalog`), halaman web, dan komentar kode. Tidak dipakai untuk naskah, teks layar, kartu Ulikan, judul, caption, prompt generator, carousel, sampul, maupun tampilan video (`paket/video`); semua itu mengikuti skill genre, `pov-produksi`, dan `merek/<akun>/`. Bila aturannya berbenturan dengan `merek/` atau CLAUDE.md, yang berlaku `merek/` dan CLAUDE.md. Isinya tidak diubah di sini; perbarui dengan memasang ulang dari repo asalnya.
 
 ## Batas kerja
 
