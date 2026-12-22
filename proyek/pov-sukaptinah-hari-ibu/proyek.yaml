@@ -4,21 +4,22 @@ format: POV
 lapisan: ["Sejarah"]
 latar: "Yogyakarta dan Bandung"
 seri: ""
-tahap: Rakit & render
+tahap: Tayang
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v2, 2026-12-22"
 merek: null
 adegan: 17
 lembar_karakter: ["Siti Sukaptinah", "Siti Sukaptinah Muda", "Emma Poeradiredja", "Maria Ullfah"]
-aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
-render: ""
-tanggal_render: null
-tanggal_tayang: null
+aset: {ilustrasi: 17, narasi: 17, musik: 3, sfx: 0}
+render: render/pov-sukaptinah-hari-ibu-2026-12-22-v2.mp4
+tanggal_render: 2026-12-22
+tanggal_tayang: 2026-12-22
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "Hari Ibu 22 Desember, sesi Claude Code 2026-12-22"
-catatan: "Konsep v2, suara Citra. Tanpa SFX (keputusan Rafi 2026-12-22). Gambar diterima Rafi apa adanya. Klip adegan 1, 4, 17 direnggangkan sesuai durasi adegan (asli di ilustrasi/asli); efek suasana dan butiran film terpasang; durasi 2:42. Siap render final"
+catatan: "Konsep v2, suara Citra. Tanpa SFX (keputusan Rafi 2026-12-22). Gambar diterima Rafi apa adanya. Klip adegan 1, 4, 17 direnggangkan sesuai durasi adegan (asli di ilustrasi/asli); efek suasana dan butiran film terpasang; durasi 2:42"
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
 jjcore_model: eleven_v4_turbo
+sampul: {"adegan":10,"latar":"Kisah Siti Sukaptinah","tiktok":{"x":-2.1,"y":-1.9,"skala":1.14}}

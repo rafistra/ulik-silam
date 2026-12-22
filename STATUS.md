@@ -10,8 +10,8 @@ Diperbarui: 2026-12-22, 100 proyek
 | Brief | 0 | - |
 | Naskah terverifikasi | 30 | - |
 | Aset | 1 | 1 / 2 |
-| Rakit & render | 3 | 1 / 2 |
-| Tayang | 65 | - |
+| Rakit & render | 2 | 0 / 2 |
+| Tayang | 66 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
@@ -63,7 +63,6 @@ Diperbarui: 2026-12-22, 100 proyek
 | --- | --- | --- | --- | --- | --- | --- |
 | gabungan-narasi-inggit-garnasih | Kuantar ke Gerbang: Inggit Garnasih (seri lengkap) | Gabungan | Gabungan, 3 bagian | 2026-12-16 | - | - |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
-| pov-sukaptinah-hari-ibu | Lahirnya Hari Ibu | POV | Sejarah | - | - | - |
 
 ### Tayang
 
@@ -75,6 +74,7 @@ Diperbarui: 2026-12-22, 100 proyek
 | pov-roehana-koeddoes | POV: Kamu Roehana Koeddoes di Koto Gadang, 1912 (prioritas 4) | POV | Sejarah | 2026-11-23 | 1.047 | 1.248 |
 | pov-buruh-minyak-sangasanga | POV: Kamu Buruh Minyak di Sangasanga 1947 (prioritas 5) | POV | Sejarah | 2026-11-29 | - | - |
 | pov-kuli-deli-rhemrev | POV: Kamu Kuli Kontrak di Kebun Tembakau Deli (prioritas 6) | POV | Sejarah | 2026-12-03 | - | - |
+| pov-sukaptinah-hari-ibu | Lahirnya Hari Ibu | POV | Sejarah | 2026-12-22 | - | - |
 | narasi-mardiyem-momoye | Mereka Memanggilnya Momoye | Narasi | Sejarah | 2026-12-17 | - | - |
 | narasi-inggit-garnasih-part-3 | Surat Bertanda Tangan Hatta untuk Inggit dan Soekarno (Part 3) | Narasi, pencerita, Part 3 dari 3 | Sejarah | 2026-12-14 | - | - |
 | narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi, pencerita, Part 1 dari 3 | Sejarah | 2026-12-13 | - | - |
