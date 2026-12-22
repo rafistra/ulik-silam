@@ -9,8 +9,8 @@ Diperbarui: 2026-12-22, 100 proyek
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 30 | - |
-| Aset | 2 | 2 / 2 |
-| Rakit & render | 2 | 0 / 2 |
+| Aset | 1 | 1 / 2 |
+| Rakit & render | 3 | 1 / 2 |
 | Tayang | 65 | - |
 | Evaluasi | 0 | - |
 
@@ -56,7 +56,6 @@ Diperbarui: 2026-12-22, 100 proyek
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
 | narasi-350-tahun-dijajah | Benarkah Kita Dijajah Selama 350 Tahun? | Narasi | Sejarah | - | - | - |
-| pov-sukaptinah-hari-ibu | Lahirnya Hari Ibu | POV | Sejarah | - | - | - |
 
 ### Rakit & render
 
@@ -64,6 +63,7 @@ Diperbarui: 2026-12-22, 100 proyek
 | --- | --- | --- | --- | --- | --- | --- |
 | gabungan-narasi-inggit-garnasih | Kuantar ke Gerbang: Inggit Garnasih (seri lengkap) | Gabungan | Gabungan, 3 bagian | 2026-12-16 | - | - |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
+| pov-sukaptinah-hari-ibu | Lahirnya Hari Ibu | POV | Sejarah | - | - | - |
 
 ### Tayang
 

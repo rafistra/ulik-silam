@@ -31,5 +31,173 @@
     "1": {
       "dariGabungan": 4.5
     }
-  }
+  },
+  "EFEK_ADEGAN": {
+    "1": [
+      {
+        "efek": "debu-cahaya",
+        "x": 38,
+        "y": 33,
+        "lebar": 50,
+        "tinggi": 35,
+        "kuat": 0.4
+      }
+    ],
+    "2": [
+      {
+        "efek": "debu-cahaya",
+        "x": 68,
+        "y": 25,
+        "lebar": 55,
+        "tinggi": 35,
+        "kuat": 0.5
+      }
+    ],
+    "3": [
+      {
+        "efek": "kedip-pelita",
+        "x": 70,
+        "y": 15,
+        "kuat": 0.6
+      }
+    ],
+    "4": [
+      {
+        "efek": "kedip-pelita",
+        "x": 45,
+        "y": 30,
+        "kuat": 0.45
+      }
+    ],
+    "5": [
+      {
+        "efek": "debu-cahaya",
+        "x": 32,
+        "y": 30,
+        "lebar": 55,
+        "tinggi": 35,
+        "kuat": 0.4
+      }
+    ],
+    "6": [
+      {
+        "efek": "debu-cahaya",
+        "x": 42,
+        "y": 25,
+        "lebar": 60,
+        "tinggi": 35,
+        "kuat": 0.4
+      }
+    ],
+    "7": [
+      {
+        "efek": "debu-cahaya",
+        "x": 68,
+        "y": 42,
+        "lebar": 60,
+        "tinggi": 45,
+        "kuat": 0.5
+      }
+    ],
+    "8": [
+      {
+        "efek": "kedip-pelita",
+        "x": 62,
+        "y": 10,
+        "kuat": 0.35
+      }
+    ],
+    "9": [
+      {
+        "efek": "debu-cahaya",
+        "x": 45,
+        "y": 28,
+        "lebar": 70,
+        "tinggi": 35,
+        "kuat": 0.4
+      }
+    ],
+    "10": [
+      {
+        "efek": "debu-cahaya",
+        "x": 45,
+        "y": 30,
+        "lebar": 60,
+        "tinggi": 35,
+        "kuat": 0.35
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.35
+      }
+    ],
+    "11": [
+      {
+        "efek": "denyut-gelap",
+        "x": 66,
+        "kuat": 0.4
+      }
+    ],
+    "12": [
+      {
+        "efek": "debu-cahaya",
+        "x": 35,
+        "y": 30,
+        "lebar": 60,
+        "tinggi": 40,
+        "kuat": 0.4
+      }
+    ],
+    "13": [
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.6
+      }
+    ],
+    "14": [
+      {
+        "efek": "debu-cahaya",
+        "x": 55,
+        "y": 22,
+        "lebar": 80,
+        "tinggi": 35,
+        "kuat": 0.35
+      }
+    ],
+    "15": [
+      {
+        "efek": "kedip-pelita",
+        "x": 75,
+        "y": 41,
+        "kuat": 0.5
+      },
+      {
+        "efek": "debu-cahaya",
+        "x": 72,
+        "y": 50,
+        "lebar": 45,
+        "tinggi": 30,
+        "kuat": 0.45
+      }
+    ],
+    "16": [
+      {
+        "efek": "kabut",
+        "y": 38,
+        "tinggi": 18,
+        "kuat": 0.25
+      }
+    ],
+    "17": [
+      {
+        "efek": "debu-cahaya",
+        "x": 50,
+        "y": 38,
+        "lebar": 55,
+        "tinggi": 40,
+        "kuat": 0.35
+      }
+    ]
+  },
+  "BUTIRAN_FILM": 0.5
 }

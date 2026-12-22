@@ -4,7 +4,7 @@ format: POV
 lapisan: ["Sejarah"]
 latar: "Yogyakarta dan Bandung"
 seri: ""
-tahap: Aset
+tahap: Rakit & render
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v2, 2026-12-22"
@@ -18,7 +18,7 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "Hari Ibu 22 Desember, sesi Claude Code 2026-12-22"
-catatan: "Konsep v2, suara Citra. Tanpa SFX (keputusan Rafi 2026-12-22). Narasi, musik, ilustrasi, dan 4 klip masuk; durasi 2:42. Motif parang di gambar diterima Rafi untuk video ini. Menunggu perbaikan gambar adegan 2, 3, 11 sebelum render"
+catatan: "Konsep v2, suara Citra. Tanpa SFX (keputusan Rafi 2026-12-22). Gambar diterima Rafi apa adanya. Klip adegan 1, 4, 17 direnggangkan sesuai durasi adegan (asli di ilustrasi/asli); efek suasana dan butiran film terpasang; durasi 2:42. Siap render final"
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
 jjcore_model: eleven_v4_turbo
