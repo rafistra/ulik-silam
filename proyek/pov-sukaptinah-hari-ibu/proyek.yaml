@@ -4,7 +4,7 @@ format: POV
 lapisan: ["Sejarah"]
 latar: "Yogyakarta dan Bandung"
 seri: ""
-tahap: Naskah terverifikasi
+tahap: Aset
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1, 2026-12-22"
@@ -18,4 +18,7 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "Hari Ibu 22 Desember, sesi Claude Code 2026-12-22"
-catatan: "Konsep v1 disetujui 2026-12-22. Adegan 15 tanpa nama Soetinah karena sumbernya belum bisa dibuka. Perkiraan ±2:46 dengan suara Citra dan kartu judul; siap ke tahap Aset"
+catatan: "Konsep v1 disetujui 2026-12-22, suara Citra. Tahap Aset sejak 2026-12-22; perkiraan ±2:46 dengan kartu judul. Berkas 6 SFX pustaka tidak ada di laptop ini"
+jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
+jjcore_voice: Citra - Gentle, Inviting and Calm
+jjcore_model: eleven_v4_turbo
