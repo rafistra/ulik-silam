@@ -1,0 +1,22 @@
+{
+  "id": "bunga-putih-sukaptinah-hari-ibu",
+  "jenis": "musik",
+  "judul": "Bunga Putih (Lembut, berakhir terbuka seperti pertanyaan)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Yogyakarta dan Bandung",
+  "file": [
+    "cue-3-bunga-putih.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-sukaptinah-hari-ibu",
+      "berkas": "musik/cue-3-bunga-putih.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-sukaptinah-hari-ibu"
+  ]
+}

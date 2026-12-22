@@ -1,0 +1,22 @@
+{
+  "id": "tembang-pertama-sukaptinah-hari-ibu",
+  "jenis": "musik",
+  "judul": "Tembang Pertama (Gugup sebentar, lalu hangat dan mengenang)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Yogyakarta dan Bandung",
+  "file": [
+    "cue-1-tembang-pertama.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-sukaptinah-hari-ibu",
+      "berkas": "musik/cue-1-tembang-pertama.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-sukaptinah-hari-ibu"
+  ]
+}

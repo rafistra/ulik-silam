@@ -1,0 +1,59 @@
+{
+  "id": "siti-sukaptinah-1938",
+  "jenis": "tokoh",
+  "judul": "Siti Sukaptinah",
+  "versi": 1,
+  "status": "draf",
+  "era": "1938",
+  "wilayah": "Yogyakarta dan Bandung",
+  "tokoh": [
+    "Siti Sukaptinah"
+  ],
+  "file": [
+    "lembar-siti-sukaptinah.jpeg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Wajah dan rambut",
+      "pilihan": "Dahi tinggi lebar, alis tipis melengkung, hidung lebar, rambut disisir ke belakang",
+      "sumber": "Potret 1954 (https://commons.wikimedia.org/wiki/File:Njonja_Sunarjo_Mangunpuspito,_Kami_Perkenalkan_%281954%29,_p141.jpg), dibuat lebih muda",
+      "status": "Terverifikasi"
+    },
+    {
+      "unsur": "Kebaya polos terang berleher V",
+      "pilihan": "Krem (1938), putih (1928)",
+      "sumber": "Potret 1954; kebaya terang di foto panitia 1928 (https://commons.wikimedia.org/wiki/File:Congres_Perempoean_Indonesia_%281928%29.jpg)",
+      "status": "Terverifikasi"
+    },
+    {
+      "unsur": "Kain batik",
+      "pilihan": "Truntum (1938), kawung kecil (1928)",
+      "sumber": "Batik klasik Yogyakarta; motif kainnya tidak tercatat",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Kain bercorak miring",
+      "pilihan": "Tidak dipakai",
+      "sumber": "Terlihat di potret masa tua (https://commons.wikimedia.org/wiki/File:Ny._Siti_Sukaptinah_Sunaryo_Mangunpuspito.jpg), menyerupai parang",
+      "status": "Dihindari"
+    }
+  ],
+  "rujukan": [
+    {
+      "judul": "Njonja Sunarjo Mangunpuspito, Kami Perkenalkan (1954)",
+      "url": "https://commons.wikimedia.org/wiki/File:Njonja_Sunarjo_Mangunpuspito,_Kami_Perkenalkan_%281954%29,_p141.jpg",
+      "lisensi": "domain publik di Indonesia (terbitan pemerintah)",
+      "unsur": "bentuk wajah, dahi, alis, hidung, tahi lalat pipi kanan, dan rambut (usia 46, dibuat lebih muda)"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-sukaptinah-hari-ibu",
+      "berkas": "ilustrasi/lembar-siti-sukaptinah.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-sukaptinah-hari-ibu"
+  ]
+}

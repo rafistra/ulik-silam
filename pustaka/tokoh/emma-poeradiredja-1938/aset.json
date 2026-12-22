@@ -1,0 +1,47 @@
+{
+  "id": "emma-poeradiredja-1938",
+  "jenis": "tokoh",
+  "judul": "Emma Poeradiredja",
+  "versi": 1,
+  "status": "draf",
+  "era": "1938",
+  "wilayah": "Yogyakarta dan Bandung",
+  "tokoh": [
+    "Emma Poeradiredja"
+  ],
+  "file": [
+    "lembar-emma-poeradiredja.jpeg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Wajah dan rambut",
+      "pilihan": "Wajah lebar, dahi tinggi, rambut ke belakang, tanpa kacamata",
+      "sumber": "Potret 1971 (https://commons.wikimedia.org/wiki/File:Emma_Puradiredja,_Memperkenalkan_Anggota-Anggota_DPR_Hasil_Pemilu_1971,_p176.jpg) berkacamata; foto 1930-an tidak ditemukan",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Kebaya merah plum, tiga bros",
+      "pilihan": "Kebaya berkerah V",
+      "sumber": "Bentuk kebaya dari potret 1971; warna dan bros tidak tercatat",
+      "status": "Tafsir"
+    }
+  ],
+  "rujukan": [
+    {
+      "judul": "Emma Puradiredja, Memperkenalkan Anggota-Anggota DPR Hasil Pemilu 1971",
+      "url": "https://commons.wikimedia.org/wiki/File:Emma_Puradiredja,_Memperkenalkan_Anggota-Anggota_DPR_Hasil_Pemilu_1971,_p176.jpg",
+      "lisensi": "domain publik di Indonesia (terbitan pemerintah)",
+      "unsur": "bentuk wajah, dahi, hidung, dan rambut (usia 60-an, dibuat lebih muda)"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-sukaptinah-hari-ibu",
+      "berkas": "ilustrasi/lembar-emma-poeradiredja.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-sukaptinah-hari-ibu"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "maria-ullfah-1938",
+  "jenis": "tokoh",
+  "judul": "Maria Ullfah",
+  "versi": 1,
+  "status": "draf",
+  "era": "1938",
+  "wilayah": "Yogyakarta dan Bandung",
+  "tokoh": [
+    "Maria Ullfah"
+  ],
+  "file": [
+    "lembar-maria-ullfah.jpeg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Wajah, rambut, kebaya berkerah lipat",
+      "pilihan": "Wajah oval panjang, mata besar, kebaya bercorak kecil",
+      "sumber": "Djawa Baroe 1943 (https://commons.wikimedia.org/wiki/File:Maria_Ulfah_Santoso,_Djawa_Baroe,_Vol._1,_Iss._7_%281943-04-01%29,_p4.jpg)",
+      "status": "Terverifikasi"
+    }
+  ],
+  "rujukan": [
+    {
+      "judul": "Maria Ulfah Santoso, Djawa Baroe (1943)",
+      "url": "https://commons.wikimedia.org/wiki/File:Maria_Ulfah_Santoso,_Djawa_Baroe,_Vol._1,_Iss._7_%281943-04-01%29,_p4.jpg",
+      "lisensi": "domain publik",
+      "unsur": "bentuk wajah, mata, bibir, rambut, dan kerah kebaya"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-sukaptinah-hari-ibu",
+      "berkas": "ilustrasi/lembar-maria-ullfah.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-sukaptinah-hari-ibu"
+  ]
+}

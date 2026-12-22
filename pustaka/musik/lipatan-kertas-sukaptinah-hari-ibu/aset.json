@@ -1,0 +1,22 @@
+{
+  "id": "lipatan-kertas-sukaptinah-hari-ibu",
+  "jenis": "musik",
+  "judul": "Lipatan Kertas (Mantap, menegang, lalu lega dan hampir senyap)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Yogyakarta dan Bandung",
+  "file": [
+    "cue-2-lipatan-kertas.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-sukaptinah-hari-ibu",
+      "berkas": "musik/cue-2-lipatan-kertas.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-sukaptinah-hari-ibu"
+  ]
+}

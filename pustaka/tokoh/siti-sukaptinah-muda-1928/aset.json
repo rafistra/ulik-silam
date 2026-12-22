@@ -1,0 +1,47 @@
+{
+  "id": "siti-sukaptinah-muda-1928",
+  "jenis": "tokoh",
+  "judul": "Siti Sukaptinah Muda",
+  "versi": 1,
+  "status": "draf",
+  "era": "1928",
+  "wilayah": "Yogyakarta dan Bandung",
+  "tokoh": [
+    "Siti Sukaptinah Muda"
+  ],
+  "file": [
+    "lembar-siti-sukaptinah-muda.jpeg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Tanpa kerudung",
+      "pilihan": "Sanggul rendah terbuka",
+      "sumber": "Foto panitia 1928. Keterangannya menulis \"dari kanan ke kiri\", tetapi letak dua perempuan berkerudung dari Aisyiyah hanya cocok bila dibaca dari kiri gambar, jadi Sukaptinah diperkirakan orang ketiga dari kiri",
+      "status": "Tafsir"
+    }
+  ],
+  "rujukan": [
+    {
+      "judul": "Njonja Sunarjo Mangunpuspito, Kami Perkenalkan (1954)",
+      "url": "https://commons.wikimedia.org/wiki/File:Njonja_Sunarjo_Mangunpuspito,_Kami_Perkenalkan_%281954%29,_p141.jpg",
+      "lisensi": "domain publik di Indonesia (terbitan pemerintah)",
+      "unsur": "bentuk wajah, dahi, alis, hidung, tahi lalat pipi kanan, dan rambut (usia 46, dibuat lebih muda)"
+    },
+    {
+      "judul": "Congres Perempoean Indonesia (1928)",
+      "url": "https://commons.wikimedia.org/wiki/File:Congres_Perempoean_Indonesia_%281928%29.jpg",
+      "lisensi": "domain publik (pembuat anonim, 1928)",
+      "unsur": "kebaya terang dan sanggul rendah tanpa kerudung. Sukaptinah diperkirakan orang ketiga dari kiri di gambar"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-sukaptinah-hari-ibu",
+      "berkas": "ilustrasi/lembar-siti-sukaptinah-muda.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-sukaptinah-hari-ibu"
+  ]
+}
