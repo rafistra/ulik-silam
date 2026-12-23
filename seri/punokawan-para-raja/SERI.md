@@ -6,7 +6,7 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 
 | Keputusan | Isi |
 | --- | --- |
-| Bentuk seri | Lepas, 4 video, satu lakon per tokoh |
+| Bentuk seri | Lepas, 5 video: satu lakon per tokoh dan satu kisah asal-usul |
 | Benang merah | Abdi diremehkan atau dituduh, lalu para penguasa kena batunya |
 | Gaya tutur | Dalang, sama di semua video |
 | Voice narator | Belum dipilih; dalam, berwibawa, dan mampu jenaka. Sama di semua video |
@@ -14,20 +14,21 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 | Pakem rupa | Wayang kulit purwa Jawa, terutama gaya Surakarta, diterjemahkan ke tubuh manusia; rinciannya di `proyek/narasi-petruk-dadi-ratu/KONSEP.md` (Pakem rupa dan Catatan akurasi visual) |
 | Lembar pakai ulang | Petruk, Semar, Kresna, Baladewa, Kalimasada, Gareng, Bagong, dan Rumah Semar dari video pertama (pakai file gambar yang sama, jangan dibuat ulang) |
 | Pagar | Semar tidak dijadikan lelucon; ciri tubuh Punokawan tidak ditertawakan; tanpa tokoh politik nyata; tanpa motif parang |
-| Uji coba | Petruk Dadi Ratu diproduksi dulu dan masuk playlist "Di Balik Legenda". Konsep lakon lain boleh disiapkan lebih dulu (keputusan Rafi, 23 Desember 2026), tetapi produksinya menunggu hasil TikTok Petruk; patokan kasarnya ±5.915 views (Si Pitung). Playlist sendiri dibuat sesudah keempatnya tayang |
+| Uji coba | Semar Mbangun Kahyangan diproduksi lebih dulu, lalu Petruk Dadi Ratu (keputusan Rafi, 23 Desember 2026). Keduanya masuk playlist "Di Balik Legenda". Konsep lakon lain boleh disiapkan, tetapi produksinya menunggu hasil TikTok video pertama; patokan kasarnya ±5.915 views (Si Pitung). Playlist sendiri dibuat sesudah semuanya tayang |
 
 ## Peta seri
 
 | Urutan | Kisah | Tokoh pusat | Versi acuan | Kesakralan | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1.2 disetujui, siap produksi |
+| 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1.4 disetujui, siap produksi |
 | 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; tahap Aset sejak 23 Desember 2026 |
-| 3 | Gareng Dadi Ratu | Gareng | Belum cukup; cerita bersambung Radar Madiun tidak lengkap | Perlu dicek | Rencana |
-| 4 | Bagong Kembar atau Bagong Gugat | Bagong | Belum ada; Bagong Kembar baru blog, Bagong Gugat punya skripsi UB yang belum terbaca | Perlu dicek | Rencana |
+| 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Naskah (2A), menunggu persetujuan |
+| 4 | Gareng Dadi Ratu | Gareng | Belum cukup; cerita bersambung Radar Madiun tidak lengkap | Perlu dicek | Rencana |
+| 5 | Bagong Kembar atau Bagong Gugat | Bagong | Belum ada; Bagong Kembar baru blog, Bagong Gugat punya skripsi UB yang belum terbaca | Perlu dicek | Rencana |
 
 ## Catatan sumber
 
-- Lakon nomor 3 dan 4 tidak boleh masuk Tahap 2A sebelum punya versi acuan berkekuatan Kuat atau Cukup.
+- Lakon nomor 4 dan 5 tidak boleh masuk Tahap 2A sebelum punya versi acuan berkekuatan Kuat atau Cukup.
 - Hook sementara Bagong Kembar ("Semua orang melihat Bagong mencuri") perlu diganti: di versi yang sudah dibaca, tuduhannya menyusup ke taman istana.
 - Gareng: buku Sunarto, *Wayang Panakawan Nusantara* (ISI Yogyakarta, 2013), memuat "Lakon Pandupragola (Gareng Dadi Ratu)"; isinya belum terbaca. Pentas Ki Hadi Sugito juga ada rekamannya.
 - Bagong: skripsi Universitas Brawijaya "Struktur Dramatik Lakon Bagong Gugat Oleh Ki Seno Nugroho" (https://repository.ub.ac.id/id/eprint/214550/) menolak alat otomatis; perlu diunduh Rafi.
@@ -35,4 +36,7 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 
 ## Ide cadangan seri
 
-- Semar Papa; asal-usul Gareng dan Petruk; Petruk Kelangan Pethel; Bagong atau Bawor Dadi Ratu; Punokawan yang tidak ada di Mahabharata India.
+- Semar Papa; Petruk Kelangan Pethel; Bagong atau Bawor Dadi Ratu; Punokawan yang tidak ada di Mahabharata India.
+- Semar Kuning: Abimanyu disuruh meludahi kuncung Semar yang menegur Kresna; bencana berhenti sesudah Kresna meminta maaf. Sumber kuat: Sindung Tjahyadi, Jurnal Filsafat 19(2), 2009 (https://journal.ugm.ac.id/wisdom/article/download/3441/9406). Beri jarak tayang dari Semar Mbangun Kahyangan karena polanya mirip.
+- Asal-usul Gareng dan Petruk: dua pemuda berkelahi sampai rupa mereka rusak. Sumber kuat: naskah Laire Punakawan (http://digilib.isi.ac.id/4001/1/Laire%20Punakawan%20Binder2.pdf), adegan 5 dan seterusnya; versi lain di jurnal Gelar (https://jurnal.isi-ska.ac.id/index.php/gelar/article/download/2632/pdf/8160). Bisa menjadi lanjutan Lomba Menelan Gunung.
+- Semar Gugat, versi Ki Sujud Kasubo: Semar menggugat Batara Ismaya, sisi dewanya sendiri. Sumber kuat: skripsi Universitas Airlangga (https://repository.unair.ac.id/117975/). Tokohnya banyak, perlu banyak dipangkas.
