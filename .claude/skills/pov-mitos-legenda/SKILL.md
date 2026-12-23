@@ -25,6 +25,7 @@ Jenis konsep ditentukan di brief:
 Batas cakupan:
 
 - **Termasuk:** mitos, legenda, dan epos Indonesia maupun dunia, dari naskah maupun tradisi lisan.
+- **Batas dengan narasi-mitos-legenda:** kisah yang dituturkan narator orang ketiga tanpa posisi "kamu" (misalnya lakon wayang bergaya dalang) masuk narasi-mitos-legenda.
 - **Batas dengan pov-sejarah:** tokoh atau peristiwa tercatat yang kisahnya bercampur legenda (Ken Arok, Gajah Mada) masuk pov-sejarah bila fokusnya peristiwa historis, dan masuk skill ini bila fokusnya legendanya sendiri. Bila legenda dan catatan sejarah sama kuat, pakai `Legenda, Sejarah` dan bedakan keduanya di Peta versi.
 - **Batas dengan pov-rekaan:** kisah realis karangan baru masuk pov-rekaan. Skill ini bertumpu pada cerita yang sudah ada dalam tradisi; karangan hanya boleh sebagai sisipan (2A.3), kecuali di kisah makhluk, yang kejadiannya boleh karangan selama makhluknya mengikuti tradisi.
 - **Kisah hantu "nyata" masa kini** (cerita viral, utas media sosial, pengalaman orang yang masih hidup, misalnya KKN di Desa Penari) tidak dikerjakan: latarnya bukan masa lalu dan menyangkut orang nyata. Tawarkan kisah makhluk dengan makhluk yang sama dan latar masa lalu.

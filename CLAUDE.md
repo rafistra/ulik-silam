@@ -21,7 +21,7 @@ Komunikasi dengan Rafi dalam Bahasa Indonesia. Prompt untuk generator AI (Gemini
 - Paling banyak 2 proyek sekaligus di tahap Aset dan Rakit & render, dihitung gabungan kedua akun (lihat `STATUS.md`).
 - Tahap setiap proyek disimpan di `proyek/<slug>/proyek.yaml`. `STATUS.md` dibuat ulang dari semua `proyek.yaml` dengan `python3 scripts/buat-status.py` (Windows: `py -3` bila `python3` hanya alias Microsoft Store); jangan diedit manual.
 - Repo ini dipakai dua akun, Ulik Silam dan Ulik Malam. Kolom `akun` di `proyek.yaml` (`ulik-silam` atau `ulik-malam`; tidak ada = `ulik-silam`) menentukan merek `merek/<akun>/` yang dipakai render. Proyek Ulik Malam berslug `malam-...` dan mencatat `seri` dan `episode`; rencana serinya di `seri/<slug-seri>/` (`SERI.md`, `seri.yaml`).
-- Skill per akun: Ulik Silam memakai skill genre (`pov-sejarah`, `pov-mitos-legenda`, `pov-rekaan`, `narasi-sejarah`, `daftar-sejarah`, `carousel-ulik-silam`); Ulik Malam memakai `ulik-malam-konsep`. Produksi video kedua akun memakai `pov-produksi`.
+- Skill per akun: Ulik Silam memakai skill genre (`pov-sejarah`, `pov-mitos-legenda`, `pov-rekaan`, `narasi-sejarah`, `narasi-mitos-legenda`, `daftar-sejarah`, `carousel-ulik-silam`); Ulik Malam memakai `ulik-malam-konsep`. Produksi video kedua akun memakai `pov-produksi`.
 - Proyek Remotion lama (sebelum repo) tetap di folder `pov/` sebagai arsip. Path aslinya dicatat di `proyek.yaml` (`arsip_lama`).
 
 ## Aset berat

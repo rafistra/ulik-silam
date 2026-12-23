@@ -23,7 +23,7 @@ Satu repo dan satu pipeline untuk dua akun:
 | | Ulik Silam | Ulik Malam |
 | --- | --- | --- |
 | Isi | Sejarah, mitos, legenda, dan rekaan sejarah Nusantara | Cerita seram Nusantara dalam bentuk seri (legenda, urban legend, kisah nyata, rekaan) |
-| Skill konsep | `pov-sejarah`, `pov-mitos-legenda`, `pov-rekaan`, `narasi-sejarah`, `daftar-sejarah`, `carousel-ulik-silam` | `ulik-malam-konsep` (rencana seri di `seri/`, lalu KONSEP.md per episode) |
+| Skill konsep | `pov-sejarah`, `pov-mitos-legenda`, `pov-rekaan`, `narasi-sejarah`, `narasi-mitos-legenda`, `daftar-sejarah`, `carousel-ulik-silam` | `ulik-malam-konsep` (rencana seri di `seri/`, lalu KONSEP.md per episode) |
 | Merek | `merek/ulik-silam/` | `merek/ulik-malam/` |
 | Video | Label lapisan, kartu Ulikan | Label seri, kartu Bersambung atau Jejak, adegan bunyi kunci, dialog tokoh, sampul tanpa logo |
 
