@@ -10,7 +10,7 @@ platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: ""
 merek: null
 adegan: 18
-lembar_karakter: []
+lembar_karakter: ["Petruk", "Semar", "Kresna", "Kalimasada", "Batara Guru", "Raja Amarta", "Gareng", "Bagong", "Kalawelang", "Tunggulnaga", "Balairung Amarta", "Balai Suralaya", "Rumah Semar"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
 render: ""
 tanggal_render: null
@@ -18,4 +18,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Tahap 2A (naskah dan verifikasi) menunggu persetujuan Rafi; visual, audio, dan caption belum ditulis. Seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md); produksi menunggu hasil video Petruk. Suara narator belum dipilih."
+catatan: "Naskah disetujui Rafi 23 Desember 2026; konsep lengkap (Tahap 2B) menunggu persetujuan Rafi. Lembar Petruk, Semar, Kresna, dan Kalimasada dipakai ulang dari narasi-petruk-dadi-ratu. Seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md); produksi menunggu hasil video Petruk. Suara narator belum dipilih."
