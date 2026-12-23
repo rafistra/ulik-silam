@@ -12,7 +12,7 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 | Voice narator | Belum dipilih; dalam, berwibawa, dan mampu jenaka. Sama di semua video |
 | Bingkai | Bayangan kelir di adegan pertama dan terakhir; di antaranya tokoh manusia |
 | Pakem rupa | Wayang kulit purwa Jawa, terutama gaya Surakarta, diterjemahkan ke tubuh manusia; rinciannya di `proyek/narasi-petruk-dadi-ratu/KONSEP.md` (Pakem rupa dan Catatan akurasi visual) |
-| Lembar pakai ulang | Petruk, Semar, Kresna, Baladewa, Kalimasada, Gareng, Bagong, dan Rumah Semar; Balai Suralaya dari video Semar; Togog dan Manikmaya dari Lomba Menelan Gunung bila dibutuhkan lagi (pakai file gambar yang sama, jangan dibuat ulang) |
+| Lembar pakai ulang | Petruk, Semar, Kresna, Baladewa, Kalimasada, Gareng, Bagong, Balairung Amarta, dan Rumah Semar; Arjuna (sama di Gareng Dadi Ratu dan Bagong Kembar); Balai Suralaya dari video Semar; Togog dan Manikmaya dari Lomba Menelan Gunung bila dibutuhkan lagi (pakai file gambar yang sama, jangan dibuat ulang) |
 | Pagar | Semar tidak dijadikan lelucon; ciri tubuh Punokawan tidak ditertawakan; tanpa tokoh politik nyata; tanpa motif parang |
 | Uji coba | Semar Mbangun Kahyangan diproduksi lebih dulu, lalu Petruk Dadi Ratu (keputusan Rafi, 23 Desember 2026). Keduanya masuk playlist "Di Balik Legenda". Konsep lakon lain boleh disiapkan, tetapi produksinya menunggu hasil TikTok video pertama; patokan kasarnya ±5.915 views (Si Pitung). Playlist sendiri dibuat sesudah semuanya tayang |
 
@@ -24,15 +24,16 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 | 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; tahap Aset sejak 23 Desember 2026 |
 | 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
 | 4 | Anak dari Bayangan (asal-usul) | Gareng, Petruk, dan Bagong | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati | Konsep v1 disetujui, siap produksi |
-| 5 | Gareng Dadi Ratu | Gareng | Belum cukup; cerita bersambung Radar Madiun tidak lengkap | Perlu dicek | Rencana |
-| 6 | Bagong Kembar atau Bagong Gugat | Bagong | Belum ada; Bagong Kembar baru blog, Bagong Gugat punya skripsi UB yang belum terbaca | Perlu dicek | Rencana |
+| 5 | Gareng Dadi Ratu | Gareng | Rekaman wayang orang Sekar Budaya Nusantara, diunggah 20 Juli 2018 (cukup) | Dihormati; Kresna dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
+| 6 | Bagong Kembar | Bagong | Rekaman pentas Ki Seno Nugroho, diunggah 1 November 2019 (cukup) | Dihormati; Kresna dan Batara Baruna dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
 
 ## Catatan sumber
 
-- Lakon nomor 5 dan 6 tidak boleh masuk Tahap 2A sebelum punya versi acuan berkekuatan Kuat atau Cukup.
-- Hook sementara Bagong Kembar ("Semua orang melihat Bagong mencuri") perlu diganti: di versi yang sudah dibaca, tuduhannya menyusup ke taman istana.
-- Gareng: buku Sunarto, *Wayang Panakawan Nusantara* (ISI Yogyakarta, 2013), memuat "Lakon Pandupragola (Gareng Dadi Ratu)"; isinya belum terbaca. Pentas Ki Hadi Sugito juga ada rekamannya.
-- Bagong: skripsi Universitas Brawijaya "Struktur Dramatik Lakon Bagong Gugat Oleh Ki Seno Nugroho" (https://repository.ub.ac.id/id/eprint/214550/) menolak alat otomatis; perlu diunduh Rafi.
+- Lakon nomor 5 dan 6 memakai rekaman pentas sebagai acuan (cukup). Rekamannya dibaca lewat takarir otomatis dan belum disimak; bagian yang perlu didengarkan Rafi ditulis di Alur produksi konsepnya.
+- Gareng Dadi Ratu: permintaan maaf Arjuna hanya ada di versi lain (Radar Madiun, blog), tidak terdengar di takarir acuan.
+- Bagong Kembar: pelaku yang menyamar berbeda-beda antarversi; di acuan (Ki Seno Nugroho) ia Jim Citrasena, penjaga beringin Amarta.
+- Gareng: buku Sunarto, *Wayang Panakawan Nusantara* (ISI Yogyakarta, 2013), memuat "Lakon Pandupragola (Gareng Dadi Ratu)"; isinya belum terbaca dan bisa menguatkan acuan.
+- Bagong Gugat (belum dikerjakan): skripsi Universitas Brawijaya "Struktur Dramatik Lakon Bagong Gugat Oleh Ki Seno Nugroho" (https://repository.ub.ac.id/id/eprint/214550/) menolak alat otomatis; perlu diunduh Rafi.
 - Semar: hook lama "raja para dewa lari ketakutan" hanya cocok dengan versi Ki Hadi Sugito, bukan versi acuan.
 
 ## Ide cadangan seri

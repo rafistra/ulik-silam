@@ -2,13 +2,13 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-24, 104 proyek
+Diperbarui: 2026-12-24, 106 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 33 | - |
+| Naskah terverifikasi | 35 | - |
 | Aset | 2 | 2 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 66 | - |
@@ -21,6 +21,8 @@ Diperbarui: 2026-12-24, 104 proyek
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
 | narasi-anak-dari-bayangan | Anak dari Bayangan | Narasi | Legenda, Mitos | - | - | - |
+| narasi-bagong-kembar | Bagong yang Mana? | Narasi | Legenda | - | - | - |
+| narasi-gareng-dadi-ratu | Harga Sehelai Jala | Narasi | Legenda | - | - | - |
 | narasi-lomba-menelan-gunung | Lomba Menelan Gunung | Narasi | Mitos | - | - | - |
 | narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin | Narasi | Sejarah | - | - | - |
 | narasi-petruk-dadi-ratu | Petruk Jadi Raja | Narasi | Legenda | - | - | - |
