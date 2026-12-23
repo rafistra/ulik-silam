@@ -12,7 +12,7 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 | Voice narator | Belum dipilih; dalam, berwibawa, dan mampu jenaka. Sama di semua video |
 | Bingkai | Bayangan kelir di adegan pertama dan terakhir; di antaranya tokoh manusia |
 | Pakem rupa | Wayang kulit purwa Jawa, terutama gaya Surakarta, diterjemahkan ke tubuh manusia; rinciannya di `proyek/narasi-petruk-dadi-ratu/KONSEP.md` (Pakem rupa dan Catatan akurasi visual) |
-| Lembar pakai ulang | Petruk, Semar, Kresna, Baladewa, Kalimasada, Gareng, Bagong, dan Rumah Semar dari video pertama (pakai file gambar yang sama, jangan dibuat ulang) |
+| Lembar pakai ulang | Petruk, Semar, Kresna, Baladewa, Kalimasada, Gareng, Bagong, dan Rumah Semar; Balai Suralaya dari video Semar; Togog dan Manikmaya dari Lomba Menelan Gunung bila dibutuhkan lagi (pakai file gambar yang sama, jangan dibuat ulang) |
 | Pagar | Semar tidak dijadikan lelucon; ciri tubuh Punokawan tidak ditertawakan; tanpa tokoh politik nyata; tanpa motif parang |
 | Uji coba | Semar Mbangun Kahyangan diproduksi lebih dulu, lalu Petruk Dadi Ratu (keputusan Rafi, 23 Desember 2026). Keduanya masuk playlist "Di Balik Legenda". Konsep lakon lain boleh disiapkan, tetapi produksinya menunggu hasil TikTok video pertama; patokan kasarnya ±5.915 views (Si Pitung). Playlist sendiri dibuat sesudah semuanya tayang |
 
@@ -22,7 +22,7 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 | --- | --- | --- | --- | --- | --- |
 | 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1.4 disetujui, siap produksi |
 | 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; tahap Aset sejak 23 Desember 2026 |
-| 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Naskah (2A), menunggu persetujuan |
+| 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep lengkap, menunggu persetujuan v1 |
 | 4 | Gareng Dadi Ratu | Gareng | Belum cukup; cerita bersambung Radar Madiun tidak lengkap | Perlu dicek | Rencana |
 | 5 | Bagong Kembar atau Bagong Gugat | Bagong | Belum ada; Bagong Kembar baru blog, Bagong Gugat punya skripsi UB yang belum terbaca | Perlu dicek | Rencana |
 
