@@ -8,8 +8,8 @@ Diperbarui: 2026-12-23, 102 proyek
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 32 | - |
-| Aset | 1 | 1 / 2 |
+| Naskah terverifikasi | 31 | - |
+| Aset | 2 | 2 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 66 | - |
 | Evaluasi | 0 | - |
@@ -22,7 +22,6 @@ Diperbarui: 2026-12-23, 102 proyek
 | --- | --- | --- | --- | --- | --- | --- |
 | narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin | Narasi | Sejarah | - | - | - |
 | narasi-petruk-dadi-ratu | Petruk Jadi Raja | Narasi | Legenda | - | - | - |
-| narasi-semar-mbangun-kahyangan | Semar Membangun Kahyangan | Narasi | Legenda, Mitos | - | - | - |
 | pov-awak-benares-tambora | POV: Kamu Awak Kapal Inggris saat Tambora Meletus 1815 | POV | Sejarah | - | - | - |
 | pov-awak-jung-pati-unus | POV: Kamu Awak Jung Pati Unus di Malaka 1513 | POV | Sejarah | - | - | - |
 | pov-awak-macan-tutul-laut-aru | POV: Kamu Awak Kapal Macan Tutul di Laut Aru | POV | Sejarah | - | - | - |
@@ -58,6 +57,7 @@ Diperbarui: 2026-12-23, 102 proyek
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
 | narasi-350-tahun-dijajah | Benarkah Kita Dijajah Selama 350 Tahun? | Narasi | Sejarah | - | - | - |
+| narasi-semar-mbangun-kahyangan | Semar Membangun Kahyangan | Narasi | Legenda, Mitos | - | - | - |
 
 ### Rakit & render
 

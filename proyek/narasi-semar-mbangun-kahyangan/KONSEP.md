@@ -13,7 +13,7 @@ Satu video narasi bergaya dalang tentang Semar, abdi tua yang satu kalimatnya di
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
-| Jumlah ilustrasi | 18 ilustrasi adegan + 6 lembar baru (2 tokoh, 2 pusaka, 2 tempat) = 24; 7 lembar lain dipakai ulang dari video Petruk |
+| Jumlah ilustrasi | 18 ilustrasi adegan + 13 lembar = 31; 7 lembar dipakai bersama video Petruk |
 | Lapisan | Legenda, Mitos |
 | Latar | Pewayangan Jawa |
 | Format | Narasi, seri lepas Punokawan & Para Raja |
@@ -1014,15 +1014,15 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 | Urutan | Kisah | Tokoh pusat | Versi acuan | Kesakralan | Status |
 | --- | --- | --- | --- | --- | --- |
 | 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1.2 disetujui, siap produksi |
-| 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; produksi menunggu hasil video Petruk |
+| 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; tahap Aset sejak 23 Desember 2026 |
 | 3 | Gareng Dadi Ratu | Gareng | Belum cukup; cerita bersambung Radar Madiun tidak lengkap | Perlu dicek | Rencana |
 | 4 | Bagong Kembar atau Bagong Gugat | Bagong | Belum ada; Bagong Kembar baru blog, Bagong Gugat punya skripsi UB yang belum terbaca | Perlu dicek | Rencana |
 
 ## Alur produksi dan checklist
 
-1. **Urutan:** produksi menunggu hasil video Petruk, sesuai rencana seri.
+1. **Urutan:** diproduksi lebih dulu daripada video Petruk (keputusan Rafi, 23 Desember 2026).
 2. **Suara:** pakai voice yang sama dengan video Petruk, isi di sini dan di `proyek.yaml`, lalu hitung ulang durasinya sebelum merekam.
-3. **Gemini:** pakai tujuh lembar dari video Petruk, buat enam lembar baru, lalu 18 adegan per babak.
+3. **Gemini:** buat 13 lembar (tujuh di antaranya dipakai lagi di video Petruk, jadi simpan berkasnya), lalu 18 adegan per babak.
 4. **Flow (Frames to Video):** klip untuk adegan 1, 9, 15, dan 18 dari ilustrasi yang sudah disetujui.
 5. **ElevenLabs:** satu blok per babak dari `### Narasi lengkap (ElevenLabs)`.
 6. **Suno:** 3 cue, 2 sampai 4 variasi masing-masing.
