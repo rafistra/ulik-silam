@@ -8,7 +8,7 @@ Satu video narasi bergaya dalang tentang Petruk, abdi yang menjadi raja dan memb
 | --- | --- |
 | Judul | Petruk Jadi Raja |
 | Slug | narasi-petruk-dadi-ratu |
-| Versi | v1, 2026-12-23 |
+| Versi | v1.1, 2026-12-23 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -65,7 +65,7 @@ Prabu Tongtongsot, the royal form taken by the servant Petruk in the Javanese wa
 
 **Semar**
 
-Semar, an ageless old man from the Javanese wayang world, a revered village elder and servant-guardian, the father of Petruk. Very short and broad, with a full round belly and heavy hips, a wide chest, and warm brown skin with a pale, softly glowing face; a round face with a small flat nose, watery half-closed kind eyes with deep folds beneath them, and lips in a faint permanent smile. A short upright tuft of white hair stands at the front of his otherwise closely cropped head. Bare-chested, with plain bronze bracelets, one simple ring and small chili-shaped earrings. He wears a long wrapped hipcloth in brown and cream with a kawung pattern, rows of four rounded ovals meeting like a cut palm fruit, tied with a plain dark cloth sash. Barefoot. He stands calm and rooted, one hand relaxed behind his back, dignified and never comical.
+Semar, an ageless old man from the Javanese wayang world, a revered village elder and servant-guardian, the father of Petruk. Very short and very round, barely chest-high to other men, with a big full belly, equally heavy hips and a wide soft chest. His skin is one even warm golden-brown from face to feet; a round face with a small flat nose, dark grey brows, watery half-closed kind eyes with deep folds beneath them, and lips in a faint permanent smile. A short upright tuft of dark grey hair stands at the front of his closely cropped dark grey head. Bare-chested, with plain bronze bracelets, one simple ring and small chili-shaped earrings. He wears a long wrapped hipcloth in brown and cream with a kawung pattern, rows of four rounded ovals meeting like a cut palm fruit, tied with a plain dark cloth sash. Barefoot. He stands calm and rooted, one hand relaxed behind his back, dignified and never comical.
 
 **Kresna**
 
@@ -93,7 +93,7 @@ Balairung Lojitengara, the throne hall of a Javanese wayang kingdom: a wide open
 | --- | --- | --- | --- | --- |
 | Petruk | 40-an | Jangkung, hidung sangat panjang, senyum miring | Kain segitiga kecil krem dan marun, sabuk merah tua | Lonceng kecil, kapak di pinggang |
 | Prabu Tongtongsot | 40-an | Sama dengan Petruk | Mahkota kebesaran, kain hijau tua bercorak emas | Lonceng kecil di balik perhiasan |
-| Semar | Tak tentu, sepuh | Pendek dan bulat, wajah pucat, mata basah, kuncung putih | Kain kawung cokelat dan krem | Anting berbentuk cabai |
+| Semar | Tak tentu, sepuh | Sangat pendek dan bulat, kulit cokelat keemasan merata, mata basah, kuncung kelabu tua | Kain kawung cokelat dan krem | Anting berbentuk cabai |
 | Kresna | ±40 | Ramping, kulit sangat gelap, hidung runcing | Mahkota emas, kain nila, sampur kuning pucat | Tanpa senjata |
 | Baladewa | ±45 | Kekar, wajah kemerahan, berkumis | Mahkota emas, kain merah bata, celana biru tua | Suara dan gerak tangan besar |
 | Raja Lama Lojitengara | ±60 | Agak bungkuk, pipi cekung, kumis kelabu | Tanpa mahkota, kain ungu pudar | Ikat dahi emas polos |
@@ -219,10 +219,10 @@ Aspect ratio: 9:16
 
 ```
 Character reference sheet of Semar.
-Semar, an ageless old man from the Javanese wayang world, a revered village elder and servant-guardian, the father of Petruk. Very short and broad, with a full round belly and heavy hips, a wide chest, and warm brown skin with a pale, softly glowing face; a round face with a small flat nose, watery half-closed kind eyes with deep folds beneath them, and lips in a faint permanent smile. A short upright tuft of white hair stands at the front of his otherwise closely cropped head. Bare-chested, with plain bronze bracelets, one simple ring and small chili-shaped earrings. He wears a long wrapped hipcloth in brown and cream with a kawung pattern, rows of four rounded ovals meeting like a cut palm fruit, tied with a plain dark cloth sash. Barefoot. He stands calm and rooted, one hand relaxed behind his back, dignified and never comical.
+Semar, an ageless old man from the Javanese wayang world, a revered village elder and servant-guardian, the father of Petruk. Very short and very round, barely chest-high to other men, with a big full belly, equally heavy hips and a wide soft chest. His skin is one even warm golden-brown from face to feet; a round face with a small flat nose, dark grey brows, watery half-closed kind eyes with deep folds beneath them, and lips in a faint permanent smile. A short upright tuft of dark grey hair stands at the front of his closely cropped dark grey head. Bare-chested, with plain bronze bracelets, one simple ring and small chili-shaped earrings. He wears a long wrapped hipcloth in brown and cream with a kawung pattern, rows of four rounded ovals meeting like a cut palm fruit, tied with a plain dark cloth sash. Barefoot. He stands calm and rooted, one hand relaxed behind his back, dignified and never comical.
 Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of the face, and one detail panel of the kawung cloth pattern, the bracelet and the chili-shaped earring, on a plain light background.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, faithful to the Surakarta wayang kulit costume of Semar as a servant, translated into a real human being, not a shadow puppet, not a wooden puppet.
-Avoid parang batik pattern, crown, gold royal jewelry, comical expression, grotesque caricature, long hair, shirt, white border, frame or margin around the image, text, labels, watermarks.
+Avoid white, pale or powdered face, face lighter than the body, white hair tuft, parang batik pattern, crown, gold royal jewelry, comical expression, grotesque caricature, long hair, shirt, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -835,6 +835,9 @@ Tingkat konsep: **Dihormati**. Stability suara: `Natural`.
 | Prabu Tongtongsot | Mahkota, perhiasan emas, dodot | Busana raja wayang pada tubuh Petruk | Makuta dipakai raja, kampuh dipakai kesatria atau raja [13]; rupa khusus Petruk sebagai raja tidak ditemukan | Tafsir |
 | Prabu Tongtongsot | Mahkota kebesaran, lonceng tetap dipakai | Petunjuk bagi penonton | - | Rekaan |
 | Semar | Pendek, perut dan pinggul besar, mata basah, senyum, kuncung | Digambar teduh | [14]; hidung pesek dan mata *kelipan* [13] | Tradisi |
+| Semar | Warna kulit | Cokelat keemasan merata dari wajah sampai badan | Wayang Semar yang wajah dan seluruh badannya bercat prada (emas), dipakai untuk pentas sore [14] | Tradisi |
+| Semar | Wajah putih dan badan hitam | Tidak dipakai; pada tubuh manusia wajahnya terlihat seperti berbedak | Ada di tradisi: wayang menjelang pagi [14] dan foto [19] | Dihindari |
+| Semar | Warna kuncung dan rambut | Kelabu tua | Hitam pada foto wayang [19]; dibuat kelabu tua karena usianya | Tafsir |
 | Semar | Kain kawung, gelang, cincin, anting lombok | Dipakai saat Semar berperan sebagai rakyat | [14] | Tradisi |
 | Semar | Kain kotak-kotak | Tidak dipakai; dipilih kawung | Disebut di [7], tetapi kawung didukung kajian [14] | Dihindari |
 | Kresna | Kulit sangat gelap, halus, mahkota bergaruda mungkur | Bukan biru seperti di India | Kresna hitam [10]; garuda mungkur dipakai golongan raja [13] | Tradisi |
@@ -911,12 +914,18 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 
 Checklist:
 - [ ] Prabu Tongtongsot terbaca sebagai Petruk yang berbusana raja: wajah, hidung, dan loncengnya sama
-- [ ] Semar teduh dan bermartabat di adegan 14, 15, dan 16
+- [ ] Semar teduh dan bermartabat di adegan 14, 15, dan 16; warna wajahnya sama dengan badannya
 - [ ] Kresna tidak pernah tampak kalah atau bekerja, dan kulitnya tidak biru
 - [ ] Kalimasada tanpa tulisan dan tidak tergeletak di lantai
 - [ ] Kesatria di adegan 8, 10, dan 16 tidak berwajah sama dengan Baladewa
 - [ ] Tidak ada motif parang, darah, busana modern, atau wajah yang mirip tokoh nyata
 - [ ] Durasi akhir 3:00 atau kurang, termasuk kartu judul dan kartu Ulikan; bila lewat, pangkas adegan 13
+
+### Riwayat revisi
+
+| Versi | Tanggal | Perubahan | Dampak ke produksi |
+| --- | --- | --- | --- |
+| v1.1 | 2026-12-23 | Rupa Semar: kulit cokelat keemasan merata (sebelumnya wajah pucat), kuncung kelabu tua (sebelumnya putih), tubuh lebih pendek dan bulat (disetujui Rafi) | Lembar Semar dibuat ulang; ilustrasi adegan 14, 15, dan 16 memakai lembar baru |
 
 ## Sumber
 
@@ -940,5 +949,6 @@ Halaman yang dibuka 2026-12-23:
 16. Wayang klitik Baladewa, Penn Museum 85-1-17: https://collections.penn.museum/collections/object/271050
 17. Wayang kulit Baladewa, Penn Museum 85-1-9: https://collections.penn.museum/collections/object/184262
 18. Wikipedia, Bima (Mahabharata): https://id.wikipedia.org/wiki/Bima_(Mahabharata)
+19. Wayang kulit Semar (foto Crisco 1492, CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Wayang_Kulit_of_Semar.jpg
 
 Hanya dibaca sebagian oleh pemeriksa silang: Harto Juwono, "Petruk Dadi Ratu Simbol Perlawanan Raja-Raja Jawa", Lakon 21(1), 2024: https://jurnal.isi-ska.ac.id/index.php/lakon/article/view/6347
