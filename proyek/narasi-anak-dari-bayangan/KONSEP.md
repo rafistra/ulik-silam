@@ -2,12 +2,13 @@
 
 ## Ringkasan konsep
 
-Satu video narasi bergaya dalang tentang dua pangeran yang bertarung sampai kehilangan rupa, lalu menjadi anak Semar: Gareng dan Petruk. Untuk mendamaikan keduanya, Semar mengubah bayangannya menjadi Bagong. Bagian dari seri lepas "Punokawan & Para Raja". **Status: konsep lengkap, menunggu persetujuan Rafi.**
+Satu video narasi bergaya dalang tentang dua pangeran yang bertarung sampai kehilangan rupa, lalu menjadi anak Semar: Gareng dan Petruk. Untuk mendamaikan keduanya, Semar mengubah bayangannya menjadi Bagong. Bagian dari seri lepas "Punokawan & Para Raja". **Status: v1, disetujui Rafi 24 Desember 2026.**
 
 | Keputusan | Isi |
 | --- | --- |
 | Judul | Anak dari Bayangan |
 | Slug | narasi-anak-dari-bayangan |
+| Versi | v1, 2026-12-24 |
 | Durasi | 2:30 maksimum, target ±2:20 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -846,7 +847,7 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 | 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1.4 disetujui, siap produksi |
 | 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; tahap Aset sejak 23 Desember 2026 |
 | 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
-| 4 | Anak dari Bayangan (asal-usul) | Gareng, Petruk, dan Bagong | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati | Konsep lengkap (2B), menunggu persetujuan |
+| 4 | Anak dari Bayangan (asal-usul) | Gareng, Petruk, dan Bagong | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati | Konsep v1 disetujui, siap produksi |
 | 5 | Gareng Dadi Ratu | Gareng | Belum cukup; cerita bersambung Radar Madiun tidak lengkap | Perlu dicek | Rencana |
 | 6 | Bagong Kembar atau Bagong Gugat | Bagong | Belum ada; Bagong Kembar baru blog, Bagong Gugat punya skripsi UB yang belum terbaca | Perlu dicek | Rencana |
 
@@ -871,6 +872,12 @@ Checklist:
 - [ ] Semar berwajah sama warnanya dengan badan, sama dengan video lain
 - [ ] Tidak ada motif parang atau busana modern
 - [ ] Durasi akhir 2:30 atau kurang, termasuk kartu judul dan kartu Ulikan; bila lewat, pangkas kalimat pertama adegan 5
+
+### Riwayat revisi
+
+| Versi | Tanggal | Perubahan | Dampak ke produksi |
+| --- | --- | --- | --- |
+| v1 | 2026-12-24 | Konsep disetujui | - |
 
 ## Sumber
 

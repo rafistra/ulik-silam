@@ -7,8 +7,8 @@ Diperbarui: 2026-12-24, 104 proyek
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 1 | - |
-| Naskah terverifikasi | 32 | - |
+| Brief | 0 | - |
+| Naskah terverifikasi | 33 | - |
 | Aset | 2 | 2 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 66 | - |
@@ -16,16 +16,11 @@ Diperbarui: 2026-12-24, 104 proyek
 
 ## Ulik Silam
 
-### Brief
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| narasi-anak-dari-bayangan | Anak dari Bayangan | Narasi | Legenda, Mitos | - | - | - |
-
 ### Naskah terverifikasi
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-anak-dari-bayangan | Anak dari Bayangan | Narasi | Legenda, Mitos | - | - | - |
 | narasi-lomba-menelan-gunung | Lomba Menelan Gunung | Narasi | Mitos | - | - | - |
 | narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin | Narasi | Sejarah | - | - | - |
 | narasi-petruk-dadi-ratu | Petruk Jadi Raja | Narasi | Legenda | - | - | - |
