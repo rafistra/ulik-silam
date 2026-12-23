@@ -2,12 +2,13 @@
 
 ## Ringkasan konsep
 
-Satu video narasi bergaya dalang tentang Semar, abdi tua yang satu kalimatnya disalahpahami raja dan dewa. Bagian dari seri lepas "Punokawan & Para Raja". **Status: Tahap 2B selesai; konsep lengkap menunggu persetujuan Rafi. Naskah disetujui 23 Desember 2026.**
+Satu video narasi bergaya dalang tentang Semar, abdi tua yang satu kalimatnya disalahpahami raja dan dewa. Bagian dari seri lepas "Punokawan & Para Raja". **Status: konsep disetujui Rafi, 23 Desember 2026.**
 
 | Keputusan | Isi |
 | --- | --- |
 | Judul | Semar Membangun Kahyangan |
 | Slug | narasi-semar-mbangun-kahyangan |
+| Versi | v1, 2026-12-23 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -1013,7 +1014,7 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 | Urutan | Kisah | Tokoh pusat | Versi acuan | Kesakralan | Status |
 | --- | --- | --- | --- | --- | --- |
 | 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1.2 disetujui, siap produksi |
-| 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep lengkap (2B), menunggu persetujuan |
+| 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; produksi menunggu hasil video Petruk |
 | 3 | Gareng Dadi Ratu | Gareng | Belum cukup; cerita bersambung Radar Madiun tidak lengkap | Perlu dicek | Rencana |
 | 4 | Bagong Kembar atau Bagong Gugat | Bagong | Belum ada; Bagong Kembar baru blog, Bagong Gugat punya skripsi UB yang belum terbaca | Perlu dicek | Rencana |
 
