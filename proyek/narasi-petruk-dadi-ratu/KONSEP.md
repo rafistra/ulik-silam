@@ -2,12 +2,13 @@
 
 ## Ringkasan konsep
 
-Satu video narasi bergaya dalang tentang Petruk, abdi yang menjadi raja dan membuat para bangsawan merasakan hidup sebagai abdi. Video uji coba seri lepas "Punokawan & Para Raja". **Status: Tahap 2B selesai; konsep lengkap menunggu persetujuan Rafi. Naskah sudah disetujui 23 Desember 2026.**
+Satu video narasi bergaya dalang tentang Petruk, abdi yang menjadi raja dan membuat para bangsawan merasakan hidup sebagai abdi. Video uji coba seri lepas "Punokawan & Para Raja". **Status: konsep disetujui Rafi, 23 Desember 2026. Suara narator belum dipilih.**
 
 | Keputusan | Isi |
 | --- | --- |
 | Judul | Petruk Jadi Raja |
 | Slug | narasi-petruk-dadi-ratu |
+| Versi | v1, 2026-12-23 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -893,7 +894,7 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 
 | Urutan | Kisah | Tokoh pusat | Versi acuan | Kesakralan | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep lengkap (2B), menunggu persetujuan |
+| 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1 disetujui, siap produksi |
 | 2 | Gareng Dadi Ratu | Gareng | Belum ada; baru blog (lemah) | Perlu dicek | Rencana |
 | 3 | Bagong Kembar | Bagong | Belum ada; baru blog (lemah) | Perlu dicek | Rencana |
 | 4 | Semar Mbangun Kahyangan | Semar | Belum ada; baru blog (lemah) | Dihormati atau lebih ketat | Rencana |

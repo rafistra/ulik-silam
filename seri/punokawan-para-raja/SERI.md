@@ -20,7 +20,7 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 
 | Urutan | Kisah | Tokoh pusat | Versi acuan | Kesakralan | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep lengkap (2B), menunggu persetujuan |
+| 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1 disetujui, siap produksi |
 | 2 | Gareng Dadi Ratu | Gareng | Belum ada; baru blog (lemah) | Perlu dicek | Rencana |
 | 3 | Bagong Kembar | Bagong | Belum ada; baru blog (lemah) | Perlu dicek | Rencana |
 | 4 | Semar Mbangun Kahyangan | Semar | Belum ada; baru blog (lemah) | Dihormati atau lebih ketat | Rencana |
