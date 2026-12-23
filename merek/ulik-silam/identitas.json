@@ -118,8 +118,8 @@
   "bedaDenganSistemDesain": [],
   "sistemDesain": {
     "url": "https://claude.ai/artifact/VAzJGVmAGbxEvFpyD7jt6W",
-    "versiTerakhirDicek": "1797155640-7a8a",
-    "dicek": "2026-12-13",
-    "catatan": "Disinkronkan 22 November 2026 setelah panduan pembuka nyala dan desis api dihapus dari sistem desain. Dicek ulang 23 November 2026: isi sama, hanya nomor versi yang naik. Dicek ulang 30 November 2026 (versi 1795816475-017d): token sama; logo hanya beda penulisan markup SVG, path dan warna sama. Disinkronkan 13 Desember 2026 (versi 1797155640-7a8a): titik tengah di contoh teks keterangan diganti koma."
+    "versiTerakhirDicek": "1797331927-9fef",
+    "dicek": "2026-12-23",
+    "catatan": "Disinkronkan 22 November 2026 setelah panduan pembuka nyala dan desis api dihapus dari sistem desain. Dicek ulang 23 November 2026: isi sama, hanya nomor versi yang naik. Dicek ulang 30 November 2026 (versi 1795816475-017d): token sama; logo hanya beda penulisan markup SVG, path dan warna sama. Disinkronkan 13 Desember 2026 (versi 1797155640-7a8a): titik tengah di contoh teks keterangan diganti koma. Dicek ulang 23 Desember 2026 (versi 1797331927-9fef): tokens.json sama persis, berkas logo tidak berubah sejak Oktober 2026; hanya nomor versi yang naik."
   }
 }
