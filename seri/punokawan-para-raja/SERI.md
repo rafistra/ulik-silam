@@ -6,7 +6,7 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 
 | Keputusan | Isi |
 | --- | --- |
-| Bentuk seri | Lepas, 5 video: satu lakon per tokoh dan satu kisah asal-usul |
+| Bentuk seri | Lepas, 6 video: satu lakon per tokoh dan dua kisah asal-usul |
 | Benang merah | Abdi diremehkan atau dituduh, lalu para penguasa kena batunya |
 | Gaya tutur | Dalang, sama di semua video |
 | Voice narator | Belum dipilih; dalam, berwibawa, dan mampu jenaka. Sama di semua video |
@@ -23,12 +23,13 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 | 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1.4 disetujui, siap produksi |
 | 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; tahap Aset sejak 23 Desember 2026 |
 | 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
-| 4 | Gareng Dadi Ratu | Gareng | Belum cukup; cerita bersambung Radar Madiun tidak lengkap | Perlu dicek | Rencana |
-| 5 | Bagong Kembar atau Bagong Gugat | Bagong | Belum ada; Bagong Kembar baru blog, Bagong Gugat punya skripsi UB yang belum terbaca | Perlu dicek | Rencana |
+| 4 | Anak dari Bayangan (asal-usul) | Gareng, Petruk, dan Bagong | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati | Naskah (2A), menunggu persetujuan |
+| 5 | Gareng Dadi Ratu | Gareng | Belum cukup; cerita bersambung Radar Madiun tidak lengkap | Perlu dicek | Rencana |
+| 6 | Bagong Kembar atau Bagong Gugat | Bagong | Belum ada; Bagong Kembar baru blog, Bagong Gugat punya skripsi UB yang belum terbaca | Perlu dicek | Rencana |
 
 ## Catatan sumber
 
-- Lakon nomor 4 dan 5 tidak boleh masuk Tahap 2A sebelum punya versi acuan berkekuatan Kuat atau Cukup.
+- Lakon nomor 5 dan 6 tidak boleh masuk Tahap 2A sebelum punya versi acuan berkekuatan Kuat atau Cukup.
 - Hook sementara Bagong Kembar ("Semua orang melihat Bagong mencuri") perlu diganti: di versi yang sudah dibaca, tuduhannya menyusup ke taman istana.
 - Gareng: buku Sunarto, *Wayang Panakawan Nusantara* (ISI Yogyakarta, 2013), memuat "Lakon Pandupragola (Gareng Dadi Ratu)"; isinya belum terbaca. Pentas Ki Hadi Sugito juga ada rekamannya.
 - Bagong: skripsi Universitas Brawijaya "Struktur Dramatik Lakon Bagong Gugat Oleh Ki Seno Nugroho" (https://repository.ub.ac.id/id/eprint/214550/) menolak alat otomatis; perlu diunduh Rafi.
@@ -38,5 +39,5 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 
 - Semar Papa; Petruk Kelangan Pethel; Bagong atau Bawor Dadi Ratu; Punokawan yang tidak ada di Mahabharata India.
 - Semar Kuning: Abimanyu disuruh meludahi kuncung Semar yang menegur Kresna; bencana berhenti sesudah Kresna meminta maaf. Sumber kuat: Sindung Tjahyadi, Jurnal Filsafat 19(2), 2009 (https://journal.ugm.ac.id/wisdom/article/download/3441/9406). Beri jarak tayang dari Semar Mbangun Kahyangan karena polanya mirip.
-- Asal-usul Gareng dan Petruk: dua pemuda berkelahi sampai rupa mereka rusak. Sumber kuat: naskah Laire Punakawan (http://digilib.isi.ac.id/4001/1/Laire%20Punakawan%20Binder2.pdf), adegan 5 dan seterusnya; versi lain di jurnal Gelar (https://jurnal.isi-ska.ac.id/index.php/gelar/article/download/2632/pdf/8160). Bisa menjadi lanjutan Lomba Menelan Gunung.
+- Bagong menggugat asal-usulnya: di pentas Bagong Gugat Ki Seno Nugroho (4 Juli 2019), Bagong memprotes para dewa karena hanya diberi tahu bahwa ia berasal dari bayangan. Cuplikan dialognya ada di Imam Prakoso, University Research Colloquium 2020; alur utuhnya belum terbaca. Bisa menjadi sambungan Anak dari Bayangan.
 - Semar Gugat, versi Ki Sujud Kasubo: Semar menggugat Batara Ismaya, sisi dewanya sendiri. Sumber kuat: skripsi Universitas Airlangga (https://repository.unair.ac.id/117975/). Tokohnya banyak, perlu banyak dipangkas.
