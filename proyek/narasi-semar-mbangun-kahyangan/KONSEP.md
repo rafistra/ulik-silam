@@ -56,7 +56,7 @@ Utamakan bidikan sedang dan sedang-lebar dengan wajah di sekitar tengah. Adegan 
 
 ### Deskripsi tokoh baku
 
-Petruk, Semar, Kresna, Kalimasada, Gareng, Bagong, dan Rumah Semar sama persis dengan `proyek/narasi-petruk-dadi-ratu/KONSEP.md` v1.3.
+Petruk, Semar, Kresna, Kalimasada, Gareng, Bagong, dan Rumah Semar sama persis dengan `proyek/narasi-petruk-dadi-ratu/KONSEP.md` v1.4.
 
 **Petruk**
 
@@ -122,8 +122,8 @@ Rumah Semar, a humble village house at the foot of a wooded hill in the Javanese
 | Kresna | ±40 | Ramping, kulit biru tua, hidung runcing | Mahkota emas, kain nila, sampur kuning pucat | Tanpa senjata |
 | Raja Amarta | ±40 | Ramping, menunduk, sanggul rendah | Kain gading bercorak daun, sabuk hijau tua | Tanpa perhiasan |
 
-- Saudara Raja Amarta: kesatria besar berjanggut dengan kain kotak hitam putih, dan dua kembar bergelung tinggi. Mereka tidak berlembar.
-- Penyerang Petruk di adegan 8: kesatria berwajah merah berkain hijau tua, kesatria berbaju gelap, dan kesatria bersisik ular samar di bahu.
+- Saudara Raja Amarta sama rupanya dengan di video Petruk dan tidak berlembar: Werkudara raksasa berjanggut berkain kotak hitam putih; Arjuna ramping bersanggul tinggi, bergelang lengan emas; si kembar bersanggul tinggi, berkain hijau muda.
+- Penyerang Petruk di adegan 8: kesatria berwajah merah berkain hijau tua, Gatotkaca yang berkumis dan berbaju gelap berbintang emas, dan kesatria bersisik ular samar di bahu.
 - Raksasa di adegan 12 muncul utuh satu kali, jadi rupanya ditulis lengkap di prompt adegannya. Batara Narada juga hanya di adegan 11.
 - Warga desa adalah orang dewasa dengan kain polos. Tidak ada anak-anak di adegan mana pun, dan tidak ada wajah yang mirip tokoh nyata.
 
@@ -441,7 +441,7 @@ Aspect ratio: 9:16
 Same character as the Petruk reference image.
 Same character as the Kresna reference image.
 Same building as the Balairung Amarta reference image.
-Wide shot from behind Petruk, Balairung Amarta at midday. Petruk, seen only from the back, kneels small on the wide empty floor, one hand still raised from delivering his message, shoulders suddenly stiff. Facing him at the far end, a row of nobles has frozen in their seats: Kresna with his head slightly turned, a slim crownless king in ivory white, a huge bearded warrior in a black-and-white checkered cloth, three slender young warriors with high curled topknots and one red-faced warrior in dark green, mouths half open, trading sideways glances. A palace servant holds a feather fan still in the air. Foreground: Petruk's back and thin pigtail. Middle ground: the bare floor. Background: the nobles between the teak pillars. Daylight falls from the left, dust hanging motionless in it.
+Wide shot from behind Petruk, Balairung Amarta at midday. Petruk, seen only from the back, kneels small on the wide empty floor, one hand still raised from delivering his message, shoulders suddenly stiff. Facing him at the far end, a row of nobles has frozen in their seats: Kresna with his head slightly turned, a slim crownless king in ivory white, a huge bearded warrior in a black-and-white checkered cloth, a slender warrior with a high curled topknot and gold armbands, two twins in matching light green cloths and one red-faced warrior in dark green, mouths half open, trading sideways glances. A palace servant holds a feather fan still in the air. Foreground: Petruk's back and thin pigtail. Middle ground: the bare floor. Background: the nobles between the teak pillars. Daylight falls from the left, dust hanging motionless in it.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, pale palette of honey brown, ivory and dust gold with quiet shadows, faithful to Javanese wayang purwa court costume, real human beings, not shadow puppets.
 Avoid stiff symmetrical poses, Petruk's face, nobles copying Kresna's face or crown, crowds, characters looking at the camera, parang batik pattern, white border, frame or margin around the image, text, watermarks.
 
@@ -455,7 +455,7 @@ Aspect ratio: 9:16
 Same character as the Petruk reference image.
 Same character as the Kresna reference image.
 Same building as the Balairung Amarta reference image.
-Close two-character shot from the side, Balairung Amarta at midday. Kresna leans forward from his seat, one eyebrow lifted, chin stiff, his narrow eyes fixed on Petruk. Petruk, on his knees, throws up both open palms and both shoulders at once, his wide lips pulled into a crooked helpless smile, round eyes bright and innocent on Kresna, the small bronze bell swinging at his neck. Behind them one of two young twin warriors covers his mouth to hide a laugh, his eyes on the floor. Foreground: Petruk's raised palm. Middle ground: the two faces, one deep dark blue, one golden-brown. Background: a teak pillar and the blurred warriors. Daylight comes from the left, and the end of Kresna's pale yellow sash stirs.
+Close two-character shot from the side, Balairung Amarta at midday. Kresna leans forward from his seat, one eyebrow lifted, chin stiff, his narrow eyes fixed on Petruk. Petruk, on his knees, throws up both open palms and both shoulders at once, his wide lips pulled into a crooked helpless smile, round eyes bright and innocent on Kresna, the small bronze bell swinging at his neck. Behind them one of two young twin warriors in light green cloths covers his mouth to hide a laugh, his eyes on the floor. Foreground: Petruk's raised palm. Middle ground: the two faces, one deep dark blue, one golden-brown. Background: a teak pillar and the blurred warriors. Daylight comes from the left, and the end of Kresna's pale yellow sash stirs.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, clear palette of honey brown, indigo, maroon and midday gold, faithful to Javanese wayang purwa court costume, real human beings, not shadow puppets.
 Avoid stiff symmetrical poses, clown makeup, grotesque caricature, twins copying Kresna's face, crowds, characters looking at the camera, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -487,7 +487,7 @@ Same character as the Raja Amarta reference image.
 Same object as the Kalimasada reference image.
 Same object as the Kalawelang reference image.
 Same object as the Tunggulnaga reference image.
-Medium shot from a low angle behind four kneeling men, the heirloom room of the Amarta palace at night. The wrapped Kalimasada, the spear Kalawelang and the state umbrella Tunggulnaga rush up from a carved wooden altar toward an open roof window, trailing golden light. On the floor Raja Amarta and his three brothers, a huge bearded warrior in a black-and-white checkered cloth and two slender twins with high curled topknots, sit cross-legged and look up in awe, palms still pressed together, eyes wide, lips parted. Foreground: the men's backs and shoulders. Middle ground: the three heirlooms in the air. Background: the altar cloth blown aside and a dark blue night sky. The heirlooms' glow lights the room, incense smoke swirling behind them.
+Medium shot from a low angle behind four kneeling men, the heirloom room of the Amarta palace at night. The wrapped Kalimasada, the spear Kalawelang and the state umbrella Tunggulnaga rush up from a carved wooden altar toward an open roof window, trailing golden light. On the floor Raja Amarta and his three brothers, a huge bearded warrior in a black-and-white checkered cloth and two slender twins in light green cloths, sit cross-legged and look up in awe, palms still pressed together, eyes wide, lips parted. Foreground: the men's backs and shoulders. Middle ground: the three heirlooms in the air. Background: the altar cloth blown aside and a dark blue night sky. The heirlooms' glow lights the room, incense smoke swirling behind them.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep palette of night brown, dark blue and warm heirloom gold, faithful to Javanese wayang purwa court costume, real human beings, not shadow puppets.
 Avoid stiff symmetrical poses, visible writing or symbols, neon glow, identical bodies, characters looking at the camera, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -499,7 +499,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Petruk reference image.
-Wide shot from ground level, the outer courtyard of the Amarta palace on a dusty late afternoon. Petruk catches the swing of a warrior's carved wooden club in his two bare hands, his heels sliding back through the dirt, eyes wide with surprise at his own strength. The attacker, a red-faced warrior with a gold armband and a dark green cloth, strains forward, teeth clenched, eyes on the club. Behind him one warrior in a dark jacket lowers his weapon in doubt, and another, with faint snake scales on his shoulders, leans in impatiently. Around Petruk hangs the faint outline of a taller guardian warrior, like warm mist, arms moving with his. Foreground: flying dust and pebbles. Middle ground: Petruk and the attacker. Background: the brick palace gate and two frozen guards. Low sun from the left, cloth and dust whipping sideways.
+Wide shot from ground level, the outer courtyard of the Amarta palace on a dusty late afternoon. Petruk catches the swing of a warrior's carved wooden club in his two bare hands, his heels sliding back through the dirt, eyes wide with surprise at his own strength. The attacker, a red-faced warrior with a gold armband and a dark green cloth, strains forward, teeth clenched, eyes on the club. Behind him a warrior with a black moustache and a dark jacket with a gold star lowers his weapon in doubt, and another, with faint snake scales on his shoulders, leans in impatiently. Around Petruk hangs the faint outline of a taller guardian warrior, like warm mist, arms moving with his. Foreground: flying dust and pebbles. Middle ground: Petruk and the attacker. Background: the brick palace gate and two frozen guards. Low sun from the left, cloth and dust whipping sideways.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, burnt palette of dust ochre, brick red and low orange sun, faithful to Javanese wayang purwa court costume, real human beings, not shadow puppets.
 Avoid stiff symmetrical poses, blood, wounds, warriors copying Petruk's face, skull-faced ghost, characters looking at the camera, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -635,7 +635,7 @@ Same character as the Batara Guru reference image.
 Same character as the Kresna reference image.
 Same character as the Raja Amarta reference image.
 Same building as the Rumah Semar reference image.
-Medium-wide shot at eye level, the veranda of Rumah Semar in the first morning light. Semar sits on the edge of the bamboo bench, speaking with one palm on his chest, warm and patient, eyes on his listeners. Batara Guru, Kresna and Raja Amarta sit equally low on woven mats around him, Kresna with lowered eyes, the others watching Semar. Seen only from behind are a huge warrior in checkered cloth, two slender twins and Semar's three sons. Two staffs lie on a folded cloth beside an earthen jug and clay cups. Foreground: the backs of the listeners. Middle ground: Semar. Background: the yard growing bright. Dawn light from the right, steam rising.
+Medium-wide shot at eye level, the veranda of Rumah Semar in the first morning light. Semar sits on the edge of the bamboo bench, speaking with one palm on his chest, warm and patient, eyes on his listeners. Batara Guru, Kresna and Raja Amarta sit equally low on woven mats around him, Kresna with lowered eyes, the others watching Semar. Seen only from behind are a huge warrior in checkered cloth, two slender twins in light green cloths and Semar's three sons. Two staffs lie on a folded cloth beside an earthen jug and clay cups. Foreground: the backs of the listeners. Middle ground: Semar. Background: the yard growing bright. Dawn light from the right, steam rising.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, gentle palette of dawn gold, bamboo brown and soft green, faithful to Javanese wayang purwa costume and old villages, real human beings, not shadow puppets.
 Avoid stiff symmetrical poses, thrones, more or fewer than four arms on Batara Guru, listeners copying the main faces, children, characters looking at the camera, parang batik pattern, white border, frame or margin around the image, text, watermarks.
 
