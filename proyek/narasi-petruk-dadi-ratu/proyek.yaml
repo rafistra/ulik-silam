@@ -10,7 +10,7 @@ platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: ""
 merek: null
 adegan: 18
-lembar_karakter: []
+lembar_karakter: ["Petruk", "Prabu Tongtongsot", "Semar", "Kresna", "Baladewa", "Raja Lama Lojitengara", "Kalimasada", "Balairung Lojitengara"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
 render: ""
 tanggal_render: null
@@ -18,4 +18,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Tahap 2A (naskah dan verifikasi) menunggu persetujuan Rafi; visual, audio, dan caption belum ditulis. Video uji coba seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md). Suara narator belum dipilih."
+catatan: "Naskah disetujui 23 Desember 2026. Tahap 2B (visual, audio, kartu Ulikan, caption) selesai, konsep lengkap menunggu persetujuan Rafi. Video uji coba seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md). Suara narator belum dipilih."
