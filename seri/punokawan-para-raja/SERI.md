@@ -12,7 +12,7 @@ Rencana seri narasi lakon wayang (skill narasi-mitos-legenda), bentuk Lepas: set
 | Voice narator | Belum dipilih; dalam, berwibawa, dan mampu jenaka. Sama di semua video |
 | Bingkai | Bayangan kelir di adegan pertama dan terakhir; di antaranya tokoh manusia |
 | Pakem rupa | Wayang kulit purwa Jawa, terutama gaya Surakarta, diterjemahkan ke tubuh manusia; rinciannya di `proyek/narasi-petruk-dadi-ratu/KONSEP.md` (Pakem rupa dan Catatan akurasi visual) |
-| Lembar pakai ulang | Petruk, Semar, Kresna, Baladewa, dan Kalimasada dari video pertama |
+| Lembar pakai ulang | Petruk, Semar, Kresna, Baladewa, Kalimasada, Gareng, Bagong, dan Rumah Semar dari video pertama (pakai file gambar yang sama, jangan dibuat ulang) |
 | Pagar | Semar tidak dijadikan lelucon; ciri tubuh Punokawan tidak ditertawakan; tanpa tokoh politik nyata; tanpa motif parang |
 | Uji coba | Petruk Dadi Ratu diproduksi dulu dan masuk playlist "Di Balik Legenda". Konsep lakon lain boleh disiapkan lebih dulu (keputusan Rafi, 23 Desember 2026), tetapi produksinya menunggu hasil TikTok Petruk; patokan kasarnya ±5.915 views (Si Pitung). Playlist sendiri dibuat sesudah keempatnya tayang |
 

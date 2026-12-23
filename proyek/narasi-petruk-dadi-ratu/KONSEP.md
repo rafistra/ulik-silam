@@ -8,12 +8,12 @@ Satu video narasi bergaya dalang tentang Petruk, abdi yang menjadi raja dan memb
 | --- | --- |
 | Judul | Petruk Jadi Raja |
 | Slug | narasi-petruk-dadi-ratu |
-| Versi | v1.2, 2026-12-23 |
+| Versi | v1.3, 2026-12-23 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
-| Jumlah ilustrasi | 18 ilustrasi adegan + 8 lembar (6 tokoh, 1 pusaka, 1 tempat) = 26 |
+| Jumlah ilustrasi | 18 ilustrasi adegan + 11 lembar (8 tokoh, 1 pusaka, 2 tempat) = 29 |
 | Lapisan | Legenda |
 | Latar | Pewayangan Jawa |
 | Format | Narasi, seri lepas Punokawan & Para Raja |
@@ -87,6 +87,18 @@ Kalimasada, the sacred heirloom of the kingdom of Amarta in the Javanese wayang 
 
 Balairung Lojitengara, the throne hall of a Javanese wayang kingdom: a wide open-sided pavilion with four massive carved teak pillars, a high tiered wooden ceiling lost in shadow and a smooth dark stone floor. At the far end, five broad stone steps rise to a heavy carved wooden throne covered in worn gold leaf, with a curved high back and a deep red cushion. Long maroon curtains hang behind the throne, bronze standing torches flank the steps, and a tall open doorway lets light in from the left side.
 
+**Gareng**
+
+Gareng, the eldest son of Semar in the Javanese wayang world, a village servant of about forty-five, careful and thoughtful. Short and slight, with a small round belly and golden-brown skin; a round face with a bulbous round nose, thick brows, attentive dark eyes with the left one turned slightly inward, and a small closed mouth. Black hair pulled up into one short upright tuft tied at the crown. Bare-chested, with a plain dark cord necklace and one thin bronze bangle. He wears a knee-length wrapped hipcloth of small black and white checks, tied with a dark blue cloth sash. Barefoot. His left arm rests slightly bent and he puts his weight on one leg, stepping with care, dignified and never comical.
+
+**Bagong**
+
+Bagong, the youngest son of Semar in the Javanese wayang world, a village servant of about thirty-five, blunt and honest. Short, broad and stocky with a round belly and warm brown skin; a wide round face with big round eyes, a small flat nose, full wide lips and a high bare forehead, with short black hair only at the back of the head. Bare-chested, with a thick plain rope necklace and one plain wooden bangle on each wrist. He wears a knee-length wrapped hipcloth in black and cream with a kawung pattern, rows of four rounded ovals, tied with a mustard yellow cloth sash. Barefoot. He stands square and open, chin up, looking straight at whatever everyone else avoids, dignified and never comical.
+
+**Rumah Semar**
+
+Rumah Semar, a humble village house at the foot of a wooded hill in the Javanese wayang world: walls of woven bamboo, a steep thatched roof, and a low open veranda two steps above the ground with a wide bamboo bench. In front lies a yard of packed earth with a low bamboo fence, a clothesline with two plain faded sarongs and a clay water jar beside the steps. One small oil lamp hangs from the veranda beam, and a narrow doorway leads into the dark kitchen.
+
 ### Pembeda dan figuran
 
 | Tokoh | Usia kesan | Perawakan dan wajah | Busana dan warna dominan | Benda khas |
@@ -97,8 +109,10 @@ Balairung Lojitengara, the throne hall of a Javanese wayang kingdom: a wide open
 | Kresna | ±40 | Ramping, kulit biru tua, hidung runcing | Mahkota emas, kain nila, sampur kuning pucat | Tanpa senjata |
 | Baladewa | ±45 | Kekar, wajah kemerahan, berkumis | Mahkota emas, kain merah bata, celana biru tua | Suara dan gerak tangan besar |
 | Raja Lama Lojitengara | ±60 | Agak bungkuk, pipi cekung, kumis kelabu | Tanpa mahkota, kain ungu pudar | Ikat dahi emas polos |
+| Gareng | ±45 | Pendek dan ramping, hidung bulat, kuncir tegak | Kain kotak kecil hitam putih, sabuk biru tua | Kalung tali polos |
+| Bagong | ±35 | Pendek dan lebar, mata bulat besar, dahi tinggi | Kain kawung hitam dan krem, sabuk kuning | Kalung tambang tebal |
 
-- Puntadewa, Werkudara, Arjuna, Gatotkaca, dan si kembar tidak berlembar; ciri mereka ditulis di prompt adegan 2, 12, dan 13. Di adegan lain mereka hadir sebagai "kesatria" yang saling berbeda.
+- Puntadewa, Werkudara, Arjuna, Gatotkaca, dan si kembar tidak berlembar; ciri mereka ditulis di prompt adegan 2, 12, dan 13. Di adegan lain mereka hadir sebagai "kesatria" yang saling berbeda. Puntadewa tidak memakai perhiasan, sama dengan lembar Raja Amarta di video Semar.
 - Prajurit, pejabat, petani, dan abdi istana memakai kain polos tanpa perhiasan emas.
 - Tukang sapu adalah perempuan dewasa, berkain cokelat pudar dan bersanggul longgar.
 - Tidak ada anak-anak di adegan mana pun, dan tidak ada wajah yang mirip tokoh nyata.
@@ -167,13 +181,13 @@ Perkiraan durasi: ±2:58 dengan kartu judul dan kartu Ulikan, memakai kecepatan 
 | 10 | 1:33–1:41 | B. Sedang-lebar, dari samping hamparan jamuan; pendapa Lojitengara, malam; Petruk berdiri di ujung hamparan jamuan sambil menuangkan minuman sendiri untuk para tamunya; wajahnya ramah, badan membungkuk seperti kebiasaan seorang abdi; para raja yang kalah duduk kaku bersila, saling melirik curiga dan belum menyentuh makanan; nasi, buah, ikan, dan kendi tanah liat di atas daun pisang, penari di kejauhan; latar depan kendi dan hidangan, tengah Petruk dan para raja, belakang penari dan tiang pendapa, cahaya obor hangat dari dua sisi, uap nasi dan api obor bergoyang | [curious] Anehnya, Petruk malah menjamu mereka. [calm] Sesudah itu, setiap bangsawan mendapat pekerjaan. | - | Gamelan pesta dari kejauhan |
 | 11 | 1:41–1:51 | B. Lebar, sejajar mata; tepi sawah yang menguning di luar istana, pagi cerah; Baladewa berdiri di pematang sambil berteriak dan mengibaskan kedua lengannya; pipi menggembung, mata melotot kesal; kawanan burung pipit berhamburan ke segala arah, dua petani menutup telinga sambil menahan tawa; busana rajanya masih lengkap, tetapi kakinya berlumpur, tali pengusir burung membentang di atas padi; latar depan bulir padi, tengah Baladewa, belakang burung dan pegunungan, matahari pagi dari kanan, padi bergoyang tertiup angin | [sarcastic] Kata Petruk, "Baladewa, usirlah burung, suaramu keras dan menakutkan." [excited] Raja Amarta disuruh menjahit. | Baladewa / Puntadewa, raja Amarta | Burung berhamburan, padi berdesir |
 | 12 | 1:51–2:01 | B. Sedang-lebar, dari atas miring; halaman belakang istana Lojitengara, siang; seorang kesatria kekar melayang di pucuk pohon kelapa sambil memeluk tiga butir kelapa, wajahnya berkerut bingung; ia memandang ke bawah dengan canggung; di bawahnya, seorang kesatria rupawan menyuapkan bubur kepada lelaki tua yang sakit di balai bambu, dan dua kesatria muda kembar berlari kecil mengejar bebek; busana kesatria berlawanan dengan mangkuk, kelapa, dan galah bambu; latar depan pelepah dan kelapa, tengah balai bambu, belakang kawanan bebek di tepi kolam, matahari siang menembus daun, bulu bebek dan pelepah bergerak | [sarcastic] Pemanah terhebat menunggui orang sakit. [excited] Kesatria yang bisa terbang memetik kelapa. [sarcastic] Dan si kembar menggembala bebek. | Arjuna / Gatotkaca / Nakula dan Sadewa | Bebek, kelapa jatuh |
-| 13 | 2:01–2:07 | B. Dekat, sejajar mata; serambi belakang istana Lojitengara, malam; sepasang tangan bangsawan yang bergelang emas memegang jarum dan kain sobek milik rakyat, satu ujung jarinya dibalut kain; di balik jeruji tak jauh dari situ, seorang kesatria bertubuh raksasa berjaga di pintu penjara sambil menguap; tangan yang menjahit berhenti bergerak, seperti sedang berpikir, dan di kejauhan abdi-abdi istana yang tua masih bekerja mengangkut air tanpa memandang ke arahnya; keranjang jahitan, benang, tempayan; latar depan tangan dan kain, tengah keranjang dan pelita, belakang siluet para abdi, cahaya pelita rendah dari kiri, benang bergoyang tertiup angin malam | [serious] Kini para bangsawan merasakan sendiri hidup sebagai abdi. | - | Desis pelita, jangkrik |
+| 13 | 2:01–2:07 | B. Dekat, sejajar mata; serambi belakang istana Lojitengara, malam; sepasang tangan bangsawan yang halus dan tanpa perhiasan memegang jarum dan kain sobek milik rakyat, satu ujung jarinya dibalut kain; di balik jeruji tak jauh dari situ, seorang kesatria bertubuh raksasa berjaga di pintu penjara sambil menguap; tangan yang menjahit berhenti bergerak, seperti sedang berpikir, dan di kejauhan abdi-abdi istana yang tua masih bekerja mengangkut air tanpa memandang ke arahnya; keranjang jahitan, benang, tempayan; latar depan tangan dan kain, tengah keranjang dan pelita, belakang siluet para abdi, cahaya pelita rendah dari kiri, benang bergoyang tertiup angin malam | [serious] Kini para bangsawan merasakan sendiri hidup sebagai abdi. | - | Desis pelita, jangkrik |
 
 ### Babak 6: Bapak dan Anak
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 2:07–2:17 | B. Sedang-lebar, dari dalam rumah ke luar; rumah kayu sederhana di Karang Kadempel, senja; Kresna berdiri di ambang pintu dengan satu tangan di kusen, menatap Semar; alisnya bertaut cemas; Semar duduk di balai bambu membelakangi kamera, bahunya turun, memandangi tempat duduk kosong di sampingnya; dua anak Semar yang lain duduk diam di sudut; busana Kresna dan rumah desa sesuai pakem, kendi dan tikar; latar depan punggung Semar dan tempat kosong itu, tengah Kresna, belakang halaman dan pohon, cahaya senja jingga dari pintu, asap dapur melayang pelan | [calm] Sementara itu, Kresna curiga, lalu menemui Semar, bapak Petruk. [sad] Semar sedang memikirkan anaknya yang hilang. | Karang Kadempel | Jangkrik senja, tungku |
+| 14 | 2:07–2:17 | B. Sedang-lebar, dari dalam rumah ke luar; rumah bambu sederhana beratap ilalang di Karang Kadempel, senja; Kresna berdiri di ambang pintu dengan satu tangan di kusen, menatap Semar; alisnya bertaut cemas; Semar duduk di balai bambu membelakangi kamera, bahunya turun, memandangi tempat duduk kosong di sampingnya; dua anak Semar yang lain, Gareng dan Bagong, duduk diam di sudut; busana Kresna dan rumah desa sesuai pakem, kendi dan tikar; latar depan punggung Semar dan tempat kosong itu, tengah Kresna, belakang halaman dan pohon, cahaya senja jingga dari pintu, asap dapur melayang pelan | [calm] Sementara itu, Kresna curiga, lalu menemui Semar, bapak Petruk. [sad] Semar sedang memikirkan anaknya yang hilang. | Karang Kadempel | Jangkrik senja, tungku |
 | 15 | 2:17–2:27 | B. Sedang, dari samping, dua tokoh berjarak; balairung Lojitengara, malam; **Momen hening**; Semar berdiri di kaki undakan takhta dengan kedua tangan kosong di sisi tubuh, wajahnya terangkat ke arah raja; matanya teduh dan basah, tidak ada kemarahan; di atas takhta, Petruk membeku dengan mulut setengah terbuka, jarinya mencengkeram lengan kursi; Kresna menunggu jauh di belakang sebagai siluet; mahkota yang mulai miring, lantai batu yang luas dan kosong; latar depan tepi undakan, tengah Semar dan Petruk, belakang siluet Kresna dan pintu, satu obor hangat dari kiri, nyalanya hampir tidak bergerak | [serious] Semar datang ke depan takhta bersama Kresna. [whispers] Kata Semar, "Petruk, tak usah pura-pura, ini bapakmu." | - | Musik berhenti, satu nyala obor |
 | 16 | 2:27–2:37 | B. Dekat, sedikit dari atas; undakan takhta Lojitengara, malam; Petruk sudah turun dan bersimpuh di anak tangga terbawah, kepala tertunduk di hadapan Semar; air mata menggenang, bahunya jatuh, bibirnya terbuka untuk bicara; tangan Semar terulur ke bahu anaknya, para bangsawan berdiri di belakang dengan pakaian kerja yang kotor dan menunduk malu; busana raja Petruk yang kusut, lantai batu; latar depan tangan Semar, tengah wajah Petruk, belakang para bangsawan, cahaya obor hangat dari kiri, bayangan panjang bergerak di lantai | [sad] Tanya Semar, "Mengapa jadi begini, Nak?" [serious] Sebenarnya, Petruk hanya ingin mengingatkan para tuannya, yang lupa rakyat kecil. | - | Napas tertahan, obor |
 | 17 | 2:37–2:46 | B. Sangat dekat, sejajar lantai; undakan takhta Lojitengara, menjelang fajar; mahkota tergeletak di anak tangga batu, di sampingnya tangan Petruk menyerahkan bungkusan pusaka ke telapak tangan Kresna; gerakannya pelan dan rela; wajah keduanya tidak tampak, hanya lengan, busana raja yang terlepas di lantai, dan kaki telanjang seorang abdi; mahkota, kain pusaka, gelang abdi yang polos; latar depan mahkota, tengah kedua tangan, belakang takhta kosong yang samar, cahaya fajar pertama dari pintu, debu keemasan melayang | [calm] Petruk menyerahkan Kalimasada kepada Kresna. [whispers] Wujud raja itu lenyap, dan yang tersisa hanya Petruk. | - | Logam menyentuh batu, ayam berkokok jauh |
@@ -181,7 +195,7 @@ Perkiraan durasi: ±2:58 dengan kartu judul dan kartu Ulikan, memakai kecepatan 
 
 ## Prompt ilustrasi untuk Gemini
 
-Buat delapan lembar lebih dulu, dimulai dari Petruk. Untuk lembar Petruk, unggah foto rujukannya (simpan sebagai `ilustrasi/rujukan-petruk.jpg`). Untuk lembar Prabu Tongtongsot, unggah lembar Petruk yang sudah jadi. Di setiap adegan, unggah hanya lembar yang disebut di baris "Same ...". Bila hasilnya tidak vertikal, minta ubah ke 9:16.
+Buat sebelas lembar lebih dulu, dimulai dari Petruk. Lembar Petruk, Semar, Kresna, Kalimasada, Gareng, Bagong, dan Rumah Semar dipakai lagi di video Semar Mbangun Kahyangan: simpan gambarnya dan unggah file yang sama, jangan dibuat ulang. Untuk lembar Petruk, unggah foto rujukannya (simpan sebagai `ilustrasi/rujukan-petruk.jpg`). Untuk lembar Prabu Tongtongsot, unggah lembar Petruk yang sudah jadi. Di setiap adegan, unggah hanya lembar yang disebut di baris "Same ...". Bila hasilnya tidak vertikal, minta ubah ke 9:16.
 
 ### Lembar karakter
 
@@ -288,6 +302,45 @@ Balairung Lojitengara, the throne hall of a Javanese wayang kingdom: a wide open
 One wide front view from the entrance, one side view, one three-quarter view of the throne and its steps, one detail panel of the pillar carving, and one small plain human figure for scale, on a plain light background.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, faithful to traditional Javanese palace pavilion architecture with carved teak pillars and a tiered roof.
 Avoid European throne room, chandeliers, stained glass, Indian or Thai temple roofs, crowds, parang batik pattern, white border, frame or margin around the image, text, labels, watermarks.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Lembar karakter: Gareng**
+
+```
+Character reference sheet of Gareng.
+Gareng, the eldest son of Semar in the Javanese wayang world, a village servant of about forty-five, careful and thoughtful. Short and slight, with a small round belly and golden-brown skin; a round face with a bulbous round nose, thick brows, attentive dark eyes with the left one turned slightly inward, and a small closed mouth. Black hair pulled up into one short upright tuft tied at the crown. Bare-chested, with a plain dark cord necklace and one thin bronze bangle. He wears a knee-length wrapped hipcloth of small black and white checks, tied with a dark blue cloth sash. Barefoot. His left arm rests slightly bent and he puts his weight on one leg, stepping with care, dignified and never comical.
+Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of the face, and one detail panel of the upright hair tuft, the cord necklace and the checked cloth, on a plain light background.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, faithful to the wayang kulit figure of the servant Gareng, translated into a real human being, not a shadow puppet, not a wooden puppet.
+Avoid clown makeup, comical expression, grotesque caricature, bell necklace, crown, gold jewelry, parang batik pattern, shirt, white border, frame or margin around the image, text, labels, watermarks.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Lembar karakter: Bagong**
+
+```
+Character reference sheet of Bagong.
+Bagong, the youngest son of Semar in the Javanese wayang world, a village servant of about thirty-five, blunt and honest. Short, broad and stocky with a round belly and warm brown skin; a wide round face with big round eyes, a small flat nose, full wide lips and a high bare forehead, with short black hair only at the back of the head. Bare-chested, with a thick plain rope necklace and one plain wooden bangle on each wrist. He wears a knee-length wrapped hipcloth in black and cream with a kawung pattern, rows of four rounded ovals, tied with a mustard yellow cloth sash. Barefoot. He stands square and open, chin up, looking straight at whatever everyone else avoids, dignified and never comical.
+Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of the face, and one detail panel of the rope necklace, the wooden bangle and the black and cream kawung cloth, on a plain light background.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, faithful to the wayang kulit figure of the servant Bagong, translated into a real human being, not a shadow puppet, not a wooden puppet.
+Avoid clown makeup, comical expression, grotesque caricature, bell necklace, crown, gold jewelry, parang batik pattern, shirt, white border, frame or margin around the image, text, labels, watermarks.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Lembar karakter: Rumah Semar**
+
+```
+Reference sheet of Rumah Semar.
+Rumah Semar, a humble village house at the foot of a wooded hill in the Javanese wayang world: walls of woven bamboo, a steep thatched roof, and a low open veranda two steps above the ground with a wide bamboo bench. In front lies a yard of packed earth with a low bamboo fence, a clothesline with two plain faded sarongs and a clay water jar beside the steps. One small oil lamp hangs from the veranda beam, and a narrow doorway leads into the dark kitchen.
+One wide front view, one side view, one three-quarter view of the veranda and the bench, one detail panel of the woven bamboo wall, and one small plain human figure for scale, on a plain light background.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, faithful to old Javanese village houses of bamboo and thatch.
+Avoid brick walls, glass windows, metal roof, electric lamps, modern objects, parang batik pattern, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -472,9 +525,9 @@ Aspect ratio: 9:16
 **Narasi adegan 13 (2:01–2:07):** Kini para bangsawan merasakan sendiri hidup sebagai abdi.
 
 ```
-Close shot at eye level, a back veranda of the Lojitengara palace at night. A pair of refined noble hands with gold wrist cuffs holds a needle and a torn brown peasant shirt, one fingertip wrapped in a strip of cloth, the stitching paused as if in thought. A little farther back, a giant bearded warrior with a black-and-white checkered hipcloth yawns while standing guard at a wooden prison door, eyes half closed. In the distance several elderly palace servants of different builds carry water jars without looking over. Foreground: the hands and cloth. Middle ground: a sewing basket, an oil lamp and the guard. Background: the servants' silhouettes under the roof. Low lamp light from the left, a loose thread swaying in the night wind.
+Close shot at eye level, a back veranda of the Lojitengara palace at night. A pair of refined noble hands without any jewelry holds a needle and a torn brown peasant shirt, one fingertip wrapped in a strip of cloth, the stitching paused as if in thought. A little farther back, a giant bearded warrior with a black-and-white checkered hipcloth yawns while standing guard at a wooden prison door, eyes half closed. In the distance several elderly palace servants of different builds carry water jars without looking over. Foreground: the hands and cloth. Middle ground: a sewing basket, an oil lamp and the guard. Background: the servants' silhouettes under the roof. Low lamp light from the left, a loose thread swaying in the night wind.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, quiet palette of lamp amber, indigo night and worn brown, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
-Avoid stiff symmetrical poses, the face of the person sewing, sewing machine, identical faces, characters looking at the camera, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid stiff symmetrical poses, the face of the person sewing, bracelets or rings on the hands, sewing machine, identical faces, characters looking at the camera, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -487,8 +540,11 @@ Aspect ratio: 9:16
 ```
 Same character as the Kresna reference image.
 Same character as the Semar reference image.
-Medium-wide shot from inside a simple wooden village house looking out, Karang Kadempel at dusk. Kresna has stopped in the doorway, one hand on the frame, leaning in, brows drawn together in concern, eyes on Semar. Semar sits on a bamboo bench with his back to us, shoulders lowered, head turned toward the empty place beside him. In a dim corner two grown sons sit without speaking, one small and thin with a round nose, one stout with a wide mouth, both in plain dark cloths, looking at the floor. Foreground: Semar's back, the empty place on the bench and a clay water jug on a woven mat. Middle ground: Kresna in the doorway. Background: a yard with trees and an orange sky. Dusk light pours in through the door, thin kitchen smoke drifting across it.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, tender palette of dusk orange, smoke grey and dark wood brown, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
+Same character as the Gareng reference image.
+Same character as the Bagong reference image.
+Same building as the Rumah Semar reference image.
+Medium-wide shot from inside Rumah Semar looking out, Karang Kadempel at dusk. Kresna has stopped in the doorway, one hand on the frame, leaning in, brows drawn together in concern, eyes on Semar. Semar sits on a bamboo bench with his back to us, shoulders lowered, head turned toward the empty place beside him. In a dim corner Gareng and Bagong sit without speaking, looking at the floor. Foreground: Semar's back, the empty place on the bench and a clay water jug on a woven mat. Middle ground: Kresna in the doorway. Background: a yard with trees and an orange sky. Dusk light pours in through the door, thin kitchen smoke drifting across it.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, tender palette of dusk orange, smoke grey and bamboo brown, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
 Avoid stiff symmetrical poses, Semar's face turned to the camera, comical expressions, children, characters looking at the camera, parang batik pattern, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
@@ -850,6 +906,10 @@ Tingkat konsep: **Dihormati**. Stability suara: `Natural`.
 | Werkudara | Kain kotak hitam putih | Kain poleng | [18] | Tradisi |
 | Kalimasada | Naskah kuno terbungkus kain gading | Tanpa tulisan | Pusaka berupa kitab atau naskah [9]; bungkus dan ukurannya rekaan | Tafsir |
 | Balairung | Tiang jati, atap bertumpang, undakan | Pendapa Jawa dengan takhta | Tidak ada acuan khusus untuk Lojitengara | Tafsir |
+| Gareng | Hidung bulat, mata agak juling, lengan menekuk, kain kotak | Sama dengan video Semar; bermartabat, tidak ditertawakan | [21], foto [23] (gaya Yogyakarta) | Tradisi |
+| Bagong | Tubuh lebar, mata bulat, bibir tebal, dahi tinggi, kain kawung | Kalung gentanya diganti tali supaya tidak tertukar dengan lonceng Petruk | [22], foto [23] (gaya Yogyakarta) | Tradisi |
+| Puntadewa | Tangan tanpa perhiasan | Sama dengan Raja Amarta di video Semar | Foto wayang Yudistira [24] | Tradisi |
+| Rumah Semar | Rumah bambu beratap ilalang | Tidak ada acuan khusus | - | Tafsir |
 | Semua | Motif parang | Diganti kawung, segitiga kecil, dan corak bunga emas | Preferensi tetap Ulik Silam | Dihindari |
 
 ### Verifikasi sumber
@@ -906,7 +966,7 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 ## Alur produksi dan checklist
 
 1. **Suara:** pilih voice, isi di sini dan di `proyek.yaml`, lalu hitung ulang durasinya sebelum merekam.
-2. **Gemini:** delapan lembar lebih dulu, lalu 18 adegan per babak.
+2. **Gemini:** sebelas lembar lebih dulu, lalu 18 adegan per babak.
 3. **Flow (Frames to Video):** klip untuk adegan 1, 11, 15, dan 18 dari ilustrasi yang sudah disetujui.
 4. **ElevenLabs:** satu blok per babak dari `### Narasi lengkap (ElevenLabs)`.
 5. **Suno:** 3 cue, 2 sampai 4 variasi masing-masing.
@@ -928,6 +988,7 @@ Checklist:
 | --- | --- | --- | --- |
 | v1.1 | 2026-12-23 | Rupa Semar: kulit cokelat keemasan merata (sebelumnya wajah pucat), kuncung kelabu tua (sebelumnya putih), tubuh lebih pendek dan bulat (disetujui Rafi) | Lembar Semar dibuat ulang; ilustrasi adegan 14, 15, dan 16 memakai lembar baru |
 | v1.2 | 2026-12-23 | Kulit Kresna menjadi biru tua supaya lebih dikenali (sebelumnya cokelat sangat gelap), atas permintaan Rafi | Lembar Kresna dibuat ulang bila sudah ada; ilustrasi adegan 14, 15, dan 17 memakai lembar baru |
+| v1.3 | 2026-12-23 | Disamakan dengan video Semar Mbangun Kahyangan (disetujui Rafi): Puntadewa tanpa gelang emas; Gareng dan Bagong memakai lembar; rumah Semar menjadi rumah bambu beratap ilalang | Tiga lembar baru (Gareng, Bagong, Rumah Semar); ilustrasi adegan 13 dan 14 dibuat ulang bila sudah ada. Narasi tidak berubah |
 
 ## Sumber
 
@@ -953,5 +1014,9 @@ Halaman yang dibuka 2026-12-23:
 18. Wikipedia, Bima (Mahabharata): https://id.wikipedia.org/wiki/Bima_(Mahabharata)
 19. Wayang kulit Semar (foto Crisco 1492, CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Wayang_Kulit_of_Semar.jpg
 20. Wikipedia, Kresna: https://id.wikipedia.org/wiki/Kresna
+21. Wikipedia, Gareng: https://id.wikipedia.org/wiki/Gareng
+22. Wikipedia, Bagong: https://id.wikipedia.org/wiki/Bagong
+23. Wayang kulit Punokawan, Yogyakarta (foto Komengskuy, CC BY 4.0): https://commons.wikimedia.org/wiki/File:03_Wayang_Punokawan_Kulit_Yogyakarta.jpg
+24. Wayang Yudistira, Tropenmuseum TMnr 3582-4 (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Wajangpop_voorstellende_Yudistira_TMnr_3582-4.jpg
 
 Hanya dibaca sebagian oleh pemeriksa silang: Harto Juwono, "Petruk Dadi Ratu Simbol Perlawanan Raja-Raja Jawa", Lakon 21(1), 2024: https://jurnal.isi-ska.ac.id/index.php/lakon/article/view/6347

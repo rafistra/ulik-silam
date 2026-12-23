@@ -12,7 +12,7 @@ Satu video narasi bergaya dalang tentang Semar, abdi tua yang satu kalimatnya di
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
-| Jumlah ilustrasi | 18 ilustrasi adegan + 9 lembar baru (4 tokoh, 2 pusaka, 3 tempat) = 27; 4 lembar lain dipakai ulang dari video Petruk |
+| Jumlah ilustrasi | 18 ilustrasi adegan + 6 lembar baru (2 tokoh, 2 pusaka, 2 tempat) = 24; 7 lembar lain dipakai ulang dari video Petruk |
 | Lapisan | Legenda, Mitos |
 | Latar | Pewayangan Jawa |
 | Format | Narasi, seri lepas Punokawan & Para Raja |
@@ -56,7 +56,7 @@ Utamakan bidikan sedang dan sedang-lebar dengan wajah di sekitar tengah. Adegan 
 
 ### Deskripsi tokoh baku
 
-Petruk, Semar, Kresna, dan Kalimasada disalin persis dari `proyek/narasi-petruk-dadi-ratu/KONSEP.md` v1.2.
+Petruk, Semar, Kresna, Kalimasada, Gareng, Bagong, dan Rumah Semar sama persis dengan `proyek/narasi-petruk-dadi-ratu/KONSEP.md` v1.3.
 
 **Petruk**
 
@@ -193,7 +193,7 @@ Perkiraan durasi: ±2:55 dengan kartu judul dan kartu Ulikan, memakai kecepatan 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 14 | 2:05–2:11 | B. Lebar, dari atas; halaman rumah Semar, larut malam; seberkas cahaya emas turun dari awan yang terbelah, dan di dalamnya Batara Guru berdiri dengan bahu turun, senjata di tangannya padam; matanya terpaku kepada Semar, tak percaya; Semar berdiri beberapa langkah di depannya tanpa mengangkat tangan, Petruk dan kedua saudaranya bersimpuh di serambi; lembu putih menunggu di belakangnya, rumput rebah melingkar; latar depan awan dan cahaya, tengah kedua sosok, belakang rumah bambu yang kecil, cahaya emas dari atas meredup, embun dan debu melayang | [tense] Akhirnya Batara Guru turun sendiri. [serious] Raja para dewa itu pun kalah. | - | Guruh jauh, lalu padam |
-| 15 | 2:11–2:21 | B. Dekat, dua wajah dari samping; halaman rumah Semar, menjelang fajar; **Momen hening**; Semar berdiri di anak tangga serambi sehingga matanya sejajar dengan mata Batara Guru, jarak mereka tinggal satu lengan; mata Semar basah dan lembut, bibirnya tersenyum tipis, sedangkan alis Batara Guru yang tegang perlahan mengendur; tidak ada orang lain di bingkai; cahaya putih lembut tampak samar di sekeliling kepala keduanya, kuncung kelabu Semar berdampingan dengan mahkota emas; latar depan bahu keduanya, tengah kedua wajah, belakang gelap dengan garis fajar tipis, satu pelita di kiri, nyalanya hampir tidak bergerak | [whispers] Abdi tua itu sebenarnya Batara Ismaya... kakak Batara Guru sendiri. | - | Musik berhenti, satu nyala pelita |
+| 15 | 2:11–2:21 | B. Dekat, dua wajah dari samping; halaman rumah Semar, menjelang fajar; **Momen hening**; Semar berdiri di anak tangga serambi sehingga matanya sejajar dengan mata Batara Guru, jarak mereka tinggal satu lengan; mata Semar basah dan lembut, bibirnya tersenyum tipis, sedangkan alis Batara Guru yang tegang perlahan mengendur; tidak ada orang lain di bingkai; cahaya putih lembut tampak samar di sekeliling kepala keduanya, kuncung kelabu tua Semar berdampingan dengan mahkota emas; latar depan bahu keduanya, tengah kedua wajah, belakang gelap dengan garis fajar tipis, satu pelita di kiri, nyalanya hampir tidak bergerak | [whispers] Abdi tua itu sebenarnya Batara Ismaya... kakak Batara Guru sendiri. | - | Musik berhenti, satu nyala pelita |
 
 ### Babak 6: Kahyangan yang Sebenarnya
 
@@ -205,7 +205,7 @@ Perkiraan durasi: ±2:55 dengan kartu judul dan kartu Ulikan, memakai kecepatan 
 
 ## Prompt ilustrasi untuk Gemini
 
-Empat lembar (Petruk, Semar, Kresna, Kalimasada) sama dengan video Petruk. Bila gambarnya sudah jadi, pakai gambar itu dan jangan dibuat ulang. Sembilan lembar lain dibuat lebih dulu, sebelum adegan. Untuk lembar Batara Guru, unggah foto rujukannya (simpan sebagai `ilustrasi/rujukan-batara-guru.jpg`). Di setiap adegan, unggah hanya lembar yang disebut di baris "Same ...". Bila hasilnya tidak vertikal, minta ubah ke 9:16.
+Tujuh lembar (Petruk, Semar, Kresna, Kalimasada, Gareng, Bagong, Rumah Semar) sama dengan video Petruk. Pakai file gambar yang sama dan jangan dibuat ulang, supaya wajah dan bentuk tubuhnya tidak bergeser. Enam lembar lain dibuat lebih dulu, sebelum adegan. Untuk lembar Batara Guru, unggah foto rujukannya (simpan sebagai `ilustrasi/rujukan-batara-guru.jpg`). Di setiap adegan, unggah hanya lembar yang disebut di baris "Same ...". Bila hasilnya tidak vertikal, minta ubah ke 9:16.
 
 ### Lembar karakter
 
@@ -609,7 +609,7 @@ Aspect ratio: 9:16
 ```
 Same character as the Semar reference image.
 Same character as the Batara Guru reference image.
-Close shot from the side of two faces, the veranda edge of Semar's house just before dawn. Semar stands on the upper veranda step so that his eyes are level with those of Batara Guru, who stands on the ground an arm's length away. Semar's watery eyes are soft and his lips hold a faint smile, looking straight at his brother. Batara Guru looks back, tense brows loosening, lips just parted. The same faint round white-gold glow rests behind both heads, the short grey tuft beside the golden crown. Foreground: the two shoulders, one bare and golden-brown, one draped in a red shawl. Middle ground: the two faces. Background: darkness with a thin line of dawn. One small oil lamp on the left, its flame almost still.
+Close shot from the side of two faces, the veranda edge of Semar's house just before dawn. Semar stands on the upper veranda step so that his eyes are level with those of Batara Guru, who stands on the ground an arm's length away. Semar's watery eyes are soft and his lips hold a faint smile, looking straight at his brother. Batara Guru looks back, tense brows loosening, lips just parted. The same faint round white-gold glow rests behind both heads, the short dark grey tuft beside the golden crown. Foreground: the two shoulders, one bare and golden-brown, one draped in a red shawl. Middle ground: the two faces. Background: darkness with a thin line of dawn. One small oil lamp on the left, its flame almost still.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, near-dark palette of one lamp gold, deep brown and a thin line of dawn rose, faithful to Javanese wayang purwa costume and old villages, real human beings, not shadow puppets.
 Avoid stiff symmetrical poses, Semar with a pale face or crown, angry faces, other people, characters looking at the camera, parang batik pattern, white border, frame or margin around the image, text, watermarks.
 
@@ -1021,7 +1021,7 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 
 1. **Urutan:** produksi menunggu hasil video Petruk, sesuai rencana seri.
 2. **Suara:** pakai voice yang sama dengan video Petruk, isi di sini dan di `proyek.yaml`, lalu hitung ulang durasinya sebelum merekam.
-3. **Gemini:** pakai empat lembar dari video Petruk, buat sembilan lembar baru, lalu 18 adegan per babak.
+3. **Gemini:** pakai tujuh lembar dari video Petruk, buat enam lembar baru, lalu 18 adegan per babak.
 4. **Flow (Frames to Video):** klip untuk adegan 1, 9, 15, dan 18 dari ilustrasi yang sudah disetujui.
 5. **ElevenLabs:** satu blok per babak dari `### Narasi lengkap (ElevenLabs)`.
 6. **Suno:** 3 cue, 2 sampai 4 variasi masing-masing.
