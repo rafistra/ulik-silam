@@ -1,11 +1,11 @@
 ---
 name: "narasi-mitos-legenda"
-description: "Gunakan saat Rafi ingin brainstorming, menyusun, atau merevisi konsep video narasi mitos, legenda, atau lakon wayang 9:16 Ulik Silam bernarator pencerita atau dalang (orang ketiga, tanpa posisi \"kamu\"), satu kisah atau seri, sampai KONSEP.md. Versi POV pakai pov-mitos-legenda, kisah nyata pakai narasi-sejarah, produksi pakai pov-produksi."
+description: "Gunakan saat Rafi ingin brainstorming, menyusun, atau merevisi konsep video narasi mitos, legenda, atau lakon wayang 9:16 Ulik Silam bernarator orang ketiga tanpa posisi \"kamu\" (gaya pencerita, dokumenter, penyelidik, dalang, atau elegi), satu kisah atau seri, sampai KONSEP.md. Versi POV pakai pov-mitos-legenda, kisah nyata pakai narasi-sejarah, produksi pakai pov-produksi."
 ---
 
 # Narasi Mitos dan Legenda: dari ide sampai KONSEP.md
 
-Skill ini menyusun video narasi untuk lapisan **Mitos** dan **Legenda** akun **Ulik Silam**: satu kisah dari tradisi (mitos, legenda, epos, atau lakon wayang) yang dituturkan **narator orang ketiga**. Bedanya dengan pov-mitos-legenda: tidak ada posisi "kamu" sebagai tokoh. Bedanya dengan narasi-sejarah: yang dijaga adalah kesetiaan pada versi cerita, bukan bukti bahwa kejadiannya pernah terjadi.
+Skill ini menyusun video narasi untuk lapisan **Mitos** dan **Legenda** akun **Ulik Silam**: satu kisah dari tradisi (mitos, legenda, epos, atau lakon wayang) yang dituturkan **narator orang ketiga** dengan salah satu dari lima gaya tutur: Pencerita, Dokumenter, Penyelidik, Dalang, atau Elegi (1.4). Bedanya dengan pov-mitos-legenda: tidak ada posisi "kamu" sebagai tokoh. Bedanya dengan narasi-sejarah: yang dijaga adalah kesetiaan pada versi cerita, bukan bukti bahwa kejadiannya pernah terjadi.
 
 Prinsip utamanya: **ceritanya milik tradisi, versinya harus jelas, dan narator menuturkannya dengan sungguh-sungguh.** Di dalam video, yang gaib benar-benar terjadi; narator tidak mengejek atau membantahnya. Di luar cerita (label lapisan, kartu Ulikan, caption), video jujur menyebut asal dan versi kisahnya, tanpa mengklaimnya sebagai sejarah dan tanpa merendahkan orang yang meyakininya.
 
@@ -47,7 +47,7 @@ Batas cakupan:
 3. **Versi harus jelas.** Setiap konsep menetapkan satu versi acuan. Setiap unsur cerita dilacak ke versi itu, atau dicatat sebagai versi lain, tafsir, atau sisipan di Peta versi (2A.3).
 4. **Kerangka tradisi dikunci.** Kejadian pokok, hubungan antartokoh, dan akhir cerita mengikuti versi acuan. Cerita boleh terasa baru lewat sudut cerita dan urutan pengungkapan, bukan dengan diam-diam mengubah kejadiannya.
 5. **Kesakralan diperiksa sebelum menulis.** Tingkat kesakralan ditetapkan di brief dan menentukan apa yang boleh digambarkan, diucapkan, dan ditertawakan (2A.3).
-6. **Asal cerita selalu dinyatakan.** Narator orang ketiga mudah disangka menuturkan sejarah. Karena itu asal cerita disebut di tiga tempat: satu kali di narasi babak awal, di `Sumber` kartu Ulikan, dan di caption. Mitos dan legenda tidak ditulis sebagai fakta sejarah di mana pun.
+6. **Asal cerita selalu dinyatakan.** Narator orang ketiga mudah disangka menuturkan sejarah. Karena itu asal cerita disebut di tiga tempat: di narasi babak awal, di `Sumber` kartu Ulikan, dan di caption. Mitos dan legenda tidak ditulis sebagai fakta sejarah di mana pun.
 7. **Motif batik parang tidak dipakai** di prompt ilustrasi mana pun dan masuk kalimat "Avoid ..." bila tokohnya berkain batik atau berlatar Jawa, juga bila pakem wayangnya memakai motif itu. Ganti dengan motif lain yang bersumber (misalnya kawung atau poleng) dan catat penggantiannya di catatan akurasi visual.
 8. **Sumber tidak pernah dikarang.** Naskah, dalang, halaman, atau kutipan yang tidak ditemukan ditulis "Tidak ditemukan".
 9. **Berhenti di setiap akhir tahap.** Tahap 1, 2A, 2B, dan R masing-masing diakhiri pemeriksaan, penyerahan, lalu menunggu Rafi bilang lanjut.
@@ -123,7 +123,7 @@ Dikerjakan sebelum brief, karena alur bergantung pada versi yang diikuti.
 | Tradisi pemilik | Suku, wilayah, atau komunitas yang memiliki cerita | Dari 1.3 |
 | Versi acuan | Naskah, kajian, dalang, atau catatan folklor yang diikuti, beserta kekuatannya | Versi terkuat dari 1.3 |
 | Kesakralan | Terbuka, Dihormati, atau Disucikan (2A.3) | Dari 1.3; bila ragu, pilih yang lebih ketat |
-| Gaya tutur | Pencerita atau Dalang (tabel di bawah) | Dalang untuk lakon wayang, Pencerita untuk yang lain |
+| Gaya tutur | Pencerita, Dokumenter, Penyelidik, Dalang, atau Elegi (tabel di bawah) | Dalang untuk lakon wayang, Pencerita untuk yang lain |
 | Sudut cerita | Dari titik mana cerita dibuka dan benang merahnya | Dari 1.3 |
 | Seri | Tunggal, Bersambung part n dari N, atau Lepas (nama seri) | Tunggal |
 | Tokoh utama dan pendukung | Nama, peran, sifat; paling banyak 4 tokoh bernama yang perlu diingat penonton | Tokoh yang diperlukan alur |
@@ -132,16 +132,43 @@ Dikerjakan sebelum brief, karena alur bergantung pada versi yang diikuti.
 | Tafsir | Sudut manusiawi yang ditekankan, tanpa mengubah kejadian pokok | Satu sisi yang jarang dilihat |
 | Momen wajib | Adegan atau detail yang harus ada | Kejadian pokok versi acuan |
 | Nada | Megah, kelam, jenaka, getir, reflektif, dan sebagainya | Sesuai kisah; reflektif di akhir |
-| Akhir | Renungan, pertanyaan ke penonton, jejak hari ini, atau pengantar part berikutnya | Pertanyaan untuk memancing komentar |
+| Akhir | Renungan, pertanyaan ke penonton, jejak hari ini, atau pengantar part berikutnya | Pertanyaan untuk memancing komentar (gaya Elegi: pertanyaannya di caption saja) |
 | Hindari | Hal yang tidak boleh muncul | - |
 | Teknis | Durasi (1:00 sampai 3:00), platform, generator gambar/musik, alat perakit | 3:00 (target ±2:50), TikTok + Shorts, Gemini, Suno, Remotion |
 
 **Gaya tutur**
 
-| Gaya | Untuk | Ciri |
-| --- | --- | --- |
-| Pencerita | Mitos, legenda daerah, cerita rakyat | Hangat dan dekat, seperti orang tua bercerita di depan pelita; dialog sedikit; suspense dari urutan pengungkapan |
-| Dalang | Lakon wayang dan epos versi Nusantara | Berwibawa di awal, jenaka lewat ucapan tokoh, serius di titik balik; dialog pendek lebih sering; boleh dibuka dan ditutup dengan bayangan di kelir |
+Pilih satu dari lima gaya. Contohnya memakai momen yang sama supaya bedanya terlihat.
+
+| Gaya | Ciri | Cocok untuk | Contoh kalimat |
+| --- | --- | --- | --- |
+| Pencerita | Hangat dan dekat, seperti bercerita di depan pelita; rahasia ditahan lewat urutan pengungkapan | Mitos, legenda daerah, cerita rakyat | "Malam itu, seorang pelayan duduk di kursi yang bukan miliknya." |
+| Dokumenter | Tenang, padat, berjarak; fakta dan urutan yang jelas, sedikit kata sifat | Epos atau kisah dengan banyak kejadian dan tokoh, legenda yang terikat tempat nyata | "Dalam lakon ini, seorang abdi bernama Petruk merebut takhta." |
+| Penyelidik | Dibuka dengan satu pertanyaan, lalu menimbang bukti atau versi satu per satu sampai terjawab | Versi yang bertentangan, asal-usul tokoh atau lakon, tafsir yang diperdebatkan | "Bagaimana seorang pelayan bisa mengalahkan para raja? Jawabannya ada pada satu pusaka." |
+| Dalang | Berwibawa di awal, jenaka lewat ucapan tokoh, serius di titik balik; boleh dibingkai bayangan di kelir (2A.2) | Lakon wayang dan epos versi Nusantara | "Kata Petruk, 'Lho, ternyata kursi raja itu keras juga.'" |
+| Elegi | Pelan, sedikit kata, banyak hening; kehilangan disampaikan lewat benda dan ruang kosong | Kisah kutukan, pengorbanan, perpisahan, penyesalan | "Takhta itu tinggi. Dari sana, suara saudaranya tak terdengar lagi." |
+
+Pengaruhnya ke bagian lain:
+
+| Gaya | Tempo (kpm) | Susunan | Tag suara yang dominan | Voice dan Stability | Musik | Penutup |
+| --- | --- | --- | --- | --- | --- | --- |
+| Pencerita | 120 sampai 130 | Alur dasar 2A.2 | `[calm]`, `[curious]`, `[tense]`, `[whispers]` | Hangat dan bertekstur; `Creative` | Mengikuti alur: sepi, naik, reda | Renungan singkat |
+| Dokumenter | 125 sampai 135 | Alur dasar, urut waktu, setiap babak satu pokok | `[calm]`, `[serious]` | Jernih dan mantap; `Natural` | Tipis dan stabil, tanpa hentakan | Akibat atau jejak hari ini |
+| Penyelidik | 125 sampai 135 | Pertanyaan, jawaban yang umum dipercaya, bukti yang menguji, bukti yang mengubah arah, jawaban | `[curious]`, `[serious]`, `[tense]` | Terjaga dan ingin tahu; `Natural` | Denyut pelan yang berhenti saat jawaban terungkap | Jawaban, lalu apa yang masih belum pasti |
+| Dalang | 115 sampai 125 | Alur dasar dengan padanan pentas wayang (2A.2) | `[serious]`, `[excited]`, `[sarcastic]`, `[whispers]` | Dalam dan berwibawa, mampu jenaka; `Creative` | Gamelan; satu motif bunyi penanda babak (2B.4) | Kembali ke kelir, satu kalimat pitutur atau pertanyaan |
+| Elegi | 100 sampai 115 | Alur dasar dengan adegan lebih sedikit (batas bawah tabel 2A.2), masing-masing sampai 14 detik, dan sampai 2 momen hening | `[calm]`, `[sad]`, `[resigned]`, `[whispers]` | Lembut dan rendah; `Natural` | Satu instrumen utama, banyak ruang kosong | Satu gambaran atau kalimat pendek, tanpa pertanyaan ke penonton di narasi |
+
+Aturan memilih dan memakai:
+
+- **Ditawarkan lewat bunyi.** Saat menyerahkan brief, rekomendasikan satu gaya beserta alasannya, lalu tulis hook kisah itu dalam 2 sampai 3 gaya yang paling cocok supaya Rafi memilih dari bunyinya. Bila Rafi sudah menyebut gayanya, langsung pakai.
+- **Satu video satu gaya,** dari hook sampai penutup. Satu seri memakai gaya dan voice yang sama.
+- **Tempo** dipakai sebagai kpm di rumus 2A.2. Angkanya titik awal, belum diukur per gaya; pengurai repo juga belum memperhitungkan gaya, jadi untuk Elegi dan Dalang sisakan ±5 detik dari batas durasi.
+- **Gaya tidak melonggarkan pagar.** Peta versi, kesakralan, aturan dialog, dan larangan mengejek kepercayaan berlaku sama di semua gaya. Untuk kisah Dihormati atau Disucikan, Stability `Natural` dipakai di gaya apa pun.
+- **Porsi dialog:** Dalang sampai seperempat jumlah kata; Pencerita paling banyak 3 ucapan per video; Dokumenter, Penyelidik, dan Elegi paling banyak 1 ucapan yang benar-benar penting.
+- **Penyelidik** menyelidiki **versi, asal-usul, atau makna** cerita, bukan apakah yang gaib itu nyata. Di gaya ini beberapa versi boleh dibandingkan di dalam narasi, asal setiap versi disebut asalnya, dicatat di Peta versi, dan tidak dilebur menjadi satu cerita.
+- **Dokumenter dan Penyelidik** paling mudah disangka sejarah, jadi penanda seperti "dalam lakon ini" atau "menurut <versi>" diulang di setiap babak, tidak cukup satu kali.
+- **Elegi** tidak memerintah penonton untuk sedih ("betapa pilunya ..."). Kesedihan datang dari kejadian yang dituturkan apa adanya.
+- Gaya lain (misalnya obrolan santai atau susunan surat dan kesaksian asli) belum dibakukan. Bila Rafi memintanya, sepakati cirinya di brief dulu.
 
 Aturan brief:
 
@@ -159,7 +186,7 @@ Jenis dan lapisan: ...
 Tradisi pemilik: ...
 Versi acuan: ... (kuat / cukup)
 Kesakralan: Terbuka / Dihormati / Disucikan, karena ...
-Gaya tutur: Pencerita / Dalang
+Gaya tutur: Pencerita / Dokumenter / Penyelidik / Dalang / Elegi
 Sudut cerita: ...
 Seri: Tunggal / Bersambung, part n dari N / Lepas, seri ...
 Tokoh: ...
@@ -182,6 +209,7 @@ Teknis: durasi ..., generator ...
 - [ ] Perbedaan versi yang mengubah makna sudah disebutkan ke Rafi.
 - [ ] Tingkat kesakralan ditetapkan beserta alasannya, dan sudut cerita serta nadanya mematuhi pagarnya.
 - [ ] Momen wajib muat dalam durasi, atau seri sudah diusulkan.
+- [ ] Gaya tutur direkomendasikan dengan alasan, sesuai pagar kesakralan, dan disertai hook dalam 2 sampai 3 gaya (kecuali Rafi sudah memilih).
 
 Tulis brief (dan peta seri bila ada) di chat dan akhiri dengan "Lanjut ke naskah?". **Berhenti dan tunggu.**
 
@@ -195,11 +223,11 @@ Buat dokumen berjudul "Konsep Video POV: <topik>"; untuk seri bersambung, tambah
 
 - **Ringkasan konsep:** tabel keputusan dengan baris wajib kontrak, dengan isi khusus format ini:
   - `Slug`: `narasi-<topik>`, ditambah `-part-<n>` untuk seri bersambung (misalnya `narasi-petruk-dadi-ratu`).
-  - `Posisi "kamu"`: `Tidak ada (format narasi, narator pencerita)`; gaya tuturnya ditulis di baris `Gaya tutur`.
+  - `Posisi "kamu"`: `Tidak ada (format narasi, narator pencerita)`, sama untuk semua gaya tutur karena dibaca sebagai penanda format; gayanya ditulis di baris `Gaya tutur`.
   - `Jumlah ilustrasi`: jumlah adegan + perkiraan lembar karakter (diperbarui di 2B).
   - `Lapisan`: `Mitos`, `Legenda`, atau dua nilai dengan yang dominan di depan.
   - `Latar`: tempat atau dunia cerita untuk sampul, tanpa tahun (misalnya `Tatar Sunda` atau `Pewayangan Jawa`).
-  - Baris tambahan: `Format` (`Narasi`, ditambah `Part n dari N` atau nama seri lepas), `Gaya tutur`, `Tradisi`, `Versi acuan`, `Kesakralan`, premis satu kalimat, Asumsi, dan "Dipilih karena ..." bila dari brainstorming.
+  - Baris tambahan: `Format` (`Narasi`, ditambah `Part n dari N` atau nama seri lepas; kolom `format` di `proyek.yaml` cukup `Narasi`), `Gaya tutur`, `Tradisi`, `Versi acuan`, `Kesakralan`, premis satu kalimat, Asumsi, dan "Dipilih karena ..." bila dari brainstorming.
 - **Struktur alur:** diagram atau tabel babak dengan fungsi dramatis tiap babak dan batas durasi.
 - **Naskah adegan:** sesuai kontrak dan 2A.2.
 - **Catatan genre:** subjudul `### Peta versi`, `### Cek kesakralan` (2A.3), `### Verifikasi sumber` (2A.4), `### Pemeriksaan silang` (2A.4a), dan untuk seri `### Peta seri` (disalin dari `SERI.md`).
@@ -214,17 +242,17 @@ Bagian lain diberi tanda "Dikerjakan di Tahap 2B". `KONSEP.md` belum diekspor un
 | Fungsi | Isi | Padanan di pentas wayang (gaya Dalang) |
 | --- | --- | --- |
 | Pembuka | Hook, lalu janji cerita | Bayangan pertama di kelir |
-| Latar | Siapa, di mana, dan apa yang dipertaruhkan; asal cerita disebut satu kali | Jejer |
+| Latar | Siapa, di mana, dan apa yang dipertaruhkan; asal cerita disebut | Jejer |
 | Ketegangan | Rangkaian kejadian yang menaikkan taruhan | Perang gagal |
 | Titik balik | Rahasia terbuka, larangan dilanggar, atau dunia terguncang | Gara-gara |
 | Puncak | Momen penentu; biasanya tempat momen hening | Perang brubuh |
 | Akhir | Akibat, nasib tokoh, renungan atau pertanyaan | Tancep kayon |
 
-Untuk durasi pendek, fungsi digabung. Istilah pentas hanya panduan menyusun; nama babak memakai judul cerita, misalnya `### Babak 3: Raja Tanpa Nama`.
+Susunan disesuaikan dengan gaya tutur (kolom Susunan di 1.4). Untuk durasi pendek, fungsi digabung. Istilah pentas hanya panduan menyusun; nama babak memakai judul cerita, misalnya `### Babak 3: Raja Tanpa Nama`.
 
 **Panjang dari durasi**
 
-Narator memakai lebih banyak jeda, dan dialog memperlambat tutur, jadi kecepatan dihitung 120 sampai 130 kata per menit (kpm).
+Tabel ini dihitung dengan tempo gaya Pencerita, 120 sampai 130 kata per menit (kpm). Untuk gaya lain, hitung batas kata dengan rumus di bawah memakai tempo gayanya (1.4).
 
 | Durasi maksimum | Target | Babak | Adegan | Kata narasi (batas, 120 sampai 130 kpm) |
 | --- | --- | --- | --- | --- |
@@ -244,7 +272,7 @@ Angka 5,5 detik adalah kartu judul 2 detik dan kartu Ulikan 3,5 detik; 0,9 dan 1
 
 **Pemeriksaan durasi yang mengikat** (pelajaran naskah Mochtar Lubis, Desember 2026: hitungan kata per menit meleset sekitar 10 detik). Hitungan kpm hanya untuk merancang. Di repo ulik-silam, sebelum menyerahkan 2A, hitung durasi dengan pengurai repo yang memakai suku kata: isi `jjcore_voice_id` di `proyek.yaml` dengan suara yang direncanakan, jalankan `npm run urai -- proyek/<slug>/KONSEP.md`, lalu tambah 2 detik kartu judul. Bila lewat batas, pangkas sebelum diserahkan. Di luar repo, pakai batas bawah tabel dan sebutkan bahwa durasinya perkiraan kasar.
 
-**Teknik bertutur**
+**Teknik bertutur (semua gaya)**
 
 - **Hook (maksimal 10 detik):** buka dengan ironi, tuduhan, larangan, atau momen genting, lalu tunda penjelasannya. Karena banyak penonton sudah mengenal nama tokohnya, hook menjual sudut barunya. Contoh: "[tense] Para raja menyerbu sebuah kerajaan. [whispers] Mereka tidak tahu, rajanya adalah pelayan mereka sendiri." Hook tidak dibuka dengan perkenalan ("Semar adalah ...") atau sejarah istilah.
 - **Hook harus jelas sekali dengar.** Penonton hanya mendengarnya sekali dalam 3 detik pertama, jadi hindari frasa bermakna ganda dan kontras yang tidak diucapkan. Contoh dari pov-roehana-koeddoes: "anak gadis cukup pandai menyulam" terdengar sebagai pujian ("lumayan pandai"), padahal maksudnya prasangka; diperbaiki menjadi "Kata orang di kampungmu, anak gadis cukup bisa menyulam, tak perlu pandai membaca." Prasangka atau anggapan ditandai sebagai anggapan ("kata orang", "konon"), bukan fakta. Bila penutup menggemakan hook, ubah keduanya bersama.
@@ -252,11 +280,11 @@ Angka 5,5 detik adalah kartu judul 2 detik dan kartu Ulikan 3,5 detik; 0,9 dan 1
   - Adegan 1 hanya berisi hook (seluruh hook, satu adegan) dan berakhir di kalimat yang utuh; perkenalan tokoh dan tempat mulai di adegan 2. Narator tidak membacakan judul.
   - Baris `Judul` di Ringkasan konsep tampil di kartu: ±2 sampai 5 kata, muat 3 baris, dan tidak membocorkan akhir. Judul panjang untuk pencarian ditaruh di baris `**Judul:**` per platform.
   - Baris kecil di bawah judul ditulis di `### Teks dan subtitle` sebagai `**Keterangan judul:** <teks>`, paling panjang ±35 karakter: asal ceritanya, misalnya `Legenda dari <daerah>` atau `Lakon wayang Jawa`, tanpa tahun yang tidak ada di tradisinya.
-- **Asal cerita di narasi, satu kali.** Di babak latar (adegan 2 sampai 4), narator menyebut asal kisahnya dalam satu frasa: "Dalam lakon carangan Jawa ...", "Orang Sunda menuturkan ...". Sesudah itu cerita berjalan tanpa "konon" di setiap kalimat.
+- **Asal cerita di narasi, satu kali.** Di babak latar (adegan 2 sampai 4), narator menyebut asal kisahnya dalam satu frasa: "Dalam lakon carangan Jawa ...", "Orang Sunda menuturkan ...". Sesudah itu cerita berjalan tanpa "konon" di setiap kalimat. Gaya Dokumenter dan Penyelidik mengulang penandanya di setiap babak (1.4).
 - **Yang gaib dinyatakan sebagai kejadian.** Tidak ada kedipan mata yang mengejek atau penjelasan rasional. Keraguan hanya boleh datang dari tokoh di dalam cerita. Narator boleh menyapa penonton sebagai pendengar ("bayangkan ..."), tetapi tidak menaruhnya di posisi tokoh.
 - **Dialog.** Berbeda dari narasi-sejarah, dialog boleh karena tokohnya milik cerita. Aturannya:
   - Semua dialog dibawakan narator yang sama. Setiap ucapan didahului nama penuturnya ("Kata Petruk, ..."), karena penonton tidak mendengar pergantian suara.
-  - Satu ucapan paling panjang ±12 kata, paling banyak dua ucapan per adegan, dan seluruh dialog paling banyak seperempat jumlah kata.
+  - Satu ucapan paling panjang ±12 kata, paling banyak dua ucapan per adegan, dan porsi seluruh dialog mengikuti gaya tutur (1.4).
   - Ucapan yang ada di versi acuan dicatat berstatus Tradisi. Ucapan susunan Ulik Silam dicatat berstatus Sisipan, sesuai watak dan kejadian di versi acuan, dan tidak disajikan sebagai kutipan naskah atau dalang.
   - Sosok berstatus Disucikan hanya berucap bila ucapannya ada di sumber; selain itu dituturkan sebagai parafrase singkat.
 - **Pikiran dan perasaan tokoh** boleh dituturkan sebagai Tafsir selama tidak bertentangan dengan versi acuan. Untuk sosok Disucikan, hanya yang tertulis di sumber.
@@ -273,7 +301,7 @@ Angka 5,5 detik adalah kartu judul 2 detik dan kartu Ulikan 3,5 detik; 0,9 dan 1
   - Pengulangan nama lebih baik daripada rujukan yang ragu. Kutipan terdokumentasi tidak diubah.
 - **Penutup:** kalimat yang terasa sebagai akhir, sesuai kolom Akhir; adegan terakhir langsung disambung kartu Ulikan. Renungan ditarik dari cerita, bukan ceramah moral, dan tidak lebih dari dua kalimat. Untuk part bersambung yang bukan terakhir: akhiri di titik belok versi acuan, lalu satu kalimat pengantar yang jujur.
 - **Rekap** hanya untuk seri bersambung part 2 dan seterusnya, paling banyak satu kalimat (±5 detik) di hook. Seri lepas tidak memakai rekap.
-- **Satu momen hening** di titik paling emosional (biasanya puncak), ditandai `**Momen hening**`.
+- **Satu momen hening** (gaya Elegi boleh dua) di titik paling emosional, biasanya puncak, ditandai `**Momen hening**`.
 
 **Bayangan kelir (pilihan untuk gaya Dalang)**
 
@@ -289,7 +317,7 @@ Angka 5,5 detik adalah kartu judul 2 detik dan kartu Ulikan 3,5 detik; 0,9 dan 1
 
 **Aturan lain**
 
-- Narasi orang ketiga, kalimat pendek sampai sedang. Setiap adegan 8 sampai 12 detik.
+- Narasi orang ketiga, kalimat pendek sampai sedang. Setiap adegan 8 sampai 12 detik (gaya Elegi boleh sampai 14 detik).
 - Kolom `Bidikan dan visual` selalu diawali `B.` (tidak ada bidikan orang pertama di format ini), lalu deskripsi rinci ± 50 sampai 90 kata yang memuat tujuh unsur ini, berurutan dan dipisah titik koma:
   1. **Bidikan:** jenis bidikan dan sudut kamera. Variasikan antaradegan.
   2. **Tempat dan waktu:** tempat bernama di dunia cerita dan bagian ruangnya, waktu hari, dan cuaca.
@@ -307,8 +335,8 @@ Angka 5,5 detik adalah kartu judul 2 detik dan kartu Ulikan 3,5 detik; 0,9 dan 1
 Narasi dibacakan narator AI di ElevenLabs dengan model Eleven v3 dan digenerate Rafi per babak.
 
 - **Satu tag emosi di awal setiap kalimat**, format `[emotion] kalimat. [emotion] kalimat.`
-- Tag dari Eleven v3, dalam kurung siku, huruf kecil, bahasa Inggris. Yang sering dipakai pencerita: `[calm]`, `[serious]`, `[curious]`, `[tense]`, `[sad]`, `[excited]`, `[resigned]`, `[whispers]`. Dua tag boleh berurutan bila perlu (`[sad] [whispers]`).
-- Emosi mengikuti alur (tenang di latar, tegang di ketegangan, berbisik atau sedih di puncak, tenang di akhir) dan setiap perubahan tag beralasan. Dialog diberi tag sesuai emosi penuturnya, misalnya `[excited]`, `[sarcastic]`, `[angry]`, atau `[resigned]`; sesudah dialog, narator kembali ke emosi tuturnya. Pergantian tag inilah yang membedakan suara tokoh, jadi jangan meminta aksen atau suara lucu.
+- Tag dari Eleven v3, dalam kurung siku, huruf kecil, bahasa Inggris. Yang sering dipakai: `[calm]`, `[serious]`, `[curious]`, `[tense]`, `[sad]`, `[excited]`, `[resigned]`, `[whispers]`. Dua tag boleh berurutan bila perlu (`[sad] [whispers]`).
+- Tag dominan mengikuti gaya tutur (1.4). Emosi mengikuti alur (tenang di latar, tegang di ketegangan, berbisik atau sedih di puncak, tenang di akhir) dan setiap perubahan tag beralasan. Dialog diberi tag sesuai emosi penuturnya, misalnya `[excited]`, `[sarcastic]`, `[angry]`, atau `[resigned]`; sesudah dialog, narator kembali ke emosi tuturnya. Pergantian tag inilah yang membedakan suara tokoh, jadi jangan meminta aksen atau suara lucu.
 - Tag bunyi (`[sighs]`, `[exhales]`) paling banyak satu per adegan dan diperhitungkan dalam durasi.
 - Jeda: elipsis `...` di dalam narasi. `...` penutup paragraf hanya ditambahkan di `### Narasi lengkap (ElevenLabs)`.
 - Tag hanya di kolom Narasi dan `### Narasi lengkap (ElevenLabs)`; tidak di teks layar, kartu Ulikan, judul, caption, atau baris `**Narasi adegan <n> (...):**` di bagian prompt.
@@ -379,8 +407,9 @@ Dikerjakan setelah Peta versi selesai dan sebelum menyerahkan 2A.
 - [ ] Setiap kolom `Bidikan dan visual` memuat ketujuh unsur dan menggambarkan isi narasi adegannya; sudut kamera bervariasi.
 - [ ] Penonton tidak ditempatkan sebagai tokoh; sapaan ke penonton hanya sebagai pendengar.
 - [ ] Setiap unsur cerita dan setiap ucapan tokoh ada di `### Peta versi` dengan status; kejadian pokok dan akhir mengikuti versi acuan; bagian yang dipangkas tercatat.
-- [ ] Asal cerita disebut satu kali di babak latar; yang gaib dituturkan sebagai kejadian tanpa nada mengejek.
-- [ ] Dialog: penutur disebut lebih dulu, ≤ ±12 kata per ucapan, ≤ 2 ucapan per adegan, ≤ seperempat jumlah kata (dihitung skrip); sosok Disucikan tidak berucap di luar sumber.
+- [ ] Gaya tutur konsisten dari hook sampai penutup: susunan, tempo, tag, dan bentuk penutupnya sesuai tabel 1.4.
+- [ ] Asal cerita disebut di babak latar (gaya Dokumenter dan Penyelidik: di setiap babak); yang gaib dituturkan sebagai kejadian tanpa nada mengejek.
+- [ ] Dialog: penutur disebut lebih dulu, ≤ ±12 kata per ucapan, ≤ 2 ucapan per adegan, porsi sesuai gaya tutur di 1.4 (dihitung skrip); sosok Disucikan tidak berucap di luar sumber.
 - [ ] Humor tidak menyasar cacat tubuh, suku, agama, atau kepercayaan, dan tidak mengisyaratkan tokoh politik nyata.
 - [ ] Paling banyak 4 tokoh bernama, satu nama baru per adegan, dan 3 istilah daerah yang artinya jelas dari kalimatnya.
 - [ ] `### Cek kesakralan` terisi dan naskah mematuhi pagarnya; tidak ada ritual tertutup, mantra, atau unsur seksual yang digambarkan.
@@ -586,8 +615,8 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 **Suara narator (ElevenLabs)**
 
-- `### Suara narator` berisi `**Model:** Eleven v3`, `**Voice:**` (pilihan Rafi; `-` bila belum dipilih), dan `**Stability:**` (default `Creative` untuk gaya Dalang dan kisah Terbuka karena butuh ekspresi, `Natural` untuk kisah Dihormati atau Disucikan; `Robust` kurang menanggapi tag).
-- Sarankan voice sesuai gaya tutur: Pencerita hangat dan bertekstur; Dalang lebih dalam dan berwibawa, tetapi mampu jenaka dan berbisik. Untuk seri, voice sama di semua video. Ingatkan bahwa pilihan voice paling menentukan: tag tidak bisa memaksa voice yang lembut untuk berteriak.
+- `### Suara narator` berisi `**Model:** Eleven v3`, `**Voice:**` (pilihan Rafi; `-` bila belum dipilih), dan `**Stability:**` (default mengikuti gaya tutur di 1.4; kisah Dihormati atau Disucikan selalu `Natural`; `Robust` kurang menanggapi tag).
+- Sarankan voice sesuai gaya tutur (1.4). Untuk seri, voice sama di semua video. Ingatkan bahwa pilihan voice paling menentukan: tag tidak bisa memaksa voice yang lembut untuk berteriak.
 - Arahan per babak dalam satu baris, termasuk cara membedakan ucapan tokoh lewat tempo dan emosi, misalnya "Babak 3: ucapan Petruk lebih cepat dan ringan, lalu narator kembali pelan".
 
 **Narasi lengkap (ElevenLabs)**
@@ -603,6 +632,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 - Jumlah cue mengikuti durasi: 1:00 sampai 1:30 memakai 1 sampai 2 cue; 2:00 sampai 3:00 memakai 2 sampai 3 cue. Batas cue selalu di batas babak, idealnya di titik balik dan sesudah puncak.
 - Tabel cue: Cue | Babak | Durasi target | Suasana (format kontrak). **Durasi target** = jumlah durasi babak dalam rentang cue ditambah ± 5 detik untuk crossfade, dibulatkan ke atas ke kelipatan 5 detik, ditulis `m:ss`. Hitung dengan skrip.
+- Karakter musik mengikuti gaya tutur (1.4).
 - Isi kolom Style of Music: genre dan instrumen dari tradisi pemilik cerita (misalnya gamelan Jawa, kecapi suling, gong dan rebab), suasana, perkembangan ("starts sparse ... builds ... fades ..."), durasi target dalam detik dan `m:ss` yang sama dengan tabel, BPM, "no vocals". Pengaturan: Custom, Instrumental, Exclude Styles untuk instrumen yang tidak diinginkan. Jangan meniru gending atau musik ritual tertentu, terutama pada cerita berstatus Disucikan.
 - Suno belum tentu menepati durasi. Cue terlalu pendek di-Extend (pov-produksi juga mengulang cue); terlalu panjang dipotong atau dipudarkan.
 - Tips: 2 sampai 4 variasi per cue, crossfade 1 sampai 2 detik, cek lisensi paket Suno sebelum monetisasi.
@@ -757,7 +787,8 @@ Jika belum jelas, tanyakan sekali: "Produksinya sudah sampai mana: belum mulai, 
 | Jenis perubahan | Bagian yang ikut diperbarui | Aset yang dibuat ulang bila sudah ada |
 | --- | --- | --- |
 | Narasi, dialog, atau tag satu adegan | Naskah (Narasi, Waktu), paragrafnya di `### Narasi lengkap (ElevenLabs)` dan jumlah karakter babak, baris `Narasi adegan <n>` di prompt, hitungan kata dan durasi, Peta versi atau Verifikasi sumber bila isinya berubah | Rekaman babak itu, atau rekaman adegan itu saja |
-| Arahan suara atau gaya tutur | `### Suara narator`; gaya tutur juga mengubah tag, dialog, dan bingkai kelir | Rekaman babak yang terdampak |
+| Arahan suara | `### Suara narator` | Rekaman babak yang terdampak |
+| Gaya tutur | Hook, narasi, dialog, susunan babak, tag, tempo dan hitungan kata, `### Suara narator`, musik, bingkai kelir, penutup; untuk seri, semua video. Bila naskah sudah direkam, tawarkan sebagai konsep versi baru | Semua rekaman narasi dan cue musik; ilustrasi kelir, dan ilustrasi lain hanya bila susunan adegan berubah |
 | Visual satu adegan | Kolom visual, prompt adegan, catatan akurasi visual | Ilustrasi adegan itu |
 | Tambah, hapus, gabung, atau pindah adegan | Penomoran ulang di naskah, prompt, narasi lengkap, SFX, Adegan hening, cue musik, Waktu, `Jumlah ilustrasi`, struktur, Peta versi | Pemetaan nomor; rekaman dan ilustrasi adegan baru |
 | Ubah durasi | Hitungan kata dan adegan (2A.2), jumlah cue, Waktu | Tergantung adegan yang berubah |
