@@ -4,10 +4,10 @@ format: Narasi
 lapisan: ["Mitos"]
 latar: "Pewayangan Jawa"
 seri: ""
-tahap: Brief
+tahap: Naskah terverifikasi
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
-versi_konsep: ""
+versi_konsep: "v1, 2026-12-23"
 merek: null
 adegan: 15
 lembar_karakter: ["Antaga", "Ismaya", "Manikmaya", "Togog", "Puncak Gunung", "Semar", "Balai Suralaya"]
@@ -18,4 +18,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep lengkap (2B) menunggu persetujuan Rafi. Lembar Semar dan Balai Suralaya dipakai ulang dari narasi-semar-mbangun-kahyangan. Seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md). Suara narator belum dipilih; sama dengan video lain di seri."
+catatan: "Konsep v1 disetujui Rafi 23 Desember 2026. Lembar Semar dan Balai Suralaya dipakai ulang dari narasi-semar-mbangun-kahyangan. Seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md). Suara narator belum dipilih; sama dengan video lain di seri."

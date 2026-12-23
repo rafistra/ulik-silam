@@ -7,8 +7,8 @@ Diperbarui: 2026-12-23, 103 proyek
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 1 | - |
-| Naskah terverifikasi | 31 | - |
+| Brief | 0 | - |
+| Naskah terverifikasi | 32 | - |
 | Aset | 2 | 2 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 66 | - |
@@ -16,16 +16,11 @@ Diperbarui: 2026-12-23, 103 proyek
 
 ## Ulik Silam
 
-### Brief
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| narasi-lomba-menelan-gunung | Lomba Menelan Gunung | Narasi | Mitos | - | - | - |
-
 ### Naskah terverifikasi
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-lomba-menelan-gunung | Lomba Menelan Gunung | Narasi | Mitos | - | - | - |
 | narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin | Narasi | Sejarah | - | - | - |
 | narasi-petruk-dadi-ratu | Petruk Jadi Raja | Narasi | Legenda | - | - | - |
 | pov-awak-benares-tambora | POV: Kamu Awak Kapal Inggris saat Tambora Meletus 1815 | POV | Sejarah | - | - | - |

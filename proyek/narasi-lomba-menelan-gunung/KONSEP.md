@@ -2,12 +2,13 @@
 
 ## Ringkasan konsep
 
-Satu video narasi bergaya dalang tentang dua dewa yang kehilangan takhta dan rupa, lalu turun ke bumi sebagai Togog dan Semar. Bagian dari seri lepas "Punokawan & Para Raja". **Status: konsep lengkap, menunggu persetujuan Rafi.**
+Satu video narasi bergaya dalang tentang dua dewa yang kehilangan takhta dan rupa, lalu turun ke bumi sebagai Togog dan Semar. Bagian dari seri lepas "Punokawan & Para Raja". **Status: v1, disetujui Rafi 23 Desember 2026.**
 
 | Keputusan | Isi |
 | --- | --- |
 | Judul | Lomba Menelan Gunung |
 | Slug | narasi-lomba-menelan-gunung |
+| Versi | v1, 2026-12-23 |
 | Durasi | 2:30 maksimum, target ±2:20 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -807,7 +808,7 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 | --- | --- | --- | --- | --- | --- |
 | 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1.4 disetujui, siap produksi |
 | 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; tahap Aset sejak 23 Desember 2026 |
-| 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep lengkap, menunggu persetujuan v1 |
+| 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
 | 4 | Gareng Dadi Ratu | Gareng | Belum cukup; cerita bersambung Radar Madiun tidak lengkap | Perlu dicek | Rencana |
 | 5 | Bagong Kembar atau Bagong Gugat | Bagong | Belum ada; Bagong Kembar baru blog, Bagong Gugat punya skripsi UB yang belum terbaca | Perlu dicek | Rencana |
 
@@ -831,6 +832,12 @@ Checklist:
 - [ ] Bentuk gunung sama di adegan 5, 6, dan 7
 - [ ] Tidak ada motif parang atau busana modern
 - [ ] Durasi akhir 2:30 atau kurang, termasuk kartu judul dan kartu Ulikan; bila lewat, pangkas adegan 4
+
+### Riwayat revisi
+
+| Versi | Tanggal | Perubahan | Dampak ke produksi |
+| --- | --- | --- | --- |
+| v1 | 2026-12-23 | Konsep disetujui | - |
 
 ## Sumber
 
