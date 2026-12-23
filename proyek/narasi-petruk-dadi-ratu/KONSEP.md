@@ -8,7 +8,7 @@ Satu video narasi bergaya dalang tentang Petruk, abdi yang menjadi raja dan memb
 | --- | --- |
 | Judul | Petruk Jadi Raja |
 | Slug | narasi-petruk-dadi-ratu |
-| Versi | v1.1, 2026-12-23 |
+| Versi | v1.2, 2026-12-23 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -69,7 +69,7 @@ Semar, an ageless old man from the Javanese wayang world, a revered village elde
 
 **Kresna**
 
-Kresna, a king of about forty from the Javanese wayang world, wise, observant and composed. Slender and upright, with very dark brown, nearly black skin; a refined narrow face with a straight pointed nose, long almond eyes slightly lowered, thin level brows and a small closed mouth. He wears a tall tiered golden Javanese crown with a stylized garuda head ornament facing backward at its base, golden ear ornaments, a gold crescent necklace, upper-arm bands and wrist cuffs. Bare-chested, with a long wrapped royal cloth in deep indigo with a scattered gold leaf pattern, a gold belt and a pale yellow sash hanging at one side. Barefoot. He carries no weapon. He holds his hands low and still, head tilted slightly as if listening for what is not being said.
+Kresna, a king of about forty from the Javanese wayang world, wise, observant and composed. Slender and upright, with deep dark blue skin, an even midnight-blue tone with natural shading; a refined narrow face with a straight pointed nose, long almond eyes slightly lowered, thin level brows and a small closed mouth. He wears a tall tiered golden Javanese crown with a stylized garuda head ornament facing backward at its base, golden ear ornaments, a gold crescent necklace, upper-arm bands and wrist cuffs. Bare-chested, with a long wrapped royal cloth in deep indigo with a scattered gold leaf pattern, a gold belt and a pale yellow sash hanging at one side. Barefoot. He carries no weapon. He holds his hands low and still, head tilted slightly as if listening for what is not being said.
 
 **Baladewa**
 
@@ -94,7 +94,7 @@ Balairung Lojitengara, the throne hall of a Javanese wayang kingdom: a wide open
 | Petruk | 40-an | Jangkung, hidung sangat panjang, senyum miring | Kain segitiga kecil krem dan marun, sabuk merah tua | Lonceng kecil, kapak di pinggang |
 | Prabu Tongtongsot | 40-an | Sama dengan Petruk | Mahkota kebesaran, kain hijau tua bercorak emas | Lonceng kecil di balik perhiasan |
 | Semar | Tak tentu, sepuh | Sangat pendek dan bulat, kulit cokelat keemasan merata, mata basah, kuncung kelabu tua | Kain kawung cokelat dan krem | Anting berbentuk cabai |
-| Kresna | ±40 | Ramping, kulit sangat gelap, hidung runcing | Mahkota emas, kain nila, sampur kuning pucat | Tanpa senjata |
+| Kresna | ±40 | Ramping, kulit biru tua, hidung runcing | Mahkota emas, kain nila, sampur kuning pucat | Tanpa senjata |
 | Baladewa | ±45 | Kekar, wajah kemerahan, berkumis | Mahkota emas, kain merah bata, celana biru tua | Suara dan gerak tangan besar |
 | Raja Lama Lojitengara | ±60 | Agak bungkuk, pipi cekung, kumis kelabu | Tanpa mahkota, kain ungu pudar | Ikat dahi emas polos |
 
@@ -232,10 +232,10 @@ Aspect ratio: 9:16
 
 ```
 Character reference sheet of Kresna.
-Kresna, a king of about forty from the Javanese wayang world, wise, observant and composed. Slender and upright, with very dark brown, nearly black skin; a refined narrow face with a straight pointed nose, long almond eyes slightly lowered, thin level brows and a small closed mouth. He wears a tall tiered golden Javanese crown with a stylized garuda head ornament facing backward at its base, golden ear ornaments, a gold crescent necklace, upper-arm bands and wrist cuffs. Bare-chested, with a long wrapped royal cloth in deep indigo with a scattered gold leaf pattern, a gold belt and a pale yellow sash hanging at one side. Barefoot. He carries no weapon. He holds his hands low and still, head tilted slightly as if listening for what is not being said.
+Kresna, a king of about forty from the Javanese wayang world, wise, observant and composed. Slender and upright, with deep dark blue skin, an even midnight-blue tone with natural shading; a refined narrow face with a straight pointed nose, long almond eyes slightly lowered, thin level brows and a small closed mouth. He wears a tall tiered golden Javanese crown with a stylized garuda head ornament facing backward at its base, golden ear ornaments, a gold crescent necklace, upper-arm bands and wrist cuffs. Bare-chested, with a long wrapped royal cloth in deep indigo with a scattered gold leaf pattern, a gold belt and a pale yellow sash hanging at one side. Barefoot. He carries no weapon. He holds his hands low and still, head tilted slightly as if listening for what is not being said.
 Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of the face, and one detail panel of the crown with its backward-facing garuda ornament and the gold leaf pattern of the cloth, on a plain light background.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, faithful to Javanese wayang purwa royal costume, translated into a real human being, not a shadow puppet, not a wooden puppet.
-Avoid blue skin, flute, peacock feather, Indian dhoti, parang batik pattern, armor, wings, shirt, white border, frame or margin around the image, text, labels, watermarks.
+Avoid bright or light blue skin, painted-looking skin, brown skin, flute, peacock feather, Indian dhoti, parang batik pattern, armor, wings, shirt, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -539,7 +539,7 @@ Same character as the Petruk reference image.
 Same character as the Kresna reference image.
 Same object as the Kalimasada reference image.
 Same building as the Balairung Lojitengara reference image.
-Extreme close shot from floor level, the throne steps of Balairung Lojitengara just before sunrise. A tall golden crown rests on its side on a stone step. Beside it, the slender golden-brown hands of Petruk, a plain blue-grey bangle on each wrist, slowly place the wrapped Kalimasada into the very dark open palms of Kresna, who wears gold wrist cuffs. No faces are visible, only forearms, a dark green royal cloth fallen on the step and the bare feet of a servant below a triangle-patterned hem. Foreground: the crown. Middle ground: the hands and the heirloom, held well above the floor. Background: the empty throne, soft and out of focus. The first pale gold light enters from the doorway on the left, fine dust floating.
+Extreme close shot from floor level, the throne steps of Balairung Lojitengara just before sunrise. A tall golden crown rests on its side on a stone step. Beside it, the slender golden-brown hands of Petruk, a plain blue-grey bangle on each wrist, slowly place the wrapped Kalimasada into the deep dark blue open palms of Kresna, who wears gold wrist cuffs. No faces are visible, only forearms, a dark green royal cloth fallen on the step and the bare feet of a servant below a triangle-patterned hem. Foreground: the crown. Middle ground: the hands and the heirloom, held well above the floor. Background: the empty throne, soft and out of focus. The first pale gold light enters from the doorway on the left, fine dust floating.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, soft palette of dawn gold, ivory and stone grey, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
 Avoid faces, the heirloom lying on the floor, visible writing or symbols, characters looking at the camera, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -840,7 +840,8 @@ Tingkat konsep: **Dihormati**. Stability suara: `Natural`.
 | Semar | Warna kuncung dan rambut | Kelabu tua | Hitam pada foto wayang [19]; dibuat kelabu tua karena usianya | Tafsir |
 | Semar | Kain kawung, gelang, cincin, anting lombok | Dipakai saat Semar berperan sebagai rakyat | [14] | Tradisi |
 | Semar | Kain kotak-kotak | Tidak dipakai; dipilih kawung | Disebut di [7], tetapi kawung didukung kajian [14] | Dihindari |
-| Kresna | Kulit sangat gelap, halus, mahkota bergaruda mungkur | Bukan biru seperti di India | Kresna hitam [10]; garuda mungkur dipakai golongan raja [13] | Tradisi |
+| Kresna | Warna kulit | Biru tua merata, bukan biru terang | Nama Kresna berarti hitam, gelap, atau biru tua, dan ia digambarkan berkulit gelap atau biru [20]; di wayang Jawa disebut hitam [10]. Biru tua dipilih Rafi supaya lebih dikenali | Tafsir |
+| Kresna | Raut halus, mahkota bergaruda mungkur | Tenang dan ramping | Mata *gabahan* dan garuda mungkur golongan raja [13] | Tradisi |
 | Baladewa | Wajah merah, kulit tubuh lebih terang, mahkota bergaruda mungkur | Wajah kemerahan yang wajar | Dua wayang koleksi Penn Museum [16], [17] | Tradisi |
 | Kresna, Baladewa | Praba (hiasan punggung seperti sayap) | Tidak digambar | Ada di tradisi [13], [16], tetapi mudah menjadi sayap sungguhan di gambar | Dihindari |
 | Raja Lama Lojitengara | Wajah dan busana | Tanpa mahkota sesudah takluk | Rupanya tidak ditemukan | Rekaan |
@@ -915,7 +916,7 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 Checklist:
 - [ ] Prabu Tongtongsot terbaca sebagai Petruk yang berbusana raja: wajah, hidung, dan loncengnya sama
 - [ ] Semar teduh dan bermartabat di adegan 14, 15, dan 16; warna wajahnya sama dengan badannya
-- [ ] Kresna tidak pernah tampak kalah atau bekerja, dan kulitnya tidak biru
+- [ ] Kresna tidak pernah tampak kalah atau bekerja, dan kulitnya biru tua yang sama di adegan 14, 15, dan 17
 - [ ] Kalimasada tanpa tulisan dan tidak tergeletak di lantai
 - [ ] Kesatria di adegan 8, 10, dan 16 tidak berwajah sama dengan Baladewa
 - [ ] Tidak ada motif parang, darah, busana modern, atau wajah yang mirip tokoh nyata
@@ -926,6 +927,7 @@ Checklist:
 | Versi | Tanggal | Perubahan | Dampak ke produksi |
 | --- | --- | --- | --- |
 | v1.1 | 2026-12-23 | Rupa Semar: kulit cokelat keemasan merata (sebelumnya wajah pucat), kuncung kelabu tua (sebelumnya putih), tubuh lebih pendek dan bulat (disetujui Rafi) | Lembar Semar dibuat ulang; ilustrasi adegan 14, 15, dan 16 memakai lembar baru |
+| v1.2 | 2026-12-23 | Kulit Kresna menjadi biru tua supaya lebih dikenali (sebelumnya cokelat sangat gelap), atas permintaan Rafi | Lembar Kresna dibuat ulang bila sudah ada; ilustrasi adegan 14, 15, dan 17 memakai lembar baru |
 
 ## Sumber
 
@@ -950,5 +952,6 @@ Halaman yang dibuka 2026-12-23:
 17. Wayang kulit Baladewa, Penn Museum 85-1-9: https://collections.penn.museum/collections/object/184262
 18. Wikipedia, Bima (Mahabharata): https://id.wikipedia.org/wiki/Bima_(Mahabharata)
 19. Wayang kulit Semar (foto Crisco 1492, CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Wayang_Kulit_of_Semar.jpg
+20. Wikipedia, Kresna: https://id.wikipedia.org/wiki/Kresna
 
 Hanya dibaca sebagian oleh pemeriksa silang: Harto Juwono, "Petruk Dadi Ratu Simbol Perlawanan Raja-Raja Jawa", Lakon 21(1), 2024: https://jurnal.isi-ska.ac.id/index.php/lakon/article/view/6347
