@@ -148,6 +148,8 @@ Usulan untuk konsep yang belum diproduksi: `pov-pencetak-ori-kendalpayak`, `pov-
 | `pov-kuntilanak-pontianak` | POV: Kamu Mendengar Kuntilanak di Balik Nama Pontianak |
 | `pov-opas-si-pitung` | POV: Kamu Opas yang Memburu Si Pitung |
 
+Usulan untuk konsep yang belum diproduksi: `narasi-semar-mbangun-kahyangan`, `narasi-petruk-dadi-ratu`. Keduanya bagian seri lepas Punokawan & Para Raja (`seri/punokawan-para-raja/SERI.md`); seri itu mendapat playlist sendiri sesudah keenam videonya tayang.
+
 ### Cinta Tahun 80-an
 
 | Slug | Judul |

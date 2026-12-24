@@ -2,13 +2,13 @@
 
 ## Ringkasan konsep
 
-Satu video narasi bergaya dalang tentang dua dewa yang kehilangan takhta dan rupa, lalu turun ke bumi sebagai Togog dan Semar. Bagian dari seri lepas "Punokawan & Para Raja". **Status: v1, disetujui Rafi 23 Desember 2026.**
+Satu video narasi bergaya dalang tentang dua dewa yang kehilangan takhta dan rupa, lalu turun ke bumi sebagai Togog dan Semar. Bagian dari seri lepas "Punokawan & Para Raja". **Status: v1.1, disetujui Rafi 24 Desember 2026.**
 
 | Keputusan | Isi |
 | --- | --- |
 | Judul | Lomba Menelan Gunung |
 | Slug | narasi-lomba-menelan-gunung |
-| Versi | v1, 2026-12-23 |
+| Versi | v1.1, 2026-12-24 |
 | Durasi | 2:30 maksimum, target ±2:20 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -55,7 +55,7 @@ Utamakan bidikan sedang dan sedang-lebar dengan wajah di sekitar tengah. Adegan 
 
 ### Deskripsi tokoh baku
 
-Semar dan Balai Suralaya sama persis dengan `proyek/narasi-semar-mbangun-kahyangan/KONSEP.md` v1.
+Semar dan Balai Suralaya sama persis dengan `proyek/narasi-semar-mbangun-kahyangan/KONSEP.md` v1.1.
 
 **Antaga**
 
@@ -806,16 +806,16 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 
 | Urutan | Kisah | Tokoh pusat | Versi acuan | Kesakralan | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1.4 disetujui, siap produksi |
-| 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; tahap Aset sejak 23 Desember 2026 |
-| 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
-| 4 | Anak dari Bayangan (asal-usul) | Gareng, Petruk, dan Bagong | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati | Konsep v1 disetujui, siap produksi |
-| 5 | Gareng Dadi Ratu | Gareng | Rekaman wayang orang Sekar Budaya Nusantara, diunggah 20 Juli 2018 (cukup) | Dihormati; Kresna dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
-| 6 | Bagong Kembar | Bagong | Rekaman pentas Ki Seno Nugroho, diunggah 1 November 2019 (cukup) | Dihormati; Kresna dan Batara Baruna dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
+| 1 | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati; Kresna dengan pagar Disucikan | Konsep v1.5 disetujui, siap produksi |
+| 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1.1 disetujui; tahap Aset sejak 23 Desember 2026 |
+| 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep v1.1 disetujui, siap produksi |
+| 4 | Anak dari Bayangan (asal-usul) | Gareng, Petruk, dan Bagong | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati | Konsep v1.1 disetujui, siap produksi |
+| 5 | Gareng Dadi Ratu | Gareng | Rekaman wayang orang Sekar Budaya Nusantara, diunggah 20 Juli 2018 (cukup) | Dihormati; Kresna dengan pagar Disucikan | Konsep v1.1 disetujui, siap produksi |
+| 6 | Bagong Kembar | Bagong | Rekaman pentas Ki Seno Nugroho, diunggah 1 November 2019 (cukup) | Dihormati; Kresna dan Batara Baruna dengan pagar Disucikan | Konsep v1.1 disetujui, siap produksi |
 
 ## Alur produksi dan checklist
 
-1. **Urutan:** produksi menunggu giliran; tahap Aset dan Rakit & render sedang penuh.
+1. **Urutan:** produksi menunggu giliran; urutannya mengikuti prioritas di `STATUS.md`.
 2. **Suara:** pakai voice yang sama dengan video lain di seri, isi di sini dan di `proyek.yaml`, lalu hitung ulang durasinya sebelum merekam.
 3. **Gemini:** buat 5 lembar baru (Antaga, Ismaya, Manikmaya, Togog, Puncak Gunung), pakai ulang gambar Semar dan Balai Suralaya, lalu 15 adegan per babak.
 4. **Flow (Frames to Video):** klip untuk adegan 1, 7, 14, dan 15 dari ilustrasi yang sudah disetujui.
@@ -839,6 +839,7 @@ Checklist:
 | Versi | Tanggal | Perubahan | Dampak ke produksi |
 | --- | --- | --- | --- |
 | v1 | 2026-12-23 | Konsep disetujui | - |
+| v1.1 | 2026-12-24 | Catatan urutan produksi dan Peta seri diperbarui | - |
 
 ## Sumber
 

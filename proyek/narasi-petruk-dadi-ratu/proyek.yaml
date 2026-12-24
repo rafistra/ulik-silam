@@ -7,10 +7,10 @@ seri: ""
 tahap: Naskah terverifikasi
 prioritas: 4
 platform: ["TikTok", "YouTube Shorts"]
-versi_konsep: "v1.4, 2026-12-23"
+versi_konsep: "v1.5, 2026-12-24"
 merek: null
 adegan: 18
-lembar_karakter: ["Petruk", "Prabu Tongtongsot", "Semar", "Kresna", "Baladewa", "Raja Lama Lojitengara", "Kalimasada", "Balairung Lojitengara", "Gareng", "Bagong", "Rumah Semar"]
+lembar_karakter: ["Petruk", "Prabu Tongtongsot", "Semar", "Kresna", "Baladewa", "Raja Lama Lojitengara", "Kalimasada", "Balairung Lojitengara", "Gareng", "Bagong", "Rumah Semar", "Raja Amarta", "Werkudara", "Arjuna", "Nakula dan Sadewa", "Gatotkaca"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
 render: ""
 tanggal_render: null
@@ -18,4 +18,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep v1 disetujui Rafi 23 Desember 2026. Video uji coba seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md). Suara narator belum dipilih."
+catatan: "Konsep v1 disetujui Rafi 23 Desember 2026; v1.5 24 Desember 2026 (konsistensi seri). Seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md). Suara narator belum dipilih."

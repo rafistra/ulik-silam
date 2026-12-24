@@ -7,10 +7,10 @@ seri: ""
 tahap: Aset
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
-versi_konsep: "v1, 2026-12-23"
+versi_konsep: "v1.1, 2026-12-24"
 merek: null
 adegan: 18
-lembar_karakter: ["Petruk", "Semar", "Kresna", "Kalimasada", "Batara Guru", "Raja Amarta", "Gareng", "Bagong", "Kalawelang", "Tunggulnaga", "Balairung Amarta", "Balai Suralaya", "Rumah Semar"]
+lembar_karakter: ["Petruk", "Semar", "Kresna", "Kalimasada", "Batara Guru", "Raja Amarta", "Gareng", "Bagong", "Kalawelang", "Tunggulnaga", "Balairung Amarta", "Balai Suralaya", "Rumah Semar", "Werkudara", "Nakula dan Sadewa", "Gatotkaca"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
 render: ""
 tanggal_render: null
@@ -18,4 +18,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep v1 disetujui Rafi 23 Desember 2026. Lembar Petruk, Semar, Kresna, Kalimasada, Gareng, Bagong, dan Rumah Semar dibuat di sini dan dipakai ulang di narasi-petruk-dadi-ratu. Seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md); diproduksi lebih dulu daripada Petruk (keputusan Rafi 23 Desember 2026). Suara narator belum dipilih."
+catatan: "Konsep v1 disetujui Rafi 23 Desember 2026; v1.1 24 Desember 2026 (konsistensi seri). Lembar Petruk, Semar, Kresna, Kalimasada, Gareng, Bagong, Rumah Semar, Raja Amarta, Werkudara, Nakula dan Sadewa, serta Gatotkaca dibuat di sini dan dipakai ulang di narasi-petruk-dadi-ratu. Seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md); diproduksi lebih dulu daripada Petruk (keputusan Rafi 23 Desember 2026). Suara narator belum dipilih."

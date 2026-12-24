@@ -2,25 +2,25 @@
 
 ## Ringkasan konsep
 
-Satu video narasi bergaya dalang tentang Petruk, abdi yang menjadi raja dan membuat para bangsawan merasakan hidup sebagai abdi. Video uji coba seri lepas "Punokawan & Para Raja". **Status: konsep disetujui Rafi, 23 Desember 2026. Suara narator belum dipilih.**
+Satu video narasi bergaya dalang tentang Petruk, abdi yang menjadi raja dan membuat para bangsawan merasakan hidup sebagai abdi. Bagian dari seri lepas "Punokawan & Para Raja". **Status: v1.5, disetujui Rafi 24 Desember 2026. Suara narator belum dipilih.**
 
 | Keputusan | Isi |
 | --- | --- |
 | Judul | Petruk Jadi Raja |
 | Slug | narasi-petruk-dadi-ratu |
-| Versi | v1.4, 2026-12-23 |
+| Versi | v1.5, 2026-12-24 |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
-| Jumlah ilustrasi | 18 ilustrasi adegan + 11 lembar (8 tokoh, 1 pusaka, 2 tempat) = 29 |
+| Jumlah ilustrasi | 18 ilustrasi adegan + 16 lembar (13 tokoh, 1 pusaka, 2 tempat) = 34; 11 lembar dipakai bersama video Semar |
 | Lapisan | Legenda |
 | Latar | Pewayangan Jawa |
 | Format | Narasi, seri lepas Punokawan & Para Raja |
 | Gaya tutur | Dalang |
 | Tradisi | Jawa; pagelaran wayang kulit yang diamati di daerah Klaten |
 | Versi acuan | Lanjar Rani dan Pamerdi Giri Wiloso, "Analisis Wacana Kritis dalam Pagelaran Wayang Kulit Lakon Petruk Dadi Ratu", Cakrawala, UKSW (kuat: kajian akademik yang memuat kerangka adegan) |
-| Kesakralan | Dihormati (Semar); Petruk Terbuka. Lihat Cek kesakralan |
+| Kesakralan | Dihormati (Semar); Kresna dengan pagar Disucikan; Petruk Terbuka. Lihat Cek kesakralan |
 | Premis | Seorang abdi mengalahkan para tuannya, lalu memberi mereka pekerjaan abdi, supaya mereka ingat kepada rakyat kecil. |
 | Asumsi | Judul, nada, penutup, dan durasi usulan Claude; gelar "Prabu Tongtongsot" dipakai di narasi mengikuti versi acuan |
 
@@ -99,6 +99,26 @@ Bagong, the youngest son of Semar in the Javanese wayang world, a village servan
 
 Rumah Semar, a humble village house at the foot of a wooded hill in the Javanese wayang world: walls of woven bamboo, a steep thatched roof, and a low open veranda two steps above the ground with a wide bamboo bench. In front lies a yard of packed earth with a low bamboo fence, a clothesline with two plain faded sarongs and a clay water jar beside the steps. One small oil lamp hangs from the veranda beam, and a narrow doorway leads into the dark kitchen.
 
+**Raja Amarta**
+
+Raja Amarta, the gentle king of Amarta in the Javanese wayang world, the eldest of five brothers, a man of about forty. Slim and narrow-shouldered, with light golden-brown skin; a narrow soft face with a fine pointed nose, long downcast eyes, thin level brows and a small quiet mouth. Smooth black hair is gathered into a low rounded bun at the back of his head. He wears no crown and no gold jewelry at all, unusual for a king. Bare-chested, with a long wrapped cloth in ivory white with a small scattered brown leaf pattern, tied with a plain dark green sash. Barefoot. He stands with his head slightly bowed and his palms open, listening before he speaks.
+
+**Werkudara**
+
+Werkudara, a prince of Amarta in the Javanese wayang world and the second of the five Pandawa brothers, a man of about thirty-eight, blunt, loyal and immensely strong. A giant, a head taller and twice as broad as anyone else, with a thick neck, heavy arms and warm dark brown skin; a broad face with round steady eyes, thick straight brows, a strong nose, a full black moustache and a short dense black beard. Black hair is swept up into one high curled bun held by a plain gold band; he wears no crown. Bare-chested, with thick gold ear studs, a gold necklace shaped like a coiled serpent, broad gold upper-arm bands and a gold bangle on each wrist. He wears a wrapped cloth in large black and white checks over dark red knee-length trousers, with a wide gold belt and a plain black sash. Each thumb has one long, strong, curved nail. Barefoot. He stands upright with his feet planted wide and never bows, looking straight at people.
+
+**Arjuna**
+
+Arjuna, a prince and master archer of Amarta in the Javanese wayang world, a man of about thirty-five, refined, admired and used to being obeyed. Slim and graceful with straight shoulders and smooth light golden-brown skin; a narrow oval face with a fine straight pointed nose, long downcast almond eyes, thin gently arched brows and a small closed mouth, clean-shaven. Smooth black hair is swept up into one high curled bun that arches forward over the crown, held by a thin gold band; he wears no crown. Bare-chested, with small gold ear studs, a slim gold necklace, gold upper-arm bands and one gold bangle on each wrist. He wears a long wrapped cloth in slate blue with rows of small cream eight-petalled flowers, a gold-buckled belt, a cream sash, and a sheathed dagger tucked into the belt at his back. Barefoot. He stands lightly, chin level, looking slightly past the person he is speaking to.
+
+**Nakula dan Sadewa**
+
+Nakula and Sadewa, identical twin princes of Amarta in the Javanese wayang world and the youngest of the five Pandawa brothers, two men of about twenty-eight, polite, quick and quiet. Both are slim and light on their feet, with light golden-brown skin; a narrow oval face with a fine straight pointed nose, long almond eyes, thin brows and a small mouth, clean-shaven. Smooth black hair is swept up into one high curled bun that arches forward over the crown, tied with a thin dark cord; they wear no crown. Bare-chested, with tiny gold ear studs and one thin plain gold bangle on each wrist, and no necklace or upper-arm bands. They wear matching long wrapped cloths in light green with a scattered pattern of tiny cream leaves, tied with an ochre sash. Barefoot. They stand close together, shoulders almost touching, and often glance at each other before either one speaks.
+
+**Gatotkaca**
+
+Gatotkaca, a young knight of the Javanese wayang world and the son of Werkudara, a man in his early twenties who can fly without wings, brave, obedient and humble. Tall, muscular and broad-shouldered, with warm brown skin; a square face with wide alert eyes, thick upturned brows, a strong straight nose, a neat black moustache and a clean-shaven chin. Black hair is swept up into one high curled bun held by a gold band; he wears no crown. He wears a close-fitting sleeveless dark indigo jacket with one eight-pointed gold star on the chest and thin gold edging, gold ear ornaments, gold upper-arm bands and gold wrist cuffs. A wrapped knee-length cloth in dark maroon with small scattered gold diamonds covers black knee-length trousers, with a wide gold belt and an ochre sash. Flat dark leather sandals. He stands on the balls of his feet, chest open, as if about to rise from the ground.
+
 ### Pembeda dan figuran
 
 | Tokoh | Usia kesan | Perawakan dan wajah | Busana dan warna dominan | Benda khas |
@@ -111,8 +131,13 @@ Rumah Semar, a humble village house at the foot of a wooded hill in the Javanese
 | Raja Lama Lojitengara | ±60 | Agak bungkuk, pipi cekung, kumis kelabu | Tanpa mahkota, kain ungu pudar | Ikat dahi emas polos |
 | Gareng | ±45 | Pendek dan ramping, hidung bulat, kuncir tegak | Kain kotak kecil hitam putih, sabuk biru tua | Kalung tali polos |
 | Bagong | ±35 | Pendek dan lebar, mata bulat besar, dahi tinggi | Kain kawung hitam dan krem, sabuk kuning | Kalung tambang tebal |
+| Raja Amarta (Puntadewa) | ±40 | Ramping, menunduk, sanggul rendah | Kain gading bercorak daun, sabuk hijau tua | Tanpa perhiasan |
+| Werkudara | ±38 | Raksasa, dua kali lebih lebar, berkumis dan berjanggut lebat | Kain kotak besar hitam putih, celana merah tua | Kalung berbentuk ular, kuku ibu jari panjang |
+| Arjuna | ±35 | Ramping, wajah halus, sanggul tinggi melengkung | Kain biru kelabu berbunga krem | Gelang lengan emas, keris bersarung |
+| Nakula dan Sadewa | ±28 | Kembar, ramping, tanpa kumis, sanggul tinggi melengkung | Kain hijau muda bercorak daun kecil, sabuk kuning tanah | Tanpa kalung dan gelang lengan |
+| Gatotkaca | Awal 20-an | Kekar, berkumis, dagu bersih, sanggul tinggi | Baju tanpa lengan nila gelap berbintang emas, kain marun | Terompah kulit |
 
-- Puntadewa, Werkudara, Arjuna, Gatotkaca, dan si kembar tidak berlembar; ciri mereka ditulis di prompt adegan 2, 12, dan 13. Di adegan lain mereka hadir sebagai "kesatria" yang saling berbeda. Rupa mereka sama di semua video seri: Puntadewa ramping, bersanggul rendah, berkain gading bercorak daun, tanpa perhiasan (lembar Raja Amarta di video Semar); Werkudara raksasa berjanggut berkain kotak hitam putih; Arjuna ramping bersanggul tinggi, bergelang lengan emas; Gatotkaca berkumis, berbaju gelap berbintang emas; si kembar bersanggul tinggi, berkain hijau muda.
+- Para kesatria Amarta memakai lembar yang sama di semua video seri. Lembar Puntadewa bernama **Raja Amarta**, sama dengan di video Semar. Unggah lembarnya hanya di adegan yang menyebutnya di baris "Same ...". Di adegan 8, 10, dan 16, kesatria yang jauh atau membelakangi cukup dibedakan dengan warna kainnya.
 - Prajurit, pejabat, petani, dan abdi istana memakai kain polos tanpa perhiasan emas.
 - Tukang sapu adalah perempuan dewasa, berkain cokelat pudar dan bersanggul longgar.
 - Tidak ada anak-anak di adegan mana pun, dan tidak ada wajah yang mirip tokoh nyata.
@@ -187,7 +212,7 @@ Perkiraan durasi: ±2:58 dengan kartu judul dan kartu Ulikan, memakai kecepatan 
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 2:07–2:17 | B. Sedang-lebar, dari dalam rumah ke luar; rumah bambu sederhana beratap ilalang di Karang Kadempel, senja; Kresna berdiri di ambang pintu dengan satu tangan di kusen, menatap Semar; alisnya bertaut cemas; Semar duduk di balai bambu membelakangi kamera, bahunya turun, memandangi tempat duduk kosong di sampingnya; dua anak Semar yang lain, Gareng dan Bagong, duduk diam di sudut; busana Kresna dan rumah desa sesuai pakem, kendi dan tikar; latar depan punggung Semar dan tempat kosong itu, tengah Kresna, belakang halaman dan pohon, cahaya senja jingga dari pintu, asap dapur melayang pelan | [calm] Sementara itu, Kresna curiga, lalu menemui Semar, bapak Petruk. [sad] Semar sedang memikirkan anaknya yang hilang. | Karang Kadempel | Jangkrik senja, tungku |
+| 14 | 2:07–2:17 | B. Sedang-lebar, dari dalam rumah ke luar; rumah bambu Semar yang beratap ilalang, senja; Kresna berdiri di ambang pintu dengan satu tangan di kusen, menatap Semar; alisnya bertaut cemas; Semar duduk di balai bambu membelakangi kamera, bahunya turun, memandangi tempat duduk kosong di sampingnya; dua anak Semar yang lain, Gareng dan Bagong, duduk diam di sudut; busana Kresna dan rumah desa sesuai pakem, kendi dan tikar; latar depan punggung Semar dan tempat kosong itu, tengah Kresna, belakang halaman dan pohon, cahaya senja jingga dari pintu, asap dapur melayang pelan | [calm] Sementara itu, Kresna curiga, lalu menemui Semar, bapak Petruk. [sad] Semar sedang memikirkan anaknya yang hilang. | Rumah Semar | Jangkrik senja, tungku |
 | 15 | 2:17–2:27 | B. Sedang, dari samping, dua tokoh berjarak; balairung Lojitengara, malam; **Momen hening**; Semar berdiri di kaki undakan takhta dengan kedua tangan kosong di sisi tubuh, wajahnya terangkat ke arah raja; matanya teduh dan basah, tidak ada kemarahan; di atas takhta, Petruk membeku dengan mulut setengah terbuka, jarinya mencengkeram lengan kursi; Kresna menunggu jauh di belakang sebagai siluet; mahkota yang mulai miring, lantai batu yang luas dan kosong; latar depan tepi undakan, tengah Semar dan Petruk, belakang siluet Kresna dan pintu, satu obor hangat dari kiri, nyalanya hampir tidak bergerak | [serious] Semar datang ke depan takhta bersama Kresna. [whispers] Kata Semar, "Petruk, tak usah pura-pura, ini bapakmu." | - | Musik berhenti, satu nyala obor |
 | 16 | 2:27–2:37 | B. Dekat, sedikit dari atas; undakan takhta Lojitengara, malam; Petruk sudah turun dan bersimpuh di anak tangga terbawah, kepala tertunduk di hadapan Semar; air mata menggenang, bahunya jatuh, bibirnya terbuka untuk bicara; tangan Semar terulur ke bahu anaknya, para bangsawan berdiri di belakang dengan pakaian kerja yang kotor dan menunduk malu; busana raja Petruk yang kusut, lantai batu; latar depan tangan Semar, tengah wajah Petruk, belakang para bangsawan, cahaya obor hangat dari kiri, bayangan panjang bergerak di lantai | [sad] Tanya Semar, "Mengapa jadi begini, Nak?" [serious] Sebenarnya, Petruk hanya ingin mengingatkan para tuannya, yang lupa rakyat kecil. | - | Napas tertahan, obor |
 | 17 | 2:37–2:46 | B. Sangat dekat, sejajar lantai; undakan takhta Lojitengara, menjelang fajar; mahkota tergeletak di anak tangga batu, di sampingnya tangan Petruk menyerahkan bungkusan pusaka ke telapak tangan Kresna; gerakannya pelan dan rela; wajah keduanya tidak tampak, hanya lengan, busana raja yang terlepas di lantai, dan kaki telanjang seorang abdi; mahkota, kain pusaka, gelang abdi yang polos; latar depan mahkota, tengah kedua tangan, belakang takhta kosong yang samar, cahaya fajar pertama dari pintu, debu keemasan melayang | [calm] Petruk menyerahkan Kalimasada kepada Kresna. [whispers] Wujud raja itu lenyap, dan yang tersisa hanya Petruk. | - | Logam menyentuh batu, ayam berkokok jauh |
@@ -195,7 +220,7 @@ Perkiraan durasi: ±2:58 dengan kartu judul dan kartu Ulikan, memakai kecepatan 
 
 ## Prompt ilustrasi untuk Gemini
 
-Buat sebelas lembar lebih dulu, dimulai dari Petruk. Lembar Petruk, Semar, Kresna, Kalimasada, Gareng, Bagong, dan Rumah Semar dipakai lagi di video Semar Mbangun Kahyangan: simpan gambarnya dan unggah file yang sama, jangan dibuat ulang. Untuk lembar Petruk, unggah foto rujukannya (simpan sebagai `ilustrasi/rujukan-petruk.jpg`). Untuk lembar Prabu Tongtongsot, unggah lembar Petruk yang sudah jadi. Di setiap adegan, unggah hanya lembar yang disebut di baris "Same ...". Bila hasilnya tidak vertikal, minta ubah ke 9:16.
+Sebelas lembar (Petruk, Semar, Kresna, Kalimasada, Gareng, Bagong, Rumah Semar, Raja Amarta, Werkudara, Nakula dan Sadewa, Gatotkaca) sama dengan video Semar Mbangun Kahyangan. Pakai file gambar yang sama dan jangan dibuat ulang; yang belum ada dibuat di sini. Lima lembar lain (Prabu Tongtongsot, Baladewa, Raja Lama Lojitengara, Balairung Lojitengara, Arjuna) dibuat lebih dulu, sebelum adegan. Untuk lembar Petruk, unggah foto rujukannya (simpan sebagai `ilustrasi/rujukan-petruk.jpg`). Untuk lembar Prabu Tongtongsot, unggah lembar Petruk yang sudah jadi. Di setiap adegan, unggah hanya lembar yang disebut di baris "Same ...". Bila hasilnya tidak vertikal, minta ubah ke 9:16.
 
 ### Lembar karakter
 
@@ -346,6 +371,71 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+**Lembar karakter: Raja Amarta**
+
+```
+Character reference sheet of Raja Amarta.
+Raja Amarta, the gentle king of Amarta in the Javanese wayang world, the eldest of five brothers, a man of about forty. Slim and narrow-shouldered, with light golden-brown skin; a narrow soft face with a fine pointed nose, long downcast eyes, thin level brows and a small quiet mouth. Smooth black hair is gathered into a low rounded bun at the back of his head. He wears no crown and no gold jewelry at all, unusual for a king. Bare-chested, with a long wrapped cloth in ivory white with a small scattered brown leaf pattern, tied with a plain dark green sash. Barefoot. He stands with his head slightly bowed and his palms open, listening before he speaks.
+Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of the face, and one detail panel of the low rounded hair bun and the leaf-patterned ivory cloth, on a plain light background.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, faithful to the wayang kulit figure of Puntadewa, translated into a real human being, not a shadow puppet, not a wooden puppet.
+Avoid crown, gold jewelry, moustache, black painted face, Indian dhoti, parang batik pattern, armor, shirt, white border, frame or margin around the image, text, labels, watermarks.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Lembar karakter: Werkudara**
+
+```
+Character reference sheet of Werkudara.
+Werkudara, a prince of Amarta in the Javanese wayang world and the second of the five Pandawa brothers, a man of about thirty-eight, blunt, loyal and immensely strong. A giant, a head taller and twice as broad as anyone else, with a thick neck, heavy arms and warm dark brown skin; a broad face with round steady eyes, thick straight brows, a strong nose, a full black moustache and a short dense black beard. Black hair is swept up into one high curled bun held by a plain gold band; he wears no crown. Bare-chested, with thick gold ear studs, a gold necklace shaped like a coiled serpent, broad gold upper-arm bands and a gold bangle on each wrist. He wears a wrapped cloth in large black and white checks over dark red knee-length trousers, with a wide gold belt and a plain black sash. Each thumb has one long, strong, curved nail. Barefoot. He stands upright with his feet planted wide and never bows, looking straight at people.
+Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of the face, and one detail panel of the large black and white checks, the serpent-shaped necklace and the curved thumbnail, on a plain light background.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, faithful to the wayang kulit figure of Werkudara, translated into a real human being, not a shadow puppet, not a wooden puppet.
+Avoid parang batik pattern, crown, black painted skin, claws on every finger, ogre fangs, Indian movie costume, European armor, shirt, grotesque caricature, white border, frame or margin around the image, text, labels, watermarks.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Lembar karakter: Arjuna**
+
+```
+Character reference sheet of Arjuna.
+Arjuna, a prince and master archer of Amarta in the Javanese wayang world, a man of about thirty-five, refined, admired and used to being obeyed. Slim and graceful with straight shoulders and smooth light golden-brown skin; a narrow oval face with a fine straight pointed nose, long downcast almond eyes, thin gently arched brows and a small closed mouth, clean-shaven. Smooth black hair is swept up into one high curled bun that arches forward over the crown, held by a thin gold band; he wears no crown. Bare-chested, with small gold ear studs, a slim gold necklace, gold upper-arm bands and one gold bangle on each wrist. He wears a long wrapped cloth in slate blue with rows of small cream eight-petalled flowers, a gold-buckled belt, a cream sash, and a sheathed dagger tucked into the belt at his back. Barefoot. He stands lightly, chin level, looking slightly past the person he is speaking to.
+Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of the face, and one detail panel of the flowered slate blue cloth, the gold armband and the curled bun, on a plain light background.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, faithful to the costume of refined knights in Javanese wayang kulit, translated into a real human being, not a shadow puppet, not a wooden puppet.
+Avoid parang batik pattern, crown, beard, moustache, blue skin, Indian movie costume, European armor, grotesque caricature, white border, frame or margin around the image, text, labels, watermarks.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Lembar karakter: Nakula dan Sadewa**
+
+```
+Character reference sheet of Nakula and Sadewa, identical twins.
+Nakula and Sadewa, identical twin princes of Amarta in the Javanese wayang world and the youngest of the five Pandawa brothers, two men of about twenty-eight, polite, quick and quiet. Both are slim and light on their feet, with light golden-brown skin; a narrow oval face with a fine straight pointed nose, long almond eyes, thin brows and a small mouth, clean-shaven. Smooth black hair is swept up into one high curled bun that arches forward over the crown, tied with a thin dark cord; they wear no crown. Bare-chested, with tiny gold ear studs and one thin plain gold bangle on each wrist, and no necklace or upper-arm bands. They wear matching long wrapped cloths in light green with a scattered pattern of tiny cream leaves, tied with an ochre sash. Barefoot. They stand close together, shoulders almost touching, and often glance at each other before either one speaks.
+The two twins side by side in full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of the two faces together, and one detail panel of the light green leaf-patterned cloth and the curled bun, on a plain light background.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, faithful to the wayang kulit figures of Nakula and Sadewa, translated into two real human beings, not shadow puppets, not wooden puppets.
+Avoid parang batik pattern, crown, upper-arm bands, necklace, beard, moustache, children, Indian movie costume, European armor, grotesque caricature, white border, frame or margin around the image, text, labels, watermarks.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
+**Lembar karakter: Gatotkaca**
+
+```
+Character reference sheet of Gatotkaca.
+Gatotkaca, a young knight of the Javanese wayang world and the son of Werkudara, a man in his early twenties who can fly without wings, brave, obedient and humble. Tall, muscular and broad-shouldered, with warm brown skin; a square face with wide alert eyes, thick upturned brows, a strong straight nose, a neat black moustache and a clean-shaven chin. Black hair is swept up into one high curled bun held by a gold band; he wears no crown. He wears a close-fitting sleeveless dark indigo jacket with one eight-pointed gold star on the chest and thin gold edging, gold ear ornaments, gold upper-arm bands and gold wrist cuffs. A wrapped knee-length cloth in dark maroon with small scattered gold diamonds covers black knee-length trousers, with a wide gold belt and an ochre sash. Flat dark leather sandals. He stands on the balls of his feet, chest open, as if about to rise from the ground.
+Full-body front, side and back views in a relaxed standing pose, one three-quarter portrait of the face, and one detail panel of the gold star on the dark indigo jacket and the gold diamond pattern of the cloth, on a plain light background.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, faithful to the wayang kulit figure of Gatotkaca, translated into a real human being, not a shadow puppet, not a wooden puppet.
+Avoid parang batik pattern, wings, cape, superhero costume, crown, beard, European armor, long sleeves, grotesque caricature, white border, frame or margin around the image, text, labels, watermarks.
+
+Style: detailed vector art
+Aspect ratio: 9:16
+```
+
 ### Babak 1: Para Raja Menyerbu
 
 **Narasi adegan 1 (0:00–0:12):** Para raja menyerbu sebuah negeri. Mereka tidak tahu, penguasanya adalah pelayan mereka sendiri.
@@ -373,9 +463,13 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ```
 Same character as the Petruk reference image.
-Wide shot from slightly above, the outer courtyard of the Amarta palace on a clear morning. Petruk walks last in a procession, back bent under his masters' huge cloth bundle, eyes on the path, a small private smile on his lips. Ahead of him five noble warriors stride forward without looking back: in front a slim king with a low rounded hair bun, an ivory leaf-patterned cloth and no jewelry; then a giant bearded warrior in a black-and-white checkered cloth, a slender warrior with a high curled topknot and gold armbands, and two twins with high curled topknots in matching light green cloths. Two gate guards bow only to the warriors. Foreground: the shoulder and spear of one guard. Middle ground: the procession. Background: a red brick gate, a tiered pavilion roof and open sky. Low morning sun from the left, fine dust rising. The warriors all have shorter noses than Petruk.
+Same character as the Raja Amarta reference image.
+Same character as the Werkudara reference image.
+Same character as the Arjuna reference image.
+Same characters as the Nakula dan Sadewa reference image.
+Wide shot from slightly above, the outer courtyard of the Amarta palace on a clear morning. Petruk walks last in a procession, back bent under his masters' huge cloth bundle, eyes on the path, a small private smile on his lips. Ahead of him five noble warriors stride forward without looking back: in front Raja Amarta, slim, crownless and without jewelry; then the giant bearded Werkudara, the slender Arjuna in slate blue, and the twins Nakula and Sadewa in light green. Two gate guards bow only to the warriors. Foreground: the shoulder and spear of one guard. Middle ground: the procession. Background: a red brick gate, a tiered pavilion roof and open sky. Low morning sun from the left, fine dust rising. The warriors all have shorter noses than Petruk.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, fresh palette of morning gold, brick red and leaf green, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
-Avoid stiff symmetrical poses, background figures copying Petruk's face or outfit, identical faces, characters looking at the camera, parang batik pattern, European armor, white border, frame or margin around the image, text, watermarks.
+Avoid stiff symmetrical poses, background figures copying Petruk's face or outfit, identical faces except the twins, characters looking at the camera, parang batik pattern, European armor, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -455,9 +549,9 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Baladewa reference image.
-Medium shot from a low angle, an open field outside Lojitengara under a heavy midday overcast. Baladewa stands on a moving wooden war chariot and roars a command, one thick arm thrust forward, neck tendons tight, brows driven down, mouth wide open, eyes fixed on the distant gate outside the picture. Behind him hundreds of foot soldiers, leaner men of varied ages in plain dark cloths and headcloths without jewelry, advance with spears at uneven angles. On the right flank, five mounted noble warriors with high curled topknots and gold armbands spur their horses. Foreground: a spinning chariot wheel throwing up dust. Middle ground: Baladewa leaning into the charge. Background: rows of soldiers, plain banners and dark clouds with a thin orange gap at the horizon. Grey light from above, dust rolling around the wheels.
+Medium shot from a low angle, an open field outside Lojitengara under a heavy midday overcast. Baladewa stands on a moving wooden war chariot and roars a command, one thick arm thrust forward, neck tendons tight, brows driven down, mouth wide open, eyes fixed on the distant gate outside the picture. Behind him hundreds of foot soldiers, leaner men of varied ages in plain dark cloths and headcloths without jewelry, advance with spears at uneven angles. On the right flank, five mounted knights of Amarta, small in the distance and clearly different from each other, spur their horses: a slim one in ivory white with a low hair bun, a giant bearded one in large black and white checks, a slender one in slate blue and two twins in light green. Foreground: a spinning chariot wheel throwing up dust. Middle ground: Baladewa leaning into the charge. Background: rows of soldiers, plain banners and dark clouds with a thin orange gap at the horizon. Grey light from above, dust rolling around the wheels.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, tense palette of storm grey, brick red and dusty ochre, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
-Avoid stiff symmetrical poses, soldiers copying Baladewa's face or crown, identical faces, blood, European armor, emblems on banners, characters looking at the camera, parang batik pattern, white border, frame or margin around the image, text, watermarks.
+Avoid stiff symmetrical poses, soldiers copying Baladewa's face or crown, identical faces except the twins, blood, European armor, emblems on banners, characters looking at the camera, parang batik pattern, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -468,7 +562,8 @@ Aspect ratio: 9:16
 ```
 Same character as the Prabu Tongtongsot reference image.
 Same character as the Raja Lama Lojitengara reference image.
-Wide shot from a high angle, the field outside Lojitengara in the late afternoon. Prabu Tongtongsot stands in front at the center of a widening ring of golden dust, one hand pressed on a wrapped ivory bundle tucked into his sash, chin slightly lowered, face quiet, eyes on the fallen men. A few steps behind him follow Raja Lama Lojitengara and two armed ministers. All around, noble warriors and soldiers sit or lean on one knee, exhausted and unhurt, their weapons lying on the ground. One slender warrior with a high curled topknot looks up at the king with a creased brow, as if trying to remember something. Foreground: a dropped bow. Middle ground: the king in the ring of dust. Background: a tilted chariot and fallen plain banners. Low sun from the left, waves of dust rolling outward.
+Same character as the Arjuna reference image.
+Wide shot from a high angle, the field outside Lojitengara in the late afternoon. Prabu Tongtongsot stands in front at the center of a widening ring of golden dust, one hand pressed on a wrapped ivory bundle tucked into his sash, chin slightly lowered, face quiet, eyes on the fallen men. A few steps behind him follow Raja Lama Lojitengara and two armed ministers. All around, noble warriors and soldiers sit or lean on one knee, exhausted and unhurt, their weapons lying on the ground. Among them Arjuna, on one knee, looks up at the king with a creased brow, as if trying to remember something. Foreground: a dropped bow. Middle ground: the king in the ring of dust. Background: a tilted chariot and fallen plain banners. Low sun from the left, waves of dust rolling outward.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dramatic palette of burnt gold, ochre and long brown shadow, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
 Avoid stiff symmetrical poses, blood, wounds, dead bodies, magic beams, neon light, identical faces, characters looking at the camera, parang batik pattern, white border, frame or margin around the image, text, watermarks.
 
@@ -483,9 +578,11 @@ Aspect ratio: 9:16
 ```
 Same character as the Prabu Tongtongsot reference image.
 Same character as the Baladewa reference image.
-Medium-wide shot from the side of a long feast laid on mats, an open pavilion in Lojitengara at night. Prabu Tongtongsot stands at the end of the spread and bends low like a servant to pour a drink from an earthen jug for his defeated guests, his smile warm, his eyes on the cup. Baladewa sits cross-legged and stiff, arms folded, glaring sideways at the untouched food. Beside him five nobles of different ages and builds, one of them slim with a low rounded hair bun and no jewelry, trade suspicious glances. Foreground: the jug, steaming rice, grilled fish and fruit on banana leaves. Middle ground: the king and his guests. Background: distant dancers between the pavilion pillars. Warm torchlight from both sides, steam and flames swaying.
+Same character as the Raja Amarta reference image.
+Same character as the Werkudara reference image.
+Medium-wide shot from the side of a long feast laid on mats, an open pavilion in Lojitengara at night. Prabu Tongtongsot stands at the end of the spread and bends low like a servant to pour a drink from an earthen jug for his defeated guests, his smile warm, his eyes on the cup. Baladewa sits cross-legged and stiff, arms folded, glaring sideways at the untouched food. Beside him the knights of Amarta trade suspicious glances: slim Raja Amarta without crown or jewelry, the giant bearded Werkudara, and, half turned away behind them, a slender knight in slate blue and two twins in light green. Foreground: the jug, steaming rice, grilled fish and fruit on banana leaves. Middle ground: the king and his guests. Background: distant dancers between the pavilion pillars. Warm torchlight from both sides, steam and flames swaying.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, festive palette of torch orange, banana-leaf green and deep brown, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
-Avoid stiff symmetrical poses, nobles copying Baladewa's face, identical faces, Kresna, European tableware, alcohol bottles, characters looking at the camera, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid stiff symmetrical poses, nobles copying Baladewa's face, identical faces except the twins, Kresna, European tableware, alcohol bottles, characters looking at the camera, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -514,7 +611,10 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 **Narasi adegan 12 (1:51–2:01):** Pemanah terhebat menunggui orang sakit. Kesatria yang bisa terbang memetik kelapa. Dan si kembar menggembala bebek.
 
 ```
-Medium-wide shot from a tilted high angle, the back yard of the Lojitengara palace at noon. A muscular warrior with a black moustache, a high curled topknot and a dark jacket with a gold star on the chest hovers at the crown of a coconut palm, hugging three coconuts, brow wrinkled, looking down awkwardly. Below him a slender, handsome warrior with fine features, a smooth curled topknot and gold armbands sits on a bamboo bench and carefully spoons porridge to a sick old man under a blanket. Near a pond, two identical twin young men in matching light green cloths trot after a flock of ducks with bamboo poles. Foreground: palm fronds and coconuts. Middle ground: the bamboo bench. Background: the ducks at the water's edge. Noon light through the leaves, fronds and feathers moving.
+Same character as the Gatotkaca reference image.
+Same character as the Arjuna reference image.
+Same characters as the Nakula dan Sadewa reference image.
+Medium-wide shot from a tilted high angle, the back yard of the Lojitengara palace at noon. Gatotkaca, in his dark jacket with the gold star, hovers at the crown of a coconut palm, hugging three coconuts, brow wrinkled, looking down awkwardly. Below him Arjuna sits on a bamboo bench and carefully spoons porridge to a sick old man under a blanket. Near a pond, the twins Nakula and Sadewa, in their matching light green cloths, trot after a flock of ducks with bamboo poles. Foreground: palm fronds and coconuts. Middle ground: the bamboo bench. Background: the ducks at the water's edge. Noon light through the leaves, fronds and feathers moving.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, lively palette of palm green, sunlit cream and pond blue, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
 Avoid stiff symmetrical poses, superhero costume, wings, cape, the four warriors sharing the same face except the twins, children, characters looking at the camera, parang batik pattern, white border, frame or margin around the image, text, watermarks.
 
@@ -525,7 +625,8 @@ Aspect ratio: 9:16
 **Narasi adegan 13 (2:01–2:07):** Kini para bangsawan merasakan sendiri hidup sebagai abdi.
 
 ```
-Close shot at eye level, a back veranda of the Lojitengara palace at night. A pair of refined noble hands without any jewelry holds a needle and a torn brown peasant shirt, one fingertip wrapped in a strip of cloth, the stitching paused as if in thought. A little farther back, a giant bearded warrior with a black-and-white checkered hipcloth yawns while standing guard at a wooden prison door, eyes half closed. In the distance several elderly palace servants of different builds carry water jars without looking over. Foreground: the hands and cloth. Middle ground: a sewing basket, an oil lamp and the guard. Background: the servants' silhouettes under the roof. Low lamp light from the left, a loose thread swaying in the night wind.
+Same character as the Werkudara reference image.
+Close shot at eye level, a back veranda of the Lojitengara palace at night. A pair of refined noble hands without any jewelry holds a needle and a torn brown peasant shirt, one fingertip wrapped in a strip of cloth, the stitching paused as if in thought. A little farther back, the giant bearded Werkudara, in his large black and white checks, yawns while standing guard at a wooden prison door, eyes half closed. In the distance several elderly palace servants of different builds carry water jars without looking over. Foreground: the hands and cloth. Middle ground: a sewing basket, an oil lamp and the guard. Background: the servants' silhouettes under the roof. Low lamp light from the left, a loose thread swaying in the night wind.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, quiet palette of lamp amber, indigo night and worn brown, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
 Avoid stiff symmetrical poses, the face of the person sewing, bracelets or rings on the hands, sewing machine, identical faces, characters looking at the camera, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -543,7 +644,7 @@ Same character as the Semar reference image.
 Same character as the Gareng reference image.
 Same character as the Bagong reference image.
 Same building as the Rumah Semar reference image.
-Medium-wide shot from inside Rumah Semar looking out, Karang Kadempel at dusk. Kresna has stopped in the doorway, one hand on the frame, leaning in, brows drawn together in concern, eyes on Semar. Semar sits on a bamboo bench with his back to us, shoulders lowered, head turned toward the empty place beside him. In a dim corner Gareng and Bagong sit without speaking, looking at the floor. Foreground: Semar's back, the empty place on the bench and a clay water jug on a woven mat. Middle ground: Kresna in the doorway. Background: a yard with trees and an orange sky. Dusk light pours in through the door, thin kitchen smoke drifting across it.
+Medium-wide shot from inside Rumah Semar looking out at dusk. Kresna has stopped in the doorway, one hand on the frame, leaning in, brows drawn together in concern, eyes on Semar. Semar sits on a bamboo bench with his back to us, shoulders lowered, head turned toward the empty place beside him. In a dim corner Gareng and Bagong sit without speaking, looking at the floor. Foreground: Semar's back, the empty place on the bench and a clay water jug on a woven mat. Middle ground: Kresna in the doorway. Background: a yard with trees and an orange sky. Dusk light pours in through the door, thin kitchen smoke drifting across it.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, tender palette of dusk orange, smoke grey and bamboo brown, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
 Avoid stiff symmetrical poses, Semar's face turned to the camera, comical expressions, children, characters looking at the camera, parang batik pattern, white border, frame or margin around the image, text, watermarks.
 
@@ -579,10 +680,11 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 ```
 Same character as the Prabu Tongtongsot reference image.
 Same character as the Semar reference image.
+Same character as the Raja Amarta reference image.
 Same building as the Balairung Lojitengara reference image.
-Close shot from slightly above, the lowest throne step of Balairung Lojitengara late at night. Prabu Tongtongsot has come down and kneels before Semar, head bowed, tears in his eyes, shoulders dropped, lips parted to speak, crown askew. Semar, seen from the side, reaches out and rests one hand on his son's shoulder, watery eyes looking down at him with a faint sad smile. Behind them six nobles of different ages and builds stand in mud-stained royal cloths, eyes lowered in shame: a slim one with a low rounded hair bun and no jewelry holds a needle, others a coconut and a duck pole. Foreground: Semar's hand. Middle ground: the bowed face. Background: the nobles in half shadow. Warm torchlight from the left, long shadows on the stone floor.
+Close shot from slightly above, the lowest throne step of Balairung Lojitengara late at night. Prabu Tongtongsot has come down and kneels before Semar, head bowed, tears in his eyes, shoulders dropped, lips parted to speak, crown askew. Semar, seen from the side, reaches out and rests one hand on his son's shoulder, watery eyes looking down at him with a faint sad smile. Behind them, in half shadow, six knights of Amarta stand in mud-stained cloths, eyes lowered in shame: Raja Amarta holds a needle; a moustached knight in a dark jacket with a gold star holds a coconut; two twins in light green share a duck pole; a slender knight in slate blue and a giant bearded one in large black and white checks stand at the back. Foreground: Semar's hand. Middle ground: the bowed face. Background: the nobles in half shadow. Warm torchlight from the left, long shadows on the stone floor.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, somber palette of torch gold, maroon and deep shadow, faithful to Javanese wayang purwa court costume with real human beings, not shadow puppets.
-Avoid stiff symmetrical poses, comical expressions, Kresna among the workers, nobles copying the main faces, identical faces, characters looking at the camera, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid stiff symmetrical poses, comical expressions, Kresna among the workers, nobles copying the main faces, identical faces except the twins, characters looking at the camera, parang batik pattern, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -858,7 +960,7 @@ Acuan = Rani & Wiloso (UKSW). Terjemahan dari bahasa Jawa dibuat Claude dan dico
 | Puntadewa menjahit, Arjuna menunggui orang sakit, Gatotkaca memetik kelapa, si kembar menggembala bebek | 11, 12 | Tradisi | "Puntadewa dondom, Arjuna tunggu wong lara, Gathutkaca ngepek kambil, Nakula Sadewa angon bebek" | - | [1] |
 | Werkudara menjaga penjara | 13 (visual) | Tradisi | "Werkudara jaga pakunjaran"; hanya digambar, tidak dinarasikan | - | [1] |
 | Bangsawan merasakan hidup abdi | 13 | Tafsir | Makna pembagian pekerjaan | - | - |
-| Kresna curiga dan menemui Semar | 14 | Tradisi | Di Karang Kadempel. Di acuan terjadi sebelum jamuan; di video diletakkan sesudahnya dengan penanda "Sementara itu" | Esai Jadul Maula juga memuat Kresna menemui Semar | [1], [5] |
+| Kresna curiga dan menemui Semar | 14 | Tradisi | Di Karang Kadempel; teks layarnya "Rumah Semar" karena nama kampung ini berbeda di acuan video Semar (Karang Kabulutan). Di acuan terjadi sebelum jamuan; di video diletakkan sesudahnya dengan penanda "Sementara itu" | Esai Jadul Maula juga memuat Kresna menemui Semar | [1], [5] |
 | Semar dan Kresna datang; "Petruk iki bapakmu" | 15 | Tradisi | "Wis ora usah tambuh, Petruk iki bapakmu" | - | [1] |
 | "Mengapa jadi begini, Nak?" | 16 | Tradisi | "Apa sebabe kowe ngger isoh dadi koyo mangkene?" | - | [1] |
 | Alasan Petruk: mengingatkan para tuan yang lupa rakyat kecil | 16 | Tradisi | "amung damel pepenget marang punden ... lali marang para kawula alit"; dituturkan narator, bukan ucapan Petruk | LSPR: Petruk menjadi sombong lalu dikalahkan | [1], [2] |
@@ -874,10 +976,10 @@ Acuan = Rani & Wiloso (UKSW). Terjemahan dari bahasa Jawa dibuat Claude dan dico
 | --- | --- | --- | --- |
 | Semar | Dihormati | Disebut danyang (roh pelindung) Jawa, dan oleh sebagian orang dianggap tokoh paling sakral di wayang [7]; Watu Semar di Bojonegoro dikeramatkan warga [8] | Tidak dijadikan lelucon; ucapannya hanya dua dan keduanya dari acuan; digambar teduh dan bermartabat |
 | Petruk | Terbuka | Sindiran memang bagian dari lakonnya | Humor boleh, tidak menyasar tubuhnya |
-| Kresna | Dihormati | Dipuja dalam agama Hindu; di sini tokoh raja dalam lakon Jawa | Tidak digambarkan kalah atau diberi pekerjaan (acuan memang tidak menyebutnya) |
+| Kresna | Disucikan | Dipuja dalam agama Hindu; di sini tokoh raja dalam lakon Jawa | Tanpa ucapan; kecurigaannya dari acuan; tidak digambarkan kalah atau diberi pekerjaan (acuan memang tidak menyebutnya) |
 | Kalimasada | Dihormati | Sebagian orang mengaitkannya dengan kalimat syahadat [9] | Maknanya tidak dibahas; tanpa tulisan atau huruf apa pun; tidak diletakkan di lantai; tidak disebut "jimat" |
 
-Tingkat konsep: **Dihormati**. Stability suara: `Natural`.
+Tingkat konsep: **Dihormati**, dengan pagar Disucikan untuk Kresna. Stability suara: `Natural`.
 
 **Kepekaan politik:** lakon ini sering dipakai menyindir tokoh nyata. Video tidak menyebut nama, tidak memakai tagar politik, dan tidak memakai busana modern atau wajah yang mirip tokoh nyata.
 
@@ -901,9 +1003,16 @@ Tingkat konsep: **Dihormati**. Stability suara: `Natural`.
 | Baladewa | Wajah merah, kulit tubuh lebih terang, mahkota bergaruda mungkur | Wajah kemerahan yang wajar | Dua wayang koleksi Penn Museum [16], [17] | Tradisi |
 | Kresna, Baladewa | Praba (hiasan punggung seperti sayap) | Tidak digambar | Ada di tradisi [13], [16], tetapi mudah menjadi sayap sungguhan di gambar | Dihindari |
 | Raja Lama Lojitengara | Wajah dan busana | Tanpa mahkota sesudah takluk | Rupanya tidak ditemukan | Rekaan |
-| Arjuna, Gatotkaca, si kembar | Gelung melengkung tinggi | Gelung *cupit urang* | [13] | Tradisi |
-| Gatotkaca | Baju gelap berbintang di dada | Terjemahan Kotang Antrakusuma | Nama bajunya di [12]; bentuk bintangnya kebiasaan umum yang belum diperiksa | Tafsir |
-| Werkudara | Kain kotak hitam putih | Kain poleng | [18] | Tradisi |
+| Arjuna, Werkudara, Gatotkaca, Nakula dan Sadewa | Gelung melengkung tinggi | Gelung *cupit urang*; pada Werkudara disebut *minangkara* | [13], [27]; foto [25], [26], [28], [30] | Tradisi |
+| Gatotkaca | Baju gelap tanpa lengan berbintang di dada, terompah kulit | Terjemahan Kotang Antrakusuma dan Terompah Padakacarma | Kedua pusaka di [12], [29]; gambar wayang [28] memperlihatkan hiasan dada seperti bunga berujung runcing, dijadikan bintang | Tafsir |
+| Gatotkaca | Kumis, warna baju, dan kain marun | Pembeda dari kesatria lain | - | Rekaan |
+| Gatotkaca | Praba dan Caping Basunanda | Tidak digambar | Praba terlihat di [28] dan mudah menjadi sayap sungguhan; caping disebut di [29] | Dihindari |
+| Werkudara | Kain kotak hitam putih, kalung ular, kuku ibu jari panjang | Kain poleng, *Sangsangan Nagabanda*, dan *kuku pancanaka*; poleng aslinya juga memuat merah | [18], [27]; foto [25] | Tradisi, disederhanakan |
+| Werkudara | Kulit cokelat gelap | Pada wayangnya hitam | Foto [25]; disesuaikan ke kulit manusia | Tafsir |
+| Werkudara | Janggut lebat | Melanjutkan rupa v1; dasar tertulisnya belum dibuka | - | Tafsir |
+| Arjuna | Kain biru kelabu berbunga krem | Motif bunga kecil menggantikan parang | Sama dengan video Gareng Dadi Ratu; foto wayang [30] | Rekaan |
+| Nakula dan Sadewa | Ramping, tanpa kalung dan gelang lengan, gelang tangan polos | Kulit cokelat keemasan, pada wayangnya emas | Foto [26] dan pasangannya, Sadewa TMnr 3582-29 | Tradisi |
+| Nakula dan Sadewa | Kain hijau muda bercorak daun kecil | Pembeda dari Arjuna | - | Rekaan |
 | Kalimasada | Naskah kuno terbungkus kain gading | Tanpa tulisan | Pusaka berupa kitab atau naskah [9]; bungkus dan ukurannya rekaan | Tafsir |
 | Balairung | Tiang jati, atap bertumpang, undakan | Pendapa Jawa dengan takhta | Tidak ada acuan khusus untuk Lojitengara | Tafsir |
 | Gareng | Hidung bulat, mata agak juling, lengan menekuk, kain kotak | Sama dengan video Semar; bermartabat, tidak ditertawakan | [21], foto [23] (gaya Yogyakarta) | Tradisi |
@@ -958,17 +1067,17 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 
 | Urutan | Kisah | Tokoh pusat | Versi acuan | Kesakralan | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1.4 disetujui, siap produksi |
-| 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; tahap Aset sejak 23 Desember 2026 |
-| 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
-| 4 | Anak dari Bayangan (asal-usul) | Gareng, Petruk, dan Bagong | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati | Konsep v1 disetujui, siap produksi |
-| 5 | Gareng Dadi Ratu | Gareng | Rekaman wayang orang Sekar Budaya Nusantara, diunggah 20 Juli 2018 (cukup) | Dihormati; Kresna dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
-| 6 | Bagong Kembar | Bagong | Rekaman pentas Ki Seno Nugroho, diunggah 1 November 2019 (cukup) | Dihormati; Kresna dan Batara Baruna dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
+| 1 | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati; Kresna dengan pagar Disucikan | Konsep v1.5 disetujui, siap produksi |
+| 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1.1 disetujui; tahap Aset sejak 23 Desember 2026 |
+| 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep v1.1 disetujui, siap produksi |
+| 4 | Anak dari Bayangan (asal-usul) | Gareng, Petruk, dan Bagong | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati | Konsep v1.1 disetujui, siap produksi |
+| 5 | Gareng Dadi Ratu | Gareng | Rekaman wayang orang Sekar Budaya Nusantara, diunggah 20 Juli 2018 (cukup) | Dihormati; Kresna dengan pagar Disucikan | Konsep v1.1 disetujui, siap produksi |
+| 6 | Bagong Kembar | Bagong | Rekaman pentas Ki Seno Nugroho, diunggah 1 November 2019 (cukup) | Dihormati; Kresna dan Batara Baruna dengan pagar Disucikan | Konsep v1.1 disetujui, siap produksi |
 
 ## Alur produksi dan checklist
 
-1. **Suara:** pilih voice, isi di sini dan di `proyek.yaml`, lalu hitung ulang durasinya sebelum merekam.
-2. **Gemini:** sebelas lembar lebih dulu, lalu 18 adegan per babak.
+1. **Suara:** pakai voice yang sama dengan video lain di seri, isi di sini dan di `proyek.yaml`, lalu hitung ulang durasinya sebelum merekam.
+2. **Gemini:** pakai ulang 11 gambar lembar dari video Semar, buat 5 lembar lain (Prabu Tongtongsot, Baladewa, Raja Lama Lojitengara, Balairung Lojitengara, Arjuna), lalu 18 adegan per babak.
 3. **Flow (Frames to Video):** klip untuk adegan 1, 11, 15, dan 18 dari ilustrasi yang sudah disetujui.
 4. **ElevenLabs:** satu blok per babak dari `### Narasi lengkap (ElevenLabs)`.
 5. **Suno:** 3 cue, 2 sampai 4 variasi masing-masing.
@@ -980,6 +1089,7 @@ Checklist:
 - [ ] Semar teduh dan bermartabat di adegan 14, 15, dan 16; warna wajahnya sama dengan badannya
 - [ ] Kresna tidak pernah tampak kalah atau bekerja, dan kulitnya biru tua yang sama di adegan 14, 15, dan 17
 - [ ] Kalimasada tanpa tulisan dan tidak tergeletak di lantai
+- [ ] Raja Amarta, Werkudara, Arjuna, Gatotkaca, serta Nakula dan Sadewa sama rupanya dengan lembarnya
 - [ ] Kesatria di adegan 8, 10, dan 16 tidak berwajah sama dengan Baladewa
 - [ ] Tidak ada motif parang, darah, busana modern, atau wajah yang mirip tokoh nyata
 - [ ] Durasi akhir 3:00 atau kurang, termasuk kartu judul dan kartu Ulikan; bila lewat, pangkas adegan 13
@@ -992,6 +1102,7 @@ Checklist:
 | v1.2 | 2026-12-23 | Kulit Kresna menjadi biru tua supaya lebih dikenali (sebelumnya cokelat sangat gelap), atas permintaan Rafi | Lembar Kresna dibuat ulang bila sudah ada; ilustrasi adegan 14, 15, dan 17 memakai lembar baru |
 | v1.3 | 2026-12-23 | Disamakan dengan video Semar Mbangun Kahyangan (disetujui Rafi): Puntadewa tanpa gelang emas; Gareng dan Bagong memakai lembar; rumah Semar menjadi rumah bambu beratap ilalang | Tiga lembar baru (Gareng, Bagong, Rumah Semar); ilustrasi adegan 13 dan 14 dibuat ulang bila sudah ada. Narasi tidak berubah |
 | v1.4 | 2026-12-23 | Rupa para kesatria Amarta disamakan di kedua video, terutama Puntadewa yang bersanggul rendah dan tanpa perhiasan (diminta Rafi) | Ilustrasi adegan 2, 10, dan 16 dibuat ulang bila sudah ada; adegan 12 hanya bila kain si kembar bukan hijau muda. Narasi tidak berubah |
+| v1.5 | 2026-12-24 | Hasil pemeriksaan konsistensi seri (disetujui Rafi): para kesatria Amarta memakai lembar; teks layar adegan 14 menjadi "Rumah Semar"; Kresna memakai pagar Disucikan | Lima lembar ditambahkan (Raja Amarta, Werkudara, Arjuna, Nakula dan Sadewa, Gatotkaca); prompt adegan 2, 8, 9, 10, 12, 13, 14, dan 16 berubah. Narasi tidak berubah; belum ada ilustrasi yang perlu dibuat ulang |
 
 ## Sumber
 
@@ -1021,5 +1132,14 @@ Halaman yang dibuka 2026-12-23:
 22. Wikipedia, Bagong: https://id.wikipedia.org/wiki/Bagong
 23. Wayang kulit Punokawan, Yogyakarta (foto Komengskuy, CC BY 4.0): https://commons.wikimedia.org/wiki/File:03_Wayang_Punokawan_Kulit_Yogyakarta.jpg
 24. Wayang Yudistira, Tropenmuseum TMnr 3582-4 (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Wajangpop_voorstellende_Yudistira_TMnr_3582-4.jpg
+
+Dibuka 2026-12-24 untuk rupa para kesatria:
+
+25. Wayang kulit Werkudara atau Bima, Tropenmuseum TMnr 4833-74 (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Wajangpop_voorstellend_Werkodara_of_Bima_TMnr_4833-74.jpg
+26. Wayang kulit Nakula, Tropenmuseum TMnr 3582-28 (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Wajangpop_voorstellende_Nakula_TMnr_3582-28.jpg
+27. "Makna Busana Raden Werkudara Wanda Mimis Wayang Kulit Purwa Gagrak Surakarta", skripsi UNS (abstraknya saja): https://digilib.uns.ac.id/dokumen/abstrak/22343/Makna-Busana-Raden-Werkudara-Wanda-Mimis-Wayang-Kulit-Purwa-Gagrak-Surakarta
+28. Gambar wayang Gatotkaca (domain publik): https://commons.wikimedia.org/wiki/File:Gathotkaca-paraga.png
+29. Vayoga, Suyanto, dan Subiyantoro, "Character Education Values as Reflected by Gatotkaca Dress Properties in Surakarta Puppetry Style", E-Journal of Cultural Studies 11(2), 2018: https://distantreader.org/stacks/journals/ecs/ecs-39594.pdf
+30. Wayang kulit Arjuna, Tropenmuseum TM-1772-784 (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Wajangfiguur_van_buffelhuid_de_Javaanse_volksheld_Raden_Arjuna_voorstellend_TMnr_1772-784.jpg
 
 Hanya dibaca sebagian oleh pemeriksa silang: Harto Juwono, "Petruk Dadi Ratu Simbol Perlawanan Raja-Raja Jawa", Lakon 21(1), 2024: https://jurnal.isi-ska.ac.id/index.php/lakon/article/view/6347

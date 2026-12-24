@@ -2,13 +2,13 @@
 
 ## Ringkasan konsep
 
-Satu video narasi bergaya dalang tentang dua pangeran yang bertarung sampai kehilangan rupa, lalu menjadi anak Semar: Gareng dan Petruk. Untuk mendamaikan keduanya, Semar mengubah bayangannya menjadi Bagong. Bagian dari seri lepas "Punokawan & Para Raja". **Status: v1, disetujui Rafi 24 Desember 2026.**
+Satu video narasi bergaya dalang tentang dua pangeran yang bertarung sampai kehilangan rupa, lalu menjadi anak Semar: Gareng dan Petruk. Untuk mendamaikan keduanya, Semar mengubah bayangannya menjadi Bagong. Bagian dari seri lepas "Punokawan & Para Raja". **Status: v1.1, disetujui Rafi 24 Desember 2026.**
 
 | Keputusan | Isi |
 | --- | --- |
 | Judul | Anak dari Bayangan |
 | Slug | narasi-anak-dari-bayangan |
-| Versi | v1, 2026-12-24 |
+| Versi | v1.1, 2026-12-24 |
 | Durasi | 2:30 maksimum, target ±2:20 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
@@ -23,7 +23,7 @@ Satu video narasi bergaya dalang tentang dua pangeran yang bertarung sampai kehi
 | Kesakralan | Dihormati (Semar). Lihat Cek kesakralan |
 | Premis | Dua pangeran yang berebut takhta kehilangan segalanya, lalu mendapat bapak baru, nama baru, dan seorang adik dari bayangan. |
 | Asumsi | Judul, tafsir, kalimat penutup, dan durasi usulan Claude, disetujui bersama brief 24 Desember 2026. Nama seri masih nama kerja |
-| Dipilih karena | Menyambung dari Lomba Menelan Gunung, memberi tempat bagi Gareng dan Bagong yang lakon sendirinya belum bersumber cukup, dan memakai ulang banyak lembar |
+| Dipilih karena | Menyambung dari Lomba Menelan Gunung, memberi Gareng, Petruk, dan Bagong satu kisah asal-usul, dan memakai ulang banyak lembar |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -55,7 +55,7 @@ Utamakan bidikan sedang dan sedang-lebar dengan wajah di sekitar tengah. Adegan 
 
 ### Deskripsi tokoh baku
 
-Semar, Gareng, Petruk, Bagong, dan Rumah Semar sama persis dengan `proyek/narasi-semar-mbangun-kahyangan/KONSEP.md` v1.
+Semar, Gareng, Petruk, Bagong, dan Rumah Semar sama persis dengan `proyek/narasi-semar-mbangun-kahyangan/KONSEP.md` v1.1.
 
 **Pecruk**
 
@@ -844,16 +844,16 @@ Disalin dari `seri/punokawan-para-raja/SERI.md`.
 
 | Urutan | Kisah | Tokoh pusat | Versi acuan | Kesakralan | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 (uji coba) | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati | Konsep v1.4 disetujui, siap produksi |
-| 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1 disetujui; tahap Aset sejak 23 Desember 2026 |
-| 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
-| 4 | Anak dari Bayangan (asal-usul) | Gareng, Petruk, dan Bagong | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati | Konsep v1 disetujui, siap produksi |
-| 5 | Gareng Dadi Ratu | Gareng | Rekaman wayang orang Sekar Budaya Nusantara, diunggah 20 Juli 2018 (cukup) | Dihormati; Kresna dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
-| 6 | Bagong Kembar | Bagong | Rekaman pentas Ki Seno Nugroho, diunggah 1 November 2019 (cukup) | Dihormati; Kresna dan Batara Baruna dengan pagar Disucikan | Konsep v1 disetujui, siap produksi |
+| 1 | Petruk Dadi Ratu | Petruk | Kajian Rani & Wiloso, Cakrawala UKSW (kuat) | Dihormati; Kresna dengan pagar Disucikan | Konsep v1.5 disetujui, siap produksi |
+| 2 | Semar Mbangun Kahyangan | Semar | Pentas Ki Enthus Susmono, dari skripsi Dian Alwiyasin, IAIN Purwokerto (kuat) | Dihormati; Batara Guru dan Kresna dengan pagar Disucikan | Konsep v1.1 disetujui; tahap Aset sejak 23 Desember 2026 |
+| 3 | Lomba Menelan Gunung (asal-usul) | Togog dan Semar | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati; Batara Guru dan ayahnya dengan pagar Disucikan | Konsep v1.1 disetujui, siap produksi |
+| 4 | Anak dari Bayangan (asal-usul) | Gareng, Petruk, dan Bagong | Naskah pakeliran padat Laire Punakawan, St. Hanggar Budi Prasetya, ISI Yogyakarta 2017 (kuat) | Dihormati | Konsep v1.1 disetujui, siap produksi |
+| 5 | Gareng Dadi Ratu | Gareng | Rekaman wayang orang Sekar Budaya Nusantara, diunggah 20 Juli 2018 (cukup) | Dihormati; Kresna dengan pagar Disucikan | Konsep v1.1 disetujui, siap produksi |
+| 6 | Bagong Kembar | Bagong | Rekaman pentas Ki Seno Nugroho, diunggah 1 November 2019 (cukup) | Dihormati; Kresna dan Batara Baruna dengan pagar Disucikan | Konsep v1.1 disetujui, siap produksi |
 
 ## Alur produksi dan checklist
 
-1. **Urutan:** produksi menunggu giliran; tahap Aset dan Rakit & render sedang penuh.
+1. **Urutan:** produksi menunggu giliran; urutannya mengikuti prioritas di `STATUS.md`.
 2. **Suara:** pakai voice yang sama dengan video lain di seri, isi di sini dan di `proyek.yaml`, lalu hitung ulang durasinya sebelum merekam.
 3. **Gemini:** buat 4 lembar baru (Pecruk, Pecukilan, Prabu Selantara, Pelataran Puncak), pakai ulang 5 gambar lembar dari seri, lalu 15 adegan per babak.
 4. **Flow (Frames to Video):** klip untuk adegan 1, 10, 14, dan 15 dari ilustrasi yang sudah disetujui.
@@ -878,6 +878,7 @@ Checklist:
 | Versi | Tanggal | Perubahan | Dampak ke produksi |
 | --- | --- | --- | --- |
 | v1 | 2026-12-24 | Konsep disetujui | - |
+| v1.1 | 2026-12-24 | Alasan pemilihan, catatan urutan produksi, dan Peta seri diperbarui | - |
 
 ## Sumber
 

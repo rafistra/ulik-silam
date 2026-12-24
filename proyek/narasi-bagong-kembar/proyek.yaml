@@ -7,10 +7,10 @@ seri: ""
 tahap: Naskah terverifikasi
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
-versi_konsep: "v1, 2026-12-24"
+versi_konsep: "v1.1, 2026-12-24"
 merek: null
 adegan: 18
-lembar_karakter: ["Arjuna", "Raja Astina", "Permaisuri Astina", "Pertapa Bagong", "Jim Citrasena", "Taman Astina", "Bagong", "Petruk", "Gareng", "Semar", "Kresna", "Baladewa", "Balairung Amarta", "Rumah Semar"]
+lembar_karakter: ["Arjuna", "Raja Astina", "Permaisuri Astina", "Pertapa Bagong", "Jim Citrasena", "Taman Astina", "Bagong", "Petruk", "Gareng", "Semar", "Kresna", "Baladewa", "Balairung Amarta", "Rumah Semar", "Raja Amarta", "Werkudara", "Gatotkaca"]
 aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
 render: ""
 tanggal_render: null
@@ -18,4 +18,4 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep v1 disetujui Rafi 24 Desember 2026. Dengarkan rekaman acuan menit 7:24 sampai 7:32 (pembukaan jati diri) sebelum rekaman. Lembar Arjuna sama dengan video Gareng Dadi Ratu. Seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md). Suara narator belum dipilih; sama dengan video lain di seri."
+catatan: "Konsep v1 disetujui Rafi 24 Desember 2026; v1.1 24 Desember 2026 (konsistensi seri). Dengarkan rekaman acuan menit 7:24 sampai 7:32 (pembukaan jati diri) sebelum rekaman. Lembar Arjuna sama dengan video Gareng Dadi Ratu. Seri lepas Punokawan & Para Raja (seri/punokawan-para-raja/SERI.md). Suara narator belum dipilih; sama dengan video lain di seri."
