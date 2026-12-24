@@ -9,9 +9,9 @@ Diperbarui: 2026-12-24, 106 proyek
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 35 | - |
-| Aset | 2 | 2 / 2 |
+| Aset | 1 | 1 / 2 |
 | Rakit & render | 2 | 0 / 2 |
-| Tayang | 66 | - |
+| Tayang | 67 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
@@ -60,7 +60,6 @@ Diperbarui: 2026-12-24, 106 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| narasi-350-tahun-dijajah | Benarkah Kita Dijajah Selama 350 Tahun? | Narasi | Sejarah | - | - | - |
 | narasi-semar-mbangun-kahyangan | Semar Membangun Kahyangan | Narasi | Legenda, Mitos | - | - | - |
 
 ### Rakit & render
@@ -81,6 +80,7 @@ Diperbarui: 2026-12-24, 106 proyek
 | pov-buruh-minyak-sangasanga | POV: Kamu Buruh Minyak di Sangasanga 1947 (prioritas 5) | POV | Sejarah | 2026-11-29 | - | - |
 | pov-kuli-deli-rhemrev | POV: Kamu Kuli Kontrak di Kebun Tembakau Deli (prioritas 6) | POV | Sejarah | 2026-12-03 | - | - |
 | pov-sukaptinah-hari-ibu | Lahirnya Hari Ibu | POV | Sejarah | 2026-12-22 | - | - |
+| narasi-350-tahun-dijajah | Benarkah Kita Dijajah Selama 350 Tahun? | Narasi | Sejarah | 2026-12-19 | - | - |
 | narasi-mardiyem-momoye | Mereka Memanggilnya Momoye | Narasi | Sejarah | 2026-12-17 | - | - |
 | narasi-inggit-garnasih-part-3 | Surat Bertanda Tangan Hatta untuk Inggit dan Soekarno (Part 3) | Narasi, pencerita, Part 3 dari 3 | Sejarah | 2026-12-14 | - | - |
 | narasi-inggit-garnasih-part-1 | Pesan Rahasia Inggit untuk Soekarno di Penjara (Part 1) | Narasi, pencerita, Part 1 dari 3 | Sejarah | 2026-12-13 | - | - |

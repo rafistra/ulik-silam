@@ -620,11 +620,109 @@
           "jeda": 2,
           "detik": 7.58,
           "dicatat": "2026-12-22"
+        },
+        "narasi-350-tahun-dijajah#01": {
+          "kata": 16,
+          "suku": 42,
+          "jeda": 1,
+          "detik": 8.62,
+          "dicatat": "2026-12-18"
+        },
+        "narasi-350-tahun-dijajah#02": {
+          "kata": 17,
+          "suku": 36,
+          "jeda": 0,
+          "detik": 7.11,
+          "dicatat": "2026-12-18"
+        },
+        "narasi-350-tahun-dijajah#03": {
+          "kata": 20,
+          "suku": 46,
+          "jeda": 1,
+          "detik": 9.75,
+          "dicatat": "2026-12-18"
+        },
+        "narasi-350-tahun-dijajah#04": {
+          "kata": 25,
+          "suku": 55,
+          "jeda": 1,
+          "detik": 11.18,
+          "dicatat": "2026-12-18"
+        },
+        "narasi-350-tahun-dijajah#05": {
+          "kata": 18,
+          "suku": 49,
+          "jeda": 1,
+          "detik": 11.34,
+          "dicatat": "2026-12-18"
+        },
+        "narasi-350-tahun-dijajah#06": {
+          "kata": 14,
+          "suku": 37,
+          "jeda": 0,
+          "detik": 7.84,
+          "dicatat": "2026-12-19"
+        },
+        "narasi-350-tahun-dijajah#07": {
+          "kata": 10,
+          "suku": 34,
+          "jeda": 0,
+          "detik": 5.75,
+          "dicatat": "2026-12-19"
+        },
+        "narasi-350-tahun-dijajah#08": {
+          "kata": 21,
+          "suku": 49,
+          "jeda": 0,
+          "detik": 9.59,
+          "dicatat": "2026-12-19"
+        },
+        "narasi-350-tahun-dijajah#09": {
+          "kata": 15,
+          "suku": 43,
+          "jeda": 0,
+          "detik": 8.23,
+          "dicatat": "2026-12-19"
+        },
+        "narasi-350-tahun-dijajah#10": {
+          "kata": 19,
+          "suku": 47,
+          "jeda": 0,
+          "detik": 8.86,
+          "dicatat": "2026-12-19"
+        },
+        "narasi-350-tahun-dijajah#11": {
+          "kata": 17,
+          "suku": 45,
+          "jeda": 1,
+          "detik": 11.18,
+          "dicatat": "2026-12-19"
+        },
+        "narasi-350-tahun-dijajah#12": {
+          "kata": 15,
+          "suku": 40,
+          "jeda": 0,
+          "detik": 8.39,
+          "dicatat": "2026-12-19"
+        },
+        "narasi-350-tahun-dijajah#13": {
+          "kata": 21,
+          "suku": 46,
+          "jeda": 1,
+          "detik": 9.67,
+          "dicatat": "2026-12-19"
+        },
+        "narasi-350-tahun-dijajah#14": {
+          "kata": 19,
+          "suku": 52,
+          "jeda": 1,
+          "detik": 9.67,
+          "dicatat": "2026-12-19"
         }
       },
       "ringkasan": {
-        "detikPerSuku": 0.2062,
-        "sampel": 88,
+        "detikPerSuku": 0.2051,
+        "sampel": 102,
         "kpm": 114,
         "terukur": true
       }

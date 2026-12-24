@@ -4,16 +4,16 @@ format: Narasi
 lapisan: ["Sejarah"]
 latar: "Hindia Belanda sampai Jakarta"
 seri: ""
-tahap: Aset
+tahap: Tayang
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1, 2026-12-17"
 merek: null
 adegan: 14
 lembar_karakter: ["G.J. Resink", "Peta Sumatra"]
-aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 0}
-render: ""
-tanggal_render: null
+aset: {ilustrasi: 14, narasi: 14, musik: 3, sfx: 13}
+render: render/narasi-350-tahun-dijajah-2026-12-19-v1.mp4
+tanggal_render: 2026-12-19
 tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
@@ -22,3 +22,4 @@ catatan: "Konsep v1 disetujui Rafi 2026-12-17 (judul 1, kartu Ulikan 1, suara Ci
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
 jjcore_model: eleven_v4_turbo
+sampul: {"adegan":14,"latar":"Mengungkap","tiktok":{"x":-0.3,"y":5.9,"skala":1}}
