@@ -4,20 +4,20 @@
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | POV: Kamu Dokter Pribumi di Wabah Pes Malang |
+| Judul | Masuk ke Kota Terkunci |
 | Slug | pov-tjipto-pes-malang |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok + YouTube Shorts |
 | Posisi "kamu" | dr. Tjipto Mangoenkoesoemo (tokoh nyata, 25 tahun), dokter pribumi lulusan STOVIA yang menawarkan diri menjadi dokter pes di Malang |
 | Jumlah ilustrasi | 19 (17 adegan + 2 lembar karakter) |
-| Versi | v2.1, 2026-12-13 (v2.1: prompt tanpa bingkai putih) |
+| Versi | v2.2, 2026-12-24 (v2.2: pemutakhiran ke aturan skill Desember 2026) |
 | Lapisan | Sejarah |
 | Latar | Malang |
 | Premis | Saat banyak dokter Eropa enggan menyentuh pasien pribumi, kamu masuk ke desa-desa pes Malang tanpa pelindung, menemukan seorang bayi yatim di antara jenazah orang tuanya, lalu menolak bintang kehormatan dari pemerintah yang sama. |
 | Benang merah | Masuk atau tidak masuk: siapa yang mau masuk ke tempat orang lain menolak masuk, dan apa artinya satu nama di tengah ribuan angka. |
 | Generator | Gemini (gambar), Suno (musik), ElevenLabs Eleven v3 (narasi) |
-| Asumsi | Proses dikerjakan tanpa titik berhenti atas permintaan Rafi. Usia 25 dihitung dari lahir 4 Maret 1886 dan pengakuan resmi wabah 27 Maret 1911 (tanggal pasti keberangkatan Tjipto tidak ditemukan). Ejaan Pesjati mengikuti Republika dan GNFI (skripsi UNY menulis Pestiati). Wajah Tjipto tetap rekaan karena gambar foto (KITLV 3725, foto Pranata 1959 hlm. 40) tidak bisa dilihat di sesi ini; Rafi mengunggahnya ke Gemini sebagai referensi wajah (lihat Referensi visual untuk diunggah). Contoh konsep di Project tidak bisa dibaca (tool Projects tidak tersedia), jadi format mengikuti kontrak skill. v2 (riset susulan, tanpa titik berhenti): kalimat adegan 13 diperhalus karena perbandingan "pasien Eropa di rumah sakit" hanya 1 sumber; klaim "dokter pertama yang mendaftar" dibuang dari caption; kartu Ulikan diberi batas waktu "dalam tiga dekade". |
+| Asumsi | Proses dikerjakan tanpa titik berhenti atas permintaan Rafi. Usia 25 dihitung dari lahir 4 Maret 1886 dan pengakuan resmi wabah 27 Maret 1911 (tanggal pasti keberangkatan Tjipto tidak ditemukan). Ejaan Pesjati mengikuti Republika dan GNFI (skripsi UNY menulis Pestiati). Wajah Tjipto mengikuti foto KITLV 3725 (lihat Foto rujukan di bawah prompt lembarnya). Contoh konsep di Project tidak bisa dibaca (tool Projects tidak tersedia), jadi format mengikuti kontrak skill. v2 (riset susulan, tanpa titik berhenti): kalimat adegan 13 diperhalus karena perbandingan "pasien Eropa di rumah sakit" hanya 1 sumber; klaim "dokter pertama yang mendaftar" dibuang dari caption; kartu Ulikan diberi batas waktu "dalam tiga dekade". |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -34,13 +34,13 @@ Ilustrasi vektor detail, garis tegas, warna datar dengan bayangan halus, diselar
 
 **Panduan bidikan 9:16:** utamakan bidikan sedang atau sedang-lebar, wajah dan benda kunci di sekitar tengah gambar dengan ruang di atas kepala (langit, atap, dinding gelap). Adegan bertek layar (1, 2, 4, 9, 13, 16) memakai isi adegan yang wajar memberi ruang atas: langit senja, dinding rumah, atap gudang, asap. Variasi sudut: sejajar mata, dari bawah (2, 4, 14), dari atas (8, 11), dari belakang (9).
 
-**Bidikan A (orang pertama):** penonton adalah Tjipto; yang terlihat hanya tangan dan lengan. Rafi mengunggah lembar `Tjipto Mangoenkoesoemo` di setiap bidikan A. Kontak mata disengaja hanya di adegan 3 (petugas telegraf), 7 (sersan KNIL), dan 11 (Pesjati).
+**Bidikan A (orang pertama):** penonton adalah Tjipto; yang terlihat hanya tangan dan lengan. Rafi mengunggah lembar `Tjipto Mangoenkoesoemo` di setiap bidikan A. Kontak mata disengaja hanya di adegan 3 (petugas telegraf) dan 7 (sersan KNIL).
 
 **Bidikan B (sorotan tokoh):** Tjipto tampil di adegan 2, 9, 12, 14; adegan lain bidikan B memperlihatkan dunia di sekitarnya (pelabuhan, gudang, pos jaga, barak) tanpa Tjipto.
 
 **Deskripsi tokoh baku (Tjipto Mangoenkoesoemo):** Tjipto Mangoenkoesoemo, a 25-year-old Javanese doctor trained at the STOVIA medical school in Batavia, working as a volunteer plague doctor in East Java in 1911. Slim and of medium height, with warm light-brown skin, a narrow oval face with high cheekbones, intelligent dark eyes under straight dark brows, a straight nose, a neat thin black moustache and short black hair under his headcloth. He wears a simple iket headcloth of dark sogan-brown batik with a small ceplok pattern (a repeating grid of tiny four-petal flowers inside small squares), tied close to the head; a long-sleeved surjan-style jacket of near-black hand-woven lurik with thin cream vertical stripes, a stand-up collar and a row of small plain buttons down the front; an ankle-length wrap-around kain of sogan-brown batik with the same small ceplok pattern and a narrow front pleat; plain dark leather slip-on sandals. He carries a worn brown leather doctor's bag and wears no jewelry. He moves briskly, chin slightly raised, with a direct, restless gaze.
 
-**Deskripsi tokoh baku (Pesjati):** Pesjati, a Javanese baby girl a few weeks old, the orphaned infant of a village family near Malang, East Java, 1911. Tiny and thin, with warm brown skin, a round face, a wisp of fine black hair, dark eyes, a small flat nose and tiny lips. She is swaddled snugly in a faded indigo-and-cream hand-drawn cotton batik cloth with a small dot pattern (rows of tiny cream dots on indigo), one corner folded over her head like a hood, one tiny hand left free. No jewelry. She clenches and opens her small fists, fragile but alive.
+**Deskripsi tokoh baku (Pesjati):** Pesjati, a small Javanese baby girl, the orphaned infant of a village family near Malang, East Java, 1911. Small, with warm brown skin, a round face, a wisp of fine black hair, dark eyes, a small flat nose and tiny lips. She is swaddled snugly in a faded indigo-and-cream hand-drawn cotton batik cloth with a small dot pattern (rows of tiny cream dots on indigo), one corner folded over her head like a hood, one tiny hand left free. No jewelry. She clenches and opens her small fists, fragile but alive.
 
 **Tangan baku babak 1–6:** Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff.
 
@@ -89,7 +89,7 @@ Garis batas durasi: narasi berakhir ±2:48 (perkiraan rumus 2:51 @130 kpm termas
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 0:00–0:08 | A. Senja di tepi desa bambu dekat Malang, asap tipis dari kejauhan. Tangan kanan "kamu" menggenggam tas dokter kulit, tangan kiri mendorong pagar bambu. Di dekat kereta kuda, seorang dokter Eropa berjas putih dan helm gabus berbalik setengah, saputangan di hidung, menatap ke kereta; kusir Jawa melirik tangan "kamu" di pagar. | [tense] Banyak dokter Eropa enggan masuk desa yang terjangkit pes. [serious] Kamu justru masuk, tanpa pelindung apa pun. | Malang, 1911. | Jangkrik, angin, derak api jauh |
-| 2 | 0:08–0:18 | B. Malam di ruang depan rumah-praktik sederhana di Solo: rak botol obat, pelita di meja. Tjipto condong ke depan, pena menekan formulir kawat kosong, koran terlipat di bawah tangan kiri; alis bertaut, rahang mengeras, mata pada formulir. | [calm] Namamu Tjipto Mangoenkoesoemo. [calm] Dua puluh lima tahun, dokter lulusan STOVIA yang berpraktik di Solo. [serious] Tak ada yang memerintahmu pergi. | Solo. | Detak jam dinding, gesek pena |
+| 2 | 0:08–0:18 | B. Malam di ruang depan rumah-praktik sederhana di Solo: rak botol obat, pelita di meja. Tjipto condong ke depan, pena menekan formulir kawat kosong, koran terlipat di bawah tangan kiri; alis bertaut, rahang mengeras, mata pada formulir. | [calm] Namamu Cipto Mangunkusumo. [calm] Dua puluh lima tahun, dokter lulusan STOVIA yang berpraktik di Solo. [serious] Tak ada yang memerintahmu pergi. | Solo. | Detak jam dinding, gesek pena |
 | 3 | 0:18–0:27 | A. Siang di loket kantor telegraf kolonial: kunci Morse kuningan, kabel, jam dinding. Tangan kanan "kamu" menyorongkan formulir kawat terlipat, tangan kiri bertumpu di tas dokter. Petugas telegraf Jawa menatap "kamu" (kontak mata disengaja), satu tangan sudah meraih kunci Morse. | [serious] Kamu mengirim kawat, menawarkan diri dikirim ke Malang. [calm] Tawaranmu diterima. [curious] Tapi bagaimana wabah ini bisa sampai di sana? | - | Ketukan kunci telegraf |
 
 ### Babak 2: Karung beras
@@ -106,22 +106,22 @@ Garis batas durasi: narasi berakhir ±2:48 (perkiraan rumus 2:51 @130 kpm termas
 | --- | --- | --- | --- | --- | --- |
 | 7 | 1:01–1:09 | A. Pagi berkabut di palang bambu yang sama. Tangan kiri "kamu" menyodorkan surat jalan terlipat berstempel bulat, tangan kanan menjinjing tas dokter. Sersan KNIL mengambil surat sambil menatap "kamu" (kontak mata disengaja), alis turun; prajurit muda mengangkat palang setengah. | [nervous] Masuk itu mudah. [tense] Keluar, belum tentu. [serious] Seluruh Malang dikunci kordon militer, dan kamu ada di dalamnya. | Malang, 1911. | Derit palang bambu |
 | 8 | 1:09–1:21 | B. Siang di barak pes darurat berdinding bambu beratap alang-alang. Dokter Eropa berkacamata, lengan baju digulung, membungkuk di mikroskop kuningan; mantri Jawa menjepit kaca preparat. Di ambang pintu, dokter Eropa lain berjas putih tertahan, saputangan terangkat. Pasien berbaring berselimut di latar jauh, wajah berpaling. | [serious] Tidak semua dokter yang dipanggil datang. [calm] Ada dokter Eropa yang bekerja keras meneliti tikus dan darah pasien. [sad] Tapi banyak yang enggan menyentuh pasien pribumi. | - | Dengung lalat, batuk jauh |
-| 9 | 1:21–1:32 | B. Sore di lorong desa Kepanjen: rumah bambu beratap rumbia terbakar, asap ke langit jingga. Tjipto (dari belakang) melangkah menjauhi api menuju rumah bambu kecil, kepala sedikit menoleh seperti mendengar sesuatu. Warga menonton dari jauh; seorang bocah menyodorkan tikus mati di ujung tongkat ke pamong desa yang menghitung uang. | [tense] Rumah bambu beratap rumbia dibakar, dianggap sarang tikus. [serious] Tiap tikus mati dihargai uang. [nervous] Di Kepanjen, kamu mendengar tangis dari balik dinding bambu. | Kepanjen. | Derak api, kayu runtuh |
+| 9 | 1:21–1:32 | B. Sore di lorong desa Kepanjen: rumah bambu beratap rumbia terbakar, asap ke langit jingga. Tjipto (dari belakang) melangkah menjauhi api menuju rumah bambu kecil, kepala sedikit menoleh seperti mendengar sesuatu. Warga menonton dari jauh; seorang pemuda menyodorkan tikus mati di ujung tongkat ke pamong desa yang menghitung uang. | [tense] Rumah bambu beratap rumbia dibakar, dianggap sarang tikus. [serious] Tiap tikus mati dihargai uang. [nervous] Di Kepanjen, kamu mendengar tangis dari balik dinding bambu. | Kepanjen. | Derak api, kayu runtuh |
 
 ### Babak 4: Tangis di Kepanjen
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 1:32–1:44 | A. Rumah bambu yang gelap. Tangan kiri "kamu" mengangkat pelita tanah liat, tangan kanan menyibak tirai bambu. Di balai-balai, dua sosok dewasa tertutup kain seluruhnya, tak bergerak, tanpa wajah. Di antara mereka, bayi Pesjati dalam bedong menangis lirih, kepalan kecil terangkat. | [whispers] Tangis itu datang dari rumah yang semua penghuni dewasanya sudah meninggal. [sad] Suami dan istri terbaring diam. [whispers] Di antara mereka, seorang bayi perempuan masih bernapas. | - | Tangis bayi lirih |
-| 11 | 1:44–1:51 | A. **Momen hening** Ruangan bambu yang sama, pelita kini di tepi balai-balai. Kedua tangan "kamu" mendekap bayi Pesjati di dada; lengan kiri menyangga kepalanya, jempol kanan digenggam jemarinya yang mungil. Pesjati berhenti menangis dan menatap ke atas, ke wajah "kamu" (kontak mata disengaja). | [sad] Kamu menggendongnya. [whispers] Kecil sekali... [sad] Orang tuanya sudah tiada. | - | Hening; napas bayi |
-| 12 | 1:51–1:59 | B. Malam di ruangan sederhana berpelita. Tjipto duduk di bangku kayu dekat jendela, Pesjati tidur dalam gendongan kain nila di dadanya; ia menunduk menatapnya, alis melunak, sudut bibir terangkat sedikit, satu jari merapikan kain di dagu bayi. Tas dokter terbuka di lantai. | [calm] Kamu mengangkatnya sebagai anak, dan menamainya Pesjati. [curious] Lalu, datang sebuah hadiah atas nama Ratu Belanda. | - | Jangkrik pelan |
+| 10 | 1:32–1:44 | A. Rumah bambu yang gelap. Tangan kiri "kamu" mengangkat pelita tanah liat, tangan kanan menyibak tirai bambu. Di balai-balai, dua sosok dewasa tertutup kain seluruhnya, tak bergerak, tanpa wajah. Di antara mereka, bayi Pesjati terbaring dalam bedong, satu tangan kecilnya di luar kain. | [whispers] Tangis itu datang dari rumah yang semua penghuni dewasanya sudah meninggal. [sad] Suami dan istri terbaring diam. [whispers] Di antara mereka, seorang bayi perempuan masih bernapas. | - | Tangis bayi lirih |
+| 11 | 1:44–1:51 | A. **Momen hening** Ruangan bambu yang sama, pelita kini di tepi balai-balai. Bayi Pesjati didekap mendatar di lekuk lengan kiri "kamu", tangan kanan menopang dari bawah; ia sudah tenang, wajahnya menghadap dada "kamu" dan setengah tertutup kain. | [sad] Kamu menggendongnya. [whispers] Kecil sekali... [sad] Orang tuanya sudah tiada. | - | Hening; napas bayi |
+| 12 | 1:51–1:59 | B. Malam di ruangan sederhana berpelita. Tjipto duduk di bangku kayu dekat jendela, Pesjati tidur dalam gendongan kain krem polos di dadanya; ia menunduk menatapnya, alis melunak, sudut bibir terangkat sedikit, satu tangan menopang gendongan dari bawah. Tas dokter terbuka di lantai. | [calm] Kamu mengangkatnya sebagai anak, dan menamainya Pesjati. [curious] Lalu, datang sebuah hadiah atas nama Ratu Belanda. | - | Jangkrik pelan |
 
 ### Babak 5: Bintang sang ksatria
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 13 | 1:59–2:09 | A. Sore di meja jati dekat jendela. Kedua tangan "kamu" membuka kotak kecil berisi lencana Ridder Orde Oranje-Nassau (salib Malta berenamel, pita jingga bergaris tepi putih-biru); jempol kanan tertahan di tutup kotak, ragu. Surat resmi bersegel lilin di samping. | [serious] Kamu, dokter pribumi, kini ksatria kerajaan Belanda: Ridder Orde Oranje-Nassau. [sad] Padahal di Malang, pasien pribumi diisolasi di barak bambu. | Sesudah tugas di Malang. | Klik engsel kotak |
-| 14 | 2:09–2:18 | B. Malam, ruang rapat berpelita di rumah kota, bendera partai (hitam dengan strip hijau-merah-biru di sudut kanan) di dinding. Tjipto berdiri bertumpu dua kepalan di meja, sedang bicara keras; Douwes Dekker berdiri di seberang dengan tangan terangkat; Soewardi duduk menulis cepat sambil melirik Tjipto. Wajah keduanya sebagian dalam bayang. | [serious] Tahun 1912, kamu ikut mendirikan Indische Partij bersama Douwes Dekker dan Soewardi. [tense] Pemerintah mulai menganggap kalian berbahaya. | - | Riuh suara rapat |
+| 14 | 2:09–2:18 | B. Malam, ruang rapat berpelita di rumah kota, bendera partai (hitam dengan strip hijau-merah-biru di sudut kanan) di dinding. Tjipto berdiri bertumpu dua kepalan di meja, sedang bicara keras; Douwes Dekker berdiri di seberang dengan tangan terangkat; Soewardi duduk menulis cepat sambil melirik Tjipto. Wajah keduanya sebagian dalam bayang. | [serious] Tahun 1912, kamu ikut mendirikan Indische Partij bersama Douwes Dekker dan Suwardi. [tense] Pemerintah mulai menganggap kalian berbahaya. | - | Riuh suara rapat |
 | 15 | 2:18–2:29 | A. Malam di meja jati yang sama, pelita menyala. Tangan kanan "kamu" menutup kotak lencana Oranje-Nassau, tangan kiri menahan amplop cokelat polos yang terbuka. Peti perjalanan bersabuk kulit berdiri di dekat pintu. | [calm] Bintang itu kelak kamu kembalikan, karena pemerintah mengabaikan rakyatnya. [tense] Tahun 1913, kalian bertiga dibuang ke Belanda. [sad] Lalu, bagaimana nasib bayi itu? | - | Tutup kotak, gesek amplop |
 
 ### Babak 6: Nama yang bertahan
@@ -145,26 +145,30 @@ Tjipto Mangoenkoesoemo, a 25-year-old Javanese doctor trained at the STOVIA medi
 Full-body front, side and back views in a relaxed, natural standing pose; one three-quarter portrait of the face; one detail panel of the lurik stripe weave and the ceplok batik pattern on the headcloth and kain; one first-person panel showing only his own hands and forearms from his point of view, raised to chest height and holding the leather doctor's bag: Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff.
 Plain light background.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate 1911 Javanese doctor's dress of a stand-collar surjan-style lurik jacket, batik headcloth and batik kain.
-If a portrait photograph is uploaded, use it only as a reference for the face, moustache and hairline, not for the clothing, pose or art style, because the photographs date from about 1913–1914 and may show European dress.
+Use the uploaded photograph only as a reference for his face shape and moustache, not for the European suit, black cap, pose or photographic style.
 Avoid parang batik pattern, a European three-piece suit, a peci or fez cap, a modern stethoscope around the neck, face masks or rubber gloves, jewelry, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+Foto rujukan: [Tjipto Mangoenkoesoemo, KITLV 3725 (potongan)](https://commons.wikimedia.org/wiki/File:Tjipto_Mangoenkoesoemo_-_Leden_van_de_Indische_Partij,_vermoedelijk_te_%27s_Gravenhage,_KITLV_3725_%28cropped%29.tiff); CC BY 4.0; bentuk wajah dan kumis
+
 **Lembar karakter: Pesjati**
 
 ```
 Character reference sheet of Pesjati.
-Pesjati, a Javanese baby girl a few weeks old, the orphaned infant of a village family near Malang, East Java, 1911. Tiny and thin, with warm brown skin, a round face, a wisp of fine black hair, dark eyes, a small flat nose and tiny lips. She is swaddled snugly in a faded indigo-and-cream hand-drawn cotton batik cloth with a small dot pattern (rows of tiny cream dots on indigo), one corner folded over her head like a hood, one tiny hand left free. No jewelry. She clenches and opens her small fists, fragile but alive.
-Views of the swaddled baby lying on her back, on her side, and held upright against a shoulder; one close portrait of her face; one detail panel of the indigo dot-patterned batik swaddle cloth.
+Pesjati, a small Javanese baby girl, the orphaned infant of a village family near Malang, East Java, 1911. Small, with warm brown skin, a round face, a wisp of fine black hair, dark eyes, a small flat nose and tiny lips. She is swaddled snugly in a faded indigo-and-cream hand-drawn cotton batik cloth with a small dot pattern (rows of tiny cream dots on indigo), one corner folded over her head like a hood, one tiny hand left free. No jewelry. She clenches and opens her small fists, fragile but alive.
+Views of the swaddled baby lying on her back, on her side, and held flat in the crook of an adult's arm, her face turned toward the chest; one close portrait of her face; one detail panel of the indigo dot-patterned batik swaddle cloth.
 Plain light background.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate early 20th-century Javanese village swaddle of hand-drawn cotton batik.
-Avoid parang batik pattern, modern baby clothes, plastic or disposable items, jewelry, signs of illness, white border, frame or margin around the image, text, labels, watermarks.
+Avoid holding the baby by the head, the baby held upright or out at arm's length, an oversized toddler-like baby, parang batik pattern, modern baby clothes, plastic or disposable items, jewelry, signs of illness, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
+
+Foto rujukan: tidak ada (wajah rekaan)
 
 ### Babak 1: Panggilan
 
@@ -175,20 +179,28 @@ The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground m
 Medium-wide shot at eye level, the edge of a Javanese village near Malang at dusk, a narrow dirt path running between houses with woven bamboo walls and palm-thatch roofs, thin smoke drifting from a distant fire into a darkening sky above the roofs.
 First-person point of view. Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff. The right hand grips the handle of a worn brown leather doctor's bag; the left hand pushes open a low woven-bamboo gate, fingers spread on the slats, mid-push.
 To the left beside a parked horse cart, a European doctor in his forties, stout with a sunburnt reddish face and fair moustache, in a white closed-collar cotton suit and white pith helmet, half-turns away mid-step, a white handkerchief pressed to his nose and mouth, brows lifted and eyes averted toward the cart. A thin Javanese cart driver in a faded brown headcloth and plain dark shirt grips the reins and stares at the hand on the gate, eyes wide with worry. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and lamp gold against smoky dusk violet, deep shadows, historically accurate early 20th-century East Javanese village near Malang, houses with woven bamboo gedek walls and palm-leaf or alang-alang thatched roofs.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, smoky dusk palette of violet, ochre and deep brown, historically accurate early 20th-century East Javanese village near Malang, houses with woven bamboo gedek walls and palm-leaf or alang-alang thatched roofs.
+Avoid parang batik pattern, graphic disease symptoms, blood, open sores, modern medical gear such as face masks, rubber gloves or protective suits, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 2 (0:08–0:18):** Namamu Tjipto Mangoenkoesoemo. Dua puluh lima tahun, dokter lulusan STOVIA yang berpraktik di Solo. Tak ada yang memerintahmu pergi.
+**Gerak klip adegan 1:** hook: masuk ke desa. Durasi: adegan ±10,5 dtk, klip 8 dtk; frame terakhir ditahan ±2,5 dtk.
+
+```
+Thin smoke drifts above the roofs; the left hand pushes the bamboo gate a little wider. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
+```
+
+**Narasi adegan 2 (0:08–0:18):** Namamu Cipto Mangunkusumo. Dua puluh lima tahun, dokter lulusan STOVIA yang berpraktik di Solo. Tak ada yang memerintahmu pergi.
 
 ```
 Same character as the Tjipto Mangoenkoesoemo reference image.
 Medium shot from a slightly low angle, the modest wooden front room of a Javanese house in Solo used as a small clinic at night, glass medicine bottles glinting on a shelf, a brass oil lamp on the table. Tjipto Mangoenkoesoemo leans forward over the table mid-motion, pen pressed to a blank telegram form, his left hand flattening a folded newspaper; brows drawn together, jaw set, eyes fixed on the form, lips pressed thin, shoulders tense. The lamp flame leans in a draft and shadows sway across the wall.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and lamp gold against smoky dusk violet, deep shadows, historically accurate 1911 Central Javanese townhouse interior with teak furniture and lime-washed walls.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, readable writing on the paper, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm night palette of deep brown and lamp gold, historically accurate 1911 Central Javanese townhouse interior with teak furniture and lime-washed walls.
+Avoid parang batik pattern, graphic disease symptoms, blood, open sores, modern medical gear such as face masks, rubber gloves or protective suits, readable writing on the paper, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -201,8 +213,8 @@ The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground m
 Medium shot at eye level across the wooden counter of a small colonial telegraph office by day, a brass Morse telegraph key and coiled wires on the counter, a round wall clock high on a pale lime-washed wall.
 First-person point of view. Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff. The right hand slides a folded telegram form across the counter; the left hand rests on the closed leather doctor's bag on the counter.
 A Javanese telegraph clerk in his thirties, round-faced with a thin moustache, in a plain white closed-collar jacket and a plain brown headcloth, looks straight at the viewer with raised brows and a slight uncertain tilt of the head, his right hand already reaching for the telegraph key. He is a different person from Tjipto Mangoenkoesoemo, with no lurik jacket.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, deep brown and lamp gold against smoky dusk violet, deep shadows, historically accurate 1911 Dutch East Indies post and telegraph office interior.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, readable writing on the paper, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, clear daytime palette of lime white, worn brown wood and brass, historically accurate 1911 Dutch East Indies post and telegraph office interior.
+Avoid parang batik pattern, graphic disease symptoms, blood, open sores, modern medical gear such as face masks, rubber gloves or protective suits, readable writing on the paper, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -214,8 +226,8 @@ Aspect ratio: 9:16
 
 ```
 Wide shot from a low angle on a wharf at Tanjung Perak harbour, Surabaya, under a heavy grey late-afternoon sky, a black-hulled steamship with a single tall smokestack moored alongside. Javanese dock coolies of varied ages and builds, lean and sun-darkened, in faded indigo and brown short trousers and simple headcloths, some bare-chested, carry jute rice sacks on their shoulders down a wooden gangplank, backs bent under the weight; one sack has split and spilled rice across the planks, and the youngest coolie glances down in alarm at a small rat scurrying between the sacks. A Dutch harbour clerk in a white suit and pith helmet ticks a ledger on a crate without looking up. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth. Steam drifts from the smokestack.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted palette of wet slate grey, jute tan, rust and murky green-brown water, soft overcast light with deep shadows, historically accurate 1910 colonial Surabaya harbour with steamship, wooden wharf and godown sheds.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted palette of wet slate grey, jute tan and rust under a heavy overcast sky, historically accurate 1910 colonial Surabaya harbour with steamship, wooden wharf and godown sheds.
+Avoid parang batik pattern, blood, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -225,8 +237,8 @@ Aspect ratio: 9:16
 
 ```
 Medium-wide shot at eye level inside an open-sided railway goods shed beside flooded tracks near Malang, rain falling in grey sheets, brown floodwater covering the rails outside, jute rice sacks stacked high under a corrugated iron roof. In the foreground a dead rat lies small and still on its side beside a sack, drawn simply with no wounds; a living rat slips into the gap between two sacks. A Javanese warehouse watchman, an old wiry man with grey stubble, a frayed brown headcloth and a dark sarong pulled up to his knees, raises a hurricane lantern and leans in to peer at the rat, nose wrinkled, eyes narrowed in unease. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted palette of wet slate grey, jute tan, rust and murky green-brown water, soft overcast light with deep shadows, historically accurate 1910 Dutch East Indies railway goods shed with narrow-gauge-style rails and jute rice sacks.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted rainy palette of slate grey, rust and murky green-brown water, historically accurate 1910 Dutch East Indies railway goods shed with narrow-gauge-style rails and jute rice sacks.
+Avoid parang batik pattern, blood, visible faces of the dead, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -235,9 +247,9 @@ Aspect ratio: 9:16
 **Narasi adegan 6 (0:49–1:01):** Korban pertama jatuh di Turen dan Dampit. Peringatan awal diabaikan. Pes baru diakui resmi pada 27 Maret 1911. Dan jalan keluar Malang mulai dijaga senapan.
 
 ```
-Wide shot at eye level, a dirt road leading out of Malang at dusk, a bamboo barrier pole across the road beside a small guard post with a thatched roof, dark mountains on the horizon under an amber sky. Two colonial KNIL infantry soldiers of different builds, in dark blue cotton tunics with stand-up collars, dark trousers and dark peaked caps, carbines held across their chests, block the road; the taller one raises his palm sharply, jaw tight, while the shorter one eyes the family warily. A Javanese family with cloth bundles and a bamboo carrying pole stops short: the thin barefoot father in a faded brown headcloth pleads with open hands, brows raised in distress, and the mother clutches a small child on her hip and looks back over her shoulder toward the town. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted palette of wet slate grey, jute tan, rust and murky green-brown water, soft overcast light with deep shadows, historically accurate 1911 KNIL colonial infantry and East Javanese rural road.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, steel helmets, camouflage uniforms, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Wide shot at eye level, a dirt road leading out of Malang at dusk, a bamboo barrier pole across the road beside a small guard post with a thatched roof, dark mountains on the horizon under an amber sky. Two colonial KNIL infantry soldiers of different builds, in dark blue cotton tunics with stand-up collars, dark trousers and dark peaked caps, carbines held across their chests, block the road; the taller one raises his palm sharply, jaw tight, while the shorter one eyes the family warily. A Javanese family with cloth bundles and a bamboo carrying pole stops short: the thin barefoot father in a faded brown headcloth pleads with open hands, brows raised in distress, and the mother grips a cloth bundle and looks back over her shoulder toward the town. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusk palette of amber sky, dusty brown road and dark mountains, historically accurate 1911 KNIL colonial infantry and East Javanese rural road.
+Avoid parang batik pattern, blood, steel helmets, camouflage uniforms, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -252,8 +264,8 @@ The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground m
 Medium shot at eye level at the same bamboo barrier on the edge of Malang in morning haze, the thatched guard post behind, two carbines leaning against its post, pale mist above the road.
 First-person point of view. Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff. The left hand holds out a folded paper travel pass with a round ink stamp; the right hand carries the leather doctor's bag at hip height.
 A KNIL sergeant in his late twenties, broad-faced and sunburnt with a black moustache, in a dark blue stand-collar tunic and dark peaked cap, takes the pass with one hand while looking straight at the viewer, brows lowered, mouth set hard; a younger, thinner soldier behind him lifts the bamboo barrier halfway and glances back toward the town. They are different people from Tjipto Mangoenkoesoemo, with no lurik.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusty palette of umber, ash grey and ember orange, low sun filtered through smoke, deep shadows, historically accurate 1911 KNIL colonial infantry checkpoint and East Javanese rural road.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, steel helmets, camouflage uniforms, readable writing on the paper, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusty morning-haze palette of umber, ash grey and pale ochre, historically accurate 1911 KNIL colonial infantry checkpoint and East Javanese rural road.
+Avoid parang batik pattern, graphic disease symptoms, blood, open sores, modern medical gear such as face masks, rubber gloves or protective suits, steel helmets, camouflage uniforms, readable writing on the paper, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -263,8 +275,8 @@ Aspect ratio: 9:16
 
 ```
 Medium shot from a slightly high angle inside a temporary plague barrack with woven bamboo walls and an alang-alang thatched roof near Malang, daylight slanting through gaps in the walls. A lean European doctor in his thirties with round steel spectacles, shirt sleeves rolled under a white waistcoat, bends over a brass monocular microscope on a plank table, fingers turning the focus knob, lips pursed in concentration; beside him a young Javanese medical assistant in a white jacket and a plain brown headcloth holds up a glass slide in tweezers, eyes on the doctor. In the doorway behind, a second European doctor in a full white suit and pith helmet hesitates on the threshold, one foot still outside, a handkerchief raised toward his face, eyes on the room. Far in the background, patients lie under plain cloth blankets on bamboo platforms, faces turned away. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusty palette of umber, ash grey and ember orange, low sun filtered through smoke, deep shadows, historically accurate 1911 colonial field laboratory in a bamboo plague barrack, brass microscope and glass slides.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusty palette of bamboo brown and umber with slanting daylight, historically accurate 1911 colonial field laboratory in a bamboo plague barrack, brass microscope and glass slides.
+Avoid parang batik pattern, graphic disease symptoms, blood, open sores, modern medical gear such as face masks, rubber gloves or protective suits, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -274,7 +286,7 @@ Aspect ratio: 9:16
 
 ```
 Same character as the Tjipto Mangoenkoesoemo reference image.
-Wide shot from behind and slightly to the left of Tjipto Mangoenkoesoemo, a village lane in Kepanjen at late afternoon, a bamboo house with a palm-thatch roof burning on the left, flames and dark smoke rising into an orange sky. Tjipto walks mid-stride away from the fire toward a smaller bamboo house ahead, head turned slightly toward it as if listening, the leather doctor's bag swinging in his right hand, his kain flicking at the ankle. Villagers stand at a distance watching the fire: an old woman pressing her shawl to her mouth, a man hugging his own arms. A barefoot boy of about ten holds out a dead rat by the tail on the end of a stick toward a seated Javanese village official in a white jacket and black headcloth, who counts copper coins from a small tin box with a bored face. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth.
+Wide shot from behind and slightly to the left of Tjipto Mangoenkoesoemo, a village lane in Kepanjen at late afternoon, a bamboo house with a palm-thatch roof burning on the left, flames and dark smoke rising into an orange sky. Tjipto walks mid-stride away from the fire toward a smaller bamboo house ahead, head turned slightly toward it as if listening, the leather doctor's bag swinging in his right hand, his kain flicking at the ankle. Villagers stand at a distance watching the fire: an old woman pressing her shawl to her mouth, a man hugging his own arms. A barefoot young man holds out a dead rat by the tail on the end of a stick toward a seated Javanese village official in a white jacket and black headcloth, who counts copper coins from a small tin box with a bored face. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket and no sogan batik headcloth.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusty palette of umber, ash grey and ember orange, low sun filtered through smoke, deep shadows, historically accurate early 20th-century East Javanese village near Malang, houses with woven bamboo gedek walls and palm-leaf or alang-alang thatched roofs.
 Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -291,12 +303,20 @@ The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground m
 Same character as the Pesjati reference image.
 Medium shot at eye level inside a dim Javanese bamboo house at dusk, the only light from the doorway behind and a small clay oil lamp the viewer carries.
 First-person point of view. Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff. The left hand holds the small clay oil lamp forward, its flame lighting the room; the right hand pushes aside a hanging woven-bamboo door screen.
-On a low bamboo sleeping platform, two adult figures lie completely covered by plain faded cloths, motionless, only the soft outlines of their bodies visible and no faces shown. Between them the baby Pesjati stirs in her swaddle, one tiny fist raised free of the cloth, eyes squeezed shut and mouth open in a thin cry, face turned toward the lamplight.
+On a low bamboo sleeping platform, two adult figures lie completely covered by plain faded cloths, motionless, only the soft outlines of their bodies visible and no faces shown. Between them the small baby Pesjati lies flat on her back in her indigo dot-patterned swaddle, one small hand free of the cloth, a corner of the cloth half covering her face.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark palette of deep shadow brown, soft lamp amber and faded indigo, a single warm oil-lamp glow in darkness, historically accurate early 20th-century East Javanese village near Malang, houses with woven bamboo gedek walls and palm-leaf or alang-alang thatched roofs, bamboo sleeping platform and clay oil lamp.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, holding the baby by the head, the baby held upright or out at arm's length, an oversized toddler-like baby, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 10:** titik balik: pelita di rumah gelap. Durasi: adegan ±12 dtk, klip 8 dtk; frame terakhir ditahan ±4 dtk.
+
+```
+The clay lamp flame flickers and its light moves slowly over the bamboo wall; the door screen sways. Static camera.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 11 (1:44–1:51):** Kamu menggendongnya. Kecil sekali... Orang tuanya sudah tiada.
@@ -304,11 +324,11 @@ Aspect ratio: 9:16
 ```
 The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground match the first-person panel of the Tjipto Mangoenkoesoemo reference image.
 Same character as the Pesjati reference image.
-Close medium shot from slightly above, the same dim bamboo room, the clay oil lamp now set on the edge of the bamboo platform, warm light pooling on the swaddle.
-First-person point of view. Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff. Both hands cradle the swaddled baby against the chest, the left forearm supporting her head, the right thumb held in her tiny grip.
-Pesjati has stopped crying; her dark eyes are half open and look straight at the viewer, tiny lips parted, brows relaxed, cheeks still wet.
+Close medium shot from a seated point of view, the same dim bamboo room, the clay oil lamp now set on the edge of the bamboo platform, warm light pooling on the swaddle.
+First-person point of view. Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff. Both arms are bent close to the body: the swaddled baby lies flat in the crook of the left arm, and the right hand supports her from below.
+Pesjati is quiet now, her face turned toward the viewer's chest and half covered by a corner of the indigo dot-patterned swaddle; one small hand rests on the lurik sleeve.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark palette of deep shadow brown, soft lamp amber and faded indigo, a single warm oil-lamp glow in darkness, historically accurate early 20th-century East Javanese village near Malang, houses with woven bamboo gedek walls and palm-leaf or alang-alang thatched roofs, clay oil lamp.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, holding the baby by the head, the baby held upright or out at arm's length, an oversized toddler-like baby, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -319,9 +339,9 @@ Aspect ratio: 9:16
 ```
 Same character as the Tjipto Mangoenkoesoemo reference image.
 Same character as the Pesjati reference image.
-Medium shot at eye level, a simple lamp-lit Javanese room at night, Tjipto Mangoenkoesoemo seated on a wooden bench beside an open wooden shutter, the sleeping baby Pesjati in a sling of faded indigo cloth across his chest. He looks down at her, brows softened, the corner of his mouth lifted slightly, one finger tucking the cloth under her chin; his headcloth is set aside on the bench. Pesjati sleeps with her cheek pressed against his lurik jacket, one tiny hand curled. The doctor's bag lies open on the floor beside his foot. The lamp flame burns steady.
+Medium shot at eye level, a simple lamp-lit Javanese room at night, Tjipto Mangoenkoesoemo seated on a wooden bench beside an open wooden shutter, the sleeping baby Pesjati lying flat in a sling of plain cream cloth across his chest. He looks down at her, brows softened, the corner of his mouth lifted slightly, one hand supporting the sling from below; his headcloth is set aside on the bench. Pesjati sleeps with her face turned toward his lurik jacket, wrapped in her indigo dot-patterned swaddle. The doctor's bag lies open on the floor beside his foot. The lamp flame burns steady.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark palette of deep shadow brown, soft lamp amber and faded indigo, a single warm oil-lamp glow in darkness, historically accurate 1911 Javanese house interior with teak bench and wooden shutters.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, holding the baby by the head, the baby held upright or out at arm's length, an oversized toddler-like baby, graphic disease symptoms, blood, open sores, modern medical gear such as face masks, rubber gloves or protective suits, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -336,20 +356,20 @@ The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground m
 Medium close shot at eye level over a dark teak desk beside a window in late afternoon, cool window light falling across the desk, distant colonial rooftops outside.
 First-person point of view. Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff. Both hands hold open a small dark leather case lined with cream satin; inside lies the knight's badge of the Order of Orange-Nassau: a small silver-rimmed Maltese cross in blue enamel with a white enamel border, a round central medallion with a small gold lion coat of arms on blue, a small royal crown on top and a green laurel wreath between the arms, hanging from an orange ribbon with narrow white and blue edge stripes. The right thumb rests on the lid, hesitating.
 Beside the case lies a folded official letter with a red wax seal.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, restrained palette of dark teak brown, cream and the muted orange of a ribbon, cool window light against warm lamp light, historically accurate early 20th-century Dutch royal knight's decoration and colonial teak desk.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, readable writing on the paper, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, restrained palette of dark teak brown, cream and a muted orange ribbon in cool window light, historically accurate early 20th-century Dutch royal knight's decoration and colonial teak desk.
+Avoid parang batik pattern, blood, readable writing on the paper, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 14 (2:09–2:18):** Tahun 1912, kamu ikut mendirikan Indische Partij bersama Douwes Dekker dan Soewardi. Pemerintah mulai menganggap kalian berbahaya.
+**Narasi adegan 14 (2:09–2:18):** Tahun 1912, kamu ikut mendirikan Indische Partij bersama Douwes Dekker dan Suwardi. Pemerintah mulai menganggap kalian berbahaya.
 
 ```
 Same character as the Tjipto Mangoenkoesoemo reference image.
 Medium-wide shot from a low angle in a lamp-lit meeting room of a colonial Javanese town house at night, a long table scattered with papers, a party flag on the wall: a black field with a small green, red and blue tri-colour strip in the right corner. Tjipto Mangoenkoesoemo stands at the table leaning on both fists, mid-sentence, brows raised in fierce emphasis, eyes fixed on the man opposite. Opposite him, Ernest Douwes Dekker, a tall lean Indo-European man in his early thirties with a dark moustache and a light-coloured European suit, stands with one hand raised mid-gesture, eyes on Tjipto; beside him Soewardi Soerjaningrat, a slight young Javanese man in his early twenties in a dark closed-collar jacket, sits writing quickly and glances up at Tjipto. Their faces are partly in lamp shadow. They are different people from Tjipto Mangoenkoesoemo, with no lurik jacket.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, restrained palette of dark teak brown, cream and the muted orange of a ribbon, cool window light against warm lamp light, historically accurate 1912 Dutch East Indies town house interior.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, readable writing on the paper, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, restrained lamp-lit palette of dark teak brown and cream, historically accurate 1912 Dutch East Indies town house interior.
+Avoid parang batik pattern, graphic disease symptoms, blood, open sores, modern medical gear such as face masks, rubber gloves or protective suits, readable writing on the paper, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -361,8 +381,8 @@ Aspect ratio: 9:16
 The viewer is Tjipto Mangoenkoesoemo: the hands and forearms in the foreground match the first-person panel of the Tjipto Mangoenkoesoemo reference image.
 Medium close shot at eye level over the same dark teak desk at night, an oil lamp lit, a travel trunk with leather straps standing by the door in the background shadows.
 First-person point of view. Both hands and forearms are warm light-brown Javanese skin of a slim 25-year-old man, slender fingers with short clean nails, a faint ink stain on the right middle finger, no rings or bracelets; the sleeves are hand-woven near-black lurik cloth with thin cream vertical stripes, cut straight at the wrist with a plain narrow cuff. The right hand presses shut the lid of the small leather case holding the Orange-Nassau badge, the orange ribbon edge still peeking out; the left hand holds a plain brown envelope open, ready to slide the case inside.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, restrained palette of dark teak brown, cream and the muted orange of a ribbon, cool window light against warm lamp light, historically accurate early 20th-century colonial study with teak desk and leather-strapped travel trunk.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, readable writing on the envelope, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, restrained night palette of dark teak brown, cream and a muted orange ribbon in warm lamplight, historically accurate early 20th-century colonial study with teak desk and leather-strapped travel trunk.
+Avoid parang batik pattern, blood, readable writing on the envelope, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -375,7 +395,7 @@ Aspect ratio: 9:16
 ```
 Medium shot at eye level, a quiet room at night, an empty rattan chair beside an open window, a folded near-black lurik jacket with thin cream vertical stripes and a dark sogan-brown batik headcloth resting on its seat, a small brass oil lamp on a side table burning low, a thin thread of smoke curling upward, night air stirring the curtain.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, near-black palette with lamp gold and faded indigo, one small warm flame in the dark, historically accurate early 1940s Dutch East Indies house interior with rattan chair.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, people in the room, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, blood, people in the room, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -386,10 +406,18 @@ Aspect ratio: 9:16
 ```
 Close medium shot at eye level, a worn wooden table at night, a small clay oil lamp glowing beside a neatly folded, faded indigo-and-cream baby cloth with a small hand-drawn dot pattern, the same cloth as the swaddle in the Pesjati reference image. Through the open window behind, a dark village stretches away with countless tiny lamp lights fading into the distance, the near flame flickering gently.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, near-black palette with lamp gold and faded indigo, one small warm flame in the dark, historically accurate early 20th-century Javanese village at night with oil lamps.
-Avoid parang batik pattern, graphic disease symptoms, blood, open sores, visible faces of the dead, modern medical gear such as face masks, rubber gloves or protective suits, people in the scene, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, graphic disease symptoms, blood, open sores, modern medical gear such as face masks, rubber gloves or protective suits, people in the scene, characters looking at the camera, stiff symmetrical poses, background figures copying Tjipto Mangoenkoesoemo's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 17:** penutup: kain bedong. Durasi: adegan ±15,5 dtk, klip 8 dtk; frame terakhir ditahan ±7,5 dtk.
+
+```
+The near lamp flame flickers gently, the tiny far lights glimmer in the dark village. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ## Panduan narasi dan audio
@@ -411,6 +439,8 @@ Pilih voice pria atau perempuan dewasa yang hangat dan berat di nada rendah; pil
 - Babak 5: datar dan ironis, tidak sinis; tegang saat pembuangan.
 - Babak 6: tenang, reflektif, kalimat terakhir pelan dan jelas.
 
+Dengarkan pelafalan nama Pesjati di adegan 12 dan 17: sumbernya tidak menjelaskan apakah dibaca "Pesjati" atau "Pesyati".
+
 ### Narasi lengkap (ElevenLabs)
 
 **Babak 1: Panggilan**
@@ -418,12 +448,12 @@ Pilih voice pria atau perempuan dewasa yang hangat dan berat di nada rendah; pil
 ```
 [tense] Banyak dokter Eropa enggan masuk desa yang terjangkit pes. [serious] Kamu justru masuk, tanpa pelindung apa pun....
 
-[calm] Namamu Tjipto Mangoenkoesoemo. [calm] Dua puluh lima tahun, dokter lulusan STOVIA yang berpraktik di Solo. [serious] Tak ada yang memerintahmu pergi....
+[calm] Namamu Cipto Mangunkusumo. [calm] Dua puluh lima tahun, dokter lulusan STOVIA yang berpraktik di Solo. [serious] Tak ada yang memerintahmu pergi....
 
 [serious] Kamu mengirim kawat, menawarkan diri dikirim ke Malang. [calm] Tawaranmu diterima. [curious] Tapi bagaimana wabah ini bisa sampai di sana?...
 ```
 
-Karakter: 437
+Karakter: 433
 
 **Babak 2: Karung beras**
 
@@ -466,12 +496,12 @@ Karakter: 414
 ```
 [serious] Kamu, dokter pribumi, kini ksatria kerajaan Belanda: Ridder Orde Oranje-Nassau. [sad] Padahal di Malang, pasien pribumi diisolasi di barak bambu....
 
-[serious] Tahun 1912, kamu ikut mendirikan Indische Partij bersama Douwes Dekker dan Soewardi. [tense] Pemerintah mulai menganggap kalian berbahaya....
+[serious] Tahun 1912, kamu ikut mendirikan Indische Partij bersama Douwes Dekker dan Suwardi. [tense] Pemerintah mulai menganggap kalian berbahaya....
 
 [calm] Bintang itu kelak kamu kembalikan, karena pemerintah mengabaikan rakyatnya. [tense] Tahun 1913, kalian bertiga dibuang ke Belanda. [sad] Lalu, bagaimana nasib bayi itu?...
 ```
 
-Karakter: 491
+Karakter: 490
 
 **Babak 6: Nama yang bertahan**
 
@@ -543,6 +573,10 @@ Bunyi sulit: tangis bayi lirih (adegan 10) mudah terdengar berlebihan; bila tida
 **Adegan hening:** 11
 
 ### Teks dan subtitle
+
+**Keterangan judul:** Dokter Tjipto, Malang, 1911
+
+**Ejaan di subtitle:** Cipto Mangunkusumo → Tjipto Mangoenkoesoemo, Suwardi → Soewardi
 
 Subtitle dari kolom Narasi tanpa tag. Kata kunci subtitle: pes, tanpa pelindung, beras, Burma, 27 Maret 1911, kordon, Kepanjen, Pesjati, Ridder, Oranje-Nassau, Indische Partij, 1913, 1943, sembilan puluh lima. Teks layar penanda: `Malang, 1911.` (1), `Solo.` (2), `Surabaya, akhir 1910.` (4), `Kepanjen.` (9), `Sesudah tugas di Malang.` (13), `1943.` (16).
 
@@ -649,7 +683,7 @@ Dramatisasi berdasarkan catatan sejarah. Sumber utama: Republika (2020), esai D.
 
 ### Catatan akurasi visual
 
-Catatan sesi: gambar foto tidak bisa dilihat di sesi ini. Wikimedia Commons dan Leiden Digital Collections menolak sebagian besar akses, unduhan langsung diblokir, dan halaman koleksi yang terbuka (Rijksmuseum, repositori Cambridge, Leiden view/item) hanya memberi metadata tanpa deskripsi isi gambar. Jadi pakaian Tjipto disusun dari deskripsi tertulis (biografi Reksodihardjo 1992 via VOI, id.wikipedia, KBBI untuk surjan), dan setiap foto yang relevan dicatat di `### Referensi visual untuk diunggah` dengan keterangan "gambar belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gemini". Foto KITLV 3725 ternyata berjudul "Tjipto Mangoenkoesoemo - Leden van de Indische Partij, vermoedelijk te 's Gravenhage", jadi kemungkinan dibuat di Den Haag sekitar 1913–1914 (masa pembuangan), bukan 1911; foto ini dipakai untuk wajah saja.
+Catatan sesi awal (foto KITLV 3725 sudah dilihat pada 24 Desember 2026; foto lain belum): gambar foto tidak bisa dilihat di sesi itu. Wikimedia Commons dan Leiden Digital Collections menolak sebagian besar akses, unduhan langsung diblokir, dan halaman koleksi yang terbuka (Rijksmuseum, repositori Cambridge, Leiden view/item) hanya memberi metadata tanpa deskripsi isi gambar. Jadi pakaian Tjipto disusun dari deskripsi tertulis (biografi Reksodihardjo 1992 via VOI, id.wikipedia, KBBI untuk surjan), dan setiap foto yang relevan dicatat di `### Referensi visual untuk diunggah` dengan keterangan "gambar belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gemini". Foto KITLV 3725 ternyata berjudul "Tjipto Mangoenkoesoemo - Leden van de Indische Partij, vermoedelijk te 's Gravenhage", jadi kemungkinan dibuat di Den Haag sekitar 1913–1914 (masa pembuangan), bukan 1911; foto ini dipakai untuk wajah saja.
 
 | Tokoh | Unsur | Pilihan di prompt | Dasar dan sumber | Status |
 | --- | --- | --- | --- | --- |
@@ -658,14 +692,14 @@ Catatan sesi: gambar foto tidak bisa dilihat di sesi ini. Wikimedia Commons dan 
 | Tjipto Mangoenkoesoemo | Motif batik | Ceplok kecil (kisi bunga empat kelopak di dalam kotak), bukan parang | Tidak ada sumber motif batik Tjipto. Dipilih motif geometris umum, bukan motif larangan keraton, sesuai sikapnya menolak kemewahan priyayi ("not the soft clothes usually worn by nobles", VOI 218412; VOI 142517). v2 mencoba VOI 35670, id.wikipedia, skripsi Azhari UNY, Tsuchiya: tidak menyebut motif | Tafsir |
 | Tjipto Mangoenkoesoemo | Kain bawah | Kain batik sogan panjang sampai mata kaki, wiru depan sempit | "kain batik dan jas lurik" (id.wikipedia); "batik cloth" dalam anekdot societeit (VOI 35670); pelajar Jawa ber-kain batik dan jas tutup (Tirto, ingatan Margono 1901) | Terverifikasi |
 | Tjipto Mangoenkoesoemo | Alas kaki | Sandal kulit polos | Pelajar Jawa 1901 tanpa alas kaki (Tirto); VOI 218412 dan 35670 tidak menyebut alas kaki. Untuk dokter yang berjalan di desa, sandal dipilih sebagai tafsir; kaki jarang terlihat di bidikan A | Tafsir |
-| Tjipto Mangoenkoesoemo | Wajah, kumis, usia | 25 tahun, ramping, kumis tipis, wajah oval | Foto KITLV 3725 (Den Haag, sekitar 1913–1914) dan foto Pranata 1959 hlm. 40 (sekitar 1914) tercatat, gambarnya belum dilihat; usia dari tahun lahir 1886 | Rekaan (wajah, sampai Rafi mengunggah foto); Terverifikasi (usia) |
+| Tjipto Mangoenkoesoemo | Wajah, kumis, usia | 25 tahun, ramping, kumis tipis, wajah oval | Foto KITLV 3725 (sekitar 1913–1914; dilihat di Wikimedia Commons, 24 Desember 2026): wajah oval sempit dan kumis tipis; ia memakai peci dan jas Eropa, yang tidak diambil. Usia dari tahun lahir 1886 | Terverifikasi (wajah, usia) |
 | Tjipto Mangoenkoesoemo | Tas dokter kulit | Tas kulit cokelat usang | Benda umum dokter masa itu, tanpa sumber spesifik | Tafsir |
 | Tjipto Mangoenkoesoemo | Jas Eropa | Tidak dipakai untuk 1911 | Foto sekitar 1914 bersama Ki Hadjar Dewantara dan Douwes Dekker memperlihatkan busana Eropa (Tirto; berkas Commons dari buku Pranata 1959, cermin osmand). Untuk 1911 dipilih busana lurik yang ia pakai sebagai identitas "anak rakyat" (VOI 218412) dan sebagai protes di societeit (VOI 35670). Karena foto rujukan wajah berasal dari 1913–1914, prompt lembar karakter melarang Gemini mengambil pakaiannya | Tafsir |
 | Tjipto Mangoenkoesoemo | Peci | Dihindari | Peci menjadi simbol nasionalis kemudian, dipersoalkan sejak pertemuan Jong Java 1921 dan diangkat Sukarno (Tirto) | Dihindari |
 | Semua tokoh | Batik parang | Masuk Avoid di semua prompt | Larangan Rafi | Dihindari |
 | Tjipto Mangoenkoesoemo | Masker, sarung tangan, baju pelindung, stetoskop di leher | Masuk Avoid | Fakta tanpa APD (lihat Verifikasi; Istoria UNY hlm. 96: tanpa APD sampai 1912); kebiasaan stetoskop di leher adalah konvensi visual modern | Dihindari |
 | Pesjati | Bedong | Kain batik tulis katun nila-krem bermotif titik kecil | Tidak ada sumber; kain desa sederhana, sengaja berbeda dari kain Tjipto | Tafsir |
-| Pesjati | Wajah bayi | Bayi beberapa minggu, kulit cokelat | Tidak ada potret | Rekaan |
+| Pesjati | Wajah bayi | Bayi kecil berkulit cokelat, wajah setengah tertutup kain atau menghadap pengasuhnya | Tidak ada potret | Rekaan |
 | Dokter Eropa (figuran) | Busana | Jas putih katun berkerah tutup, helm gabus; dokter laboratorium berkemeja lengan digulung dan rompi putih | Jas putih dan celana pada murid STOVIA sekitar 1900-an (Tirto); busana tropis Eropa umum. Foto rujukan tercatat tetapi belum dilihat: "Abdominal puncture performed by a European physician and three nurses ... in a bamboo building" (koleksi Tillema/NMVW, Cambridge PhotoID_11579) dan kunjungan Gubernur Jenderal ke personel pemberantasan pes (PhotoID_11532) | Tafsir |
 | Dokter Eropa (figuran) | Mikroskop dan kaca preparat | Mikroskop monokuler kuningan | Laboratorium darah de Haan di Malang (jurnal Istoria UNY); diagnosis bakteriologis (Meerwijk di Springer); foto demonstrasi mikroskop Dienst der Volksgezondheid 1925–1940 (Tropenmuseum, cermin osmand) | Tafsir (model alat) |
 | Mantri Jawa (figuran, adegan 8) | Busana | Jas putih polos, iket cokelat polos | Perawat dan dua asisten perawat Jawa membantu dokter Eropa di bangunan bambu (judul foto PhotoID_11579); dokter-djawa menyelidiki kasus awal Malang (Koloniaal Weekblad 1911 no. 15). Busana dari foto belum dilihat | Tafsir |
@@ -705,7 +739,7 @@ Semua gambar di tabel ini belum dilihat di sesi riset (gambar tidak bisa dibuka)
 
 | Tokoh/benda | Koleksi dan nomor | URL | Unsur yang diambil | Kalimat pembatas untuk prompt |
 | --- | --- | --- | --- | --- |
-| Tjipto Mangoenkoesoemo (wajah) | KITLV 3725, "Tjipto Mangoenkoesoemo - Leden van de Indische Partij, vermoedelijk te 's Gravenhage" (sekitar 1913–1914; nama berkas dari salinan Kiwix en.wikipedia) | https://commons.wikimedia.org/wiki/File:Tjipto_Mangoenkoesoemo_-_Leden_van_de_Indische_Partij,_vermoedelijk_te_%27s_Gravenhage,_KITLV_3725.tiff | Bentuk wajah, kumis, garis rambut | Use the uploaded photograph only as a reference for Tjipto Mangoenkoesoemo's face, moustache and hairline, not for his clothing, pose or art style. |
+| Tjipto Mangoenkoesoemo (wajah) | KITLV 3725, "Tjipto Mangoenkoesoemo - Leden van de Indische Partij, vermoedelijk te 's Gravenhage" (sekitar 1913–1914; nama berkas dari salinan Kiwix en.wikipedia) | https://commons.wikimedia.org/wiki/File:Tjipto_Mangoenkoesoemo_-_Leden_van_de_Indische_Partij,_vermoedelijk_te_%27s_Gravenhage,_KITLV_3725.tiff | Bentuk wajah, kumis, garis rambut | (sudah ada di prompt lembar karakter) |
 | Tjipto, Douwes Dekker, Soewardi (wajah, adegan 14) | Commons, "Ki Hadjar Dewantara, with Dekker and Mangunkusuma (page 40).jpg", dari Pranata 1959 hlm. 40, sekitar 1914, domain publik | https://download.osmand.net/wiki/File:Ki_Hadjar_Dewantara,_with_Dekker_and_Mangunkusuma_(page_40).jpg | Wajah dan perawakan ketiganya; jas Eropa Douwes Dekker | Use the uploaded photograph only as a reference for the three men's faces and builds, not for the pose, the room or the art style. |
 | Barak pes (adegan 8, 13) | NMVW TM-60017812, "Barracks, built in the context of plague control", 1912 (repositori Cambridge) | https://www.repository.cam.ac.uk/items/19286282-f460-43d5-8817-65116dbf79c3/full | Bentuk barak, dinding, atap | Use the uploaded photograph only as a reference for the barrack walls and roof, not for the people, composition or art style. |
 | Dokter Eropa dan perawat Jawa (adegan 8) | Koleksi Tillema/NMVW, PhotoID_11579, "Abdominal puncture performed by a European physician and three nurses ... in a bamboo building" | https://www.repository.cam.ac.uk/handle/1810/285248 | Busana dokter Eropa dan perawat Jawa, interior bangunan bambu | Use the uploaded photograph only as a reference for the doctor's and nurses' clothing and the bamboo interior, not for the medical procedure, faces or art style. |
@@ -724,6 +758,7 @@ Semua gambar di tabel ini belum dilihat di sesi riset (gambar tidak bisa dibuka)
 | v1 | 2026-11-07 | Konsep awal | - |
 | v2 | 2026-11-07 | Riset susulan (Tahap R): narasi adegan 13 diperhalus menjadi "pasien pribumi diisolasi di barak bambu" (perbandingan rumah sakit Eropa hanya 1 sumber), Waktu adegan 13–17 digeser; caption YouTube dan TikTok membuang "dokter pertama yang mendaftar" (1 sumber); kartu Ulikan diberi batas "Dalam tiga dekade"; deskripsi Tjipto menyebut jas bergaya surjan (kerah tegak bersumber); Avoid prajurit adegan 6–7 kini "steel helmets"; tabel verifikasi dan Catatan akurasi visual diperbarui (sumber kedua untuk dokter yang menolak datang, barak, usia Douwes Dekker dan Soewardi, 1,6 juta rumah); Analisis konsep diperkaya; daftar Referensi visual untuk diunggah ditambahkan | Belum ada aset; tidak ada yang dibuat ulang |
 | v2.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
+| v2.2 | 2026-12-24 | Pemutakhiran ke aturan skill Desember 2026: judul kartu pendek dan Keterangan judul; baris Foto rujukan untuk Tjipto Mangoenkoesoemo, Pesjati; palet per adegan; latar dan Avoid hanya memuat unsur yang relevan dengan adegannya; deskripsi tokoh dan adegan yang berisiko ditolak generator atau tidak cocok dengan rujukan disesuaikan; nama berejaan lama di narasi ditulis sesuai cara bacanya, dengan Ejaan di subtitle; gerak klip untuk adegan 1, 10, 17. Isi narasi tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 

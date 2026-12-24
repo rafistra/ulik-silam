@@ -4,9 +4,9 @@
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | POV: Kamu Awak Perahu Teripang di Marege' 1803 |
+| Judul | Musim Teripang di Marege' |
 | Slug | pov-awak-teripang-marege |
-| Versi | v1.1, 2026-12-13 (v1.1: prompt tanpa bingkai putih) |
+| Versi | v1.2, 2026-12-24 (v1.2: pemutakhiran ke aturan skill Desember 2026) |
 | Lapisan | Sejarah |
 | Latar | Marege' (Arnhem Land), Australia utara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -42,7 +42,7 @@
 
 **Tangan baku babak 1–5:** Hands and forearms of a young Makassarese sailor of about twenty: warm deep-brown sun-darkened skin, lean sinewy bare forearms with no sleeves, rope calluses across the palms and finger pads, salt-cracked knuckles, short broken nails, a small pale crescent scar on the back of the right hand, no rings, bracelets or tattoos.
 
-**Deskripsi tokoh baku (Pobassoo):** Pobassoo, Makassarese captain (nakhoda) of a trepang prau, a short elderly Muslim man of about sixty from Makassar, South Sulawesi, in February 1803. Short and compact, slightly bow-legged, weathered deep-brown skin, broad face with deep sun creases around the eyes, calm dark brown eyes under heavy grey eyebrows, broad flat nose, a short sparse grey beard and moustache. A dark red cotton headcloth with a fine white check, wound and folded to a low peak; a collarless long-sleeved jacket of plain dark indigo cotton, open at the throat; a knee-length sarong in dark green and maroon checks with a fine white grid, tucked at the waist over plain dark knee-length trousers; barefoot. A kris with a curved wooden hilt in a wooden sheath tucked at the front of a plain cloth waist sash. An old pale scar on the right knee. Patient, deliberate movements; listens with his head slightly tilted.
+**Deskripsi tokoh baku (Pobassoo):** Pobassoo, Makassarese captain (nakhoda) of a trepang prau, a short elderly Muslim man of about sixty from Makassar, South Sulawesi, in February 1803. Short and compact, slightly bow-legged, weathered deep-brown skin, broad face with deep sun creases around the eyes, calm dark brown eyes under heavy grey eyebrows, broad flat nose, clean-shaven with only a trace of grey stubble. A dark red cotton headcloth with a fine white check, wound and folded to a low peak; a collarless long-sleeved jacket of plain dark indigo cotton, open at the throat; a knee-length sarong in dark green and maroon checks with a fine white grid, tucked at the waist over plain dark knee-length trousers; barefoot. A kris with a curved wooden hilt in a wooden sheath tucked at the front of a plain cloth waist sash. An old pale scar on the right knee. Patient, deliberate movements; listens with his head slightly tilted.
 
 **Figuran:**
 - *Awak Makassar lain:* usia dan perawakan beragam, ikat kepala polos cokelat, putih kusam, atau hitam, sarung polos atau kotak biru, abu, dan hijau pudar, banyak yang bertelanjang dada; tidak memakai ikat kepala nila dengan sarung kotak merah-cokelat milik "kamu", dan tidak memakai ikat kepala merah berkotak putih dan jaket nila milik Pobassoo.
@@ -125,7 +125,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Awak Perahu` d
 Character reference sheet of Awak Perahu.
 Awak Perahu, a fictional young Makassarese crewman of about twenty, diving for trepang from a padewakang prau off the Arnhem Land coast in February 1803. Lean, muscular swimmer's build of medium-short height, warm deep-brown sun-darkened skin, oval face with a firm jaw, dark brown almond-shaped eyes, straight thick black eyebrows, broad nose, a thin black moustache, shoulder-length black hair tied back under a plain faded indigo cotton headcloth wound simply around the head. Bare-chested; a knee-length cotton sarong in faded red and dark brown checks hitched up and tucked at the waist over short dark cotton drawers; a twisted rattan cord at the waist holding a small badik knife with a curved wooden hilt in a plain wooden sheath; barefoot. A small pale crescent scar on the back of the right hand, no jewelry. Carries a long wooden trepang spear with a barbed iron tip. Quick, alert movements, often glancing toward the sea.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter portrait of the face, one detail panel of the checked sarong, the plain indigo headcloth and the badik in its wooden sheath, and one first-person panel showing only his two hands and forearms from his own point of view, raised at chest height and holding the trepang spear: Hands and forearms of a young Makassarese sailor of about twenty: warm deep-brown sun-darkened skin, lean sinewy bare forearms with no sleeves, rope calluses across the palms and finger pads, salt-cracked knuckles, short broken nails, a small pale crescent scar on the back of the right hand, no rings, bracelets or tattoos.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate common Makassarese sailor of the early 19th century: plain woven cotton headcloth, woven checked cotton sarong, bare chest, small badik knife, barefoot.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate common Makassarese sailor of the early 19th century: plain woven cotton headcloth, woven checked cotton sarong, bare chest, small badik knife, barefoot.
 Avoid parang batik pattern, batik motifs of any kind on the sarong, black velvet songkok or peci caps, gold embroidery, noble court costume, modern T-shirts, rubber sandals, pirate costumes, tattoos, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
@@ -136,15 +136,17 @@ Aspect ratio: 9:16
 
 ```
 Character reference sheet of Pobassoo.
-Pobassoo, Makassarese captain (nakhoda) of a trepang prau, a short elderly Muslim man of about sixty from Makassar, South Sulawesi, in February 1803. Short and compact, slightly bow-legged, weathered deep-brown skin, broad face with deep sun creases around the eyes, calm dark brown eyes under heavy grey eyebrows, broad flat nose, a short sparse grey beard and moustache. A dark red cotton headcloth with a fine white check, wound and folded to a low peak; a collarless long-sleeved jacket of plain dark indigo cotton, open at the throat; a knee-length sarong in dark green and maroon checks with a fine white grid, tucked at the waist over plain dark knee-length trousers; barefoot. A kris with a curved wooden hilt in a wooden sheath tucked at the front of a plain cloth waist sash. An old pale scar on the right knee. Patient, deliberate movements; listens with his head slightly tilted.
+Pobassoo, Makassarese captain (nakhoda) of a trepang prau, a short elderly Muslim man of about sixty from Makassar, South Sulawesi, in February 1803. Short and compact, slightly bow-legged, weathered deep-brown skin, broad face with deep sun creases around the eyes, calm dark brown eyes under heavy grey eyebrows, broad flat nose, clean-shaven with only a trace of grey stubble. A dark red cotton headcloth with a fine white check, wound and folded to a low peak; a collarless long-sleeved jacket of plain dark indigo cotton, open at the throat; a knee-length sarong in dark green and maroon checks with a fine white grid, tucked at the waist over plain dark knee-length trousers; barefoot. A kris with a curved wooden hilt in a wooden sheath tucked at the front of a plain cloth waist sash. An old pale scar on the right knee. Patient, deliberate movements; listens with his head slightly tilted.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter portrait of the face, and one detail panel of the checked headcloth, the checked sarong with its fine white grid, and the kris hilt and sheath.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate Makassarese prau captain of the early 19th century: woven checked cotton headcloth, plain dark cotton jacket, woven checked sarong, kris at the waist, barefoot.
-Use an uploaded sketch, if provided, only as a reference for his build and age, not for the pose or art style.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate Makassarese prau captain of the early 19th century: woven checked cotton headcloth, plain dark cotton jacket, woven checked sarong, kris at the waist, barefoot.
+Use the uploaded drawing only as a reference for his broad face and the way his headcloth is wound, not for the pose or sketch style.
 Avoid parang batik pattern, batik motifs of any kind, black velvet songkok or peci caps, a turban in Arab or Indian style, a Dutch colonial uniform, gold crowns or royal regalia, a tall heroic physique, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
+
+Foto rujukan: [Probasso, sketsa William Westall, 1803](https://commons.wikimedia.org/wiki/File:The_English_Company%27s_Islands,_Probasso,_a_Malay_chief.jpg); domain publik; bentuk wajah dan lilitan ikat kepala
 
 ### Babak 1: Angin barat laut
 
@@ -154,7 +156,7 @@ Aspect ratio: 9:16
 The viewer is Awak Perahu: the hands and forearms in the foreground match the first-person panel of the Awak Perahu reference image.
 Medium shot at standing eye level on the deck of an anchored padewakang prau in a sheltered channel between low wooded islands, late afternoon, a wide pale-gold sky with grey monsoon clouds above.
 First-person point of view. Hands and forearms of a young Makassarese sailor of about twenty: warm deep-brown sun-darkened skin, lean sinewy bare forearms with no sleeves, rope calluses across the palms and finger pads, salt-cracked knuckles, short broken nails, a small pale crescent scar on the back of the right hand, no rings, bracelets or tattoos. The right hand grips the long wooden trepang spear upright against the shoulder; the left hand clutches a rattan stay of the tripod mast, knuckles tight.
-Across the water a three-masted square-rigged British naval ship, a modest converted collier about thirty metres long with a bluff bow, a broad flat stern and a dark weathered wooden hull, has just dropped anchor; tiny sailors on the yards furl the sails, a long narrow pennant streams from the main masthead and a white splash still spreads at the bow. Beside the viewer on the prau's deck an arched roof of palm-leaf mats covers the hold. Two crewmen freeze mid-task and stare at the ship, eyes wide, lips parted: a stocky older man with grey stubble and a plain brown headcloth, and a thin boy in a plain faded blue sarong. They are different people from Awak Perahu, with no indigo headcloth and no red-and-brown checked sarong.
+Across the water a three-masted square-rigged British naval ship, a modest converted collier about thirty metres long with a bluff bow, a broad flat stern and a dark weathered wooden hull, has just dropped anchor; tiny sailors on the yards furl the sails, a long narrow pennant streams from the main masthead and a white splash still spreads at the bow. Beside the viewer on the prau's deck an arched roof of palm-leaf mats covers the hold. Two crewmen freeze mid-task and stare at the ship, eyes wide, lips parted: a stocky older man with grey stubble and a plain brown headcloth, and a thin young man in a plain faded blue sarong. They are different people from Awak Perahu, with no indigo headcloth and no red-and-brown checked sarong.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusky gold and deep sea-blue palette with warm amber low sunlight and deep shadows, historically accurate 1803 South Sulawesi padewakang trepang prau with a tripod mast of three lashed poles, rattan and palm-fibre rigging and a palm-mat deck roof, anchored among the low sandy islands of north-east Arnhem Land with dark scrub and pale sandstone rocks.
 Avoid parang batik pattern, phinisi schooner rig with gaff sails and jibs, modern painted pinisi tourist boats, outboard motors, black velvet songkok or peci caps, modern Indonesian or Australian flags, steam funnels, a huge multi-deck warship, characters looking at the camera, background figures copying Awak Perahu's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -162,12 +164,20 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+**Gerak klip adegan 1:** hook: kapal asing membuang sauh. Durasi: adegan ±12,5 dtk, klip 8 dtk; frame terakhir ditahan ±4,5 dtk.
+
+```
+Water ripples around the hull, the long pennant and furled sails stir in the breeze; the hand tightens on the spear shaft. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
+```
+
 **Narasi adegan 2 (0:10–0:20):** Dua bulan sebelumnya, angin barat laut membawa kalian dari Makassar. Enam puluh perahu milik Raja Bone, berlayar dalam beberapa rombongan.
 
 ```
 Same character as the Awak Perahu reference image.
 Wide shot from a slightly high angle over the stern of a padewakang prau leaving the harbour of Makassar, December 1802, heavy grey monsoon clouds rolling above a churning grey-green sea.
-Awak Perahu, seen three-quarter from behind, hauls on a palm-fibre halyard with both hands, leaning back with his weight on his heels, as the huge tilted rectangular tanja sail of woven palm-leaf matting swings up the tripod mast; the tail of his indigo headcloth whips in the wind. Around him several other padewakang praus with tilted mat sails heel in the north-west wind, white spray at their bows, two quarter rudders at each stern. On the shore behind, the low grey stone walls and angular bastions of Fort Rotterdam and a line of coconut palms. Three other crewmen pull the same rope in a row, mouths open in a hauling shout: a grey-haired man with a white headcloth, a broad young man in a plain grey sarong, and a teenage boy bare-headed. They are different people from Awak Perahu, with no indigo headcloth and no red-and-brown checked sarong.
+Awak Perahu, seen three-quarter from behind, hauls on a palm-fibre halyard with both hands, leaning back with his weight on his heels, as the huge tilted rectangular tanja sail of woven palm-leaf matting swings up the tripod mast; the tail of his indigo headcloth whips in the wind. Around him several other padewakang praus with tilted mat sails heel in the north-west wind, white spray at their bows, two quarter rudders at each stern. On the shore behind, the low grey stone walls and angular bastions of Fort Rotterdam and a line of coconut palms. Three other crewmen pull the same rope in a row, mouths open in a hauling shout: a grey-haired man with a white headcloth, a broad young man in a plain grey sarong, and a slim bare-headed youth in his late teens. They are different people from Awak Perahu, with no indigo headcloth and no red-and-brown checked sarong.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusky gold and deep sea-blue palette with warm amber low sunlight breaking under grey monsoon clouds and deep shadows, historically accurate Makassar waterfront around 1800 with the Dutch-rebuilt stone Fort Rotterdam and a fleet of padewakang praus with tripod masts, tilted rectangular mat sails and two quarter rudders.
 Avoid parang batik pattern, phinisi schooner rig with gaff sails and jibs, modern painted pinisi tourist boats, outboard motors, black velvet songkok or peci caps, modern Indonesian flags, modern buildings, mosques with modern domes, steamships, characters looking at the camera, background figures copying Awak Perahu's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -180,7 +190,7 @@ Aspect ratio: 9:16
 ```
 Same character as the Pobassoo reference image.
 Medium shot at seated eye level on the stern deck of a padewakang prau at sea at dusk, the great mat sail glowing amber against a darkening sky above.
-Pobassoo sits cross-legged on a palm mat beside the wooden posts of the two quarter rudders, his right hand resting on the old scar of his right knee, his left hand holding open a small brass pocket compass; his head turns toward the horizon, eyes narrowed and distant, brows relaxed, a faint weary smile pulling at one corner of his mouth. The wind lifts the loose end of his red checked headcloth. Two young crewmen squat nearby listening: one lean youth in a plain white headcloth hugging his knees and staring at the captain's scarred knee, one round-faced boy leaning forward with his mouth slightly open. They are different people from Pobassoo and from Awak Perahu, with plain cloths and no jackets.
+Pobassoo sits cross-legged on a palm mat beside the wooden posts of the two quarter rudders, his right hand resting on the old scar of his right knee, his left hand holding open a small brass pocket compass; his head turns toward the horizon, eyes narrowed and distant, brows relaxed, a faint weary smile pulling at one corner of his mouth. The wind lifts the loose end of his red checked headcloth. Two young crewmen squat nearby listening: one lean youth in a plain white headcloth hugging his knees and staring at the captain's scarred knee, one round-faced young man leaning forward, elbows on his knees. They are different people from Pobassoo and from Awak Perahu, with plain cloths and no jackets.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusky gold and deep sea-blue palette with warm amber low sunlight and deep shadows, historically accurate 1803 South Sulawesi padewakang trepang prau deck with palm-leaf mats, bamboo railings, rattan lashings and two quarter rudders.
 Avoid parang batik pattern, phinisi schooner rig with gaff sails and jibs, outboard motors, black velvet songkok or peci caps, modern navigation instruments, steering wheels, characters looking at the camera, background figures copying Pobassoo's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -346,6 +356,14 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+**Gerak klip adegan 14:** momen hening: meninggalkan teluk. Durasi: adegan ±7 dtk, klip 8 dtk.
+
+```
+The faint wake trails away, the distant lantern glimmers, the amber line on the horizon brightens slowly. Static camera.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
+```
+
 **Narasi adegan 15 (2:20–2:29):** Seabad kemudian, pantai itu ditutup. Tahun 1906, Australia berhenti memberi izin. Perahu Makassar terakhir pergi tahun 1907.
 
 ```
@@ -362,12 +380,20 @@ Aspect ratio: 9:16
 
 ```
 Medium shot at seated eye level on a present-day Arnhem Land beach at dusk, a deepening sky above the wide spreading branches of a massive old tamarind tree.
-At the foot of the tree, beside a small cooking fire, an elderly Yolngu woman in a plain cotton dress sits on the sand with a girl of about ten in a plain T-shirt and shorts, both seen from the side and slightly behind; the grandmother points out toward the sea with one hand while speaking, the girl leans in with her chin on her knees, listening, eyes following the pointing hand. A line of weathered hearth stones from an old trepang camp lies half buried in the sand beside them. The sea glows faintly beyond.
+At the foot of the tree, beside a small cooking fire, an elderly Yolngu woman in a plain cotton dress sits on the sand with her young granddaughter in a plain T-shirt and shorts, both seen from the side and slightly behind; the grandmother points out toward the sea with one hand while speaking, the girl listens and looks toward the sea. A line of weathered hearth stones from an old trepang camp lies half buried in the sand beside them. The sea glows faintly beyond.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm dusk palette with deep blue shadows and one warm fire glow, historically accurate present-day north-east Arnhem Land coast with an old tamarind tree marking a former Makassan trepang site.
 Avoid parang batik pattern, Western Desert dot-painting patterns, sacred clan designs, caricatured or primitive depictions of Aboriginal people, readable text or logos on clothing, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 16:** penutup: cerita di dekat api. Durasi: adegan ±14,5 dtk, klip 8 dtk; frame terakhir ditahan ±6,5 dtk.
+
+```
+The small cooking fire flickers, thin smoke curls up, tamarind leaves sway; the grandmother moves her pointing hand slightly. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ## Panduan narasi dan audio
@@ -508,6 +534,8 @@ Bunyi yang sulit: angin di layar tikar (2) jarang ada di pustaka karena kebanyak
 
 ### Teks dan subtitle
 
+**Keterangan judul:** Australia utara, 1803
+
 Teks layar penanda: adegan 1 `Marege' (Arnhem Land), Februari 1803.`, adegan 2 `Makassar, Desember 1802.`, adegan 4 `Pesisir Marege'.`, adegan 8 `17 Februari 1803.`, adegan 10 `18 Februari 1803.`, adegan 13 `19 Februari 1803, sebelum fajar.`, adegan 15 `1906–1907.`, adegan 16 `Arnhem Land, hari ini.`. Kata kunci subtitle yang bisa ditebalkan: Marege', bukan tanah kosong, kuali besi, bendera putih, bahasa Melayu, hati-hati, bendera Inggris, rupiah, balanda.
 
 ## Kartu Ulikan
@@ -529,7 +557,7 @@ Alternatif judul: POV: Kamu Pelaut Makassar di Pantai Australia 1803 / POV: Kamu
 ```
 Jauh sebelum Flinders datang, perahu Makassar sudah tiap tahun berlayar ke Australia utara.
 
-Februari 1803, Matthew Flinders dan kapal Investigator bertemu armada teripang nakhoda Pobassoo di pesisir Arnhem Land, yang oleh orang Makassar disebut Marege'. Pada masa jayanya, sekitar seribu awak datang tiap musim, dan sebagian orang Yolngu ikut berlayar sampai ke Makassar.
+Februari 1803, Matthew Flinders dan kapal Investigator bertemu armada teripang nakhoda Pobassoo di Arnhem Land, yang mereka sebut Marege'. Pada masa jayanya, sekitar seribu awak datang tiap musim, dan sebagian orang Yolngu ikut berlayar sampai ke Makassar.
 
 Kalau kamu di perahu itu, kamu percaya pada kapal asing itu atau tetap waspada?
 
@@ -632,7 +660,7 @@ Dramatisasi berdasarkan catatan sejarah. Sumber utama: Flinders, A Voyage to Ter
 | Awak Perahu | Tombak teripang | Tombak kayu bermata besi berkait | NMA (teripang ditombak dari perahu atau diselami dengan tombak berpemberat) | Terverifikasi |
 | Awak Perahu | Menyelam | Menyelam bebas tanpa kacamata atau alat | Flinders vol. 2 (penyelam di 3–8 depa); NMA | Terverifikasi (cara); Dihindari (masker, sirip, tabung) |
 | Pobassoo | Usia dan perawakan | Lelaki tua pendek, sedikit berkaki O | Flinders vol. 2; NMA ("short, elderly man"); usia ±60 dan kaki O rekaan | Terverifikasi (pendek, tua); Rekaan (rincian) |
-| Pobassoo | Wajah | Wajah lebar, janggut kelabu tipis | Sketsa Westall "The English Company's Islands, Probasso, a Malay chief" (NLA nla.obj-138888247) tidak bisa dibuka (diblokir); RMG mencatat figur Pobassoo di lukisan minyak Westall "diromantisasi" | Rekaan |
+| Pobassoo | Wajah | Wajah lebar berkeriput, dagu tanpa janggut yang jelas | Sketsa pensil William Westall 1803, "Probasso, a Malay chief" (dilihat di Wikimedia Commons, 24 Desember 2026): lelaki tua duduk, ikat kepala kecil berlilit, dahi berkeriput, hidung lebar, janggut tidak jelas terlihat. Ini gambar sezaman dari orangnya sendiri | Terverifikasi (bentuk wajah dan ikat kepala); Tafsir (warna) |
 | Pobassoo | Bekas luka lutut | Bekas luka pucat di lutut kanan | Flinders vol. 2; Wikipedia "Pobasso" (tertombak di lutut); sisi kanan rekaan | Terverifikasi (luka); Rekaan (sisi) |
 | Pobassoo | Busana | Ikat kepala merah berkotak putih dilipat runcing rendah; jaket nila tanpa kerah; sarung kotak hijau-marun berkisi putih di atas celana selutut | Passapu (patinra merah, hitam, kuning, atau kotak putih; dipadukan celana, sarung sampai lutut, dan baju jas *tutu' La'bu*); Flinders tidak mencatat busana | Tafsir |
 | Pobassoo | Keris | Keris bergagang kayu melengkung di sabuk kain | Flinders vol. 2 ("cress"); Wikipedia "Pobasso" (nakhoda lain membawa keris) | Terverifikasi (belati/keris); Tafsir (bentuk) |
@@ -694,6 +722,7 @@ Semua gambar di bawah belum dilihat dari sesi ini; Rafi perlu membuka dan memili
 | --- | --- | --- | --- |
 | v1 | 2026-11-08 | Konsep awal | - |
 | v1.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
+| v1.2 | 2026-12-24 | Pemutakhiran ke aturan skill Desember 2026: judul kartu pendek dan Keterangan judul; baris Foto rujukan untuk Pobassoo; latar dan Avoid hanya memuat unsur yang relevan dengan adegannya; deskripsi tokoh dan adegan yang berisiko ditolak generator atau tidak cocok dengan rujukan disesuaikan; caption diringkas; gerak klip untuk adegan 1, 14, 16. Narasi tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 

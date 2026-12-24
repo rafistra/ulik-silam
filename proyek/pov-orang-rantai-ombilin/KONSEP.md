@@ -4,9 +4,9 @@
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | POV: Kamu Orang Rantai di Tambang Ombilin |
+| Judul | Nama yang Diganti Nomor |
 | Slug | pov-orang-rantai-ombilin |
-| Versi | v1.1, 2026-12-13 (v1.1: prompt tanpa bingkai putih) |
+| Versi | v1.2, 2026-12-24 (v1.2: pemutakhiran ke aturan skill Desember 2026) |
 | Lapisan | Sejarah |
 | Latar | Sawahlunto, Sumatra Barat |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -93,7 +93,7 @@ Garis batas durasi: narasi selesai ±2:45, ditambah ±5 detik elemen merek (pemb
 | --- | --- | --- | --- | --- | --- |
 | 7 | 1:05–1:14 | A. Subuh di mulut lubang tambang baru berbingkai kayu. Tangan kanan "kamu" mengangkat pelita kaleng, tangan kiri memanggul belincong; terowongan menurun gelap di antara tiang penyangga kayu, rel sempit di lantai. | [tense] Lubang itu baru digali tahun ini, dan kamu yang akan memperdalamnya. [calm] Di bawah bukit, siang dan malam sama gelapnya. | - | Tetes air, langkah bertelanjang kaki, rantai berdenting. |
 | 8 | 1:14–1:23 | A. Di muka lapisan batu bara jauh di dalam lubang. Kedua tangan "kamu" mengayun belincong; di bawah, kaki telanjang bercincin besi dan berantai di genangan air hitam; napi lain menyekop batu bara ke lori. | [serious] Kamu bekerja hanya bercawat, rantai berdenting di kaki. [serious] Delapan jam menggali, lalu regu lain menggantikan, tanpa henti. | - | Belincong menghantam batu bara, tetes air, rantai. |
-| 9 | 1:23–1:31 | B. Dekat mulut lubang. Soero (wajah rekaan), mandor Jawa berikat kepala nila polos dan berjaket lurik, mengangkat pelita dan mengetuk tiang penyangga; dua napi muda menunggu, satu menatapnya penuh percaya. | [calm] Mandormu orang Jawa bernama Soero. [calm] Tegas, pekerja keras, dan disegani. [curious] Banyak orang rantai mencari perlindungannya. | - | Ketukan buku jari di kayu, gema terowongan. |
+| 9 | 1:23–1:31 | B. Dekat mulut lubang. Soero (wajah rekaan), mandor Jawa berikat kepala nila polos dan berjaket lurik, mengangkat pelita dan mengetuk tiang penyangga; dua napi muda menunggu, satu menatapnya penuh percaya. | [calm] Mandormu orang Jawa bernama Suro. [calm] Tegas, pekerja keras, dan disegani. [curious] Banyak orang rantai mencari perlindungannya. | - | Ketukan buku jari di kayu, gema terowongan. |
 | 10 | 1:31–1:43 | A. Mendorong lori kayu penuh batu bara ke mulut lubang yang terang. Di mulut lubang, pengawas Eropa bertopi gabus mencatat; penjaga memegang rotan terkulai, menatap napi yang tertinggal. Tidak ada pukulan yang digambar. | [tense] Kamu mendorong lori batu bara ke mulut lubang. [serious] Yang lambat menerima rotan. [whispers] Malam itu, teman di sampingmu tak tidur... dia menghitung jalan keluar. | - | Roda lori berdecit di rel, napas tertahan. |
 
 ### Babak 4: Jalan keluar
@@ -109,7 +109,7 @@ Garis batas durasi: narasi selesai ±2:45, ditambah ±5 detik elemen merek (pemb
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 14 | 2:13–2:23 | A. Apel pagi di lapangan tangsi. Pejabat Eropa membacakan nomor dari daftar; Daeng Mile melangkah keluar barisan dan menoleh, menatap lurus ke "kamu" untuk terakhir kali; pikulan dan beban terikat tali menunggu di samping gerobak. Tangan "kamu" menekan paha, gemetar. | [tense] Bulan Mei, nomor-nomor dipanggil di lapangan tangsi. [serious] Yang terpilih dikirim ke Aceh, memikul beban perang. [sad] Nomor Daeng Mile disebut. [sad] Nomormu tidak. | Mei 1898. | Pembacaan nomor dalam bahasa Belanda samar, angin. |
-| 15 | 2:23–2:33 | B. **Epilog** Masa kini, sore. Mulut lubang tambang tua yang dipugar, berbingkai kayu, tangga batu menurun ke cahaya hangat; lori tua dengan seutas rantai berkarat sebagai pajangan. Tanpa orang. | [calm] Tahun 1932, lubang itu ditutup karena rembesan air. [calm] Kini namanya Lubang Mbah Soero, dan kota tambang ini Warisan Dunia. | Tahun 1932. / Sawahlunto, hari ini. | Angin sore, burung, tetes air dari dalam lubang. |
+| 15 | 2:23–2:33 | B. **Epilog** Masa kini, sore. Mulut lubang tambang tua yang dipugar, berbingkai kayu, tangga batu menurun ke cahaya hangat; lori tua dengan seutas rantai berkarat sebagai pajangan. Tanpa orang. | [calm] Tahun 1932, lubang itu ditutup karena rembesan air. [calm] Kini namanya Lubang Mbah Suro, dan kota tambang ini Warisan Dunia. | Tahun 1932. / Sawahlunto, hari ini. | Angin sore, burung, tetes air dari dalam lubang. |
 | 16 | 2:33–2:45 | B. **Epilog** Senja di pemakaman tua di lereng bukit. Barisan nisan batu kecil berlumut, masing-masing hanya berukir nomor yang aus; satu pelita kecil menyala di kaki satu nisan. Tanpa orang. | [sad] Nama mandor itu dikenang. [calm] Tapi di pemakaman orang rantai, banyak nisan hanya bertuliskan nomor. [whispers] Nama Daeng Mile... hanya kamu yang pernah mendengarnya. | - | Jangkrik, angin di rumput; musik menutup. |
 
 ## Prompt ilustrasi untuk Gemini
@@ -124,7 +124,7 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Orang Rantai` 
 Character reference sheet of Orang Rantai.
 Orang Rantai, a fictional Javanese convict laborer, about 28 years old, sent from Glodok prison in Batavia to the Ombilin coal mines at Sawahlunto, West Sumatra, in 1898. Lean, sinewy build of medium height, warm medium-brown skin, angular oval face with hollow cheeks, dark brown deep-set eyes, thick straight eyebrows, broad nose, chapped lips, a thin moustache and patchy stubble, black hair cropped very short close to the scalp. A coarse, plain, faded indigo-blue cotton collarless shirt with short sleeves and knee-length plain undyed grey-brown cotton trousers; underground he strips to a plain off-white cotton loincloth. Barefoot. Heavy hand-forged iron rings around both ankles joined by a short iron chain. A small row of dark blue tattooed numeral-like marks on the inside of the left forearm. No jewelry. Moves with careful, shortened steps because of the ankle chain; watchful eyes, shoulders slightly drawn in.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter portrait of the face, one detail panel of the iron ankle rings and chain, the indigo shirt fabric and the tattooed marks on the forearm, and one first-person panel showing only his two hands and forearms from his own point of view, raised at chest height and holding a short-handled iron pick: Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin, lean sinewy forearms with raised veins, calloused palms, short cracked nails, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, short sleeves of a coarse faded indigo-blue cotton shirt ending just above the elbows, no rings, bracelets or other tattoos.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1890s Netherlands Indies convict laborer: plain coarse cotton work clothes, close-cropped hair, barefoot, hand-forged iron ankle rings.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate 1890s Netherlands Indies convict laborer: plain coarse cotton work clothes, close-cropped hair, barefoot, hand-forged iron ankle rings.
 Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, batik motifs of any kind, Javanese court dress, blangkon, shoes, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
@@ -137,7 +137,7 @@ Aspect ratio: 9:16
 Character reference sheet of Daeng Mile.
 Daeng Mile, a fictional Makassarese convict laborer, about 35 years old, sent from a prison in Makassar to the Ombilin coal mines at Sawahlunto, West Sumatra, in 1898. Short, stocky and broad-shouldered, dark brown skin, square face with a strong jaw, flattened nose, narrow intense dark eyes under heavy brows, a short pale scar through the right eyebrow, a sparse black beard, black hair cropped very short. A coarse, plain, faded dark-grey cotton collarless shirt with short sleeves, torn at the left shoulder, and knee-length plain undyed cotton trousers rolled to the knee; underground a plain grey loincloth. Barefoot, with heavy iron ankle rings joined by a short chain. A small row of dark tattooed numeral-like marks on the inside of the left forearm. No jewelry. Coiled, restless energy, jaw often clenched, eyes always drifting toward doors and the treeline.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter portrait of the face, and one detail panel of the torn dark-grey shirt, the eyebrow scar and the iron ankle rings.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1890s Netherlands Indies convict laborer: plain coarse cotton work clothes, close-cropped hair, barefoot, hand-forged iron ankle rings.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate 1890s Netherlands Indies convict laborer: plain coarse cotton work clothes, close-cropped hair, barefoot, hand-forged iron ankle rings.
 Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, batik motifs of any kind, songkok or ceremonial Bugis-Makassar dress, keris or badik, shoes, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
@@ -153,11 +153,19 @@ The viewer is Orang Rantai: the hands and forearms in the foreground match the f
 Medium shot at chest height, a narrow arched stone corridor inside a colonial prison before dawn, the high vaulted ceiling lost in darkness, one oil lantern hanging from an iron hook.
 First-person point of view. Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin, lean sinewy forearms with raised veins, calloused palms, short cracked nails, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, short sleeves of a coarse faded indigo-blue cotton shirt ending just above the elbows, no rings, bracelets or other tattoos. Both wrists are locked in heavy hand-forged iron cuffs joined by a short chain; the hands are raised at chest height, the right hand gripping the cold chain to stop it clanking, the left hand clenched into a fist.
 Ahead, a line of convicts with close-cropped hair, in plain undyed grey and brown cotton shirts, shuffles toward a heavy iron-strapped timber gate, chains between their ankles dragging on the stone; the nearest, a thin grey-haired man, glances back over his shoulder at the chain, mouth pressed tight. A guard in a plain dark-blue drill jacket and dark headcloth holds the gate half open, his face in shadow. They are different people from Orang Rantai, with no indigo shirt.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dim slate-grey and rust-iron palette with deep shadows and a single amber oil-lantern glow, turning to hazy pale daylight over coal-black heaps at the harbour, historically accurate 1898 Netherlands Indies colonial prison: thick lime-plastered walls, heavy timber doors with iron straps, iron-barred gates.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dim slate-grey and rust-iron palette with deep shadows and a single amber oil-lantern glow, historically accurate 1898 Netherlands Indies colonial prison: thick lime-plastered walls, heavy timber doors with iron straps, iron-barred gates.
+Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 1:** hook: barisan orang rantai. Durasi: adegan ±10,5 dtk, klip 8 dtk; frame terakhir ditahan ±2,5 dtk.
+
+```
+The oil lantern sways on its hook and shadows move along the vault, the short chain trembles between the hands. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 2 (0:08–0:20):** Kamu satu dari ribuan narapidana yang dikirim ke tambang Ombilin. Namamu diganti nomor, dirajah di lenganmu. Leher, tangan, dan kakimu dirantai sebelum naik kapal.
@@ -167,8 +175,8 @@ Same character as the Orang Rantai reference image.
 Medium-wide shot from a low angle, inside the dim cargo hold of a steamship at sea, a square hatch high above letting in a shaft of grey daylight.
 Orang Rantai sits on the plank floor, seen in three-quarter view from behind, head bowed, his left hand resting palm up on his knee so the tattooed marks on his forearm catch the light, his right hand touching the iron collar at his neck; shoulders hunched, jaw tight. A heavy chain runs from his iron collar to the collars of the men beside him and through an iron ring bolted to the hull, swaying with the ship.
 Around him other convicts sit packed close: an old man with white stubble asleep against a crate, a boyish young man staring up at the hatch with wide frightened eyes, a broad man rubbing his chained wrists. They are different people from Orang Rantai, with no indigo shirt.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dim slate-grey and rust-iron palette with deep shadows and a single amber oil-lantern glow, turning to hazy pale daylight over coal-black heaps at the harbour, historically accurate 1890s steamship cargo hold with riveted iron hull plates and heavy timber beams.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dim timber-brown and rust-iron palette with deep shadows and one shaft of grey daylight, historically accurate 1890s steamship cargo hold with riveted iron hull plates and heavy timber beams.
+Avoid parang batik pattern, orange jumpsuits, ball-and-chain, modern hard hats, carbide lamps, high-visibility vests, steel mine arches, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -181,8 +189,8 @@ The viewer is Orang Rantai: the hands and forearms in the foreground match the f
 Medium-wide shot at standing eye level on a stone-and-timber quay in hazy daylight, a wide pale sky above the masts and funnels.
 First-person point of view. Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin, lean sinewy forearms with raised veins, calloused palms, short cracked nails, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, short sleeves of a coarse faded indigo-blue cotton shirt ending just above the elbows, no rings, bracelets or other tattoos. The wrists are still locked in the same iron cuffs; the left hand holds the slack chain, the right hand is raised halfway against the glare.
 Ahead, huge black heaps of coal rise beside the quay; lines of coolies in faded plain sarongs and headcloths carry coal in bamboo baskets on shoulder poles up a plank to a steamship with a tall black funnel. A thin coolie pauses mid-step, wiping sweat, looking toward the line of chained convicts with a flicker of pity. They are different people from Orang Rantai, with no indigo shirt.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dim slate-grey and rust-iron palette with deep shadows and a single amber oil-lantern glow, turning to hazy pale daylight over coal-black heaps at the harbour, historically accurate 1890s Emmahaven harbour near Padang: stone-and-timber quay, steamships with tall black funnels, heaps of coal, coolies with bamboo carrying baskets.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, large modern cranes, container ships, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, hazy pale daylight over coal-black heaps, slate grey and timber brown, historically accurate 1890s Emmahaven harbour near Padang: stone-and-timber quay, steamships with tall black funnels, heaps of coal, coolies with bamboo carrying baskets.
+Avoid parang batik pattern, orange jumpsuits, ball-and-chain, modern hard hats, carbide lamps, high-visibility vests, steel mine arches, large modern cranes, container ships, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -197,8 +205,8 @@ The viewer is Orang Rantai: the hands and forearms in the foreground match the f
 Medium-wide shot at chest height from inside a low open wooden freight wagon climbing a steep gorge, misty jungle cliffs and a white waterfall rising high above.
 First-person point of view. Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin, lean sinewy forearms with raised veins, calloused palms, short cracked nails, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, short sleeves of a coarse faded indigo-blue cotton shirt ending just above the elbows, no rings, bracelets or other tattoos. Both cuffed hands grip the rough wooden side board of the wagon, knuckles pale, as the wagon jolts.
 Ahead, a small black rack tank locomotive with a tall chimney labours up the slope in a plume of white steam, a ladder-like rack rail running between the two running rails. In the wagon ahead, chained convicts crouch low; one young man stares down into the gorge, eyes wide. A guard in a plain dark-blue drill jacket sits on the wagon edge with an old carbine across his knees, eyes on the convicts. They are different people from Orang Rantai, with no indigo shirt.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, misty jungle green and steam white in the gorge, warm ochre dusk over the valley, and one amber oil-lamp glow inside the barracks with deep shadows, historically accurate 1890s West Sumatra state railway rack section in the Anai gorge: narrow-gauge track with a central ladder-type Riggenbach rack rail, a small Esslingen 0-4-2 rack tank locomotive, low wooden open freight wagons.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, large modern diesel locomotives, passenger coaches with glass windows, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, misty jungle green, wet rock grey and steam white, historically accurate 1890s West Sumatra state railway rack section in the Anai gorge: narrow-gauge track with a central ladder-type Riggenbach rack rail, a small Esslingen 0-4-2 rack tank locomotive, low wooden open freight wagons.
+Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, large modern diesel locomotives, passenger coaches with glass windows, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -211,8 +219,8 @@ Same character as the Orang Rantai reference image.
 Wide shot from a high angle at dusk, looking down into a narrow valley ringed by steep forested hills, a wide ochre sky above.
 In the foreground Orang Rantai, seen from behind and slightly to the side, walks with shortened steps in a line of chained convicts down a muddy path, his head turned toward the valley, brows drawn together, lips parted.
 Below lies a small mining town: timber and whitewashed company buildings with zinc and thatch roofs, rail sidings with small coal tubs, smoke rising from a boiler-house chimney, and dark adit mouths cut into the hillside. At the path's edge a stocky middle-aged guard in a plain dark-blue drill jacket reads from a paper list without looking up. They are different people from Orang Rantai, with no indigo shirt.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, misty jungle green and steam white in the gorge, warm ochre dusk over the valley, and one amber oil-lamp glow inside the barracks with deep shadows, historically accurate 1898 Sawahlunto coal-mining town in a narrow valley: timber and whitewashed company buildings with zinc and thatch roofs, rail sidings with small coal tubs, steep forested hills.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, modern houses, asphalt roads, electric power lines, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm ochre dusk over a dark green valley, historically accurate 1898 Sawahlunto coal-mining town in a narrow valley: timber and whitewashed company buildings with zinc and thatch roofs, rail sidings with small coal tubs, steep forested hills.
+Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, modern houses, asphalt roads, electric power lines, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -227,8 +235,8 @@ Medium shot at seated eye level inside a long dark timber barrack at night, a lo
 First-person point of view. Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin, lean sinewy forearms with raised veins, calloused palms, short cracked nails, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, short sleeves of a coarse faded indigo-blue cotton shirt ending just above the elbows, no rings, bracelets or other tattoos. The wrists are locked in iron cuffs again; both hands rest on the viewer's knees, the right thumb rubbing the raw skin beside the cuff.
 Along a raised plank sleeping platform, convicts lie shoulder to shoulder, their ankle chains looped around a long iron bar along the platform edge. Next to the viewer Daeng Mile lies on his side, awake, eyes open and fixed on the barrack door, jaw clenched.
 Beyond him lie men of different ages: a lanky young man murmuring to himself, a heavy older man glaring at his neighbour over a tin rice bowl, a thin man curled with his back turned. They are different people from Orang Rantai and Daeng Mile, with no indigo shirt, no torn dark-grey shirt and no eyebrow scar.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, misty jungle green and steam white in the gorge, warm ochre dusk over the valley, and one amber oil-lamp glow inside the barracks with deep shadows, historically accurate 1890s convict barracks of the Ombilin mines: a long timber barrack with a raised plank sleeping platform and an iron bar along its edge for securing ankle chains.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, background figures copying Daeng Mile's face or outfit, identical faces, background figures copying Orang Rantai's face or outfit, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark timber-brown palette with deep shadows and one amber oil-lamp glow, historically accurate 1890s convict barracks of the Ombilin mines: a long timber barrack with a raised plank sleeping platform and an iron bar along its edge for securing ankle chains.
+Avoid parang batik pattern, orange jumpsuits, ball-and-chain, modern hard hats, carbide lamps, high-visibility vests, steel mine arches, background figures copying Daeng Mile's face or outfit, identical faces, background figures copying Orang Rantai's face or outfit, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -243,8 +251,8 @@ The viewer is Orang Rantai: the hands and forearms in the foreground match the f
 Medium shot at chest height at the timber-framed mouth of a newly cut coal adit before dawn, the dark hillside and a strip of grey sky above the heavy timber lintel.
 First-person point of view. Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin smeared with black coal dust, lean sinewy forearms with raised veins, calloused palms, short cracked nails rimmed with coal grime, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, bare arms with no sleeves, no rings, bracelets or other tattoos. The right hand holds a small open-flame tin oil lamp out in front, its flame bending in the draught; the left hand grips a short-handled iron pick resting on the shoulder.
 The tunnel slopes down into darkness between rough timber props and cross-beams, narrow rails running along its floor. A wiry older convict with grey stubble ducks under the first beam ahead, looking down into the dark. At the entrance a guard with an old carbine stands half turned away, eyes on the line. They are different people from Orang Rantai, with no indigo shirt.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, coal-black and timber-brown palette with deep shadows and a single small amber oil-lamp flame, pale grey daylight at the tunnel mouth, historically accurate 1898 Ombilin underground coal adit at Sawahlunto: a low tunnel cut into a black coal seam, roof held by rough timber props and cross-beams, narrow-gauge rails for small wooden mine tubs.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, electric lights in the tunnel, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, coal-black and timber-brown palette before dawn with deep blue shadows, historically accurate 1898 Ombilin underground coal adit at Sawahlunto: a low tunnel cut into a black coal seam, roof held by rough timber props and cross-beams, narrow-gauge rails for small wooden mine tubs.
+Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, electric lights in the tunnel, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -257,21 +265,21 @@ The viewer is Orang Rantai: the hands and forearms in the foreground match the f
 Close-medium shot looking slightly downward at a black coal face deep inside the adit, timber props on either side and the low black roof just above.
 First-person point of view. Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin smeared with black coal dust, lean sinewy forearms with raised veins, calloused palms, short cracked nails rimmed with coal grime, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, bare arms with no sleeves, no rings, bracelets or other tattoos. Both hands swing a short-handled iron pick into the glittering black seam mid-strike, chips of coal flying; below, the viewer's own bare feet stand in black water, heavy iron ankle rings and a short chain resting on the wet floor.
 A small tin oil lamp wedged into a crack in a timber prop throws the only light. Beside the coal face another convict in a grey loincloth shovels coal into a small wooden tub, sweat streaking the coal dust on his back, eyes on his shovel. He is a different person from Orang Rantai, older and heavier.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, coal-black and timber-brown palette with deep shadows and a single small amber oil-lamp flame, pale grey daylight at the tunnel mouth, historically accurate 1898 Ombilin underground coal adit at Sawahlunto: a low tunnel cut into a black coal seam, roof held by rough timber props and cross-beams, narrow-gauge rails for small wooden mine tubs.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, electric lights in the tunnel, pneumatic drills, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, coal-black and timber-brown palette with deep shadows and a single small amber lamp glow, historically accurate 1898 Ombilin underground coal adit at Sawahlunto: a low tunnel cut into a black coal seam, roof held by rough timber props and cross-beams.
+Avoid parang batik pattern, orange jumpsuits, ball-and-chain, modern hard hats, carbide lamps, high-visibility vests, steel mine arches, electric lights in the tunnel, pneumatic drills, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 9 (1:23–1:31):** Mandormu orang Jawa bernama Soero. Tegas, pekerja keras, dan disegani. Banyak orang rantai mencari perlindungannya.
+**Narasi adegan 9 (1:23–1:31):** Mandormu orang Jawa bernama Suro. Tegas, pekerja keras, dan disegani. Banyak orang rantai mencari perlindungannya.
 
 ```
 Medium shot at eye level inside the adit near its mouth, pale daylight behind and the low timber-propped roof above.
 A Javanese foreman in his late thirties, lean and upright, with a firm square jaw and a neat moustache, wears a plain dark-indigo headcloth tied in a simple knot, a collarless faded brown lurik jacket woven with thin vertical stripes, and a plain dark sarong hitched up over short trousers; he is shown from the knees up. He raises a small oil lamp to a timber prop and taps it with his knuckles, testing it; brows level, eyes narrowed in concentration, mouth set firm but not cruel.
 Two young convicts in loincloths wait beside him, one looking up at him with quiet trust, the other glancing warily at the prop. They are different people from Orang Rantai, with no indigo shirt.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, coal-black and timber-brown palette with deep shadows and a single small amber oil-lamp flame, pale grey daylight at the tunnel mouth, historically accurate 1898 Ombilin underground coal adit at Sawahlunto: a low tunnel cut into a black coal seam, roof held by rough timber props and cross-beams, narrow-gauge rails for small wooden mine tubs.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, batik of any kind, Javanese court headdress, a whip or rattan cane in the foreman's hands, jewelry, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, coal-black and timber-brown palette with pale daylight at the tunnel mouth, historically accurate 1898 Ombilin underground coal adit at Sawahlunto: roof held by rough timber props and cross-beams.
+Avoid parang batik pattern, orange jumpsuits, ball-and-chain, modern hard hats, carbide lamps, high-visibility vests, steel mine arches, batik of any kind, Javanese court headdress, a whip or rattan cane in the foreman's hands, jewelry, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -284,8 +292,8 @@ The viewer is Orang Rantai: the hands and forearms in the foreground match the f
 Medium shot at chest height near the mouth of the adit, bright grey daylight flooding the end of the tunnel ahead, the timber roof beams above.
 First-person point of view. Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin smeared with black coal dust, lean sinewy forearms with raised veins, calloused palms, short cracked nails rimmed with coal grime, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, bare arms with no sleeves, no rings, bracelets or other tattoos. Both hands push hard against the iron-rimmed back edge of a small wooden mine tub heaped with coal, the body leaning forward, the left hand slipping on the coal-dusted wood.
 At the tunnel mouth a European overseer in a white drill suit and pith helmet stands with a notebook, glancing at the tubs, while a stocky guard in a plain dark-blue drill jacket holds a long rattan cane lowered at his side and stares at a struggling convict pushing the tub ahead, who looks back fearfully over his shoulder. They are different people from Orang Rantai, with no indigo shirt.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, coal-black and timber-brown palette with deep shadows and a single small amber oil-lamp flame, pale grey daylight at the tunnel mouth, historically accurate 1898 Ombilin underground coal adit at Sawahlunto: a low tunnel cut into a black coal seam, roof held by rough timber props and cross-beams, narrow-gauge rails for small wooden mine tubs.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, anyone being struck, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, coal-black and timber-brown palette with bright grey daylight at the end of the tunnel, historically accurate 1898 Ombilin underground coal adit at Sawahlunto: a low tunnel cut into a black coal seam, roof held by rough timber props and cross-beams, narrow-gauge rails for small wooden mine tubs.
+Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, anyone being struck, background figures copying Orang Rantai's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -301,8 +309,8 @@ The viewer is Orang Rantai: the hands and forearms in the foreground match the f
 Close-medium shot at lying eye level on the raised plank platform of the dark barrack at night, rafters and darkness above, one small oil lamp far down the barrack.
 First-person point of view. Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin smeared with black coal dust, lean sinewy forearms with raised veins, calloused palms, short cracked nails rimmed with coal grime, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, bare arms with no sleeves, no rings, bracelets or other tattoos. Iron cuffs joined by a short chain lock both wrists; the left hand lies on the plank between them, fingers curled, and the right hand presses flat against the chest.
 Daeng Mile lies on his side facing the viewer, propped on one elbow, leaning close and whispering, lips barely moving, eyes looking straight at the viewer, brows raised in a silent question, the lamp catching the scar through his eyebrow. Behind him a sleeper turns over, unaware. That sleeper is a different person from Orang Rantai and Daeng Mile, older and bald.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep indigo dusk and dark forest green with one amber lamp glow, the silent morning in cold pale grey, historically accurate 1890s convict barracks of the Ombilin mines: a long timber barrack with a raised plank sleeping platform and an iron bar along its edge for securing ankle chains.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, background figures copying Orang Rantai's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, near-black timber palette with one amber oil-lamp glow, historically accurate 1890s convict barracks of the Ombilin mines: a long timber barrack with a raised plank sleeping platform and an iron bar along its edge for securing ankle chains.
+Avoid parang batik pattern, orange jumpsuits, ball-and-chain, gore, blood, visible wounds, background figures copying Orang Rantai's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -316,8 +324,8 @@ Same character as the Daeng Mile reference image.
 Medium-wide shot from just behind Orang Rantai in the mine yard at dusk during the shift change, a deep indigo sky above the black treeline.
 Orang Rantai stands in a line of convicts beside a loaded coal tub, seen from behind, his head turned sharply to the left, body frozen mid-breath. At the far left, at the edge of the lamplight, Daeng Mile slips between two coal tubs toward the dark forest, crouching low mid-stride, holding his ankle chain up in one fist to silence it, glancing back once toward Orang Rantai.
 Near the adit mouth two guards in plain dark-blue drill jackets argue over a lamp, turned away. The other convicts in the line stare at the ground. They are different people from Orang Rantai and Daeng Mile, with no indigo shirt, no torn dark-grey shirt and no eyebrow scar.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep indigo dusk and dark forest green with one amber lamp glow, the silent morning in cold pale grey, historically accurate 1898 Sawahlunto coal-mining town in a narrow valley: timber and whitewashed company buildings with zinc and thatch roofs, rail sidings with small coal tubs, steep forested hills.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, background figures copying Daeng Mile's face or outfit, identical faces, background figures copying Orang Rantai's face or outfit, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep indigo dusk, dark forest green and muted earth brown, historically accurate 1898 Sawahlunto coal-mining town in a narrow valley: timber and whitewashed company buildings with zinc and thatch roofs, rail sidings with small coal tubs, steep forested hills.
+Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, background figures copying Daeng Mile's face or outfit, identical faces, background figures copying Orang Rantai's face or outfit, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -331,11 +339,19 @@ The viewer is Orang Rantai: the hands and forearms in the foreground match the f
 Medium shot at standing eye level in the bare dirt yard between barracks, pale cold morning light, a grey sky above the zinc roofs.
 First-person point of view. Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin smeared with black coal dust, lean sinewy forearms with raised veins, calloused palms, short cracked nails rimmed with coal grime, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, bare arms with no sleeves, no rings, bracelets or other tattoos. Both hands hang at the viewer's sides, the left fingers twisting the edge of the loincloth, the right hand clenched; the head is lowered, so the viewer's own chained bare feet show at the bottom of the view.
 Two guards in plain dark-blue drill jackets lead Daeng Mile across the yard by the arms; he walks with his back to the viewer, shoulders slumped, head bowed, his torn dark-grey shirt hanging loose over his back, mud on his legs. No wounds are shown. The other convicts in the yard look away. They are different people from Orang Rantai and Daeng Mile, with no indigo shirt, no torn dark-grey shirt and no eyebrow scar.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep indigo dusk and dark forest green with one amber lamp glow, the silent morning in cold pale grey, historically accurate 1890s convict barracks of the Ombilin mines: a long timber barrack with a raised plank sleeping platform and an iron bar along its edge for securing ankle chains.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, background figures copying Daeng Mile's face or outfit, identical faces, background figures copying Orang Rantai's face or outfit, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, cold pale grey morning palette with rust iron and weathered timber, historically accurate 1890s convict barracks of the Ombilin mines: a long timber barrack with a raised plank sleeping platform and an iron bar along its edge for securing ankle chains.
+Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, background figures copying Daeng Mile's face or outfit, identical faces, background figures copying Orang Rantai's face or outfit, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 13:** momen hening: pelarian yang kembali. Durasi: adegan ±10 dtk, klip 8 dtk; frame terakhir ditahan ±2 dtk.
+
+```
+Cold mist drifts over the yard; the fingers of the left hand twist the edge of the cloth. Static camera.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ### Babak 5: Nomor yang dipanggil
@@ -348,20 +364,20 @@ The viewer is Orang Rantai: the hands and forearms in the foreground match the f
 Medium-wide shot at standing eye level in a dusty barracks yard in harsh morning light, a wide white sky above the barrack roofs.
 First-person point of view. Hands and forearms of a Javanese man in his late twenties: warm medium-brown skin smeared with black coal dust, lean sinewy forearms with raised veins, calloused palms, short cracked nails rimmed with coal grime, a small row of dark blue tattooed numeral-like marks on the inside of the left forearm, bare arms with no sleeves, no rings, bracelets or other tattoos. Both hands are pressed flat against the viewer's thighs while standing in the ranks, the left hand trembling, the tattooed marks on the forearm visible.
 In front of the rows a European official in a white drill suit and pith helmet reads numbers from a paper list, mouth open mid-word, eyes on the paper. Daeng Mile steps out of the row ahead and turns his head back to look straight at the viewer one last time, eyes steady, mouth pressed into a grim line. Behind the official, bundles of carrying poles and rope-bound loads wait beside a cart. The other convicts stare ahead stiffly, one swallowing hard. They are different people from Orang Rantai and Daeng Mile, with no indigo shirt, no torn dark-grey shirt and no eyebrow scar.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, harsh pale morning light over a dusty barracks yard; the epilogue in soft amber dusk with deep shadows and one warm lamp, historically accurate 1890s convict barracks of the Ombilin mines: a long timber barrack with a raised plank sleeping platform and an iron bar along its edge for securing ankle chains, with a European official in 1890s white tropical drill.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, military uniforms on the convicts, legible text on the list, background figures copying Daeng Mile's face or outfit, identical faces, background figures copying Orang Rantai's face or outfit, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, harsh pale morning light over a dusty ochre barracks yard, historically accurate 1890s convict barracks of the Ombilin mines: a long timber barrack with a raised plank sleeping platform and an iron bar along its edge for securing ankle chains, with a European official in 1890s white tropical drill.
+Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, military uniforms on the convicts, legible text on the list, background figures copying Daeng Mile's face or outfit, identical faces, background figures copying Orang Rantai's face or outfit, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 15 (2:23–2:33):** Tahun 1932, lubang itu ditutup karena rembesan air. Kini namanya Lubang Mbah Soero, dan kota tambang ini Warisan Dunia.
+**Narasi adegan 15 (2:23–2:33):** Tahun 1932, lubang itu ditutup karena rembesan air. Kini namanya Lubang Mbah Suro, dan kota tambang ini Warisan Dunia.
 
 ```
 Medium-wide shot at eye level, present-day Sawahlunto in late afternoon, a wide warm sky above a steep green hillside.
 The restored entrance of an old coal tunnel: a low opening framed by heavy dark timber, a short stone stairway leading down into soft warm light, a small roofed wooden shelter beside it, and an old iron-rimmed wooden mine tub on a short piece of rail set out as a display. A rusted length of chain lies coiled on the tub. No people.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, harsh pale morning light over a dusty barracks yard; the epilogue in soft amber dusk with deep shadows and one warm lamp, a present-day heritage mine site in a small West Sumatra town with tropical trees and a tiled path.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, readable signs, logos, tourists in hard hats, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm late-afternoon palette of amber, tropical green and weathered stone, a present-day heritage mine site in a small West Sumatra town with tropical trees and a tiled path.
+Avoid parang batik pattern, orange jumpsuits, ball-and-chain, modern hard hats, carbide lamps, high-visibility vests, steel mine arches, readable signs, logos, tourists in hard hats, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -372,11 +388,19 @@ Aspect ratio: 9:16
 ```
 Medium shot at low eye level in an old hillside cemetery at dusk, a deepening amber sky above frangipani trees.
 Rows of small, weathered, moss-stained stone grave markers lean in tall grass; each bears only a short carved number, worn and illegible. In the foreground one marker stands slightly apart, a single small oil lamp at its foot, its flame steady. No people.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, harsh pale morning light over a dusty barracks yard; the epilogue in soft amber dusk with deep shadows and one warm lamp, a present-day old cemetery on a hillside in Sawahlunto, West Sumatra.
-Avoid parang batik pattern, striped prison uniforms, orange jumpsuits, ball-and-chain, modern hard hats, helmet lamps, carbide lamps, high-visibility vests, steel mine arches, conveyor belts, the E10 'Mak Itam' locomotive, Japanese army uniforms, WWII uniforms, gore, blood, visible wounds, legible numbers, large crosses, angel statues, marble mausoleums, legible numbers or text, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, soft amber dusk palette with moss green, grey stone and one small warm lamp, a present-day old cemetery on a hillside in Sawahlunto, West Sumatra.
+Avoid parang batik pattern, gore, blood, visible wounds, legible numbers, large crosses, angel statues, marble mausoleums, legible numbers or text, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 16:** penutup: nisan bernomor. Durasi: adegan ±15,5 dtk, klip 8 dtk; frame terakhir ditahan ±7,5 dtk.
+
+```
+The small lamp flame flickers, tall grass sways in the evening wind. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ## Panduan narasi dan audio
@@ -430,12 +454,12 @@ Karakter: 527
 
 [serious] Kamu bekerja hanya bercawat, rantai berdenting di kaki. [serious] Delapan jam menggali, lalu regu lain menggantikan, tanpa henti....
 
-[calm] Mandormu orang Jawa bernama Soero. [calm] Tegas, pekerja keras, dan disegani. [curious] Banyak orang rantai mencari perlindungannya....
+[calm] Mandormu orang Jawa bernama Suro. [calm] Tegas, pekerja keras, dan disegani. [curious] Banyak orang rantai mencari perlindungannya....
 
 [tense] Kamu mendorong lori batu bara ke mulut lubang. [serious] Yang lambat menerima rotan. [whispers] Malam itu, teman di sampingmu tak tidur... dia menghitung jalan keluar....
 ```
 
-Karakter: 601
+Karakter: 600
 
 **Babak 4: Jalan keluar**
 
@@ -454,12 +478,12 @@ Karakter: 473
 ```
 [tense] Bulan Mei, nomor-nomor dipanggil di lapangan tangsi. [serious] Yang terpilih dikirim ke Aceh, memikul beban perang. [sad] Nomor Daeng Mile disebut. [sad] Nomormu tidak....
 
-[calm] Tahun 1932, lubang itu ditutup karena rembesan air. [calm] Kini namanya Lubang Mbah Soero, dan kota tambang ini Warisan Dunia....
+[calm] Tahun 1932, lubang itu ditutup karena rembesan air. [calm] Kini namanya Lubang Mbah Suro, dan kota tambang ini Warisan Dunia....
 
 [sad] Nama mandor itu dikenang. [calm] Tapi di pemakaman orang rantai, banyak nisan hanya bertuliskan nomor. [whispers] Nama Daeng Mile... hanya kamu yang pernah mendengarnya....
 ```
 
-Karakter: 497
+Karakter: 496
 
 ### Musik (Suno)
 
@@ -516,6 +540,10 @@ Bunyi yang sulit: derak roda gigi pada rel bergigi (4) jarang ada di pustaka; ca
 **Adegan hening:** 13
 
 ### Teks dan subtitle
+
+**Keterangan judul:** Sawahlunto, 1898
+
+**Ejaan di subtitle:** Suro → Soero
 
 Teks layar penanda: adegan 1 `Penjara Glodok, Batavia. 1898.`, adegan 3 `Emmahaven, Padang.`, adegan 4 `Lembah Anai.`, adegan 5 `Sawahlunto.`, adegan 14 `Mei 1898.`, adegan 15 `Tahun 1932.` lalu `Sawahlunto, hari ini.`. Kata kunci subtitle yang bisa ditebalkan: terantai, nomor, tangsi, lubang, rotan, lari, Aceh, Mbah Soero, nisan.
 
@@ -685,6 +713,7 @@ Saran referensi: foto KITLV dari Leiden Digital Collections berlisensi CC BY 4.0
 | --- | --- | --- | --- |
 | v1 | 2026-11-07 | Konsep awal | - |
 | v1.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
+| v1.2 | 2026-12-24 | Pemutakhiran ke aturan skill Desember 2026: judul kartu pendek dan Keterangan judul; palet per adegan; latar dan Avoid hanya memuat unsur yang relevan dengan adegannya; nama berejaan lama di narasi ditulis sesuai cara bacanya, dengan Ejaan di subtitle; gerak klip untuk adegan 1, 13, 16. Isi narasi tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 

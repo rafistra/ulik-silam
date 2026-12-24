@@ -4,9 +4,9 @@
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | POV: Kamu Awak Kapal Macan Tutul di Laut Aru |
+| Judul | Malam di Laut Aru |
 | Slug | pov-awak-macan-tutul-laut-aru |
-| Versi | v1.1, 2026-12-13 (v1.1: prompt tanpa bingkai putih) |
+| Versi | v1.2, 2026-12-24 (v1.2: pemutakhiran ke aturan skill Desember 2026) |
 | Lapisan | Sejarah |
 | Latar | Laut Aru, Irian Barat |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -130,7 +130,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Kelasi Macan Tutul
 Character reference sheet of Kelasi Macan Tutul.
 Kelasi Macan Tutul, a fictional young Indonesian Navy (ALRI) able seaman, about 20 years old, ammunition loader on the bow 40 mm gun of the fast attack boat RI Matjan Tutul in January 1962. Lean, wiry build of medium height, warm medium-brown skin, oval youthful face with a soft jaw, dark brown wide-set eyes, straight thick eyebrows, broad nose, full lips, clean-shaven, short black hair in a neat military crew cut. A faded khaki cotton navy work shirt with short sleeves rolled once above the elbows and two flat buttoned chest pockets, with no insignia, badges or name tapes; matching faded khaki cotton trousers held by a plain dark webbing belt with a plain brass buckle; worn black leather ankle boots. A small pale scar on the left thumb, rope calluses on the palms, no jewelry. Carries a four-round clip of 40 mm gun shells. Quick, alert movements and a habit of glancing up at the bridge, eager but frightened.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter portrait of the face, one detail panel of the khaki shirt pockets, rolled sleeves, webbing belt and the 40 mm shell clip, and one first-person panel showing only his two hands and forearms from his own point of view, raised at chest height and holding the 40 mm shell clip: Hands and forearms of a young Indonesian sailor about twenty years old: warm medium-brown skin, lean sinewy forearms, rope calluses across the palms, short nails with a thin dark line of gun grease, a small pale scar on the left thumb, short sleeves of a faded khaki cotton navy work shirt rolled once above the elbows, no rings, watch or bracelets.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate early-1960s Indonesian Navy enlisted sailor in plain khaki working dress, without modern camouflage.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate early-1960s Indonesian Navy enlisted sailor in plain khaki working dress, without modern camouflage.
 Avoid parang batik pattern, batik or patterned cloth of any kind, modern Indonesian Navy digital or woodland camouflage, modern TNI AL badges and name tapes, orange modern life jackets, modern combat helmets, sunglasses, wristwatches, tattoos, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
@@ -153,13 +153,21 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+**Gerak klip adegan 1:** hook: dek yang terbakar. Durasi: adegan ±10,5 dtk, klip 8 dtk; frame terakhir ditahan ±2,5 dtk.
+
+```
+Flames lean and flicker in the wind, thick smoke streams over the deck, sea spray bursts over the bow; the raised hand trembles slightly. Static camera.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
+```
+
 **Narasi adegan 2 (0:08–0:18):** Tiga kapal cepat berangkat dari Kepulauan Aru: Macan Tutul, Macan Kumbang, dan Harimau. Tujuannya Kaimana, Irian Barat yang dikuasai Belanda.
 
 ```
 Wide shot from a slightly high angle over the sea at dusk, a broad copper and violet sky above low flat islands fringed with dark mangroves and coconut palms.
 Three identical small fast attack boats run in a loose line away from the islands, their bows lifting, long white wakes curving behind them; tiny figures of crew stand on the foredecks, one sailor coiling a rope, another pointing ahead toward the darkening horizon. No faces are visible.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep indigo-black night palette with pale grey steel and the last low copper light of dusk, historically accurate 1962 Lürssen-built Jaguar-class fast attack boats in Indonesian service: 42-metre low sleek round-bilge hulls painted very light grey, sharply raked bows, flat transom sterns, small low enclosed bridges amidships with short low masts and small navigation radars, open 40 mm Bofors gun mounts on the foredeck and aft, four large deck torpedo tubes angled slightly outboard, the low mangrove islands of the Aru archipelago.
-Avoid parang batik pattern, modern Indonesian Navy warships, modern missile boats, large warships, legible hull numbers or text on the hull, characters looking at the camera, stiff symmetrical poses, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, modern Indonesian Navy warships, modern missile boats, large warships, legible hull numbers or text on the hull, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -187,7 +195,7 @@ Aspect ratio: 9:16
 Medium shot from behind and slightly to the side, inside a cramped dark bridge of a small fast attack boat at night, black sky and black sea through the forward windows.
 A stocky naval officer in his mid-thirties stands seen from behind and partly in profile, his face in shadow, wearing a khaki officer's shirt with dark shoulder boards and a peaked navy cap with a white top; he leans forward with both elbows braced on the window ledge, raising binoculars toward the dark horizon, shoulders tense. Beside him a leaner officer in a khaki shirt, also a dark silhouette, bends over the chart table and points ahead, while a young helmsman in a white undershirt grips the small wheel, eyes fixed forward. Their faces are not visible.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, black and deep indigo palette lit only by a faint amber glow from the instrument dials, historically accurate 1962 Jaguar-class fast attack boat bridge: a small enclosed steel bridge with rectangular windows, a compact wheel, a chart table and a simple radio handset on a hook.
-Avoid parang batik pattern, visible detailed faces, medals and ribbons on the shirts, modern electronic screens, modern Indonesian Navy uniforms, legible text, characters looking at the camera, stiff symmetrical poses, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, visible detailed faces, medals and ribbons on the shirts, modern electronic screens, modern Indonesian Navy uniforms, legible text, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -213,7 +221,7 @@ Aspect ratio: 9:16
 Wide shot from just above the waterline at night, dark rolling sea and a vast black sky streaked with smoke.
 In the foreground a small light-grey fast attack boat races ahead with flames bursting from its stern and a column of black smoke tilting back; tiny crew figures duck along the deck. Far behind on the horizon, the long dark silhouette of a larger warship flashes orange from its forward gun. In the far distance two other small boats curve away to the side, their white wakes bending in arcs as they turn.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, black sea and sky with orange muzzle flashes and the first stern fire, historically accurate 1962 scene: a Lürssen-built Jaguar-class fast attack boat with a low sleek light-grey hull and small low bridge; on the horizon a long narrow 1940s British-built S-class destroyer in Dutch service, dark grey, with a raked bow, a single raked funnel and single gun mounts fore and aft.
-Avoid parang batik pattern, modern warships, aircraft carriers, missiles, legible hull numbers or text, gore, characters looking at the camera, stiff symmetrical poses, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, modern warships, aircraft carriers, missiles, legible hull numbers or text, gore, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -227,7 +235,7 @@ Aspect ratio: 9:16
 High-angle wide shot from above and behind, a small burning fast attack boat charging across a black sea at night toward a large dark warship.
 The small light-grey boat cuts a tall white bow wave, flames streaming from its stern and a long ribbon of black smoke trailing behind; at its bow gun two tiny sailors lean into their work as the gun flashes. Ahead, the long dark grey warship turns broadside, its single gun mounts flashing orange and a searching beam of light sweeping the water. The sea reflects the fire in long orange streaks.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, red-orange firelight, black sea, yellow muzzle flashes and grey smoke, historically accurate 1962 scene: a Lürssen-built Jaguar-class fast attack boat with a low sleek light-grey round-bilge hull, a small low bridge and open 40 mm gun mounts; a long narrow 1940s British-built S-class destroyer in Dutch service, dark grey, raked bow, single raked funnel, single 120 mm guns behind flat shields fore and aft, a lattice mast with radar and a raised flat helicopter platform amidships.
-Avoid parang batik pattern, modern warships, missiles, explosions shaped like movie fireballs, legible hull numbers or text, gore, characters looking at the camera, stiff symmetrical poses, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, modern warships, missiles, explosions shaped like movie fireballs, legible hull numbers or text, gore, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -291,6 +299,14 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+**Gerak klip adegan 11:** momen hening: kapal tenggelam dari jauh. Durasi: adegan ±10 dtk, klip 8 dtk; frame terakhir ditahan ±2 dtk.
+
+```
+Small fires flicker on the water, smoke rises straight up, the swell lifts and lowers the view gently; the distant bow sinks a little lower. Static camera.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
+```
+
 **Narasi adegan 12 (1:43–1:52):** Dalam gelap, kapal yang menenggelamkan kalian kembali mencari penyintas. Tangan yang menarikmu dari laut... tangan musuhmu.
 
 ```
@@ -326,7 +342,7 @@ Aspect ratio: 9:16
 The viewer is Kelasi Macan Tutul: the hands and forearms in the foreground match the first-person panel of the Kelasi Macan Tutul reference image.
 Medium shot at seated eye level on the same lamp-lit helicopter platform at night, rows of huddled survivors stretching back toward the railing and the black sky.
 First-person point of view. Hands and forearms of a young Indonesian sailor about twenty years old: warm medium-brown skin, lean sinewy forearms, rope calluses across the palms, short nails with a thin dark line of gun grease, a small pale scar on the left thumb, short sleeves of a faded khaki cotton navy work shirt rolled once above the elbows, no rings, watch or bracelets. Both hands clutch the edges of a grey wool blanket drawn across the knees, the knuckles tight, the left thumb rubbing the rough wool.
-Survivors sit in rows wrapped in grey blankets, all different: a teenage sailor with his face in his hands, a soldier with a shaved head staring blankly, a middle-aged sailor whispering a prayer with closed eyes, two men leaning against each other asleep. None of them wears an officer's cap. Far back, a Dutch sailor with a clipboard counts heads, eyes on the rows. They are different people from Kelasi Macan Tutul, with no identical faces.
+Survivors sit in rows wrapped in grey blankets, all different: a young sailor with his face in his hands, a soldier with a shaved head staring blankly, a middle-aged sailor whispering a prayer with closed eyes, two men leaning against each other asleep. None of them wears an officer's cap. Far back, a Dutch sailor with a clipboard counts heads, eyes on the rows. They are different people from Kelasi Macan Tutul, with no identical faces.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, steel grey and pale yellow deck lamplight against black night, historically accurate 1962 Royal Netherlands Navy frigate deck.
 Avoid parang batik pattern, cartoonish villain faces, handcuffs, gore, blood, visible wounds, modern naval uniforms, background figures copying Kelasi Macan Tutul's face or outfit, identical faces, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -367,10 +383,18 @@ Aspect ratio: 9:16
 Wide shot at water level at dusk, a calm darkening sea stretching to the horizon under a deep indigo sky with one last band of warm amber sunlight.
 Red and yellow flower petals float scattered on the gently rippling water in the foreground, a few drifting slowly apart. Far away on the horizon, the small silhouette of a modern grey frigate with a single tall mast sits against the last light. No people are visible.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep sea blue darkening to indigo, red and yellow petals and a single band of warm amber dusk light, historically accurate present-day Indonesian waters with a distant 1960s-designed Van Speijk-class frigate silhouette.
-Avoid parang batik pattern, burning ships, 1960s fast attack boats, gore, legible text or hull numbers, people, characters looking at the camera, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, burning ships, 1960s fast attack boats, gore, legible text or hull numbers, people, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 17:** penutup: bunga di laut. Durasi: adegan ±16,5 dtk, klip 8 dtk; frame terakhir ditahan ±8,5 dtk.
+
+```
+Petals rise and fall on gentle ripples and drift slowly apart, the last band of light fades. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ## Panduan narasi dan audio
@@ -520,6 +544,8 @@ Bunyi yang sulit: teriakan lewat radio 1960-an (2) sebaiknya direkam Rafi sendir
 **Adegan hening:** 11
 
 ### Teks dan subtitle
+
+**Keterangan judul:** Laut Aru, 15 Januari 1962
 
 Teks layar penanda: adegan 1 `Laut Aru, 15 Januari 1962.`, adegan 2 `Kepulauan Aru, beberapa jam sebelumnya.`, adegan 13 `Dek Hr.Ms. Evertsen.`, adegan 15 `Kaimana, keesokan paginya.`, adegan 16 `Teluk Jakarta, hari ini.`. Kata kunci subtitle yang bisa ditebalkan: terbakar, Kobarkan semangat pertempuran, kosong, komodor, tidak, tawanan, satu kalimat.
 
@@ -677,6 +703,7 @@ Saran referensi untuk diunggah Rafi (belum dilihat; buka dulu dan pastikan izinn
 | --- | --- | --- | --- |
 | v1 | 2026-11-08 | Konsep awal | - |
 | v1.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
+| v1.2 | 2026-12-24 | Pemutakhiran ke aturan skill Desember 2026: judul kartu pendek dan Keterangan judul; latar dan Avoid hanya memuat unsur yang relevan dengan adegannya; deskripsi tokoh dan adegan yang berisiko ditolak generator atau tidak cocok dengan rujukan disesuaikan; gerak klip untuk adegan 1, 11, 17. Narasi tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 

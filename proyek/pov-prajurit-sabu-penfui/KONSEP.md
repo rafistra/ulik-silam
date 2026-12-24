@@ -4,9 +4,9 @@
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | POV: Kamu Prajurit Sabu di Pertempuran Penfui 1749 |
+| Judul | Jauh dari Sabu |
 | Slug | pov-prajurit-sabu-penfui |
-| Versi | v2.1, 2026-12-13 (v2.1: prompt tanpa bingkai putih) |
+| Versi | v2.2, 2026-12-24 (v2.2: pemutakhiran ke aturan skill Desember 2026) |
 | Lapisan | Sejarah |
 | Latar | Kupang dan bukit Penfui, Timor, masa VOC |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -104,7 +104,7 @@ Pembuka nyala 1,5 detik sebelum adegan 1; kartu Ulikan 3,5 detik setelah adegan 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 0:00–0:07 | A. Malam di tepi laut Kupang. Kedua tangan "kamu" mencengkeram laras senapan flintlock Kompeni yang berdiri tegak di depan dada; di air dangkal, tiang dan haluan perahu kayu orang Sabu yang ditenggelamkan meriam benteng mencuat miring, papannya pecah. Di kejauhan, benteng batu kecil Kompeni berbendera Belanda di tepi muara, moncong meriam dan obor di temboknya. | [tense] Kamu ingin pulang ke Sabu. [resigned] Tapi meriam Kompeni sudah menenggelamkan perahumu. | Kupang, Timor. 1749. | Ombak kecil memukul kayu; napas tertahan. |
-| 2 | 0:07–0:17 | B. Fajar kelabu di luar benteng Kompeni. Prajurit Sabu berdiri di tengah barisan orang Sabu bersenapan, kepala menoleh ke jalan menuju pantai tempat keluarga Kupang bergegas ke perahu bercadik untuk mengungsi ke Pulau Semau di seberang, membawa buntelan, bakul, dan anak kecil; asap tipis dari kampung yang terbakar; rahangnya mengeras. | [serious] Kamu satu dari ratusan orang Sabu di barisan Kompeni. [nervous] Banyak penduduk Kupang sudah mengungsi. [nervous] Kamu tak bisa lari. | - | Langkah pengungsi, tangis anak di kejauhan. |
+| 2 | 0:07–0:17 | B. Fajar kelabu di luar benteng Kompeni. Prajurit Sabu berdiri di tengah barisan orang Sabu bersenapan, kepala menoleh ke jalan menuju pantai tempat keluarga Kupang bergegas ke perahu bercadik untuk mengungsi ke Pulau Semau di seberang, membawa buntelan dan bakul; asap tipis dari kampung yang terbakar; rahangnya mengeras. | [serious] Kamu satu dari ratusan orang Sabu di barisan Kompeni. [nervous] Banyak penduduk Kupang sudah mengungsi. [nervous] Kamu tak bisa lari. | - | Langkah pengungsi, tangis anak di kejauhan. |
 | 3 | 0:17–0:27 | A. Pagi berkabut di padang kering. Tangan kiri "kamu" memegang senapan di sisi tubuh, tangan kanan menunjuk ke bukit timur. Seorang lelaki Rote di samping menatap "kamu" dengan cemas (kontak mata disengaja). Jauh di bukit, asap api unggun dan garis tembok batu. | [nervous] Orang Rote di sebelahmu sama gelisahnya. [serious] Kompeni membujuk dengan janji. [tense] Di bukit Penfui, pasukan besar menunggu di balik benteng batu. | - | Angin kering; gumam pelan. |
 
 ### Babak 2: Di balik tembok batu
@@ -157,7 +157,7 @@ Cara pakai: buat ketiga lembar karakter dulu dalam satu percakapan Gemini dan si
 ```
 Character reference sheet of Prajurit Sabu. Prajurit Sabu, a fictional Savunese man of about 24 from Savu island, an auxiliary musketeer of the Dutch East India Company at Kupang, West Timor, in 1749. Medium height, wiry, dark brown skin, oval face with high cheekbones, deep-set dark eyes under thick straight brows, broad nose, beardless with plucked facial hair, lips faintly reddened from betel, small plain holes in both earlobes. Straight black hair fastened on top of the head with a simple wooden comb, bound by a small fillet-like turban of fine plain cotton with thin dark red and black stripes. Bare chest; two hand-woven cotton cloths dyed indigo in the yarn, unevenly shaded into blurred blue clouds and waves on off-white, in a few narrow warp-ikat bands between plain stripes: one wrapped tightly around the hips, ending just below the groin with the thighs bare, its loose upper edge rolled into a belt; the second passed through the belt at the back, both ends brought over the shoulders, hanging down the chest and tucked into the belt in front. Bare arms, legs and feet. A heavy straight-edged chopping knife like a straightened billhook in the belt, a small dark wooden cartridge box on a cord over the right shoulder, a long plain flintlock musket with a dark wooden stock. Carries himself watchfully, shoulders slightly hunched, eyes always checking the horizon.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter face portrait, one detail panel of the blurred indigo-and-white warp-ikat cloth and how the two cloths are worn, the chopping knife and the cartridge box, and one first-person panel seen from his own eyes showing his hands and forearms raised at chest height holding the flintlock musket upright: Lean dark brown forearms and broad hands with calloused palms, short rough nails and a pale old scar across the back of the left hand, no rings or bracelets, bare arms, the hanging end of the blurred indigo-and-white ikat shoulder cloth just visible at the lower left of the frame.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate mid-18th-century Savunese dress as described at Savu in 1770: two indigo-dyed cotton ikat cloths, one short and tight around the hips, one passed over both shoulders, a small cloth turban over hair combed up on the crown, bare arms, legs and feet.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate mid-18th-century Savunese dress as described at Savu in 1770: two indigo-dyed cotton ikat cloths, one short and tight around the hips, one passed over both shoulders, a small cloth turban over hair combed up on the crown, bare arms, legs and feet.
 Avoid parang batik pattern, batik, batik headcloth, red or gold songket, Rotenese ti'i langga palm-leaf hat, knee-length sarong or hip cloth below the knee, beard, shirts, trousers, shoes, bayonets, matchlocks with burning cords, tattooed lettering, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
@@ -169,24 +169,28 @@ Aspect ratio: 9:16
 ```
 Character reference sheet of Gaspar da Costa. Gaspar da Costa, lieutenant general (tenente geral) of the Topasses, the Portuguese-speaking Eurasian 'Black Portuguese' community of Timor, in 1749; middle-aged, around 45, with an invented face because no portrait survives. Sturdy and broad-shouldered, medium brown skin, square face with heavy dark brows, short black beard and moustache flecked with grey, dark tired eyes, shoulder-length wavy black hair. A wide-brimmed black felt hat with a low round crown; a loose long-sleeved white linen shirt open at the neck under a plain dark red-brown long coat without decoration; a hand-woven local warp-ikat cloth in deep red and indigo bands wrapped around the waist over knee-length dark breeches; low brown leather boots. A small silver Catholic cross on a dark cord at his neck and a plain European straight sword on a leather baldric at his left hip. Moves with the restless authority of a man used to command, chin raised, one hand often resting on the sword hilt.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter face portrait, and one detail panel of the wide-brimmed felt hat, the red-and-indigo ikat waist cloth, the silver cross and the sword hilt.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate mid-18th-century Topass leader on Timor: wide-brimmed 'hat people' felt hat, mixed European shirt and coat with local hand-woven ikat cloth.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate mid-18th-century Topass leader on Timor: wide-brimmed 'hat people' felt hat, mixed European shirt and coat with local hand-woven ikat cloth.
 Avoid parang batik pattern, batik, tricorne hat, conquistador helmet, plate armor, ruffled lace collar, gold embroidery, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+Foto rujukan: tidak ada (wajah rekaan)
+
 **Lembar karakter: Christoffel Lipp**
 
 ```
 Character reference sheet of Christoffel Lipp. Christoffel Lipp, an ensign (vaandrig) of the Dutch East India Company garrison at Kupang, West Timor, in 1749; European, about 30, with an invented face because no portrait is known. Tall and lean, sunburned fair skin with freckles, narrow face with sunken cheeks, light brown eyes, thin straight nose, clean-shaven, light brown hair tied back in a short queue. A black felt tricorne hat; a faded dark blue wool coat with turned-back cuffs and plain brass buttons, worn open over a sweat-stained off-white linen shirt with a plain white neckcloth and a buff waistcoat; dark knee breeches, grey stockings and buckled black leather shoes. A short straight sword at the left hip and a flintlock pistol tucked into his belt. Holds himself stiffly upright and alert, quick decisive gestures, often scanning the ground ahead.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter face portrait, and one detail panel of the tricorne hat, the coat cuff with brass buttons and the sword hilt.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate mid-18th-century Dutch East India Company junior officer in the tropics: black felt tricorne, plain wool coat over linen shirt, knee breeches and buckled shoes.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate mid-18th-century Dutch East India Company junior officer in the tropics: black felt tricorne, plain wool coat over linen shirt, knee breeches and buckled shoes.
 Avoid parang batik pattern, shako, 19th-century colonial uniform, epaulettes, medals, bayonet, powdered wig, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
+
+Foto rujukan: tidak ada (wajah rekaan)
 
 ### Babak 1: Perahu di dasar laut
 
@@ -199,10 +203,18 @@ First-person point of view. Lean dark brown forearms and broad hands with callou
 In the shallow water ahead, the masts and wooden bows of three small single-mast plank boats stick out at broken angles, their planks smashed by cannon shot, water washing over their sides; far away on a low rise beside a creek mouth, a small stone company fort with a red, white and blue Dutch flag and dark cannon muzzles along its wall, its torches flickering. No other people.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, cold indigo night palette moving to grey dawn, grey-blue water, dusty ochre earth and small points of warm orange torchlight, deep shadows, a single faraway warm light source.
 historically accurate 1749 Kupang bay in West Timor: small plank-built island sailing boats with one mast, a small stone fort with cannons on a rise above a creek mouth, dry hills with fan palms.
-Avoid characters looking at the camera, European tall ships, modern boats, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, European tall ships, modern boats, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 1:** hook: perahu yang ditenggelamkan. Durasi: adegan ±9,5 dtk, klip 8 dtk; frame terakhir ditahan ±1,5 dtk.
+
+```
+Small waves wash over the broken hulls and lap at the shore, stars twinkle; the thumb rubs the musket stock. Static camera.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 2 (0:07–0:17):** Kamu satu dari ratusan orang Sabu di barisan Kompeni. Banyak penduduk Kupang sudah mengungsi. Kamu tak bisa lari.
@@ -210,11 +222,11 @@ Aspect ratio: 9:16
 ```
 Same character as the Prajurit Sabu reference image.
 Medium-wide shot from a slightly low angle, grey dawn outside a small stone company fort at Kupang. Prajurit Sabu stands in a loose line of Savunese musketeers, musket held across his body, head turned sharply toward the path down to the beach; brows drawn together, eyes narrowed with worry, jaw clenched, weight shifted onto his back foot.
-On the path, Kupang families hurry toward outrigger canoes pulled up on the sand, carrying bundles, baskets and small children; an old woman glances back over her shoulder, a boy tugs a goat on a rope, a mother wades out with a baby in a sling. Across the grey water lies the long low island of Semau, and a thin smoke column rises from a burned village behind the town.
+On the path, Kupang families hurry toward outrigger canoes pulled up on the sand, carrying bundles and baskets; an old woman glances back over her shoulder, a young man leads a goat on a rope, a woman wades out with a bundle on her head. Across the grey water lies the long low island of Semau, and a thin smoke column rises from a burned village behind the town.
 The other Savunese musketeers are different people from Prajurit Sabu: older and younger men, some heavier, one older man with a thin grey moustache, wearing plain brown or faded red headcloths and plain dark indigo or dull white short hip cloths without the cloud-and-wave pattern; one fidgets with his cartridge box, another stares at the ground. The fleeing townspeople wear plain cotton cloths in faded browns and blues.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, cold indigo night palette moving to grey dawn, grey-blue water, dusty ochre earth and small points of warm orange torchlight, deep shadows, first warm light on the horizon.
-historically accurate 1749 Kupang and Penfui in West Timor: dry savanna hills with scattered fan palms, Savunese auxiliaries in short indigo cloud-and-wave warp-ikat hip cloths and small cloth turbans, European company soldiers in black tricorne hats with flintlock muskets.
-Avoid characters looking at the camera, background figures copying Prajurit Sabu's face or outfit, identical faces, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+historically accurate 1749 Kupang and Penfui in West Timor: Savunese auxiliaries in short indigo cloud-and-wave warp-ikat hip cloths and small cloth turbans, European company soldiers in black tricorne hats with flintlock muskets.
+Avoid characters looking at the camera, background figures copying Prajurit Sabu's face or outfit, identical faces, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -230,7 +242,7 @@ A Rotenese man beside the viewer, thin, around 30, with a wispy moustache, a dar
 On a distant hill, thin columns of campfire smoke rise above a long low wall of piled stones and packed earth.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, pale misty palette of straw yellow, grey-green and soft indigo with one low warm sun.
 historically accurate 1749 Kupang and Penfui in West Timor: dry savanna hills with scattered fan palms, Savunese auxiliaries in short indigo cloud-and-wave warp-ikat hip cloths and small cloth turbans, European company soldiers in black tricorne hats with flintlock muskets, stone-and-earth field fortifications on the far hill.
-Avoid parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, background figures copying Prajurit Sabu's face or outfit, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, background figures copying Prajurit Sabu's face or outfit, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -261,7 +273,7 @@ A column of Timorese refugees walks downhill toward a small stone company fort w
 At the fort gate two company soldiers in black tricorne hats watch the column, one shading his eyes. The refugees vary in age, height and build, wearing plain or banded cloths in faded reds and browns; the soldiers are different people from Christoffel Lipp, older and bearded, with no white neckcloth.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm dusk and night palette of ochre, red earth and deep brown with campfire orange glow and long shadows, warm low sun from the side.
 historically accurate 1748-1749 West Timor: Atoni refugees in hand-woven warp-ikat cloths, a small stone company fort above a river mouth, dry hills with fan palms.
-Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -275,7 +287,7 @@ Timorese conscripts sit in small groups around a dying fire, long spears leaning
 On top of the wall a Topass guard in a plain wide-brimmed hat and loose shirt, musket on his shoulder, looks down over the camp with a hard stare. The warriors are beardless and bare-chested, with tightly curled black hair, red and indigo banded warp-ikat hip cloths and varied headcloths, different ages and builds; the guard is a different person from Gaspar da Costa, thinner and younger, with no cross and no coat.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm dusk and night palette of ochre, red earth and deep brown with campfire orange glow and long shadows, the fire as the only warm light.
 historically accurate 1749 Topass camp on Timor: stone-and-earth field fortifications, Timorese warriors with long spears.
-Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -292,7 +304,7 @@ First-person point of view. Lean dark brown forearms and broad hands with callou
 Ahead, a long winding column of musketeers marches out of town toward the low hills, dust rising around their bare feet and shoes; a European drummer in a tricorne beats a side drum near the front. The marchers are different people from Prajurit Sabu, seen from behind, varied in height and build.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, golden dawn palette of straw yellow, faded olive and muted indigo under a low warm sun.
 historically accurate 1749 Kupang and Penfui in West Timor: dry savanna hills with scattered fan palms, Savunese auxiliaries in short indigo cloud-and-wave warp-ikat hip cloths and small cloth turbans, European company soldiers in black tricorne hats with flintlock muskets.
-Avoid characters looking at the camera, background figures copying Prajurit Sabu's face or outfit, identical faces, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, background figures copying Prajurit Sabu's face or outfit, identical faces, parang batik pattern, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -308,7 +320,7 @@ A mixed column marches diagonally across the frame among scattered fan palms. Ch
 All other marchers are different people from Christoffel Lipp and Prajurit Sabu: varied ages, builds and faces, plainer cloths; the European soldiers are older and bearded with no neckcloth.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, golden dawn palette of straw yellow, faded olive and muted indigo under a low warm sun, long morning shadows.
 historically accurate 1749 Kupang and Penfui in West Timor: dry savanna hills with scattered fan palms, Savunese auxiliaries in short indigo cloud-and-wave warp-ikat hip cloths and small cloth turbans, European company soldiers in black tricorne hats with flintlock muskets, Mardijkers in blue-and-white striped clothing.
-Avoid characters looking at the camera, background figures copying Christoffel Lipp's or Prajurit Sabu's face or outfit, identical faces, uniform matching uniforms for everyone, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, background figures copying Christoffel Lipp's or Prajurit Sabu's face or outfit, identical faces, uniform matching uniforms for everyone, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -323,9 +335,9 @@ Medium shot at eye level, morning on the lower slope of the Penfui hill.
 First-person point of view. Lean dark brown forearms and broad hands with calloused palms, short rough nails and a pale old scar across the back of the left hand, no rings or bracelets, bare arms, the hanging end of the blurred indigo-and-white ikat shoulder cloth just visible at the lower left of the frame. The right hand holds the musket with the thumb resting on the cock of the flintlock; the left hand feels for the wooden handle of the heavy chopping knife tucked into the belt.
 A few steps ahead, Christoffel Lipp half turns and raises his open left hand to halt the column, his sword low in the right; brows lifted, eyes narrowed up the slope, lips parted as if giving an order. Far up the hill, beyond the grass, a single figure steps down from the nearest wall of piled stones.
 Two Savunese musketeers at the edges of the frame, different people from Prajurit Sabu with plain brown headcloths, freeze mid-step and stare up the hill.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, golden dawn palette of straw yellow, faded olive and muted indigo under a low warm sun.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, clear morning palette of straw yellow, faded olive and muted indigo.
 historically accurate 1749 Kupang and Penfui in West Timor: dry savanna hills with scattered fan palms, Savunese auxiliaries in short indigo cloud-and-wave warp-ikat hip cloths and small cloth turbans, European company soldiers in black tricorne hats with flintlock muskets, stone-and-earth field fortifications on the hill.
-Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -342,7 +354,7 @@ An elderly beardless Amarasi envoy, small and wiry with tightly curled grey hair
 Behind the envoy, Amarasi warriors stream down the far side of the hill away from the forward wall, spears on their shoulders, some looking back. The envoy and warriors are different people from Christoffel Lipp and from any Topass figure, with no hats.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, hazy morning palette of dry grass, ash grey gunsmoke and muted indigo, sunlight filtered through smoke.
 historically accurate 1749 Penfui, West Timor: stone-and-earth forward fortification, Amarasi Timorese warriors in warp-ikat hip cloths and headcloths with long spears.
-Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -357,10 +369,18 @@ First-person point of view. Lean dark brown forearms and broad hands with callou
 In the distance, several separate columns of Timorese warriors walk away across the plain toward their own far hills, spears over their shoulders, small and unhurried against the wide landscape; one warrior turns his head to look back toward the walls. They are different people from Prajurit Sabu, in red and indigo banded hip cloths.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, hazy morning palette of dry grass, ash grey gunsmoke and muted indigo, sunlight filtered through smoke, soft and muted.
 historically accurate 1749 West Timor savanna: dry grass, scattered fan palms, stone-and-earth walls on the hill.
-Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 11:** momen hening: mereka pulang. Durasi: adegan ±9 dtk, klip 8 dtk; frame terakhir ditahan ±1 dtk.
+
+```
+Dry grass sways, thin smoke drifts, the far columns move slowly away; the hands lower the musket a little. Static camera.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 12 (1:47–1:58):** Benteng demi benteng jatuh. Benteng terakhir diserbu orang Eropa, Mardijker, dan kalian. Orang Topas lari... dan seseorang naik ke punggung kuda.
@@ -373,7 +393,7 @@ In the foreground, Prajurit Sabu charges up the slope mid-stride among Savunese 
 The attackers, Topass soldiers and Timorese allies are different people from Gaspar da Costa and Prajurit Sabu: varied ages and faces, no silver cross, plainer coats or bare chests; the other Savunese wear plain brown or faded red headcloths and plain dark short hip cloths.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, hazy palette of dry grass, ash grey gunsmoke and muted indigo, afternoon sunlight filtered through smoke, bright flashes of musket fire in the smoke.
 historically accurate 1749 Penfui battle on Timor: flintlock muskets, long spears, hastily piled dry-stone walls, Topass men in wide-brimmed hats, Savunese auxiliaries in short indigo cloud-and-wave warp-ikat hip cloths and small cloth turbans, Mardijkers in blue-and-white striped clothing.
-Avoid characters looking at the camera, blood, gore, bodies in the foreground, cannons on wheels, conquistador helmets, plate armor, background figures copying Gaspar da Costa's or Prajurit Sabu's face or outfit, identical faces, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, blood, gore, bodies in the foreground, cannons on wheels, conquistador helmets, plate armor, background figures copying Gaspar da Costa's or Prajurit Sabu's face or outfit, identical faces, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -390,7 +410,7 @@ Gaspar da Costa gallops downhill on a small brown Timor pony, leaning forward ov
 In the foreground a Timorese warrior, young and muscular, bare-chested in a red and indigo banded hip cloth with a dark headcloth, runs mid-stride and has just released a long spear; the spear flies through the air toward the rider. The frozen moment before it strikes, with no wound and no blood. The warrior is a different person from Gaspar da Costa.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, smoky afternoon-to-sunset palette of ash grey, ochre and copper red with a low warm sun.
 historically accurate 1749 Penfui on Timor: small sturdy Timor pony with a simple saddle, long Timorese spear, stone-and-earth walls in the background.
-Avoid characters looking at the camera, blood, gore, wounds, severed heads, conquistador helmets, plate armor, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, blood, gore, wounds, severed heads, conquistador helmets, plate armor, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -405,7 +425,7 @@ First-person point of view. Lean dark brown forearms and broad hands with callou
 Ahead, a collapsed wall of piled stones, a dropped wide-brimmed hat and a broken spear in the trampled grass, scattered spent paper cartridges; far off, small figures of company soldiers and Timorese allies walking among the ruins, seen from behind. No bodies in view. The distant figures are different people from Prajurit Sabu.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, smoky afternoon-to-sunset palette of ash grey, ochre and copper red with a low warm sun, hazy and quiet.
 historically accurate 1749 Penfui battlefield on Timor: stone-and-earth field forts, flintlock paper cartridges, long spears.
-Avoid characters looking at the camera, blood, gore, corpses, severed heads, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, blood, gore, corpses, severed heads, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -420,7 +440,7 @@ First-person point of view. Lean dark brown forearms and broad hands with callou
 No other people; a few seabirds over the water and the small stone fort on its rise far away.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, smoky afternoon-to-sunset palette of ash grey, ochre and copper red with a low warm sun, the low sun as the single warm light, deep shadows.
 historically accurate 1749 Kupang bay in West Timor: small plank-built island sailing boat with one mast, dry hills with fan palms.
-Avoid characters looking at the camera, European tall ships, modern boats, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, European tall ships, modern boats, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -436,7 +456,7 @@ A procession of Timorese rulers and their attendants climbs toward the fort gate
 Everyone in the procession is distinct in age, height and face; the official is a different person from Christoffel Lipp, older, heavier and bewigged in a short grey wig.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, golden sunset palette of amber, dusky violet and warm brown with one low warm sun.
 historically accurate 1750s Kupang, West Timor: small stone fort on a rise above a river mouth, Atoni rulers in warp-ikat cloths with spears.
-Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, shakos, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, parang batik pattern, batik, gold-thread songket, Rotenese ti'i langga palm-leaf hat, bayonets, matchlocks with burning cords, 19th-century colonial army uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -449,10 +469,18 @@ Wide shot at eye level, sunset at El Tari airport, Kupang, present day.
 In the background, a long runway and a passenger jet lifting off into an amber sky, small airport buildings low on the horizon. In the foreground, dry savanna grass moving in the wind, a few old weathered stones half hidden in the grass and a single fan palm silhouetted against the sun. No people in view.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, golden sunset palette of amber, dusky violet and warm brown with one low warm sun, the low sun as the single warm light, deep shadows in the grass.
 Accurate present-day Kupang landscape: dry savanna hills, fan palms, modest regional airport.
-Avoid characters looking at the camera, people, crowds, city skyscrapers, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, characters looking at the camera, people, crowds, city skyscrapers, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 17:** penutup: bandara di bekas medan perang. Durasi: adegan ±13,5 dtk, klip 8 dtk; frame terakhir ditahan ±5,5 dtk.
+
+```
+Dry grass bends in the wind, the distant jet climbs slowly, the sun sinks a little lower. Static camera.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ## Panduan narasi dan audio
@@ -603,6 +631,8 @@ Bunyi sulit: letusan flintlock (adegan 12) sering terdengar seperti senapan mode
 
 ### Teks dan subtitle
 
+**Keterangan judul:** Penfui, Timor, 1749
+
 Teks layar penanda: adegan 1 (Kupang, Timor. 1749.), 4 (Bukit Penfui, timur Kupang.), 7 (Minggu, 9 November 1749.), 16 (Tahun-tahun sesudahnya.), 17 (Kupang, hari ini.). Kata kunci subtitle yang boleh ditebalkan: Sabu, Kompeni, perahu, Penfui, Gaspar da Costa, Topas, Amarasi, pulang, dua ratus empat puluh.
 
 ## Kartu Ulikan
@@ -622,7 +652,7 @@ Alternatif judul: POV: Kamu Orang Sabu di Barisan VOC, Timor 1749 / POV: Kamu Pr
 ```
 Meriam Kompeni menenggelamkan perahumu supaya kamu tidak lari. Lalu kamu berbaris ke Penfui.
 
-Minggu, 9 November 1749, sekitar 500 orang pasukan VOC menyerang perkemahan Gaspar da Costa, pemimpin Topas, di timur Kupang. Yang terbesar di barisan itu: 240 orang Sabu, yang ikut menyerbu benteng terakhir. Dua puluh tahun kemudian, pusat Portugis pindah dari Lifau ke Dili (1769).
+Minggu, 9 November 1749, sekitar 500 orang pasukan VOC menyerang perkemahan Gaspar da Costa, pemimpin Topas, di timur Kupang. Yang terbesar di barisan itu: 240 orang Sabu, yang ikut menyerbu benteng terakhir.
 
 Kalau kamu orang Sabu itu, kamu pulang ke Sabu atau menetap di Kupang?
 
@@ -793,6 +823,7 @@ Semua gambar di bawah belum dilihat langsung saat riset (unduhan gambar diblokir
 | v1 | 2026-11-07 | Konsep awal | - |
 | v2 | 2026-11-07 | Riset susulan (Tahap R): uraian pertempuran kini bersandar pada Schulte Nordholt 1971 (dibuka langsung) dan Andaya, "The Edges of Empire"; 12 baris tabel verifikasi naik dari 1 sumber menjadi Terverifikasi (9 di narasi, 3 tidak dipakai) dan 3 baris dikoreksi. Narasi diubah di adegan 1 (hook: meriam Kompeni menenggelamkan perahumu), 8 (23 orang Eropa), 12 (kubu terakhir diserbu orang Eropa, Mardijker, dan orang Sabu; open loop baru), 14 (tak satu pun Sabu di daftar korban), 16 ("Hari itu"). Busana Prajurit Sabu dikoreksi dari catatan asli Banks dan kajian Duggan (kain pinggang pendek, kain kedua melewati kedua bahu, tanpa jenggot, ikat kepala bergaris, golok besar); figuran Timor memakai etnografi Atoni (merah-nila, rambut keriting); waktu adegan 12–14 menjadi sore; Prajurit Sabu tampil di adegan 12; kartu Ulikan diganti ("putra" da Costa di Prancis yang tak pernah pulang); caption disesuaikan; tabel referensi visual ditambahkan | Belum ada aset; tidak ada yang dibuat ulang |
 | v2.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
+| v2.2 | 2026-12-24 | Pemutakhiran ke aturan skill Desember 2026: judul kartu pendek dan Keterangan judul; baris Foto rujukan untuk Gaspar da Costa, Christoffel Lipp; palet per adegan; latar dan Avoid hanya memuat unsur yang relevan dengan adegannya; deskripsi tokoh dan adegan yang berisiko ditolak generator atau tidak cocok dengan rujukan disesuaikan; caption diringkas; gerak klip untuk adegan 1, 11, 17. Narasi tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 

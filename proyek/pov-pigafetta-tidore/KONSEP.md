@@ -4,14 +4,14 @@
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | POV: Kamu Pigafetta, Juru Catat Magellan di Tidore |
+| Judul | Bau Cengkih di Tidore |
 | Slug | pov-pigafetta-tidore |
 | Durasi | 3:00 maksimum, target ±2:50 |
 | Rasio | 9:16 |
 | Platform | TikTok + YouTube Shorts |
 | Posisi "kamu" | Antonio Pigafetta (tokoh nyata), bangsawan Vicenza berusia sekitar 30 tahun, juru catat sukarela ekspedisi Magellan; masih membawa bekas luka panah beracun dari Mactan; menumpang Trinidad, lalu pulang dengan Victoria |
 | Jumlah ilustrasi | 18 (16 adegan + 2 lembar karakter) |
-| Versi | v2.1, 2026-12-13 (v2.1: prompt tanpa bingkai putih) |
+| Versi | v2.2, 2026-12-24 (v2.2: pemutakhiran ke aturan skill Desember 2026) |
 | Lapisan | Sejarah |
 | Latar | Tidore, Maluku Utara |
 | Premis | Setelah dua tahun berlayar dan kehilangan kaptennya, juru catat ekspedisi Magellan tiba di Tidore, disambut sultan yang berdaulat dan cerdik, lalu menyaksikan kapal benderanya bocor dan armada terbelah dua. |
@@ -158,6 +158,8 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+Foto rujukan: tidak ada (wajah rekaan)
+
 **Lembar karakter: Sultan Al-Mansur**
 
 ```
@@ -172,6 +174,8 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+Foto rujukan: tidak ada (wajah rekaan)
+
 ### Babak 1: Bau cengkih
 
 **Narasi adegan 1 (0:00–0:08):** Dua tahun berlayar, kaptenmu sudah mati. Wajahmu pernah terkena panah beracun. Kini angin membawa bau cengkih.
@@ -181,22 +185,30 @@ The viewer is Antonio Pigafetta: the hands and forearms in the foreground match 
 Medium-wide shot at eye level from the bow of a battered Spanish nao at dusk, the sea calm and glowing, two tall volcanic cones of the Moluccan islands rising on the horizon under a low orange sun.
 First-person point of view. Lean, sun-darkened olive-skinned hands with ink-stained fingertips on the right hand, short uneven nails and rope-roughened palms, no rings; the sleeves of a faded madder-red wool doublet worn thin, ending at the wrist over the frayed cuff of an off-white linen shirt. The left hand grips the weathered, salt-bleached wooden bow rail; the right hand holds a small open leather-bound notebook and a goose quill against the rail.
 Two gaunt barefoot Spanish sailors behind the rail, one older with grey stubble in a faded red knitted cap, a loose off-white shirt and patched brown knee breeches, one young and hollow-cheeked in a stained off-white shirt and faded blue breeches, bareheaded, lean forward mid-step, eyes narrowed and fixed on the distant islands, lips parted in disbelief. They are different people from Antonio Pigafetta, with plainer clothes and no notebook. Sail canvas above flaps in the evening breeze.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, sea-teal and lantern gold with deep shadows, low sun.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusk palette of ochre, sea-teal and glowing orange with deep shadows under a low sun.
 historically accurate 1521 Magellan expedition: Spanish naos (carracks) of 1519, about 26 metres long, with a round stern under a raised poop deck, a raised forecastle, a bowsprit with a small spritsail, square sails on the fore and main masts with a small topsail above the mainsail, a lateen sail on the short mizzen, steered by a long tiller with no wheel, weathered tar-blackened timber hulls, plain patched canvas sails and small swivel guns on the rails.
-Avoid characters looking at the camera, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, ship's wheel, cutlasses, flintlock pistols, tall multi-deck galleons, crosses or emblems painted on the sails, background figures copying Antonio Pigafetta's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, characters looking at the camera, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, background figures copying Antonio Pigafetta's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 1:** hook: angin membawa bau cengkih. Durasi: adegan ±10,5 dtk, klip 8 dtk; frame terakhir ditahan ±2,5 dtk.
+
+```
+The calm sea glitters, the notebook page lifts in the breeze, loose rigging sways. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 2 (0:08–0:20):** Tiga jam sebelum matahari terbenam, kalian membuang sauh di Tidore. Dari lima kapal, tinggal dua: Trinidad dan Victoria. Dan pulau ini, rupanya, sudah menunggu.
 
 ```
 High-angle wide shot over a calm tropical harbour in late afternoon, three hours before sunset: two weathered Spanish naos anchored close to shore, white cannon smoke still drifting from their sides after a full salute. Behind the shore rises the steep green cone of the Kie Matubu volcano on Tidore, its summit catching gold light.
-On the beach, Tidorese villagers, men in plain undyed bark-cloth and cotton loincloths and short head cloths, some boys, an old man leaning on a staff, turn mid-step toward the ships, shading their eyes; two small outrigger canoes with bamboo floats glide out, paddles raised. They are varied in age and build. Seabirds burst up from the trees.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ochre, sea-teal and lantern gold with deep shadows, low sun.
+On the beach, Tidorese villagers, men in plain undyed bark-cloth and cotton loincloths and short head cloths, some young men, an old man leaning on a staff, turn mid-step toward the ships, shading their eyes; two small outrigger canoes with bamboo floats glide out, paddles raised. They are varied in age and build. Seabirds burst up from the trees.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm late-afternoon palette of ochre, sea-teal and soft gold.
 historically accurate 1521 Moluccas: Spanish naos (carracks) of 1519, about 26 metres long, with a round stern under a raised poop deck, a raised forecastle, a bowsprit with a small spritsail, square sails on the fore and main masts with a small topsail above the mainsail, a lateen sail on the short mizzen, steered by a long tiller with no wheel, weathered tar-blackened timber hulls, plain patched canvas sails and small swivel guns on the rails; low houses of wood and palm thatch near the shore surrounded by bamboo hedges, clove and coconut trees.
-Avoid characters looking at the camera, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, ship's wheel, cutlasses, flintlock pistols, tall multi-deck galleons, crosses or emblems painted on the sails, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, batik patterns of any kind, parang batik pattern, modern buildings, onion-domed mosques, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, parang batik pattern, modern buildings, onion-domed mosques, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -211,10 +223,10 @@ The viewer is Antonio Pigafetta: the hands and forearms in the foreground match 
 Same character as the Sultan Al-Mansur reference image.
 High-angle shot looking down over the ship's rail onto the sea at bright mid-morning, a large Moluccan outrigger rowing boat (kora-kora style) with bamboo outriggers and many paddlers circling the Spanish ship.
 First-person point of view. Lean, sun-darkened olive-skinned hands with ink-stained fingertips on the right hand, short uneven nails and rope-roughened palms, no rings; the sleeves of a faded madder-red wool doublet worn thin, ending at the wrist over the frayed cuff of an off-white linen shirt. The left hand rests on the rail; the right hand writes hurriedly with the goose quill in the small open notebook held against the rail.
-Sultan Al-Mansur sits upright at the centre of the boat beneath a silk awning that shelters him on all sides, head slightly turned, eyes calmly studying the Spanish hull, one open palm resting on his knee. Beside him a slim teenage son stands holding a tall royal sceptre, chin raised proudly. Two attendants pour water over the sultan's hands from small golden jars; two others hold gilded betel caskets. The paddlers, bare-chested men with short dark head cloths and plain cloths at the waist, pull their paddles in rhythm, a few glancing up curiously at the ship. The son and attendants are different people from Sultan Al-Mansur, with plainer white and brown cloths and no flower crown.
+Sultan Al-Mansur sits upright at the centre of the boat beneath a silk awning that shelters him on all sides, head slightly turned, eyes calmly studying the Spanish hull, one open palm resting on his knee. Beside him a slim son in his late teens stands holding a tall royal sceptre, chin raised proudly. Two attendants pour water over the sultan's hands from small golden jars; two others hold gilded betel caskets. The paddlers, bare-chested men with short dark head cloths and plain cloths at the waist, pull their paddles in rhythm, a few glancing up curiously at the ship. The son and attendants are different people from Sultan Al-Mansur, with plainer white and brown cloths and no flower crown.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ivory, deep indigo, clove red and soft gold, warm late-morning tropical light.
 historically accurate 1521 Tidore royal boat as described by Antonio Pigafetta: silk awning, golden water jars, gilded betel caskets, royal sceptre.
-Avoid characters looking at the camera, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, batik patterns of any kind, parang batik pattern, background figures copying Sultan Al-Mansur's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, parang batik pattern, background figures copying Sultan Al-Mansur's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -229,7 +241,7 @@ Sultan Al-Mansur steps forward onto the deck planks mid-stride, weight on his fr
 Behind him two Spanish officers, one heavy-set with a grey beard and a black wool cap held against his chest, one thin and younger in a worn brown doublet, bow awkwardly and shift their feet. They are different people from Sultan Al-Mansur.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ivory, deep indigo, clove red and soft gold, warm late-morning tropical light.
 historically accurate 1521 Tidore ruler's dress as described by Antonio Pigafetta: very fine white shirt with gold-embroidered sleeve ends, cloth from waist to ground, silk head scarf with a crown of flowers, barefoot; Spanish naos (carracks) of 1519, about 26 metres long, with a round stern under a raised poop deck, a raised forecastle, a bowsprit with a small spritsail, square sails on the fore and main masts with a small topsail above the mainsail, a lateen sail on the short mizzen, steered by a long tiller with no wheel, weathered tar-blackened timber hulls, plain patched canvas sails and small swivel guns on the rails.
-Avoid characters looking at the camera, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, batik patterns of any kind, parang batik pattern, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, ship's wheel, cutlasses, flintlock pistols, tall multi-deck galleons, crosses or emblems painted on the sails, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -245,7 +257,7 @@ First-person point of view. Lean, sun-darkened olive-skinned hands with ink-stai
 Sultan Al-Mansur sits upright in the red velvet chair, now wearing over his fine white shirt the loose, long-sleeved yellow velvet robe in the Turkish fashion that the Spaniards have just given him, the gold-embroidered shirt cuffs showing at his wrists, the flower crown still on his silk head scarf; leaning slightly forward, one hand raised with an open palm as he speaks, the other resting on the armrest; eyebrows lifted, eyes calm and intense, looking straight at the viewer, a faint confident smile. Spanish officers sit cross-legged on the planks at the edges of the frame, heads turned toward him, one wide-eyed, one frowning in thought. They are different people from Sultan Al-Mansur and Antonio Pigafetta.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ivory, deep indigo, clove red and soft gold, warm late-morning tropical light.
 historically accurate 1521 scene from Antonio Pigafetta's account: the ruler of Tidore in a red velvet chair aboard a Spanish nao, dressed by his hosts in a yellow velvet Turkish-style robe, while the Europeans sit on the floor; Spanish officers in worn brown or black doublets, plain linen shirts and wool caps.
-Avoid modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, batik patterns of any kind, parang batik pattern, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, ship's wheel, cutlasses, flintlock pistols, tall multi-deck galleons, crosses or emblems painted on the sails, background figures copying Sultan Al-Mansur's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, parang batik pattern, background figures copying Sultan Al-Mansur's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -260,7 +272,7 @@ Sultan Al-Mansur, still wearing the yellow velvet Turkish-style robe over his wh
 In the boat below, two older Tidorese chiefs in dark brown and maroon cotton cloths with simple head cloths and small daggers at the waist stand with arms folded, eyes narrowed at the Spaniards, lips pressed thin, one whispering to the other. They are different people from Sultan Al-Mansur, with no flower crown and no white shirt.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of ivory, deep indigo, clove red and soft gold, warm late-morning tropical light.
 historically accurate 1521 Tidore and Spanish expedition: Spanish naos (carracks) of 1519, about 26 metres long, with a round stern under a raised poop deck, a raised forecastle, a bowsprit with a small spritsail, square sails on the fore and main masts with a small topsail above the mainsail, a lateen sail on the short mizzen, steered by a long tiller with no wheel, weathered tar-blackened timber hulls, plain patched canvas sails and small swivel guns on the rails; Moluccan outrigger royal boat with silk awning.
-Avoid characters looking at the camera, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, batik patterns of any kind, parang batik pattern, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, ship's wheel, cutlasses, flintlock pistols, tall multi-deck galleons, crosses or emblems painted on the sails, background figures copying Sultan Al-Mansur's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, parang batik pattern, background figures copying Sultan Al-Mansur's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -275,9 +287,9 @@ The viewer is Antonio Pigafetta: the hands and forearms in the foreground match 
 Medium-wide shot at eye level from the ship's deck across a narrow hazy strait, the tall volcanic cone of Ternate across the water in hazy afternoon light.
 First-person point of view. Lean, sun-darkened olive-skinned hands with ink-stained fingertips on the right hand, short uneven nails and rope-roughened palms, no rings; the sleeves of a faded madder-red wool doublet worn thin, ending at the wrist over the frayed cuff of an off-white linen shirt. The right hand points across the water toward the approaching boat; the left hand holds the closed notebook against the chest.
 A slim, long outrigger boat with drummers beating standing drums approaches; at its prow stands a young Ternatan prince in a red velvet garment with a dark head cloth, one hand on a rope, eyes narrowed and fixed on the Spanish ship, jaw set. The rowers and drummers, bare-chested with plain cloths, look varied in age, some glancing warily at the ship. They are different people from Antonio Pigafetta and from the ruler of Tidore, with no white shirt and no flower crown.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, earthy palette of clove brown, dusty green and lamp gold with deep shadows, haze over the strait.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, earthy palette of clove brown and dusty green with hazy afternoon gold over the strait.
 historically accurate 1521 northern Moluccas: Ternate and Tidore facing each other across a narrow strait, Moluccan outrigger boats.
-Avoid characters looking at the camera, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, batik patterns of any kind, parang batik pattern, European fortresses on the shore, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, parang batik pattern, European fortresses on the shore, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -289,10 +301,10 @@ Aspect ratio: 9:16
 Same character as the Antonio Pigafetta reference image.
 Medium shot at eye level inside a low wooden trading house with a palm-thatch roof, shafts of warm afternoon light through the bamboo walls, piles of dried brown cloves on mats.
 Antonio Pigafetta sits cross-legged on a woven mat, leaning forward, head tilted, writing in his small notebook with the goose quill, lips shaped mid-word as he repeats a sound, eyebrows raised in concentration; his eyes are on the trader's cupped hand.
-Opposite him a middle-aged Tidorese clove trader, stocky with a round face, a short white head cloth and a plain brown cotton cloth at the waist, holds up a handful of dried cloves and says the word, grinning, eyes on Pigafetta. A boy behind him carries a basket of cloves. Bolts of red woollen cloth and plain linen, a few glass cups, knives, small hatchets, scissors and two small mirrors lie on the mat. The trader and boy are different people from Antonio Pigafetta.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, earthy palette of clove brown, dusty green and lamp gold with deep shadows, haze over the strait.
+Opposite him a middle-aged Tidorese clove trader, stocky with a round face, a short white head cloth and a plain brown cotton cloth at the waist, holds up a handful of dried cloves and says the word, grinning, eyes on Pigafetta. A young man behind him carries a basket of cloves. Bolts of red woollen cloth and plain linen, a few glass cups, knives, small hatchets, scissors and two small mirrors lie on the mat. The trader and the young man are different people from Antonio Pigafetta.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, earthy palette of clove brown and bamboo gold with shafts of warm afternoon light.
 historically accurate 1521 Tidore trade as described by Pigafetta: cloves bartered for red cloth, linen, glass cups, knives, hatchets, scissors and mirrors in a house the sultan had built for the Spanish goods; low thatched house surrounded by a cane hedge.
-Avoid characters looking at the camera, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, batik patterns of any kind, parang batik pattern, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, ship's wheel, cutlasses, flintlock pistols, tall multi-deck galleons, crosses or emblems painted on the sails, background figures copying Antonio Pigafetta's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, parang batik pattern, background figures copying Antonio Pigafetta's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -305,9 +317,9 @@ The viewer is Antonio Pigafetta: the hands and forearms in the foreground match 
 Close medium shot at eye level deep inside the dark cargo hold of a wooden nao at night, sacks of cloves stacked to the low beams.
 First-person point of view. Lean, sun-darkened olive-skinned hands with ink-stained fingertips on the right hand, short uneven nails and rope-roughened palms, no rings; the sleeves of a faded madder-red wool doublet worn thin, ending at the wrist over the frayed cuff of an off-white linen shirt. The left hand lifts a small iron and horn lantern, its flame the only light; the right hand presses flat against a damp, bowed hull plank between the sacks, fingers spread, feeling it give.
 No other people. Cloves spill from a split sack, the curved ribs and tarred planks of the hull glisten with moisture, a thin trickle of water beads along a seam, the lantern flame trembles.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, earthy palette of clove brown, dusty green and lamp gold with deep shadows, haze over the strait.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark cargo-hold palette of clove brown, deep shadow and lamp gold.
 historically accurate 1521 Spanish nao hold: heavy oak frames, tarred planks, hemp sacks of dried cloves.
-Avoid characters looking at the camera, modern lamps, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, ship's wheel, cutlasses, flintlock pistols, tall multi-deck galleons, crosses or emblems painted on the sails, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, characters looking at the camera, modern lamps, ruff collars, buttoned coats, 17th- or 18th-century pirate costumes, striped sailor shirts, ship's wheel, cutlasses, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -321,9 +333,9 @@ Aspect ratio: 9:16
 Medium-wide shot from a slightly high angle on the deck of a listing Spanish nao in grey overcast morning light, the harbour of Tidore behind.
 Five barefoot Spanish sailors of different ages and builds, in soaked loose off-white shirts, brown or blue knee breeches and faded red knitted caps, work one of the two wooden bilge pumps by the mainmast mid-stroke, backs bent, faces strained, mouths open shouting; one older bearded sailor waist-deep at the open hatch hauls a dripping bucket, eyes wide with alarm; water gushes and sloshes over sacks of cloves below.
 Far out in the harbour a second nao under partly set sails waits, small against the grey sea.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, tense palette of grey-brown sea, wet timber brown and pale overcast gold, harsh low light.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, tense palette of grey-brown sea, wet timber brown and pale overcast light.
 historically accurate 1521 Spanish naos (carracks) of 1519, about 26 metres long, with a round stern under a raised poop deck, a raised forecastle, a bowsprit with a small spritsail, square sails on the fore and main masts with a small topsail above the mainsail, a lateen sail on the short mizzen, steered by a long tiller with no wheel, weathered tar-blackened timber hulls, plain patched canvas sails and small swivel guns on the rails; wooden bilge pump and buckets.
-Avoid characters looking at the camera, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, ship's wheel, cutlasses, flintlock pistols, tall multi-deck galleons, crosses or emblems painted on the sails, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, characters looking at the camera, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -336,9 +348,9 @@ Same character as the Sultan Al-Mansur reference image.
 Medium-wide shot at water level beside the dark wooden hull of a Spanish nao in overcast morning light, small outrigger canoes bobbing.
 Three lean Tidorese divers, bare-chested with plain short cloths and no head cloths, dive mid-air from a canoe into the water; another surfaces gasping, water streaming from his hair, shaking his head toward the royal boat. They are different people from Sultan Al-Mansur, younger and with no white shirt or crown.
 In the royal outrigger boat Sultan Al-Mansur leans forward over the side, one hand gripping the gunwale, brows pulled together, lips pressed, eyes fixed on the surfacing diver.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, tense palette of grey-brown sea, wet timber brown and pale overcast gold, harsh low light.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, tense palette of grey-brown sea, wet timber brown and pale overcast light.
 historically accurate 1521 Tidore divers helping the Spanish ship as described by Pigafetta; Spanish naos (carracks) of 1519, about 26 metres long, with a round stern under a raised poop deck, a raised forecastle, a bowsprit with a small spritsail, square sails on the fore and main masts with a small topsail above the mainsail, a lateen sail on the short mizzen, steered by a long tiller with no wheel, weathered tar-blackened timber hulls, plain patched canvas sails and small swivel guns on the rails.
-Avoid characters looking at the camera, diving masks, snorkels, modern swimwear, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, batik patterns of any kind, parang batik pattern, background figures copying Sultan Al-Mansur's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, diving masks, snorkels, modern swimwear, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, parang batik pattern, background figures copying Sultan Al-Mansur's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -352,12 +364,20 @@ Same character as the Sultan Al-Mansur reference image.
 Close medium shot at eye level on the wet deck of the Spanish nao in late grey afternoon light, ropes slack, the sea beyond calm.
 First-person point of view. Lean, sun-darkened olive-skinned hands with ink-stained fingertips on the right hand, short uneven nails and rope-roughened palms, no rings; the sleeves of a faded madder-red wool doublet worn thin, ending at the wrist over the frayed cuff of an off-white linen shirt. Both hands hold the closed small notebook pressed against the chest, the right thumb pressing into its cord.
 Sultan Al-Mansur stands close, shoulders slightly lowered for the first time, eyes glistening and looking straight at the viewer, brows drawn up in the middle, lips parted as if mid-question, one open hand half raised toward the viewer. A few petals have fallen from his flower crown onto his shoulder.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, tense palette of grey-brown sea, wet timber brown and pale overcast gold, harsh low light.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted late-afternoon palette of grey sea, wet timber brown and pale gold.
 historically accurate 1521 Tidore ruler's dress as described by Pigafetta; Spanish naos (carracks) of 1519, about 26 metres long, with a round stern under a raised poop deck, a raised forecastle, a bowsprit with a small spritsail, square sails on the fore and main masts with a small topsail above the mainsail, a lateen sail on the short mizzen, steered by a long tiller with no wheel, weathered tar-blackened timber hulls, plain patched canvas sails and small swivel guns on the rails.
-Avoid modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, batik patterns of any kind, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 12:** momen hening: pertanyaan sultan. Durasi: adegan ±12 dtk, klip 8 dtk; frame terakhir ditahan ±4 dtk.
+
+```
+A flower petal falls slowly from the crown, slack ropes sway; the sultan's eyes glisten and he blinks once. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ### Babak 5: Siapa yang berangkat
@@ -369,9 +389,9 @@ Same character as the Antonio Pigafetta reference image.
 Medium-wide shot from a low angle beside the hull of a Spanish nao in clear morning light, a small wooden ship's boat bobbing below, a second nao waiting in the background.
 Antonio Pigafetta climbs down a rope ladder mid-step, one hand gripping the rope, the other steadying a cloth-wrapped bundle with his notebook at his belt; he glances back up over his shoulder at the men on the rail, brows drawn together, mouth tight.
 At the rail of the nao above, a row of Spanish sailors who will stay behind lean on the rail, varied in age, one raising a hand, one turning away, one with arms folded and eyes wet. In the boat below, two oarsmen hold the boat steady, looking up. They are different people from Antonio Pigafetta, in loose off-white shirts, brown or blue knee breeches and faded red knitted caps, barefoot, with no doublet and no notebook.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, melancholy palette of dusk orange, faded teal and smoke grey, setting sun.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, clear morning palette of faded teal, timber brown and pale gold.
 historically accurate 1521 Spanish naos (carracks) of 1519, about 26 metres long, with a round stern under a raised poop deck, a raised forecastle, a bowsprit with a small spritsail, square sails on the fore and main masts with a small topsail above the mainsail, a lateen sail on the short mizzen, steered by a long tiller with no wheel, weathered tar-blackened timber hulls, plain patched canvas sails and small swivel guns on the rails; small wooden ship's boat with oars.
-Avoid characters looking at the camera, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, ship's wheel, cutlasses, flintlock pistols, tall multi-deck galleons, crosses or emblems painted on the sails, background figures copying Antonio Pigafetta's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, characters looking at the camera, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, background figures copying Antonio Pigafetta's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -385,9 +405,9 @@ Same character as the Sultan Al-Mansur reference image.
 Medium-wide shot at eye level from the stern rail of a Spanish nao under sail at golden late afternoon, looking back toward the harbour of Tidore and its volcano.
 First-person point of view. Lean, sun-darkened olive-skinned hands with ink-stained fingertips on the right hand, short uneven nails and rope-roughened palms, no rings; the sleeves of a faded madder-red wool doublet worn thin, ending at the wrist over the frayed cuff of an off-white linen shirt. The right hand is raised in farewell; the left hand grips the carved stern rail.
 Two small ship's boats follow close behind, Spanish sailors of different ages inside in loose off-white shirts and faded red knitted caps, one weeping openly, one standing and waving his cap, one rowing with bowed head. Further back the other nao lies at anchor, white cannon smoke drifting from its side. Beside it, in the royal outrigger boat under its silk awning, Sultan Al-Mansur stands upright, one hand raised, eyes following the departing ship. The sailors are different people from Antonio Pigafetta and Sultan Al-Mansur.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, melancholy palette of dusk orange, faded teal and smoke grey, setting sun.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, melancholy late-afternoon palette of golden orange, faded teal and timber brown.
 historically accurate 1521 Spanish naos (carracks) of 1519, about 26 metres long, with a round stern under a raised poop deck, a raised forecastle, a bowsprit with a small spritsail, square sails on the fore and main masts with a small topsail above the mainsail, a lateen sail on the short mizzen, steered by a long tiller with no wheel, weathered tar-blackened timber hulls, plain patched canvas sails and small swivel guns on the rails; Moluccan outrigger royal boat.
-Avoid characters looking at the camera, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, ship's wheel, cutlasses, flintlock pistols, tall multi-deck galleons, crosses or emblems painted on the sails, modern Tidore sultanate regalia, modern ceremonial crowns, black songkok caps, Javanese blangkon or beskap, 19th-century Malay court dress, large Ottoman-style turbans, batik patterns of any kind, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, parang batik pattern, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -402,7 +422,7 @@ Wide shot at eye level from the water at dusk near the mouth of a broad river, a
 A handful of gaunt crewmen of different ages in ragged off-white shirts and faded caps line the rail, one gripping a shroud with both hands, one kneeling with head bowed, one pointing toward the shore with a trembling arm; small fishing boats nearby, their fishermen turning to stare.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark palette of candle gold, umber and deep shadow, a single warm light source, the last warm light of the sun on the sails.
 historically accurate 1522 Andalusian river-mouth town and Spanish naos (carracks) of 1519, about 26 metres long, with a round stern under a raised poop deck, a raised forecastle, a bowsprit with a small spritsail, square sails on the fore and main masts with a small topsail above the mainsail, a lateen sail on the short mizzen, steered by a long tiller with no wheel, weathered tar-blackened timber hulls, plain patched canvas sails and small swivel guns on the rails.
-Avoid characters looking at the camera, modern harbour, lighthouse, ruff collars, tricorn hats, buttoned coats, 17th- or 18th-century pirate costumes, matching sailor uniforms, striped sailor shirts, ship's wheel, cutlasses, flintlock pistols, tall multi-deck galleons, crosses or emblems painted on the sails, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, characters looking at the camera, modern harbour, lighthouse, ship's wheel, tall multi-deck galleons, crosses or emblems painted on the sails, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -417,10 +437,18 @@ First-person point of view. Lean olive-skinned hands, less sun-darkened, with in
 A single dried clove lies beside a horn inkwell, the candle flame leans slightly, warm light pools on the page while the edges of the room sink into darkness.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark palette of candle gold, umber and deep shadow, a single warm light source.
 historically accurate early 16th-century Italian scholar's desk: paper manuscript, goose quill, horn inkwell, beeswax candle.
-Avoid characters looking at the camera, readable text or letters on the page, printed books, eyeglasses, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, characters looking at the camera, readable text or letters on the page, printed books, eyeglasses, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 16:** penutup: menulis di bawah lilin. Durasi: adegan ±15,5 dtk, klip 8 dtk; frame terakhir ditahan ±7,5 dtk.
+
+```
+The candle flame leans and flickers, warm light breathes over the page; the quill moves slowly. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ## Panduan narasi dan audio
@@ -569,6 +597,8 @@ Bunyi sulit: salvo meriam abad ke-16 (adegan 2 dan 14) mudah terdengar terlalu m
 **Adegan hening:** 12
 
 ### Teks dan subtitle
+
+**Keterangan judul:** Antonio Pigafetta, 1521–1522
 
 Subtitle mengikuti kolom Narasi tanpa tag. Penanda waktu dan tempat di adegan 2, 3, 7, 10, 13, 15 tampil sebagai teks layar. Kata kunci subtitle: Tidore, Sultan Al-Mansur, Kastilia, Ternate, Portugis, ghomode, Trinidad, Victoria, Sanlúcar.
 
@@ -771,6 +801,7 @@ Semua gambar di bawah belum dilihat langsung oleh Claude (hanya halaman deskrips
 | v1 | 2026-11-07 | Konsep awal | - |
 | v2 | 2026-11-07 | Riset susulan: jurnal dicek ulang lewat terjemahan Stanley 1874 (utuh): dari 11 baris "1 sumber", 9 naik menjadi dua sumber, 1 dipecah (palka penuh terverifikasi, sebab kebocoran tetap dugaan), 1 tetap (Zaragoza, tidak dipakai); pengakuan sultan kepada Brito kini bersumber surat Brito (Blair & Robertson catatan 537); narasi adegan 6 "Kalian membungkuk berkali-kali" diganti "Kalian mencium tangannya" (didukung dua terjemahan); sultan memakai jubah beledu kuning gaya Turki hadiah armada di adegan 5–6; pakaian pelaut diganti sesuai kajian Cuaderno IHCN 82 (kemeja putih longgar, celana cokelat/biru, bonete merah, sering tanpa alas kaki) di aturan figuran dan prompt 1, 6, 10, 13, 14, 15; frasa kapal di 10 prompt diperinci (±26 m, buritan membulat, gavia, tongkat kemudi, lela kecil); barang dagang adegan 8 disesuaikan daftar Pigafetta; Sanlúcar diberi kastil abad ke-15; sepatu Pigafetta dan kalimat referensi lembarnya diperinci; tabel verifikasi, catatan akurasi visual, Analisis konsep, Sumber, dan daftar referensi visual diperbarui | Belum ada aset; tidak ada yang dibuat ulang |
 | v2.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
+| v2.2 | 2026-12-24 | Pemutakhiran ke aturan skill Desember 2026: judul kartu pendek dan Keterangan judul; baris Foto rujukan untuk Antonio Pigafetta, Sultan Al-Mansur; palet per adegan; latar dan Avoid hanya memuat unsur yang relevan dengan adegannya; deskripsi tokoh dan adegan yang berisiko ditolak generator atau tidak cocok dengan rujukan disesuaikan; gerak klip untuk adegan 1, 12, 16. Narasi tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 

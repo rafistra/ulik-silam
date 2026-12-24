@@ -24,34 +24,34 @@ Diperbarui: 2026-12-24, 106 proyek
 | narasi-lomba-menelan-gunung | Lomba Menelan Gunung (prioritas 3) | Narasi | Mitos | - | - | - |
 | narasi-petruk-dadi-ratu | Petruk Jadi Raja (prioritas 4) | Narasi | Legenda | - | - | - |
 | narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin (prioritas 5) | Narasi | Sejarah | - | - | - |
-| pov-wallace-ternate | POV: Kamu Alfred Russel Wallace di Ternate 1858 (prioritas 6) | POV | Sejarah | - | - | - |
-| pov-awak-jung-pati-unus | POV: Kamu Awak Jung Pati Unus di Malaka 1513 (prioritas 7) | POV | Sejarah | - | - | - |
-| pov-awak-benares-tambora | POV: Kamu Awak Kapal Inggris saat Tambora Meletus 1815 (prioritas 8) | POV | Sejarah | - | - | - |
-| pov-awak-macan-tutul-laut-aru | POV: Kamu Awak Kapal Macan Tutul di Laut Aru (prioritas 9) | POV | Sejarah | - | - | - |
-| pov-awak-teripang-marege | POV: Kamu Awak Perahu Teripang di Marege' 1803 (prioritas 10) | POV | Sejarah | - | - | - |
-| pov-tjipto-pes-malang | POV: Kamu Dokter Pribumi di Wabah Pes Malang (prioritas 11) | POV | Sejarah | - | - | - |
-| pov-karaeng-pattingalloang | POV: Kamu Karaeng Pattingalloang di Makassar 1644 (prioritas 12) | POV | Sejarah | - | - | - |
-| pov-mas-marco-digoel | POV: Kamu Mas Marco, Dibuang ke Boven Digoel (prioritas 13) | POV | Sejarah | - | - | - |
-| pov-pengikut-syekh-yusuf-tanjung-harapan | POV: Kamu Murid Syekh Yusuf di Tanjung Harapan (prioritas 14) | POV | Sejarah | - | - | - |
-| pov-orang-rantai-ombilin | POV: Kamu Orang Rantai di Tambang Ombilin (prioritas 15) | POV | Sejarah | - | - | - |
-| pov-pemuda-lembak-thomas-parr | POV: Kamu Pemuda Lembak di Bencoolen 1807 (prioritas 16) | POV | Sejarah | - | - | - |
-| pov-pemukul-kentongan-gagatan | POV: Kamu Pemukul Kentongan Gagatan (prioritas 17) | POV | Sejarah, Legenda | - | - | - |
-| pov-pendayung-nuku-tidore | POV: Kamu Pendayung Armada Nuku di Tidore 1797 (prioritas 18) | POV | Sejarah | - | - | - |
-| pov-pendayung-hongi-hoamoal | POV: Kamu Pendayung Hongi di Hoamoal 1654 (prioritas 19) | POV | Sejarah | - | - | - |
-| pov-pencetak-ori-kendalpayak | POV: Kamu Pengepak Uang ORI di Malang, 1946 (prioritas 20) | POV | Sejarah | - | - | - |
-| pov-penggali-gomati-tarumanagara | POV: Kamu Penggali Sungai Gomati di Negeri Taruma (prioritas 21) | POV | Sejarah | - | - | - |
-| pov-pengikut-pakpak-sisingamangaraja | POV: Kamu Pengikut Pakpak Sisingamangaraja XII (prioritas 22) | POV | Sejarah | - | - | - |
-| pov-pigafetta-tidore | POV: Kamu Pigafetta, Juru Catat Magellan di Tidore (prioritas 23) | POV | Sejarah | - | - | - |
-| pov-pong-tiku-toraja | POV: Kamu Pong Tiku di Pegunungan Toraja (prioritas 24) | POV | Sejarah | - | - | - |
-| pov-prajurit-knil-merah-putih-manado | POV: Kamu Prajurit KNIL di Manado 1946 (prioritas 25) | POV | Sejarah | - | - | - |
-| pov-prajurit-mataram-hollandia | POV: Kamu Prajurit Mataram di Benteng Hollandia (prioritas 26) | POV | Sejarah | - | - | - |
-| pov-prajurit-portugis-gamlamo | POV: Kamu Prajurit Portugis di Benteng Ternate (prioritas 27) | POV | Sejarah | - | - | - |
-| pov-prajurit-sabu-penfui | POV: Kamu Prajurit Sabu di Pertempuran Penfui 1749 (prioritas 28) | POV | Sejarah | - | - | - |
-| pov-prajurit-pamalayu | POV: Kamu Prajurit Singhasari di Dharmasraya (prioritas 29) | POV | Sejarah | - | - | - |
-| pov-ratu-kalinyamat | POV: Kamu Ratu Kalinyamat di Jepara 1574 (prioritas 30) | POV | Sejarah | - | - | - |
-| pov-frederick-de-houtman-aceh | POV: Kamu Tawanan Sultan Aceh Tahun 1599 (prioritas 31) | POV | Sejarah | - | - | - |
-| pov-imam-bonjol-pineleng | POV: Kamu Tuanku Imam Bonjol di Pembuangan Minahasa (prioritas 32) | POV | Sejarah | - | - | - |
-| pov-monginsidi-makassar | POV: Kamu Wolter Monginsidi di Makassar 1947 (prioritas 33) | POV | Sejarah | - | - | - |
+| pov-wallace-ternate | Esai dari Gubuk Demam (prioritas 6) | POV | Sejarah | - | - | - |
+| pov-awak-jung-pati-unus | Jung Sebesar Bukit (prioritas 7) | POV | Sejarah | - | - | - |
+| pov-awak-benares-tambora | Dentuman dari Selatan (prioritas 8) | POV | Sejarah | - | - | - |
+| pov-awak-macan-tutul-laut-aru | Malam di Laut Aru (prioritas 9) | POV | Sejarah | - | - | - |
+| pov-awak-teripang-marege | Musim Teripang di Marege' (prioritas 10) | POV | Sejarah | - | - | - |
+| pov-tjipto-pes-malang | Masuk ke Kota Terkunci (prioritas 11) | POV | Sejarah | - | - | - |
+| pov-karaeng-pattingalloang | Memesan Seluruh Dunia (prioritas 12) | POV | Sejarah | - | - | - |
+| pov-mas-marco-digoel | Kamp Tanpa Pagar (prioritas 13) | POV | Sejarah | - | - | - |
+| pov-pengikut-syekh-yusuf-tanjung-harapan | Ke Ujung Afrika (prioritas 14) | POV | Sejarah | - | - | - |
+| pov-orang-rantai-ombilin | Nama yang Diganti Nomor (prioritas 15) | POV | Sejarah | - | - | - |
+| pov-pemuda-lembak-thomas-parr | Kabar yang Terlambat (prioritas 16) | POV | Sejarah | - | - | - |
+| pov-pemukul-kentongan-gagatan | Tiga Pukulan Kentongan (prioritas 17) | POV | Sejarah, Legenda | - | - | - |
+| pov-pendayung-nuku-tidore | Mendayung untuk Nuku (prioritas 18) | POV | Sejarah | - | - | - |
+| pov-pendayung-hongi-hoamoal | Menebang Pohon Cengkih (prioritas 19) | POV | Sejarah | - | - | - |
+| pov-pencetak-ori-kendalpayak | Uang di Dalam Besek (prioritas 20) | POV | Sejarah | - | - | - |
+| pov-penggali-gomati-tarumanagara | Dua Puluh Satu Hari (prioritas 21) | POV | Sejarah | - | - | - |
+| pov-pengikut-pakpak-sisingamangaraja | Jejak di Hutan Pakpak (prioritas 22) | POV | Sejarah | - | - | - |
+| pov-pigafetta-tidore | Bau Cengkih di Tidore (prioritas 23) | POV | Sejarah | - | - | - |
+| pov-pong-tiku-toraja | Berdamai demi Ibu (prioritas 24) | POV | Sejarah | - | - | - |
+| pov-prajurit-knil-merah-putih-manado | Merobek Warna Biru (prioritas 25) | POV | Sejarah | - | - | - |
+| pov-prajurit-mataram-hollandia | Benteng Dua Puluh Empat Orang (prioritas 26) | POV | Sejarah | - | - | - |
+| pov-prajurit-portugis-gamlamo | Lima Tahun Terkepung (prioritas 27) | POV | Sejarah | - | - | - |
+| pov-prajurit-sabu-penfui | Jauh dari Sabu (prioritas 28) | POV | Sejarah | - | - | - |
+| pov-prajurit-pamalayu | Mengantar Arca Dewa (prioritas 29) | POV | Sejarah | - | - | - |
+| pov-ratu-kalinyamat | Menunggu Armada Malaka (prioritas 30) | POV | Sejarah | - | - | - |
+| pov-frederick-de-houtman-aceh | Tawanan Sultan Aceh (prioritas 31) | POV | Sejarah | - | - | - |
+| pov-imam-bonjol-pineleng | Jauh dari Bonjol (prioritas 32) | POV | Sejarah | - | - | - |
+| pov-monginsidi-makassar | Guru Muda dari Malalayang (prioritas 33) | POV | Sejarah | - | - | - |
 | narasi-bagong-kembar | Bagong yang Mana? | Narasi | Legenda | - | - | - |
 | narasi-gareng-dadi-ratu | Harga Sehelai Jala | Narasi | Legenda | - | - | - |
 

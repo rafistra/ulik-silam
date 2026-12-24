@@ -4,9 +4,9 @@
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | POV: Kamu Karaeng Pattingalloang di Makassar 1644 |
+| Judul | Memesan Seluruh Dunia |
 | Slug | pov-karaeng-pattingalloang |
-| Versi | v1.1, 2026-12-13 (v1.1: prompt tanpa bingkai putih) |
+| Versi | v1.2, 2026-12-24 (v1.2: pemutakhiran ke aturan skill Desember 2026) |
 | Lapisan | Sejarah |
 | Latar | Makassar, Kerajaan Gowa |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -88,8 +88,8 @@ Garis batas durasi: narasi selesai ±2:46, ditambah ±5 detik elemen merek (pemb
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 7 | 1:02–1:11 | B. Siang terik di dermaga kayu Somba Opu. Karaeng Pattingalloang mengangkat telapak tangan, menolak gulungan perjanjian yang disodorkan dua utusan Kompeni berbaju gelap. Di teluk, kapal-kapal dagang dari berbagai bangsa berlabuh. | [tense] Kompeni menuntut monopoli rempah di pelabuhanmu. [serious] Kamu menolak. [calm] Makassar terbuka untuk semua bangsa, dari Portugis sampai Inggris. | - | Riuh pelabuhan, burung camar, ombak di tiang dermaga. |
-| 8 | 1:11–1:19 | B. Gerbang bata Somba Opu, langit mendung. Barisan keluarga bangsawan Bone yang menjadi sandera berjalan masuk dikawal prajurit Makassar bertombak; seorang anak lelaki sebelas tahun menoleh ke belakang. | [serious] Lalu Gowa menaklukkan Bone. [sad] Di antara sandera yang dibawa ke Makassar, ada seorang anak sebelas tahun. | - | Langkah kaki di tanah, gemerincing tombak, tangis tertahan. |
-| 9 | 1:19–1:29 | A. Sore di ruang baca. Tangan "kamu" menuntun tangan anak itu memegang teropong kulit; anak Bone itu mendongak menatap "kamu" dengan rasa ingin tahu yang waspada. | [calm] Keluarganya mengabdi di rumahmu. [calm] Kamu menyukai anak itu, dan mendidiknya layaknya pangeran. [whispers] Namanya Arung Palakka... ingat nama itu. | - | Ruang sunyi, angin di jendela, tawa anak tertahan. |
+| 8 | 1:11–1:19 | B. Gerbang bata Somba Opu, langit mendung. Barisan keluarga bangsawan Bone yang menjadi sandera berjalan masuk dikawal prajurit Makassar bertombak; seorang anak lelaki, tampak dari belakang, menoleh ke jalan. | [serious] Lalu Gowa menaklukkan Bone. [sad] Di antara sandera yang dibawa ke Makassar, ada seorang anak sebelas tahun. | - | Langkah kaki di tanah, gemerincing tombak, tangis tertahan. |
+| 9 | 1:19–1:29 | A. Sore di ruang baca. Tangan "kamu" menyodorkan teropong kulit kepada anak itu; anak Bone itu meraih teropong dan menatap "kamu" dengan rasa ingin tahu yang waspada. | [calm] Keluarganya mengabdi di rumahmu. [calm] Kamu menyukai anak itu, dan mendidiknya layaknya pangeran. [whispers] Namanya Arung Palakka... ingat nama itu. | - | Ruang sunyi, angin di jendela, tawa anak tertahan. |
 
 ### Babak 4: Dunia dari tembaga
 
@@ -120,12 +120,14 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Karaeng Pattingall
 Character reference sheet of Karaeng Pattingalloang.
 Karaeng Pattingalloang, Makassarese nobleman of about 45, chancellor (mangkubumi) of the Sultanate of Gowa, Makassar, 1644. Slim, upright, medium height, warm medium-brown skin, oval face with a high forehead, alert dark brown eyes under thin arched brows, narrow straight nose, trimmed black moustache and short chin beard with first grey strands, hair tied in a small knot at the nape. Deep red cotton headcloth with fine black checks, wrapped close with one corner folded into a short peak above the forehead; collarless, long-sleeved, hip-length fitted jacket of deep indigo fine cotton with narrow gold-thread edging; loose knee-length white cotton trousers; large-checked maroon, ochre and black silk sarong folded at the waist to below the knees, held by a narrow cream sash; barefoot. Keris with a plain dark wooden hilt tucked upright at the front of the sash; silver ring with a dark red stone on the left ring finger; faint ink stains on the right fingertips. Holds himself upright, head tilted slightly forward, as if about to ask another question.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter portrait of the face, one detail panel of the folded red checked headcloth, the gold-edged indigo jacket cuff, the large-checked silk sarong and the keris hilt, and one first-person panel showing only his two hands and forearms from his own point of view, raised at chest height and holding an open European book: Hands and forearms of a Makassarese nobleman in his mid-forties: warm medium-brown skin, slender long fingers with neatly trimmed nails, faint ink stains on the right index and middle fingertips, a silver ring set with a dark red stone on the left ring finger, long fitted sleeves of a deep indigo fine cotton jacket ending at the wrists with narrow gold-thread edging, no tattoos.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1640s Makassarese nobleman of the Sultanate of Gowa: wrapped checked cotton headcloth, fitted long-sleeved jacket, knee-length trousers under a checked silk sarong, keris at the front of the sash, barefoot.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate 1640s Makassarese nobleman of the Sultanate of Gowa: wrapped checked cotton headcloth, fitted long-sleeved jacket, knee-length trousers under a checked silk sarong, keris at the front of the sash, barefoot.
 Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, Portuguese or Dutch European clothing on him, Arab or Ottoman turbans, gold crowns, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
+
+Foto rujukan: tidak ada (wajah rekaan)
 
 ### Babak 1: Cendana untuk dunia
 
@@ -136,11 +138,19 @@ The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground m
 Medium shot at chest height, the harbour beach below the red-brick walls of Somba Opu at dusk, a wide amber sky above the bay.
 First-person point of view. Hands and forearms of a Makassarese nobleman in his mid-forties: warm medium-brown skin, slender long fingers with neatly trimmed nails, faint ink stains on the right index and middle fingertips, a silver ring set with a dark red stone on the left ring finger, long fitted sleeves of a deep indigo fine cotton jacket ending at the wrists with narrow gold-thread edging, no tattoos. The right hand presses a small brass seal into a blob of red wax on a folded paper letter that rests on a stack of pale, freshly cut sandalwood logs; the left hand holds the letter's edge flat against the wood.
 Beyond the logs three bare-chested porters of different ages, in plain brown and indigo cotton cloths tied at the waist and simple faded head wraps, carry long sandalwood logs on their shoulders toward a small wooden lighter boat, one straining mid-step, one glancing at the water, one wiping sweat; they look at their work, not at the viewer. They are different people from Karaeng Pattingalloang, with no checked red headcloth and no indigo jacket. Far out in the bay a three-masted Dutch merchant ship of the 1640s rides at anchor, sails furled.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm dusk palette of sandalwood brown, brick red and amber gold with deep shadows, historically accurate 1640s Makassar, Sultanate of Gowa, South Sulawesi: long red-brick fortress walls of Somba Opu with corner bastions and cannons, large timber palaces and houses raised on wooden posts with steep thatched roofs, a busy harbour at the Jeneberang river mouth with local sailing boats and visiting European ships.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, modern cargo ships, steel cranes, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm dusk palette of sandalwood brown, brick red and amber gold with deep shadows, historically accurate 1640s Makassar, Sultanate of Gowa, South Sulawesi: long red-brick fortress walls of Somba Opu with corner bastions and cannons, a busy harbour at the Jeneberang river mouth with local sailing boats and visiting European ships.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, modern cargo ships, steel cranes, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 1:** hook: surat pesanan disegel. Durasi: adegan ±10,5 dtk, klip 8 dtk; frame terakhir ditahan ±2,5 dtk.
+
+```
+The red wax settles under the seal, small waves lap the beach, palm leaves stir; the porters shift their weight slightly. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 2 (0:08–0:18):** Kamu Karaeng Pattingalloang, mangkubumi Kerajaan Gowa. Bahasa Portugismu sefasih orang Lisboa. Di tanganmu selalu ada buku Eropa, terutama matematika.
@@ -149,8 +159,8 @@ Aspect ratio: 9:16
 Same character as the Karaeng Pattingalloang reference image.
 Medium shot from a slightly high three-quarter angle, inside a timber reading room of a house raised on posts, late morning light falling through an open wooden window, a high dark timber ceiling above.
 Karaeng Pattingalloang sits cross-legged on a pandan mat, leaning over a large open European printed book on a low wooden reading stand; his right forefinger traces a geometric diagram of circles and triangles while his lips move silently, brows lifted in delight, eyes narrowed in concentration. Behind him low wooden shelves hold stacks of leather- and vellum-bound books, rolled maps and a small brass compass.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm dusk palette of sandalwood brown, brick red and amber gold with deep shadows, historically accurate 1640s Makassarese noble's timber house interior with plank walls, woven mats and imported European books.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, bookshelves of modern paperbacks, glass windows, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm late-morning palette of sandalwood brown, brick red and cream window light, historically accurate 1640s Makassarese noble's timber house interior with plank walls, woven mats and imported European books.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, onion-domed mosques, bookshelves of modern paperbacks, glass windows, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -163,8 +173,8 @@ The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground m
 Medium shot at seated eye level, the same timber reading room in late afternoon, warm low light slanting through the window, shadowed rafters above.
 First-person point of view. Hands and forearms of a Makassarese nobleman in his mid-forties: warm medium-brown skin, slender long fingers with neatly trimmed nails, faint ink stains on the right index and middle fingertips, a silver ring set with a dark red stone on the left ring finger, long fitted sleeves of a deep indigo fine cotton jacket ending at the wrists with narrow gold-thread edging, no tattoos. The right hand writes a list with a quill pen on a sheet of paper on a low wooden table, the lines shown only as unreadable strokes; the left hand holds down a printed world map with curling edges.
 Across the table a Dutch merchant in his thirties, ruddy and clean-shaven with shoulder-length brown hair, a dark wool doublet, a plain white linen falling-band collar and knee breeches, kneels awkwardly on the mat holding a broad-brimmed black felt hat against his chest; he looks straight at the viewer with a polite, tight smile, eyebrows slightly raised, one thumb rubbing the hat brim. He is a different person from Karaeng Pattingalloang.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm dusk palette of sandalwood brown, brick red and amber gold with deep shadows, historically accurate 1640s Makassarese noble's timber house interior and 1640s Dutch merchant dress.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, readable writing on the paper or map, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm late-afternoon palette of sandalwood brown, brick red and amber gold with deep shadows, historically accurate 1640s Makassarese noble's timber house interior and 1640s Dutch merchant dress.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, onion-domed mosques, readable writing on the paper or map, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -179,8 +189,8 @@ The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground m
 Medium shot at seated eye level, a shaded timber veranda of a house raised on posts at midday, bright sea glare and palm fronds beyond the railing, a deep thatched eave above.
 First-person point of view. Hands and forearms of a Makassarese nobleman in his mid-forties: warm medium-brown skin, slender long fingers with neatly trimmed nails, faint ink stains on the right index and middle fingertips, a silver ring set with a dark red stone on the left ring finger, long fitted sleeves of a deep indigo fine cotton jacket ending at the wrists with narrow gold-thread edging, no tattoos. The left hand holds open a printed astronomy book showing a diagram of concentric heavenly circles; the right forefinger jabs at the diagram mid-question.
 Opposite sits a thin European Jesuit priest in his mid-fifties with a long grey beard, a sunburnt lined face and thinning grey hair, wearing a plain black cassock buttoned to the neck; he sits cross-legged a little stiffly, leaning forward with one finger raised as he explains, eyebrows high, mouth open mid-sentence, looking straight at the viewer with amused surprise. He is a different person from Karaeng Pattingalloang.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, lamp-lit palette of ochre, warm brown and black with deep shadows, night scenes in deep indigo with pale moonlight and one warm lamp glow, historically accurate 1640s Makassar timber veranda and 1640s Jesuit missionary dress.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, crucifixes held up toward the viewer, readable text in the book, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, shaded midday palette of ochre and warm brown with bright hazy light beyond the veranda, historically accurate 1640s Makassar timber veranda and 1640s Jesuit missionary dress.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, crucifixes held up toward the viewer, readable text in the book, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -192,8 +202,8 @@ Aspect ratio: 9:16
 Same character as the Karaeng Pattingalloang reference image.
 Medium shot at eye level from beside the priest's shoulder, the same timber veranda at dusk, an orange sky fading behind the palms and a single oil lamp just lit.
 Karaeng Pattingalloang closes the astronomy book with one hand, head tilted back in a soft laugh, eyes creased with warmth and a little irony, his other hand resting near a low carved wooden stand that holds a closed, cloth-wrapped Qur'an. In the foreground, seen three-quarter from behind, a thin European Jesuit priest in his mid-fifties with a long grey beard, a sunburnt lined face and thinning grey hair, wearing a plain black cassock buttoned to the neck bends over a small notebook on his knee, quill moving, his eyes on the page. He is a different person from Karaeng Pattingalloang.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, lamp-lit palette of ochre, warm brown and black with deep shadows, night scenes in deep indigo with pale moonlight and one warm lamp glow, historically accurate 1640s Makassar timber veranda.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, open Qur'an pages with readable script, readable notebook text, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusk palette of ochre, warm brown and fading orange with one warm oil-lamp glow, historically accurate 1640s Makassar timber veranda.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, onion-domed mosques, open Qur'an pages with readable script, readable notebook text, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -206,8 +216,8 @@ The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground m
 Medium shot at standing chest height, the top of a red-brick bastion of Somba Opu at night, a huge pale moon low over the dark bay and a sky full of faint stars above.
 First-person point of view. Hands and forearms of a Makassarese nobleman in his mid-forties: warm medium-brown skin, slender long fingers with neatly trimmed nails, faint ink stains on the right index and middle fingertips, a silver ring set with a dark red stone on the left ring finger, long fitted sleeves of a deep indigo fine cotton jacket ending at the wrists with narrow gold-thread edging, no tattoos. Both hands raise a long slim telescope made of a tube of tooled brown leather over pasteboard with a small lens at each end; the left hand supports the far end, the right hand steadies the eyepiece near the viewer, aimed at the moon.
 Below the parapet an old iron cannon points out to sea, and the lanterns of several anchored ships glow on the black water; one of them is a tall three-masted European ship. No people are visible.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, lamp-lit palette of ochre, warm brown and black with deep shadows, night scenes in deep indigo with pale moonlight and one warm lamp glow, historically accurate 1640s Makassar, Sultanate of Gowa, South Sulawesi: long red-brick fortress walls of Somba Opu with corner bastions and cannons, large timber palaces and houses raised on wooden posts with steep thatched roofs, a busy harbour at the Jeneberang river mouth with local sailing boats and visiting European ships.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, modern brass refracting telescopes on tripods, observatory domes, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep indigo night palette with pale moonlight on brick red, historically accurate 1640s Makassar, Sultanate of Gowa, South Sulawesi: long red-brick fortress walls of Somba Opu with corner bastions and cannons, a busy harbour at the Jeneberang river mouth with local sailing boats and visiting European ships.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, modern brass refracting telescopes on tripods, observatory domes, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -221,8 +231,8 @@ Aspect ratio: 9:16
 Same character as the Karaeng Pattingalloang reference image.
 Medium-wide shot from a low angle, a long timber jetty below the red-brick walls of Somba Opu at bright midday, a wide pale-blue sky and a crowded bay behind.
 Karaeng Pattingalloang stands with his weight on his back foot, his right palm raised in a calm, firm refusal toward a rolled document, his chin lifted, lips set in a thin polite smile, eyes steady on the envoys. Facing him two Dutch merchants in dark wool doublets with plain white linen falling-band collars, knee breeches and broad-brimmed black felt hats: the older one, stout and grey-whiskered, holds out the rolled document with a frown; the younger one, thin and pale, glances sideways at the ships. They are different people from Karaeng Pattingalloang. In the bay behind them anchored vessels of different kinds crowd together: a tall Portuguese carrack with a high stern, a slimmer English ship, and many small local sailing boats with tilted rectangular sails.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, bright midday palette of sun-bleached cream, brick red and dull turquoise sea, turning muted grey-brown for the hostage scene, historically accurate 1640s Makassar, Sultanate of Gowa, South Sulawesi: long red-brick fortress walls of Somba Opu with corner bastions and cannons, large timber palaces and houses raised on wooden posts with steep thatched roofs, a busy harbour at the Jeneberang river mouth with local sailing boats and visiting European ships.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, modern flags, national emblems, steamships, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, bright midday palette of sun-bleached cream, brick red and dull turquoise sea, historically accurate 1640s Makassar, Sultanate of Gowa, South Sulawesi: long red-brick fortress walls of Somba Opu with corner bastions and cannons, a busy harbour at the Jeneberang river mouth with local sailing boats and visiting European ships.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, modern flags, national emblems, steamships, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -232,9 +242,9 @@ Aspect ratio: 9:16
 
 ```
 Medium-wide shot at eye level, the arched gateway in the red-brick walls of Somba Opu under a heavy grey sky, dust in the air.
-A line of Bugis noble captives walks through the gate: a tired middle-aged man with a plain dark headcloth and a faded checked sarong, a woman in a long loose dark blouse and sarong holding her shawl tight, and behind them a slim Bugis boy of about eleven with a narrow serious face, large dark eyes and short-cropped black hair, bare-chested, wearing a plain faded blue-and-white checked cotton sarong tied at the waist, who turns his head to look back over his shoulder at the road behind, lips pressed together, eyes wet but defiant. Makassarese guards of different ages, bare-chested with plain dark cloths tied at the waist and long spears, walk beside them, one glancing at the boy with pity, another staring ahead. None of them wears a red checked headcloth or an indigo jacket.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, bright midday palette of sun-bleached cream, brick red and dull turquoise sea, turning muted grey-brown for the hostage scene, historically accurate 1640s Makassar, Sultanate of Gowa, South Sulawesi: long red-brick fortress walls of Somba Opu with corner bastions and cannons, large timber palaces and houses raised on wooden posts with steep thatched roofs, a busy harbour at the Jeneberang river mouth with local sailing boats and visiting European ships.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, chains or shackles, blood, gore, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+A line of Bugis noble captives walks through the gate: a tired middle-aged man with a plain dark headcloth and a faded checked sarong, a woman in a long loose dark blouse and sarong holding her shawl tight, and behind them a young Bugis boy seen from behind, with short-cropped black hair, a plain long-sleeved cream cotton shirt and a faded blue-and-white checked cotton sarong, turning his head toward the road behind. Makassarese guards of different ages, bare-chested with plain dark cloths tied at the waist and long spears, walk ahead at a distance, one looking down at the road, another staring forward. None of them wears a red checked headcloth or an indigo jacket.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted grey-brown and brick-red palette under a heavy grey sky, historically accurate 1640s Makassar, Sultanate of Gowa, South Sulawesi: long red-brick fortress walls of Somba Opu with corner bastions and cannons.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, onion-domed mosques, chains or shackles, blood, gore, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -244,11 +254,11 @@ Aspect ratio: 9:16
 
 ```
 The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground match the first-person panel of the Karaeng Pattingalloang reference image.
-Medium shot at a child's eye level, the timber reading room in warm late-afternoon light, shelves of books and rolled maps behind, dark rafters above.
-First-person point of view. Hands and forearms of a Makassarese nobleman in his mid-forties: warm medium-brown skin, slender long fingers with neatly trimmed nails, faint ink stains on the right index and middle fingertips, a silver ring set with a dark red stone on the left ring finger, long fitted sleeves of a deep indigo fine cotton jacket ending at the wrists with narrow gold-thread edging, no tattoos. The right hand guides the small hands of a boy around the same long leather telescope; the left hand rests lightly on the boy's shoulder.
-The boy is a slim Bugis boy of about eleven with a narrow serious face, large dark eyes and short-cropped black hair, bare-chested, wearing a plain faded blue-and-white checked cotton sarong tied at the waist; he looks up straight at the viewer with wary curiosity, brows drawn together, mouth slightly open as if about to ask something, fingers gripping the telescope tightly. He is a different person from Karaeng Pattingalloang.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, bright midday palette of sun-bleached cream, brick red and dull turquoise sea, turning muted grey-brown for the hostage scene, historically accurate 1640s Makassarese noble's timber house interior.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, modern school uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Medium shot at seated eye level, the timber reading room in warm late-afternoon light, shelves of books and rolled maps behind, dark rafters above.
+First-person point of view. Hands and forearms of a Makassarese nobleman in his mid-forties: warm medium-brown skin, slender long fingers with neatly trimmed nails, faint ink stains on the right index and middle fingertips, a silver ring set with a dark red stone on the left ring finger, long fitted sleeves of a deep indigo fine cotton jacket ending at the wrists with narrow gold-thread edging, no tattoos. The right hand holds out the same long leather telescope; the left hand points toward the open window.
+Across a low table sits the same young Bugis boy, with short-cropped black hair, a plain long-sleeved cream cotton shirt and a faded blue-and-white checked cotton sarong; he reaches for the telescope with both hands and looks straight at the viewer, curious and a little wary. He is a different person from Karaeng Pattingalloang.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm late-afternoon palette of timber brown, cream and amber, historically accurate 1640s Makassarese noble's timber house interior.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, onion-domed mosques, modern school uniforms, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -263,8 +273,8 @@ The viewer is Karaeng Pattingalloang: the hands and forearms in the foreground m
 Medium shot at standing chest height, a large timber hall at night lit by many oil lamps, a high dark roof with heavy beams above.
 First-person point of view. Hands and forearms of a Makassarese nobleman in his mid-forties: warm medium-brown skin, slender long fingers with neatly trimmed nails, faint ink stains on the right index and middle fingertips, a silver ring set with a dark red stone on the left ring finger, long fitted sleeves of a deep indigo fine cotton jacket ending at the wrists with narrow gold-thread edging, no tattoos. Both hands pull a heavy canvas sheet off a huge sphere, the cloth sliding away in a wave.
 Revealed is a giant terrestrial globe about 1.3 metres across with an engraved copper surface showing seventeenth-century coastlines, small sailing ships, sea monsters and ornate cartouches, set in a heavy carved dark-wood stand with a broad flat horizon ring and a brass meridian ring, with no readable lettering; lamp flames reflect in warm points across the copper. Around the broken wooden shipping crate three Makassarese porters of different ages and builds, bare-chested in plain cotton cloths, step back in awe, one with a crowbar still in hand, one covering his mouth, one laughing; they look at the globe, not at the viewer. They are different people from Karaeng Pattingalloang, with no checked red headcloth and no indigo jacket.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, glowing copper, lamp gold and deep brown shadows, the Amsterdam scene in soft grey window light with a warm candle accent, historically accurate 1650 Dutch-made large terrestrial globe in a 1650s Makassar timber hall.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, modern political world maps, a complete outline of Australia, Antarctica, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, glowing copper, lamp gold and deep brown shadows, historically accurate 1650 Dutch-made large terrestrial globe in a 1650s Makassar timber hall.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, modern political world maps, a complete outline of Australia, Antarctica, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -275,8 +285,8 @@ Aspect ratio: 9:16
 ```
 Medium shot at eye level, a modest wood-panelled room in a seventeenth-century Amsterdam canal house on a grey afternoon, a tall leaded-glass window above the desk showing rain and stepped brick gables.
 A grey-haired Dutch poet in his early sixties with a thin moustache and small pointed beard, wearing a plain black doublet and a white linen falling-band collar, leans over a wooden desk, quill pausing above a sheet of paper, eyes lifted toward the window as he searches for a word, lips parted, his free hand resting on a small sketch of a globe. A single candle burns beside an inkpot.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, glowing copper, lamp gold and deep brown shadows, the Amsterdam scene in soft grey window light with a warm candle accent, historically accurate 1650 Amsterdam interior and Dutch burgher dress.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, readable writing on the paper, modern furniture, Makassarese clothing on the poet, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, soft grey window light over dark oak brown, historically accurate 1650 Amsterdam interior and Dutch burgher dress.
+Avoid parang batik pattern, onion-domed mosques, modern globes with political colours, readable writing on the paper, modern furniture, Makassarese clothing on the poet, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -288,8 +298,8 @@ Aspect ratio: 9:16
 Same character as the Karaeng Pattingalloang reference image.
 Medium close shot at eye level, the same lamp-lit timber hall at night, the dark roof beams above lost in shadow.
 Karaeng Pattingalloang, now about fifty-one with more grey at the temples and in his beard, slowly turns a giant terrestrial globe about 1.3 metres across with an engraved copper surface showing seventeenth-century coastlines, small sailing ships, sea monsters and ornate cartouches, set in a heavy carved dark-wood stand with a broad flat horizon ring and a brass meridian ring, with no readable lettering with his left hand while his right forefinger traces a coastline; his face is lit from below by a single oil lamp, brows softly raised, eyes wide with wonder, a faint uncertain smile. The copper surface glows warm where his finger passes.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, glowing copper, lamp gold and deep brown shadows, the Amsterdam scene in soft grey window light with a warm candle accent, historically accurate 1650s Makassar timber hall.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, modern political world maps, a complete outline of Australia, Antarctica, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, glowing copper, lamp gold and deep brown shadows, historically accurate 1650s Makassar timber hall.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, modern political world maps, a complete outline of Australia, Antarctica, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -303,8 +313,8 @@ Aspect ratio: 9:16
 Same character as the Karaeng Pattingalloang reference image.
 Medium shot from a slightly high angle, the courtyard of a timber palace inside Somba Opu under a low overcast sky, grey light and wind moving the palm fronds above.
 Karaeng Pattingalloang, about fifty-three with grey in his beard, kneels beside a wooden bier covered with plain white cloth, his head bowed, one hand pressed flat on his chest, eyes closed, lips moving in silent prayer. Behind him mourners of different ages in plain dark sarongs and white headcloths sit on mats with heads lowered, one old man wiping his eyes, a young man staring at the ground. They are different people from Karaeng Pattingalloang, with no red checked headcloth.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted ash grey, ember red and smoke brown with one warm lamp or torch glow, historically accurate 1650s Makassar Muslim royal mourning in a timber palace courtyard.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, visible body or face of the deceased, coffins of European style, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted palette of ash grey and timber brown under a low overcast sky, historically accurate 1650s Makassar Muslim royal mourning in a timber palace courtyard.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, onion-domed mosques, visible body or face of the deceased, coffins of European style, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -315,11 +325,19 @@ Aspect ratio: 9:16
 ```
 Medium shot at seated eye level, the empty timber reading room at night, deep shadow filling the rafters above.
 An empty pandan mat lies before a low wooden reading stand with a closed vellum-bound book; behind it the shelves of books stand untouched and the giant engraved copper globe in its dark-wood stand is half lost in shadow. A single oil lamp on the floor burns low, its small flame bending, a thin thread of smoke rising. No people.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted ash grey, ember red and smoke brown with one warm lamp or torch glow, historically accurate 1650s Makassarese noble's timber house interior.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, ghosts or human figures, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, near-black brown palette with one low amber oil-lamp flame, historically accurate 1650s Makassarese noble's timber house interior.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, onion-domed mosques, ghosts or human figures, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 14:** momen hening: ruang baca kosong. Durasi: adegan ±8 dtk, klip 8 dtk.
+
+```
+The low lamp flame bends and shrinks, a thin thread of smoke rises, light slides slowly across the copper globe. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 15 (2:22–2:34):** Dua belas tahun kemudian, Kompeni menyerbu. Di sisi Speelman berdiri Arung Palakka, anak Bone yang dulu kamu didik. Bagi Bone, itu pembebasan. Bagi Gowa, kekalahan.
@@ -327,8 +345,8 @@ Aspect ratio: 9:16
 ```
 Wide shot from a low angle on the beach, the coast near Somba Opu under a smoke-darkened sky, the long red-brick walls far in the distance.
 Offshore, three-masted Dutch ships fire their cannon in bursts of orange flame and white smoke. On the sand a mixed allied force advances: Bugis warriors of different ages with long spears and round shields, bare-chested or in plain dark jackets, one shouting with mouth wide, one crouching as he runs; beside them Dutch musketeers in broad-brimmed hats and bandoliers kneel to aim toward the walls. Everyone looks toward the fortress, not at the viewer. None of them wears a red checked headcloth or an indigo jacket.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted ash grey, ember red and smoke brown with one warm lamp or torch glow, historically accurate 1660s Makassar War: Dutch East India Company ships and musketeers with Bugis allies before the red-brick walls of Somba Opu.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, gore, blood, dead bodies, modern uniforms, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted ash grey, ember red and smoke brown under a smoke-darkened sky, historically accurate 1660s Makassar War: Dutch East India Company ships and musketeers with Bugis allies before the red-brick walls of Somba Opu.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, gore, blood, dead bodies, modern uniforms, characters looking at the camera, background figures copying Karaeng Pattingalloang's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -339,11 +357,19 @@ Aspect ratio: 9:16
 ```
 Medium shot at ground level, a wide breach torn in the thick red-brick wall of Somba Opu at smoky dusk, a dim red sky above the broken wall and drifting ash.
 On the rubble in the foreground a single leather-bound book lies open, its pages lifting in the hot wind, a few embers glowing among the broken bricks. Through the breach, faint distant silhouettes of soldiers move in the smoke, too far away to show faces. A last warm glow of fire lights the edges of the bricks.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted ash grey, ember red and smoke brown with one warm lamp or torch glow, historically accurate ruined seventeenth-century red-brick fortress wall of Somba Opu, Makassar, June 1669.
-Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, pinisi schooners, onion-domed mosques, modern globes with political colours, brass tripod telescopes, eyeglasses, gore, blood, dead bodies, readable text in the book, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, smoky dusk palette of brick red, ash grey and ember glow, historically accurate ruined seventeenth-century red-brick fortress wall of Somba Opu, Makassar, June 1669.
+Avoid parang batik pattern, batik motifs of any kind, baju bodo blouses on men, woven songkok caps, buttoned European-cut jackets on Makassarese men, Javanese blangkon or beskap, onion-domed mosques, gore, blood, dead bodies, readable text in the book, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 16:** penutup: buku di reruntuhan. Durasi: adegan ±15,5 dtk, klip 8 dtk; frame terakhir ditahan ±7,5 dtk.
+
+```
+The pages of the open book lift and turn in the hot wind, embers glow and fade, smoke drifts through the breach. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ## Panduan narasi dan audio
@@ -486,6 +512,8 @@ Bunyi yang sulit: derit poros bola dunia tembaga (12) jarang ada di pustaka; cad
 
 ### Teks dan subtitle
 
+**Keterangan judul:** Karaeng Pattingalloang, 1644–1654
+
 Teks layar penanda: adegan 1 `Makassar, 1644.`, adegan 10 `Awal 1651.`, adegan 11 `Amsterdam.`, adegan 13 `1653.`, adegan 14 `1654.`, adegan 15 `1666–1669.`. Kata kunci subtitle yang bisa ditebalkan: seluruh dunia, cendana, Bukan Belanda, agamamu, ingat nama itu, tembaga, aus.
 
 ## Kartu Ulikan
@@ -507,7 +535,7 @@ Alternatif judul: POV: Kamu Mangkubumi Gowa yang Memesan Bola Dunia / POV: Kamu 
 ```
 Ia membayar dengan kayu cendana. Yang ia pesan: bola dunia raksasa dari Amsterdam.
 
-Karaeng Pattingalloang, mangkubumi Gowa 1639–1654, memesan bola dunia, peta, atlas, dan teropong pada 1644, dengan keterangan berbahasa Spanyol, Portugis, atau Latin. Sejarawan Anthony Reid menyebut ia dan ayahnya, Karaeng Matoaya, dua mangkubumi jenius berturut-turut.
+Karaeng Pattingalloang, mangkubumi Gowa 1639–1654, memesan bola dunia, peta, atlas, dan teropong pada 1644. Sejarawan Anthony Reid menyebut ia dan ayahnya, Karaeng Matoaya, dua mangkubumi jenius berturut-turut.
 
 Kalau kamu di posisinya, kamu tetap membuka pelabuhan untuk semua bangsa, atau mengalah pada monopoli Kompeni?
 
@@ -618,7 +646,7 @@ Dramatisasi berdasarkan catatan sejarah. Sumber utama: Anthony Reid (BKI, 2000);
 | Alexandre de Rhodes | Wajah dan busana | Pastor Jesuit ±55 tahun, janggut abu panjang, jubah hitam berkancing sampai leher | Lahir 1591/93 (Revista de Cultura); jubah hitam Jesuit tafsir umum; potret de Rhodes belum dilihat | Tafsir |
 | Pedagang dan utusan Kompeni | Busana | Doublet wol gelap, kerah linen putih jatuh, celana selutut, topi laken hitam bertepi lebar | Kerah linen polos (falling band) menggantikan ruff sekitar 1640 dan menjadi "universal" pada 1650 (Wikipedia EN "Band (neckwear)"); doublet dan topi tafsir umum busana Belanda 1640-an | Tafsir |
 | Joost van den Vondel | Wajah dan busana | Lelaki awal 60-an, rambut abu, kumis tipis dan janggut runcing kecil, doublet hitam, kerah linen putih | Lahir 1587, jadi berumur 62–63 pada 1650 (Wikipedia EN); kerah: Wikipedia "Band (neckwear)"; potret Vondel belum dilihat | Tafsir |
-| Arung Palakka kecil | Wajah dan busana | Anak Bugis ±11 tahun, rambut cepak, bertelanjang dada, sarung katun kotak biru-putih pudar | Umur dari Wikipedia ID; busana tafsir. Potret Palakka dewasa ada di cetakan de Hooghe ±1670 (Nationaal Archief VELH0619.68; Rijksmuseum RP-P-OB-75-350), tetapi tidak dipakai karena ia hanya tampil sebagai anak | Rekaan |
+| Arung Palakka kecil | Wajah dan busana | Anak Bugis (usianya tidak ditulis di prompt), rambut cepak, baju katun krem lengan panjang, sarung katun kotak biru-putih pudar | Umur dari Wikipedia ID; busana tafsir. Potret Palakka dewasa ada di cetakan de Hooghe ±1670 (Nationaal Archief VELH0619.68; Rijksmuseum RP-P-OB-75-350), tetapi tidak dipakai karena ia hanya tampil sebagai anak | Rekaan |
 | Sandera dan pasukan Bugis | Busana dan senjata | Kain kotak pudar, jaket gelap polos, tombak panjang, perisai bundar | Cetakan de Hooghe tentang penaklukan Makassar memperlihatkan "lances, daggers, swords, axes and firearms" (Atlas of Mutual Heritage 4127); busana tafsir | Tafsir |
 | Kuli dan prajurit Makassar | Busana | Bertelanjang dada, kain katun polos cokelat atau nila, ikat kepala pudar | Tafsir untuk pekerja pelabuhan; tidak ada sumber khusus | Tafsir |
 | Latar | Benteng Somba Opu | Tembok bata merah panjang dengan bastion di sudut dan meriam | Benteng persegi ±240 × 500 m, bastion di tiap sudut, tembok bata merah tebal 3,5 m (Wikipedia EN "Fort Somba Opu"); tembok ±3,5 m, benteng "heavily armed" (Leen Helmink); di atas pulau delta Jeneberang (Wikipedia EN) | Terverifikasi |
@@ -665,6 +693,7 @@ Semua gambar di bawah belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gem
 | --- | --- | --- | --- |
 | v1 | 2026-11-08 | Konsep awal | - |
 | v1.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
+| v1.2 | 2026-12-24 | Pemutakhiran ke aturan skill Desember 2026: judul kartu pendek dan Keterangan judul; baris Foto rujukan untuk Karaeng Pattingalloang; palet per adegan; latar dan Avoid hanya memuat unsur yang relevan dengan adegannya; deskripsi tokoh dan adegan yang berisiko ditolak generator atau tidak cocok dengan rujukan disesuaikan; caption diringkas; gerak klip untuk adegan 1, 14, 16. Narasi tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 

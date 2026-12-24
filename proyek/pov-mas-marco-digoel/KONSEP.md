@@ -4,9 +4,9 @@
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | POV: Kamu Mas Marco, Dibuang ke Boven Digoel |
+| Judul | Kamp Tanpa Pagar |
 | Slug | pov-mas-marco-digoel |
-| Versi | v2.1, 2026-12-13 (v2.1: prompt tanpa bingkai putih) |
+| Versi | v2.2, 2026-12-24 (v2.2: pemutakhiran ke aturan skill Desember 2026) |
 | Lapisan | Sejarah |
 | Latar | Boven Digoel, Papua |
 | Durasi | 3:00 maksimum, target ±2:50 (perkiraan 2:52 termasuk ±5 dtk elemen merek, dihitung skrip @130 kpm) |
@@ -45,7 +45,7 @@ Gaya: detailed vector art, garis bersih, warna datar dengan bayangan halus, pale
 
 **Deskripsi tokoh baku: Mas Marco**
 
-Mas Marco Kartodikromo, a Javanese journalist and novelist aged about 37, a political exile at the Boven-Digoel camp in Dutch New Guinea in the late 1920s. Slim, wiry build, medium-brown skin, oval face with high cheekbones and slightly hollow cheeks, dark alert eyes under straight thick brows, broad nose, full lips, short black side-parted 1920s Western haircut. He wears a worn off-white cotton drill jas tutup jacket with a low stand-up collar, five plain buttons and two breast pockets, frayed at the cuffs and smudged with red mud, over a white undershirt; loose dark grey cotton trousers of Western cut; scuffed brown leather lace-up shoes with grey socks; outdoors, a battered dark brown felt hat with a dented crown. A small battered notebook and a pencil stub sit in his left breast pocket. No jewelry. He carries himself with restless energy, leaning forward when he listens, chin lifted in defiance.
+Mas Marco Kartodikromo, a Javanese journalist and novelist aged about 37, a political exile at the Boven-Digoel camp in Dutch New Guinea in the late 1920s. Slim, wiry build, medium-brown skin, broad oval face, a little thinner in exile, dark alert eyes under thin arched brows, broad nose, full lips, short black side-parted 1920s Western haircut. He wears a worn off-white cotton drill jas tutup jacket with a low stand-up collar, five plain buttons and two breast pockets, frayed at the cuffs and smudged with red mud, over a white undershirt; loose dark grey cotton trousers of Western cut; scuffed brown leather lace-up shoes with grey socks; outdoors, a battered dark brown felt hat with a dented crown. A small battered notebook and a pencil stub sit in his left breast pocket. No jewelry. He carries himself with restless energy, leaning forward when he listens, chin lifted in defiance.
 
 Catatan: di adegan 5 (sekitar 1914) Marco tampil lebih muda (±24 tahun) dengan jas putih bersih; di adegan 7 dan 8 (1926) jasnya bersih tanpa lumpur; di adegan 15 ia lebih kurus dan hanya berkaus dalam. Topi laken hanya dipakai di luar ruangan (adegan 2, 3, 8, 13) dan dilepas di dalam ruangan. Wajah tetap sama.
 
@@ -103,16 +103,16 @@ Garis batas durasi: narasi selesai ±2:49, ditambah ±5 dtk elemen merek = ±2:5
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 0:00–0:08 | A. Turun dari dermaga kayu ke tepi sungai berlumpur merah di Tanah Merah, sore berkabut. Kedua pergelangan tangan masih terhubung rantai besi pendek; kedua tangan mendekap tali peti kayu kecil di depan dada, nyamuk berkerumun di depan buku jari. Di depan: lereng tanah merah, deretan barak panjang beratap rumbia di antara tunggul pohon, dinding hutan hijau gelap. Seorang serdadu KNIL bersandar bosan di tiang, menatap sungai. | [tense] Kamu tiba di sebuah kamp tanpa pagar. [serious] Hutan, sungai, dan nyamuk sudah cukup menjadi penjagamu. | Tanah Merah, Boven Digoel, 1927. | Narator; dengung nyamuk, riak sungai |
-| 2 | 0:08–0:14 | B. Close-up sedang, sudut sedikit rendah: Mas Marco, topi laken terdorong ke belakang, menoleh ke arah sungai sambil melangkah, keringat di pelipis, alis bertaut, bibir terkatup, campuran lelah dan bangga. Di belakangnya orang-orang buangan lain, masih berpakaian rapi tetapi kusut, turun dari kapal membawa tikar gulung dan buntelan. | [calm] Namamu Mas Marco Kartodikromo. [serious] Wartawan, penulis Student Hidjo. [sad] Dan kini, orang buangan. | - | Narator; langkah di dermaga kayu, gumam orang buangan |
+| 2 | 0:08–0:14 | B. Close-up sedang, sudut sedikit rendah: Mas Marco, topi laken terdorong ke belakang, menoleh ke arah sungai sambil melangkah, keringat di pelipis, alis bertaut, bibir terkatup, campuran lelah dan bangga. Di belakangnya orang-orang buangan lain, masih berpakaian rapi tetapi kusut, turun dari kapal membawa tikar gulung dan buntelan. | [calm] Namamu Mas Marco Kartodikromo. [serious] Wartawan, penulis Student Hijo. [sad] Dan kini, orang buangan. | - | Narator; langkah di dermaga kayu, gumam orang buangan |
 | 3 | 0:14–0:23 | B. Bidikan sangat lebar dari atas: kapal uap pemerintah berlambung putih di dermaga kayu, mungil di depan hutan tanpa ujung di kedua tepi Digul, senja. Sosok kecil Marco di dermaga menoleh ke hulu, jas berkibar. | [calm] Kapal uap merapat di Sungai Digul, ratusan kilometer ke hulu. [curious] Bagaimana sebuah pena bisa membawamu sejauh ini? | - | Narator; peluit kapal uap jauh, burung hutan |
 
 ### Babak 2: Pena yang dipenjara
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 4 | 0:23–0:35 | A. Kantor perusahaan kereta api di Semarang, siang; lokomotif uap terlihat di jendela. Tangan kanan (lengan jas putih bersih, lebih muda) mendorong amplop gaji kembali ke seberang meja, tangan kiri menekan meja. Juru tulis Belanda berkacamata bulat terpaku dengan pena terangkat, menatap "kamu" dengan kaget. | [curious] Enam belas tahun sebelumnya, kamu keluar dari perusahaan kereta api: upah dibedakan menurut ras. [calm] Di Medan Prijaji, koran Tirto Adhi Soerjo, kamu belajar menjadi wartawan. | Semarang, 1911. | Narator; desis lokomotif uap di luar jendela |
-| 5 | 0:35–0:42 | B. Bidikan sedang-lebar, sudut rendah: bengkel cetak kecil di Surakarta, sekitar 1914. Marco muda (±24 tahun, jas putih) membanting lembar cetak percobaan ke mesin cetak tangan dan menunjuk satu kolom, rahang mengeras, mata menyala. Dua penata huruf saling melirik cemas. | [serious] Tahun 1914, kamu memimpin Doenia Bergerak. [tense] Tulisanmu menyerang pemerintah kolonial. [sighs] [resigned] Hasilnya: penjara. | - | Narator; ketukan mesin cetak tangan |
-| 6 | 0:42–0:55 | A. Sel penjara bercat kapur di Weltevreden, Batavia; seberkas cahaya lewat jeruji membentuk garis-garis bayangan. Tangan kanan (lengan jas putih) menulis dengan pensil pendek, tangan kiri menahan tumpukan halaman. | [calm] Di balik jeruji, kamu menulis Student Hidjo. [serious] Lalu syair, novel, penjara lagi. [serious] Semboyanmu: sama rata, sama rasa. [tense] Pada 1926, kamu melangkah lebih jauh dari tulisan. | - | Narator; goresan pensil di kertas |
+| 4 | 0:23–0:35 | A. Kantor perusahaan kereta api di Semarang, siang; lokomotif uap terlihat di jendela. Tangan kanan (lengan jas putih bersih, lebih muda) mendorong amplop gaji kembali ke seberang meja, tangan kiri menekan meja. Juru tulis Belanda berkacamata bulat terpaku dengan pena terangkat, menatap "kamu" dengan kaget. | [curious] Enam belas tahun sebelumnya, kamu keluar dari perusahaan kereta api: upah dibedakan menurut ras. [calm] Di Medan Priyayi, koran Tirto Adhi Suryo, kamu belajar menjadi wartawan. | Semarang, 1911. | Narator; desis lokomotif uap di luar jendela |
+| 5 | 0:35–0:42 | B. Bidikan sedang-lebar, sudut rendah: bengkel cetak kecil di Surakarta, sekitar 1914. Marco muda (±24 tahun, jas putih) membanting lembar cetak percobaan ke mesin cetak tangan dan menunjuk satu kolom, rahang mengeras, mata menyala. Dua penata huruf saling melirik cemas. | [serious] Tahun 1914, kamu memimpin Dunia Bergerak. [tense] Tulisanmu menyerang pemerintah kolonial. [sighs] [resigned] Hasilnya: penjara. | - | Narator; ketukan mesin cetak tangan |
+| 6 | 0:42–0:55 | A. Sel penjara bercat kapur di Weltevreden, Batavia; seberkas cahaya lewat jeruji membentuk garis-garis bayangan. Tangan kanan (lengan jas putih) menulis dengan pensil pendek, tangan kiri menahan tumpukan halaman. | [calm] Di balik jeruji, kamu menulis Student Hijo. [serious] Lalu syair, novel, penjara lagi. [serious] Semboyanmu: sama rata, sama rasa. [tense] Pada 1926, kamu melangkah lebih jauh dari tulisan. | - | Narator; goresan pensil di kertas |
 
 ### Babak 3: November 1926
 
@@ -155,14 +155,17 @@ Cara pakai: buat lembar karakter dulu dan simpan sebagai "Mas Marco". Unggah lem
 
 ```
 Character reference sheet of Mas Marco.
-Mas Marco Kartodikromo, a Javanese journalist and novelist aged about 37, a political exile at the Boven-Digoel camp in Dutch New Guinea in the late 1920s. Slim, wiry build, medium-brown skin, oval face with high cheekbones and slightly hollow cheeks, dark alert eyes under straight thick brows, broad nose, full lips, short black side-parted 1920s Western haircut. He wears a worn off-white cotton drill jas tutup jacket with a low stand-up collar, five plain buttons and two breast pockets, frayed at the cuffs and smudged with red mud, over a white undershirt; loose dark grey cotton trousers of Western cut; scuffed brown leather lace-up shoes with grey socks; outdoors, a battered dark brown felt hat with a dented crown. A small battered notebook and a pencil stub sit in his left breast pocket. No jewelry. He carries himself with restless energy, leaning forward when he listens, chin lifted in defiance.
+Mas Marco Kartodikromo, a Javanese journalist and novelist aged about 37, a political exile at the Boven-Digoel camp in Dutch New Guinea in the late 1920s. Slim, wiry build, medium-brown skin, broad oval face, a little thinner in exile, dark alert eyes under thin arched brows, broad nose, full lips, short black side-parted 1920s Western haircut. He wears a worn off-white cotton drill jas tutup jacket with a low stand-up collar, five plain buttons and two breast pockets, frayed at the cuffs and smudged with red mud, over a white undershirt; loose dark grey cotton trousers of Western cut; scuffed brown leather lace-up shoes with grey socks; outdoors, a battered dark brown felt hat with a dented crown. A small battered notebook and a pencil stub sit in his left breast pocket. No jewelry. He carries himself with restless energy, leaning forward when he listens, chin lifted in defiance.
 Full-body front view, side view and back view in a relaxed, natural standing posture; one three-quarter portrait of the face; one detail panel of the frayed jacket cuff, the breast pocket with the battered notebook and pencil stub, the battered felt hat and the scuffed lace-up shoes; one first-person panel showing only the hands and forearms from the viewer's own point of view, raised to chest height and holding an open notebook and a pencil: Medium-brown Javanese hands and forearms of a slim man in his late thirties, long slender fingers with ink stains on the right index and middle finger, short clipped nails, a faint writing callus on the right middle finger, visible veins on thin wrists; sleeves of a worn off-white cotton jas tutup jacket with plain buttoned cuffs, slightly frayed and smudged with red mud; no rings or jewelry.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate late-1920s Javanese educated man in Western-style dress living in exile, like the political internees who arrived at Boven-Digoel in 1927 in tropical jackets, felt hats, socks and shoes.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate late-1920s Javanese educated man in Western-style dress living in exile, like the political internees who arrived at Boven-Digoel in 1927 in tropical jackets, felt hats, socks and shoes.
+Use the uploaded photograph only as a reference for his face shape, brows, lips and side-parted hair, not for the suit, pose or photographic style.
 Avoid blangkon, batik shirt, parang batik pattern, sandals, glasses, beard, thick moustache, gold jewelry, military insignia, hammer and sickle symbols, caricatured features, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
+
+Foto rujukan: [Marco Kartodikromo](https://commons.wikimedia.org/wiki/File:Marco_Kartodikromo.jpg); domain publik; bentuk wajah, alis, bibir, dan belahan rambut
 
 ### Prompt adegan
 
@@ -173,20 +176,28 @@ The viewer is Mas Marco: the hands and forearms in the foreground match the firs
 Medium shot at eye level from a rough timber jetty stepping down onto a muddy riverbank at Tanah Merah, late afternoon, humid haze over the river.
 First-person point of view. Medium-brown Javanese hands and forearms of a slim man in his late thirties, long slender fingers with ink stains on the right index and middle finger, short clipped nails, a faint writing callus on the right middle finger, visible veins on thin wrists; sleeves of a worn off-white cotton jas tutup jacket with plain buttoned cuffs, slightly frayed and smudged with red mud; no rings or jewelry. A short iron chain still links the two wrists; both hands grip the rope handle of a small battered wooden trunk held against the chest, while a thin cloud of mosquitoes swarms in front of the knuckles.
 Ahead, a slope of red earth rises to a row of long low barracks with sago-palm thatch roofs among tree stumps, and behind them the rainforest stands like a dark green wall. An indigenous KNIL soldier in a grey-green cotton tunic and breeches with puttees, a peaked field cap and a carbine slung on his shoulder leans against a post at the foot of the jetty, glancing sideways at the river with bored, half-closed eyes; he is a different person from Mas Marco, stockier and older.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of laterite red, dark forest green and muddy river brown with deep shadows, low amber sunlight through haze, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: long low barracks on rough timber frames with sago-palm thatch roofs and walls of dark rubberized cloth sheets, a few plank buildings with corrugated zinc roofs, packed red-earth ground, cleared land with tree stumps, a broad brown river about 150 metres wide and a dense wall of lowland rainforest, no perimeter fence, barbed wire or watchtowers around the internees' quarters.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of laterite red, dark forest green and muddy river brown with deep shadows, low amber sunlight through haze, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: long low barracks on rough timber frames with sago-palm thatch roofs and walls of dark rubberized cloth sheets, a few plank buildings with corrugated zinc roofs, cleared land with tree stumps, a broad brown river about 150 metres wide and a dense wall of lowland rainforest, no perimeter fence.
 Avoid characters looking at the camera, modern handcuffs, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 2 (0:08–0:14):** Namamu Mas Marco Kartodikromo. Wartawan, penulis Student Hidjo. Dan kini, orang buangan.
+**Gerak klip adegan 1:** hook: tiba di Tanah Merah. Durasi: adegan ±10,5 dtk, klip 8 dtk; frame terakhir ditahan ±2,5 dtk.
+
+```
+Humid haze drifts over the river and slope, mosquitoes swarm in front of the hands, the short chain sways. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
+```
+
+**Narasi adegan 2 (0:08–0:14):** Namamu Mas Marco Kartodikromo. Wartawan, penulis Student Hijo. Dan kini, orang buangan.
 
 ```
 Same character as the Mas Marco reference image.
 Medium close-up from a slightly low angle on the riverbank at Tanah Merah, late afternoon. Mas Marco, his battered felt hat pushed back, turns his head back toward the river mid-step, sweat beading on his temple, brows drawn together, lips pressed thin, eyes narrowed in a mix of exhaustion and stubborn pride; one hand tightens on the strap of a cloth bundle over his shoulder. Behind him, along the timber jetty beside a white-hulled government steamer, other exiles file down carrying rolled sleeping mats and bundles, heads bowed, one young man staring wide-eyed at the forest. The other exiles are different people from Mas Marco: Javanese, Sundanese, Madurese and Sumatran men of varied ages and builds, still in their travelling clothes, creased light cotton jackets or collarless shirts, plain checked cotton sarongs or trousers, black velvet peci caps or felt hats, some in shoes, some barefoot, each face distinct.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of laterite red, dark forest green and muddy river brown with deep shadows, low amber sunlight through haze, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: long low barracks on rough timber frames with sago-palm thatch roofs and walls of dark rubberized cloth sheets, a few plank buildings with corrugated zinc roofs, packed red-earth ground, cleared land with tree stumps, a broad brown river about 150 metres wide and a dense wall of lowland rainforest, no perimeter fence, barbed wire or watchtowers around the internees' quarters.
-Avoid characters looking at the camera, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of laterite red, dark forest green and muddy river brown with deep shadows, low amber sunlight through haze, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: long low barracks on rough timber frames with sago-palm thatch roofs and walls of dark rubberized cloth sheets, a broad brown river about 150 metres wide and a dense wall of lowland rainforest, no perimeter fence.
+Avoid characters looking at the camera, parang batik pattern, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -197,14 +208,14 @@ Aspect ratio: 9:16
 ```
 Same character as the Mas Marco reference image.
 Extreme wide shot from high above the broad brown Digul river at dusk. A white-hulled colonial government steamer with a single funnel trailing thin smoke lies against a rough timber jetty, tiny in front of an endless rainforest that rolls away to the horizon on both banks under a vast hazy sky. On the jetty, the small figure of Mas Marco stands apart from a short line of exiles, a cloth bundle on his shoulder, turning to gaze upriver into the haze, one hand holding his felt hat against the warm wind, his jacket fluttering; two crewmen in white singlets coil a mooring rope on the deck, different people from Mas Marco, focused on their work.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of muddy river brown, dark forest green and fading amber sky with deep shadows, low setting sun as the single warm light, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: long low barracks on rough timber frames with sago-palm thatch roofs and walls of dark rubberized cloth sheets, a few plank buildings with corrugated zinc roofs, packed red-earth ground, cleared land with tree stumps, a broad brown river about 150 metres wide and a dense wall of lowland rainforest, no perimeter fence, barbed wire or watchtowers around the internees' quarters, late-1920s white-painted Dutch colonial government steamship with a covered deck.
-Avoid characters looking at the camera, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of muddy river brown, dark forest green and fading amber sky with deep shadows, low setting sun as the single warm light, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: a broad brown river about 150 metres wide and a dense wall of lowland rainforest, no perimeter fence, late-1920s white-painted Dutch colonial government steamship with a covered deck.
+Avoid characters looking at the camera, parang batik pattern, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 4 (0:23–0:35):** Enam belas tahun sebelumnya, kamu keluar dari perusahaan kereta api: upah dibedakan menurut ras. Di Medan Prijaji, koran Tirto Adhi Soerjo, kamu belajar menjadi wartawan.
+**Narasi adegan 4 (0:23–0:35):** Enam belas tahun sebelumnya, kamu keluar dari perusahaan kereta api: upah dibedakan menurut ras. Di Medan Priyayi, koran Tirto Adhi Suryo, kamu belajar menjadi wartawan.
 
 ```
 The viewer is Mas Marco: the hands and forearms in the foreground match the first-person panel of the Mas Marco reference image.
@@ -212,25 +223,25 @@ Medium shot at eye level across a wooden counter in a colonial railway office in
 First-person point of view. Smooth medium-brown Javanese hands and forearms of a slim man in his twenties, long slender fingers with fresh ink stains on the right index and middle finger, short clean nails; sleeves of a crisp white cotton European-style jacket with buttoned cuffs over white shirt cuffs; no rings or jewelry. These sleeves differ from the reference panel because he is younger in this scene; keep the same hand shape and skin tone. The right hand pushes a small brown paper pay envelope back across the counter; the left hand rests flat on the counter, fingers spread firmly.
 Behind the counter a Dutch clerk with thinning fair hair, round spectacles, a white high-collared tutup jacket and a ledger open in front of him freezes with his pen lifted, eyebrows raised in surprise and lips parted, looking straight at the viewer. He is a different person from Mas Marco, older and pale-skinned.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, sepia and chalk-white palette with ink black and warm lamp yellow, bright daylight from the windows, historically accurate 1910s Dutch East Indies railway office with wooden pigeonhole shelves, ceiling fan, enamel signs without readable lettering.
-Avoid parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 5 (0:35–0:42):** Tahun 1914, kamu memimpin Doenia Bergerak. Tulisanmu menyerang pemerintah kolonial. Hasilnya: penjara.
+**Narasi adegan 5 (0:35–0:42):** Tahun 1914, kamu memimpin Dunia Bergerak. Tulisanmu menyerang pemerintah kolonial. Hasilnya: penjara.
 
 ```
 Same character as the Mas Marco reference image.
 Medium-wide shot from a slightly low angle inside a small printing shop in Surakarta, around 1914, daylight slanting through a high window. Mas Marco, here younger, about 24, with the same face as the reference but wearing a crisp white cotton European-style jacket instead of the worn one, leans over a large flatbed hand press mid-motion, one hand slapping down a freshly printed proof sheet, the other jabbing a finger at a column, jaw set, eyes blazing, mouth open as if dictating. Two young typesetters, different people from Mas Marco, one thin in a striped shirt, a plain dark headcloth and a sogan-brown batik kain with a small kawung pattern (repeating grid of four overlapping oval petals), one plump in a singlet, pause at the type cases and exchange an uneasy glance.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, sepia palette of ink black, paper white and warm ochre with deep shadows, warm daylight shaft through dust, historically accurate 1910s Javanese vernacular printing shop with a cast-iron hand press, wooden type cases and hanging proof sheets without readable text.
-Avoid characters looking at the camera, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, parang batik pattern, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 6 (0:42–0:55):** Di balik jeruji, kamu menulis Student Hidjo. Lalu syair, novel, penjara lagi. Semboyanmu: sama rata, sama rasa. Pada 1926, kamu melangkah lebih jauh dari tulisan.
+**Narasi adegan 6 (0:42–0:55):** Di balik jeruji, kamu menulis Student Hijo. Lalu syair, novel, penjara lagi. Semboyanmu: sama rata, sama rasa. Pada 1926, kamu melangkah lebih jauh dari tulisan.
 
 ```
 The viewer is Mas Marco: the hands and forearms in the foreground match the first-person panel of the Mas Marco reference image.
@@ -238,7 +249,7 @@ Close medium shot looking down at a narrow wooden plank bench in a whitewashed p
 First-person point of view. Smooth medium-brown Javanese hands and forearms of a slim man in his twenties, long slender fingers with fresh ink stains on the right index and middle finger, short clean nails; sleeves of a crisp white cotton European-style jacket with buttoned cuffs over white shirt cuffs; no rings or jewelry. These sleeves differ from the reference panel because he is younger in this scene; keep the same hand shape and skin tone. The right hand writes with a short pencil on loose sheets of paper; the left hand holds down the growing stack of written pages, thumb pressing the corner.
 Barred shadows lie across the paper; a tin cup and a rolled sleeping mat sit at the edge of the bench; through the bars, a sliver of a pale courtyard wall.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, chalk-white and grey palette with ink black and one warm golden shaft of light, deep shadows, historically accurate 1910s Dutch colonial prison cell with thick plastered walls and iron bars.
-Avoid characters looking at the camera, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, parang batik pattern, hammer and sickle symbols, red flags, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -250,7 +261,7 @@ Aspect ratio: 9:16
 Same character as the Mas Marco reference image.
 Medium shot at eye level inside a cramped lamp-lit room in Surakarta at night, November 1926. Mas Marco, wearing a clean off-white jas tutup jacket without mud stains, leans over a low table with both palms pressed on scattered papers, head turned sharply toward the doorway, brows knitted, nostrils flared, breath held. Three comrades, different people from Mas Marco, crowd around him: an older man with a grey moustache and a black peci gripping a folded note, a young man in a singlet half-rising with fear in his eyes, a broad-shouldered man in a dark checked sarong and plain headcloth listening at the shuttered window. The kerosene lamp flame leans in a draft and shadows sway across the bamboo-woven wall.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep night-blue palette with burning orange lamplight and grey smoke, a single warm lamp as the main light, historically accurate 1920s Surakarta urban kampung house interior with woven bamboo walls and a clay-tile roof.
-Avoid characters looking at the camera, weapons pointed at anyone, blood, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, weapons pointed at anyone, blood, parang batik pattern, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -262,7 +273,7 @@ Aspect ratio: 9:16
 Same character as the Mas Marco reference image.
 Medium-wide shot from a slightly high angle on a colonial railway station platform in Java under grey early-morning light, late 1926. A line of detained men in sarongs and shirts walks single file along the platform, wrists bound in front with rope, heads lowered; Mas Marco walks among them in side view, back straight, chin lifted, eyes fixed ahead with quiet defiance, his clean off-white jacket creased, his felt hat on. Indigenous KNIL soldiers in grey-green cotton tunics and breeches with puttees, peaked field caps and slung carbines walk beside the line, one young soldier glancing at Mas Marco with uneasy curiosity, an older one staring at the ground; a European officer in a light uniform with a sun helmet checks a list. All detainees and soldiers are different people from Mas Marco, varied in age and build.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted grey and olive palette with dull earth browns and a pale warm sky, soft overcast morning light, historically accurate 1920s Dutch East Indies railway station with a cast-iron canopy and wooden benches, based on 1927 photographs of KNIL soldiers escorting prisoners.
-Avoid characters looking at the camera, violence, blood, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, violence, blood, parang batik pattern, hammer and sickle symbols, red flags, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -275,7 +286,7 @@ The viewer is Mas Marco: the hands and forearms in the foreground match the firs
 Medium shot at eye level inside the open veranda of a government storehouse at Tanah Merah, midday heat, sacks of rice stacked behind.
 First-person point of view. Medium-brown Javanese hands and forearms of a slim man in his late thirties, long slender fingers with ink stains on the right index and middle finger, short clipped nails, a faint writing callus on the right middle finger, visible veins on thin wrists; sleeves of a worn off-white cotton jas tutup jacket with plain buttoned cuffs, slightly frayed and smudged with red mud; no rings or jewelry. The right hand hovers above a few small copper and silver coins laid on the table, not touching them; the left hand holds an empty folded rice sack against the chest.
 Across the table a Dutch-Indo camp official with a pencil moustache, white tutup jacket and sun helmet set beside him leans back in a rattan chair, one eyebrow raised and pen tapping a ledger, looking straight at the viewer with cool patience. Behind him a Javanese clerk, a different person from Mas Marco, plump and older, weighs rice on a hanging balance scale, eyes on the needle.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of laterite red, olive green and dull zinc grey with deep shadows, hot hazy midday light, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: long low barracks on rough timber frames with sago-palm thatch roofs and walls of dark rubberized cloth sheets, a few plank buildings with corrugated zinc roofs, packed red-earth ground, cleared land with tree stumps, a broad brown river about 150 metres wide and a dense wall of lowland rainforest, no perimeter fence, barbed wire or watchtowers around the internees' quarters.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of laterite red, olive green and dull zinc grey with deep shadows, hot hazy midday light, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: no perimeter fence.
 Avoid parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
@@ -287,7 +298,7 @@ Aspect ratio: 9:16
 ```
 Same character as the Mas Marco reference image.
 Medium-wide shot at eye level inside a long barrack at Tanah Merah in the evening, packed-earth floor, a sago-palm thatch ceiling on rough timber posts, walls of dark rubberized cloth sheets, low bamboo partitions marking small sleeping spaces, a kerosene lamp hanging from a beam. A meeting of exiles has broken into argument: men sitting on mats and benches lean toward each other, one jabbing a finger, another turning his back with folded arms, an older man rubbing his forehead wearily. Mas Marco, bareheaded, has just stood up and is turning toward the doorway mid-stride, shoulders drawn, jaw tight, eyes lowered in tired resignation, one hand pushing a folded paper into his breast pocket. The other exiles are different people from Mas Marco: Javanese, Sundanese, Madurese and Sumatran men of varied ages and builds, in faded singlets or collarless shirts, plain checked cotton sarongs or worn trousers, some with black velvet peci caps, some barefoot, each face distinct.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of dull zinc grey, laterite red and brown with a single amber lamp glow and deep shadows, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: long low barracks on rough timber frames with sago-palm thatch roofs and walls of dark rubberized cloth sheets, a few plank buildings with corrugated zinc roofs, packed red-earth ground, cleared land with tree stumps, a broad brown river about 150 metres wide and a dense wall of lowland rainforest, no perimeter fence, barbed wire or watchtowers around the internees' quarters, barrack interior of rough timber posts, a thatched ceiling and rubberized cloth walls.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of dull zinc grey, laterite red and brown with a single amber lamp glow and deep shadows, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: long low barracks on rough timber frames with sago-palm thatch roofs and walls of dark rubberized cloth sheets, packed red-earth ground, a broad brown river about 150 metres wide and a dense wall of lowland rainforest, no perimeter fence, barrack interior of rough timber posts, a thatched ceiling and rubberized cloth walls.
 Avoid characters looking at the camera, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
@@ -301,8 +312,8 @@ The viewer is Mas Marco: the hands and forearms in the foreground match the firs
 Medium shot at eye level from the edge of the riverbank at Tanah Merah in soft late-afternoon light, the broad brown river glinting.
 First-person point of view. Medium-brown Javanese hands and forearms of a slim man in his late thirties, long slender fingers with ink stains on the right index and middle finger, short clipped nails, a faint writing callus on the right middle finger, visible veins on thin wrists; sleeves of a worn off-white cotton jas tutup jacket with plain buttoned cuffs, slightly frayed and smudged with red mud; no rings or jewelry. The left hand holds the small battered notebook open; the right hand lowers the pencil stub, pausing mid-sentence.
 A long dugout canoe glides close to the bank with three Papuan men of the Digul lowlands, different people from Mas Marco: dark brown skin, tightly curled black hair, lean muscular builds, bare-chested, their lower bodies hidden below the high sides of the canoe, the older man with a woven fibre armband; one older man in the middle steadies the canoe with his paddle and looks straight at the viewer with calm, measured curiosity, brows slightly raised; a young man at the bow pauses his paddle, watching warily; bundles of sago starch wrapped in leaves lie in the canoe. Their faces are dignified and individual, each clearly a different person.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of muddy river brown, dark forest green and amber with deep shadows, low warm sun, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: long low barracks on rough timber frames with sago-palm thatch roofs and walls of dark rubberized cloth sheets, a few plank buildings with corrugated zinc roofs, packed red-earth ground, cleared land with tree stumps, a broad brown river about 150 metres wide and a dense wall of lowland rainforest, no perimeter fence, barbed wire or watchtowers around the internees' quarters, dugout canoe carved from a single trunk.
-Avoid exaggerated face paint, feathered headdresses, bones through the nose, grass skirts, loincloths of printed fabric, spears or bows aimed at anyone, savage or cannibal stereotypes, caricatured features, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of muddy river brown, dark forest green and amber with deep shadows, low warm sun, historically accurate 1927-1928 Boven-Digoel internment camp at Tanah Merah in Dutch New Guinea: a broad brown river about 150 metres wide and a dense wall of lowland rainforest, no perimeter fence.
+Avoid exaggerated face paint, feathered headdresses, bones through the nose, grass skirts, loincloths of printed fabric, spears or bows aimed at anyone, savage or cannibal stereotypes, caricatured features, parang batik pattern, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -313,7 +324,7 @@ Aspect ratio: 9:16
 ```
 Medium-wide shot from a low angle inside a dark swamp forest at dusk, knee-deep black water among tangled aerial roots and sago palms. Two escaping exiles wade forward mid-stride, different people from Mas Marco: a thin young man in a torn singlet and rolled trousers clutching a small cloth bundle above the water, looking back over his shoulder with wide frightened eyes and parted lips; an older stocky man with a grey stubble beard pushing a branch aside, face strained and exhausted, eyes fixed on the darkness ahead. Clouds of mosquitoes hang in the last streaks of light; ripples spread behind them.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark forest green and black water palette with thin amber streaks of dying sunlight and deep shadows, historically accurate New Guinea lowland swamp forest with sago palms and buttress roots.
-Avoid characters looking at the camera, crocodiles attacking, blood, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, crocodiles attacking, blood, parang batik pattern, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -339,7 +350,7 @@ Close medium shot looking down at a wooden crate used as a desk inside a zinc-wa
 First-person point of view. Medium-brown Javanese hands and forearms of a slim man in his late thirties, long slender fingers with ink stains on the right index and middle finger, short clipped nails, a faint writing callus on the right middle finger, visible veins on thin wrists; sleeves of a worn off-white cotton jas tutup jacket with plain buttoned cuffs, slightly frayed and smudged with red mud; no rings or jewelry. The right hand writes with the pencil stub across a sheet of thin paper, pressing hard; the left hand holds a small stack of folded, finished pages flat at the edge of the crate.
 Moths circle the lamp; a tin cup of cold coffee and a bottle of quinine tablets stand beside the paper; outside the open door, black forest and a faint river glimmer.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, deep green-black and dark brown palette with a single amber lamp glow and deep shadows, historically accurate early-1930s exile hut at Boven-Digoel with corrugated zinc walls, a packed-earth floor and a cotton mosquito net.
-Avoid characters looking at the camera, readable text on the paper, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, readable text on the paper, parang batik pattern, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -351,7 +362,7 @@ Aspect ratio: 9:16
 Same character as the Mas Marco reference image.
 Medium shot at a slightly high angle inside the dim zinc-walled hut at night. Mas Marco, thinner, cheeks hollow, hair damp with fever sweat, his jacket off and wearing only the plain white undershirt, half-sits on a low bamboo bunk under a raised mosquito net, doubled forward mid-cough into a folded cloth, eyes squeezed shut, one hand braced on the bunk edge. An older fellow exile, a different person from Mas Marco, grey-haired, in a faded checked sarong and a worn black peci, kneels beside him holding out a tin cup of water, brows tilted up with worry, eyes on Marco's face.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark brown and deep green palette with a single dim amber lamp glow and heavy shadows, historically accurate early-1930s exile hut at Boven-Digoel with a bamboo bunk, a cotton mosquito net and corrugated zinc walls.
-Avoid characters looking at the camera, blood, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, blood, parang batik pattern, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -365,10 +376,18 @@ Close shot looking down at the same wooden crate desk inside the hut, late at ni
 First-person point of view. Medium-brown Javanese hands and forearms of a slim man in his late thirties, long slender fingers with ink stains on the right index and middle finger, short clipped nails, a faint writing callus on the right middle finger, visible veins on thin wrists; sleeves of a worn off-white cotton jas tutup jacket with plain buttoned cuffs, slightly frayed and smudged with red mud; no rings or jewelry. Both hands rest loosely on the closed battered notebook; the fingers of the right hand have just relaxed, and the pencil stub is rolling away from them toward the edge of the crate.
 The lamp's small flame trembles; the mosquito net hangs still; darkness gathers at every edge of the room.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, near-black brown palette with one small fading amber flame and deep velvety shadows, historically accurate early-1930s exile hut at Boven-Digoel.
-Avoid characters looking at the camera, blood, skulls, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid characters looking at the camera, blood, skulls, parang batik pattern, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 16:** momen hening: pensil yang terlepas. Durasi: adegan ±8 dtk, klip 8 dtk.
+
+```
+The pencil stub rolls slowly toward the edge of the crate, the tiny lamp flame trembles. Static camera.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 17 (2:38–2:49):** Konon, makammu hilang tertimbun longsor. Puluhan tahun kemudian, tulisanmu dibukukan. Tak ada pagar di kamp ini. Tapi kata-katamu menemukan jalan keluar.
@@ -376,10 +395,18 @@ Aspect ratio: 9:16
 ```
 Wide shot at eye level of the overgrown old exiles' graveyard on a high bank above the Digul at Tanah Merah on a misty morning. Part of the slope has slid away in a fresh scar of red earth, half burying a leaning, weathered wooden grave post among ferns and young saplings, with a few other weathered posts barely visible in the undergrowth; the brown river flows wide and calm below, and the first warm rays of sun break through the mist over the forest canopy. A single small yellow butterfly rests on the top of the grave post. No people.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm earthy palette of laterite red, soft forest green and misty gold with deep shadows in the trees, gentle low morning sun as the single warm light, historically accurate New Guinea lowland rainforest on the Digul river.
-Avoid people, characters looking at the camera, crosses with inscriptions, readable text, parang batik pattern, hammer and sickle symbols, red flags, barbed-wire fences, watchtowers, modern buildings, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid people, characters looking at the camera, crosses with inscriptions, readable text, parang batik pattern, background figures copying Mas Marco's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 17:** penutup: kupu-kupu di nisan. Durasi: adegan ±14,5 dtk, klip 8 dtk; frame terakhir ditahan ±6,5 dtk.
+
+```
+Mist drifts over the river, ferns stir, the small yellow butterfly opens and closes its wings. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 ## Panduan narasi dan audio
 
@@ -407,24 +434,24 @@ Pilih voice pria dewasa yang hangat, agak serak, dengan bobot dokumenter; piliha
 ```
 [tense] Kamu tiba di sebuah kamp tanpa pagar. [serious] Hutan, sungai, dan nyamuk sudah cukup menjadi penjagamu....
 
-[calm] Namamu Mas Marco Kartodikromo. [serious] Wartawan, penulis Student Hidjo. [sad] Dan kini, orang buangan....
+[calm] Namamu Mas Marco Kartodikromo. [serious] Wartawan, penulis Student Hijo. [sad] Dan kini, orang buangan....
 
 [calm] Kapal uap merapat di Sungai Digul, ratusan kilometer ke hulu. [curious] Bagaimana sebuah pena bisa membawamu sejauh ini?...
 ```
 
-Karakter: 363
+Karakter: 362
 
 **Babak 2: Pena yang dipenjara**
 
 ```
-[curious] Enam belas tahun sebelumnya, kamu keluar dari perusahaan kereta api: upah dibedakan menurut ras. [calm] Di Medan Prijaji, koran Tirto Adhi Soerjo, kamu belajar menjadi wartawan....
+[curious] Enam belas tahun sebelumnya, kamu keluar dari perusahaan kereta api: upah dibedakan menurut ras. [calm] Di Medan Priyayi, koran Tirto Adhi Suryo, kamu belajar menjadi wartawan....
 
-[serious] Tahun 1914, kamu memimpin Doenia Bergerak. [tense] Tulisanmu menyerang pemerintah kolonial. [sighs] [resigned] Hasilnya: penjara....
+[serious] Tahun 1914, kamu memimpin Dunia Bergerak. [tense] Tulisanmu menyerang pemerintah kolonial. [sighs] [resigned] Hasilnya: penjara....
 
-[calm] Di balik jeruji, kamu menulis Student Hidjo. [serious] Lalu syair, novel, penjara lagi. [serious] Semboyanmu: sama rata, sama rasa. [tense] Pada 1926, kamu melangkah lebih jauh dari tulisan....
+[calm] Di balik jeruji, kamu menulis Student Hijo. [serious] Lalu syair, novel, penjara lagi. [serious] Semboyanmu: sama rata, sama rasa. [tense] Pada 1926, kamu melangkah lebih jauh dari tulisan....
 ```
 
-Karakter: 536
+Karakter: 533
 
 **Babak 3: November 1926**
 
@@ -533,7 +560,11 @@ Bunyi yang sulit: batuk (adegan 15) mudah terdengar berlebihan; bila hasilnya me
 
 ### Teks dan subtitle
 
-Teks layar penanda: adegan 1 `Tanah Merah, Boven Digoel, 1927.`, adegan 4 `Semarang, 1911.`, adegan 7 `Surakarta, November 1926.`, adegan 9 `Tanah Merah, Boven Digoel.`, adegan 13 `Tanah Tinggi.`, adegan 16 `Maret 1932.`. Kata kunci subtitle yang bisa ditebalkan: tanpa pagar, Student Hidjo, penjara, sama rata, sama rasa, perlawanan, makar, empat puluh sen, kamp rawa, orang asing, Tanah Tinggi, renungkanlah, jalan keluar. Ejaan nama koran mengikuti ejaan lama (Medan Prijaji, Doenia Bergerak, Pewarta Deli); nama sungai dan kamp memakai Digul dan Boven Digoel.
+**Keterangan judul:** Kisah Mas Marco, 1911–1932
+
+**Ejaan di subtitle:** Student Hijo → Student Hidjo, Dunia Bergerak → Doenia Bergerak, Tirto Adhi Suryo → Tirto Adhi Soerjo, Medan Priyayi → Medan Prijaji
+
+Teks layar penanda: adegan 1 `Tanah Merah, Boven Digoel, 1927.`, adegan 4 `Semarang, 1911.`, adegan 7 `Surakarta, November 1926.`, adegan 9 `Tanah Merah, Boven Digoel.`, adegan 13 `Tanah Tinggi.`, adegan 16 `Maret 1932.`. Kata kunci subtitle yang bisa ditebalkan: tanpa pagar, Student Hidjo, penjara, sama rata, sama rasa, perlawanan, makar, empat puluh sen, kamp rawa, orang asing, Tanah Tinggi, renungkanlah, jalan keluar. Ejaan nama koran di layar mengikuti ejaan lama (Medan Prijaji, Doenia Bergerak, Pewarta Deli); nama sungai dan kamp memakai Digul dan Boven Digoel.
 
 ## Kartu Ulikan
 
@@ -639,7 +670,7 @@ Dramatisasi berdasarkan catatan sejarah. Sumber utama: Maier (1996); Sulton, Ban
 
 | Tokoh | Unsur | Pilihan di prompt | Dasar dan sumber | Status |
 | --- | --- | --- | --- | --- |
-| Mas Marco | Wajah | Oval, tulang pipi tinggi, kumis tidak dipakai, rambut pendek belah samping ala 1920-an | Ada potret Marco awal 1920-an (infobox Wikipedia ID, "Kartodikromo pada awal 1920-an"; juga dipakai Maier di Rozenberg Quarterly) dan dua sketsa pensil bertulisan "Kartodikromo" (Zebregs & Röell; Gallerease). v2: halaman berkas Wikipedia, Wikiwand, dan berkas gambar galeri tidak bisa dibuka atau dilihat; tidak ada sumber tertulis yang menggambarkan wajahnya. Gambar belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gemini (lihat Referensi visual) | Rekaan |
+| Mas Marco | Wajah | Oval lebar, alis melengkung tipis, hidung lebar, bibir penuh, tanpa kumis, rambut pendek belah samping | Potret Marco Kartodikromo (domain publik; dilihat di Wikimedia Commons, 24 Desember 2026) cocok dengan ciri itu. Sedikit lebih kurus di pembuangan: tafsir | Terverifikasi (wajah); Tafsir (kurus) |
 | Mas Marco | Busana pokok | Jas tutup katun drill putih gading berkerah tegak rendah, lima kancing, dua saku dada; kaus dalam putih; celana panjang katun abu tua | Maier 1996 ("did ever love the excitement of being seen in his Western dress"); Maier, Rozenberg Quarterly ("Liep in Westerse kleding als een dandy door Solo"); Shiraishi 1996 (rombongan pertama tiba Maret 1927 dengan "colorful tropical costume"). Potongan jas tutup diturunkan dari busana Barat-tropis priyayi dan wartawan bumiputra 1910–1920-an; foto Marco belum dilihat | Tafsir |
 | Mas Marco | Alas kaki dan topi | Sepatu kulit cokelat bertali yang lecet dengan kaus kaki abu; topi laken cokelat tua penyok di luar ruangan; sandal dihindari | Shiraishi 1996 (orang buangan rombongan pertama tiba dengan topi laken, tas, payung, "clean socks and shoes"; saat lelang mereka berdandan "as elegantly as they could"); Maier ("dandy") | Tafsir (v2, ganti sandal) |
 | Mas Marco | Kondisi busana di Digul | Jas lusuh, ujung lengan berjumbai, bernoda lumpur merah | Sjahrir, surat 9 Maret 1935: orang buangan harus menyediakan pakaian sendiri; tanah laterit merah memberi nama Tanah Merah | Tafsir |
@@ -686,7 +717,7 @@ Semua gambar di bawah belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gem
 
 | Tokoh/benda | Koleksi dan nomor | URL | Unsur yang diambil | Kalimat pembatas untuk prompt |
 | --- | --- | --- | --- | --- |
-| Mas Marco (lembar karakter) | Wikipedia ID, potret infobox "Kartodikromo pada awal 1920-an" (berkas Marco_Kartodikromo.jpg; cek lisensi di halaman berkas) | https://id.wikipedia.org/wiki/Marco_Kartodikromo | Bentuk wajah, alis, potongan rambut | Use the uploaded photo only as a reference for the face and haircut, not for the clothing, pose or art style. |
+| Mas Marco (lembar karakter) | Wikipedia ID, potret infobox "Kartodikromo pada awal 1920-an" (berkas Marco_Kartodikromo.jpg; cek lisensi di halaman berkas) | https://id.wikipedia.org/wiki/Marco_Kartodikromo | Bentuk wajah, alis, potongan rambut | (sudah ada di prompt lembar karakter) |
 | Mas Marco (pembanding wajah) | Zebregs & Röell, "Two study portraits of Mas Marco Kartodikromo (1890-1932)", pensil di kertas, 32,5 × 19,6 cm, bertulisan "Kartodikromo" (milik galeri, hanya untuk pembanding pribadi) | https://zebregsroell.com/portrait-of-mas-marco-kartodikromo | Pembanding proporsi wajah bila potret infobox kurang jelas | Use the uploaded sketch only to cross-check the face proportions, not for the clothing, pose or drawing style. |
 | Barak Tanah Merah 1927 (adegan 1, 2, 9, 10) | KITLV 55463 (album A902), "Het interneringskamp Tanahmerah (Boven-Digoel) ten tijde van de aanleg ervan", 1927 | https://digitalcollections.universiteitleiden.nl/view/item/923795 | Bentuk barak, atap, lahan terbuka bertunggul | Use the uploaded photo only as a reference for the barracks and the cleared ground, not for the composition or art style. |
 | Dermaga dan kapal (adegan 1–3) | KITLV 55470 (album A902), dermaga kamp Tanah Merah di Digul dengan kapal Fomalhout dari Gouvernementsmarine, 1929 | https://digitalcollections.universiteitleiden.nl/view/item/928517 | Dermaga kayu, bentuk dan warna kapal | Use the uploaded photo only as a reference for the jetty and the ship, not for the composition or art style. |
@@ -704,6 +735,7 @@ Semua gambar di bawah belum dilihat; Rafi perlu membuka dan mengunggahnya ke Gem
 | v1 | 2026-11-07 | Konsep awal | - |
 | v2 | 2026-11-07 | Riset susulan (Shiraishi 1996, Maier di Rozenberg Quarterly, Hamid 2013, Handoko 2016, De Groot 1931, album KITLV A902): 5 fakta naik dari 1 sumber ke terverifikasi (tanpa pagar, peran Marco di Surakarta, korban di dua pihak, cepat ditumpas, kedatangan Juni 1927); 3 tetap 1 sumber (dewan dan pengunduran diri, teks kutipan *Pewarta Deli*, makam longsor). Narasi adegan 10 ditambah kalimat penangkapan 1928 ke kamp rawa; Waktu adegan 10–17 bergeser +4 dtk. Visual: barak 1927 beratap rumbia berdinding kain perlak menggantikan rumah seng (adegan 1–3, 9–10), rantai di pergelangan (adegan 1), kapal pemerintah berlambung putih, Tanah Tinggi berupa pondok terpencar, pemakaman orang buangan Tanah Merah (adegan 17), orang Papua bertelanjang dada tersembunyi di balik perahu, seragam KNIL dengan pembebat betis. Mas Marco: topi laken dan sepatu bertali menggantikan sandal (deskripsi baku dan lembar karakter). Tabel Referensi visual untuk diunggah ditambahkan. | Belum ada aset; tidak ada yang dibuat ulang |
 | v2.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
+| v2.2 | 2026-12-24 | Pemutakhiran ke aturan skill Desember 2026: judul kartu pendek dan Keterangan judul; baris Foto rujukan untuk Mas Marco; latar dan Avoid hanya memuat unsur yang relevan dengan adegannya; deskripsi tokoh dan adegan yang berisiko ditolak generator atau tidak cocok dengan rujukan disesuaikan; nama berejaan lama di narasi ditulis sesuai cara bacanya, dengan Ejaan di subtitle; gerak klip untuk adegan 1, 16, 17. Isi narasi tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 

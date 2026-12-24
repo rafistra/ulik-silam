@@ -4,9 +4,9 @@
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | POV: Kamu Pemuda Lembak di Bencoolen 1807 |
+| Judul | Kabar yang Terlambat |
 | Slug | pov-pemuda-lembak-thomas-parr |
-| Versi | v1.1, 2026-12-13 (v1.1: prompt tanpa bingkai putih) |
+| Versi | v1.2, 2026-12-24 (v1.2: pemutakhiran ke aturan skill Desember 2026) |
 | Lapisan | Sejarah |
 | Latar | Bencoolen (Bengkulu), masa Inggris |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -95,7 +95,7 @@ Garis batas durasi: narasi selesai ±2:41 (termasuk jeda 0,9 dtk per adegan dan 
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 10 | 1:38–1:47 | B. Senja dari punggung bukit berilalang. Pemuda Lembak (tampak belakang-samping) berjongkok, tangan mencengkeram ilalang. Di bawah, Dusun Besar terbakar: rumah panggung dan lumbung menyala, asap hitam; serdadu membawa obor dan senapan di antara rumah; warga lari ke hutan menggendong anak. Tidak ada mayat atau tembakan ke orang. | [shouting] Api pertama menyala di Dusun Besar. [sad] Lalu Sukarami. [sad] Lalu Lagan. [tense] Serdadu Kompeni datang membawa obor dan senapan. | Hari-hari sesudahnya. | Api berderak, teriakan jauh, kayu runtuh. |
+| 10 | 1:38–1:47 | B. Senja dari punggung bukit berilalang. Pemuda Lembak (tampak belakang-samping) berjongkok, tangan mencengkeram ilalang. Di bawah, Dusun Besar terbakar: rumah panggung dan lumbung menyala, asap hitam; serdadu membawa obor dan senapan di antara rumah; warga lari ke hutan membawa buntalan. Tidak ada mayat atau tembakan ke orang. | [shouting] Api pertama menyala di Dusun Besar. [sad] Lalu Sukarami. [sad] Lalu Lagan. [tense] Serdadu Kompeni datang membawa obor dan senapan. | Hari-hari sesudahnya. | Api berderak, teriakan jauh, kayu runtuh. |
 | 11 | 1:47–1:56 | A. Malam sesudah api, tepi dusun yang hangus. Tangan kanan "kamu" menyentuh tunggul durian yang baru ditebang; tangan kiri memungut sebutir durian yang jatuh. Di belakang, lumbung padi di atas tiang hangus masih berasap, kuk kerbau tergeletak kosong di lumpur. | [sad] Rumah dan lumbung padi dibakar. [sad] Pohon buah ditebang, kerbau ditembak. [angry] Yang dihukum bukan hanya yang berjalan malam itu. | - | Bara mendesis, angin malam, anjing menggonggong jauh. |
 | 12 | 1:56–2:07 | A. **Momen hening** Pagi kelabu di atas abu rumah. Paman "kamu" (wajah rekaan) duduk di tiga anak tangga hangus yang tak lagi menuju rumah, memegang tepak sirih kuningan yang menghitam, menatap abu. Tangan kanan "kamu" menyentuh bahunya; tangan kiri tergantung kosong. Asap tipis naik ke langit pucat. | [sad] Pamanmu tak pernah ikut ke bukit. [sad] Rumahnya tetap jadi abu. [whispers] Lalu Kompeni memanggil orang-orang dusun... untuk membangun sesuatu. | - | Hampir hening; angin tipis di abu; musik turun. |
 
@@ -120,7 +120,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Pemuda Lembak`. Ke
 Character reference sheet of Pemuda Lembak.
 Pemuda Lembak, a fictional Lembak Malay villager of about eighteen from Sungai Hitam near Bencoolen (Bengkulu), southwest Sumatra, in December 1807, the son of a coffee-planting peasant family. Slim, wiry build of below-medium height, warm light-brown skin with a golden undertone, oval face with a soft jaw, dark brown almond-shaped eyes, straight thick eyebrows, a low broad nose, full lips, teeth filed short and even in the local custom, no beard, straight black shoulder-length hair tied in a small knot under a plain indigo-blue cotton head cloth wrapped like a small low turban. A loose, collarless, long-sleeved coarse indigo-blue cotton baju open at the neck and reaching the hips; knee-length plain undyed cotton drawers; a faded red-and-dark-brown checked Bugis-style cotton kain sarong wrapped at the waist and hitched up to the knees; barefoot. No jewelry and no weapon; a small woven rattan basket for coffee seedlings hangs from one shoulder. Hesitant, watchful posture, shoulders slightly drawn in, often glancing back as if unsure whether to follow.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter portrait of the face, one detail panel of the indigo head cloth, the coarse indigo baju and the faded red-and-dark-brown checked kain, and one first-person panel showing only his two hands and forearms from his own point of view, raised at chest height and holding a young coffee seedling: Hands and forearms of a young Lembak man of about eighteen: warm light-brown skin with a golden undertone, slim sinewy forearms, rough calluses on the palms from hoeing, dark soil under short nails, a small pale healed cut across the right thumb, loose long sleeves of a coarse indigo-blue cotton baju pushed back to mid-forearm, no rings, bracelets or tattoos.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate early 19th-century Lembak Malay country youth near Bencoolen, southwest Sumatra: plain head cloth tied like a small turban, loose open-necked baju, short cotton drawers, checked Bugis-style kain sarong, barefoot.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate early 19th-century Lembak Malay country youth near Bencoolen, southwest Sumatra: plain head cloth tied like a small turban, loose open-necked baju, short cotton drawers, checked Bugis-style kain sarong, barefoot.
 Avoid parang batik pattern, batik motifs of any kind, besurek calligraphy cloth, gold songket, a black velvet peci, Minangkabau or Javanese court dress, keris or any weapon, modern T-shirts, sandals, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
@@ -141,6 +141,14 @@ Avoid parang batik pattern, batik motifs of any kind, besurek calligraphy cloth,
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 1:** hook: mendaki dalam hujan. Durasi: adegan ±11,5 dtk, klip 8 dtk; frame terakhir ditahan ±3,5 dtk.
+
+```
+Heavy rain falls steadily, water drips from the edge of the cloth, wet leaves shake in the wind. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 2 (0:09–0:21):** Kamu pemuda Lembak dari Sungai Hitam. Sejak Residen Thomas Parr datang, kampungmu dipaksa menanam kopi. Yang menolak diseret, dipukul, lalu dijemur di bawah matahari.
@@ -180,7 +188,7 @@ The viewer is Pemuda Lembak: the hands and forearms in the foreground match the 
 Medium shot at chest height, the edge of a cleared hilltop garden at night in pouring rain, a low bamboo-and-timber fence in the foreground and a dark stormy sky above a raised colonial house.
 First-person point of view. Hands and forearms of a young Lembak man of about eighteen: warm light-brown skin with a golden undertone, slim sinewy forearms, rough calluses on the palms from hoeing, dark soil under short nails, a small pale healed cut across the right thumb, loose long sleeves of a coarse indigo-blue cotton baju pushed back to mid-forearm, no rings, bracelets or tattoos. Both hands grip the top rail of the wet fence, knuckles pale, rain beading on the skin, the fingers half lifting as if about to let go.
 Beyond the fence a single-storey raised timber bungalow stands on whitewashed brick piers, with a deep wooden veranda, louvred shutters and a steep hipped palm-thatch roof; one window glows amber. Across the wet lawn a few dark, rain-blurred figures of village men run toward the veranda steps, seen only from behind, their kain flapping; a tin candle lantern lies overturned on the bottom step and a small thatched sentry shelter by the gate stands empty. No faces, no raised weapons, no struggle and no wounded people are shown. The figures are different people from Pemuda Lembak, with no indigo head cloth.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, storm-dark blue-grey palette with silver rain streaks and one warm amber lamp-lit window, historically accurate 1807 English East India Company Resident's country house at Mount Felix near Bencoolen, southwest Sumatra (interpretation): raised timber bungalow on whitewashed brick piers, deep veranda, louvred shutters, palm-thatch roof, coconut palms.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, storm-dark blue-grey night palette with silver rain streaks, historically accurate 1807 English East India Company Resident's country house at Mount Felix near Bencoolen, southwest Sumatra (interpretation): raised timber bungalow on whitewashed brick piers, deep veranda, louvred shutters, palm-thatch roof, coconut palms.
 Avoid parang batik pattern, batik motifs of any kind, a multi-storey brick mansion, Victorian architecture, glass-paned modern windows, electric lights, fighting, struggle, blood, gore, corpses, severed heads, weapons striking anyone, characters looking at the camera, stiff symmetrical poses, background figures copying Pemuda Lembak's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
@@ -193,7 +201,7 @@ Aspect ratio: 9:16
 Wide shot from a low angle behind a dripping hedge of red hibiscus, a raised timber bungalow on top of a hill at night in torrential rain, a heavy black-and-blue storm sky above with one faint flash of lightning in the clouds.
 The house stands on whitewashed brick piers with a deep veranda and a steep palm-thatch roof streaming with water; one shuttered window glows warm amber through the rain, the slats casting thin lines of light on the wet veranda floor. No people are visible anywhere, inside or outside. A tall coconut palm bends in the wind beside the house and sheets of rain sweep across the lawn.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, storm-dark blue-grey palette with silver rain streaks and one warm amber lamp-lit window, historically accurate 1807 English East India Company Resident's country house at Mount Felix near Bencoolen, southwest Sumatra (interpretation): raised timber bungalow on whitewashed brick piers, deep veranda, louvred shutters, palm-thatch roof.
-Avoid parang batik pattern, people, silhouettes in the window, a multi-storey brick mansion, Victorian architecture, electric lights, blood, gore, corpses, severed heads, weapons, characters looking at the camera, stiff symmetrical poses, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, people, silhouettes in the window, a multi-storey brick mansion, Victorian architecture, electric lights, blood, gore, corpses, severed heads, weapons, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -222,7 +230,7 @@ The viewer is Pemuda Lembak: the hands and forearms in the foreground match the 
 Medium shot at standing eye level, the front of a raised timber house in the Lembak hamlet of Sungai Hitam at an overcast wet dawn, a grey sky brightening to pale gold above the palm-thatch roofs and dripping fruit trees.
 First-person point of view. Hands and forearms of a young Lembak man of about eighteen: warm light-brown skin with a golden undertone, slim sinewy forearms, rough calluses on the palms from hoeing, dark soil under short nails, a small pale healed cut across the right thumb, loose long sleeves of a coarse indigo-blue cotton baju pushed back to mid-forearm, no rings, bracelets or tattoos. Both hands hold a bundle of small coffee seedlings wrapped in a torn banana leaf against the chest, the right thumb pressing into the damp soil of the bundle.
 On the bamboo ladder of the house a thin old village messenger in his fifties, with a faded brown head cloth, a plain grey baju and bare mud-splashed shins, holds out a folded paper with a red wax seal and looks straight at the viewer; eyebrows lifted in the middle, mouth half open as if apologizing, shoulders sagging. Behind him on the veranda a middle-aged woman in a plain dark kain stops sweeping with a palm-rib broom and stares at the messenger, hand frozen. They are different people from Pemuda Lembak, with no indigo head cloth and no red-and-brown checked kain.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, wet grey dawn palette warming to pale gold with muted greens of coffee leaves, historically accurate Lembak Malay hamlet near Bencoolen, southwest Sumatra, 1807: raised timber houses on posts with split-bamboo walls and nipa-palm thatch, bamboo ladders, fruit trees around the houses.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, wet grey dawn palette with muted timber brown and coffee-leaf green, historically accurate Lembak Malay hamlet near Bencoolen, southwest Sumatra, 1807: raised timber houses on posts with split-bamboo walls and nipa-palm thatch, bamboo ladders, fruit trees around the houses.
 Avoid parang batik pattern, batik motifs of any kind, besurek calligraphy cloth, Minangkabau horn-shaped roofs, modern envelopes, printed paper, stiff symmetrical poses, background figures copying Pemuda Lembak's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
@@ -235,7 +243,7 @@ Aspect ratio: 9:16
 Medium shot at seated eye level, the wide wooden veranda of a raised country house on a hill at grey dawn, a rain-soaked garden and dark hills beyond the veranda rail, a high plank ceiling above.
 A young Englishwoman in her mid-twenties, pale and drawn, brown hair loose in disordered curls, wearing a high-waisted white cotton muslin nightgown under a soft paisley Indian shawl, sits rigidly on a cane chair; her left forearm is bound in a clean white linen bandage, held against her chest by the right hand; eyes red-rimmed and fixed on the empty garden, lips trembling, shoulders hunched forward.
 Through the open doorway behind her a young Englishman with short unpowdered brown hair, in a loose white linen shirt, lies on a rattan daybed with his shoulder and chest bound in clean white bandages, eyes closed, jaw clenched in pain. A stout older Malay housemaid in a long loose plain dark-blue baju over a plain brown kain kneels beside him wringing a cloth into a brass basin, glancing worriedly toward the woman on the veranda. A red-jacketed sentry stands at the top of the steps with his back turned, looking out at the garden.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, wet grey dawn palette warming to pale gold with muted greens, historically accurate 1807 English household in Bencoolen, southwest Sumatra: Regency-era high-waisted white muslin, Indian shawl, cane and rattan furniture, timber veranda.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, wet grey dawn palette with muted garden green, historically accurate 1807 English household in Bencoolen, southwest Sumatra: Regency-era high-waisted white muslin, Indian shawl, cane and rattan furniture, timber veranda.
 Avoid parang batik pattern, blood, gore, open wounds, Victorian crinolines and bustles, corsets worn as outerwear, modern hospital equipment, characters looking at the camera, stiff symmetrical poses, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
@@ -246,8 +254,8 @@ Aspect ratio: 9:16
 
 ```
 Medium-wide shot from a low angle, the arched brick gateway of Fort Marlborough in Bencoolen on a pale overcast morning, thick brick ramparts and an arrowhead bastion rising into a wide grey sky, a wooden bridge crossing the dry moat.
-A file of Company soldiers marches out of the gate across the bridge mid-stride, flintlock muskets with bayonets on their shoulders: red short jackets with white crossbelts, white knee-length drawers, bare calves, dark cloth turbans; men of varied ages and builds from Malay, Bugis and South Asian backgrounds, faces stern and closed, eyes ahead. In front of the bridge a British officer in a red coatee with dark facings, white breeches, black boots and a black bicorne hat reads from a paper to a seated clerk at a small folding table, his free hand pointing inland, mouth open mid-order; the clerk in a dark tailcoat hunches over his ledger, quill moving. By the edge of the moat a few townspeople in plain kain and head cloths watch anxiously, one woman pulling a child closer. None of them wears an indigo head cloth with a red-and-brown checked kain.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, wet grey dawn palette warming to pale gold, historically accurate Fort Marlborough, Bencoolen, 1807: thick brick walls with arrowhead bastions, an arched gateway with heavy wooden doors protected by a ravelin, a dry moat crossed by a wooden bridge, English East India Company soldiers of the early 1800s.
+A file of Company soldiers marches out of the gate across the bridge mid-stride, flintlock muskets with bayonets on their shoulders: red short jackets with white crossbelts, white knee-length drawers, bare calves, dark cloth turbans; men of varied ages and builds from Malay, Bugis and South Asian backgrounds, faces stern and closed, eyes ahead. In front of the bridge a British officer in a red coatee with dark facings, white breeches, black boots and a black bicorne hat reads from a paper to a seated clerk at a small folding table, his free hand pointing inland, mouth open mid-order; the clerk in a dark tailcoat hunches over his ledger, quill moving. By the edge of the moat a few townspeople in plain kain and head cloths watch anxiously, one woman gripping her shawl. None of them wears an indigo head cloth with a red-and-brown checked kain.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, pale overcast morning palette of brick red, grey and muted green, historically accurate Fort Marlborough, Bencoolen, 1807: thick brick walls with arrowhead bastions, an arched gateway with heavy wooden doors protected by a ravelin, a dry moat crossed by a wooden bridge, English East India Company soldiers of the early 1800s.
 Avoid parang batik pattern, pith helmets, khaki uniforms, Victorian-era rifles, modern flags, Dutch VOC flags, blood, gore, characters looking at the camera, stiff symmetrical poses, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
@@ -262,7 +270,7 @@ Aspect ratio: 9:16
 Same character as the Pemuda Lembak reference image.
 Wide shot from just behind and to the side of Pemuda Lembak on a grassy ridge at dusk, the sky above thick with rising black smoke lit orange from below.
 Pemuda Lembak crouches low in tall lalang grass, seen from behind and slightly to the side, his left hand pressed flat to the earth and his right fist clutching a clump of grass; his head is pulled down between his shoulders, jaw tight, the edge of his face lit orange, eyes wide with the reflection of fire.
-Below in the valley the hamlet of Dusun Besar burns: raised timber houses on posts with palm-thatch roofs in flames, a rice barn on four posts collapsing, sparks swirling upward. Small figures of Company soldiers in red jackets and dark turbans carry torches and muskets between the houses. Villagers flee toward the trees: a woman carrying a child on her hip, an old man leading a small boy by the hand, a girl dragging a goat on a rope. No bodies, no shooting at people. The villagers and soldiers are different people from Pemuda Lembak, with no indigo head cloth and no red-and-brown checked kain.
+Below in the valley the hamlet of Dusun Besar burns: raised timber houses on posts with palm-thatch roofs in flames, a rice barn on four posts collapsing, sparks swirling upward. Small figures of Company soldiers in red jackets and dark turbans carry torches and muskets between the houses. Villagers flee toward the trees: a woman carrying a bundle on her hip, an old man leaning on a staff, a young woman leading a goat on a rope. No bodies, no shooting at people. The villagers and soldiers are different people from Pemuda Lembak, with no indigo head cloth and no red-and-brown checked kain.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, fire orange and ember red against black smoke and deep brown dusk, historically accurate Lembak Malay hamlet near Bencoolen, southwest Sumatra, 1807: raised timber houses on posts with split-bamboo walls and nipa-palm thatch, rice barns on posts, fruit trees.
 Avoid parang batik pattern, batik motifs of any kind, Minangkabau horn-shaped roofs, pith helmets, khaki uniforms, corpses, blood, gore, people being shot, characters looking at the camera, stiff symmetrical poses, background figures copying Pemuda Lembak's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -291,11 +299,19 @@ The viewer is Pemuda Lembak: the hands and forearms in the foreground match the 
 Close-medium shot at kneeling eye level, the ashes of a burned raised house on a grey, smoky morning, a thin column of smoke rising into a pale empty sky.
 First-person point of view. Hands and forearms of a young Lembak man of about eighteen: warm light-brown skin with a golden undertone, slim sinewy forearms, rough calluses on the palms from hoeing, dark soil under short nails, a small pale healed cut across the right thumb, loose long sleeves of a coarse indigo-blue cotton baju pushed back to mid-forearm, no rings, bracelets or tattoos. The right hand rests gently on the shoulder of the seated man in front; the left hand hangs at the side, open and holding nothing.
 In front sits the uncle, a thin man in his fifties with grey-streaked hair loose under a faded white head cloth and a plain dark-brown baju with one torn sleeve, on the last three charred steps of a ladder that now leads to nothing; both hands hold a small soot-blackened brass betel box in his lap; he stares down at the ash, eyes wet, mouth slack, shoulders sagging, not looking at the viewer. He is a different person from Pemuda Lembak: older, with a white head cloth instead of indigo and no checked kain. Around him only black posts and grey ash.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, ash grey and charcoal with the last ember red fading into a pale morning, historically accurate burned Lembak Malay house near Bencoolen, southwest Sumatra, 1807: charred timber posts and bamboo ladder, brass betel box.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, ash grey and charcoal under a pale, empty morning sky, historically accurate burned Lembak Malay house near Bencoolen, southwest Sumatra, 1807: charred timber posts and bamboo ladder, brass betel box.
 Avoid parang batik pattern, batik motifs of any kind, corpses, blood, gore, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 12:** momen hening: rumah menjadi abu. Durasi: adegan ±11 dtk, klip 8 dtk; frame terakhir ditahan ±3 dtk.
+
+```
+A thin column of smoke rises, ash flakes drift; the uncle's thumb moves slowly over the brass box. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ### Babak 5: Tugu untuk Residen
@@ -306,7 +322,7 @@ Aspect ratio: 9:16
 The viewer is Pemuda Lembak: the hands and forearms in the foreground match the first-person panel of the Pemuda Lembak reference image.
 Medium shot at walking chest height, open dusty ground near Fort Marlborough in Bencoolen town under a low afternoon sun, a wide pale-gold sky above a half-built monument.
 First-person point of view. Hands and forearms of a young Lembak man of about eighteen: warm light-brown skin with a golden undertone, slim sinewy forearms, rough calluses on the palms from hoeing, dark soil under short nails, a small pale healed cut across the right thumb, loose long sleeves of a coarse indigo-blue cotton baju pushed back to mid-forearm, no rings, bracelets or tattoos. Both forearms hold a wooden board stacked with six red bricks against the chest, brick dust on the skin, the fingers curled under the board's edge.
-Ahead stands a half-built octagonal brick pavilion with arched openings and round Tuscan columns, wrapped in bamboo scaffolding lashed with rattan around the unfinished dome. Village laborers work around it: an old man carrying a basket of lime mortar on his head, two thin boys passing bricks hand to hand, a woman mixing mortar with a hoe, all glancing down at their work. In the shade of a tree a Company overseer in a red jacket and dark turban leans on a rattan cane, watching the laborers; beside him a European clerk in a dark tailcoat and round hat studies a drawn plan. They are different people from Pemuda Lembak, with no indigo head cloth and no red-and-brown checked kain.
+Ahead stands a half-built octagonal brick pavilion with arched openings and round Tuscan columns, wrapped in bamboo scaffolding lashed with rattan around the unfinished dome. Village laborers work around it: an old man carrying a basket of lime mortar on his head, two thin young men passing bricks hand to hand, a woman mixing mortar with a hoe, all glancing down at their work. In the shade of a tree a Company overseer in a red jacket and dark turban leans on a rattan cane, watching the laborers; beside him a European clerk in a dark tailcoat and round hat studies a drawn plan. They are different people from Pemuda Lembak, with no indigo head cloth and no red-and-brown checked kain.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dusty ochre and brick red under a low afternoon sun, historically accurate construction of the Thomas Parr monument in Bencoolen, 1808: an octagonal domed pavilion of lime-plastered brick with three arched entrances and Tuscan columns, bamboo scaffolding, the brick ramparts of Fort Marlborough in the distance.
 Avoid parang batik pattern, batik motifs of any kind, modern cranes, steel scaffolding, concrete mixers, pith helmets, khaki uniforms, characters looking at the camera, stiff symmetrical poses, background figures copying Pemuda Lembak's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -330,7 +346,7 @@ Aspect ratio: 9:16
 
 ```
 Wide shot at street level in present-day Bengkulu city at dusk, a warm amber evening sky above a small white monument.
-The Thomas Parr monument, a white octagonal pavilion with a dome, three arched entrances and round Tuscan columns on a low base, stands on a small grassy plot between low shophouses; motorbikes pass on the street with blurred headlights. A teenage schoolgirl in a white hijab and a grey-and-white school uniform stops on the sidewalk, her bag strap in one hand, and looks up at the dome with a curious, thoughtful expression; on a bench nearby an old man in a black peci watches the traffic. Warm street lamps flicker on.
+The Thomas Parr monument, a white octagonal pavilion with a dome, three arched entrances and round Tuscan columns on a low base, stands on a small grassy plot between low shophouses; motorbikes pass on the street with blurred headlights. A young woman in her late teens in a white hijab and a grey-and-white school uniform stops on the sidewalk, her bag strap in one hand, and looks up at the dome with a curious, thoughtful expression; on a bench nearby an old man in a black peci watches the traffic. Warm street lamps flicker on.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm amber evening palette with street-lamp gold and deep blue shadows, accurate present-day Thomas Parr monument (Kuburan Bulek) on Jalan Ahmad Yani, Kampung Cina, Bengkulu.
 Avoid parang batik pattern, readable signs, shop names, brand logos, license plates, characters looking at the camera, stiff symmetrical poses, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
@@ -344,10 +360,18 @@ Aspect ratio: 9:16
 Close-medium shot at eye level, a quiet dirt path at the edge of a hamlet near Bengkulu at dusk, the first stars appearing in a deep blue sky above dark palm silhouettes.
 An old, untended coffee shrub grows wild beside the path, its branches heavy with clusters of ripe red coffee cherries and glossy dark leaves trembling slightly in the evening breeze. Behind it a weathered raised timber house on posts stands in shadow, with a single warm oil lamp glowing in its small window. No people are visible.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm amber lamplight against deep blue dusk and dark earth browns, historically accurate rural Bengkulu landscape: raised timber house on posts, coffee shrub, coconut palms.
-Avoid parang batik pattern, modern houses, electric lights, power lines, characters looking at the camera, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, modern houses, electric lights, power lines, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 16:** penutup: pohon kopi liar. Durasi: adegan ±10,5 dtk, klip 8 dtk; frame terakhir ditahan ±2,5 dtk.
+
+```
+Glossy coffee leaves tremble in the breeze, the lamp in the window flickers, the first stars twinkle. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ## Panduan narasi dan audio
@@ -491,6 +515,8 @@ Bunyi yang sulit: teriakan teredam yang ditelan hujan (4) mudah terdengar berleb
 
 ### Teks dan subtitle
 
+**Keterangan judul:** Bencoolen (Bengkulu), 1807
+
 Teks layar penanda: adegan 1 `Bencoolen (Bengkulu), Desember 1807.`, adegan 10 `Hari-hari sesudahnya.`, adegan 13 `Bencoolen, 1808.`, adegan 15 `Bengkulu, hari ini.`. Kata kunci subtitle yang bisa ditebalkan: dibatalkan, pagar, terlambat, dicabut, Dusun Besar, abu, tugu, Kuburan Bulek.
 
 ## Kartu Ulikan
@@ -512,7 +538,7 @@ Alternatif judul: POV: Kamu Pemuda Lembak dan Kabar yang Terlambat / POV: Kamu B
 ```
 Perintah kopi itu sudah dicabut. Kabarnya tak sampai ke kampungmu.
 
-Bencoolen (Bengkulu), Desember 1807: Residen Thomas Parr, yang memaksakan tanam kopi, tewas diserang di Mount Felix. Inggris membalas dengan membakar Dusun Besar, Sukarami, dan Lagan. Setahun kemudian warga disuruh membangun tugu untuknya, kini disebut Kuburan Bulek.
+Bencoolen (Bengkulu), Desember 1807: Residen Thomas Parr, yang memaksakan tanam kopi, tewas diserang. Inggris membalas dengan membakar Dusun Besar, Sukarami, dan Lagan. Setahun kemudian warga disuruh membangun tugu untuknya, kini disebut Kuburan Bulek.
 
 Kalau kamu di barisan belakang malam itu, kamu terus berjalan atau berhenti di pagar?
 
@@ -650,6 +676,7 @@ Gambar di bawah belum dilihat langsung; Rafi perlu membuka dan memeriksanya sebe
 | Versi | Tanggal | Perubahan | Dampak ke produksi |
 | --- | --- | --- | --- |
 | v1.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
+| v1.2 | 2026-12-24 | Pemutakhiran ke aturan skill Desember 2026: judul kartu pendek dan Keterangan judul; palet per adegan; latar dan Avoid hanya memuat unsur yang relevan dengan adegannya; deskripsi tokoh dan adegan yang berisiko ditolak generator atau tidak cocok dengan rujukan disesuaikan; caption diringkas; gerak klip untuk adegan 1, 12, 16. Narasi tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 

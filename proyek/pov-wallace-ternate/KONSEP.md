@@ -4,9 +4,9 @@
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | POV: Kamu Alfred Russel Wallace di Ternate 1858 |
+| Judul | Esai dari Gubuk Demam |
 | Slug | pov-wallace-ternate |
-| Versi | v1.1, 2026-12-13 (v1.1: prompt tanpa bingkai putih) |
+| Versi | v1.2, 2026-12-24 (v1.2: pemutakhiran ke aturan skill Desember 2026) |
 | Lapisan | Sejarah |
 | Latar | Ternate dan Halmahera, Maluku Utara |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -41,7 +41,7 @@
 
 **Deskripsi tokoh baku (Wallace):** Wallace, the British naturalist and specimen collector Alfred Russel Wallace, 35 years old, living in the North Moluccas in 1858 and weakened by recurring fever. Very tall and lean with long limbs, fair skin tanned light brown on the face and hands, a long oval face with hollow cheeks, light grey-blue eyes, straight brows, a narrow straight nose, a full untrimmed medium-brown beard and moustache, slightly long, unkempt wavy medium-brown hair. A loose faded off-white cotton hunting shirt with two breast pockets, worn without waistcoat or cravat, long sleeves kept down; loose pale cotton drill trousers without belt loops, held up by plain cloth braces; grey worsted socks pulled over the trouser hems and laced brown leather boots; a battered wide-brimmed pale felt hat. A black japanned tin collecting box on a leather shoulder strap and a long-handled cloth bag-net. Moves slowly and stoops with fatigue, but his eyes stay quick and searching.
 
-**Deskripsi tokoh baku (Ali):** Ali, a young Malay man from Sarawak, Borneo, about 18 years old, Muslim, Wallace's assistant, cook and bird collector in the Moluccas in 1858. Slim and wiry, of medium-short height, warm brown skin, a youthful oval face with high cheekbones, dark brown almond-shaped eyes, thick black brows, a broad soft nose, full lips, clean-shaven, straight black hair cut short. A plain dark indigo cotton headcloth folded and knotted around the head; a loose collarless long-sleeved shirt of plain faded white cotton, sleeves pushed to the elbows; a checked cotton sarong of faded red and dark blue squares tied at the waist and hitched to the knees over short plain cotton trousers; barefoot. A small knife in a plain wooden sheath tucked into the sarong, a leather shot pouch and a powder flask on cords, a long muzzle-loading double-barrelled shotgun. Alert, quick and quietly confident, his hands always busy.
+**Deskripsi tokoh baku (Ali):** Ali, a young Malay man from Sarawak, Borneo, about 18 years old, Muslim, Wallace's assistant, cook and bird collector in the Moluccas in 1858. Slim and wiry, of medium-short height, warm brown skin, a youthful oval face with high cheekbones, dark brown almond-shaped eyes, thick black brows, a broad soft nose, full lips, clean-shaven, wavy black hair falling over the ears. A plain dark indigo cotton headcloth folded and knotted around the head; a loose collarless long-sleeved shirt of plain faded white cotton, sleeves pushed to the elbows; a checked cotton sarong of faded red and dark blue squares tied at the waist and hitched to the knees over short plain cotton trousers; barefoot. A small knife in a plain wooden sheath tucked into the sarong, a leather shot pouch and a powder flask on cords, a long muzzle-loading double-barrelled shotgun. Alert, quick and quietly confident, his hands always busy.
 
 **Tangan baku babak 1–6:** Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets.
 
@@ -130,25 +130,31 @@ Cara pakai: buat dua lembar karakter dulu dan simpan dengan nama `Wallace` dan `
 Character reference sheet of Wallace.
 Wallace, the British naturalist and specimen collector Alfred Russel Wallace, 35 years old, living in the North Moluccas in 1858 and weakened by recurring fever. Very tall and lean with long limbs, fair skin tanned light brown on the face and hands, a long oval face with hollow cheeks, light grey-blue eyes, straight brows, a narrow straight nose, a full untrimmed medium-brown beard and moustache, slightly long, unkempt wavy medium-brown hair. A loose faded off-white cotton hunting shirt with two breast pockets, worn without waistcoat or cravat, long sleeves kept down; loose pale cotton drill trousers without belt loops, held up by plain cloth braces; grey worsted socks pulled over the trouser hems and laced brown leather boots; a battered wide-brimmed pale felt hat. A black japanned tin collecting box on a leather shoulder strap and a long-handled cloth bag-net. Moves slowly and stoops with fatigue, but his eyes stay quick and searching.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter portrait of the face, one detail panel of the cotton hunting shirt pockets, the braces, the japanned tin collecting box and the cloth bag-net, and one first-person panel showing only his two hands and forearms from his own point of view, raised at chest height and holding a small open notebook and a pencil: Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1850s British field naturalist in the tropics: loose cotton hunting shirt with pockets, trousers without belt loops, socks over trouser hems, laced leather boots, wide-brimmed felt hat.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate 1850s British field naturalist in the tropics: loose cotton hunting shirt with pockets, trousers without belt loops, socks over trouser hems, laced leather boots, wide-brimmed felt hat.
+Use the uploaded photograph only as a reference for his face shape, beard and tall, lean build, not for the clothing, pose or photographic style.
 Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, safari vests, wristwatches, eyeglasses, zippers, belt loops, top hats, cravats, caricature, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
+Foto rujukan: [Alfred Russel Wallace, Singapura 1862](https://commons.wikimedia.org/wiki/File:Alfred_Russel_Wallace_1862_-_Project_Gutenberg_eText_15997.png); domain publik; bentuk wajah, janggut, dan perawakan jangkung
+
 **Lembar karakter: Ali**
 
 ```
 Character reference sheet of Ali.
-Ali, a young Malay man from Sarawak, Borneo, about 18 years old, Muslim, Wallace's assistant, cook and bird collector in the Moluccas in 1858. Slim and wiry, of medium-short height, warm brown skin, a youthful oval face with high cheekbones, dark brown almond-shaped eyes, thick black brows, a broad soft nose, full lips, clean-shaven, straight black hair cut short. A plain dark indigo cotton headcloth folded and knotted around the head; a loose collarless long-sleeved shirt of plain faded white cotton, sleeves pushed to the elbows; a checked cotton sarong of faded red and dark blue squares tied at the waist and hitched to the knees over short plain cotton trousers; barefoot. A small knife in a plain wooden sheath tucked into the sarong, a leather shot pouch and a powder flask on cords, a long muzzle-loading double-barrelled shotgun. Alert, quick and quietly confident, his hands always busy.
+Ali, a young Malay man from Sarawak, Borneo, about 18 years old, Muslim, Wallace's assistant, cook and bird collector in the Moluccas in 1858. Slim and wiry, of medium-short height, warm brown skin, a youthful oval face with high cheekbones, dark brown almond-shaped eyes, thick black brows, a broad soft nose, full lips, clean-shaven, wavy black hair falling over the ears. A plain dark indigo cotton headcloth folded and knotted around the head; a loose collarless long-sleeved shirt of plain faded white cotton, sleeves pushed to the elbows; a checked cotton sarong of faded red and dark blue squares tied at the waist and hitched to the knees over short plain cotton trousers; barefoot. A small knife in a plain wooden sheath tucked into the sarong, a leather shot pouch and a powder flask on cords, a long muzzle-loading double-barrelled shotgun. Alert, quick and quietly confident, his hands always busy.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter portrait of the face, and one detail panel of the indigo headcloth knot, the red-and-blue checked sarong weave, the wooden knife sheath, the shot pouch and the double-barrelled shotgun.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate 1850s Bornean Malay young man in plain everyday dress: loose collarless cotton shirt, simple woven checked sarong, cotton headcloth, barefoot.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate 1850s Bornean Malay young man in plain everyday dress: loose collarless cotton shirt, simple woven checked sarong, cotton headcloth, barefoot.
+Use the uploaded photograph only as a reference for his face shape, brows and wavy hair, not for the European suit, pose or photographic style.
 Avoid parang batik pattern, batik motifs, songket, stiff high-collared ceremonial Malay shirt, black velvet songkok, red fez, gold jewelry, keris, modern clothing, caricature, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
 ```
+
+Foto rujukan: [Ali, asisten Wallace, foto studio Singapura](https://commons.wikimedia.org/wiki/File:Ali,_assistant_d%27Alfred_Russel_Wallace.jpg); CC BY 4.0; bentuk wajah, alis, dan rambut ikal
 
 ### Babak 1: Demam di Dodinga
 
@@ -160,10 +166,18 @@ Medium shot at the eye level of a person lying down, inside a small palm-thatche
 First-person point of view. Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets. The right hand trembles as it holds up a small open notebook and a pencil, the pencil line on the page wavering; the left hand pulls a coarse grey wool blanket up over the chest even in the heat.
 Through the open doorway beyond the bamboo bedstead: a sunlit dirt path, a few palm-thatched huts on low stilts, and on a grassy bank above a calm bay a very small but solid old stone fort with a squat wall; forested low hills close in around the village. No people are near.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, hot ochre, sun-bleached thatch brown and deep jungle green palette, harsh afternoon light slicing through gaps in the bamboo walls into deep shadow, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay, forested low hills closing in.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, batik motifs, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 1:** hook: menggigil di gubuk. Durasi: adegan ±9,5 dtk, klip 8 dtk; frame terakhir ditahan ±1,5 dtk.
+
+```
+The hand holding the notebook trembles, the pencil wavers, dust drifts in the hard light from the doorway. Static camera.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 2 (0:07–0:16):** Kamu Alfred Russel Wallace, naturalis Inggris, tiga puluh lima tahun. Hampir empat tahun kamu menjelajah Nusantara.
@@ -172,8 +186,8 @@ Aspect ratio: 9:16
 Same character as the Wallace reference image.
 Medium shot at eye level from a three-quarter side angle, inside the same small palm-thatched hut in the afternoon, the thatched roof and bamboo rafters above.
 Wallace sits hunched on the edge of a low bamboo bedstead, a grey wool blanket slipping off one shoulder, an open black japanned tin collecting box on his knees; he tilts it toward the light from the doorway, eyes narrowed and searching across rows of pinned beetles and butterflies, brows drawn together, cheeks hollow, a sheen of sweat on his forehead, one long finger hovering over a specimen. His long-handled cloth bag-net and battered wide-brimmed felt hat hang from a bamboo post, and a few labelled paper packets are stacked on a wooden chest.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, hot ochre, sun-bleached thatch brown and deep jungle green palette, harsh afternoon light slicing through gaps in the bamboo walls into deep shadow, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay, forested low hills closing in.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, hot ochre, sun-bleached thatch brown and deep jungle green palette, harsh afternoon light slicing through gaps in the bamboo walls into deep shadow, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay.
+Avoid parang batik pattern, batik motifs, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -187,8 +201,8 @@ Same character as the Ali reference image.
 Medium shot at standing eye level, the doorway of the small palm-thatched hut in bright afternoon light, the sagging thatch eave above.
 First-person point of view. Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets. The left hand grips the rough wooden door post for balance; the right hand hangs loosely at the side, fingers slightly open.
 Ali stands in the doorway mid-step, his weight on one bare foot, lifting a pair of freshly shot pittas by their legs: large plump ground birds with velvety black heads and backs, white breasts, bright blue shoulder patches and crimson bellies. He looks straight at the viewer with a small proud smile, eyebrows raised, the shotgun slung over his shoulder. Behind him on the village path two Ternate villagers pass: an older man in a plain brown cotton shirt, plain grey sarong and white headcloth carrying a bundle of sago, and a young woman in a faded white blouse and plain brown wrap glancing curiously at the birds. They are different people from Ali and Wallace, with no indigo headcloth and no red-and-blue checked sarong.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, hot ochre, sun-bleached thatch brown and deep jungle green palette, harsh afternoon light slicing through gaps in the bamboo walls into deep shadow, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay, forested low hills closing in.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, background figures copying Wallace's or Ali's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, hot ochre, sun-bleached thatch brown and deep jungle green palette, harsh afternoon light slicing through gaps in the bamboo walls into deep shadow, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay.
+Avoid parang batik pattern, batik motifs, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, background figures copying Wallace's or Ali's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -204,8 +218,8 @@ Same character as the Ali reference image.
 Close-medium shot at the eye level of a person lying on a bamboo bedstead, inside the dim palm-thatched hut in the afternoon, the dark thatch and bamboo rafters above.
 First-person point of view. Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets. Both hands clutch the edge of the coarse grey wool blanket pulled up to the chin, knuckles pale, fingers visibly shaking.
 Ali kneels beside the bedstead, leaning forward, holding out a half coconut-shell cup of water with both hands; he looks straight at the viewer, brows knitted with worry, lips pressed together, shoulders hunched forward. His shotgun leans against the wall behind him.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, feverish palette of amber heat-haze and chilly grey-blue shadows over thatch brown, thin strips of hard afternoon sun in a dim hut, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay, forested low hills closing in.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, feverish palette of amber heat-haze and chilly grey-blue shadows over thatch brown, thin strips of hard afternoon sun in a dim hut, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay.
+Avoid parang batik pattern, batik motifs, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -217,8 +231,8 @@ Aspect ratio: 9:16
 Same character as the Wallace reference image.
 High-angle medium shot looking down from the rafters, inside the dim palm-thatched hut in the afternoon.
 Wallace lies on his back on the low bamboo bedstead, the grey wool blanket kicked down to his waist, one forearm resting on his damp forehead, a closed small notebook on his chest rising with his breath; his eyes are wide open and fixed on the thatch above, unfocused and thinking, lips slightly parted, brows lifted in the middle. Bars of hard sunlight fall across the floor and the edge of the bed, and a small gecko clings to a bamboo pole near his head.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, feverish palette of amber heat-haze and chilly grey-blue shadows over thatch brown, thin strips of hard afternoon sun in a dim hut, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay, forested low hills closing in.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, feverish palette of amber heat-haze and chilly grey-blue shadows over thatch brown, thin strips of hard afternoon sun in a dim hut, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay.
+Avoid parang batik pattern, batik motifs, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -232,7 +246,7 @@ Medium shot at seated chest height, the doorway of the dim palm-thatched hut in 
 First-person point of view. Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets. Both hands hold up an open black japanned tin collecting box lined with cork, tilted toward the light: rows of pinned beetles that are almost alike but differ slightly in size and in shades of green, bronze and blue.
 Beyond the doorway a large flock of small birds bursts up from the forest canopy all at once, wings blurred in motion, leaves shaking. No people are visible.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, feverish palette of amber heat-haze and chilly grey-blue shadows over thatch brown, thin strips of hard afternoon sun in a dim hut, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay, forested low hills closing in.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, batik motifs, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -246,8 +260,8 @@ Aspect ratio: 9:16
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
 Close-medium shot at seated chest height, inside the palm-thatched hut at night, deep darkness under the roof above and a single small coconut-oil lamp in a shallow clay dish on a wooden chest.
 First-person point of view. Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets. The right hand writes fast with a steel-nibbed dip pen on a sheet of paper, the lines of handwriting tiny and illegible; the left hand holds the sheet flat, fingers trembling slightly. A small glass ink bottle stands by the lamp, its flame leaning in a draft.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep brown-black shadows and a single warm coconut-oil lamp glow in gold and amber, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay, forested low hills closing in.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, readable writing or legible words, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep brown-black shadows and a single warm coconut-oil lamp glow in gold and amber, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay.
+Avoid parang batik pattern, kerosene hurricane lanterns, modern concrete buildings, electric lights, readable writing or legible words, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -259,8 +273,8 @@ Aspect ratio: 9:16
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
 Close-medium shot at seated chest height, the same wooden chest inside the hut on a later night, darkness above and the same small coconut-oil lamp in a clay dish.
 First-person point of view. Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets. The left hand presses a folded damp cloth against the right temple at the edge of the frame; the right hand holds the dip pen over a half-written page, a drop of sweat falling onto the paper. A taller stack of finished pages, weighted by a smooth river stone, sits beside the lamp.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep brown-black shadows and a single warm coconut-oil lamp glow in gold and amber, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay, forested low hills closing in.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, readable writing or legible words, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep brown-black shadows and a single warm coconut-oil lamp glow in gold and amber, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: a very small but solid old stone fort on a bank above the bay.
+Avoid parang batik pattern, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, readable writing or legible words, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -273,8 +287,8 @@ Same character as the Ali reference image.
 Same character as the Wallace reference image.
 Medium shot at low seated eye level from just behind Ali's shoulder, the narrow bamboo veranda of the hut at night, black sky and palm fronds above.
 Ali sits cross-legged under a second small coconut-oil lamp, head bowed in concentration, carefully peeling back the skin of a black-headed, crimson-bellied pitta with a small knife, a wad of raw cotton ready in his other hand; finished bird skins lie neatly in a row on a woven tray beside him, and his shotgun rests against the wall. Through the doorway behind him, inside the hut, Wallace is seen from behind, hunched over the wooden chest, writing by his own lamp.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep brown-black shadows and a single warm coconut-oil lamp glow in gold and amber, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay, forested low hills closing in.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, characters looking at the camera, stiff symmetrical poses, gore, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep brown-black shadows and a single warm coconut-oil lamp glow in gold and amber, historically accurate 1858 village of Dodinga on the isthmus of Halmahera (Gilolo), North Moluccas: small palm-thatched timber and bamboo huts on low stilts, a very small but solid old stone fort on a bank above the bay.
+Avoid parang batik pattern, batik motifs, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, characters looking at the camera, stiff symmetrical poses, gore, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -288,8 +302,8 @@ Aspect ratio: 9:16
 Same character as the Wallace reference image.
 Medium-wide shot from just behind and above Wallace's shoulder, a small wooden sailing prahu crossing calm water toward Ternate in hazy morning light, a wide pale sky above the volcano.
 Wallace sits in the stern with his battered felt hat in one hand and the other gripping the gunwale, leaning slightly forward, head lifted toward the town; we see his back, the shirt clinging with sweat. Ahead, the huge conical volcano Gamalama rises directly behind the town, its forested lower slopes covered in groves of fruit trees; on the shore a low rectangular stone fort with corner bastions, palm-thatched houses among coconut palms and a few beached prahus. Two Ternate boatmen paddle at the bow, one older and stocky with a plain brown headcloth, one young and thin in a white singlet-like cotton vest, both looking ahead at the shore. They are different people from Wallace and Ali, with no indigo headcloth and no red-and-blue checked sarong.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, volcanic grey-green, muted sea teal, warm sand and weathered stone palette under soft hazy tropical morning sun, historically accurate 1858 Ternate, North Moluccas: the huge conical volcano Gamalama rising directly behind the town, the low rectangular stone Fort Oranje with corner bastions near the shore, one-storey houses with stone footings and sago-palm leaf-stem walls among fruit trees and coconut palms, wooden sailing prahus on the beach.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, characters looking at the camera, background figures copying Wallace's or Ali's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted sea teal and volcanic grey-green palette in hazy morning light, historically accurate 1858 Ternate, North Moluccas: the huge conical volcano Gamalama rising directly behind the town, the low rectangular stone Fort Oranje with corner bastions near the shore, one-storey houses with stone footings and sago-palm leaf-stem walls among fruit trees and coconut palms, wooden sailing prahus on the beach.
+Avoid parang batik pattern, batik motifs, khaki safari suits, wristwatches, modern eyeglasses, zippers, motorboats, characters looking at the camera, background figures copying Wallace's or Ali's face or outfit, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -302,8 +316,8 @@ The viewer is Wallace: the hands and forearms in the foreground match the first-
 Medium shot at seated chest height, inside a one-storey rented house in Ternate in the morning: plastered stone wall about knee-to-thigh high, above it a wall of pale sago-palm leaf-stems lashed between strong squared timber posts, a stucco floor, a dark thatched roof above.
 First-person point of view. Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets. The right hand writes a short final line at the bottom of the last page of a thick handwritten manuscript with a steel-nibbed dip pen; the left hand smooths the page flat. The handwriting is tiny and illegible.
 Through an open window, a wilderness of fruit trees and, above them, the green slope of the volcano Gamalama.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, volcanic grey-green, muted sea teal, warm sand and weathered stone palette under soft hazy tropical morning sun, historically accurate 1858 Ternate, North Moluccas: the huge conical volcano Gamalama rising directly behind the town, the low rectangular stone Fort Oranje with corner bastions near the shore, one-storey houses with stone footings and sago-palm leaf-stem walls among fruit trees and coconut palms, wooden sailing prahus on the beach.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, readable writing or legible words, glass window panes, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, soft morning palette of plastered stone, sago-stalk brown and pale light, historically accurate 1858 Ternate, North Moluccas: the huge conical volcano Gamalama rising directly behind the town, one-storey houses with stone footings and sago-palm leaf-stem walls among fruit trees and coconut palms.
+Avoid parang batik pattern, kerosene hurricane lanterns, modern concrete buildings, electric lights, readable writing or legible words, glass window panes, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -316,8 +330,8 @@ The viewer is Wallace: the hands and forearms in the foreground match the first-
 Medium shot at standing chest height, the dark sand beach of Ternate in late morning, the sea and a wide hazy sky beyond.
 First-person point of view. Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets. The right hand holds out a thick flat packet wrapped in brown oilcloth, tied with string and sealed with a blob of red wax; the left hand still rests on top of it, reluctant to let go.
 A wiry middle-aged Ternate boatman with a grey-streaked moustache, a plain faded brown cotton shirt and a plain dark sarong hitched to the knees reaches for the packet with both hands, his eyes on the packet, mouth set in a calm, practised line. Behind him a small outrigger canoe waits in the shallows, and far offshore a small black-hulled steamship with one tall funnel and two masts lies at anchor, a thin trail of smoke rising. He is a different person from Wallace and Ali, with no indigo headcloth and no red-and-blue checked sarong.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, volcanic grey-green, muted sea teal, warm sand and weathered stone palette under soft hazy tropical morning sun, historically accurate 1858 Ternate, North Moluccas: the huge conical volcano Gamalama rising directly behind the town, the low rectangular stone Fort Oranje with corner bastions near the shore, one-storey houses with stone footings and sago-palm leaf-stem walls among fruit trees and coconut palms, wooden sailing prahus on the beach.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, modern ocean liners, characters looking at the camera, background figures copying Wallace's or Ali's face or outfit, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, dark volcanic sand and muted sea teal under a hazy late-morning sky, historically accurate 1858 Ternate, North Moluccas: the huge conical volcano Gamalama rising directly behind the town, wooden sailing prahus on the beach.
+Avoid parang batik pattern, motorboats, modern ocean liners, characters looking at the camera, background figures copying Wallace's or Ali's face or outfit, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -331,7 +345,7 @@ Aspect ratio: 9:16
 Medium shot at seated eye level from behind and slightly to the side, a book-lined study in an English country house at dusk in June, a dark wooden ceiling above and a tall sash window showing a grey-green English garden.
 A middle-aged Victorian gentleman in a dark frock coat sits slumped in a wooden armchair by the window, seen from behind so that his face is not visible, his shoulders dropped, both hands holding a sheaf of handwritten pages close to the candlelight; an opened, travel-worn envelope with foreign postmarks lies on the desk beside a single burning candle. His head is bowed toward the pages.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted palette of dusky grey-green and candle gold with deep shadows, historically accurate 1858 English country-house study with wooden bookshelves, a writing desk and a sash window.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, a visible face, a long white beard, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, kerosene hurricane lanterns, modern concrete buildings, electric lights, a visible face, a long white beard, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -343,7 +357,7 @@ Aspect ratio: 9:16
 Wide shot from a low angle at the back of the room, a high-ceilinged London society meeting room on a summer evening in 1858, dark wood panelling and tall bookcases rising into shadow above, warm lamplight.
 At a long table in front, a balding secretary in a black frock coat and white neckcloth stands reading aloud from a handwritten manuscript, one finger following the line, eyes on the page. About thirty gentlemen of different ages sit in rows of wooden chairs, most seen from behind or in profile: a grey-whiskered old man leaning on his cane, a young man with side-whiskers frowning, two men exchanging a puzzled sideways glance. They are different people from Wallace, with no full brown beard and no cotton hunting shirt.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted palette of smoky amber lamplight and dark wood brown with deep shadows, historically accurate 1858 London learned-society meeting room with Victorian frock coats, waistcoats and neckcloths.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, modern suits and ties, characters looking at the camera, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, batik motifs, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, modern suits and ties, characters looking at the camera, identical faces, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -357,10 +371,18 @@ Medium shot at the eye level of a person lying down, inside a small wooden hut w
 First-person point of view. Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets. Both hands lie limp on top of the same coarse grey wool blanket, palms down, fingers loose.
 Through a large open window facing the sea: houses built on irregular crooked stilts standing completely in the water, reached by long rough wooden bridges, blurred by grey rain. No people are clearly visible.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, rain-grey palette with one small warm lamp glow inside the hut and deep shadows, historically accurate 1858 Dorey (Doreri Bay, Manokwari), New Guinea: stilt houses standing in the sea joined to the shore by long rough bridges.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, batik motifs, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 15:** momen hening: belum tahu apa-apa. Durasi: adegan ±10 dtk, klip 8 dtk; frame terakhir ditahan ±2 dtk.
+
+```
+Grey rain falls steadily beyond the window and the sea moves under the stilt houses; the hands lie still. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ### Babak 6: Nama yang dicatat
@@ -371,8 +393,8 @@ Aspect ratio: 9:16
 The viewer is Wallace: the hands and forearms in the foreground match the first-person panel of the Wallace reference image.
 Medium shot at seated chest height, the veranda of the Ternate house in late afternoon, the green slope of the volcano Gamalama and fruit trees glowing in low sun beyond the veranda posts.
 First-person point of view. Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets. The left hand holds two opened letters on thin blue-grey paper, folded creases showing; the right hand writes a reply with a steel-nibbed dip pen on a sheet resting on a wooden chest. The handwriting is tiny and illegible.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm amber low-sun palette with deep forest green shadows, historically accurate 1858 Ternate, North Moluccas: the huge conical volcano Gamalama rising directly behind the town, the low rectangular stone Fort Oranje with corner bastions near the shore, one-storey houses with stone footings and sago-palm leaf-stem walls among fruit trees and coconut palms, wooden sailing prahus on the beach.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, readable writing or legible words, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm amber low-sun palette with deep forest green shadows, historically accurate 1858 Ternate, North Moluccas: the huge conical volcano Gamalama rising directly behind the town, one-storey houses with stone footings and sago-palm leaf-stem walls among fruit trees and coconut palms.
+Avoid parang batik pattern, kerosene hurricane lanterns, modern concrete buildings, electric lights, readable writing or legible words, characters looking at the camera, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -387,10 +409,18 @@ Medium shot at standing chest height, a forest path on the island of Bacan in la
 First-person point of view. Hands and forearms of a tall British man of thirty-five: fair skin tanned light brown on the backs of the hands and pale at the wrists, long thin fingers with prominent knuckles, short nails with faint black ink stains on the right index and middle fingers, a few small healed insect bites and thorn scratches, long sleeves of a loose faded off-white cotton hunting shirt with plain unbuttoned cuffs, no rings, no watch, no bracelets. The right hand reaches out, palm up, to receive a bird; the left hand holds the long handle of the cloth bag-net.
 Ali has just stopped mid-stride on the path, a few shot birds hanging from a cord at his waist and the shotgun on his shoulder; he holds out a male standardwing bird of paradise in both hands: a dull olive-brown bird with a glossy violet-and-lilac crown, an emerald-green breast shield, and two pairs of long white plumes springing from the bend of each wing. He looks straight at the viewer with a wide, delighted smile, eyebrows lifted.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm amber low-sun palette with deep forest green shadows and glowing white plumage accents, historically accurate 1858 lowland rainforest of Bacan, North Moluccas.
-Avoid parang batik pattern, batik motifs, pith helmets, khaki safari suits, wristwatches, modern eyeglasses, zippers, kerosene hurricane lanterns, motorboats, modern concrete buildings, electric lights, other bird-of-paradise species with long red or yellow tail plumes, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, batik motifs, khaki safari suits, wristwatches, modern eyeglasses, zippers, motorboats, other bird-of-paradise species with long red or yellow tail plumes, stiff symmetrical poses, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 17:** penutup: burung dari Bacan. Durasi: adegan ±15,5 dtk, klip 8 dtk; frame terakhir ditahan ±7,5 dtk.
+
+```
+Low sunbeams shift between the trees, the long white plumes stir in the breeze; Ali lifts the bird slightly toward the viewer. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ## Panduan narasi dan audio
@@ -541,6 +571,8 @@ Bunyi yang sulit: gigi bergemeletuk (3) mudah terdengar komikal; cadangan: pakai
 
 ### Teks dan subtitle
 
+**Keterangan judul:** Kisah Wallace di Maluku Utara, 1858
+
 Teks layar penanda: adegan 1 `Dodinga, Halmahera. Februari 1858.`, adegan 10 `Ternate, 1 Maret 1858.`, adegan 13 `Down, Kent. 18 Juni 1858.`, adegan 14 `London, 1 Juli 1858.`, adegan 15 `Dorey, Papua.`, adegan 16 `Ternate, Oktober 1858.`, adegan 17 `Pulau Bacan, akhir 1858.`. Kata kunci subtitle yang bisa ditebalkan: demam, Malthus, yang paling sesuai, Darwin, Ternate, Linnean Society, beruntung, Ali.
 
 ## Kartu Ulikan
@@ -562,9 +594,9 @@ Alternatif judul: POV: Kamu Wallace, Demam di Maluku 1858 / POV: Kamu Wallace da
 ```
 Demam setiap siang, dan di selanya lahir gagasan seleksi alam. Dari Maluku Utara.
 
-Februari 1858, Alfred Russel Wallace terbaring demam, kemungkinan besar di Dodinga, Halmahera, meski esainya ditandai Ternate. Esainya dibacakan bersama tulisan Charles Darwin di Linnean Society, London, 1 Juli 1858. Asistennya, Ali dari Sarawak, mengumpulkan sekitar 5.000 dari ±8.000 burung koleksi Wallace.
+Februari 1858, Alfred Russel Wallace terbaring demam, kemungkinan besar di Dodinga, Halmahera. Esainya dibacakan bersama tulisan Charles Darwin di Linnean Society, London, 1 Juli 1858. Ali dari Sarawak mengumpulkan ±5.000 dari ±8.000 burung koleksinya.
 
-Menurutmu, siapa yang pantas disebut penemu: yang lebih dulu memikirkan, atau yang lebih dulu menulis?
+Menurutmu, siapa yang pantas disebut penemu: yang lebih dulu memikirkan atau menulis?
 
 Dramatisasi berdasarkan catatan sejarah. Sumber utama: Wallace (1903) dan The Malay Archipelago (1869); Darwin Correspondence Project.
 
@@ -576,7 +608,7 @@ Dramatisasi berdasarkan catatan sejarah. Sumber utama: Wallace (1903) dan The Ma
 ```
 Kamu demam di gubuk Halmahera. Tiga malam kemudian, esaimu siap mengguncang London.
 
-Alfred Russel Wallace, 1858: esai seleksi alamnya dari Maluku dibacakan bersama tulisan Darwin, tanpa ia hadir. Lebih dari 125 ribu spesimen ia kumpulkan selama delapan tahun di Nusantara, dibantu Ali, pemuda Sarawak yang kemudian menemukan cenderawasih baru di Bacan.
+Alfred Russel Wallace, 1858: esai seleksi alamnya dari Maluku dibacakan bersama tulisan Darwin, tanpa ia hadir. Lebih dari 125 ribu spesimen ia kumpulkan di Nusantara, dibantu Ali, pemuda Sarawak penemu cenderawasih baru di Bacan.
 
 Kalau kamu Wallace, kamu terima dibacakan bersama, atau menuntut namamu lebih dulu?
 
@@ -656,15 +688,15 @@ Dramatisasi berdasarkan catatan sejarah. Sumber utama: Wallace (1903) dan The Ma
 
 | Tokoh | Unsur | Pilihan di prompt | Dasar dan sumber | Status |
 | --- | --- | --- | --- | --- |
-| Wallace | Wajah dan tubuh | Sangat tinggi dan kurus, kulit terang yang terbakar matahari, janggut dan kumis cokelat lebat tak terpangkas | Tinggi badan luar biasa (Marchant, *Letters and Reminiscences*); kurus karena demam (tafsir); foto Singapura 1862 dan potret NPG 1863–1866 disebut (Wallace Online; Wallace Fund) tapi gambarnya tidak dilihat langsung | Tafsir |
-| Wallace | Kacamata | Tidak digambar | Tidak ditemukan sumber yang dibuka tentang kacamata di lapangan tahun 1858; Rafi bisa menambahkannya bila menemukan potret 1862 | Tafsir |
+| Wallace | Wajah dan tubuh | Sangat tinggi dan kurus, kulit terang yang terbakar matahari, janggut dan kumis cokelat lebat tak terpangkas | Foto Singapura 1862 (dilihat di Wikimedia Commons, 24 Desember 2026): sangat jangkung, ramping, berjanggut lebat; tinggi badan juga di Marchant, *Letters and Reminiscences*. Kurus karena demam dan warna janggut: tafsir | Terverifikasi (wajah, perawakan); Tafsir (demam, warna) |
+| Wallace | Kacamata | Tidak digambar | Di foto Singapura 1862 tidak terlihat kacamata (dilihat di Wikimedia Commons, 24 Desember 2026); keadaan di lapangan tahun 1858 tidak tercatat di sumber yang dibuka | Tafsir |
 | Wallace | Baju | Kemeja berburu katun longgar putih kusam dengan dua saku, tanpa rompi dan dasi, lengan diturunkan | Riset patung Wallace (Wallace Fund, "Research for the statue": hunting-shirt dua saku, lengan kemungkinan diturunkan); woodcut *The Malay Archipelago* "Ejecting an intruder" (kemeja terbuka tanpa cravat, celana putih) | Terverifikasi |
 | Wallace | Celana, kaus kaki, sepatu | Celana katun drill terang tanpa lubang ikat pinggang, bretel kain; kaus kaki wol di atas ujung celana; sepatu bot kulit bertali | Wallace Fund, "Research for the statue" (celana tanpa belt loop, "worsted socks over my trousers", sepatu bot kulit). Bretel adalah tafsir | Terverifikasi (bretel: Tafsir) |
 | Wallace | Topi | Topi lebar felt pucat yang usang | Woodcut menunjukkan topi lebar; bahan tidak diketahui (Wallace Fund) | Tafsir |
 | Wallace | Helm gabus, setelan safari khaki | Tidak dipakai | Citra populer penjelajah kolonial yang lebih belakangan; tidak didukung sumber Wallace | Dihindari |
 | Wallace | Benda | Kotak koleksi timah hitam berlapis gabus dengan tali bahu, jaring kain bertangkai panjang ("bag-net"), jarum serangga | Wallace Fund, "Research for the statue" | Terverifikasi |
 | Wallace | Tangan baku | Kulit terang terbakar matahari, jari panjang, noda tinta, bekas gigitan serangga, lengan kemeja katun putih kusam | Turunan dari deskripsi kemeja (Wallace Fund) dan kegiatan menulis | Tafsir |
-| Ali | Wajah dan tubuh | Pemuda Melayu Sarawak ±18 tahun, ramping liat, kulit cokelat hangat, rambut hitam pendek, tanpa kumis | Umur 15 pada 1855 (JSTOR Daily; Wallace Fund; Sarawak Museum); foto Ali 1862 di NHM disebut tapi tidak dilihat langsung | Tafsir |
+| Ali | Wajah dan tubuh | Pemuda Melayu Sarawak ±18 tahun, ramping liat, kulit cokelat hangat, rambut hitam ikal sampai menutupi telinga, tanpa kumis | Umur 15 pada 1855 (JSTOR Daily; Wallace Fund; Sarawak Museum). Foto studio Ali di Singapura (dilihat di Wikimedia Commons, 24 Desember 2026): wajah oval, rambut hitam ikal tebal menutupi telinga, kumis tipis baru tumbuh; foto dibuat beberapa tahun sesudah 1858, jadi kumisnya tidak dipakai | Terverifikasi (wajah, rambut); Tafsir (tanpa kumis) |
 | Ali | Penutup kepala | Ikat kepala katun nila polos | Pakaian sehari-hari lelaki Melayu abad ke-19 (Wikipedia "Baju Melayu": destar sebagai penutup kepala lama); warna tafsir | Tafsir |
 | Ali | Baju | Baju katun putih kusam longgar tanpa kerah, lengan digulung | Wallace menilai Ali lebih pantas dalam "native dress" daripada pakaian Eropa yang baru dipakainya di Singapura 1862 (Wallace Fund, "Musings"); potongan Teluk Belanga dan cekak musang baru diperkenalkan masa Sultan Abu Bakar dari Johor, 1862–1895 (Wikipedia "Baju Melayu") | Tafsir |
 | Ali | Baju berkerah tegak (cekak musang), songket, songkok beludru | Tidak dipakai | Gaya resmi yang dikaitkan dengan akhir abad ke-19 atau busana upacara (Wikipedia "Baju Melayu") | Dihindari |
@@ -709,6 +741,7 @@ Saran referensi: unggah litografi domain publik *Gezicht op het eiland Ternate m
 | --- | --- | --- | --- |
 | v1 | 2026-11-07 | Konsep awal | - |
 | v1.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
+| v1.2 | 2026-12-24 | Pemutakhiran ke aturan skill Desember 2026: judul kartu pendek dan Keterangan judul; baris Foto rujukan untuk Wallace, Ali; palet per adegan; latar dan Avoid hanya memuat unsur yang relevan dengan adegannya; deskripsi tokoh dan adegan yang berisiko ditolak generator atau tidak cocok dengan rujukan disesuaikan; caption diringkas; gerak klip untuk adegan 1, 15, 17. Narasi tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 

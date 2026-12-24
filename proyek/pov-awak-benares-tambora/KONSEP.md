@@ -4,9 +4,9 @@
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | POV: Kamu Awak Kapal Inggris saat Tambora Meletus 1815 |
+| Judul | Dentuman dari Selatan |
 | Slug | pov-awak-benares-tambora |
-| Versi | v2.1, 2026-12-13 (v2.1: prompt tanpa bingkai putih) |
+| Versi | v2.2, 2026-12-24 (v2.2: pemutakhiran ke aturan skill Desember 2026) |
 | Lapisan | Sejarah |
 | Latar | Makassar dan Sumbawa |
 | Durasi | 3:00 maksimum, target ±2:50 |
@@ -112,7 +112,7 @@ Garis batas durasi: narasi selesai ±2:48, ditambah ±5 detik elemen merek (pemb
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 14 | 2:12–2:25 | B. **Momen hening** **Epilog** Kaki Gunung Tambora yang kelabu dan sunyi: balok-balok rumah kayu yang hangus mencuat dari timbunan abu, sebuah mangkuk perunggu tergeletak; seberkas cahaya hangat jatuh menembus asap. Tanpa manusia. | [sad] Di kaki gunung itu, dua kerajaan sudah lenyap. [sad] Dari sekitar dua belas ribu jiwa di Tambora dan Pekat, hanya segelintir yang selamat. | Kaki Gunung Tambora. | Hening; angin tipis; musik turun. |
-| 15 | 2:25–2:36 | B. **Epilog** Sesudah letusan, Sumbawa. Seorang perwira Inggris (tampak belakang, wajah rekaan) menyerahkan karung beras kepada Raja Sanggar yang tua dan kurus (wajah rekaan); di belakang raja, warga yang lemah menunggu, di antaranya seorang perempuan berimpu menggendong anak. | [sad] Utusan Raffles datang membawa beras. [sad] Puluhan ribu orang di Sumbawa dan sekitarnya mati kelaparan dan sakit. [sad] Raja Sanggar kehilangan seorang putri. | Sesudah letusan. | Karung diletakkan; suara pelan orang-orang; angin. |
+| 15 | 2:25–2:36 | B. **Epilog** Sesudah letusan, Sumbawa. Seorang perwira Inggris (tampak belakang, wajah rekaan) menyerahkan karung beras kepada Raja Sanggar yang tua dan kurus (wajah rekaan); di belakang raja, warga yang lemah menunggu, di antaranya seorang perempuan berimpu membawa bakul. | [sad] Utusan Raffles datang membawa beras. [sad] Puluhan ribu orang di Sumbawa dan sekitarnya mati kelaparan dan sakit. [sad] Raja Sanggar kehilangan seorang putri. | Sesudah letusan. | Karung diletakkan; suara pelan orang-orang; angin. |
 | 16 | 2:36–2:48 | B. **Epilog** 1816, Eropa. Ladang gandum yang membusuk di bawah langit kelabu dan hujan dingin; seorang petani tua berdiri di pinggir ladang memegang seikat batang gandum yang hitam; jendela rumah pertanian di latar memancarkan cahaya hangat. | [calm] Setahun kemudian, Eropa dan Amerika Utara dilanda dingin dan gagal panen. [calm] Orang menyebutnya tahun tanpa musim panas. [whispers] Biang utamanya: dentuman yang dulu kalian kira meriam. | Eropa, 1816. | Hujan dingin, angin; musik menutup. |
 
 ## Prompt ilustrasi untuk Gemini
@@ -127,7 +127,7 @@ Cara pakai: buat lembar karakter dulu dan simpan dengan nama `Lascar`. Kerjakan 
 Character reference sheet of Lascar.
 Lascar, a fictional Indian Muslim sailor from the Konkan coast near Ratnagiri, about 24 years old, serving as a seaman aboard the East India Company cruiser Benares at Makassar in April 1815. Lean, wiry build of medium height, deep brown skin, narrow oval face with a strong jaw, dark brown almond-shaped eyes, thick straight black eyebrows, a slightly hooked nose, full lips, a short trimmed black beard, short black hair under a close-fitting dark-grey knitted woollen cap. A short, loose, single-breasted jacket of coarse faded indigo-blue cotton with plain bone buttons, worn open over a collarless off-white cotton shirt; loose ankle-length off-white cotton trousers rolled up to mid-calf; a plain madder-red cotton sash tied at the waist; barefoot with hardened soles. No jewelry. A wooden-handled clasp knife hangs on a tarred cord at his waist. Moves with quick, sure-footed balance, head often tilted up toward the rigging, listening.
 Full-body front view, side view and back view in a relaxed natural standing pose, one three-quarter portrait of the face, one detail panel of the knitted woollen cap, the indigo cotton jacket with bone buttons, the madder-red waist sash and the clasp knife on its tarred cord, and one first-person panel showing only his two hands and forearms from his own point of view, raised at chest height and hauling a tarred rope: Hands and forearms of a young Indian sailor in his mid-twenties: deep brown skin, lean sinewy forearms with raised veins, thick rope calluses across the palms and finger pads, short nails darkened with tar, a small pale rope-burn scar across the back of the right hand, sleeves of a coarse faded indigo-blue cotton jacket pushed up to just below the elbows, no rings, bracelets or tattoos.
-Plain light background. Detailed vector art illustration, clean crisp outlines, flat colors with subtle shading, historically accurate early 19th-century Indian lascar seaman of the East India Company's Bombay Marine: plain coarse cotton jacket and trousers, knitted woollen cap, barefoot, no uniform insignia.
+Plain light background. Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, historically accurate early 19th-century Indian lascar seaman of the East India Company's Bombay Marine: plain coarse cotton jacket and trousers, knitted woollen cap, barefoot, no uniform insignia.
 Avoid parang batik pattern, batik of any kind, embroidered or brocade fabrics, turbans with jewels, Mughal court dress, Victorian sailor suits with square collars, Royal Navy rating uniforms of the 1850s onward, 1830s-onward peaked caps, modern clothing, shoes or boots, jewelry, white border, frame or margin around the image, text, labels, watermarks.
 
 Style: detailed vector art
@@ -148,6 +148,14 @@ Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Du
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 1:** hook: awak bersiaga di dek. Durasi: adegan ±11,5 dtk, klip 8 dtk; frame terakhir ditahan ±3,5 dtk.
+
+```
+The rope sways in the hand, loose canvas and the flag stir in the wind, light glints on the water; the men at the stern turn their heads slightly. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 2 (0:09–0:19):** Kamu lascar, pelaut India di Benares, kapal perang Kompeni Inggris. Sore itu, dentuman berat datang dari selatan. Pasukan dinaikkan ke kapal.
@@ -172,7 +180,7 @@ Medium shot from the ship's side looking out across a calm sea toward small gree
 First-person point of view. Hands and forearms of a young Indian sailor in his mid-twenties: deep brown skin, lean sinewy forearms with raised veins, thick rope calluses across the palms and finger pads, short nails darkened with tar, a small pale rope-burn scar across the back of the right hand, sleeves of a coarse faded indigo-blue cotton jacket pushed up to just below the elbows, no rings, bracelets or tattoos. The left hand grips a taut rigging line; the right hand is raised flat above the eyes to shade them from the sun.
 On the nearest island, an empty white beach and dense trees, no smoke and no ships. Far off, a single small outrigger fishing canoe with one fisherman, who pauses his paddle and gazes toward the warship with mild curiosity. He is a different person from Lascar. Light wind ripples the water and stirs the sail edge above.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, warm midday palette of sea green, sand ochre and faded indigo with soft deep shadows under the trees, historically accurate 1815 East India Company Bombay Marine cruiser and early 19th-century Indian lascar seaman's working clothes, South Sulawesi offshore islands.
-Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, 1830s-onward naval peaked caps and frock coats, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, mismatched sleeves, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, mismatched sleeves, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -187,8 +195,8 @@ The viewer is Lascar: the hands and forearms in the foreground match the first-p
 Medium shot looking up and outward from the rigging of the East India Company cruiser Benares, a small three-masted, ship-rigged sloop-of-war of about 230 tons with a single gun deck of black iron guns on wooden carriages, a plain dark wooden hull with a pale ochre band along the gunports, flying the East India Company flag of red and white horizontal stripes with the British Union flag in the canton at night in the Makassar roadstead, a frightened, urgent mood.
 First-person point of view. Hands and forearms of a young Indian sailor in his mid-twenties: deep brown skin, lean sinewy forearms with raised veins, thick rope calluses across the palms and finger pads, short nails darkened with tar, a small pale rope-burn scar across the back of the right hand, sleeves of a coarse faded indigo-blue cotton jacket pushed up to just below the elbows, no rings, bracelets or tattoos. Both hands grip the tarred rope ladder of the shrouds mid-climb, the right hand reaching to the next rung, knuckles tight.
 Far below on the deck, a single swinging lantern lights a few upturned faces of shipmates, one young lascar with a white headcloth pointing south, an older one with a grey beard steadying the lantern. On shore, the dark stone walls of Fort Rotterdam with a few small lit windows. The shipmates are different people from Lascar, with different faces and clothes, no knitted grey cap. The rigging trembles; the lantern swings on its hook.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep indigo and black with a single warm lantern glow and pale grey dawn at the edges, historically accurate 1815 East India Company Bombay Marine cruiser and early 19th-century Indian lascar seaman's working clothes, Fort Rotterdam Makassar at night.
-Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, 1830s-onward naval peaked caps and frock coats, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, mismatched sleeves, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep indigo and black with a single warm lantern glow, historically accurate 1815 East India Company Bombay Marine cruiser and early 19th-century Indian lascar seaman's working clothes, Fort Rotterdam Makassar at night.
+Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, mismatched sleeves, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -201,8 +209,8 @@ The viewer is Lascar: the hands and forearms in the foreground match the first-p
 Wide shot from the mast-head of a sailing warship at the edge of dawn, looking south across a black sea, a lonely, uneasy mood.
 First-person point of view. Hands and forearms of a young Indian sailor in his mid-twenties: deep brown skin, lean sinewy forearms with raised veins, thick rope calluses across the palms and finger pads, short nails darkened with tar, a small pale rope-burn scar across the back of the right hand, sleeves of a coarse faded indigo-blue cotton jacket pushed up to just below the elbows, no rings, bracelets or tattoos. The right forearm hooks tightly around the wooden mast; the left hand shades the eyes, searching the dark horizon.
 The southern horizon is completely black, with no muzzle flashes and no ships. To the east, a thin pale grey line of dawn. Far below, tiny figures on the deck work the capstan to raise the anchor; they are different people from Lascar. The pennant at the masthead snaps in the wind.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, night palette of deep indigo and black with a single warm lantern glow and pale grey dawn at the edges, historically accurate 1815 East India Company Bombay Marine cruiser and early 19th-century Indian lascar seaman's working clothes.
-Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, 1830s-onward naval peaked caps and frock coats, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, mismatched sleeves, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, pre-dawn palette of deep indigo and black sea with a pale grey band on the horizon, historically accurate 1815 East India Company Bombay Marine cruiser and early 19th-century Indian lascar seaman's working clothes.
+Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, mismatched sleeves, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -232,7 +240,7 @@ Close-medium shot on the deck at midday in near-total darkness, a suffocating, t
 First-person point of view. Hands and forearms of a young Indian sailor in his mid-twenties: deep brown skin, lean sinewy forearms with raised veins, thick rope calluses across the palms and finger pads, short nails darkened with tar, a small pale rope-burn scar across the back of the right hand, sleeves of a coarse faded indigo-blue cotton jacket pushed up to just below the elbows, no rings, bracelets or tattoos. The right hand is raised close in front of the eyes, barely visible as a dim silhouette rimmed by faint lantern light; the left hand clutches a coil of rope at chest height.
 Fine grey ash falls thickly through the air like dirty snow, settling on the knuckles and on the rope. In the dark background, only the small warm flame of a single lantern and the vague outline of a mast. No other faces are visible.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, suffocating palette of ash grey, dusky red-brown and charcoal black, lit only by one warm lantern flame, historically accurate 1815 East India Company Bombay Marine cruiser and early 19th-century Indian lascar seaman's working clothes.
-Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, 1830s-onward naval peaked caps and frock coats, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, mismatched sleeves, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, mismatched sleeves, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -246,7 +254,7 @@ Medium-wide shot at eye level on the deck of a sailing warship at night in falli
 Lascar is seen from behind, leaning his weight back as he hauls the corner of a large canvas awning taut over the deck, ash greying his cap and shoulders.
 Other lascars stretch more canvas fore and aft: a stocky older man tying a lashing with his teeth gritted, a thin youth coughing into his elbow, a grey-bearded serang in a white headcloth directing with an outstretched arm. Fine ash still sifts through the gaps and gathers in the folds of the canvas. They are different people from Lascar, with different faces and clothes, no knitted grey cap, no red sash. One lantern hangs from the boom.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, suffocating palette of ash grey, dusky red-brown and charcoal black, lit only by one warm lantern flame, historically accurate 1815 East India Company Bombay Marine cruiser and early 19th-century Indian lascar seaman's working clothes.
-Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, 1830s-onward naval peaked caps and frock coats, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, 1830s-onward naval peaked caps and frock coats, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -260,7 +268,7 @@ Medium shot at a high angle over the deck in weak grey morning light, an exhaust
 First-person point of view. Hands and forearms of a young Indian sailor in his mid-twenties: deep brown skin, lean sinewy forearms with raised veins, thick rope calluses across the palms and finger pads, short nails darkened with tar, a small pale rope-burn scar across the back of the right hand, sleeves of a coarse faded indigo-blue cotton jacket pushed up to just below the elbows, no rings, bracelets or tattoos. Both hands, dusted grey with ash, grip a wooden shovel heaped with pale ash, swinging it over the rail toward the sea.
 Pale grey ash lies in heaps about a foot deep across many parts of the deck, burying coils of rope and the wheels of the gun carriages. Behind, two shipmates, one older with a white headcloth, one young and barefoot in a brown jacket, shovel ash over the side with heads bowed and mouths covered by cloth. They are different people from Lascar. The sun is a faint pale disc through the dusky air.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, muted palette of ash grey, wood brown and dull indigo under a faint pale sun with deep shadows, historically accurate 1815 East India Company Bombay Marine cruiser and early 19th-century Indian lascar seaman's working clothes.
-Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, 1830s-onward naval peaked caps and frock coats, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, mismatched sleeves, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, mismatched sleeves, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -302,9 +310,9 @@ Aspect ratio: 9:16
 
 ```
 Wide shot from a low angle on the ash-covered shore of Bima Bay, Sumbawa, in dull daylight, a desolate, grieving mood.
-Several wooden trading boats and fishing boats lie stranded high on the grey beach, far above the waterline, some tilted on their sides with broken masts. Behind them, wooden and bamboo houses raised on posts, with steep roofs of sago-palm thatch and grass thatch, are blanketed in grey ash. In the bay, a small three-masted British warship lies at anchor. An older Bimanese man, thin, bare-chested, with a plain dark headcloth and a faded hand-woven cotton tembe sarong with small checks, rolled and tucked at the waist in the local katente style, barefoot, stands beside his stranded boat with one hand resting on its hull, head bowed, looking at the cracked planks. A young boy behind him looks out at the warship. They are ordinary villagers, not Lascar.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, desolate palette of ash grey, sepia and smoky brown with a dim orange glow of steaming lava under a veiled sun, historically accurate 1815 Bima Bay, Sumbawa, with local wooden boats and thatched stilt houses of the Mbojo people.
-Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, modern buildings, corrugated metal roofs, shiny rayon or synthetic fabrics, gore or corpses, skeletons, characters looking at the camera, stiff symmetrical poses, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Several wooden trading boats and fishing boats lie stranded high on the grey beach, far above the waterline, some tilted on their sides with broken masts. Behind them, wooden and bamboo houses raised on posts, with steep roofs of sago-palm thatch and grass thatch, are blanketed in grey ash. In the bay, a small three-masted British warship lies at anchor. An older Bimanese man, thin, bare-chested, with a plain dark headcloth and a faded hand-woven cotton tembe sarong with small checks, rolled and tucked at the waist in the local katente style, barefoot, stands beside his stranded boat with one hand resting on its hull, head bowed, looking at the cracked planks. A younger villager behind him looks out at the warship. They are ordinary villagers, not Lascar.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, desolate palette of ash grey, sepia and weathered wood brown in dull veiled daylight, historically accurate 1815 Bima Bay, Sumbawa, with local wooden boats and thatched stilt houses of the Mbojo people.
+Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, modern buildings, corrugated metal roofs, shiny rayon or synthetic fabrics, gore or corpses, skeletons, characters looking at the camera, stiff symmetrical poses, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -317,7 +325,7 @@ The viewer is Lascar: the hands and forearms in the foreground match the first-p
 Wide shot at eye level from the deck of a sailing warship, looking across the sea at a huge volcano about six miles away, an awed, mournful mood.
 First-person point of view. Hands and forearms of a young Indian sailor in his mid-twenties: deep brown skin, lean sinewy forearms with raised veins, thick rope calluses across the palms and finger pads, short nails darkened with tar, a small pale rope-burn scar across the back of the right hand, sleeves of a coarse faded indigo-blue cotton jacket pushed up to just below the elbows, no rings, bracelets or tattoos. Both hands grip the ash-dusted wooden rail of the ship, knuckles pale, the left thumb pressed hard into the wood.
 Mount Tambora fills the horizon, its summit swallowed in a thick column of grey smoke and ash, its grey slopes still steaming, with dull orange patches of glowing lava on the lower slopes and thin steam rising along the shore. No settlements can be seen on its slopes. No other people in view.
-Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, desolate palette of ash grey, sepia and smoky brown with a dim orange glow of steaming lava under a veiled sun, historically accurate 1815 East India Company Bombay Marine cruiser and early 19th-century Indian lascar seaman's working clothes, Mount Tambora on the Sanggar peninsula of Sumbawa.
+Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, mournful palette of ash grey, smoky brown and slate sea with a dim orange glow of steaming lava, historically accurate 1815 East India Company Bombay Marine cruiser and early 19th-century Indian lascar seaman's working clothes, Mount Tambora on the Sanggar peninsula of Sumbawa.
 Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, 1830s-onward naval peaked caps and frock coats, modern binoculars, gore or corpses, characters looking at the camera, stiff symmetrical poses, background figures copying Lascar's face or outfit, identical faces, mismatched sleeves, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
@@ -332,19 +340,27 @@ Aspect ratio: 9:16
 Wide shot from a low angle across a silent, ash-buried slope at the foot of Mount Tambora, a solemn, reverent mood.
 Charred wooden house beams and posts jut out of deep grey ash; half buried in the foreground lie a bronze bowl and a broken earthenware pot. No people, no bodies. A single beam of warm amber light breaks through the veil of smoke and falls across the ash.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, elegiac palette of ash grey and earthy brown with one warm amber light source and deep shadows, historically accurate early 19th-century Sumbawan wooden house remains and bronze and earthenware household objects as found at the buried Tambora settlement.
-Avoid parang batik pattern, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, modern buildings, gore or corpses, skeletons, characters looking at the camera, stiff symmetrical poses, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, modern buildings, gore or corpses, skeletons, characters looking at the camera, stiff symmetrical poses, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 14:** momen hening: abu di kaki gunung. Durasi: adegan ±13 dtk, klip 8 dtk; frame terakhir ditahan ±5 dtk.
+
+```
+Fine ash drifts slowly through the single beam of light, which brightens a little; nothing else moves. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 **Narasi adegan 15 (2:25–2:36):** Utusan Raffles datang membawa beras. Puluhan ribu orang di Sumbawa dan sekitarnya mati kelaparan dan sakit. Raja Sanggar kehilangan seorang putri.
 
 ```
 Medium-wide shot at eye level in a bare, ash-grey village courtyard on Sumbawa, in the soft late-afternoon light, a grieving, dignified mood.
-A British officer, seen from behind, in a faded dark coat and a round hat, steps forward and sets down a sack of rice. Facing him, the Raja of Sanggar, a thin elderly Sumbawan nobleman with hollow cheeks and a grey beard, in a plain dark cotton jacket, a dark hand-woven songket sarong with small eight-pointed star motifs (nggusu waru) in faded gold thread, and a dark headcloth, receives it with both hands, head slightly bowed, eyes lowered and wet, lips pressed together. Behind the Raja, a few thin villagers wait: a woman in rimpu, one faded woven cotton sarong worn as a skirt and a second sarong wrapped over her head and shoulders leaving her face open, holding a small child; an old man in a plain cotton sarong rolled at the waist, leaning on a stick; all looking at the rice sack. They are different people from the Raja, with plainer faded clothes and no gold thread.
+A British officer, seen from behind, in a faded dark coat and a round hat, steps forward and sets down a sack of rice. Facing him, the Raja of Sanggar, a thin elderly Sumbawan nobleman with hollow cheeks and a grey beard, in a plain dark cotton jacket, a dark hand-woven songket sarong with small eight-pointed star motifs (nggusu waru) in faded gold thread, and a dark headcloth, receives it with both hands, head slightly bowed, eyes lowered and wet, lips pressed together. Behind the Raja, a few thin villagers wait: a woman in rimpu, one faded woven cotton sarong worn as a skirt and a second sarong wrapped over her head and shoulders leaving her face open, holding a covered basket; an old man in a plain cotton sarong rolled at the waist, leaning on a stick; all looking at the rice sack. They are different people from the Raja, with plainer faded clothes and no gold thread.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, elegiac palette of ash grey and earthy brown with one warm amber light source and deep shadows from the low sun, historically accurate early 19th-century Bima-Sanggar village on Sumbawa, Mbojo woven tembe and songket sarongs and rimpu, local noble dress influenced by Bugis-Makassar fashion, and a British officer of 1815.
-Avoid parang batik pattern, modern hijabs or jilbabs, shiny rayon or synthetic fabrics, pinisi gaff-schooner rigs, steamships or funnels, Dutch tricolour flags, modern buildings, gore or corpses, skeletons, characters looking at the camera, stiff symmetrical poses, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid parang batik pattern, modern hijabs or jilbabs, shiny rayon or synthetic fabrics, modern buildings, gore or corpses, skeletons, characters looking at the camera, stiff symmetrical poses, identical faces, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -360,6 +376,14 @@ Avoid parang batik pattern, modern tractors or machinery, modern clothing, chara
 
 Style: detailed vector art
 Aspect ratio: 9:16
+```
+
+**Gerak klip adegan 16:** penutup: gandum yang membusuk. Durasi: adegan ±15,5 dtk, klip 8 dtk; frame terakhir ditahan ±7,5 dtk.
+
+```
+Light rain falls steadily, wet stalks bend in the wind, the warm window flickers faintly; the farmer lowers his eyes to the stalks. Very slow camera push-in.
+An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds.
+Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
 ## Panduan narasi dan audio
@@ -512,6 +536,8 @@ Bunyi yang sulit: dentuman letusan dari jauh (adegan 1, 4) sering terdengar sepe
 
 ### Teks dan subtitle
 
+**Keterangan judul:** Makassar dan Sumbawa, 1815
+
 Subtitle mengikuti narasi tanpa tag. Kata kunci yang boleh disorot: dentuman, meriam, bajak laut, abu, gelap, batu apung, Bima, Tambora, Pekat, Sanggar, tahun tanpa musim panas. Teks layar penanda: adegan 1 (Makassar, 5 April 1815.), 4 (Kembali di Makassar.), 10 (Lepas pantai Sumbawa, 18 April 1815.), 12 (Teluk Bima, 19 April 1815.), 13 (Lepas pantai Tambora.), 14 (Kaki Gunung Tambora.), 15 (Sesudah letusan.), 16 (Eropa, 1816.).
 
 ## Kartu Ulikan
@@ -535,7 +561,7 @@ April 1815, kapal Kompeni Inggris Benares di Makassar dikirim memburu "bajak lau
 
 Kalau kamu di kapal itu, kamu akan berlayar menuju sumber dentumannya, atau putar balik?
 
-Dramatisasi berdasarkan catatan sejarah. Sumber utama: laporan komandan Benares dalam Memoir Sir Stamford Raffles (1830); Klingaman & Klingaman, The Year Without Summer (2013).
+Dramatisasi berdasarkan catatan sejarah. Sumber utama: Memoir Sir Stamford Raffles (1830); Klingaman, The Year Without Summer (2013).
 
 #UlikSilam #sejarahindonesia #tambora #letusantambora
 ```
@@ -681,6 +707,7 @@ Semua gambar di bawah belum dilihat langsung saat riset (hanya halaman katalogny
 | v1 | 2026-11-07 | Konsep pertama | - |
 | v2 | 2026-11-07 | Riset susulan (Tahap R): teks primer Memoir Raffles 1830 dibuka langsung di archive.org; puncak tiang, awan merah kusam, dan terpal naik ke dua sumber (*Evening Post* 1816, Klingaman); gosong batu apung dikuatkan Wikipedia dan Lyell; tanggal 13 dan 18 April tetap satu sumber primer. Masa Inggris di Makassar (8 Maret 1812 sampai 25 September 1816) terverifikasi; identitas *Benares* sebagai sloop Bombay Marine 1807 terkonfirmasi lewat Low dan Macquarie LEMA; komandan 1816 (Kapten Eatwell) ditemukan, komandan April 1815 tetap tidak ditemukan. Visual: warga Bima (katente tembe, rimpu, atap rumbia dan ilalang) dan Raja Sanggar (songket nggusu waru) di adegan 12 dan 15 beserta Avoid-nya; tabel Referensi visual untuk diunggah; Analisis konsep, tabel verifikasi, catatan akurasi visual, Sumber, dan Ide cadangan diperbarui. Narasi, teks layar, nomor adegan, kartu Ulikan, dan caption tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 | v2.1 | 2026-12-13 | Semua prompt Gemini: kalimat gaya diawali "Full-bleed detailed vector art illustration filling the whole canvas edge to edge", dan Avoid memuat "white border, frame or margin around the image" | Belum ada ilustrasi; tidak ada aset yang dibuat ulang |
+| v2.2 | 2026-12-24 | Pemutakhiran ke aturan skill Desember 2026: judul kartu pendek dan Keterangan judul; palet per adegan; latar dan Avoid hanya memuat unsur yang relevan dengan adegannya; deskripsi tokoh dan adegan yang berisiko ditolak generator atau tidak cocok dengan rujukan disesuaikan; caption diringkas; gerak klip untuk adegan 1, 14, 16. Narasi tidak berubah | Belum ada aset; tidak ada yang dibuat ulang |
 
 ## Sumber
 
