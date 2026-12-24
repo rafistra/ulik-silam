@@ -4,7 +4,7 @@ format: POV
 lapisan: ["Rekaan"]
 latar: "Solo"
 seri: ""
-tahap: Rakit & render
+tahap: Tayang
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1, 2026-12-15"
@@ -12,12 +12,13 @@ merek: null
 adegan: 17
 lembar_karakter: ["Juru Ketik", "Wulan", "Mas Har"]
 aset: {ilustrasi: 17, narasi: 17, musik: 3, sfx: 16}
-render: ""
-tanggal_render: null
-tanggal_tayang: null
+render: render/pov-empat-malam-di-balapan-2026-12-24-v1.mp4
+tanggal_render: 2026-12-24
+tanggal_tayang: 2026-12-24
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "Adaptasi White Nights (Dostoevsky), sesi Claude Code 2026-12-15"
-catatan: "Dirangkai 24 Desember 2026 (render/pratinjau-pov-empat-malam-di-balapan.mp4, belum final): aset lengkap, narasi cocok dengan naskah, durasi 2:59,2 dengan kartu judul 3,5 dtk. Narator Andra. Menunggu Rafi: tulisan surat di gambar adegan 16 ngawur dan perlu diedit; keterangan kartu judul masih usulan. SFX diturunkan agar tidak menutupi narator (permintaan Rafi). SFX 14 = rakitan hujan adegan 12-15 dan langkah berlari (asli di sfx/_asli/); peluit di SFX 10 dan 16 diredam 12 dB (asli di sfx/_asli/)."
+catatan: "Dirender dan tayang 24 Desember 2026 di TikTok dan YouTube: narasi cocok dengan naskah, durasi 2:59,2 dengan kartu judul 3,5 dtk. Narator Andra. Gambar adegan 16 tayang apa adanya (tulisan suratnya tidak terbaca benar). SFX diturunkan agar tidak menutupi narator (permintaan Rafi). SFX 14 = rakitan hujan adegan 12-15 dan langkah berlari (asli di sfx/_asli/); peluit di SFX 10 dan 16 diredam 12 dB (asli di sfx/_asli/)."
 jjcore_voice_id: VFXc6JwNno9BE0o1QwdU
 jjcore_voice: Andra - Indonesian Gaming Narrator
+sampul: {"adegan":10,"judul":"Empat Malam di Balapan","tiktok":{"x":-16.9,"y":-7,"skala":1.34}}
