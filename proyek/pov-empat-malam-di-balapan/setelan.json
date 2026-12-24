@@ -1,8 +1,497 @@
 {
   "KARTU_JUDUL": {
-    "keterangan": "Kisah seorang juru ketik di Solo"
+    "keterangan": "Kisah seorang juru ketik di Solo",
+    "durasi": 3.5
   },
   "JEDA_ADEGAN": {
-    "jedaAkhir": 0.45
+    "jedaAwal": 0.25,
+    "jedaAkhir": 0.45,
+    "jedaHening": 0.8
+  },
+  "BUTIRAN_FILM": 0.5,
+  "SETELAN_ADEGAN": {
+    "5": {
+      "kenBurns": {
+        "skala": [
+          1.08,
+          1.12
+        ],
+        "geserY": [
+          0,
+          1.5
+        ]
+      }
+    },
+    "8": {
+      "kataKunci": [
+        "mengantarnya"
+      ]
+    },
+    "14": {
+      "gerak": "zoom-masuk"
+    },
+    "17": {
+      "gerak": "zoom-keluar"
+    }
+  },
+  "SETELAN_AUDIO": {
+    "musikJudul": 0.4
+  },
+  "SETELAN_MUSIK": {
+    "1": {
+      "dariGabungan": 4.6
+    },
+    "2": {
+      "sunyiMulaiAdegan": 15,
+      "fadeSunyi": 13
+    }
+  },
+  "SETELAN_SFX": {
+    "1": {
+      "volume": 0.45,
+      "fadeKeluar": 0.8,
+      "durasi": 3
+    },
+    "2": {
+      "volume": 1,
+      "ulang": true
+    },
+    "3": {
+      "volume": 1
+    },
+    "5": {
+      "volume": 0.8
+    },
+    "6": {
+      "volume": 0.35,
+      "detik": 1,
+      "durasi": 8,
+      "fadeKeluar": 2
+    },
+    "7": {
+      "volume": 1
+    },
+    "8": {
+      "volume": 0.35
+    },
+    "9": {
+      "volume": 0.7
+    },
+    "10": {
+      "volume": 0.07,
+      "durasi": 9,
+      "fadeKeluar": 2.5
+    },
+    "11": {
+      "volume": 0.06
+    },
+    "12": {
+      "volume": 0.6,
+      "durasi": 9.5,
+      "fadeKeluar": 3
+    },
+    "13": {
+      "volume": 0.55
+    },
+    "14": {
+      "volume": 1,
+      "detik": -44.467
+    },
+    "15": {
+      "detik": 3.9
+    },
+    "16": {
+      "volume": 0.11,
+      "durasi": 14,
+      "fadeKeluar": 5
+    }
+  },
+  "EFEK_ADEGAN": {
+    "1": [
+      {
+        "efek": "kedip-pelita",
+        "x": 81,
+        "y": 16,
+        "kuat": 0.35
+      },
+      {
+        "efek": "kabut",
+        "y": 47,
+        "tinggi": 18,
+        "kuat": 0.25
+      }
+    ],
+    "2": [
+      {
+        "efek": "kedip-pelita",
+        "x": 57,
+        "y": 18,
+        "kuat": 0.45
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "3": [
+      {
+        "efek": "kedip-pelita",
+        "x": 51,
+        "y": 13.5,
+        "kuat": 0.4
+      },
+      {
+        "efek": "debu-cahaya",
+        "x": 51,
+        "y": 28,
+        "lebar": 55,
+        "tinggi": 30,
+        "kuat": 0.3
+      }
+    ],
+    "4": [
+      {
+        "efek": "kedip-pelita",
+        "x": 39,
+        "y": 13,
+        "kuat": 0.5
+      },
+      {
+        "efek": "kedip-pelita",
+        "x": 62,
+        "y": 40,
+        "kuat": 0.2
+      }
+    ],
+    "5": [
+      {
+        "efek": "debu-cahaya",
+        "x": 42,
+        "y": 42,
+        "lebar": 75,
+        "tinggi": 50,
+        "kuat": 0.6
+      }
+    ],
+    "6": [
+      {
+        "efek": "kabut",
+        "y": 33,
+        "tinggi": 18,
+        "kuat": 0.35
+      },
+      {
+        "efek": "debu-cahaya",
+        "x": 42,
+        "y": 40,
+        "lebar": 55,
+        "tinggi": 35,
+        "kuat": 0.35
+      }
+    ],
+    "7": [
+      {
+        "efek": "kedip-pelita",
+        "x": 13,
+        "y": 54,
+        "kuat": 0.7
+      },
+      {
+        "efek": "kedip-pelita",
+        "x": 33,
+        "y": 47,
+        "kuat": 0.3
+      }
+    ],
+    "8": [
+      {
+        "efek": "kedip-pelita",
+        "x": 51,
+        "y": 9.5,
+        "kuat": 0.6
+      },
+      {
+        "efek": "debu-cahaya",
+        "x": 51,
+        "y": 18,
+        "lebar": 45,
+        "tinggi": 25,
+        "kuat": 0.3
+      }
+    ],
+    "9": [
+      {
+        "efek": "kedip-pelita",
+        "x": 37,
+        "y": 38,
+        "kuat": 0.4
+      },
+      {
+        "efek": "kabut",
+        "y": 42,
+        "tinggi": 18,
+        "kuat": 0.35
+      }
+    ],
+    "10": [
+      {
+        "efek": "kedip-pelita",
+        "x": 61,
+        "y": 17,
+        "kuat": 0.45
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 1
+      }
+    ],
+    "11": [
+      {
+        "efek": "kedip-pelita",
+        "x": 51,
+        "y": 19.5,
+        "kuat": 0.4
+      },
+      {
+        "efek": "kabut",
+        "y": 45,
+        "tinggi": 20,
+        "kuat": 0.3
+      }
+    ],
+    "12": [
+      {
+        "efek": "kedip-pelita",
+        "x": 25,
+        "y": 20,
+        "kuat": 0.45
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.35
+      }
+    ],
+    "13": [
+      {
+        "efek": "kedip-pelita",
+        "x": 21,
+        "y": 41,
+        "kuat": 0.25
+      },
+      {
+        "efek": "hujan",
+        "kuat": 0.6,
+        "x": -12
+      }
+    ],
+    "14": [
+      {
+        "efek": "kedip-pelita",
+        "x": 38,
+        "y": 27,
+        "kuat": 0.4
+      },
+      {
+        "efek": "hujan",
+        "kuat": 0.7,
+        "x": -12
+      }
+    ],
+    "15": [
+      {
+        "efek": "kedip-pelita",
+        "x": 80,
+        "y": 30,
+        "kuat": 0.35
+      },
+      {
+        "efek": "hujan",
+        "kuat": 0.8,
+        "x": -12
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.8
+      }
+    ],
+    "16": [
+      {
+        "efek": "debu-cahaya",
+        "x": 40,
+        "y": 38,
+        "lebar": 80,
+        "tinggi": 55,
+        "kuat": 0.6
+      }
+    ],
+    "17": [
+      {
+        "efek": "debu-cahaya",
+        "x": 50,
+        "y": 45,
+        "lebar": 85,
+        "tinggi": 50,
+        "kuat": 0.5
+      },
+      {
+        "efek": "kabut",
+        "y": 47,
+        "tinggi": 22,
+        "kuat": 0.5
+      }
+    ]
+  },
+  "FRASA_NARASI": {
+    "1": [
+      "Setiap malam kamu",
+      "datang ke Stasiun Balapan.",
+      "Tak pernah ada yang kamu jemput.",
+      "Tak pernah ada yang menunggumu."
+    ],
+    "2": [
+      "Malam itu,",
+      "kereta terakhir sudah lama kosong.",
+      "Tapi",
+      "seorang gadis masih duduk di bangku peron...",
+      "menangis tanpa suara."
+    ],
+    "3": [
+      "Seumur hidup,",
+      "kamu tak pernah berani menyapa perempuan.",
+      "Malam itu,",
+      "kamu menyodorkan sapu tanganmu.",
+      "Ia menerimanya."
+    ],
+    "4": [
+      "Kamu mengantarnya sampai mulut gang.",
+      "Ia mau bertemu lagi besok malam,",
+      "dengan satu syarat.",
+      "Jangan jatuh cinta padanya."
+    ],
+    "5": [
+      "Namanya Wulan.",
+      "Ia tinggal dengan eyangnya yang rabun.",
+      "Agar cucunya tak pergi diam-diam,",
+      "Eyang menyemat ujung jarik mereka berdua dengan peniti."
+    ],
+    "6": [
+      "Setahun lalu,",
+      "Mas Har,",
+      "pemondok kamar belakang, merantau ke Jakarta.",
+      "Ia berjanji pulang",
+      "tepat setahun lagi.",
+      "Harinya jatuh kemarin malam."
+    ],
+    "7": [
+      "Giliranmu bercerita.",
+      "Juru",
+      "ketik,",
+      "kos sendirian,",
+      "hidup dari lamunan.",
+      "Wulan tertawa kecil.",
+      "Katanya, ia juga pemimpi."
+    ],
+    "8": [
+      "Malam ketiga,",
+      "Wulan menitipkan surat untuk Mas Har.",
+      "Surat untuk lelaki yang ia tunggu...",
+      "kamu sendiri yang mengantarnya."
+    ],
+    "9": [
+      "Kereta malam datang lagi.",
+      "Wajah demi wajah turun ke peron...",
+      "tak satu pun wajahnya."
+    ],
+    "10": [
+      "Malam itu,",
+      "Wulan bersandar di bahumu.",
+      "Dan diam-diam...",
+      "kamu melanggar syaratnya."
+    ],
+    "11": [
+      "Malam keempat,",
+      "hujan turun di atas Balapan.",
+      "Kereta itu datang dan pergi,",
+      "tanpa dia.",
+      "Wulan berhenti menunggu."
+    ],
+    "12": [
+      "Kamu akhirnya bicara.",
+      "Kamu tak minta dicintai.",
+      "Cukup boleh ikut menunggu bersamanya.",
+      "Wulan menggenggam tanganmu...",
+      "mungkin, katanya,",
+      "ia bisa belajar mencintaimu juga."
+    ],
+    "13": [
+      "Kalian keluar stasiun di bawah satu payung.",
+      "Kata Wulan,",
+      "kamar belakang rumah eyang kosong.",
+      "Kamu boleh menyewanya.",
+      "Untuk pertama kalinya,",
+      "hidupmu bukan lamunan."
+    ],
+    "14": [
+      "Lalu seseorang memanggil namanya dari pintu kedatangan.",
+      "Wulan...",
+      "Tangannya terlepas dari tanganmu...",
+      "jari demi jari."
+    ],
+    "15": [
+      "Ia berlari ke arah suara itu.",
+      "Berbalik sekali,",
+      "memelukmu erat...",
+      "lalu pergi.",
+      "Tanpa menoleh lagi."
+    ],
+    "16": [
+      "Paginya,",
+      "ibu kosmu mengantarkan sapu tanganmu,",
+      "dicuci dan",
+      "terlipat rapi.",
+      "Di dalamnya,",
+      "sepucuk surat.",
+      "Kata Wulan,",
+      "kamu akan selalu jadi sahabat terbaiknya."
+    ],
+    "17": [
+      "Empat malam,",
+      "pernah ada yang menunggumu di bangku ini.",
+      "Semoga langitmu selalu cerah, Wulan.",
+      "Sekejap bahagia...",
+      "apakah itu terlalu sedikit,",
+      "untuk seumur hidup?"
+    ]
+  },
+  "POTONG_SUBTITLE": {
+    "3": [
+      "Seumur hidup,",
+      "kamu tak pernah berani menyapa perempuan.",
+      "Malam itu,",
+      "kamu menyodorkan sapu tanganmu.",
+      "Ia menerimanya."
+    ],
+    "6": [
+      "Setahun lalu, Mas Har,",
+      "pemondok kamar belakang,",
+      "merantau ke Jakarta.",
+      "Ia berjanji pulang tepat setahun lagi.",
+      "Harinya jatuh kemarin malam."
+    ],
+    "16": [
+      "Paginya, ibu kosmu mengantarkan",
+      "sapu tanganmu, dicuci dan terlipat rapi.",
+      "Di dalamnya, sepucuk surat.",
+      "Kata Wulan,",
+      "kamu akan selalu jadi sahabat terbaiknya."
+    ],
+    "17": [
+      "Empat malam,",
+      "pernah ada yang menunggumu",
+      "di bangku ini.",
+      "Semoga langitmu selalu cerah, Wulan.",
+      "Sekejap bahagia...",
+      "apakah itu terlalu sedikit, untuk seumur hidup?"
+    ]
   }
 }

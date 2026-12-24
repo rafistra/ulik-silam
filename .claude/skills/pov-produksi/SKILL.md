@@ -190,7 +190,8 @@ Opsional. Kuncinya sama dengan nama di `paket/video/src/data/setelan.ts`, dan ya
 - `SETELAN_SFX` (detik, volume, ulang), `SETELAN_MUSIK` (ulang, sunyiMulaiAdegan, fadeSunyi), `SETELAN_AUDIO` (volume narasi, musik, musikHening, musikDialog, crossfade, sfx; `musikDialog` bawaan 0,07 = musik turun ±3 dB selama kalimat dialog Ulik Malam).
 - `KARTU_JUDUL` (**wajib di setiap video baru Ulik Silam**, sejak 17 Desember 2026): `{ "keterangan": "Kisah Mardiyem, 1942–2007" }` menampilkan kartu judul 2 dtk sesudah hook. Aturannya:
   - Judul dibaca dari baris `Judul` di KONSEP.md. `keterangan` disalin dari baris `**Keterangan judul:**` di `### Teks dan subtitle`. Bila konsep lama belum punya baris itu, usulkan satu dari isi konsep (tanpa klaim baru, tanpa bocoran akhir) dan sebutkan ke Rafi saat menyerahkan. `penanda` dibiarkan kosong.
-  - Kartu menambah 2 dtk. Bila durasi lewat batas, kecilkan dulu `JEDA_ADEGAN.jedaAkhir` (bawaan 0,6; paling kecil 0,45), baru usulkan pemangkasan.
+  - Lama kartu bawaan 2 dtk (tulisannya terbaca penuh ±1,1 dtk). `durasi` (detik) memanjangkannya untuk video itu saja, misalnya `"durasi": 3.5` di `pov-empat-malam-di-balapan` (permintaan Rafi, 24 Desember 2026).
+  - Kartu menambah 2 dtk (atau sepanjang `durasi`). Bila durasi lewat batas, kecilkan dulu `JEDA_ADEGAN.jedaAkhir` (bawaan 0,6; paling kecil 0,45), baru usulkan pemangkasan.
   - Klip adegan 1 yang kurang panjang direnggangkan otomatis saat render ke `ilustrasi/gabungan/`; klip aslinya tidak diubah. Pratinjau katalog masih memakai klip aslinya.
   - Bila lagu sedang sepi di bawah kartu, majukan awalnya dengan `SETELAN_MUSIK.<cue>.dariGabungan` (detik), seperti di video gabungan.
   - `gabung` mengabaikan setelan ini, karena video gabungan membawa kartunya sendiri.

@@ -88,6 +88,7 @@ test('periksaGabungan', () => {
 test('detikKlipJudul: adegan, kartu judul, crossfade, dan jeda setelan', () => {
   assert.equal(detikKlipJudul(10).toFixed(2), '13.50');
   assert.equal(detikKlipJudul(10, { jedaAkhir: 0.5 }, true).toFixed(2), '14.90');
+  assert.equal(detikKlipJudul(10, {}, false, 3.5).toFixed(2), '15.00');
 });
 
 test('segmenMutakhir', () => {

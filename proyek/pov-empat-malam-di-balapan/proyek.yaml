@@ -4,18 +4,20 @@ format: POV
 lapisan: ["Rekaan"]
 latar: "Solo"
 seri: ""
-tahap: Aset
+tahap: Rakit & render
 prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1, 2026-12-15"
 merek: null
 adegan: 17
 lembar_karakter: ["Juru Ketik", "Wulan", "Mas Har"]
-aset: {ilustrasi: 0, narasi: 0, musik: 0, sfx: 11}
+aset: {ilustrasi: 17, narasi: 17, musik: 3, sfx: 16}
 render: ""
 tanggal_render: null
 tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: "Adaptasi White Nights (Dostoevsky), sesi Claude Code 2026-12-15"
-catatan: "Tahap Aset sejak 24 Desember 2026. 11 SFX disalin dari pustaka; SFX 1, 2, 8, 9, 14 belum ada. Keterangan kartu judul masih usulan. Narator suara laki-laki (keputusan Rafi 24 Desember 2026); voice-nya belum ditentukan. Pembanding: dengan suara Citra perkiraan ±2:54 termasuk kartu judul dan jedaAkhir 0,45."
+catatan: "Dirangkai 24 Desember 2026 (render/pratinjau-pov-empat-malam-di-balapan.mp4, belum final): aset lengkap, narasi cocok dengan naskah, durasi 2:59,2 dengan kartu judul 3,5 dtk. Narator Andra. Menunggu Rafi: tulisan surat di gambar adegan 16 ngawur dan perlu diedit; keterangan kartu judul masih usulan. SFX diturunkan agar tidak menutupi narator (permintaan Rafi). SFX 14 = rakitan hujan adegan 12-15 dan langkah berlari (asli di sfx/_asli/)."
+jjcore_voice_id: VFXc6JwNno9BE0o1QwdU
+jjcore_voice: Andra - Indonesian Gaming Narrator

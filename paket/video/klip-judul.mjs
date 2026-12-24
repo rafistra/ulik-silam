@@ -19,7 +19,7 @@ export function renggangkanKlipPertama(data, akar, info = () => {}) {
   const a = data.adegan[0];
   const detik = data.aset.klip[a.nomor];
   if (!detik || !data.aset.narasi[a.nomor]) return;
-  const butuh = detikKlipJudul(durasi(path.join(akar, data.aset.narasi[a.nomor])), data.setelan.JEDA_ADEGAN, a.hening);
+  const butuh = detikKlipJudul(durasi(path.join(akar, data.aset.narasi[a.nomor])), data.setelan.JEDA_ADEGAN, a.hening, (data.proyek.gabungan?.kartu?.durasi ?? 60) / 30);
   if (!(detik < butuh)) return;
   const sumber = path.join(akar, data.aset.ilustrasi[a.nomor]);
   const rel = `ilustrasi/gabungan/adegan-${String(a.nomor).padStart(2, '0')}.mp4`;

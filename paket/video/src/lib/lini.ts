@@ -2,7 +2,7 @@
 import { ADEGAN as ADEGAN_MEREK, KANVAS, KARTU } from './merek';
 import { ADEGAN_TERPAKAI, type AdeganTerpakai } from './data';
 import { GABUNGAN } from '../data/proyek';
-import { DURASI_KARTU_JUDUL, masukPelan, PUDAR_GABUNGAN, ujungGabungan } from './gabungan';
+import { lamaKartuJudul, masukPelan, PUDAR_GABUNGAN, ujungGabungan } from './gabungan';
 import { GELAP_SESUDAH, JEDA_ADEGAN, KEJUTAN, SISIP_JEDA } from '../data/setelan';
 
 /** Jeda sisipan dalam frame: `pada` dihitung dari awal rekaman narasi adegan (tanpa geseran jeda sebelumnya). */
@@ -85,8 +85,9 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
   // Jeda adegan: nilai merek, ditimpa JEDA_ADEGAN di setelan.json proyek.
   const ADEGAN = { ...ADEGAN_MEREK, ...JEDA_ADEGAN };
   const tempatJudul = GABUNGAN?.kartu?.tempat ?? null;
+  const lamaJudul = lamaKartuJudul(GABUNGAN);
   let judulMulai: number | null = tempatJudul === 'depan' ? 0 : null;
-  let t = tempatJudul === 'depan' ? DURASI_KARTU_JUDUL : 0;
+  let t = tempatJudul === 'depan' ? lamaJudul : 0;
   const adegan: AdeganLini[] = ADEGAN_TERPAKAI.map((a, i) => {
     const n = durasiNarasi[i] ?? null;
     const sisip: Sisip[] =
@@ -128,7 +129,7 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
     t += durasi;
     if (i === 0 && tempatJudul === 'sesudahHook') {
       judulMulai = t;
-      t += DURASI_KARTU_JUDUL;
+      t += lamaJudul;
     }
     return x;
   });
@@ -157,7 +158,7 @@ export function hitungLini(durasiNarasi: (number | null)[]): Lini {
     }
     // Judul sesudah hook: ilustrasi hook (dan klipnya) terus berjalan sebagai latar kartu.
     if (i === 0 && tempatJudul === 'sesudahHook') {
-      a.vAkhir += DURASI_KARTU_JUDUL;
+      a.vAkhir += lamaJudul;
       a.kbAkhir = a.vAkhir;
     }
   });

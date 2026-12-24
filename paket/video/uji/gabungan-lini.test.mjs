@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ujungGabungan, tampilLabel, sembunyikanSebelumnya, masukPelan, saringTeksLayar, PUDAR_GABUNGAN, MASUK_GABUNGAN } from '../src/lib/gabungan.ts';
+import { ujungGabungan, tampilLabel, sembunyikanSebelumnya, masukPelan, saringTeksLayar, PUDAR_GABUNGAN, MASUK_GABUNGAN, lamaKartuJudul } from '../src/lib/gabungan.ts';
 
 const g = (posisi, label = true) => ({ posisi, label });
 
@@ -17,6 +17,13 @@ test('ujungGabungan: normal dan akhir memakai kartu penuh', () => {
 test('ujungGabungan: awal dan tengah tanpa kartu, pudar saja', () => {
   assert.deepEqual(ujungGabungan(1000, 105, g('tengah')), { total: 1030, adaKartu: false });
   assert.deepEqual(ujungGabungan(1000, 105, g('awal')), { total: 1030, adaKartu: false });
+});
+
+test('lamaKartuJudul: bawaan 2 dtk, bisa diatur per video', () => {
+  const kartu = { tempat: 'sesudahHook', penanda: '', judul: 'J', keterangan: '' };
+  assert.equal(lamaKartuJudul(null), 60);
+  assert.equal(lamaKartuJudul({ ...g('lepas'), kartu }), 60);
+  assert.equal(lamaKartuJudul({ ...g('lepas'), kartu: { ...kartu, durasi: 105 } }), 105);
 });
 
 test('tampilLabel', () => {

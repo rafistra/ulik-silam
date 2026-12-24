@@ -106,11 +106,11 @@ export let TEPI_GELAP = 0;
 export let JEDA_ADEGAN: { jedaAwal?: number; jedaAkhir?: number; jedaHening?: number } = {};
 
 /**
- * Kartu judul 2 dtk sesudah hook (adegan 1) di video lepasan, sama dengan bagian pertama video gabungan. Judulnya dari
+ * Kartu judul (bawaan 2 dtk, atau `durasi` detik) sesudah hook (adegan 1) di video lepasan, sama dengan bagian pertama video gabungan. Judulnya dari
  * KONSEP.md; `keterangan` baris kecil di bawahnya. Dibaca siapkan.mjs (menjadi GABUNGAN.kartu); null = tanpa kartu.
  * Awal lagu di bawah kartu bisa dimajukan dengan SETELAN_MUSIK.<cue>.dariGabungan. `gabung` mengabaikan setelan ini.
  */
-export let KARTU_JUDUL: { keterangan?: string; penanda?: string } | null = null;
+export let KARTU_JUDUL: { keterangan?: string; penanda?: string; durasi?: number } | null = null;
 
 /** Nomor adegan yang ilustrasinya dipakai di sampul (bawaan skill: 1). */
 export let SAMPUL_ADEGAN = 1;

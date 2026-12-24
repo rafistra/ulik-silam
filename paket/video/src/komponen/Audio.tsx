@@ -5,7 +5,7 @@ import { GABUNGAN } from '../data/proyek';
 import { SETELAN_AUDIO, SETELAN_MUSIK } from '../data/setelan';
 import { ASET, SFX_TERPAKAI } from '../lib/data';
 import type { Lini } from '../lib/lini';
-import { DURASI_KARTU_JUDUL } from '../lib/gabungan';
+import { lamaKartuJudul } from '../lib/gabungan';
 import { KANVAS } from '../lib/merek';
 
 const RAMPA_HENING = 15;
@@ -67,7 +67,8 @@ function levelMusik(lini: Lini, t: number): number {
   let dasar = SETELAN_AUDIO.musik;
   if (lini.judulMulai != null) {
     const m = lini.judulMulai;
-    const masuk = lini.adegan.find((a) => a.mulai >= m + DURASI_KARTU_JUDUL)?.narasiMulai ?? m + DURASI_KARTU_JUDUL;
+    const habis = m + lamaKartuJudul(GABUNGAN);
+    const masuk = lini.adegan.find((a) => a.mulai >= habis)?.narasiMulai ?? habis;
     const x = interpolate(t, [m, m + RAMPA_HENING, masuk - RAMPA_HENING, masuk], [0, 1, 1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
     dasar += x * (SETELAN_AUDIO.musikJudul - SETELAN_AUDIO.musik);
   }

@@ -9,8 +9,8 @@ Diperbarui: 2026-12-24, 106 proyek
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 34 | - |
-| Aset | 2 | 2 / 2 |
-| Rakit & render | 2 | 0 / 2 |
+| Aset | 1 | 1 / 2 |
+| Rakit & render | 3 | 1 / 2 |
 | Tayang | 67 | - |
 | Evaluasi | 0 | - |
 
@@ -60,7 +60,6 @@ Diperbarui: 2026-12-24, 106 proyek
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
 | narasi-semar-mbangun-kahyangan | Semar Membangun Kahyangan | Narasi | Legenda, Mitos | - | - | - |
-| pov-empat-malam-di-balapan | Empat Malam di Balapan, 1984 | POV | Rekaan | - | - | - |
 
 ### Rakit & render
 
@@ -68,6 +67,7 @@ Diperbarui: 2026-12-24, 106 proyek
 | --- | --- | --- | --- | --- | --- | --- |
 | gabungan-narasi-inggit-garnasih | Kuantar ke Gerbang: Inggit Garnasih (seri lengkap) | Gabungan | Gabungan, 3 bagian | 2026-12-16 | - | - |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
+| pov-empat-malam-di-balapan | Empat Malam di Balapan, 1984 | POV | Rekaan | - | - | - |
 
 ### Tayang
 

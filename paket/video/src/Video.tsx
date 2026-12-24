@@ -16,7 +16,7 @@ import { LabelSeri } from './komponen/LabelSeri';
 import { Subtitle } from './komponen/Subtitle';
 import { TeksLayar } from './komponen/TeksLayar';
 import { ASET, JEDA_NARASI, KATA_NARASI } from './lib/data';
-import { DURASI_KARTU_JUDUL, PUDAR_JUDUL, saringTeksLayar, sembunyikanSebelumnya, tampilLabel } from './lib/gabungan';
+import { lamaKartuJudul, PUDAR_JUDUL, saringTeksLayar, sembunyikanSebelumnya, tampilLabel } from './lib/gabungan';
 import { muatFont } from './lib/font';
 import { hitungLini, jedaTerakhir, keWaktuNarasi, type AdeganLini } from './lib/lini';
 import { ADEGAN, GAYA, KANVAS, KARTU, LABEL_LAPISAN, WARNA } from './lib/merek';
@@ -123,7 +123,7 @@ const IlustrasiJudul: React.FC<{ a: AdeganLini; tempat: 'sesudahHook' | 'depan' 
   const f = useCurrentFrame();
   const redup =
     tempat === 'depan'
-      ? interpolate(f, [DURASI_KARTU_JUDUL - PUDAR_JUDUL * 2, DURASI_KARTU_JUDUL], [1, 0], jepit)
+      ? interpolate(f, [lamaKartuJudul(GABUNGAN) - PUDAR_JUDUL * 2, lamaKartuJudul(GABUNGAN)], [1, 0], jepit)
       : interpolate(f, [a.durasi, a.durasi + KARTU.framePeredup], [0, 1], jepit);
   return <LapisanIlustrasi a={a} redup={redup} />;
 };
@@ -279,7 +279,7 @@ export const Video: React.FC<PropsVideo> = ({ data, durasiNarasi }) => {
         </Sequence>
       ))}
       {judul && lini.judulMulai != null ? (
-        <Sequence from={lini.judulMulai} durationInFrames={DURASI_KARTU_JUDUL} name="Kartu judul">
+        <Sequence from={lini.judulMulai} durationInFrames={lamaKartuJudul(GABUNGAN)} name="Kartu judul">
           <KartuJudul kartu={judul} />
         </Sequence>
       ) : null}

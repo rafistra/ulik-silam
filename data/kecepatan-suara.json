@@ -726,6 +726,46 @@
         "kpm": 114,
         "terukur": true
       }
+    },
+    "BxH8oMlxtmhtFrSd6Ni9|eleven_v3": {
+      "voiceId": "BxH8oMlxtmhtFrSd6Ni9",
+      "nama": "Tom - Casual and Energetic",
+      "model": "eleven_v3",
+      "sampel": {
+        "pov-empat-malam-di-balapan#01": {
+          "kata": 18,
+          "suku": 36,
+          "jeda": 0,
+          "detik": 8.47,
+          "dicatat": "2026-12-24"
+        }
+      },
+      "ringkasan": {
+        "detikPerSuku": 0.2353,
+        "sampel": 1,
+        "kpm": 128,
+        "terukur": false
+      }
+    },
+    "VFXc6JwNno9BE0o1QwdU|eleven_v3": {
+      "voiceId": "VFXc6JwNno9BE0o1QwdU",
+      "nama": "Andra - Indonesian Gaming Narrator",
+      "model": "eleven_v3",
+      "sampel": {
+        "pov-empat-malam-di-balapan#01": {
+          "kata": 18,
+          "suku": 36,
+          "jeda": 0,
+          "detik": 7.74,
+          "dicatat": "2026-12-24"
+        }
+      },
+      "ringkasan": {
+        "detikPerSuku": 0.215,
+        "sampel": 1,
+        "kpm": 140,
+        "terukur": false
+      }
     }
   }
 }

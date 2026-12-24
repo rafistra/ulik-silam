@@ -6,9 +6,10 @@ import { GAYA, TIPE, WARNA, ZONA } from '../lib/merek';
 /** Tulisan kartu judul video gabungan (penanda opsional, judul, keterangan) di atas ilustrasi yang diredupkan; tanpa logo. */
 export const KartuJudul: React.FC<{ kartu: KartuJudulGabungan }> = ({ kartu }) => {
   const f = useCurrentFrame();
+  const lama = kartu.durasi ?? DURASI_KARTU_JUDUL;
   const opacity = interpolate(
     f,
-    [0, PUDAR_JUDUL, DURASI_KARTU_JUDUL - PUDAR_JUDUL * 2, DURASI_KARTU_JUDUL - PUDAR_JUDUL],
+    [0, PUDAR_JUDUL, lama - PUDAR_JUDUL * 2, lama - PUDAR_JUDUL],
     [0, 1, 1, 0],
     { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' },
   );

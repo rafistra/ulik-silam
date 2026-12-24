@@ -9,6 +9,8 @@ export interface KartuJudulGabungan {
   penanda: string;
   judul: string;
   keterangan: string;
+  /** Lama kartu dalam frame; tidak ada = DURASI_KARTU_JUDUL. */
+  durasi?: number;
 }
 
 export interface Gabungan {
@@ -43,6 +45,9 @@ export const saringTeksLayar = (teks: string[], g: Gabungan | null): string[] =>
 
 export const masukPelan = (g: Gabungan | null): boolean => sembunyikanSebelumnya(g);
 
-/** Kartu judul: 2 detik (frame), dan frame pudar masuk/keluar tulisannya. */
+/** Kartu judul: bawaan 2 detik (frame), dan frame pudar masuk/keluar tulisannya. */
 export const DURASI_KARTU_JUDUL = 60;
 export const PUDAR_JUDUL = 9;
+
+/** Lama kartu judul video ini (frame): setelan KARTU_JUDUL.durasi bila diisi, selain itu bawaan. */
+export const lamaKartuJudul = (g: Gabungan | null): number => g?.kartu?.durasi ?? DURASI_KARTU_JUDUL;
