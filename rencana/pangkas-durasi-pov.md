@@ -1,6 +1,6 @@
 # Usulan pangkas durasi 15 konsep POV
 
-Dibuat 24 Desember 2026. **Belum diterapkan; menunggu keputusan Rafi.** Naskah di KONSEP.md belum diubah.
+Dibuat 24 Desember 2026. **Ditunda Rafi pada 24 Desember 2026, tidak diterapkan:** suara narator tidak selalu Citra, jadi durasi dihitung ulang per video sesudah suaranya dipilih. Naskah di KONSEP.md belum diubah.
 
 Durasi dihitung dengan kecepatan suara Citra yang terukur (0,2051 detik per suku kata, 102 sampel), termasuk jeda, kartu judul 2 detik, dan kartu Ulikan 3,5 detik. Sasarannya paling lama 2:59. Suara lain bisa lebih cepat atau lebih lambat, jadi hitung ulang sesudah narator dipilih. Tiga belas konsep POV lain sudah di bawah 3:00 dengan suara yang sama.
 
