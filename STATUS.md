@@ -8,8 +8,8 @@ Diperbarui: 2026-12-24, 106 proyek
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 35 | - |
-| Aset | 1 | 1 / 2 |
+| Naskah terverifikasi | 34 | - |
+| Aset | 2 | 2 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 67 | - |
 | Evaluasi | 0 | - |
@@ -21,7 +21,6 @@ Diperbarui: 2026-12-24, 106 proyek
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
 | narasi-anak-dari-bayangan | Anak dari Bayangan (prioritas 1) | Narasi | Legenda, Mitos | - | - | - |
-| pov-empat-malam-di-balapan | Empat Malam di Balapan, 1984 (prioritas 2) | POV | Rekaan | - | - | - |
 | narasi-lomba-menelan-gunung | Lomba Menelan Gunung (prioritas 3) | Narasi | Mitos | - | - | - |
 | narasi-petruk-dadi-ratu | Petruk Jadi Raja (prioritas 4) | Narasi | Legenda | - | - | - |
 | narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin (prioritas 5) | Narasi | Sejarah | - | - | - |
@@ -61,6 +60,7 @@ Diperbarui: 2026-12-24, 106 proyek
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
 | narasi-semar-mbangun-kahyangan | Semar Membangun Kahyangan | Narasi | Legenda, Mitos | - | - | - |
+| pov-empat-malam-di-balapan | Empat Malam di Balapan, 1984 | POV | Rekaan | - | - | - |
 
 ### Rakit & render
 
