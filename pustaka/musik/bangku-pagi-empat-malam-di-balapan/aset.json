@@ -1,0 +1,22 @@
+{
+  "id": "bangku-pagi-empat-malam-di-balapan",
+  "jenis": "musik",
+  "judul": "Bangku pagi (Lapang, perih, pagi; ikut berjalan di bawah kartu Ulikan)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Solo",
+  "file": [
+    "cue-3-bangku-pagi.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-empat-malam-di-balapan",
+      "berkas": "musik/cue-3-bangku-pagi.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-empat-malam-di-balapan"
+  ]
+}

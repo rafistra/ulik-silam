@@ -1,0 +1,21 @@
+{
+  "id": "rem-kereta-riuh-penumpang-pengeras-suara-stasiun",
+  "jenis": "sfx",
+  "judul": "Rem kereta, riuh penumpang, pengeras suara stasiun samar",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Solo",
+  "file": [
+    "sfx-01-rem-kereta-riuh-penumpang-pengeras-suara-stasiun-samar.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-empat-malam-di-balapan",
+      "berkas": "sfx/sfx-01-rem-kereta-riuh-penumpang-pengeras-suara-stasiun-samar.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-empat-malam-di-balapan"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "langkah-berlari-di-genangan",
+  "jenis": "sfx",
+  "judul": "Langkah berlari di genangan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Solo",
+  "file": [
+    "sfx-14-langkah-berlari-di-genangan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-empat-malam-di-balapan",
+      "berkas": "sfx/_asli/sfx-14-langkah-berlari-di-genangan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-empat-malam-di-balapan"
+  ]
+}

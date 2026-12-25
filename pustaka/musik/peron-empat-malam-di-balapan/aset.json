@@ -1,0 +1,22 @@
+{
+  "id": "peron-empat-malam-di-balapan",
+  "jenis": "musik",
+  "judul": "Peron (Sepi, lalu hangat yang tumbuh pelan)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Solo",
+  "file": [
+    "cue-1-peron.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "pov-empat-malam-di-balapan",
+      "berkas": "musik/cue-1-peron.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-empat-malam-di-balapan"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "arang-berderak-ceret-dituang-ke-gelas",
+  "jenis": "sfx",
+  "judul": "Arang berderak, ceret dituang ke gelas",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Solo",
+  "file": [
+    "sfx-08-arang-berderak-ceret-dituang-ke-gelas.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-empat-malam-di-balapan",
+      "berkas": "sfx/sfx-08-arang-berderak-ceret-dituang-ke-gelas.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-empat-malam-di-balapan"
+  ]
+}

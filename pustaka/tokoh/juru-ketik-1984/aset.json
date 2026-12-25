@@ -1,0 +1,39 @@
+{
+  "id": "juru-ketik-1984",
+  "jenis": "tokoh",
+  "judul": "Juru Ketik",
+  "versi": 1,
+  "status": "draf",
+  "era": "1984",
+  "wilayah": "Solo",
+  "tokoh": [
+    "Juru Ketik"
+  ],
+  "file": [
+    "lembar-juru-ketik.jpeg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Kemeja krem lengan pendek, celana bahan pinggang tinggi berlipit, rambut belah samping berminyak, jam tangan baja, sepatu kulit",
+      "pilihan": "Seperti di deskripsi baku",
+      "sumber": "Sumber busana pria Indonesia 1984 tidak ditemukan; mengikuti busana kerja pria kota 1980-an di proyek *Cinta yang Tak Terucap, 1986*",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Mesin ketik manual portabel",
+      "pilihan": "Tanpa merek",
+      "sumber": "Mesin ketik portabel masih dijual dan dipakai pertengahan 1980-an (oz.Typewriter (https://oztypewriter.blogspot.com/2019/03/most-popular-models-of-manual-portable.html)); merek di kantor Solo tidak ditemukan",
+      "status": "Tafsir"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-empat-malam-di-balapan",
+      "berkas": "ilustrasi/lembar-juru-ketik.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-empat-malam-di-balapan"
+  ]
+}

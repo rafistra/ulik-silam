@@ -1,0 +1,21 @@
+{
+  "id": "ketukan-di-pintu-kayu-radio-samar-dari-dalam",
+  "jenis": "sfx",
+  "judul": "Ketukan di pintu kayu, radio samar dari dalam",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Solo",
+  "file": [
+    "sfx-09-ketukan-di-pintu-kayu-radio-samar-dari-dalam.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "pov-empat-malam-di-balapan",
+      "berkas": "sfx/sfx-09-ketukan-di-pintu-kayu-radio-samar-dari-dalam.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "pov-empat-malam-di-balapan"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mas-har-1984",
+  "jenis": "tokoh",
+  "judul": "Mas Har",
+  "versi": 1,
+  "status": "draf",
+  "era": "1984",
+  "wilayah": "Solo",
+  "tokoh": [
+    "Mas Har"
+  ],
+  "file": [
+    "lembar-mas-har.jpeg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Kemeja hijau tua lengan panjang, celana abu-abu, koper kecil, wajah tak pernah tampak",
+      "pilihan": "Siluet dan tampak belakang",
+      "sumber": "Tokoh fiktif; pakaian perantau kota tafsir",
+      "status": "Rekaan"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-empat-malam-di-balapan",
+      "berkas": "ilustrasi/lembar-mas-har.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-empat-malam-di-balapan"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "wulan-1984",
+  "jenis": "tokoh",
+  "judul": "Wulan",
+  "versi": 1,
+  "status": "draf",
+  "era": "1984",
+  "wilayah": "Solo",
+  "tokoh": [
+    "Wulan"
+  ],
+  "file": [
+    "lembar-wulan.jpeg"
+  ],
+  "alat": "Gemini",
+  "akurasi": [
+    {
+      "unsur": "Blus berbantalan bahu tipis, kancing besar, rok A di bawah lutut, kaus kaki dan sepatu kanvas rata",
+      "pilihan": "Empat varian blus per malam, rok A cokelat atau abu-abu",
+      "sumber": "Rok klok A atau span sedikit di bawah lutut, bantalan bahu, kancing besar, dan warna kontras sebagai ciri busana perempuan kota sekitar 1980 (Umma, Unair 2016 (https://repository.unair.ac.id/56389/12/KKB_KK-2_FS_SEJ_29_16_Umm_m.pdf)); alas kaki tidak ditemukan sumbernya",
+      "status": "Terverifikasi"
+    },
+    {
+      "unsur": "Rambut panjang dikuncir rendah berpita marun, poni tipis",
+      "pilihan": "Low ponytail, maroon ribbon, wispy bangs",
+      "sumber": "Tren 1980-an: bob, shaggy, poni jambul, pixie (Avatara, Unesa (https://ejournal.unesa.ac.id/index.php/avatara/article/view/24098/22029)); rambut panjang dikuncir untuk gadis kampung yang lebih konservatif",
+      "status": "Tafsir"
+    },
+    {
+      "unsur": "Kebaya kutubaru dan jarik sogan motif truntum di rumah",
+      "pilihan": "Busana kilas balik adegan 5–6",
+      "sumber": "Kebaya kutubaru lazim di Surakarta (JVAD ITB 2018 (https://journals.itb.ac.id/index.php/jvad/article/download/9479/3784)); sogan Solo cokelat-oranye dan motif truntum (Indonesian batik patterns (https://en.wikipedia.org/wiki/Indonesian_batik_patterns))",
+      "status": "Tafsir"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "pov-empat-malam-di-balapan",
+      "berkas": "ilustrasi/lembar-wulan.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "pov-empat-malam-di-balapan"
+  ]
+}
