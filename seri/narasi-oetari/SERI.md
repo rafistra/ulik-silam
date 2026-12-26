@@ -31,8 +31,8 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Brief dan aturan ser
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1: Oetari, Istri Pertama Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | produksi |
-| 2: Cerita Oetari | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Jabat tangan di Istana yang tak pernah terjadi | rencana |
+| 1: Oetari, Istri Pertama Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | tayang 2026-12-26 |
+| 2: Cerita Oetari | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Jabat tangan di Istana yang tak pernah terjadi | rencana, menunggu tanggapan penonton Part 1 |
 
 ## Judul sampul
 
