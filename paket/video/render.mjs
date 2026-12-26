@@ -13,6 +13,7 @@ import { siapkan, AKAR } from './siapkan.mjs';
 import { jalankanRemotion } from './remotion.mjs';
 import { normalkan } from './kenyaringan.mjs';
 import { renggangkanKlipPertama } from './klip-judul.mjs';
+import { gantiBerkas } from './ganti-berkas.mjs';
 
 const arg = process.argv.slice(2);
 const slug = arg.find((a) => !a.startsWith('--'));
@@ -80,11 +81,14 @@ if (opsi.sampul) {
 
 const keluar = opsi.keluar ? path.resolve(opsi.keluar) : path.join(lokasi.render, `${slug}-${tanggal}-${versi}${opsi.frames ? `-uji-${opsi.frames}.mp4` : '-mentah.mp4'}`);
 lapor('mulai', { keluar, pesan: `Render video ${slug} → ${keluar}` });
-const kode = await jalankan(['render', 'src/index.ts', 'VideoUlikSilam', keluar, `--props=${fileProps}`, `--public-dir=${lokasi.aset}`, '--codec=h264', '--crf=18', ...(opsi.frames ? [`--frames=${opsi.frames}`] : [])]);
+// Dirender ke simpanan dulu: hasil lama tetap ada bila render gagal, dan boleh sedang diputar di katalog.
+const sementara = path.join(lokasi.cache, `render-sementara${path.extname(keluar)}`);
+const kode = await jalankan(['render', 'src/index.ts', 'VideoUlikSilam', sementara, `--props=${fileProps}`, `--public-dir=${lokasi.aset}`, '--codec=h264', '--crf=18', ...(opsi.frames ? [`--frames=${opsi.frames}`] : [])]);
 if (kode !== 0) {
   lapor('gagal', { pesan: `Render gagal (kode ${kode}).` });
   process.exit(kode || 1);
 }
+gantiBerkas(sementara, keluar);
 
 // Audio final ke −16 LUFS (puncak −1,5 dBTP), video disalin tanpa encode ulang.
 if (!opsi.frames && !opsi.keluar) {
