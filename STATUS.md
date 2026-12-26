@@ -7,20 +7,14 @@ Diperbarui: 2026-12-26, 107 proyek
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 1 | - |
-| Naskah terverifikasi | 34 | - |
+| Brief | 0 | - |
+| Naskah terverifikasi | 35 | - |
 | Aset | 1 | 1 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 68 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
-
-### Brief
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| narasi-oetari-part-1 | Cerita Soekarno | Narasi, pencerita, Part 1 dari 2 | Sejarah | - | - | - |
 
 ### Naskah terverifikasi
 
@@ -60,6 +54,7 @@ Diperbarui: 2026-12-26, 107 proyek
 | pov-monginsidi-makassar | Guru Muda dari Malalayang (prioritas 33) | POV | Sejarah | - | - | - |
 | narasi-bagong-kembar | Bagong yang Mana? | Narasi | Legenda | - | - | - |
 | narasi-gareng-dadi-ratu | Harga Sehelai Jala | Narasi | Legenda | - | - | - |
+| narasi-oetari-part-1 | Cerita Soekarno | Narasi, pencerita, Part 1 dari 2 | Sejarah | - | - | - |
 
 ### Aset
 
