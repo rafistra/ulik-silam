@@ -10,11 +10,11 @@ tahap: Rakit & render
 prioritas: null
 platform: ["TikTok","YouTube Shorts"]
 asal_ide: seri/narasi-oetari/SERI.md
-catatan: "Render v2 selesai 26 Desember 2026 (2:41, klip adegan 1 dan 15 direnggangkan sepanjang adegannya, efek suasana di semua adegan, judul berfokus ke Oetari, tanpa Part 1 di pembuka dan sampul). Menunggu Rafi menonton; motif mirip parang terlihat di adegan 1, 5, 6, 8, dan 15."
-versi_konsep: "v2, 2026-12-26"
+catatan: "Render v3 selesai 26 Desember 2026 (2:41, klip adegan 1 dan 15 direnggangkan sepanjang adegannya, efek suasana di semua adegan, judul berfokus ke Oetari, tanpa Part 1 dan tanpa Bersambung; sampul memakai berkas v2). Menunggu Rafi menonton; Part 2 menunggu minat penonton di komentar; motif mirip parang terlihat di adegan 1, 5, 6, 8, dan 15."
+versi_konsep: "v3, 2026-12-26"
 adegan: 15
 sampul: {"penanda":""}
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
-render: render/narasi-oetari-part-1-2026-12-26-v2.mp4
+render: render/narasi-oetari-part-1-2026-12-26-v3.mp4
 tanggal_render: 2026-12-26

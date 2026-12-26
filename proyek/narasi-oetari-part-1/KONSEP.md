@@ -20,7 +20,7 @@
 | Sudut cerita | Versi Soekarno (otobiografi, Cindy Adams, 1965) ditandai lewat keterangan di kartu judul dan kalimat penutup; adegan 2–14 dituturkan seolah sedang terjadi, tanpa "katanya"; Part 2 memuat versi Oetari |
 | Hindari | Romantisasi usia Oetari, sebutan "janda perawan", menjelekkan Soekarno atau Inggit, menyatakan versi ini sebagai satu-satunya yang benar |
 | Asumsi | Dengan suara Citra (sama dengan seri Inggit) perkiraan alat repo 2:44 termasuk kartu; suara untuk seri ini belum dipilih, dan suara yang lebih lambat bisa melewati 2:50. Rencana brief ±2:20 menjadi ±2:45 karena semua momen wajib dipertahankan |
-| Versi | v2, 2026-12-26 |
+| Versi | v3, 2026-12-26 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -144,7 +144,7 @@ Kartu judul 2 detik tampil sesudah adegan 1, dan kartu Ulikan 3,5 detik sesudah 
 | --- | --- | --- | --- | --- | --- |
 | 13 | 2:15–2:23 | B. Sedang-lebar, setinggi mata; ruang depan rumah Tjokroaminoto di Surabaya, sekitar 1922–1923, sore mendung; Soekarno berdiri di tengah ruangan dengan peci di tangan, wajahnya terlihat dari samping, menunduk ke arah Tjokroaminoto yang duduk; bibirnya baru selesai bicara, bahunya kaku; Oetari berdiri beberapa langkah di belakang, dekat pintu, terlihat dari belakang dengan buntalan pakaian di tangan; kursi rotan, surat kabar terlipat, buntalan kain polos; latar depan sandaran kursi Tjokroaminoto, tengah Soekarno, belakang Oetari dan pintu yang terbuka, cahaya kelabu dari pintu, tirai bergerak pelan | [serious] Akhirnya, Soekarno mengantar Oetari pulang ke Surabaya. [sad] "Pak, aku mengembalikan Oetari kepadamu." | Surabaya | Kutipan dibaca pelan dan formal, tanpa isak |
 | 14 | 2:23–2:34 | B. Close-up sedang, setinggi mata; ruang depan yang sama, sekitar 1922–1923, sore menjelang gelap; Tjokroaminoto duduk diam di kursinya, kepalanya setengah mengangguk; matanya turun ke lantai, bibirnya terkatup di bawah kumis; di belakangnya, bayangan Oetari yang memegang buntalan jatuh di dinding, sosoknya sendiri tidak terlihat; kursi rotan, lampu listrik yang belum dinyalakan, cangkir teh yang tak disentuh; latar depan cangkir teh, tengah wajah Tjokroaminoto, belakang bayangan di dinding, cahaya senja kelabu dari samping, tirai nyaris tak bergerak **Momen hening** | [serious] Keputusan siapa ini, tanya Tjokroaminoto. [sad] Keputusanku, jawab Soekarno. [whispers] Oetari menerimanya... meski sebenarnya tidak ingin bercerai. | - | Kalimat terakhir hampir berbisik, lalu hening 1,5 dtk |
-| 15 | 2:34–2:43 | B. Lebar dari dalam rumah; ruang depan rumah Tjokroaminoto di Surabaya, sekitar 1922–1923, senja; Oetari duduk di kursi dekat jendela, terlihat dari samping belakang, buntalan pakaiannya masih di pangkuan; punggungnya tegak dan wajahnya berpaling ke jalan, tidak terlihat; di luar jendela, sosok kecil Soekarno berjalan menjauh di gang; kursi rotan, kusen jendela kayu, peti pakaian di lantai; latar depan peti dan ujung kain, tengah Oetari, belakang gang yang mulai gelap dan sosok yang menjauh, cahaya jingga redup dari jendela, tirai tersibak angin | [calm] Bagi Soekarno, tak banyak yang terluka. [serious] Begitulah cerita Soekarno. [whispers] Tetapi Oetari... punya ceritanya sendiri. | Bersambung ke Part 2 | Tenang; jeda panjang sesudah "Tetapi Oetari" |
+| 15 | 2:34–2:43 | B. Lebar dari dalam rumah; ruang depan rumah Tjokroaminoto di Surabaya, sekitar 1922–1923, senja; Oetari duduk di kursi dekat jendela, terlihat dari samping belakang, buntalan pakaiannya masih di pangkuan; punggungnya tegak dan wajahnya berpaling ke jalan, tidak terlihat; di luar jendela, sosok kecil Soekarno berjalan menjauh di gang; kursi rotan, kusen jendela kayu, peti pakaian di lantai; latar depan peti dan ujung kain, tengah Oetari, belakang gang yang mulai gelap dan sosok yang menjauh, cahaya jingga redup dari jendela, tirai tersibak angin | [calm] Bagi Soekarno, tak banyak yang terluka. [serious] Begitulah cerita Soekarno. [whispers] Tetapi Oetari... punya ceritanya sendiri. | - | Tenang; jeda panjang sesudah "Tetapi Oetari" |
 
 ## Prompt ilustrasi untuk Gemini
 
@@ -625,7 +625,7 @@ Volume SFX di bawah narasi. Adegan 14 sengaja tanpa SFX. Tidak ada bunyi bentura
 **Ejaan di subtitle:** - (Oetari, Tjokroaminoto, dan Soekarno dipertahankan; Rafi mendengarkan pelafalan "Oetari" dan "Tjokroaminoto" di rekaman pertama, dan bila salah baca, narasi memakai "Utari" dan "Cokroaminoto" dengan pasangan ejaan aslinya di sini)
 
 - Kata kunci subtitle: Soekarno, Oetari, Tjokroaminoto, sehelai dasi, Sarekat Islam, hormat, kasihan, pertanda buruk, kawin gantung, Inggit Garnasih, tidak cemburu, ceritanya sendiri.
-- Adegan 1 tanpa teks layar dan sampul tanpa penanda part (permintaan Rafi, 26 Desember 2026); teks layar adegan 15 "Bersambung ke Part 2" tampil di detik terakhir sebelum kartu Ulikan, dan dilepas di video gabungan.
+- Adegan 1 tanpa teks layar dan sampul tanpa penanda part (permintaan Rafi, 26 Desember 2026); adegan 15 juga tanpa "Bersambung ke Part 2", karena kelanjutannya ditanyakan ke penonton di komentar.
 
 ## Kartu Ulikan
 
@@ -639,16 +639,16 @@ Volume SFX di bawah narasi. Adegan 14 sengaja tanpa SFX. Tidak ada bunyi bentura
 
 **Judul:** Oetari, Istri Pertama Soekarno: Dilamar karena Kasihan
 
-Alternatif judul: Sehelai Dasi yang Nyaris Membatalkan Pernikahan Soekarno (Part 1) / Saat Soekarno Mengembalikan Istri Pertamanya (Part 1)
+Alternatif judul: Sehelai Dasi yang Nyaris Membatalkan Pernikahan Soekarno / Saat Soekarno Mengembalikan Istri Pertamanya
 
 ```
 Hari pernikahan Soekarno hampir berantakan, gara-gara kepala masjid tak suka dasinya.
 
-Surabaya dan Bandung, awal 1920-an. Soekarno muda menikahi Oetari, putri gurunya, Tjokroaminoto, lalu mengantarnya pulang. Semua ini cerita versi Soekarno sendiri. Di Part 2, giliran Oetari.
+Surabaya dan Bandung, awal 1920-an. Soekarno muda menikahi Oetari, putri gurunya, Tjokroaminoto, lalu mengantarnya pulang. Semua ini cerita versi Soekarno sendiri. Oetari punya versinya sendiri.
 
-Menurutmu, adakah yang janggal dari cerita Soekarno?
+Mau dengar cerita dari sisi Oetari? Tulis di komentar.
 
-Dituturkan ulang dari sumber sejarah; ilustrasi adalah rekonstruksi. Sumber utama: otobiografi Soekarno (Cindy Adams, 1965); De Preanger-bode, 1923. Part 1 dari 2.
+Dituturkan ulang dari sumber sejarah; ilustrasi adalah rekonstruksi. Sumber utama: otobiografi Soekarno (Cindy Adams, 1965); De Preanger-bode, 1923.
 
 #UlikSilam #sejarahindonesia #soekarno #oetari #ceritasejarah
 ```
@@ -658,11 +658,11 @@ Dituturkan ulang dari sumber sejarah; ilustrasi adalah rekonstruksi. Sumber utam
 ```
 Soekarno mengaku melamar istri pertamanya karena hormat dan kasihan. Bagaimana akhirnya?
 
-Surabaya dan Bandung, awal 1920-an. Soekarno muda menikahi Oetari, putri gurunya, Tjokroaminoto, lalu mengantarnya pulang. Semua ini cerita versi Soekarno sendiri. Di Part 2, giliran Oetari.
+Surabaya dan Bandung, awal 1920-an. Soekarno muda menikahi Oetari, putri gurunya, Tjokroaminoto, lalu mengantarnya pulang. Semua ini cerita versi Soekarno sendiri. Oetari punya versinya sendiri.
 
-Menurutmu, adakah yang janggal dari cerita Soekarno?
+Mau dengar cerita dari sisi Oetari? Tulis di komentar.
 
-Dituturkan ulang dari sumber sejarah; ilustrasi adalah rekonstruksi. Sumber utama: otobiografi Soekarno (Cindy Adams, 1965); De Preanger-bode, 1923. Part 1 dari 2.
+Dituturkan ulang dari sumber sejarah; ilustrasi adalah rekonstruksi. Sumber utama: otobiografi Soekarno (Cindy Adams, 1965); De Preanger-bode, 1923.
 
 #UlikSilam #sejarahindonesia #soekarno #oetari #ceritasejarah
 ```
@@ -784,6 +784,7 @@ Foto rujukan hitam-putih, jadi semua warna busana berstatus Rekaan dan dipilih a
 | Versi | Tanggal | Perubahan | Dampak ke produksi |
 | --- | --- | --- | --- |
 | v2 | 2026-12-26 | Judul "Cerita Soekarno" menjadi "Oetari, Istri Pertama Soekarno"; teks layar "Part 1: Cerita Soekarno" di adegan 1 dan penanda part di sampul dihapus | Render ulang video dan sampul; tidak ada aset yang dibuat ulang |
+| v3 | 2026-12-26 | Teks layar "Bersambung ke Part 2" di adegan 15 dihapus; caption tidak lagi menyebut Part dan menanyakan minat penonton pada cerita Oetari | Render ulang video; sampul tetap |
 
 ## Sumber
 
