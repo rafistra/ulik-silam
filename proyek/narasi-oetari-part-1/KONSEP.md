@@ -20,7 +20,7 @@
 | Sudut cerita | Versi Soekarno (otobiografi, Cindy Adams, 1965) ditandai lewat teks layar adegan 1, kartu judul, dan kalimat penutup; adegan 2–14 dituturkan seolah sedang terjadi, tanpa "katanya"; Part 2 memuat versi Oetari |
 | Hindari | Romantisasi usia Oetari, sebutan "janda perawan", menjelekkan Soekarno atau Inggit, menyatakan versi ini sebagai satu-satunya yang benar |
 | Asumsi | Dengan suara Citra (sama dengan seri Inggit) perkiraan alat repo 2:44 termasuk kartu; suara untuk seri ini belum dipilih, dan suara yang lebih lambat bisa melewati 2:50. Rencana brief ±2:20 menjadi ±2:45 karena semua momen wajib dipertahankan |
-| Versi | v0.3, 2026-12-26 |
+| Versi | v1, 2026-12-26 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -637,9 +637,9 @@ Volume SFX di bawah narasi. Adegan 14 sengaja tanpa SFX. Tidak ada bunyi bentura
 
 ### YouTube Shorts
 
-**Judul:** Sehelai Dasi yang Nyaris Membatalkan Pernikahan Soekarno (Part 1)
+**Judul:** Oetari, Istri Pertama Soekarno: Dilamar karena Kasihan
 
-Alternatif judul: Oetari, Istri Pertama Soekarno: Dilamar karena Kasihan (Part 1) / Saat Soekarno Mengembalikan Istri Pertamanya (Part 1)
+Alternatif judul: Sehelai Dasi yang Nyaris Membatalkan Pernikahan Soekarno (Part 1) / Saat Soekarno Mengembalikan Istri Pertamanya (Part 1)
 
 ```
 Hari pernikahan Soekarno hampir berantakan, gara-gara kepala masjid tak suka dasinya.
@@ -714,7 +714,7 @@ Sumber utama yang dibuka:
 | 25 | Oetari punya ceritanya sendiri | 15 | 1 sumber | Buana/blog (A lewat blog) | Kumparan 2017 (D, mengutip blog yang sama) | Artikel hasil wawancara dengan Oetari pada 1986 | Isyarat ke Part 2 yang benar terjadi |
 | 26 | Soekarno tak pernah menyentuh Oetari; Oetari sakit dan dirawat | (tidak dipakai) | 1 sumber | Adams hlm. 53 (A) | Begandring (D): Giebels meragukannya | - | Sengaja dihindari: merendahkan Oetari dan tidak bisa diuji |
 | 27 | Maret 1923, koran Bandung masih menyebut Soekarno calon menantu Tjokroaminoto | (kartu Ulikan) | 1 sumber | Preanger-bode (A) | - | "Wiens aanstaande schoonzoon hij is": calon menantu Tjokroaminoto | Yang diklaim adalah isi korannya, jadi koran itu sendiri sumber langsungnya. Kemungkinan penjelasan (kawin gantung, atau koran keliru) tidak diklaim |
-| 28 | Oetari istri pertama Soekarno | (caption, alternatif judul) | Terverifikasi | Adams hlm. 47–59 (A): menikah dengan Utari sebelum Inggit | Buana/blog (A lewat blog): "isteri pertama Bung Karno" | Inggit dinikahi sesudahnya | - |
+| 28 | Oetari istri pertama Soekarno | (judul YouTube, caption) | Terverifikasi | Adams hlm. 47–59 (A): menikah dengan Utari sebelum Inggit | Buana/blog (A lewat blog): "isteri pertama Bung Karno" | Inggit dinikahi sesudahnya | - |
 
 ### Pemeriksaan silang
 
@@ -769,14 +769,14 @@ Foto rujukan hitam-putih, jadi semua warna busana berstatus Rekaan dan dipilih a
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1: Cerita Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | konsep |
+| 1: Cerita Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | produksi |
 | 2: Cerita Oetari | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Jabat tangan di Istana yang tak pernah terjadi | rencana |
 
 ## Alur produksi dan checklist
 
 - [x] Tahap 1: brief dan peta seri disetujui Rafi (26 Desember 2026)
 - [x] Tahap 2A: naskah v0.2 dan verifikasi disetujui Rafi (26 Desember 2026)
-- [ ] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption (menunggu persetujuan Rafi)
+- [x] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption disetujui Rafi (26 Desember 2026), dengan judul YouTube "Oetari, Istri Pertama Soekarno: Dilamar karena Kasihan"
 - [ ] Produksi dengan skill pov-produksi: "Kerjakan produksi video dari KONSEP.md ini dengan skill pov-produksi. Ini video format narasi: semua bidikan B, tanpa posisi kamu."
 
 ## Sumber

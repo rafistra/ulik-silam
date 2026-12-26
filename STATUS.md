@@ -8,8 +8,8 @@ Diperbarui: 2026-12-26, 107 proyek
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 35 | - |
-| Aset | 1 | 1 / 2 |
+| Naskah terverifikasi | 34 | - |
+| Aset | 2 | 2 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 68 | - |
 | Evaluasi | 0 | - |
@@ -54,12 +54,12 @@ Diperbarui: 2026-12-26, 107 proyek
 | pov-monginsidi-makassar | Guru Muda dari Malalayang (prioritas 33) | POV | Sejarah | - | - | - |
 | narasi-bagong-kembar | Bagong yang Mana? | Narasi | Legenda | - | - | - |
 | narasi-gareng-dadi-ratu | Harga Sehelai Jala | Narasi | Legenda | - | - | - |
-| narasi-oetari-part-1 | Cerita Soekarno | Narasi, pencerita, Part 1 dari 2 | Sejarah | - | - | - |
 
 ### Aset
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-oetari-part-1 | Cerita Soekarno | Narasi, pencerita, Part 1 dari 2 | Sejarah | - | - | - |
 | narasi-semar-mbangun-kahyangan | Semar Membangun Kahyangan | Narasi | Legenda, Mitos | - | - | - |
 
 ### Rakit & render
