@@ -1,0 +1,21 @@
+{
+  "id": "kursi-kayu-berderit-ruangan-mendadak-diam",
+  "jenis": "sfx",
+  "judul": "Kursi kayu berderit, ruangan mendadak diam",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "file": [
+    "sfx-04-kursi-kayu-berderit-ruangan-mendadak-diam.mp3"
+  ],
+  "alat": "jjcore (generate_sound_effect)",
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-1",
+      "berkas": "sfx/sfx-04-kursi-kayu-berderit-ruangan-mendadak-diam.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-1"
+  ]
+}

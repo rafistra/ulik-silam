@@ -1,0 +1,25 @@
+{
+  "id": "ruang-depan-tjokroaminoto-1921",
+  "jenis": "tokoh",
+  "judul": "Ruang Depan Tjokroaminoto",
+  "versi": 1,
+  "status": "draf",
+  "era": "1921",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "tokoh": [
+    "Ruang Depan Tjokroaminoto"
+  ],
+  "file": [
+    "lembar-ruang-depan-tjokroaminoto.jpeg"
+  ],
+  "alat": "Gemini",
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-1",
+      "berkas": "ilustrasi/lembar-ruang-depan-tjokroaminoto.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-1"
+  ]
+}

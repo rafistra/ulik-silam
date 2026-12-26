@@ -1,0 +1,33 @@
+{
+  "id": "soekarno-hbs-1916",
+  "jenis": "tokoh",
+  "judul": "Soekarno (HBS, 1916)",
+  "versi": 1,
+  "status": "draf",
+  "era": "1916",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "tokoh": [
+    "Soekarno (HBS, 1916)"
+  ],
+  "file": [
+    "lembar-soekarno-hbs-1916.jpeg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Sukarno HBS",
+      "url": "https://commons.wikimedia.org/wiki/File:Sukarno_HBS.jpg",
+      "lisensi": "domain publik (KITLV 142736, 1916)",
+      "unsur": "wajah, ikat kepala, kerah tinggi, dan dasi kupu-kupu"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-1",
+      "berkas": "ilustrasi/lembar-soekarno-hbs-1916.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-1"
+  ]
+}

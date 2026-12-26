@@ -1,0 +1,21 @@
+{
+  "id": "langkah-di-halaman-jangkrik-petang",
+  "jenis": "sfx",
+  "judul": "Langkah di halaman, jangkrik petang",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "file": [
+    "sfx-07-langkah-di-halaman-jangkrik-petang.mp3"
+  ],
+  "alat": "jjcore (generate_sound_effect)",
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-1",
+      "berkas": "sfx/sfx-07-langkah-di-halaman-jangkrik-petang.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-1"
+  ]
+}

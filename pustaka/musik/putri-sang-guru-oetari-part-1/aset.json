@@ -1,0 +1,22 @@
+{
+  "id": "putri-sang-guru-oetari-part-1",
+  "jenis": "musik",
+  "judul": "Putri Sang Guru (Ringan dan ganjil di hook, hangat, lalu sendu)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "file": [
+    "cue-1-putri-sang-guru.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-1",
+      "berkas": "musik/cue-1-putri-sang-guru.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-1"
+  ]
+}
