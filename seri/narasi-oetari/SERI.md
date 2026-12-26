@@ -19,19 +19,19 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Brief dan aturan ser
 
 ## Aturan agar video gabungan tidak membingungkan
 
-1. Judul Part menjadi penanda pencerita: "Cerita Soekarno" dan "Cerita Oetari".
+1. Judul Part berfokus ke Oetari (permintaan Rafi, 26 Desember 2026). Part 1 berjudul "Oetari, Istri Pertama Soekarno"; penceritanya ditandai lewat keterangan kartu judul ("Menurut otobiografi Soekarno, 1965"). Judul Part 2 masih "Cerita Oetari" sampai diputuskan di brief-nya. Video tidak dibuka dengan tulisan "Part n".
 2. Akhir Part 1 menjadi jembatan ("Tetapi Oetari punya ceritanya sendiri") tanpa menyebut "part berikutnya", jadi tetap pas saat ditonton terpisah maupun digabung.
 3. Part 2 dibuka di 1986, lalu mundur ke 1921 dengan teks layar tempat dan tahun. Waktu hanya mundur satu kali.
 4. Hanya perceraian yang diceritakan dua kali. Lamaran, dasi, korek api, dan kawin gantung tidak diulang di Part 2.
 5. Narator Part 2 menyebut terang bahwa kedua versi berbeda dan tidak bisa dipastikan mana yang benar.
-6. Cerita dituturkan seolah sedang terjadi (permintaan Rafi, 26 Desember 2026): tanpa "katanya", "kenangnya", atau "menurut Soekarno" di tengah cerita. Penanda bahwa itu versi seseorang ada di teks layar adegan 1, kartu judul beserta keterangannya, dan kalimat penutup. Hal yang dibantah versi lain ditulis sebagai pandangan tokohnya ("di mata Soekarno ...").
+6. Cerita dituturkan seolah sedang terjadi (permintaan Rafi, 26 Desember 2026): tanpa "katanya", "kenangnya", atau "menurut Soekarno" di tengah cerita. Penanda bahwa itu versi seseorang ada di keterangan kartu judul dan kalimat penutup. Hal yang dibantah versi lain ditulis sebagai pandangan tokohnya ("di mata Soekarno ...").
 7. Wajah Oetari tidak pernah terlihat di Part 1 (selalu dari belakang, dari jauh, atau sebagai bayangan) dan baru muncul di Part 2, saat ia menuturkan ceritanya sendiri. Lembar karakter Part 1 dipakai ulang di Part 2; Oetari di Part 2 perlu lembar baru dengan wajah rekaan.
 
 ## Peta seri
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1: Cerita Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | produksi |
+| 1: Oetari, Istri Pertama Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | produksi |
 | 2: Cerita Oetari | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Jabat tangan di Istana yang tak pernah terjadi | rencana |
 
 ## Bahan Part 2

@@ -1,10 +1,10 @@
-# Konsep Video POV: Dua Cerita tentang Oetari, Cerita Soekarno (Part 1)
+# Konsep Video POV: Dua Cerita tentang Oetari, Oetari, Istri Pertama Soekarno (Part 1)
 
 ## Ringkasan konsep
 
 | Keputusan | Isi |
 | --- | --- |
-| Judul | Cerita Soekarno |
+| Judul | Oetari, Istri Pertama Soekarno |
 | Slug | narasi-oetari-part-1 |
 | Durasi | 2:50 maksimum, target ±2:45 |
 | Rasio | 9:16 |
@@ -17,10 +17,10 @@
 | Gaya tutur | Pencerita |
 | Kadar dramatis | Terjaga |
 | Premis | Soekarno muda menikahi putri gurunya demi menghibur sang guru, lalu mengantarnya pulang; semuanya dituturkan menurut cerita Soekarno sendiri. |
-| Sudut cerita | Versi Soekarno (otobiografi, Cindy Adams, 1965) ditandai lewat teks layar adegan 1, kartu judul, dan kalimat penutup; adegan 2–14 dituturkan seolah sedang terjadi, tanpa "katanya"; Part 2 memuat versi Oetari |
+| Sudut cerita | Versi Soekarno (otobiografi, Cindy Adams, 1965) ditandai lewat keterangan di kartu judul dan kalimat penutup; adegan 2–14 dituturkan seolah sedang terjadi, tanpa "katanya"; Part 2 memuat versi Oetari |
 | Hindari | Romantisasi usia Oetari, sebutan "janda perawan", menjelekkan Soekarno atau Inggit, menyatakan versi ini sebagai satu-satunya yang benar |
 | Asumsi | Dengan suara Citra (sama dengan seri Inggit) perkiraan alat repo 2:44 termasuk kartu; suara untuk seri ini belum dipilih, dan suara yang lebih lambat bisa melewati 2:50. Rencana brief ±2:20 menjadi ±2:45 karena semua momen wajib dipertahankan |
-| Versi | v1, 2026-12-26 |
+| Versi | v2, 2026-12-26 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -110,7 +110,7 @@ Kartu judul 2 detik tampil sesudah adegan 1, dan kartu Ulikan 3,5 detik sesudah 
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0:00–0:08 | B. Sedang-dekat tiga perempat, sedikit dari bawah; ruang depan sebuah rumah di Surabaya, sekitar 1921, siang yang redup; Soekarno, sekitar dua puluh tahun, tanpa peci, menggenggam simpul dasinya dengan satu tangan seolah menjaganya; rahang mengeras, alis turun, mata menatap tajam ke seseorang di luar bingkai; beberapa tamu lelaki di belakangnya saling melirik gelisah; setelan putih dan dasi gelap Soekarno, ikat kepala batik dan jas tutup para tamu; latar depan bahu seorang tamu yang kabur, tengah Soekarno, belakang para tamu dan daun pintu kayu, cahaya siang dari pintu di kiri, asap rokok tipis melayang | [calm] Hari ini, Soekarno menikah. [tense] Dan Soekarno sendiri yang nyaris membatalkannya... gara-gara sehelai dasi. | Part 1: Cerita Soekarno | "Sehelai dasi" dibaca ringan dan heran |
+| 1 | 0:00–0:08 | B. Sedang-dekat tiga perempat, sedikit dari bawah; ruang depan sebuah rumah di Surabaya, sekitar 1921, siang yang redup; Soekarno, sekitar dua puluh tahun, tanpa peci, menggenggam simpul dasinya dengan satu tangan seolah menjaganya; rahang mengeras, alis turun, mata menatap tajam ke seseorang di luar bingkai; beberapa tamu lelaki di belakangnya saling melirik gelisah; setelan putih dan dasi gelap Soekarno, ikat kepala batik dan jas tutup para tamu; latar depan bahu seorang tamu yang kabur, tengah Soekarno, belakang para tamu dan daun pintu kayu, cahaya siang dari pintu di kiri, asap rokok tipis melayang | [calm] Hari ini, Soekarno menikah. [tense] Dan Soekarno sendiri yang nyaris membatalkannya... gara-gara sehelai dasi. | - | "Sehelai dasi" dibaca ringan dan heran |
 
 ### Babak 2: Putri Sang Guru
 
@@ -625,7 +625,7 @@ Volume SFX di bawah narasi. Adegan 14 sengaja tanpa SFX. Tidak ada bunyi bentura
 **Ejaan di subtitle:** - (Oetari, Tjokroaminoto, dan Soekarno dipertahankan; Rafi mendengarkan pelafalan "Oetari" dan "Tjokroaminoto" di rekaman pertama, dan bila salah baca, narasi memakai "Utari" dan "Cokroaminoto" dengan pasangan ejaan aslinya di sini)
 
 - Kata kunci subtitle: Soekarno, Oetari, Tjokroaminoto, sehelai dasi, Sarekat Islam, hormat, kasihan, pertanda buruk, kawin gantung, Inggit Garnasih, tidak cemburu, ceritanya sendiri.
-- Teks layar adegan 1 "Part 1: Cerita Soekarno" tampil di awal; teks layar adegan 15 "Bersambung ke Part 2" tampil di detik terakhir sebelum kartu Ulikan, dan dilepas di video gabungan.
+- Adegan 1 tanpa teks layar dan sampul tanpa penanda part (permintaan Rafi, 26 Desember 2026); teks layar adegan 15 "Bersambung ke Part 2" tampil di detik terakhir sebelum kartu Ulikan, dan dilepas di video gabungan.
 
 ## Kartu Ulikan
 
@@ -673,7 +673,7 @@ Dituturkan ulang dari sumber sejarah; ilustrasi adalah rekonstruksi. Sumber utam
 
 Tingkat: A primer (otobiografi, koran sezaman), B kajian, C lembaga resmi, D media populer dan Wikipedia (petunjuk saja).
 
-Naskah ini menuturkan **cerita versi Soekarno**. Karena itu klaim pribadi (alasan melamar, dasi, korek api, suasana di Bandung, percakapan dengan Tjokroaminoto) memang hanya punya satu sumber, yaitu Soekarno sendiri. Klaim itu berstatus "1 sumber", termasuk yang menjadi klaim kunci, dan bingkainya dipasang di teks layar adegan 1 ("Part 1: Cerita Soekarno"), kartu judul ("Cerita Soekarno", dengan keterangan "Menurut otobiografi Soekarno, 1965"), dan penutup ("Begitulah cerita Soekarno"). Atas permintaan Rafi (26 Desember 2026), penanda seperti "kata Soekarno" dan "kenangnya" tidak dipakai di tengah cerita. Ini pengecualian sadar dari aturan skill tentang penanda per klaim dan dua sumber untuk klaim kunci; yang diklaim adalah "Soekarno menuturkannya begini". Klaim yang dibantah sumber lain (usia, cemburu) dituturkan sebagai pandangan Soekarno ("di mata Soekarno").
+Naskah ini menuturkan **cerita versi Soekarno**. Karena itu klaim pribadi (alasan melamar, dasi, korek api, suasana di Bandung, percakapan dengan Tjokroaminoto) memang hanya punya satu sumber, yaitu Soekarno sendiri. Klaim itu berstatus "1 sumber", termasuk yang menjadi klaim kunci, dan bingkainya dipasang di keterangan kartu judul ("Menurut otobiografi Soekarno, 1965") dan penutup ("Begitulah cerita Soekarno"). Atas permintaan Rafi (26 Desember 2026), penanda seperti "kata Soekarno" dan "kenangnya" tidak dipakai di tengah cerita. Ini pengecualian sadar dari aturan skill tentang penanda per klaim dan dua sumber untuk klaim kunci; yang diklaim adalah "Soekarno menuturkannya begini". Klaim yang dibantah sumber lain (usia, cemburu) dituturkan sebagai pandangan Soekarno ("di mata Soekarno").
 
 Sumber utama yang dibuka:
 - **Adams**: *Sukarno: An Autobiography, as told to Cindy Adams*, Bobbs-Merrill, 1965, teks archive.org, dibaca langsung 26 Desember 2026. Halaman = halaman cetak edisi Inggris (berbeda dari PDF Indonesia di seri Inggit). Tingkat A, dituturkan ±40 tahun sesudah kejadian.
@@ -769,7 +769,7 @@ Foto rujukan hitam-putih, jadi semua warna busana berstatus Rekaan dan dipilih a
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1: Cerita Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | produksi |
+| 1: Oetari, Istri Pertama Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | produksi |
 | 2: Cerita Oetari | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Jabat tangan di Istana yang tak pernah terjadi | rencana |
 
 ## Alur produksi dan checklist
@@ -778,6 +778,12 @@ Foto rujukan hitam-putih, jadi semua warna busana berstatus Rekaan dan dipilih a
 - [x] Tahap 2A: naskah v0.2 dan verifikasi disetujui Rafi (26 Desember 2026)
 - [x] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption disetujui Rafi (26 Desember 2026), dengan judul YouTube "Oetari, Istri Pertama Soekarno: Dilamar karena Kasihan"
 - [ ] Produksi dengan skill pov-produksi: "Kerjakan produksi video dari KONSEP.md ini dengan skill pov-produksi. Ini video format narasi: semua bidikan B, tanpa posisi kamu."
+
+### Riwayat revisi
+
+| Versi | Tanggal | Perubahan | Dampak ke produksi |
+| --- | --- | --- | --- |
+| v2 | 2026-12-26 | Judul "Cerita Soekarno" menjadi "Oetari, Istri Pertama Soekarno"; teks layar "Part 1: Cerita Soekarno" di adegan 1 dan penanda part di sampul dihapus | Render ulang video dan sampul; tidak ada aset yang dibuat ulang |
 
 ## Sumber
 
