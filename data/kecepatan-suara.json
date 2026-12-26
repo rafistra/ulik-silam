@@ -766,6 +766,33 @@
         "kpm": 140,
         "terukur": false
       }
+    },
+    "RbNgJzKAV7jpYJNtCBpj|eleven_v3": {
+      "voiceId": "RbNgJzKAV7jpYJNtCBpj",
+      "nama": "Citra - Gentle, Inviting and Calm",
+      "model": "eleven_v3",
+      "sampel": {
+        "narasi-oetari-part-1#01": {
+          "kata": 13,
+          "suku": 34,
+          "jeda": 1,
+          "detik": 8.15,
+          "dicatat": "2026-12-26"
+        },
+        "narasi-oetari-part-1#02": {
+          "kata": 18,
+          "suku": 49,
+          "jeda": 0,
+          "detik": 10.06,
+          "dicatat": "2026-12-26"
+        }
+      },
+      "ringkasan": {
+        "detikPerSuku": 0.2134,
+        "sampel": 2,
+        "kpm": 102,
+        "terukur": false
+      }
     }
   }
 }
