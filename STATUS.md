@@ -2,12 +2,12 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-24, 106 proyek
+Diperbarui: 2026-12-26, 107 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 0 | - |
+| Brief | 1 | - |
 | Naskah terverifikasi | 34 | - |
 | Aset | 1 | 1 / 2 |
 | Rakit & render | 2 | 0 / 2 |
@@ -15,6 +15,12 @@ Diperbarui: 2026-12-24, 106 proyek
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
+
+### Brief
+
+| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| narasi-oetari-part-1 | Cerita Soekarno | Narasi, pencerita, Part 1 dari 2 | Sejarah | - | - | - |
 
 ### Naskah terverifikasi
 

@@ -1,0 +1,10 @@
+nama: "Dua Cerita tentang Oetari"
+slug: narasi-oetari
+kanal: ulik-silam
+skill: narasi-sejarah
+jenis: Narasi sejarah, bersambung
+jumlah: 2
+gabungan: true
+urutan: ["narasi-oetari-part-1","narasi-oetari-part-2"]
+status: berjalan
+catatan: "Dibagi menurut siapa yang bercerita: Part 1 versi Soekarno (otobiografi), Part 2 versi Oetari (koran 1986). Aturan gabungan dan rincian keputusan di SERI.md."
