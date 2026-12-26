@@ -9,8 +9,8 @@ Diperbarui: 2026-12-26, 107 proyek
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 34 | - |
-| Aset | 2 | 2 / 2 |
-| Rakit & render | 2 | 0 / 2 |
+| Aset | 1 | 1 / 2 |
+| Rakit & render | 3 | 1 / 2 |
 | Tayang | 68 | - |
 | Evaluasi | 0 | - |
 
@@ -59,13 +59,13 @@ Diperbarui: 2026-12-26, 107 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| narasi-oetari-part-1 | Cerita Soekarno | Narasi, pencerita, Part 1 dari 2 | Sejarah | - | - | - |
 | narasi-semar-mbangun-kahyangan | Semar Membangun Kahyangan | Narasi | Legenda, Mitos | - | - | - |
 
 ### Rakit & render
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-oetari-part-1 | Cerita Soekarno | Narasi, pencerita, Part 1 dari 2 | Sejarah | 2026-12-26 | - | - |
 | gabungan-narasi-inggit-garnasih | Kuantar ke Gerbang: Inggit Garnasih (seri lengkap) | Gabungan | Gabungan, 3 bagian | 2026-12-16 | - | - |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
 

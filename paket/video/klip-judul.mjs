@@ -27,7 +27,8 @@ export function renggangkanKlipPertama(data, akar, info = () => {}) {
   if (!(mtime(tujuan) > mtime(sumber) && durasi(tujuan) >= butuh - 0.1)) {
     fs.mkdirSync(path.dirname(tujuan), { recursive: true });
     info(`klip adegan ${a.nomor} direnggangkan ${detik.toFixed(1)} → ${butuh.toFixed(1)} dtk untuk kartu judul.`);
-    const r = ffmpeg(['-hide_banner', '-y', '-i', sumber, '-an', '-vf', `setpts=${(butuh / detik).toFixed(4)}*PTS,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1`, '-c:v', 'libx264', '-crf', '17', '-pix_fmt', 'yuv420p', tujuan]);
+    // minterpolate membuang beberapa frame di ujung klip; tanpa cadangan hasilnya kurang dari `butuh` dan direnggangkan ulang di setiap render dan Studio.
+    const r = ffmpeg(['-hide_banner', '-y', '-i', sumber, '-an', '-vf', `setpts=${((butuh + 0.4) / detik).toFixed(4)}*PTS,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1`, '-c:v', 'libx264', '-crf', '17', '-pix_fmt', 'yuv420p', tujuan]);
     if (r.kode !== 0) throw new Error(`Merenggangkan klip adegan ${a.nomor} gagal:\n${r.stderr.slice(-800)}`);
   }
   data.aset.ilustrasi[a.nomor] = rel;

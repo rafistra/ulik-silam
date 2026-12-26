@@ -3,11 +3,244 @@
     "keterangan": "Menurut otobiografi Soekarno, 1965"
   },
   "SETELAN_SFX": {
+    "1": {
+      "volume": 1
+    },
+    "2": {
+      "volume": 1
+    },
     "3": {
       "volume": 1
     },
-    "11": {
+    "4": {
+      "volume": 1,
+      "ulang": false
+    },
+    "5": {
+      "volume": 0.8
+    },
+    "6": {
+      "detik": 0.9,
+      "volume": 0.7,
+      "ulang": false
+    },
+    "7": {
+      "volume": 0.6
+    },
+    "8": {
+      "detik": 4.6,
       "volume": 1
+    },
+    "9": {
+      "volume": 0.9,
+      "ulang": true
+    },
+    "10": {
+      "volume": 0.35
+    },
+    "11": {
+      "volume": 1,
+      "ulang": false
+    },
+    "12": {
+      "volume": 0.5
+    }
+  },
+  "EFEK_ADEGAN": {
+    "1": [
+      {
+        "efek": "debu-cahaya",
+        "x": 20,
+        "y": 38,
+        "lebar": 40,
+        "tinggi": 45,
+        "kuat": 0.45
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "2": [
+      {
+        "efek": "debu-cahaya",
+        "x": 35,
+        "y": 38,
+        "lebar": 60,
+        "tinggi": 45,
+        "kuat": 0.5
+      }
+    ],
+    "3": [
+      {
+        "efek": "kedip-pelita",
+        "x": 50,
+        "y": 19,
+        "kuat": 0.35
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "4": [
+      {
+        "efek": "kedip-pelita",
+        "x": 13,
+        "y": 39,
+        "kuat": 0.45
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "5": [
+      {
+        "efek": "debu-cahaya",
+        "x": 68,
+        "y": 42,
+        "lebar": 50,
+        "tinggi": 45,
+        "kuat": 0.7
+      }
+    ],
+    "6": [
+      {
+        "efek": "debu-cahaya",
+        "x": 75,
+        "y": 35,
+        "lebar": 45,
+        "tinggi": 45,
+        "kuat": 0.5
+      }
+    ],
+    "7": [
+      {
+        "efek": "kedip-pelita",
+        "x": 76,
+        "y": 68,
+        "kuat": 0.9
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "8": [
+      {
+        "efek": "kedip-pelita",
+        "x": 50,
+        "y": 22,
+        "kuat": 0.45
+      }
+    ],
+    "9": [
+      {
+        "efek": "kedip-pelita",
+        "x": 31,
+        "y": 42,
+        "kuat": 0.4
+      },
+      {
+        "efek": "kabut",
+        "y": 70,
+        "tinggi": 20,
+        "kuat": 0.4
+      }
+    ],
+    "10": [
+      {
+        "efek": "debu-cahaya",
+        "x": 70,
+        "y": 38,
+        "lebar": 45,
+        "tinggi": 40,
+        "kuat": 0.6
+      }
+    ],
+    "11": [
+      {
+        "efek": "kedip-pelita",
+        "x": 76,
+        "y": 15,
+        "kuat": 0.3
+      },
+      {
+        "efek": "kabut",
+        "y": 46,
+        "tinggi": 18,
+        "kuat": 0.3
+      }
+    ],
+    "12": [
+      {
+        "efek": "kedip-pelita",
+        "x": 71,
+        "y": 45,
+        "kuat": 0.45
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.5
+      }
+    ],
+    "13": [
+      {
+        "efek": "debu-cahaya",
+        "x": 25,
+        "y": 48,
+        "lebar": 40,
+        "tinggi": 45,
+        "kuat": 0.4
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "14": [
+      {
+        "efek": "debu-cahaya",
+        "x": 42,
+        "y": 40,
+        "lebar": 40,
+        "tinggi": 40,
+        "kuat": 0.3
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.7
+      }
+    ],
+    "15": [
+      {
+        "efek": "debu-cahaya",
+        "x": 68,
+        "y": 38,
+        "lebar": 45,
+        "tinggi": 40,
+        "kuat": 0.45
+      }
+    ]
+  },
+  "SETELAN_MUSIK": {
+    "1": {
+      "dariGabungan": 1.9
+    }
+  },
+  "SETELAN_ADEGAN": {
+    "7": {
+      "kenBurns": {
+        "skala": [
+          1.24,
+          1.28
+        ],
+        "geserY": [
+          -9.3,
+          -10.5
+        ]
+      }
     }
   }
 }

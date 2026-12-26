@@ -6,12 +6,14 @@ lapisan: ["Sejarah"]
 latar: "Surabaya dan Bandung, masa Hindia Belanda"
 seri: narasi-oetari
 part: 1
-tahap: Aset
+tahap: Rakit & render
 prioritas: null
 platform: ["TikTok","YouTube Shorts"]
 asal_ide: seri/narasi-oetari/SERI.md
-catatan: "Konsep v1 disetujui Rafi 26 Desember 2026. Lembar Soekarno dan Inggit 1920-an dipakai ulang dari seri Inggit Garnasih; narasi suara Citra selesai dan terpotong 26 Desember 2026 (perkiraan video 2:41); menunggu lembar baru, ilustrasi, musik, dan 9 SFX."
+catatan: "Render v1 selesai 26 Desember 2026 (2:41, klip adegan 1 dan 15 direnggangkan sepanjang adegannya, efek suasana di semua adegan). Menunggu Rafi menonton; motif mirip parang terlihat di adegan 1, 5, 6, 8, dan 15."
 versi_konsep: "v1, 2026-12-26"
 adegan: 15
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
+render: render/narasi-oetari-part-1-2026-12-26-v1.mp4
+tanggal_render: 2026-12-26
