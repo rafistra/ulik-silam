@@ -1,5 +1,13 @@
 {
   "KARTU_JUDUL": {
     "keterangan": "Menurut otobiografi Soekarno, 1965"
+  },
+  "SETELAN_SFX": {
+    "3": {
+      "volume": 1
+    },
+    "11": {
+      "volume": 1
+    }
   }
 }
