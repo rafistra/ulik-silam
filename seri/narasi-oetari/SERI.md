@@ -34,6 +34,18 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Brief dan aturan ser
 | 1: Oetari, Istri Pertama Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | produksi |
 | 2: Cerita Oetari | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Jabat tangan di Istana yang tak pernah terjadi | rencana |
 
+## Judul sampul
+
+Disetujui Rafi 26 Desember 2026. Judul Part 2 dan gabungan boleh ditinjau lagi sesudah naskah Part 2 ada.
+
+| Video | Judul sampul | Baris kecil | Gambar |
+| --- | --- | --- | --- |
+| Part 1 | Sebelum Inggit, Ada Oetari | Kisah istri pertama Soekarno | Adegan 12 (lorong) |
+| Part 2 | Oetari Punya Cerita Sendiri | Istri pertama Soekarno menuturkan versinya | Usulan: wajah Oetari terlihat jelas |
+| Gabungan | Satu Pernikahan, Dua Cerita | Kisah Oetari, istri pertama Soekarno | Belum dipilih |
+
+Judul di dalam video Part 1 tetap "Oetari, Istri Pertama Soekarno". Di video gabungan, judul sampul juga tampil di kartu judul.
+
 ## Bahan Part 2
 
 Sumber utama: "Eyang Buyut, Isteri Pertama Bung Karno", Harian Surabaya Buana, 2 Februari 1986, diketik ulang di blog Santi J. N., "Kisah Oetari", 22 Desember 2013 ([salinan archive.org](https://web.archive.org/web/20170326162825/http://www.santijehannanda.com/2013/12/22/kisah-oetari)). Koran aslinya belum dilihat dan ketikannya memuat salah tulis (usia Oetari saat menikah tertulis "1 tahun").
