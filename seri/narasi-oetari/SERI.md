@@ -24,6 +24,7 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Brief dan aturan ser
 3. Part 2 dibuka di 1986, lalu mundur ke 1921 dengan teks layar tempat dan tahun. Waktu hanya mundur satu kali.
 4. Hanya perceraian yang diceritakan dua kali. Lamaran, dasi, korek api, dan kawin gantung tidak diulang di Part 2.
 5. Narator Part 2 menyebut terang bahwa kedua versi berbeda dan tidak bisa dipastikan mana yang benar.
+6. Cerita dituturkan seolah sedang terjadi (permintaan Rafi, 26 Desember 2026): tanpa "katanya", "kenangnya", atau "menurut Soekarno" di tengah cerita. Penanda bahwa itu versi seseorang ada di teks layar adegan 1, kartu judul beserta keterangannya, dan kalimat penutup. Hal yang dibantah versi lain ditulis sebagai pandangan tokohnya ("di mata Soekarno ...").
 
 ## Peta seri
 
