@@ -19,20 +19,21 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Brief dan aturan ser
 
 ## Aturan agar video gabungan tidak membingungkan
 
-1. Judul Part berfokus ke Oetari (permintaan Rafi, 26 Desember 2026). Part 1 berjudul "Oetari, Istri Pertama Soekarno"; penceritanya ditandai lewat keterangan kartu judul ("Menurut otobiografi Soekarno, 1965"). Judul Part 2 masih "Cerita Oetari" sampai diputuskan di brief-nya. Video tidak memuat tulisan "Part n" maupun "Bersambung"; Rafi menanyakan minat penonton pada Part 2 lewat komentar sebelum memutuskan lanjut.
+1. Judul Part berfokus ke Oetari (permintaan Rafi, 26 Desember 2026). Part 1 berjudul "Oetari, Istri Pertama Soekarno"; penceritanya ditandai lewat keterangan kartu judul ("Menurut otobiografi Soekarno, 1965"). Part 2 berjudul "Oetari Punya Cerita Sendiri" dengan keterangan "Menurut wawancara Oetari, 1986". Video tidak memuat tulisan "Part n" maupun "Bersambung"; Rafi menanyakan minat penonton pada Part 2 lewat komentar sebelum memutuskan lanjut.
 2. Akhir Part 1 menjadi jembatan ("Tetapi Oetari punya ceritanya sendiri") tanpa menyebut "part berikutnya", jadi tetap pas saat ditonton terpisah maupun digabung.
 3. Part 2 dibuka di 1986, lalu mundur ke 1921 dengan teks layar tempat dan tahun. Waktu hanya mundur satu kali.
 4. Hanya perceraian yang diceritakan dua kali. Lamaran, dasi, korek api, dan kawin gantung tidak diulang di Part 2.
 5. Narator Part 2 menyebut terang bahwa kedua versi berbeda dan tidak bisa dipastikan mana yang benar.
 6. Cerita dituturkan seolah sedang terjadi (permintaan Rafi, 26 Desember 2026): tanpa "katanya", "kenangnya", atau "menurut Soekarno" di tengah cerita. Penanda bahwa itu versi seseorang ada di keterangan kartu judul dan kalimat penutup. Hal yang dibantah versi lain ditulis sebagai pandangan tokohnya ("di mata Soekarno ...").
 7. Wajah Oetari tidak pernah terlihat di Part 1 (selalu dari belakang, dari jauh, atau sebagai bayangan) dan baru muncul di Part 2, saat ia menuturkan ceritanya sendiri. Lembar karakter Part 1 dipakai ulang di Part 2; Oetari di Part 2 perlu lembar baru dengan wajah rekaan.
+8. Poros Part 2 adalah pesan yang tidak dijalankan pemberinya (permintaan Rafi, 27 Desember 2026: lebih dramatis, Oetari dikhianati). Narator tidak mengucapkan kata "dikhianati". Sigit disebut "teman kos" Soekarno, dan namanya baru muncul saat menikah dengan Oetari.
 
 ## Peta seri
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
 | 1: Oetari, Istri Pertama Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | tayang 2026-12-26 |
-| 2: Cerita Oetari | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Jabat tangan di Istana yang tak pernah terjadi | rencana, menunggu tanggapan penonton Part 1 |
+| 2: Oetari Punya Cerita Sendiri | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Oetari, seperti Inggit kelak, memilih mengalah daripada berbagi suami | konsep |
 
 ## Judul sampul
 
