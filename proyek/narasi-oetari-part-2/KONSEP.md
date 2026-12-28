@@ -20,7 +20,7 @@
 | Sudut cerita | Versi Oetari (wawancara koran, 1986). Porosnya pesan yang tidak dijalankan oleh pemberinya. Rasa dikhianati muncul dari susunan fakta; kata "dikhianati" tidak diucapkan narator karena tidak ada di sumber |
 | Hindari | Angka usia Oetari saat menikah, sebutan "janda perawan", menjelekkan Inggit, memenangkan satu versi, "katanya/kenangnya" di tengah cerita, tulisan "Part 2", tangis atau pertengkaran karangan |
 | Asumsi | Wajah Oetari mengikuti dua foto dari Rafi (28 Desember 2026); keduanya hanya acuan dan tidak ditampilkan; voice sama dengan Part 1 (Citra); kolom Waktu dihitung dengan kecepatan suara Citra yang terukur (±114 kata per menit), perkiraan 2:45 sampai 2:50 termasuk kedua kartu |
-| Versi | v2, 2026-12-28 |
+| Versi | v3, 2026-12-28 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -88,7 +88,7 @@ Soekarno, a Javanese man in his mid-thirties to early forties in 1934–1942, a 
 ### Figuran
 
 - **Sigit** hanya terlihat wajahnya di adegan 11, jadi tanpa lembar. Di adegan 4, 12, dan 13 ia dari belakang: ramping, jas cokelat polos dan ikat kepala batik (jas gelap dan peci pada 1960-an).
-- **Haji Sanusi** di adegan 5 memakai deskripsi yang sama dengan Part 1 adegan 9; di adegan 6 ia tidur membelakangi pintu.
+- **Haji Sanusi** di adegan 5 memakai deskripsi yang sama dengan Part 1 adegan 9; di adegan 6 ia tidak ditampilkan (permintaan Rafi); tidurnya cukup disebut narator.
 - Pelajar kos dan tamu lelaki memakai ikat kepala batik dan jas tutup, bukan setelan putih milik Soekarno.
 - Soekarno pada 1960-an (adegan 8 dan 13) hanya tangan atau punggung, tanpa wajah.
 - Setiap prompt berfiguran memuat kalimat pembeda atau batas jumlah orang.
@@ -133,7 +133,7 @@ Kartu judul 2 detik tampil sesudah adegan 1, dan kartu Ulikan 3,5 detik sesudah 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
 | 5 | 0:47–0:57 | B. Lebar, sedikit dari atas; halaman depan rumah Haji Sanusi di Bandung, awal 1920-an, pagi berkabut; Oetari berjalan masuk membawa buntalan, terlihat dari belakang; langkahnya ragu, bahunya merapat; Soekarno berjalan di depannya, Haji Sanusi membuka pagar, dan Inggit berdiri di beranda dengan tangan terulur menyambut; atap genteng, beranda rendah, pagar bambu, buntalan kain polos; latar depan daun dan pagar, tengah Oetari, belakang rumah dan Inggit, cahaya pagi pucat dari kiri, kabut tipis di atas halaman | [calm] Kemudian Oetari sempat diajak tinggal di Bandung, di rumah Haji Sanusi... dan istrinya, Inggit Garnasih. | Bandung | Tenang; nama Inggit diberi jeda |
-| 6 | 0:57–1:06 | B. Sedang-lebar dari dalam rumah yang gelap; beranda rumah Haji Sanusi di Bandung, awal 1920-an, larut malam; Soekarno dan Inggit duduk berhadapan di dua kursi, Soekarno bercerita dengan tangan terangkat; Inggit menunduk tertawa sambil menutup mulut, Soekarno tersenyum lebar; di kamar sebelah kiri, Haji Sanusi berselimut dan tidur membelakangi pintu; meja kecil, dua cangkir kopi, lampu minyak; latar depan ambang pintu yang gelap, tengah beranda yang terang, belakang malam berkabut, cahaya kuning satu lampu minyak, asap lampu meliuk | [tense] Malam-malam, saat Haji Sanusi sudah tidur... [whispers] Soekarno dan Inggit masih bergurau di beranda, sampai larut. | - | Dibisikkan; jeda sesudah "di beranda" |
+| 6 | 0:57–1:06 | B. Sedang-lebar dari dalam ruang depan yang gelap dan kosong; beranda rumah Haji Sanusi di Bandung, awal 1920-an, larut malam; Soekarno dan Inggit duduk berhadapan di dua kursi, Soekarno bercerita dengan tangan terangkat; Inggit menunduk tertawa sambil menutup mulut, Soekarno tersenyum lebar; tidak ada orang lain; meja kecil, dua cangkir kopi, lampu minyak; latar depan ambang pintu dan lantai papan yang gelap, tengah beranda yang terang, belakang malam berkabut, cahaya kuning satu lampu minyak, asap lampu meliuk | [tense] Malam-malam, saat Haji Sanusi sudah tidur... [whispers] Soekarno dan Inggit masih bergurau di beranda, sampai larut. | - | Dibisikkan; jeda sesudah "di beranda" |
 | 7 | 1:06–1:12 | B. Close-up sedang dari samping; lorong rumah Haji Sanusi di Bandung, awal 1920-an, larut malam; Oetari muda berdiri di balik pintu yang terbuka sedikit, wajahnya separuh terang; alisnya bertaut, bibirnya terkatup, matanya turun dari celah pintu ke lantai; di luar celah, dua sosok kabur duduk di beranda; pintu kayu, dinding kapur, ujung selendang yang digenggam; latar depan tepi pintu, tengah wajah Oetari, belakang lorong gelap, segaris cahaya kuning dari celah pintu jatuh di wajahnya, ujung selendang bergerak kena angin malam | [serious] Oetari berkali-kali melihat keakraban mereka... [sad] dan hatinya gundah. | - | Sendu, tanpa isak |
 | 8 | 1:12–1:23 | B. Close-up dari atas miring; meja kerja Soekarno di Istana, awal 1960-an, malam; tangan Soekarno berhenti di atas tumpukan kertas ketikan, wajahnya tidak terlihat; jari-jarinya diam seolah menimbang sebuah pengakuan; seorang penulis perempuan di seberang meja hanya terlihat tangan dan penanya; kertas ketikan dengan guratan tak terbaca, kacamata berbingkai gelap, cangkir kopi, lampu meja kuningan; latar depan kertas dan kacamata, tengah tangan Soekarno, belakang tangan sang penulis dalam bayang, cahaya hangat lampu meja dari kanan, uap kopi naik | [serious] Kelak, Soekarno mengakui: cintanya kepada Inggit tumbuh... saat Soekarno masih suami Oetari. [curious] Tetapi menurut Soekarno, Oetari tidak cemburu. | - | Datar seperti membaca pengakuan; heran di "tidak cemburu" |
 
@@ -358,9 +358,9 @@ Aspect ratio: 9:16
 ```
 Same character as the Soekarno (1920-an) reference image.
 Same character as the Inggit Garnasih (1920-an) reference image.
-Medium-wide shot from inside a dark house looking out to its front veranda, in Bandung in the early 1920s, very late at night. Foreground: the black edge of a doorway and, in a dim side room, an elderly grey-haired man asleep under a striped blanket, his back turned. Middle ground: on the lamplit veranda Soekarno, bareheaded in a white shirt without a jacket, sits in a wooden chair telling a story, one hand raised in mid-gesture, eyebrows up, smiling broadly, eyes on his listener; across a small table, in a separate chair, Inggit Garnasih laughs with her head lowered and the back of one hand held in front of her mouth. Two coffee cups and one oil lamp with a glass chimney stand on the table between them. Background: a misty dark yard. Only these three adults appear. The single oil lamp gives warm yellow light that stops at the doorway; thin lamp smoke curls upward.
+Medium-wide shot from inside a dark house looking out to its front veranda, in Bandung in the early 1920s, very late at night. Foreground: the dark wooden frame of an open doorway and the bare, empty floorboards of the unlit front room, with a narrow strip of lamplight reaching across them. Middle ground: on the lamplit veranda Soekarno, bareheaded in a white shirt without a jacket, sits in a wooden chair telling a story, one hand raised in mid-gesture, eyebrows up, smiling broadly, eyes on his listener; across a small table, in a separate chair, Inggit Garnasih laughs with her head lowered and the back of one hand held in front of her mouth. Two coffee cups and one oil lamp with a glass chimney stand on the table between them. Background: a misty dark yard. Only these two adults appear; the dark room is empty. The single oil lamp gives warm yellow light that fades just inside the doorway; thin lamp smoke curls upward.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of near-black brown, deep blue-grey night and one pool of lamp yellow, historically accurate boarding house in Bandung in the early 1920s.
-Avoid touching or embracing, electric light, alcohol bottles, characters looking at the camera, children, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid a third person, a sleeping figure, a bed, touching or embracing, electric light, alcohol bottles, characters looking at the camera, children, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -369,7 +369,7 @@ Aspect ratio: 9:16
 **Gerak klip adegan 6:** Suasana: tawa di beranda yang terang, dilihat dari rumah yang gelap. Durasi: adegan ±9,5 dtk, klip 8 dtk; frame terakhir ditahan ±1,5 dtk.
 
 ```
-The oil lamp flame wavers and thin smoke curls upward; the man's raised hand moves a little as he talks and the woman's shoulders shake gently with quiet laughter, while the blanket of the sleeping man rises and falls. Static camera with a very slight push-in toward the veranda.
+The oil lamp flame wavers and thin smoke curls upward; the man's raised hand moves a little as he talks and the woman's shoulders shake gently with quiet laughter. Static camera with a very slight push-in toward the veranda.
 An 8-second clip: slow, continuous motion, with the key movement in the first 2 to 3 seconds and no sudden stop at the end.
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
@@ -777,7 +777,7 @@ Foto rujukan yang dilihat hitam-putih atau dari masa lain, jadi warna busana ber
 | 4 | Papan dakon | Papan kayu dua baris lubang, biji asam | Bentuk perahu | Papan mancala, Tropenmuseum 45-318, sebelum 1916 (A), dilihat langsung | Terverifikasi (bendanya); mereka bermain dakon Rekaan |
 | 5 | Kedatangan di Bandung | Inggit menyambut, Haji Sanusi membuka pagar | Pagi berkabut | Adams hlm. 52 (A): Sanusi dan Inggit menerima Soekarno di rumah itu | Tafsir; penyambutan Oetari Rekaan |
 | 5, 6, 7 | Rumah Haji Sanusi | Dinding kapur, atap genteng, beranda, lampu minyak | Sama dengan Part 1 | Foto rumah haji di Sindanglaya, Tropenmuseum 10001237 (A) | Tafsir |
-| 6 | Malam di beranda | Soekarno dan Inggit bergurau, Sanusi tidur | Meja di antara mereka, tanpa sentuhan | Buana/blog (A lewat blog) | 1 sumber; kopi dan gerak tangan Rekaan |
+| 6 | Malam di beranda | Soekarno dan Inggit bergurau | Meja di antara mereka, tanpa sentuhan; Haji Sanusi tidak digambar | Buana/blog (A lewat blog) | 1 sumber; kopi dan gerak tangan Rekaan |
 | 7 | Oetari di lorong | Melihat dari celah pintu | Tanpa tangis | Buana/blog: sering mendapati keduanya; tempat ia berdiri tidak disebut | Tafsir; lorong Rekaan |
 | 8 | Penulisan otobiografi | Tangan Soekarno dan tangan Cindy Adams | Kertas ketikan, kacamata berbingkai | Adams, pengantar (A): bertemu di Jakarta pada 1961 dan menulis bersama; Soekarno menyebut kacamatanya sendiri | Tafsir; ruang dan meja Rekaan |
 | 8, 13 | Soekarno 1960-an | Seragam kelabu pucat dan peci | Hanya tangan atau punggung | Foto berwarna 24 April 1961, Robert Knudsen, Gedung Putih (A), dilihat langsung | Terverifikasi (jenis busana); dipakai pada upacara itu Tafsir |
@@ -811,6 +811,7 @@ Foto rujukan yang dilihat hitam-putih atau dari masa lain, jadi warna busana ber
 | Versi | Tanggal | Perubahan | Dampak ke produksi |
 | --- | --- | --- | --- |
 | v2 | 2026-12-28 | Wajah Oetari mengikuti dua foto dari Rafi: Oetari tua kini berkacamata, berdahi tinggi, berambut gelap beruban, berkebaya bermotif; dinding beranda 1986 dari batu | Belum ada gambar yang dibuat; pakai prompt baru untuk 2 lembar dan adegan 1, 13, dan 15 |
+| v3 | 2026-12-28 | Haji Sanusi tidak ditampilkan di adegan 6; narasinya tetap | Ilustrasi adegan 6 disunting atau dibuat ulang; prompt gerak klip adegan 6 berubah |
 
 ## Sumber
 
