@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | Oetari Punya Cerita Sendiri |
 | Slug | narasi-oetari-part-2 |
-| Durasi | 2:40 maksimum, target ±2:30 |
+| Durasi | 2:50 maksimum, target ±2:45 (usulan Tahap 2B, sama dengan Part 1; semula 2:40) |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
@@ -19,7 +19,7 @@
 | Premis | Soekarno berpesan agar istrinya tidak terlalu akrab dengan seorang pemuda, lalu ia sendiri jatuh cinta kepada istri orang; dituturkan menurut cerita Oetari. |
 | Sudut cerita | Versi Oetari (wawancara koran, 1986). Porosnya pesan yang tidak dijalankan oleh pemberinya. Rasa dikhianati muncul dari susunan fakta; kata "dikhianati" tidak diucapkan narator karena tidak ada di sumber |
 | Hindari | Angka usia Oetari saat menikah, sebutan "janda perawan", menjelekkan Inggit, memenangkan satu versi, "katanya/kenangnya" di tengah cerita, tulisan "Part 2", tangis atau pertengkaran karangan |
-| Asumsi | Wajah Oetari rekaan karena foto berizin jelas belum ditemukan; voice sama dengan Part 1 (Citra); durasi naik ±10 dtk dari brief |
+| Asumsi | Wajah Oetari rekaan karena foto berizin jelas belum ditemukan; voice sama dengan Part 1 (Citra); kolom Waktu dihitung dengan kecepatan suara Citra yang terukur (±114 kata per menit), perkiraan 2:45 sampai 2:50 termasuk kedua kartu |
 | Versi | v0.2, 2026-12-28 (naskah disetujui; Tahap 2B menunggu persetujuan Rafi) |
 
 ## Gaya visual dan konsistensi tokoh
@@ -104,11 +104,11 @@ Aspect ratio: 9:16
 
 | Babak | Fungsi dramatis | Rentang kisah | Adegan | Waktu |
 | --- | --- | --- | --- | --- |
-| 1 Sebuah Pesan | Pembuka: pesan Soekarno dan ironinya, dituturkan di atas wajah Oetari tua | 1986 | 1 | 0:00–0:10 |
-| 2 Rumah di Surabaya | Latar: Oetari 1986, lalu mundur satu kali; nikah gantung, cemburu, dan pesan | 1986, lalu ±1921 | 2–4 | 0:10–0:41 |
-| 3 Beranda di Bandung | Ketegangan: malam di beranda, gundah, dan pengakuan Soekarno | ±1921–1922 | 5–8 | 0:41–1:12 |
-| 4 Aduan Oetari | Puncak: Oetari mengadu, ayahnya mengakhiri pernikahan | ±1922–1923 | 9–10 | 1:12–1:28 |
-| 5 Lebih Baik Mengalah | Balikan dan akhir: Sigit, pelukan, Istana, dua versi, kutipan penutup | 1924–1986 | 11–15 | 1:28–2:22 |
+| 1 Sebuah Pesan | Pembuka: pesan Soekarno dan ironinya, dituturkan di atas wajah Oetari tua | 1986 | 1 | 0:00–0:12 |
+| 2 Rumah di Surabaya | Latar: Oetari 1986, lalu mundur satu kali; nikah gantung, cemburu, dan pesan | 1986, lalu ±1921 | 2–4 | 0:12–0:47 |
+| 3 Beranda di Bandung | Ketegangan: malam di beranda, gundah, dan pengakuan Soekarno | ±1921–1922 | 5–8 | 0:47–1:23 |
+| 4 Aduan Oetari | Puncak: Oetari mengadu, ayahnya mengakhiri pernikahan | ±1922–1923 | 9–10 | 1:23–1:40 |
+| 5 Lebih Baik Mengalah | Balikan dan akhir: Sigit, pelukan, Istana, dua versi, kutipan penutup | 1924–1986 | 11–15 | 1:40–2:43 |
 
 Kartu judul 2 detik tampil sesudah adegan 1, dan kartu Ulikan 3,5 detik sesudah adegan 15. Kolom Waktu belum memuat keduanya. Wajah Oetari terlihat di adegan 1, 3, 7, 9, 11, 13, dan 15 (7 dari 15).
 
@@ -118,41 +118,41 @@ Kartu judul 2 detik tampil sesudah adegan 1, dan kartu Ulikan 3,5 detik sesudah 
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0:00–0:10 | B. Close-up sedang tiga perempat, setinggi mata; beranda rumah di Surabaya, 1986, sore teduh; Oetari yang sudah tua duduk dan baru mengangkat wajah, menatap ke luar beranda; matanya jernih, alisnya sedikit terangkat, bibirnya baru akan bicara; seorang wartawan di latar depan hanya terlihat bahu dan buku catatannya; kebaya katun polos, rambut putih disanggul, kursi kayu, dan perekam kaset kecil di meja; latar depan bahu wartawan yang kabur, tengah wajah Oetari, belakang dinding beranda dan bayang daun, cahaya sore dari kiri, tirai jendela bergerak pelan | [calm] Soekarno berpesan kepada istrinya... jangan terlalu akrab dengan seorang pemuda. [tense] Lalu Soekarno sendiri jatuh cinta... kepada istri orang. | Surabaya, 1986 | Seperti membuka rahasia; jeda sebelum "kepada istri orang" |
+| 1 | 0:00–0:12 | B. Close-up sedang tiga perempat, setinggi mata; beranda rumah di Surabaya, 1986, sore teduh; Oetari yang sudah tua duduk dan baru mengangkat wajah, menatap ke luar beranda; matanya jernih, alisnya sedikit terangkat, bibirnya baru akan bicara; seorang wartawan di latar depan hanya terlihat bahu dan buku catatannya; kebaya katun polos, rambut putih disanggul, kursi kayu, dan perekam kaset kecil di meja; latar depan bahu wartawan yang kabur, tengah wajah Oetari, belakang dinding beranda dan bayang daun, cahaya sore dari kiri, tirai jendela bergerak pelan | [calm] Soekarno berpesan kepada istrinya... jangan terlalu akrab dengan seorang pemuda. [tense] Lalu Soekarno sendiri jatuh cinta... kepada istri orang. | Surabaya, 1986 | Seperti membuka rahasia; jeda sebelum "kepada istri orang" |
 
 ### Babak 2: Rumah di Surabaya
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 2 | 0:10–0:19 | B. Sedang dari samping belakang, setinggi pinggang; ruang dalam rumah di Surabaya, 1986, sore; Oetari tua melangkah pelan sambil bertumpu pada dinding, wajahnya tidak terlihat; punggungnya agak membungkuk, langkahnya hati-hati tetapi tenang; tidak ada orang lain di ruangan; foto hitam-putih kecil seorang lelaki berpeci tergantung di dinding, kursi tamu kayu, ubin semen kelabu; latar depan sandaran kursi, tengah tangan keriput di dinding, belakang pintu terbuka yang terang, cahaya sore dari pintu, debu halus melayang di berkas cahaya | [calm] Istri Soekarno itu bernama Oetari. [calm] Kini, tahun 1986, kakinya tak lagi kuat... tetapi ceritanya masih jelas. | - | Hangat, tempo pelan |
-| 3 | 0:19–0:29 | B. Sedang-lebar, setinggi mata; ruang depan rumah Tjokroaminoto di Surabaya, sekitar 1921, sore; Oetari muda berdiri di ambang pintu dalam membawa nampan teh, wajahnya kini terlihat; matanya ingin tahu, senyumnya kecil dan polos; Soekarno berdiri di tengah ruangan berpidato dengan tangan terangkat, tiga pelajar duduk mendengarkan, seorang tertawa; kursi rotan, meja bundar, surat kabar, lampu listrik berkap; latar depan sandaran kursi rotan, tengah Oetari, belakang Soekarno dan para pelajar, cahaya sore hangat dari jendela kanan, uap teh naik | [calm] Semua bermula di rumah ayah Oetari, Tjokroaminoto, tempat Soekarno indekos. [serious] Saat dinikahkan gantung dengan Soekarno, Oetari belum paham betul artinya. | Surabaya, sekitar 1921 | "Belum paham betul artinya" berat dan jelas |
-| 4 | 0:29–0:41 | B. Sedang, dari balik bahu Soekarno; ruang depan rumah Tjokroaminoto, sekitar 1921, petang; Soekarno berdiri dekat pintu dengan koper di kaki, terlihat dari samping, menatap ke arah dua orang di luar; rahangnya kaku, alisnya turun, jarinya menggenggam gagang koper; di bangku depan pintu, Oetari dan Sigit yang terlihat dari belakang duduk di dua ujung sambil tertawa; koper kulit, pintu kayu, dan papan dakon berisi biji asam; latar depan koper, tengah Soekarno, belakang gang yang terang, cahaya petang jingga dari luar, tirai tersibak | [serious] Soekarno cemburu pada teman kosnya, yang akrab dengan Oetari seperti saudara. [tense] Menjelang kuliah di Bandung, Soekarno berpesan... jangan terlalu akrab dengan pemuda itu. | - | Tegang tertahan; pesan dibaca pelan |
+| 2 | 0:12–0:22 | B. Sedang dari samping belakang, setinggi pinggang; ruang dalam rumah di Surabaya, 1986, sore; Oetari tua melangkah pelan sambil bertumpu pada dinding, wajahnya tidak terlihat; punggungnya agak membungkuk, langkahnya hati-hati tetapi tenang; tidak ada orang lain di ruangan; foto hitam-putih kecil seorang lelaki berpeci tergantung di dinding, kursi tamu kayu, ubin semen kelabu; latar depan sandaran kursi, tengah tangan keriput di dinding, belakang pintu terbuka yang terang, cahaya sore dari pintu, debu halus melayang di berkas cahaya | [calm] Istri Soekarno itu bernama Oetari. [calm] Kini, tahun 1986, kakinya tak lagi kuat... tetapi ceritanya masih jelas. | - | Hangat, tempo pelan |
+| 3 | 0:22–0:33 | B. Sedang-lebar, setinggi mata; ruang depan rumah Tjokroaminoto di Surabaya, sekitar 1921, sore; Oetari muda berdiri di ambang pintu dalam membawa nampan teh, wajahnya kini terlihat; matanya ingin tahu, senyumnya kecil dan polos; Soekarno berdiri di tengah ruangan berpidato dengan tangan terangkat, tiga pelajar duduk mendengarkan, seorang tertawa; kursi rotan, meja bundar, surat kabar, lampu listrik berkap; latar depan sandaran kursi rotan, tengah Oetari, belakang Soekarno dan para pelajar, cahaya sore hangat dari jendela kanan, uap teh naik | [calm] Semua bermula di rumah ayah Oetari, Tjokroaminoto, tempat Soekarno indekos. [serious] Saat dinikahkan gantung dengan Soekarno, Oetari belum paham betul artinya. | Surabaya, sekitar 1921 | "Belum paham betul artinya" berat dan jelas |
+| 4 | 0:33–0:47 | B. Sedang, dari balik bahu Soekarno; ruang depan rumah Tjokroaminoto, sekitar 1921, petang; Soekarno berdiri dekat pintu dengan koper di kaki, terlihat dari samping, menatap ke arah dua orang di luar; rahangnya kaku, alisnya turun, jarinya menggenggam gagang koper; di bangku depan pintu, Oetari dan Sigit yang terlihat dari belakang duduk di dua ujung sambil tertawa; koper kulit, pintu kayu, dan papan dakon berisi biji asam; latar depan koper, tengah Soekarno, belakang gang yang terang, cahaya petang jingga dari luar, tirai tersibak | [serious] Soekarno cemburu pada teman kosnya, yang akrab dengan Oetari seperti saudara. [tense] Menjelang kuliah di Bandung, Soekarno berpesan... jangan terlalu akrab dengan pemuda itu. | - | Tegang tertahan; pesan dibaca pelan |
 
 ### Babak 3: Beranda di Bandung
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 5 | 0:41–0:49 | B. Lebar, sedikit dari atas; halaman depan rumah Haji Sanusi di Bandung, awal 1920-an, pagi berkabut; Oetari berjalan masuk membawa buntalan, terlihat dari belakang; langkahnya ragu, bahunya merapat; Soekarno berjalan di depannya, Haji Sanusi membuka pagar, dan Inggit berdiri di beranda dengan tangan terulur menyambut; atap genteng, beranda rendah, pagar bambu, buntalan kain polos; latar depan daun dan pagar, tengah Oetari, belakang rumah dan Inggit, cahaya pagi pucat dari kiri, kabut tipis di atas halaman | [calm] Kemudian Oetari sempat diajak tinggal di Bandung, di rumah Haji Sanusi... dan istrinya, Inggit Garnasih. | Bandung | Tenang; nama Inggit diberi jeda |
-| 6 | 0:49–0:58 | B. Sedang-lebar dari dalam rumah yang gelap; beranda rumah Haji Sanusi di Bandung, awal 1920-an, larut malam; Soekarno dan Inggit duduk berhadapan di dua kursi, Soekarno bercerita dengan tangan terangkat; Inggit menunduk tertawa sambil menutup mulut, Soekarno tersenyum lebar; di kamar sebelah kiri, Haji Sanusi berselimut dan tidur membelakangi pintu; meja kecil, dua cangkir kopi, lampu minyak; latar depan ambang pintu yang gelap, tengah beranda yang terang, belakang malam berkabut, cahaya kuning satu lampu minyak, asap lampu meliuk | [tense] Malam-malam, saat Haji Sanusi sudah tidur... [whispers] Soekarno dan Inggit masih bergurau di beranda, sampai larut. | - | Dibisikkan; jeda sesudah "di beranda" |
-| 7 | 0:58–1:03 | B. Close-up sedang dari samping; lorong rumah Haji Sanusi di Bandung, awal 1920-an, larut malam; Oetari muda berdiri di balik pintu yang terbuka sedikit, wajahnya separuh terang; alisnya bertaut, bibirnya terkatup, matanya turun dari celah pintu ke lantai; di luar celah, dua sosok kabur duduk di beranda; pintu kayu, dinding kapur, ujung selendang yang digenggam; latar depan tepi pintu, tengah wajah Oetari, belakang lorong gelap, segaris cahaya kuning dari celah pintu jatuh di wajahnya, ujung selendang bergerak kena angin malam | [serious] Oetari berkali-kali melihat keakraban mereka... [sad] dan hatinya gundah. | - | Sendu, tanpa isak |
-| 8 | 1:03–1:12 | B. Close-up dari atas miring; meja kerja Soekarno di Istana, awal 1960-an, malam; tangan Soekarno berhenti di atas tumpukan kertas ketikan, wajahnya tidak terlihat; jari-jarinya diam seolah menimbang sebuah pengakuan; seorang penulis perempuan di seberang meja hanya terlihat tangan dan penanya; kertas ketikan dengan guratan tak terbaca, kacamata berbingkai gelap, cangkir kopi, lampu meja kuningan; latar depan kertas dan kacamata, tengah tangan Soekarno, belakang tangan sang penulis dalam bayang, cahaya hangat lampu meja dari kanan, uap kopi naik | [serious] Kelak, Soekarno mengakui: cintanya kepada Inggit tumbuh... saat Soekarno masih suami Oetari. [curious] Tetapi menurut Soekarno, Oetari tidak cemburu. | - | Datar seperti membaca pengakuan; heran di "tidak cemburu" |
+| 5 | 0:47–0:57 | B. Lebar, sedikit dari atas; halaman depan rumah Haji Sanusi di Bandung, awal 1920-an, pagi berkabut; Oetari berjalan masuk membawa buntalan, terlihat dari belakang; langkahnya ragu, bahunya merapat; Soekarno berjalan di depannya, Haji Sanusi membuka pagar, dan Inggit berdiri di beranda dengan tangan terulur menyambut; atap genteng, beranda rendah, pagar bambu, buntalan kain polos; latar depan daun dan pagar, tengah Oetari, belakang rumah dan Inggit, cahaya pagi pucat dari kiri, kabut tipis di atas halaman | [calm] Kemudian Oetari sempat diajak tinggal di Bandung, di rumah Haji Sanusi... dan istrinya, Inggit Garnasih. | Bandung | Tenang; nama Inggit diberi jeda |
+| 6 | 0:57–1:06 | B. Sedang-lebar dari dalam rumah yang gelap; beranda rumah Haji Sanusi di Bandung, awal 1920-an, larut malam; Soekarno dan Inggit duduk berhadapan di dua kursi, Soekarno bercerita dengan tangan terangkat; Inggit menunduk tertawa sambil menutup mulut, Soekarno tersenyum lebar; di kamar sebelah kiri, Haji Sanusi berselimut dan tidur membelakangi pintu; meja kecil, dua cangkir kopi, lampu minyak; latar depan ambang pintu yang gelap, tengah beranda yang terang, belakang malam berkabut, cahaya kuning satu lampu minyak, asap lampu meliuk | [tense] Malam-malam, saat Haji Sanusi sudah tidur... [whispers] Soekarno dan Inggit masih bergurau di beranda, sampai larut. | - | Dibisikkan; jeda sesudah "di beranda" |
+| 7 | 1:06–1:12 | B. Close-up sedang dari samping; lorong rumah Haji Sanusi di Bandung, awal 1920-an, larut malam; Oetari muda berdiri di balik pintu yang terbuka sedikit, wajahnya separuh terang; alisnya bertaut, bibirnya terkatup, matanya turun dari celah pintu ke lantai; di luar celah, dua sosok kabur duduk di beranda; pintu kayu, dinding kapur, ujung selendang yang digenggam; latar depan tepi pintu, tengah wajah Oetari, belakang lorong gelap, segaris cahaya kuning dari celah pintu jatuh di wajahnya, ujung selendang bergerak kena angin malam | [serious] Oetari berkali-kali melihat keakraban mereka... [sad] dan hatinya gundah. | - | Sendu, tanpa isak |
+| 8 | 1:12–1:23 | B. Close-up dari atas miring; meja kerja Soekarno di Istana, awal 1960-an, malam; tangan Soekarno berhenti di atas tumpukan kertas ketikan, wajahnya tidak terlihat; jari-jarinya diam seolah menimbang sebuah pengakuan; seorang penulis perempuan di seberang meja hanya terlihat tangan dan penanya; kertas ketikan dengan guratan tak terbaca, kacamata berbingkai gelap, cangkir kopi, lampu meja kuningan; latar depan kertas dan kacamata, tengah tangan Soekarno, belakang tangan sang penulis dalam bayang, cahaya hangat lampu meja dari kanan, uap kopi naik | [serious] Kelak, Soekarno mengakui: cintanya kepada Inggit tumbuh... saat Soekarno masih suami Oetari. [curious] Tetapi menurut Soekarno, Oetari tidak cemburu. | - | Datar seperti membaca pengakuan; heran di "tidak cemburu" |
 
 ### Babak 4: Aduan Oetari
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 9 | 1:12–1:19 | B. Sedang, setinggi mata orang duduk; ruang depan rumah Tjokroaminoto di Surabaya, awal 1920-an, senja; Oetari muda duduk di kursi rotan dan berbicara, wajahnya terlihat tiga perempat; matanya menatap ayahnya, alisnya terangkat di tengah, kedua tangannya bertaut di pangkuan; Tjokroaminoto duduk di seberangnya, terlihat dari belakang samping, badannya condong mendengarkan; kursi rotan, dua cangkir teh yang belum disentuh; latar depan bahu Tjokroaminoto, tengah Oetari, belakang jendela senja, cahaya jingga redup dari jendela, tirai bergerak pelan | [serious] Gundah itu Oetari adukan kepada ayahnya... [calm] guru yang sangat dihormati Soekarno. | - | Pelan dan dekat |
-| 10 | 1:19–1:28 | B. Sedang, sedikit dari bawah; ruang depan yang sama, awal 1920-an, malam; Tjokroaminoto berdiri di dekat jendela dengan satu tangan bertumpu di kusen, wajahnya terlihat dari samping; kelopak matanya turun, rahangnya mengeras, bibirnya terkatup di bawah kumis; di belakangnya kursi yang tadi diduduki Oetari kini kosong; kursi rotan, dua cangkir teh dingin, lampu listrik berkap; latar depan kursi kosong, tengah Tjokroaminoto, belakang jendela yang hitam, cahaya satu lampu dari atas, tirai nyaris tak bergerak **Momen hening** | [tense] Tjokroaminoto mendengar semuanya. [serious] Lalu Tjokroaminoto mengakhiri pernikahan itu. [whispers] Oetari... bukan lagi istri Soekarno. | - | Kalimat terakhir berbisik, lalu hening 1,5 dtk |
+| 9 | 1:23–1:30 | B. Sedang, setinggi mata orang duduk; ruang depan rumah Tjokroaminoto di Surabaya, awal 1920-an, senja; Oetari muda duduk di kursi rotan dan berbicara, wajahnya terlihat tiga perempat; matanya menatap ayahnya, alisnya terangkat di tengah, kedua tangannya bertaut di pangkuan; Tjokroaminoto duduk di seberangnya, terlihat dari belakang samping, badannya condong mendengarkan; kursi rotan, dua cangkir teh yang belum disentuh; latar depan bahu Tjokroaminoto, tengah Oetari, belakang jendela senja, cahaya jingga redup dari jendela, tirai bergerak pelan | [serious] Gundah itu Oetari adukan kepada ayahnya... [calm] guru yang sangat dihormati Soekarno. | - | Pelan dan dekat |
+| 10 | 1:30–1:40 | B. Sedang, sedikit dari bawah; ruang depan yang sama, awal 1920-an, malam; Tjokroaminoto berdiri di dekat jendela dengan satu tangan bertumpu di kusen, wajahnya terlihat dari samping; kelopak matanya turun, rahangnya mengeras, bibirnya terkatup di bawah kumis; di belakangnya kursi yang tadi diduduki Oetari kini kosong; kursi rotan, dua cangkir teh dingin, lampu listrik berkap; latar depan kursi kosong, tengah Tjokroaminoto, belakang jendela yang hitam, cahaya satu lampu dari atas, tirai nyaris tak bergerak **Momen hening** | [tense] Tjokroaminoto mendengar semuanya. [serious] Lalu Tjokroaminoto mengakhiri pernikahan itu. [whispers] Oetari... bukan lagi istri Soekarno. | - | Kalimat terakhir berbisik, lalu hening 1,5 dtk |
 
 ### Babak 5: Lebih Baik Mengalah
 
 | # | Waktu | Bidikan dan visual | Narasi | Teks layar | Suara |
 | --- | --- | --- | --- | --- | --- |
-| 11 | 1:28–1:38 | B. Sedang-lebar, setinggi mata; beranda sebuah rumah di Semarang, 1924, pagi cerah; Oetari dan Sigit berdiri berdampingan menyambut tamu, wajah keduanya terlihat; Oetari tersenyum lega dengan bahu yang rileks, Sigit menunduk sopan kepada seorang tamu tua; lima tamu lelaki dan perempuan beragam usia mendekat; kebaya beludru hijau tua, rangkaian melati di sanggul, jas terbuka hitam dan ikat kepala batik, hiasan janur; latar depan punggung para tamu, tengah Oetari dan Sigit, belakang pintu berhias janur, cahaya pagi hangat dari kanan, ujung janur bergoyang | [calm] Tahun 1924, Oetari menikah lagi. [curious] Suaminya Sigit... teman kos yang dulu dicemburui Soekarno. [calm] Mereka bersama lebih dari setengah abad. | 1924 | Lebih ringan; "teman kos" seperti kejutan kecil |
-| 12 | 1:38–1:48 | B. Sedang, dari samping; beranda sebuah rumah, awal 1930-an, siang mendung; Soekarno merangkul Sigit dan Oetari sekaligus, wajahnya terlihat dari samping; pipinya cekung, kulitnya lebih gelap, matanya terpejam; Oetari dan Sigit terlihat dari belakang, tangan Oetari memegang lengan suaminya; tidak ada orang lain di dekat mereka; jas putih yang kini longgar, peci hitam, selendang krem; latar depan pot tanaman, tengah ketiga orang itu, belakang pintu rumah terbuka, cahaya kelabu lembut dari halaman, ujung selendang tertiup angin | [calm] Oetari baru bertemu Soekarno lagi selepas penjara Sukamiskin. [sad] Soekarno tampak agak kurus dan menghitam. [calm] Soekarno, Oetari, dan suami Oetari berangkulan. | Awal 1930-an | Haru yang ditahan |
-| 13 | 1:48–2:02 | B. Lebar, dari antara kerumunan undangan; halaman Istana Merdeka, Jakarta, 17 Agustus 1960-an, siang terik; Oetari yang berusia lanjut berdiri di barisan belakang undangan, wajahnya terlihat dari samping, satu tangannya setengah terangkat lalu tertahan; matanya mengikuti seseorang yang menjauh, bibirnya terkatup; suami Oetari di sampingnya terlihat dari belakang, dan di kejauhan Presiden Soekarno yang terlihat dari belakang berjalan pergi diiringi ajudan dan tamu; deretan pilar putih, tangga marmer lebar, seragam kelabu pucat, kebaya dan jas undangan, bendera merah putih; latar depan bahu para undangan, tengah Oetari, belakang rombongan dan pilar istana, cahaya matahari tinggi, bendera berkibar | [calm] Tahun enam puluhan, Oetari diundang ke upacara di Istana, dan ingin menjabat tangan Soekarno. [serious] Seusai upacara, Presiden pergi bersama rombongannya. [whispers] Oetari merasa terlalu kecil... untuk mendekat. | Istana Merdeka, 17 Agustus 1960-an | Berharap, lalu merendah di "berlalu" |
-| 14 | 2:02–2:11 | B. Close-up benda, sedikit dari atas; meja kayu tua, waktu tidak tertentu, malam; dua kursi rotan kosong saling berhadapan di seberang meja; suasana hening seperti percakapan yang tak pernah terjadi; tidak ada orang, hanya bayangan kedua kursi yang jatuh ke arah berlawanan di dinding; sebuah buku tebal tertutup di satu sisi dan selembar koran terlipat di sisi lain, tulisannya tidak terbaca; latar depan buku dan koran, tengah meja, belakang kedua kursi dan bayangannya, cahaya satu lampu minyak di tengah, asapnya naik lurus | [serious] Soekarno mengaku dialah yang memutuskan cerai. [serious] Dalam cerita Oetari, ayahnyalah yang mengakhirinya. [calm] Mana yang benar, tak bisa dipastikan. | - | Netral dan adil, tanpa memihak |
-| 15 | 2:11–2:22 | B. Close-up sedang, setinggi mata; beranda rumah di Surabaya, 1986, senja; Oetari tua duduk bersandar dan menoleh ke halaman, wajahnya terlihat jelas; keriput di sudut matanya melunak, senyumnya tipis, kedua tangannya terlipat tenang di pangkuan; kursi wartawan di depannya kini kosong; kebaya katun polos, rambut putih disanggul, gelas teh kosong di meja; latar depan kursi kosong, tengah Oetari, belakang halaman yang mulai gelap dan lampu beranda, cahaya senja keemasan dari kanan, daun bergoyang pelan | [calm] Inggit pun kelak berpisah dari Soekarno, karena menolak dimadu. [sad] "Seperti Ibu Inggit," tutur Oetari, "saya juga lebih baik mengalah"... [whispers] daripada berbagi suami. | - | Kutipan tenang dan lapang, bukan pahit |
+| 11 | 1:40–1:52 | B. Sedang-lebar, setinggi mata; beranda sebuah rumah di Semarang, 1924, pagi cerah; Oetari dan Sigit berdiri berdampingan menyambut tamu, wajah keduanya terlihat; Oetari tersenyum lega dengan bahu yang rileks, Sigit menunduk sopan kepada seorang tamu tua; lima tamu lelaki dan perempuan beragam usia mendekat; kebaya beludru hijau tua, rangkaian melati di sanggul, jas terbuka hitam dan ikat kepala batik, hiasan janur; latar depan punggung para tamu, tengah Oetari dan Sigit, belakang pintu berhias janur, cahaya pagi hangat dari kanan, ujung janur bergoyang | [calm] Tahun 1924, Oetari menikah lagi. [curious] Suaminya Sigit... teman kos yang dulu dicemburui Soekarno. [calm] Mereka bersama lebih dari setengah abad. | 1924 | Lebih ringan; "teman kos" seperti kejutan kecil |
+| 12 | 1:52–2:03 | B. Sedang, dari samping; beranda sebuah rumah, awal 1930-an, siang mendung; Soekarno merangkul Sigit dan Oetari sekaligus, wajahnya terlihat dari samping; pipinya cekung, kulitnya lebih gelap, matanya terpejam; Oetari dan Sigit terlihat dari belakang, tangan Oetari memegang lengan suaminya; tidak ada orang lain di dekat mereka; jas putih yang kini longgar, peci hitam, selendang krem; latar depan pot tanaman, tengah ketiga orang itu, belakang pintu rumah terbuka, cahaya kelabu lembut dari halaman, ujung selendang tertiup angin | [calm] Oetari baru bertemu Soekarno lagi selepas penjara Sukamiskin. [sad] Soekarno tampak agak kurus dan menghitam. [calm] Soekarno, Oetari, dan suami Oetari berangkulan. | Awal 1930-an | Haru yang ditahan |
+| 13 | 2:03–2:19 | B. Lebar, dari antara kerumunan undangan; halaman Istana Merdeka, Jakarta, 17 Agustus 1960-an, siang terik; Oetari yang berusia lanjut berdiri di barisan belakang undangan, wajahnya terlihat dari samping, satu tangannya setengah terangkat lalu tertahan; matanya mengikuti seseorang yang menjauh, bibirnya terkatup; suami Oetari di sampingnya terlihat dari belakang, dan di kejauhan Presiden Soekarno yang terlihat dari belakang berjalan pergi diiringi ajudan dan tamu; deretan pilar putih, tangga marmer lebar, seragam kelabu pucat, kebaya dan jas undangan, bendera merah putih; latar depan bahu para undangan, tengah Oetari, belakang rombongan dan pilar istana, cahaya matahari tinggi, bendera berkibar | [calm] Tahun enam puluhan, Oetari diundang ke upacara di Istana, dan ingin menjabat tangan Soekarno. [serious] Seusai upacara, Presiden pergi bersama rombongannya. [whispers] Oetari merasa terlalu kecil... untuk mendekat. | Istana Merdeka, 17 Agustus 1960-an | Berharap, lalu merendah di "berlalu" |
+| 14 | 2:19–2:29 | B. Close-up benda, sedikit dari atas; meja kayu tua, waktu tidak tertentu, malam; dua kursi rotan kosong saling berhadapan di seberang meja; suasana hening seperti percakapan yang tak pernah terjadi; tidak ada orang, hanya bayangan kedua kursi yang jatuh ke arah berlawanan di dinding; sebuah buku tebal tertutup di satu sisi dan selembar koran terlipat di sisi lain, tulisannya tidak terbaca; latar depan buku dan koran, tengah meja, belakang kedua kursi dan bayangannya, cahaya satu lampu minyak di tengah, asapnya naik lurus | [serious] Soekarno mengaku dialah yang memutuskan cerai. [serious] Dalam cerita Oetari, ayahnyalah yang mengakhirinya. [calm] Mana yang benar, tak bisa dipastikan. | - | Netral dan adil, tanpa memihak |
+| 15 | 2:29–2:43 | B. Close-up sedang, setinggi mata; beranda rumah di Surabaya, 1986, senja; Oetari tua duduk bersandar dan menoleh ke halaman, wajahnya terlihat jelas; keriput di sudut matanya melunak, senyumnya tipis, kedua tangannya terlipat tenang di pangkuan; kursi wartawan di depannya kini kosong; kebaya katun polos, rambut putih disanggul, gelas teh kosong di meja; latar depan kursi kosong, tengah Oetari, belakang halaman yang mulai gelap dan lampu beranda, cahaya senja keemasan dari kanan, daun bergoyang pelan | [calm] Inggit pun kelak berpisah dari Soekarno, karena menolak dimadu. [sad] "Seperti Ibu Inggit," tutur Oetari, "saya juga lebih baik mengalah"... [whispers] daripada berbagi suami. | - | Kutipan tenang dan lapang, bukan pahit |
 
 ## Prompt ilustrasi untuk Gemini
 
@@ -274,7 +274,7 @@ Foto rujukan: [Soekarno met de Japanse premier generaal Hideki Tojo, 1943](https
 
 ### Babak 1: Sebuah Pesan
 
-**Narasi adegan 1 (0:00–0:10):** Soekarno berpesan kepada istrinya... jangan terlalu akrab dengan seorang pemuda. Lalu Soekarno sendiri jatuh cinta... kepada istri orang.
+**Narasi adegan 1 (0:00–0:12):** Soekarno berpesan kepada istrinya... jangan terlalu akrab dengan seorang pemuda. Lalu Soekarno sendiri jatuh cinta... kepada istri orang.
 
 ```
 Same character as the Oetari (1986) reference image.
@@ -286,7 +286,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip adegan 1:** Hook: tatapan Oetari yang terangkat dan tirai yang bergerak membuka cerita. Durasi: adegan ±12,7 dtk (termasuk kartu judul), klip 8 dtk direnggangkan sedikit.
+**Gerak klip adegan 1:** Hook: tatapan Oetari yang terangkat dan tirai yang bergerak membuka cerita. Durasi: adegan ±14,1 dtk (termasuk kartu judul), klip 8 dtk direnggangkan ±1,8 kali.
 
 ```
 The curtain stirs and leaf shadows slide slowly across the wall; the old woman blinks once, breathes in, and her lips part slightly as if about to speak. Very slow camera push-in toward her face.
@@ -296,7 +296,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ### Babak 2: Rumah di Surabaya
 
-**Narasi adegan 2 (0:10–0:19):** Istri Soekarno itu bernama Oetari. Kini, tahun 1986, kakinya tak lagi kuat... tetapi ceritanya masih jelas.
+**Narasi adegan 2 (0:12–0:22):** Istri Soekarno itu bernama Oetari. Kini, tahun 1986, kakinya tak lagi kuat... tetapi ceritanya masih jelas.
 
 ```
 Same character as the Oetari (1986) reference image.
@@ -308,7 +308,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 3 (0:19–0:29):** Semua bermula di rumah ayah Oetari, Tjokroaminoto, tempat Soekarno indekos. Saat dinikahkan gantung dengan Soekarno, Oetari belum paham betul artinya.
+**Narasi adegan 3 (0:22–0:33):** Semua bermula di rumah ayah Oetari, Tjokroaminoto, tempat Soekarno indekos. Saat dinikahkan gantung dengan Soekarno, Oetari belum paham betul artinya.
 
 ```
 Same building as the Ruang Depan Tjokroaminoto reference image.
@@ -322,7 +322,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 4 (0:29–0:41):** Soekarno cemburu pada teman kosnya, yang akrab dengan Oetari seperti saudara. Menjelang kuliah di Bandung, Soekarno berpesan... jangan terlalu akrab dengan pemuda itu.
+**Narasi adegan 4 (0:33–0:47):** Soekarno cemburu pada teman kosnya, yang akrab dengan Oetari seperti saudara. Menjelang kuliah di Bandung, Soekarno berpesan... jangan terlalu akrab dengan pemuda itu.
 
 ```
 Same building as the Ruang Depan Tjokroaminoto reference image.
@@ -338,7 +338,7 @@ Aspect ratio: 9:16
 
 ### Babak 3: Beranda di Bandung
 
-**Narasi adegan 5 (0:41–0:49):** Kemudian Oetari sempat diajak tinggal di Bandung, di rumah Haji Sanusi... dan istrinya, Inggit Garnasih.
+**Narasi adegan 5 (0:47–0:57):** Kemudian Oetari sempat diajak tinggal di Bandung, di rumah Haji Sanusi... dan istrinya, Inggit Garnasih.
 
 ```
 Same character as the Oetari Muda reference image.
@@ -352,7 +352,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 6 (0:49–0:58):** Malam-malam, saat Haji Sanusi sudah tidur... Soekarno dan Inggit masih bergurau di beranda, sampai larut.
+**Narasi adegan 6 (0:57–1:06):** Malam-malam, saat Haji Sanusi sudah tidur... Soekarno dan Inggit masih bergurau di beranda, sampai larut.
 
 ```
 Same character as the Soekarno (1920-an) reference image.
@@ -365,7 +365,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip adegan 6:** Suasana: tawa di beranda yang terang, dilihat dari rumah yang gelap. Durasi: adegan ±8,3 dtk, klip 8 dtk.
+**Gerak klip adegan 6:** Suasana: tawa di beranda yang terang, dilihat dari rumah yang gelap. Durasi: adegan ±9,5 dtk, klip 8 dtk; frame terakhir ditahan ±1,5 dtk.
 
 ```
 The oil lamp flame wavers and thin smoke curls upward; the man's raised hand moves a little as he talks and the woman's shoulders shake gently with quiet laughter, while the blanket of the sleeping man rises and falls. Static camera with a very slight push-in toward the veranda.
@@ -373,7 +373,7 @@ An 8-second clip: slow, continuous motion, with the key movement in the first 2 
 Keep the illustration style, faces, clothing, colors and composition unchanged. No new people or objects, no text, no watermarks or logos, no morphing.
 ```
 
-**Narasi adegan 7 (0:58–1:03):** Oetari berkali-kali melihat keakraban mereka... dan hatinya gundah.
+**Narasi adegan 7 (1:06–1:12):** Oetari berkali-kali melihat keakraban mereka... dan hatinya gundah.
 
 ```
 Same character as the Oetari Muda reference image.
@@ -385,7 +385,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 8 (1:03–1:12):** Kelak, Soekarno mengakui: cintanya kepada Inggit tumbuh... saat Soekarno masih suami Oetari. Tetapi menurut Soekarno, Oetari tidak cemburu.
+**Narasi adegan 8 (1:12–1:23):** Kelak, Soekarno mengakui: cintanya kepada Inggit tumbuh... saat Soekarno masih suami Oetari. Tetapi menurut Soekarno, Oetari tidak cemburu.
 
 ```
 Close-up from a high oblique angle over a large wooden desk in a study of the presidential palace in Jakarta in the early 1960s, at night. Foreground: a stack of typewritten sheets covered in illegible faint lines and a pair of dark-rimmed reading glasses folded on top. Middle ground: the hand of an older Indonesian man, light-brown skin with fine wrinkles, the cuff of a pale grey uniform jacket with one plain button, rests motionless on the sheets, fingers slightly spread as if weighing a confession before letting it go. Background: across the desk, in half shadow, the hands of a woman writer in a plain dark long-sleeved dress hold a fountain pen above a notepad, waiting. No faces are visible. A cup of black coffee stands beside the papers. A brass desk lamp on the right gives a warm, narrow pool of light, and steam rises slowly from the coffee.
@@ -398,7 +398,7 @@ Aspect ratio: 9:16
 
 ### Babak 4: Aduan Oetari
 
-**Narasi adegan 9 (1:12–1:19):** Gundah itu Oetari adukan kepada ayahnya... guru yang sangat dihormati Soekarno.
+**Narasi adegan 9 (1:23–1:30):** Gundah itu Oetari adukan kepada ayahnya... guru yang sangat dihormati Soekarno.
 
 ```
 Same building as the Ruang Depan Tjokroaminoto reference image.
@@ -412,7 +412,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 10 (1:19–1:28):** Tjokroaminoto mendengar semuanya. Lalu Tjokroaminoto mengakhiri pernikahan itu. Oetari... bukan lagi istri Soekarno.
+**Narasi adegan 10 (1:30–1:40):** Tjokroaminoto mendengar semuanya. Lalu Tjokroaminoto mengakhiri pernikahan itu. Oetari... bukan lagi istri Soekarno.
 
 ```
 Same building as the Ruang Depan Tjokroaminoto reference image.
@@ -425,7 +425,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip adegan 10:** Puncak dan momen hening: hampir tidak ada yang bergerak. Durasi: adegan ±8,9 dtk, klip 8 dtk; frame terakhir ditahan ±0,9 dtk.
+**Gerak klip adegan 10:** Puncak dan momen hening: hampir tidak ada yang bergerak. Durasi: adegan ±9,9 dtk, klip 8 dtk; frame terakhir ditahan ±1,9 dtk.
 
 ```
 The thin curtain barely moves and the lamplight dims and steadies once; the man at the window lets out one long breath, his shoulders sinking slightly. Static camera with a very slow push-in toward the empty chair.
@@ -435,7 +435,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 ### Babak 5: Lebih Baik Mengalah
 
-**Narasi adegan 11 (1:28–1:38):** Tahun 1924, Oetari menikah lagi. Suaminya Sigit... teman kos yang dulu dicemburui Soekarno. Mereka bersama lebih dari setengah abad.
+**Narasi adegan 11 (1:40–1:52):** Tahun 1924, Oetari menikah lagi. Suaminya Sigit... teman kos yang dulu dicemburui Soekarno. Mereka bersama lebih dari setengah abad.
 
 ```
 Same character as the Oetari Muda reference image.
@@ -447,7 +447,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 12 (1:38–1:48):** Oetari baru bertemu Soekarno lagi selepas penjara Sukamiskin. Soekarno tampak agak kurus dan menghitam. Soekarno, Oetari, dan suami Oetari berangkulan.
+**Narasi adegan 12 (1:52–2:03):** Oetari baru bertemu Soekarno lagi selepas penjara Sukamiskin. Soekarno tampak agak kurus dan menghitam. Soekarno, Oetari, dan suami Oetari berangkulan.
 
 ```
 Same character as the Soekarno (1930-an) reference image.
@@ -460,7 +460,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 13 (1:48–2:02):** Tahun enam puluhan, Oetari diundang ke upacara di Istana, dan ingin menjabat tangan Soekarno. Seusai upacara, Presiden pergi bersama rombongannya. Oetari merasa terlalu kecil... untuk mendekat.
+**Narasi adegan 13 (2:03–2:19):** Tahun enam puluhan, Oetari diundang ke upacara di Istana, dan ingin menjabat tangan Soekarno. Seusai upacara, Presiden pergi bersama rombongannya. Oetari merasa terlalu kecil... untuk mendekat.
 
 ```
 Wide shot from within a crowd of invited guests in the front grounds of the Merdeka Palace in Jakarta, on Independence Day in the early 1960s, under strong midday sun. Foreground: the blurred shoulders of two guests. Middle ground: Oetari, a petite Javanese woman in her fifties with a soft oval face, light-brown skin, fine lines beside her eyes and greying black hair in a low round bun, wears a plain moss-green long-sleeved kebaya, a brown batik cloth with small flower motifs and a narrow cream shawl; face in profile, eyes following someone far away, lips closed, one hand half raised and stopped in the air. Beside her stands her husband, a slim grey-haired man in a dark suit and black peci, seen from behind. Background: far away President Soekarno, small and seen only from behind in a pale grey uniform and black peci, walks up broad marble steps with two uniformed aides and three dignitaries, toward a white palace front with tall round columns. A red and white flag, red above white, moves in the hot wind.
@@ -471,7 +471,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 14 (2:02–2:11):** Soekarno mengaku dialah yang memutuskan cerai. Dalam cerita Oetari, ayahnyalah yang mengakhirinya. Mana yang benar, tak bisa dipastikan.
+**Narasi adegan 14 (2:19–2:29):** Soekarno mengaku dialah yang memutuskan cerai. Dalam cerita Oetari, ayahnyalah yang mengakhirinya. Mana yang benar, tak bisa dipastikan.
 
 ```
 Close-up of objects from slightly above, in a dark, quiet room with no particular date, at night. Foreground: on one side of an old wooden table lies a thick closed book with a plain dark cover; on the other side, the same distance from the center, lies a folded, yellowed newspaper covered only in illegible faint lines. Middle ground: exactly between them stands one small oil lamp with a glass chimney, its flame upright and still. Background: two empty rattan armchairs face each other across the table, turned slightly away, and the lamp throws their long shadows onto the plaster wall in two opposite directions, so that they never meet. No person appears anywhere. The mood is like a conversation that never took place. Warm yellow light spreads evenly from the center to both sides, then fades quickly into darkness, and a thin thread of smoke rises straight up from the lamp.
@@ -482,7 +482,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Narasi adegan 15 (2:11–2:22):** Inggit pun kelak berpisah dari Soekarno, karena menolak dimadu. "Seperti Ibu Inggit," tutur Oetari, "saya juga lebih baik mengalah"... daripada berbagi suami.
+**Narasi adegan 15 (2:29–2:43):** Inggit pun kelak berpisah dari Soekarno, karena menolak dimadu. "Seperti Ibu Inggit," tutur Oetari, "saya juga lebih baik mengalah"... daripada berbagi suami.
 
 ```
 Same character as the Oetari (1986) reference image.
@@ -494,7 +494,7 @@ Style: detailed vector art
 Aspect ratio: 9:16
 ```
 
-**Gerak klip adegan 15:** Penutup: senja dan senyum tipis berlanjut di bawah kartu Ulikan. Durasi: adegan ±15 dtk (termasuk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±7 dtk.
+**Gerak klip adegan 15:** Penutup: senja dan senyum tipis berlanjut di bawah kartu Ulikan. Durasi: adegan ±16,8 dtk (termasuk kartu Ulikan), klip 8 dtk; frame terakhir ditahan ±8,8 dtk.
 
 ```
 Leaves sway softly and the golden light fades a little on her cheek; the old woman blinks slowly and her shoulders rise and fall with one calm breath. Almost static camera with a very slow push-in.
@@ -587,16 +587,16 @@ Karakter: 911
 
 | Cue | Babak | Durasi target | Suasana |
 | --- | --- | --- | --- |
-| 1: Pesan Soekarno | 1–2 | 0:50 | Tenang dan menyimpan rahasia, hangat, lalu cemburu |
-| 2: Beranda Malam | 3–4 | 0:55 | Pagi yang pucat, malam yang makin sempit, lalu nyaris hening |
-| 3: Lebih Baik Mengalah | 5 | 1:05 | Lega, haru, kecil di tengah keramaian, lalu lapang |
+| 1: Pesan Soekarno | 1–2 | 0:55 | Tenang dan menyimpan rahasia, hangat, lalu cemburu |
+| 2: Beranda Malam | 3–4 | 1:00 | Pagi yang pucat, malam yang makin sempit, lalu nyaris hening |
+| 3: Lebih Baik Mengalah | 5 | 1:15 | Lega, haru, kecil di tengah keramaian, lalu lapang |
 
 Durasi target: panjang babak ditambah 5 dtk crossfade, dibulatkan ke atas ke kelipatan 5 dtk (cue 1 ditambah 2 dtk kartu judul, cue 3 ditambah 3,5 dtk kartu Ulikan). Instrumennya sekeluarga dengan Part 1 (gender, siter, suling, cello), jadi video gabungan tidak terasa berganti lagu. Bila ingin hemat, musik Part 1 di pustaka bisa dipakai ulang: `putri-sang-guru-oetari-part-1` untuk cue 1 dan `diantar-pulang-oetari-part-1` untuk cue 2.
 
 **Cue 1**
 
 ```
-Intimate cinematic historical underscore with Javanese gender, soft siter and a low cello. Opens with one quiet, secretive gender phrase over a held cello note, turns warm and homely around 0:12 like an old memory, then tightens from around 0:30 with a muted plucked pulse and an uneasy cello line, and fades unresolved. 50 seconds (0:50), 70 BPM, no vocals.
+Intimate cinematic historical underscore with Javanese gender, soft siter and a low cello. Opens with one quiet, secretive gender phrase over a held cello note, turns warm and homely around 0:14 like an old memory, then tightens from around 0:36 with a muted plucked pulse and an uneasy cello line, and fades unresolved. 55 seconds (0:55), 70 BPM, no vocals.
 ```
 
 Exclude Styles: `vocals, choir, EDM, drum kit, electric guitar, synth lead`
@@ -604,7 +604,7 @@ Exclude Styles: `vocals, choir, EDM, drum kit, electric guitar, synth lead`
 **Cue 2**
 
 ```
-Sparse nocturnal cinematic underscore with solo suling bamboo flute, single kacapi notes and a dark low cello drone. Begins pale and still like a misty morning, narrows from around 0:08 into a hushed, lonely night with long gaps, deepens slowly without percussion, then falls to near silence around 0:44 and ends on one barely audible drone. 55 seconds (0:55), 60 BPM, no vocals.
+Sparse nocturnal cinematic underscore with solo suling bamboo flute, single kacapi notes and a dark low cello drone. Begins pale and still like a misty morning, narrows from around 0:08 into a hushed, lonely night with long gaps, deepens slowly without percussion, then falls to near silence around 0:49 and ends on one barely audible drone. 60 seconds (1:00), 60 BPM, no vocals.
 ```
 
 Exclude Styles: `vocals, choir, EDM, drum kit, electric guitar, horror stingers, romantic strings`
@@ -612,7 +612,7 @@ Exclude Styles: `vocals, choir, EDM, drum kit, electric guitar, horror stingers,
 **Cue 3**
 
 ```
-Gentle reflective cinematic underscore with Javanese gender, siter, soft suling and warm cello. Opens light and relieved, swells into a restrained tender phrase around 0:10, grows wide but distant and small around 0:20, thins to a single neutral siter pattern around 0:34, then returns to the opening melody around 0:43, calm and spacious, and resolves on one long warm note. 65 seconds (1:05), 68 BPM, no vocals.
+Gentle reflective cinematic underscore with Javanese gender, siter, soft suling and warm cello. Opens light and relieved, swells into a restrained tender phrase around 0:12, grows wide but distant and small around 0:23, thins to a single neutral siter pattern around 0:39, then returns to the opening melody around 0:49, calm and spacious, and resolves on one long warm note. 75 seconds (1:15), 68 BPM, no vocals.
 ```
 
 Exclude Styles: `vocals, choir, EDM, drum kit, electric guitar, triumphant fanfare, military march`
