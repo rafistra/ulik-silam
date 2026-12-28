@@ -6,7 +6,7 @@
 | --- | --- |
 | Judul | Oetari Punya Cerita Sendiri |
 | Slug | narasi-oetari-part-2 |
-| Durasi | 2:50 maksimum, target ±2:45 (usulan Tahap 2B, sama dengan Part 1; semula 2:40) |
+| Durasi | 2:50 maksimum, target ±2:45 |
 | Rasio | 9:16 |
 | Platform | TikTok, YouTube Shorts |
 | Posisi "kamu" | Tidak ada (format narasi, narator pencerita) |
@@ -20,7 +20,7 @@
 | Sudut cerita | Versi Oetari (wawancara koran, 1986). Porosnya pesan yang tidak dijalankan oleh pemberinya. Rasa dikhianati muncul dari susunan fakta; kata "dikhianati" tidak diucapkan narator karena tidak ada di sumber |
 | Hindari | Angka usia Oetari saat menikah, sebutan "janda perawan", menjelekkan Inggit, memenangkan satu versi, "katanya/kenangnya" di tengah cerita, tulisan "Part 2", tangis atau pertengkaran karangan |
 | Asumsi | Wajah Oetari rekaan karena foto berizin jelas belum ditemukan; voice sama dengan Part 1 (Citra); kolom Waktu dihitung dengan kecepatan suara Citra yang terukur (±114 kata per menit), perkiraan 2:45 sampai 2:50 termasuk kedua kartu |
-| Versi | v0.2, 2026-12-28 (naskah disetujui; Tahap 2B menunggu persetujuan Rafi) |
+| Versi | v1, 2026-12-28 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -156,7 +156,7 @@ Kartu judul 2 detik tampil sesudah adegan 1, dan kartu Ulikan 3,5 detik sesudah 
 
 ## Prompt ilustrasi untuk Gemini
 
-Cara pakai: hanya **dua lembar baru** yang perlu dibuat, berurutan. (1) **Oetari Muda**: unggah lembar `pustaka/tokoh/oetari-1920-an` sebagai acuan busana. (2) **Oetari (1986)**: unggah lembar Oetari Muda yang sudah jadi sebagai acuan wajah. Lima lembar lain sudah ada di pustaka: `soekarno-1920-an`, `tjokroaminoto-1920-an`, `inggit-garnasih-1920-an`, `ruang-depan-tjokroaminoto-1921`, dan `soekarno-1930-an`. Jangan mengunggah lembar Oetari (1920-an) ke prompt adegan, karena wajahnya sengaja disembunyikan di sana. Buat adegan per babak dan unggah lembar yang disebut di baris "Same ...". Untuk adegan 15 unggah juga hasil adegan 1, untuk adegan 10 hasil adegan 9, dan untuk adegan 7 hasil adegan 6, supaya ruangnya sama. Bila hasilnya tidak vertikal, minta Gemini mengubahnya ke 9:16.
+Cara pakai: hanya **dua lembar baru** yang perlu dibuat, berurutan. (1) **Oetari Muda**: unggah `ilustrasi/rujukan-oetari-muda.jpeg` (lembar Oetari dari Part 1) sebagai acuan busana. (2) **Oetari (1986)**: unggah lembar Oetari Muda yang sudah jadi sebagai acuan wajah. Lima lembar lain sudah disalin ke `ilustrasi/lembar/` di folder aset proyek: Soekarno (1920-an), Tjokroaminoto (1920-an), Inggit Garnasih (1920-an), Ruang Depan Tjokroaminoto, dan Soekarno (1930-an). Jangan mengunggah lembar Oetari (1920-an) ke prompt adegan, karena wajahnya sengaja disembunyikan di sana. Buat adegan per babak dan unggah lembar yang disebut di baris "Same ...". Untuk adegan 15 unggah juga hasil adegan 1, untuk adegan 10 hasil adegan 9, dan untuk adegan 7 hasil adegan 6, supaya ruangnya sama. Bila hasilnya tidak vertikal, minta Gemini mengubahnya ke 9:16.
 
 ### Lembar karakter
 
@@ -330,7 +330,7 @@ Same character as the Soekarno (1920-an) reference image.
 Same character as the Oetari Muda reference image.
 Medium shot from just behind Soekarno's shoulder, in the front room of the house in Surabaya, mid-1921, at dusk. Foreground: the corner of a rattan chair. Middle ground: Soekarno, bareheaded in his white suit, stands by the tall wooden door in profile, a worn leather suitcase at his feet, one hand gripping its handle; jaw set, brows lowered, lips pressed together, eyes fixed on two people outside. Background: through the open door, on a bright bench in the narrow alley, Oetari Muda and a slim young Javanese man sit at opposite ends with a boat-shaped wooden dakon board between them, two rows of small round pits filled with tamarind seeds; both are seen from behind, shoulders shaking with laughter. The young man is a different person from Soekarno, in a plain brown jacket and batik headcloth. Only these three people appear. Orange dusk light enters the dim room and the wind pushes the thin curtain aside.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of dark brown, dull terracotta and orange dusk with deep shadows, historically accurate Javanese household and kampong alley in Surabaya in 1921.
-Avoid a peci or moustache on Soekarno, touching, a visible face on the young man, a chessboard, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid a peci or moustache on Soekarno, touching, a visible face on the young man, a chessboard, characters looking at the camera, diagonal batik bands, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -406,7 +406,7 @@ Same character as the Oetari Muda reference image.
 Same character as the Tjokroaminoto (1920-an) reference image.
 Medium shot at the eye level of someone seated, in the front room of the house in Surabaya in the early 1920s, at dusk. Foreground: the shoulder and batik headcloth of Tjokroaminoto, seated in a rattan armchair, seen from behind and to the side, his upper body leaning forward to listen. Middle ground: Oetari Muda sits across from him in another rattan armchair, her face in three-quarter view, speaking quietly; inner brows raised, eyes fixed on her father, lips slightly parted, both hands clasped tightly in her lap. Background: the wide window with its thin cream curtain and the last light of day behind it. On the small round table between them stand two glasses of tea that no one has touched. Only these two people appear. Dim orange dusk light comes from the window and outlines her hair and cheek, the electric lamp above is still unlit, and the curtain moves slowly.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of umber, faded cream and dim ember orange with deep shadows, historically accurate Javanese household in Surabaya in the early 1920s.
-Avoid tears, sobbing, embracing, anger, Tjokroaminoto's full face, characters looking at the camera, other people, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid tears, sobbing, embracing, anger, Tjokroaminoto's full face, characters looking at the camera, other people, diagonal batik bands, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -419,7 +419,7 @@ Same building as the Ruang Depan Tjokroaminoto reference image.
 Same character as the Tjokroaminoto (1920-an) reference image.
 Medium shot from slightly below, in the same front room in Surabaya in the early 1920s, later that night. Foreground: the empty rattan armchair where his daughter sat a moment ago, turned slightly toward the viewer, and two glasses of cold tea on the small round table. Middle ground: Tjokroaminoto stands beside the window with one hand braced against the wooden frame, his weight on that arm, his face in profile; eyelids lowered, jaw tight, lips closed under the upturned moustache, eyes resting on the dark glass as if a decision has just been made. Background: the black night outside the window and the whitewashed wall sinking into shadow. No one else is in the room. One electric lamp with a white glass shade hangs above and gives a small, weak circle of yellow light; the thin curtain barely moves.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, the darkest palette of the story: near-black umber, ash grey and one weak circle of lamp yellow, historically accurate Javanese household in Surabaya in the early 1920s.
-Avoid tears, a raised fist, shouting, a second person, a ghostly figure in the window, characters looking at the camera, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid tears, a raised fist, shouting, a second person, a ghostly figure in the window, characters looking at the camera, diagonal batik bands, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -454,7 +454,7 @@ Same character as the Soekarno (1930-an) reference image.
 Same character as the Oetari Muda reference image.
 Medium shot from the side on the veranda of a modest house in Java in the early 1930s, at midday under an overcast sky. Foreground: a potted plant with broad leaves, slightly out of focus. Middle ground: Soekarno, just released from prison, noticeably thinner, in a loose white jacket and black velvet peci, holds an old friend and that friend's wife in one shared embrace, one arm around each; face in profile, cheeks hollow, skin sun-darkened, eyes closed, brows softened. The friend is a slim man in his thirties in a plain brown jacket and batik headcloth, and beside him Oetari Muda, now a married woman in a plain dark blue kebaya, holds her husband's arm; both are seen only from behind. Background: an open wooden door and a shaded room. Only these three adults appear. Soft grey daylight comes from the yard, and the end of her cream shawl lifts in the wind.
 Full-bleed detailed vector art illustration filling the whole canvas edge to edge, clean crisp outlines, flat colors with subtle shading, palette of soft grey, faded brown, chalk white and a little warm ochre, historically accurate Javanese town house in the early 1930s, Dutch East Indies.
-Avoid prison uniform, chains, faces on the friend or his wife, a kiss, the pale blue shawl, characters looking at the camera, other people, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
+Avoid prison uniform, chains, faces on the friend or his wife, a kiss, the pale blue shawl, characters looking at the camera, other people, diagonal batik bands, extra or malformed hands and fingers, white border, frame or margin around the image, text, watermarks.
 
 Style: detailed vector art
 Aspect ratio: 9:16
@@ -795,13 +795,14 @@ Foto rujukan yang dilihat hitam-putih atau dari masa lain, jadi warna busana ber
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
 | 1: Oetari, Istri Pertama Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | tayang 2026-12-26 |
-| 2: Oetari Punya Cerita Sendiri | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Oetari, seperti Inggit kelak, memilih mengalah daripada berbagi suami | konsep |
+| 2: Oetari Punya Cerita Sendiri | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Oetari, seperti Inggit kelak, memilih mengalah daripada berbagi suami | disetujui |
 
 ## Alur produksi dan checklist
 
 - [x] Tahap 1: brief dan arah "pesan yang dilanggar" disetujui Rafi (27 Desember 2026)
 - [x] Tahap 2A: naskah dan verifikasi disetujui Rafi (28 Desember 2026)
-- [ ] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption (menunggu persetujuan Rafi)
+- [x] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption disetujui Rafi (28 Desember 2026), dengan batas durasi 2:50, kartu Maia Estianty, dan judul YouTube "Oetari Punya Cerita Sendiri: Istri Pertama Soekarno Bertutur"
+- [ ] Produksi dengan skill pov-produksi: "Kerjakan produksi video dari KONSEP.md ini dengan skill pov-produksi. Ini video format narasi: semua bidikan B, tanpa posisi kamu."
 
 ## Sumber
 

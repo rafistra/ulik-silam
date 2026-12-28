@@ -33,7 +33,7 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Brief dan aturan ser
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
 | 1: Oetari, Istri Pertama Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | tayang 2026-12-26 |
-| 2: Oetari Punya Cerita Sendiri | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Oetari, seperti Inggit kelak, memilih mengalah daripada berbagi suami | konsep |
+| 2: Oetari Punya Cerita Sendiri | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Oetari, seperti Inggit kelak, memilih mengalah daripada berbagi suami | disetujui |
 
 ## Judul sampul
 

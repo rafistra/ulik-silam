@@ -7,20 +7,14 @@ Diperbarui: 2026-12-28, 108 proyek
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 1 | - |
+| Brief | 0 | - |
 | Naskah terverifikasi | 34 | - |
-| Aset | 1 | 1 / 2 |
+| Aset | 2 | 2 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 69 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
-
-### Brief
-
-| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
-| --- | --- | --- | --- | --- | --- | --- |
-| narasi-oetari-part-2 | Oetari Punya Cerita Sendiri | Narasi, pencerita, Part 2 dari 2 | Sejarah | - | - | - |
 
 ### Naskah terverifikasi
 
@@ -65,6 +59,7 @@ Diperbarui: 2026-12-28, 108 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-oetari-part-2 | Oetari Punya Cerita Sendiri | Narasi, pencerita, Part 2 dari 2 | Sejarah | - | - | - |
 | narasi-semar-mbangun-kahyangan | Semar Membangun Kahyangan | Narasi | Legenda, Mitos | - | - | - |
 
 ### Rakit & render
