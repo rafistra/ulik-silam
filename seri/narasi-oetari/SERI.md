@@ -33,7 +33,7 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Brief dan aturan ser
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
 | 1: Oetari, Istri Pertama Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | tayang 2026-12-26 |
-| 2: Oetari Punya Cerita Sendiri | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Oetari, seperti Inggit kelak, memilih mengalah daripada berbagi suami | disetujui |
+| 2: Oetari Punya Cerita Sendiri | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Oetari, seperti Inggit kelak, memilih mengalah daripada berbagi suami | tayang 2026-12-28 |
 
 ## Judul sampul
 
@@ -42,7 +42,7 @@ Disetujui Rafi 26 Desember 2026. Judul Part 2 dan gabungan boleh ditinjau lagi s
 | Video | Judul sampul | Baris kecil | Gambar |
 | --- | --- | --- | --- |
 | Part 1 | Sebelum Inggit, Ada Oetari | Kisah istri pertama Soekarno | Adegan 12 (lorong) |
-| Part 2 | Oetari Punya Cerita Sendiri | Istri pertama Soekarno menuturkan versinya | Usulan: wajah Oetari terlihat jelas |
+| Part 2 | Oetari Punya Cerita Sendiri | Siti Oetari | Adegan 7 (Oetari di balik pintu) |
 | Gabungan | Satu Pernikahan, Dua Cerita | Kisah Oetari, istri pertama Soekarno | Belum dipilih |
 
 Judul di dalam video Part 1 tetap "Oetari, Istri Pertama Soekarno". Di video gabungan, judul sampul juga tampil di kartu judul.

@@ -797,7 +797,7 @@ Foto rujukan yang dilihat hitam-putih atau dari masa lain, jadi warna busana ber
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
 | 1: Oetari, Istri Pertama Soekarno | ±1921–1923 | Mengapa Soekarno menikahi gadis yang, menurut pengakuannya, tidak terlalu ia cintai? | Oetari diantar pulang ke ayahnya; bagi Soekarno, tak banyak yang terluka | tayang 2026-12-26 |
-| 2: Oetari Punya Cerita Sendiri | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Oetari, seperti Inggit kelak, memilih mengalah daripada berbagi suami | disetujui |
+| 2: Oetari Punya Cerita Sendiri | 1921–1986 | Apa yang tidak ada dalam cerita Soekarno? | Oetari, seperti Inggit kelak, memilih mengalah daripada berbagi suami | tayang 2026-12-28 |
 
 ## Alur produksi dan checklist
 

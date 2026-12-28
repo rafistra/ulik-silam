@@ -1,5 +1,285 @@
 {
   "KARTU_JUDUL": {
     "keterangan": "Menurut wawancara Oetari, 1986"
+  },
+  "SETELAN_ADEGAN": {
+    "1": {
+      "kenBurns": {
+        "skala": [
+          1.1,
+          2.05
+        ],
+        "geserY": [
+          4.4,
+          25
+        ]
+      }
+    }
+  },
+  "SETELAN_MUSIK": {
+    "1": {
+      "dariGabungan": 1.6
+    }
+  },
+  "SETELAN_SFX": {
+    "1": {
+      "volume": 0.6,
+      "ulang": false
+    },
+    "2": {
+      "detik": 0.4,
+      "volume": 1,
+      "ulang": false
+    },
+    "3": {
+      "volume": 1
+    },
+    "4": {
+      "detik": 0.4,
+      "volume": 0.9,
+      "ulang": false
+    },
+    "5": {
+      "detik": 0.3,
+      "volume": 0.9,
+      "ulang": false
+    },
+    "6": {
+      "volume": 0.9,
+      "ulang": false
+    },
+    "7": {
+      "volume": 0.7
+    },
+    "8": {
+      "volume": 0.8
+    },
+    "9": {
+      "volume": 0.8,
+      "ulang": true
+    },
+    "10": {
+      "volume": 0.4
+    },
+    "11": {
+      "detik": 5.6,
+      "volume": 0.9,
+      "ulang": false
+    },
+    "12": {
+      "volume": 0.6
+    }
+  },
+  "EFEK_ADEGAN": {
+    "1": [
+      {
+        "efek": "debu-cahaya",
+        "x": 84,
+        "y": 22,
+        "lebar": 28,
+        "tinggi": 42,
+        "kuat": 0.7
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.3
+      }
+    ],
+    "2": [
+      {
+        "efek": "debu-cahaya",
+        "x": 82,
+        "y": 38,
+        "lebar": 50,
+        "tinggi": 50,
+        "kuat": 1.2
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.25
+      }
+    ],
+    "3": [
+      {
+        "efek": "kedip-pelita",
+        "x": 51,
+        "y": 26,
+        "kuat": 0.35
+      },
+      {
+        "efek": "debu-cahaya",
+        "x": 82,
+        "y": 36,
+        "lebar": 36,
+        "tinggi": 30,
+        "kuat": 0.7
+      }
+    ],
+    "4": [
+      {
+        "efek": "kedip-pelita",
+        "x": 16,
+        "y": 20,
+        "kuat": 0.4
+      },
+      {
+        "efek": "debu-cahaya",
+        "x": 74,
+        "y": 30,
+        "lebar": 45,
+        "tinggi": 34,
+        "kuat": 0.7
+      }
+    ],
+    "5": [
+      {
+        "efek": "kabut",
+        "y": 44,
+        "tinggi": 22,
+        "kuat": 0.6
+      }
+    ],
+    "6": [
+      {
+        "efek": "kedip-pelita",
+        "x": 65.5,
+        "y": 53,
+        "kuat": 0.9
+      },
+      {
+        "efek": "kabut",
+        "y": 38,
+        "tinggi": 14,
+        "kuat": 0.25
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "7": [
+      {
+        "efek": "kedip-pelita",
+        "x": 39.5,
+        "y": 37,
+        "kuat": 0.4
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.7
+      }
+    ],
+    "8": [
+      {
+        "efek": "kedip-pelita",
+        "x": 73,
+        "y": 29,
+        "kuat": 0.35
+      },
+      {
+        "efek": "debu-cahaya",
+        "x": 68,
+        "y": 38,
+        "lebar": 45,
+        "tinggi": 35,
+        "kuat": 0.35
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.35
+      }
+    ],
+    "9": [
+      {
+        "efek": "kedip-pelita",
+        "x": 72,
+        "y": 16.5,
+        "kuat": 0.4
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.4
+      }
+    ],
+    "10": [
+      {
+        "efek": "kedip-pelita",
+        "x": 35,
+        "y": 20,
+        "kuat": 0.45
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.75
+      }
+    ],
+    "11": [
+      {
+        "efek": "debu-cahaya",
+        "x": 50,
+        "y": 14,
+        "lebar": 88,
+        "tinggi": 26,
+        "kuat": 1
+      }
+    ],
+    "12": [
+      {
+        "efek": "debu-cahaya",
+        "x": 80,
+        "y": 38,
+        "lebar": 45,
+        "tinggi": 45,
+        "kuat": 0.4
+      },
+      {
+        "efek": "kabut",
+        "y": 48,
+        "tinggi": 16,
+        "kuat": 0.25
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.35
+      }
+    ],
+    "13": [
+      {
+        "efek": "debu-cahaya",
+        "x": 50,
+        "y": 20,
+        "lebar": 90,
+        "tinggi": 26,
+        "kuat": 0.6
+      }
+    ],
+    "14": [
+      {
+        "efek": "kedip-pelita",
+        "x": 50,
+        "y": 59.5,
+        "kuat": 1
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.5
+      }
+    ],
+    "15": [
+      {
+        "efek": "kedip-pelita",
+        "x": 31,
+        "y": 9,
+        "kuat": 0.45
+      },
+      {
+        "efek": "debu-cahaya",
+        "x": 82,
+        "y": 28,
+        "lebar": 34,
+        "tinggi": 36,
+        "kuat": 0.5
+      }
+    ]
   }
 }
