@@ -1,0 +1,21 @@
+{
+  "id": "kerumunan-upacara-bendera-berkibar-langkah",
+  "jenis": "sfx",
+  "judul": "Kerumunan upacara, bendera berkibar, langkah menjauh",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "file": [
+    "sfx-11-kerumunan-upacara-bendera-berkibar-langkah-menjauh.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "sfx/sfx-11-kerumunan-upacara-bendera-berkibar-langkah-menjauh.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-2"
+  ]
+}

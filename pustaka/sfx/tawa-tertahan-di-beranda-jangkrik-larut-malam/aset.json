@@ -1,0 +1,21 @@
+{
+  "id": "tawa-tertahan-di-beranda-jangkrik-larut-malam",
+  "jenis": "sfx",
+  "judul": "Tawa tertahan di beranda, jangkrik larut malam",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "file": [
+    "sfx-06-tawa-tertahan-di-beranda-jangkrik-larut-malam.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "sfx/sfx-06-tawa-tertahan-di-beranda-jangkrik-larut-malam.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-2"
+  ]
+}

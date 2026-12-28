@@ -1,0 +1,22 @@
+{
+  "id": "lebih-baik-mengalah-oetari-part-2",
+  "jenis": "musik",
+  "judul": "Lebih Baik Mengalah (Lega, haru, kecil di tengah keramaian, lalu lapang)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "file": [
+    "cue-3-lebih-baik-mengalah.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "musik/cue-3-lebih-baik-mengalah.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-2"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "oetari-1986",
+  "jenis": "tokoh",
+  "judul": "Oetari (1986)",
+  "versi": 1,
+  "status": "draf",
+  "era": "1986",
+  "wilayah": "Surabaya",
+  "tokoh": [
+    "Oetari (1986)"
+  ],
+  "file": [
+    "lembar-oetari-1986.jpeg",
+    "rujukan-oetari-1986.png"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Potret Siti Oetari pada usia tua",
+      "url": "https://www.liputan6.com/news/read/3054723/mengenal-oetari-nenek-maia-estianty-dan-istri-pertama-bung-karno",
+      "lisensi": "lisensi tidak diketahui (hanya acuan, tidak ditampilkan di video)",
+      "unsur": "bentuk wajah, dahi, garis rambut, kacamata, dan kebaya bermotif"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "ilustrasi/lembar-oetari-1986.jpeg"
+    },
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "ilustrasi/rujukan-oetari-1986.png"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-2"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "oetari-muda-1920",
+  "jenis": "tokoh",
+  "judul": "Oetari Muda",
+  "versi": 1,
+  "status": "draf",
+  "era": "1920",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "tokoh": [
+    "Oetari Muda"
+  ],
+  "file": [
+    "lembar-oetari-muda.jpeg",
+    "rujukan-oetari-muda-2.jpeg",
+    "rujukan-oetari-muda.png"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Foto Oetari muda bersama seorang lelaki (dari Rafi)",
+      "lisensi": "sumber dan lisensi belum diketahui (hanya acuan, tidak ditampilkan di video)",
+      "unsur": "bentuk wajah, dahi, mata, alis, hidung, bibir, dan garis rambut"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "ilustrasi/lembar-oetari-muda.jpeg"
+    },
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "ilustrasi/rujukan-oetari-muda-2.jpeg"
+    },
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "ilustrasi/rujukan-oetari-muda.png"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-2"
+  ]
+}

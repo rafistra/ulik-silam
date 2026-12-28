@@ -1,0 +1,22 @@
+{
+  "id": "beranda-malam-oetari-part-2",
+  "jenis": "musik",
+  "judul": "Beranda Malam (Pagi yang pucat, malam yang makin sempit, lalu nyaris hening)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "file": [
+    "cue-2-beranda-malam.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "musik/cue-2-beranda-malam.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-2"
+  ]
+}

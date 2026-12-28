@@ -1,0 +1,21 @@
+{
+  "id": "langkah-pelan-dan-telapak-tangan-menyusuri",
+  "jenis": "sfx",
+  "judul": "Langkah pelan dan telapak tangan menyusuri dinding",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "file": [
+    "sfx-02-langkah-pelan-dan-telapak-tangan-menyusuri-dinding.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "sfx/sfx-02-langkah-pelan-dan-telapak-tangan-menyusuri-dinding.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-2"
+  ]
+}

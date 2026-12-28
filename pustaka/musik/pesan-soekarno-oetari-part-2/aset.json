@@ -1,0 +1,22 @@
+{
+  "id": "pesan-soekarno-oetari-part-2",
+  "jenis": "musik",
+  "judul": "Pesan Soekarno (Tenang dan menyimpan rahasia, hangat, lalu cemburu)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "file": [
+    "cue-1-pesan-soekarno.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "musik/cue-1-pesan-soekarno.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-2"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "biji-dakon-jatuh-satu-per-satu-tawa-samar-dari",
+  "jenis": "sfx",
+  "judul": "Biji dakon jatuh satu per satu, tawa samar dari luar",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Surabaya dan Bandung, masa Hindia Belanda",
+  "file": [
+    "sfx-04-biji-dakon-jatuh-satu-per-satu-tawa-samar-dari-luar.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-oetari-part-2",
+      "berkas": "sfx/sfx-04-biji-dakon-jatuh-satu-per-satu-tawa-samar-dari-luar.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-oetari-part-2"
+  ]
+}
