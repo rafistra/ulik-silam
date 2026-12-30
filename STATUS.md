@@ -9,8 +9,8 @@ Diperbarui: 2026-12-31, 108 proyek
 | Bank ide | 1 | - |
 | Brief | 0 | - |
 | Naskah terverifikasi | 33 | - |
-| Aset | 2 | 2 / 2 |
-| Rakit & render | 2 | 0 / 2 |
+| Aset | 1 | 1 / 2 |
+| Rakit & render | 3 | 1 / 2 |
 | Tayang | 70 | - |
 | Evaluasi | 0 | - |
 
@@ -58,13 +58,13 @@ Diperbarui: 2026-12-31, 108 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin (prioritas 5) | Narasi | Sejarah | - | - | - |
 | narasi-semar-mbangun-kahyangan | Semar Membangun Kahyangan | Narasi | Legenda, Mitos | - | - | - |
 
 ### Rakit & render
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin (prioritas 5) | Narasi | Sejarah | 2026-12-31 | - | - |
 | gabungan-narasi-inggit-garnasih | Kuantar ke Gerbang: Inggit Garnasih (seri lengkap) | Gabungan | Gabungan, 3 bagian | 2026-12-16 | - | - |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
 
