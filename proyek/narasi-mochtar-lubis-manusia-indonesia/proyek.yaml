@@ -4,7 +4,7 @@ format: Narasi
 lapisan: ["Sejarah"]
 latar: "Jakarta"
 seri: ""
-tahap: Naskah terverifikasi
+tahap: Aset
 prioritas: 5
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1.1, 2026-12-18"
@@ -18,7 +18,7 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep v1.1 (2026-12-18): narasi adegan 2, 3, 5, 6 dipangkas atas persetujuan Rafi. Perkiraan ±2:56 dengan suara Citra, kartu judul, dan jedaAkhir 0,45; siap ke tahap Aset"
+catatan: "Konsep v1.1 (2026-12-18): narasi adegan 2, 3, 5, 6 dipangkas atas persetujuan Rafi. Perkiraan ±2:56 dengan suara Citra, kartu judul, dan jedaAkhir 0,45. Masuk tahap Aset 30 Desember 2026"
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
 jjcore_model: eleven_v4_turbo

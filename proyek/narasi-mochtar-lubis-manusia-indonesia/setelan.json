@@ -1,0 +1,15 @@
+{
+  "SETELAN_ADEGAN": {
+    "10": {
+      "kataKunci": [
+        "berjiwa seni"
+      ]
+    }
+  },
+  "KARTU_JUDUL": {
+    "keterangan": "Kisah Mochtar Lubis, 1956–1977"
+  },
+  "JEDA_ADEGAN": {
+    "jedaAkhir": 0.45
+  }
+}

@@ -2,14 +2,14 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-28, 108 proyek
+Diperbarui: 2026-12-30, 108 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 34 | - |
-| Aset | 1 | 1 / 2 |
+| Naskah terverifikasi | 33 | - |
+| Aset | 2 | 2 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 70 | - |
 | Evaluasi | 0 | - |
@@ -23,7 +23,6 @@ Diperbarui: 2026-12-28, 108 proyek
 | narasi-anak-dari-bayangan | Anak dari Bayangan (prioritas 1) | Narasi | Legenda, Mitos | - | - | - |
 | narasi-lomba-menelan-gunung | Lomba Menelan Gunung (prioritas 3) | Narasi | Mitos | - | - | - |
 | narasi-petruk-dadi-ratu | Petruk Jadi Raja (prioritas 4) | Narasi | Legenda | - | - | - |
-| narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin (prioritas 5) | Narasi | Sejarah | - | - | - |
 | pov-wallace-ternate | Esai dari Gubuk Demam (prioritas 6) | POV | Sejarah | - | - | - |
 | pov-awak-jung-pati-unus | Jung Sebesar Bukit (prioritas 7) | POV | Sejarah | - | - | - |
 | pov-awak-benares-tambora | Dentuman dari Selatan (prioritas 8) | POV | Sejarah | - | - | - |
@@ -59,6 +58,7 @@ Diperbarui: 2026-12-28, 108 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin (prioritas 5) | Narasi | Sejarah | - | - | - |
 | narasi-semar-mbangun-kahyangan | Semar Membangun Kahyangan | Narasi | Legenda, Mitos | - | - | - |
 
 ### Rakit & render
