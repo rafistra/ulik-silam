@@ -4,8 +4,8 @@ format: Narasi
 lapisan: ["Sejarah"]
 latar: "Jakarta"
 seri: ""
-tahap: Rakit & render
-prioritas: 5
+tahap: Tayang
+prioritas: null
 platform: ["TikTok", "YouTube Shorts"]
 versi_konsep: "v1.2, 2026-12-31"
 merek: null
@@ -14,11 +14,11 @@ lembar_karakter: ["Mochtar Lubis (1956)", "Mochtar Lubis (1970-an)", "Margono Dj
 aset: {ilustrasi: 17, narasi: 17, musik: 3, sfx: 16}
 render: render/narasi-mochtar-lubis-manusia-indonesia-2026-12-30-v1.mp4
 tanggal_render: 2026-12-31
-tanggal_tayang: null
+tanggal_tayang: 2026-12-31
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep v1.1 (2026-12-18): narasi adegan 2, 3, 5, 6 dipangkas atas persetujuan Rafi. Perkiraan ±2:56 dengan suara Citra, kartu judul, dan jedaAkhir 0,45. Masuk tahap Aset 30 Desember 2026. Render v1 selesai 31 Desember 2026 (2:40, klip di adegan 1 direnggangkan, SFX diturunkan). Gambar adegan 9 dipakai apa adanya (keputusan Rafi). Sampul dari adegan 10 sudah dirender"
+catatan: "Konsep v1.1 (2026-12-18): narasi adegan 2, 3, 5, 6 dipangkas atas persetujuan Rafi. Perkiraan ±2:56 dengan suara Citra, kartu judul, dan jedaAkhir 0,45. Masuk tahap Aset 30 Desember 2026. Render v1 selesai 31 Desember 2026 (2:40, klip di adegan 1 direnggangkan, SFX diturunkan). Gambar adegan 9 dipakai apa adanya (keputusan Rafi). Sampul dari adegan 10 sudah dirender. Tayang 31 Desember 2026"
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
 jjcore_model: eleven_v4_turbo
