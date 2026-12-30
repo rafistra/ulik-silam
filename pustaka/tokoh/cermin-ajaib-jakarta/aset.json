@@ -1,0 +1,24 @@
+{
+  "id": "cermin-ajaib-jakarta",
+  "jenis": "tokoh",
+  "judul": "Cermin Ajaib",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta",
+  "tokoh": [
+    "Cermin Ajaib"
+  ],
+  "file": [
+    "lembar-cermin-ajaib.jpeg"
+  ],
+  "alat": "Gemini",
+  "asal": [
+    {
+      "proyek": "narasi-mochtar-lubis-manusia-indonesia",
+      "berkas": "ilustrasi/lembar-cermin-ajaib.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-mochtar-lubis-manusia-indonesia"
+  ]
+}

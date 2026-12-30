@@ -1,0 +1,33 @@
+{
+  "id": "mochtar-lubis-1970-an",
+  "jenis": "tokoh",
+  "judul": "Mochtar Lubis (1970-an)",
+  "versi": 1,
+  "status": "draf",
+  "era": "1970",
+  "wilayah": "Jakarta",
+  "tokoh": [
+    "Mochtar Lubis (1970-an)"
+  ],
+  "file": [
+    "lembar-mochtar-lubis-1970-an.jpeg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Mochtar Lubis (1979)",
+      "url": "https://commons.wikimedia.org/wiki/File:Mochtar_Lubis_%281979%29.jpg",
+      "lisensi": "CC0 (Rob Bogaerts, Anefo, Nationaal Archief 930-2101)",
+      "unsur": "bentuk wajah, mata, kerutan, dan rambut. Turtleneck dan jasnya tidak diambil"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-mochtar-lubis-manusia-indonesia",
+      "berkas": "ilustrasi/lembar-mochtar-lubis-1970-an.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-mochtar-lubis-manusia-indonesia"
+  ]
+}

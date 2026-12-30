@@ -1,0 +1,22 @@
+{
+  "id": "cermin-mochtar-lubis-manusia",
+  "jenis": "musik",
+  "judul": "Cermin (Penasaran dan berkabut, menegang tipis, lalu hangat)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta",
+  "file": [
+    "cue-2-cermin.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-mochtar-lubis-manusia-indonesia",
+      "berkas": "musik/cue-2-cermin.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-mochtar-lubis-manusia-indonesia"
+  ]
+}

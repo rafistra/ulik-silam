@@ -1,0 +1,33 @@
+{
+  "id": "margono-djojohadikusumo-1977",
+  "jenis": "tokoh",
+  "judul": "Margono Djojohadikusumo",
+  "versi": 1,
+  "status": "draf",
+  "era": "1977",
+  "wilayah": "Jakarta",
+  "tokoh": [
+    "Margono Djojohadikusumo"
+  ],
+  "file": [
+    "lembar-margono-djojohadikusumo.jpeg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Margono Djojohadikusumo, Kami Perkenalkan, hlm. 86",
+      "url": "https://commons.wikimedia.org/wiki/File:Margono_Djojohadikusumo,_Kami_Perkenalkan_%281952%29,_p86.jpg",
+      "lisensi": "domain publik (Kementerian Penerangan, 1950)",
+      "unsur": "bentuk wajah, kerut dahi, hidung, dan telinga"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-mochtar-lubis-manusia-indonesia",
+      "berkas": "ilustrasi/lembar-margono-djojohadikusumo.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-mochtar-lubis-manusia-indonesia"
+  ]
+}

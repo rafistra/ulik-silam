@@ -1,0 +1,33 @@
+{
+  "id": "mochtar-lubis-1956",
+  "jenis": "tokoh",
+  "judul": "Mochtar Lubis (1956)",
+  "versi": 1,
+  "status": "draf",
+  "era": "1956",
+  "wilayah": "Jakarta",
+  "tokoh": [
+    "Mochtar Lubis (1956)"
+  ],
+  "file": [
+    "lembar-mochtar-lubis-1956.jpeg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Mochtar Lubis, Kesusastraan Modern Indonesia, hlm. 216",
+      "url": "https://commons.wikimedia.org/wiki/File:Mochtar_Lubis_Kesusastraan_Modern_Indonesia_p216.jpg",
+      "lisensi": "domain publik (foto Kementerian Penerangan, dimuat di buku H.B. Jassin, ±1955)",
+      "unsur": "bentuk wajah, alis, hidung, bibir, dan jambul rambut"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-mochtar-lubis-manusia-indonesia",
+      "berkas": "ilustrasi/lembar-mochtar-lubis-1956.jpeg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-mochtar-lubis-manusia-indonesia"
+  ]
+}

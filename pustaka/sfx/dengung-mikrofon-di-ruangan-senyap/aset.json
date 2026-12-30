@@ -1,0 +1,21 @@
+{
+  "id": "dengung-mikrofon-di-ruangan-senyap",
+  "jenis": "sfx",
+  "judul": "Dengung mikrofon di ruangan senyap",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta",
+  "file": [
+    "sfx-01-dengung-mikrofon-di-ruangan-senyap.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-mochtar-lubis-manusia-indonesia",
+      "berkas": "sfx/sfx-01-dengung-mikrofon-di-ruangan-senyap.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-mochtar-lubis-manusia-indonesia"
+  ]
+}

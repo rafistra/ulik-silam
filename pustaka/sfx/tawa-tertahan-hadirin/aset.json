@@ -1,0 +1,21 @@
+{
+  "id": "tawa-tertahan-hadirin",
+  "jenis": "sfx",
+  "judul": "Tawa tertahan hadirin",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta",
+  "file": [
+    "sfx-11-tawa-tertahan-hadirin.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-mochtar-lubis-manusia-indonesia",
+      "berkas": "sfx/sfx-11-tawa-tertahan-hadirin.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-mochtar-lubis-manusia-indonesia"
+  ]
+}

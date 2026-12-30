@@ -1,0 +1,22 @@
+{
+  "id": "seperti-bapak-sendiri-mochtar-lubis-manusia",
+  "jenis": "musik",
+  "judul": "Seperti Bapak Sendiri (Ringan, lalu dekat dan hampir senyap, ditutup terbuka seperti pertanyaan)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta",
+  "file": [
+    "cue-3-seperti-bapak-sendiri.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-mochtar-lubis-manusia-indonesia",
+      "berkas": "musik/cue-3-seperti-bapak-sendiri.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-mochtar-lubis-manusia-indonesia"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mesin-cetak-koran-berputar",
+  "jenis": "sfx",
+  "judul": "Mesin cetak koran berputar",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Jakarta",
+  "file": [
+    "sfx-04-mesin-cetak-koran-berputar.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-mochtar-lubis-manusia-indonesia",
+      "berkas": "sfx/sfx-04-mesin-cetak-koran-berputar.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-mochtar-lubis-manusia-indonesia"
+  ]
+}
