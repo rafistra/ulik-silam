@@ -18,8 +18,8 @@ tanggal_tayang: null
 tautan: {tiktok: null, shorts: null}
 metrik: {views: null, rata_tonton_detik: null, simpan: null, bagikan: null, diperbarui: null}
 asal_ide: ""
-catatan: "Konsep v1.1 (2026-12-18): narasi adegan 2, 3, 5, 6 dipangkas atas persetujuan Rafi. Perkiraan ±2:56 dengan suara Citra, kartu judul, dan jedaAkhir 0,45. Masuk tahap Aset 30 Desember 2026. Render v1 selesai 31 Desember 2026 (2:40, klip di adegan 1 direnggangkan, SFX diturunkan). Sebelum tayang: ganti gambar adegan 9 (wajah pejabat terlalu mirip orang sungguhan), lalu render ulang; sampul belum dirender"
+catatan: "Konsep v1.1 (2026-12-18): narasi adegan 2, 3, 5, 6 dipangkas atas persetujuan Rafi. Perkiraan ±2:56 dengan suara Citra, kartu judul, dan jedaAkhir 0,45. Masuk tahap Aset 30 Desember 2026. Render v1 selesai 31 Desember 2026 (2:40, klip di adegan 1 direnggangkan, SFX diturunkan). Gambar adegan 9 dipakai apa adanya (keputusan Rafi). Sampul dari adegan 10 sudah dirender"
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
 jjcore_model: eleven_v4_turbo
-sampul: {"adegan":10}
+sampul: {"adegan":10,"latar":"Mochtar Lubis"}
