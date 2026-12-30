@@ -4,7 +4,7 @@ kanal: ulik-silam
 skill: narasi-sejarah
 jenis: Narasi sejarah, bersambung
 jumlah: 2
-gabungan: true
+gabungan: false
 urutan: ["narasi-oetari-part-1","narasi-oetari-part-2"]
-status: berjalan
-catatan: "Dibagi menurut siapa yang bercerita: Part 1 versi Soekarno (otobiografi), Part 2 versi Oetari (koran 1986). Aturan gabungan dan rincian keputusan di SERI.md."
+status: selesai
+catatan: "Dibagi menurut siapa yang bercerita: Part 1 versi Soekarno (otobiografi), Part 2 versi Oetari (koran 1986). Kedua part sudah tayang dan tidak digabung (keputusan Rafi, 30 Desember 2026). Rincian keputusan di SERI.md."

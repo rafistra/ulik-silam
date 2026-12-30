@@ -19,6 +19,8 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Brief dan aturan ser
 
 ## Aturan agar video gabungan tidak membingungkan
 
+Video gabungan tidak jadi dibuat (keputusan Rafi, 30 Desember 2026): kedua part berdiri sendiri. Aturan ini tetap disimpan sebagai catatan.
+
 1. Judul Part berfokus ke Oetari (permintaan Rafi, 26 Desember 2026). Part 1 berjudul "Oetari, Istri Pertama Soekarno"; penceritanya ditandai lewat keterangan kartu judul ("Menurut otobiografi Soekarno, 1965"). Part 2 berjudul "Oetari Punya Cerita Sendiri" dengan keterangan "Menurut wawancara Oetari, 1986". Video tidak memuat tulisan "Part n" maupun "Bersambung"; Rafi menanyakan minat penonton pada Part 2 lewat komentar sebelum memutuskan lanjut.
 2. Akhir Part 1 menjadi jembatan ("Tetapi Oetari punya ceritanya sendiri") tanpa menyebut "part berikutnya", jadi tetap pas saat ditonton terpisah maupun digabung.
 3. Part 2 dibuka di 1986, lalu mundur ke 1921 dengan teks layar tempat dan tahun. Waktu hanya mundur satu kali.
@@ -43,7 +45,7 @@ Disetujui Rafi 26 Desember 2026. Judul Part 2 dan gabungan boleh ditinjau lagi s
 | --- | --- | --- | --- |
 | Part 1 | Sebelum Inggit, Ada Oetari | Kisah istri pertama Soekarno | Adegan 12 (lorong) |
 | Part 2 | Oetari Punya Cerita Sendiri | Siti Oetari | Adegan 7 (Oetari di balik pintu) |
-| Gabungan | Satu Pernikahan, Dua Cerita | Kisah Oetari, istri pertama Soekarno | Belum dipilih |
+| Gabungan (tidak dibuat) | Satu Pernikahan, Dua Cerita | Kisah Oetari, istri pertama Soekarno | - |
 
 Judul di dalam video Part 1 tetap "Oetari, Istri Pertama Soekarno". Di video gabungan, judul sampul juga tampil di kartu judul.
 
