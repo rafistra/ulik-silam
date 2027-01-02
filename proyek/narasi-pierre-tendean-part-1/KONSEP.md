@@ -727,7 +727,7 @@ Belum terselesaikan: klaim 1 (permohonan ibu) dan 10 (perahu nelayan) masih 1 su
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1: Tempat yang Lebih Aman | 1958 sampai 15 April 1965 | Bisakah seorang ibu menjauhkan anaknya dari bahaya? | Permohonan dikabulkan; orang tua Pierre lega | disetujui |
+| 1: Tempat yang Lebih Aman | 1958 sampai 15 April 1965 | Bisakah seorang ibu menjauhkan anaknya dari bahaya? | Permohonan dikabulkan; orang tua Pierre lega | tayang 2027-01-02 |
 | 2: Besok Pierre Pulang | Juli sampai Oktober 1965, lalu 1967 | Apa yang terjadi di tempat yang dikira aman itu? | Pesan terakhir sang ibu tentang selimut Pierre | disetujui |
 
 ## Alur produksi dan checklist

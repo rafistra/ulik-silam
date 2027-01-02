@@ -10,8 +10,8 @@ Diperbarui: 2027-01-02, 110 proyek
 | Brief | 0 | - |
 | Naskah terverifikasi | 34 | - |
 | Aset | 1 | 1 / 2 |
-| Rakit & render | 3 | 1 / 2 |
-| Tayang | 71 | - |
+| Rakit & render | 2 | 0 / 2 |
+| Tayang | 72 | - |
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
@@ -65,7 +65,6 @@ Diperbarui: 2027-01-02, 110 proyek
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
-| narasi-pierre-tendean-part-1 | Tempat yang Lebih Aman | Narasi, pencerita, Part 1 dari 2 | Sejarah | 2027-01-02 | - | - |
 | gabungan-narasi-inggit-garnasih | Kuantar ke Gerbang: Inggit Garnasih (seri lengkap) | Gabungan | Gabungan, 3 bagian | 2026-12-16 | - | - |
 | gabungan-sehelai-sarung | Sehelai Sarung (seri lengkap) | Gabungan | Gabungan, 5 bagian | 2026-12-10 | - | - |
 
@@ -79,6 +78,7 @@ Diperbarui: 2027-01-02, 110 proyek
 | pov-roehana-koeddoes | POV: Kamu Roehana Koeddoes di Koto Gadang, 1912 (prioritas 4) | POV | Sejarah | 2026-11-23 | 1.047 | 1.248 |
 | pov-buruh-minyak-sangasanga | POV: Kamu Buruh Minyak di Sangasanga 1947 (prioritas 5) | POV | Sejarah | 2026-11-29 | - | - |
 | pov-kuli-deli-rhemrev | POV: Kamu Kuli Kontrak di Kebun Tembakau Deli (prioritas 6) | POV | Sejarah | 2026-12-03 | - | - |
+| narasi-pierre-tendean-part-1 | Tempat yang Lebih Aman | Narasi, pencerita, Part 1 dari 2 | Sejarah | 2027-01-02 | - | - |
 | narasi-mochtar-lubis-manusia-indonesia | Malam Indonesia Bercermin | Narasi | Sejarah | 2026-12-31 | - | - |
 | narasi-oetari-part-2 | Oetari Punya Cerita Sendiri | Narasi, pencerita, Part 2 dari 2 | Sejarah | 2026-12-28 | - | - |
 | narasi-oetari-part-1 | Oetari, Istri Pertama Soekarno | Narasi, pencerita, Part 1 dari 2 | Sejarah | 2026-12-26 | - | - |

@@ -24,7 +24,7 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Pembagian part diset
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1: Tempat yang Lebih Aman | 1958 sampai 15 April 1965 | Bisakah seorang ibu menjauhkan anaknya dari bahaya? | Permohonan dikabulkan; orang tua Pierre lega | disetujui |
+| 1: Tempat yang Lebih Aman | 1958 sampai 15 April 1965 | Bisakah seorang ibu menjauhkan anaknya dari bahaya? | Permohonan dikabulkan; orang tua Pierre lega | tayang 2027-01-02 |
 | 2: Besok Pierre Pulang | Juli sampai Oktober 1965, lalu 1967 | Apa yang terjadi di tempat yang dikira aman itu? | Pesan terakhir sang ibu tentang selimut Pierre | disetujui |
 
 Naskah kedua part disetujui Rafi 2 Januari 2027, termasuk dua perubahan dari rencana awal: judul kerja Part 2 "Teuku Umar 40" menjadi "Besok Pierre Pulang", dan titik akhirnya bergeser dari sisi jenazah Pierre (5 Oktober 1965) ke wafatnya sang ibu (1967).
