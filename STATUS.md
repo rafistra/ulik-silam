@@ -8,8 +8,8 @@ Diperbarui: 2027-01-02, 110 proyek
 | --- | --- | --- |
 | Bank ide | 1 | - |
 | Brief | 0 | - |
-| Naskah terverifikasi | 34 | - |
-| Aset | 1 | 1 / 2 |
+| Naskah terverifikasi | 33 | - |
+| Aset | 2 | 2 / 2 |
 | Rakit & render | 2 | 0 / 2 |
 | Tayang | 72 | - |
 | Evaluasi | 0 | - |
@@ -53,12 +53,12 @@ Diperbarui: 2027-01-02, 110 proyek
 | pov-monginsidi-makassar | Guru Muda dari Malalayang (prioritas 33) | POV | Sejarah | - | - | - |
 | narasi-bagong-kembar | Bagong yang Mana? | Narasi | Legenda | - | - | - |
 | narasi-gareng-dadi-ratu | Harga Sehelai Jala | Narasi | Legenda | - | - | - |
-| narasi-pierre-tendean-part-2 | Besok Pierre Pulang | Narasi, pencerita, Part 2 dari 2 | Sejarah | - | - | - |
 
 ### Aset
 
 | Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
 | --- | --- | --- | --- | --- | --- | --- |
+| narasi-pierre-tendean-part-2 | Besok Pierre Pulang | Narasi, pencerita, Part 2 dari 2 | Sejarah | - | - | - |
 | narasi-semar-mbangun-kahyangan | Semar Membangun Kahyangan | Narasi | Legenda, Mitos | - | - | - |
 
 ### Rakit & render
