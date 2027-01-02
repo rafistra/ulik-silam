@@ -1,5 +1,237 @@
 {
   "KARTU_JUDUL": {
     "keterangan": "Menurut biografi Pierre, 1983"
+  },
+  "SETELAN_AUDIO": {
+    "musik": 0.07,
+    "musikHening": 0.03,
+    "musikJudul": 0.2
+  },
+  "SETELAN_MUSIK": {
+    "1": {
+      "dariGabungan": 3
+    }
+  },
+  "SETELAN_SFX": {
+    "1": {
+      "volume": 0.6,
+      "ulang": true
+    },
+    "2": {
+      "volume": 0.9,
+      "ulang": false
+    },
+    "3": {
+      "volume": 0.42,
+      "ulang": false
+    },
+    "4": {
+      "volume": 0.8,
+      "ulang": true
+    },
+    "5": {
+      "detik": 0.2,
+      "volume": 0.38,
+      "ulang": false
+    },
+    "6": {
+      "volume": 0.5,
+      "ulang": true
+    },
+    "7": {
+      "detik": 0,
+      "volume": 0.5,
+      "ulang": false
+    },
+    "8": {
+      "volume": 0.7,
+      "ulang": false
+    },
+    "9": {
+      "volume": 0.7,
+      "ulang": true
+    },
+    "10": {
+      "volume": 0.48,
+      "ulang": true
+    },
+    "11": {
+      "detik": 0.1,
+      "volume": 0.18,
+      "ulang": false
+    },
+    "12": {
+      "volume": 0.38,
+      "ulang": true
+    }
+  },
+  "EFEK_ADEGAN": {
+    "1": [
+      {
+        "efek": "debu-cahaya",
+        "x": 20,
+        "y": 26,
+        "lebar": 44,
+        "tinggi": 36,
+        "kuat": 0.6
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.35
+      }
+    ],
+    "2": [
+      {
+        "efek": "kedip-pelita",
+        "x": 50,
+        "y": 18.5,
+        "kuat": 0.45
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.35
+      }
+    ],
+    "3": [
+      {
+        "efek": "debu-cahaya",
+        "x": 72,
+        "y": 30,
+        "lebar": 54,
+        "tinggi": 44,
+        "kuat": 0.9
+      }
+    ],
+    "4": [
+      {
+        "efek": "kabut",
+        "y": 27,
+        "tinggi": 22,
+        "kuat": 0.6
+      }
+    ],
+    "5": [
+      {
+        "efek": "debu-cahaya",
+        "x": 62,
+        "y": 32,
+        "lebar": 56,
+        "tinggi": 40,
+        "kuat": 0.8
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.25
+      }
+    ],
+    "6": [
+      {
+        "efek": "kabut",
+        "y": 47,
+        "tinggi": 14,
+        "kuat": 0.3
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.35
+      }
+    ],
+    "7": [
+      {
+        "efek": "kedip-pelita",
+        "x": 35.5,
+        "y": 23,
+        "kuat": 0.22
+      },
+      {
+        "efek": "denyut-gelap",
+        "x": 54,
+        "kuat": 0.35
+      }
+    ],
+    "8": [
+      {
+        "efek": "kedip-pelita",
+        "x": 83,
+        "y": 26.5,
+        "kuat": 0.3
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.6
+      }
+    ],
+    "9": [
+      {
+        "efek": "debu-cahaya",
+        "x": 72,
+        "y": 34,
+        "lebar": 52,
+        "tinggi": 46,
+        "kuat": 0.8
+      }
+    ],
+    "10": [
+      {
+        "efek": "debu-cahaya",
+        "x": 70,
+        "y": 32,
+        "lebar": 44,
+        "tinggi": 36,
+        "kuat": 0.5
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.45
+      }
+    ],
+    "11": [
+      {
+        "efek": "debu-cahaya",
+        "x": 18,
+        "y": 36,
+        "lebar": 40,
+        "tinggi": 50,
+        "kuat": 0.8
+      }
+    ],
+    "12": [
+      {
+        "efek": "debu-cahaya",
+        "x": 28,
+        "y": 38,
+        "lebar": 50,
+        "tinggi": 48,
+        "kuat": 0.9
+      }
+    ],
+    "13": [
+      {
+        "efek": "debu-cahaya",
+        "x": 58,
+        "y": 44,
+        "lebar": 84,
+        "tinggi": 48,
+        "kuat": 0.6
+      },
+      {
+        "efek": "vinyet-hening",
+        "kuat": 0.25
+      }
+    ]
+  },
+  "SETELAN_ADEGAN": {
+    "8": {
+      "kenBurns": {
+        "skala": [
+          1.3,
+          1.07
+        ],
+        "geserY": [
+          -14.5,
+          0
+        ]
+      }
+    }
   }
 }
