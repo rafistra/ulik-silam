@@ -2,12 +2,12 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2027-01-02, 110 proyek
+Diperbarui: 2027-01-02, 111 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 0 | - |
+| Brief | 1 | - |
 | Naskah terverifikasi | 33 | - |
 | Aset | 1 | 1 / 2 |
 | Rakit & render | 3 | 1 / 2 |
@@ -15,6 +15,12 @@ Diperbarui: 2027-01-02, 110 proyek
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
+
+### Brief
+
+| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| gabungan-narasi-pierre-tendean | Permohonan Seorang Ibu: Pierre Tendean (seri lengkap) | Gabungan | Gabungan, 2 bagian | - | - | - |
 
 ### Naskah terverifikasi
 

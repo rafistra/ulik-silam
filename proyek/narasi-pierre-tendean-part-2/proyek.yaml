@@ -10,12 +10,12 @@ tahap: Rakit & render
 prioritas: null
 platform: ["TikTok","YouTube Shorts"]
 asal_ide: seri/narasi-pierre-tendean/SERI.md
-catatan: "Render v1 selesai 2 Januari 2027 (2:51; klip adegan 1 direnggangkan sepanjang adegan dan kartu judul, efek suasana di semua adegan, jeda 1,3 dtk untuk peluit di adegan 10, musik senyap di adegan 11; musik cue 1 dan 2 dari Part 1; sampul adegan 9). Menunggu ditonton Rafi sebelum tayang. Foto keluarga dari blog hanya acuan wajah."
+catatan: "Render v1 selesai 2 Januari 2027 (2:51; klip adegan 1 direnggangkan sepanjang adegan dan kartu judul, efek suasana di semua adegan, jeda 1,3 dtk untuk peluit di adegan 10, musik senyap di adegan 11; musik cue 1 dan 2 dari Part 1; sampul adegan 15 pilihan Rafi). Menunggu ditonton Rafi sebelum tayang. Foto keluarga dari blog hanya acuan wajah."
 versi_konsep: "v1, 2027-01-02"
 adegan: 16
 jjcore_voice_id: RbNgJzKAV7jpYJNtCBpj
 jjcore_voice: Citra - Gentle, Inviting and Calm
-sampul: {"adegan":9,"latar":"Kisah Pierre Tendean","tiktok":{"x":0,"y":4,"skala":1.12},"youtube":{"x":0,"y":4,"skala":1.12}}
+sampul: {"adegan":15,"latar":"Kisah Pierre Tendean","tiktok":{"x":0,"y":4,"skala":1.12},"youtube":{"x":0,"y":4,"skala":1.12}}
 render: render/narasi-pierre-tendean-part-2-2027-01-02-v1.mp4
 tanggal_render: 2027-01-02
 tanggal_tayang: null

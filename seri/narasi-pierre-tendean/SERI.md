@@ -28,3 +28,10 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Pembagian part diset
 | 2: Besok Pierre Pulang | Juli sampai Oktober 1965, lalu 1967 | Apa yang terjadi di tempat yang dikira aman itu? | Pesan terakhir sang ibu tentang selimut Pierre | disetujui |
 
 Naskah kedua part disetujui Rafi 2 Januari 2027, termasuk dua perubahan dari rencana awal: judul kerja Part 2 "Teuku Umar 40" menjadi "Besok Pierre Pulang", dan titik akhirnya bergeser dari sisi jenazah Pierre (5 Oktober 1965) ke wafatnya sang ibu (1967).
+
+## Video gabungan
+
+Diminta Rafi 2 Januari 2027, hanya untuk TikTok: proyek `gabungan-narasi-pierre-tendean`. Judul, kartu bab, dan caption masih usulan di `GABUNGAN.md`; belum dirender.
+
+- Musik Part 1 dan Part 2 sama di cue 1 dan 2, jadi keduanya terdengar dua kali di video gabungan.
+- Awal musik di bawah kartu judul Part 2 agak sepi; naikkan `musikJudul` atau geser `dariGabungan` sebelum render gabungan.
