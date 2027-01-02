@@ -14,9 +14,11 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Pembagian part diset
 | Permintaan Rafi | Momen dramatis dan emosinya harus terasa (2 Januari 2027) |
 | Hindari | "Saya Nasution" sebagai fakta; rincian penyiksaan dan luka; adegan Lubang Buaya; menyimpulkan dalang G30S; menyalahkan sang ibu |
 | Nama | Narasi menyebut "Pierre", "sang ibu" atau "ibu Pierre", dan "Nasution" |
-| Benda pengikat | Selimut polos di ranjang Pierre, tampak di Part 2 sebelum kembali di adegan terakhir |
+| Benda pengikat | Selimut wol biru debu bergaris krem di ranjang Pierre, tampak di Part 2 adegan 2, 6, dan 8, lalu kembali di adegan 16. Rupanya rekaan |
+| Lembar bersama | Pierre Tendean, Ibu Pierre, Dokter Tendean, Mitzi, dan Rumah Nasution dibuat di Part 1 dan dipakai ulang di Part 2 |
+| Instrumen musik | Felt piano, gitar nilon, dan cello di kedua Part |
 | Keluarga palet | "Pelita & Bayang", sama di kedua Part |
-| Voice narator | Sama di kedua Part, belum dipilih; durasi dihitung dengan suara Citra |
+| Voice narator | Sama di kedua Part; diusulkan Citra (seperti seri Inggit dan Oetari) |
 
 ## Peta seri
 
@@ -25,4 +27,4 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Pembagian part diset
 | 1: Tempat yang Lebih Aman | 1958 sampai 15 April 1965 | Bisakah seorang ibu menjauhkan anaknya dari bahaya? | Permohonan dikabulkan; orang tua Pierre lega | konsep |
 | 2: Besok Pierre Pulang | Juli sampai Oktober 1965, lalu 1967 | Apa yang terjadi di tempat yang dikira aman itu? | Pesan terakhir sang ibu tentang selimut Pierre | konsep |
 
-Perubahan dari rencana yang disetujui, menunggu persetujuan Rafi: judul kerja Part 2 "Teuku Umar 40" menjadi "Besok Pierre Pulang", dan titik akhirnya bergeser dari sisi jenazah Pierre (5 Oktober 1965) ke wafatnya sang ibu (1967).
+Naskah kedua part disetujui Rafi 2 Januari 2027, termasuk dua perubahan dari rencana awal: judul kerja Part 2 "Teuku Umar 40" menjadi "Besok Pierre Pulang", dan titik akhirnya bergeser dari sisi jenazah Pierre (5 Oktober 1965) ke wafatnya sang ibu (1967).
