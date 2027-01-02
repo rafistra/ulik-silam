@@ -161,7 +161,7 @@ Aspect ratio: 9:16
 
 ## Prompt ilustrasi untuk Gemini
 
-Cara pakai: hanya **tiga lembar baru** yang perlu dibuat. Lima lembar lain disalin dari Part 1 ke `ilustrasi/lembar/` proyek ini. Buat **Paviliun Pierre** paling dulu, karena selimutnya harus sama di adegan 2, 6, 8, dan 16. Foto rujukan disimpan sebagai `ilustrasi/rujukan-<nama-tokoh>.jpg`. Unggah lembar yang disebut di baris "Same ...". Untuk adegan 8 unggah juga hasil adegan 6, untuk adegan 13 dan 14 hasil adegan 1, dan untuk adegan 10 hasil adegan 7, supaya ruangnya sama. Bila hasilnya tidak vertikal, minta Gemini mengubahnya ke 9:16.
+Cara pakai: hanya **tiga lembar baru** yang perlu dibuat. Lima lembar lain sudah disalin dari Part 1 sebagai `ilustrasi/lembar-<nama-tokoh>.jpeg` di folder aset proyek ini. Buat **Paviliun Pierre** paling dulu, karena selimutnya harus sama di adegan 2, 6, 8, dan 16. Foto rujukan disimpan sebagai `ilustrasi/rujukan-<nama-tokoh>.jpg`. Unggah lembar yang disebut di baris "Same ...". Untuk adegan 8 unggah juga hasil adegan 6, untuk adegan 13 dan 14 hasil adegan 1, dan untuk adegan 10 hasil adegan 7, supaya ruangnya sama. Bila hasilnya tidak vertikal, minta Gemini mengubahnya ke 9:16.
 
 ### Lembar karakter
 
