@@ -1,0 +1,49 @@
+{
+  "id": "rumah-nasution-1965",
+  "jenis": "tokoh",
+  "judul": "Rumah Nasution",
+  "versi": 1,
+  "status": "draf",
+  "era": "1965",
+  "wilayah": "Semarang, Bandung, dan perairan Riau",
+  "tokoh": [
+    "Rumah Nasution"
+  ],
+  "file": [
+    "lembar-rumah-nasution.jpeg",
+    "rujukan-rumah-nasution-2.jpg",
+    "rujukan-rumah-nasution.jpg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "MuseumJendralAHNasution",
+      "url": "https://commons.wikimedia.org/wiki/File:MuseumJendralAHNasution.jpg",
+      "lisensi": "CC BY-SA 3.0",
+      "unsur": "atap limas, dinding krem, lis hijau, pintu cokelat, bangunan samping, 2010; patung, papan nama, dan pagar hitamnya tidak ditiru"
+    },
+    {
+      "judul": "Museum AH Nasution 4",
+      "url": "https://commons.wikimedia.org/wiki/File:Museum_AH_Nasution_4.jpg",
+      "lisensi": "CC BY-SA 3.0",
+      "unsur": "undakan, pintu, dan jendela angin"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/lembar-rumah-nasution.jpeg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-rumah-nasution-2.jpg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-rumah-nasution.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-pierre-tendean-part-1"
+  ]
+}

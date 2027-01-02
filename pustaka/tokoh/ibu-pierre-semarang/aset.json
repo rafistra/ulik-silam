@@ -1,0 +1,42 @@
+{
+  "id": "ibu-pierre-semarang",
+  "jenis": "tokoh",
+  "judul": "Ibu Pierre",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Semarang, Bandung, dan perairan Riau",
+  "tokoh": [
+    "Ibu Pierre"
+  ],
+  "file": [
+    "lembar-ibu-pierre.jpeg",
+    "rujukan-ibu-pierre-2.jpg",
+    "rujukan-ibu-pierre.jpg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Pierre Tendean di Mata Kakak-Adiknya (dua foto keluarga)",
+      "url": "https://seventhnewsservice.blogspot.com/2015/12/pierre-tendean-di-mata-kakak-adiknya.html",
+      "lisensi": "lisensi tidak dicantumkan, hanya acuan dan tidak ditampilkan di video atau sampul",
+      "unsur": "wajah, garis rambut, dan gaun gelap berbunga kecil"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/lembar-ibu-pierre.jpeg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-ibu-pierre-2.jpg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-ibu-pierre.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-pierre-tendean-part-1"
+  ]
+}

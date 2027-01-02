@@ -1,0 +1,49 @@
+{
+  "id": "nasution-1965",
+  "jenis": "tokoh",
+  "judul": "Nasution",
+  "versi": 1,
+  "status": "draf",
+  "era": "1965",
+  "wilayah": "Semarang, Bandung, dan perairan Riau",
+  "tokoh": [
+    "Nasution"
+  ],
+  "file": [
+    "lembar-nasution.jpeg",
+    "rujukan-nasution-2.jpg",
+    "rujukan-nasution.jpg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Abdul Haris Nasution, Menteri Koordinator Kompartimen Pertahanan & Keamanan",
+      "url": "https://commons.wikimedia.org/wiki/File:Abdul_Haris_Nasution,_Menteri_Koordinator_Kompartimen_Pertahanan_%26_Keamanan_-_Anggota_Kabinet_Dwikora.jpg",
+      "lisensi": "CC BY-SA 4.0 menurut Commons",
+      "unsur": "wajah, rambut, kemeja dinas, dan pita, 1964"
+    },
+    {
+      "judul": "AH Nasution, Sang Saka Melanglang Djagad",
+      "url": "https://commons.wikimedia.org/wiki/File:AH_Nasution,_Sang_Saka_Melanglang_Djagad,_p12.jpg",
+      "lisensi": "domain publik",
+      "unsur": "wajah, 1965"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/lembar-nasution.jpeg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-nasution-2.jpg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-nasution.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-pierre-tendean-part-1"
+  ]
+}

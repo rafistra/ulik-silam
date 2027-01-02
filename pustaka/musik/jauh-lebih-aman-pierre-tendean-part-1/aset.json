@@ -1,0 +1,22 @@
+{
+  "id": "jauh-lebih-aman-pierre-tendean-part-1",
+  "jenis": "musik",
+  "judul": "Jauh Lebih Aman (Pulang, memohon, lalu lega dengan satu nada yang menggantung)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Semarang, Bandung, dan perairan Riau",
+  "file": [
+    "cue-3-jauh-lebih-aman.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "musik/cue-3-jauh-lebih-aman.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-pierre-tendean-part-1"
+  ]
+}

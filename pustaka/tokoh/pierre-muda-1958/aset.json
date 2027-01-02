@@ -1,0 +1,38 @@
+{
+  "id": "pierre-muda-1958",
+  "jenis": "tokoh",
+  "judul": "Pierre Muda",
+  "versi": 1,
+  "status": "draf",
+  "era": "1958",
+  "wilayah": "Semarang, Bandung, dan perairan Riau",
+  "tokoh": [
+    "Pierre Muda"
+  ],
+  "file": [
+    "lembar-pierre-muda.jpeg",
+    "rujukan-pierre-muda.png"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Pierre Rema",
+      "url": "https://commons.wikimedia.org/wiki/File:Pierre_Rema.png",
+      "lisensi": "CC BY-SA 4.0 menurut Commons, pindaian buku *Sang Patriot*, jadi hanya acuan",
+      "unsur": "wajah, alis, telinga, dan jambul rambut, 1958; corak kemejanya tidak ditiru"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/lembar-pierre-muda.jpeg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-pierre-muda.png"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-pierre-tendean-part-1"
+  ]
+}

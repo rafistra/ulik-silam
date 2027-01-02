@@ -1,0 +1,22 @@
+{
+  "id": "di-belakang-perahu-pierre-tendean-part-1",
+  "jenis": "musik",
+  "judul": "Di Belakang Perahu (Gelap dan waspada, lalu nyaris hening)",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Semarang, Bandung, dan perairan Riau",
+  "file": [
+    "cue-2-di-belakang-perahu.mp3"
+  ],
+  "alat": "Suno",
+  "lisensi": "Belum dicatat: cek paket Suno saat lagu dibuat",
+  "asal": [
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "musik/cue-2-di-belakang-perahu.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-pierre-tendean-part-1"
+  ]
+}

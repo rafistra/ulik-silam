@@ -1,0 +1,60 @@
+{
+  "id": "pierre-tendean-1965",
+  "jenis": "tokoh",
+  "judul": "Pierre Tendean",
+  "versi": 1,
+  "status": "draf",
+  "era": "1965",
+  "wilayah": "Semarang, Bandung, dan perairan Riau",
+  "tokoh": [
+    "Pierre Tendean"
+  ],
+  "file": [
+    "lembar-pierre-tendean.jpeg",
+    "rujukan-pierre-tendean-2.png",
+    "rujukan-pierre-tendean-3.jpg",
+    "rujukan-pierre-tendean.jpg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Tendean",
+      "url": "https://commons.wikimedia.org/wiki/File:Tendean.jpg",
+      "lisensi": "domain publik",
+      "unsur": "wajah, rambut cepak, kemeja dinas bersaku dua"
+    },
+    {
+      "judul": "Jenderal Nasution menerima pataka yang dibawa Pierre",
+      "url": "https://commons.wikimedia.org/wiki/File:Jenderal_Nasution_menerima_pataka_yang_dibawa_Pierre.png",
+      "lisensi": "CC BY-SA 4.0 menurut Commons, pindaian buku, jadi hanya acuan",
+      "unsur": "pet gelap bertali terang dan perawakan, 24 September 1965"
+    },
+    {
+      "judul": "Mengenang Pierre Tendean (foto bertali kur ajudan)",
+      "url": "https://lisnafull.blogspot.com/2014/10/mengenang-pierre-tendean.html",
+      "lisensi": "lisensi tidak dicantumkan, hanya acuan dan tidak ditampilkan di video atau sampul",
+      "unsur": "senyum, tali kur ajudan, dan papan nama"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/lembar-pierre-tendean.jpeg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-pierre-tendean-2.png"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-pierre-tendean-3.jpg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-pierre-tendean.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-pierre-tendean-part-1"
+  ]
+}

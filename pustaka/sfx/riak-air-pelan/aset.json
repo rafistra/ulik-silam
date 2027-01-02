@@ -1,0 +1,22 @@
+{
+  "id": "riak-air-pelan",
+  "jenis": "sfx",
+  "judul": "Riak air pelan",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Semarang, Bandung, dan perairan Riau",
+  "file": [
+    "sfx-08-riak-air-pelan.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "sfx/sfx-08-riak-air-pelan.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-pierre-tendean-part-1"
+  ],
+  "catatan": "Turunan dari hening-riak-air-pelan: cipratan keras di awal dibuang dan riaknya dinaikkan agar terdengar di bawah narasi."
+}

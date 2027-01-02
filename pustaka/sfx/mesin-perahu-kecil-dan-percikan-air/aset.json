@@ -1,0 +1,22 @@
+{
+  "id": "mesin-perahu-kecil-dan-percikan-air",
+  "jenis": "sfx",
+  "judul": "Mesin perahu kecil dan percikan air",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Semarang, Bandung, dan perairan Riau",
+  "file": [
+    "sfx-06-mesin-perahu-kecil-dan-percikan-air.mp3"
+  ],
+  "alat": "Belum dicatat (ElevenLabs SFX atau pustaka bunyi)",
+  "asal": [
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "sfx/sfx-06-mesin-perahu-kecil-dan-percikan-air.mp3"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-pierre-tendean-part-1"
+  ],
+  "catatan": "Aslinya 3 dtk; disambung dengan crossfade menjadi 10,6 dtk agar bisa diulang tanpa putus."
+}

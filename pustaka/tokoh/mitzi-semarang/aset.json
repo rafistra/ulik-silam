@@ -1,0 +1,37 @@
+{
+  "id": "mitzi-semarang",
+  "jenis": "tokoh",
+  "judul": "Mitzi",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Semarang, Bandung, dan perairan Riau",
+  "tokoh": [
+    "Mitzi"
+  ],
+  "file": [
+    "lembar-mitzi.jpeg",
+    "rujukan-mitzi.jpg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Pierre Tendean di Mata Kakak-Adiknya (foto Pierre, Mitzi, ibu, dan ayah)",
+      "url": "https://seventhnewsservice.blogspot.com/2015/12/pierre-tendean-di-mata-kakak-adiknya.html",
+      "lisensi": "lisensi tidak dicantumkan, hanya acuan dan tidak ditampilkan di video atau sampul",
+      "unsur": "bentuk wajah dan rambut pendek bervolume"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/lembar-mitzi.jpeg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-mitzi.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-pierre-tendean-part-1"
+  ]
+}

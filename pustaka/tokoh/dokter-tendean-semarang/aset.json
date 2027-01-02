@@ -1,0 +1,42 @@
+{
+  "id": "dokter-tendean-semarang",
+  "jenis": "tokoh",
+  "judul": "Dokter Tendean",
+  "versi": 1,
+  "status": "draf",
+  "wilayah": "Semarang, Bandung, dan perairan Riau",
+  "tokoh": [
+    "Dokter Tendean"
+  ],
+  "file": [
+    "lembar-dokter-tendean.jpeg",
+    "rujukan-dokter-tendean-2.jpg",
+    "rujukan-dokter-tendean.jpg"
+  ],
+  "alat": "Gemini",
+  "rujukan": [
+    {
+      "judul": "Pierre Tendean di Mata Kakak-Adiknya (dua foto keluarga)",
+      "url": "https://seventhnewsservice.blogspot.com/2015/12/pierre-tendean-di-mata-kakak-adiknya.html",
+      "lisensi": "lisensi tidak dicantumkan, hanya acuan dan tidak ditampilkan di video atau sampul",
+      "unsur": "wajah, rambut putih cepak, kemeja terang, jas terang"
+    }
+  ],
+  "asal": [
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/lembar-dokter-tendean.jpeg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-dokter-tendean-2.jpg"
+    },
+    {
+      "proyek": "narasi-pierre-tendean-part-1",
+      "berkas": "ilustrasi/rujukan-dokter-tendean.jpg"
+    }
+  ],
+  "dipakai_di": [
+    "narasi-pierre-tendean-part-1"
+  ]
+}
