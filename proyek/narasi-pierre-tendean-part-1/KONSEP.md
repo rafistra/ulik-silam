@@ -19,8 +19,8 @@
 | Premis | Seorang ibu berusaha menjauhkan anak lelaki satu-satunya dari bahaya, dan berhasil memindahkannya ke tempat yang dikira lebih aman. |
 | Sudut cerita | Dari mata usaha sang ibu: hook membuka akibatnya, lalu cerita mundur ke 1958 dan berakhir saat orang tua Pierre lega |
 | Hindari | Kalimat "Saya Nasution" sebagai fakta; rincian penyiksaan dan luka; adegan Lubang Buaya; menyimpulkan dalang G30S; menyalahkan sang ibu |
-| Asumsi | Usulan voice: Citra, sama dengan seri Inggit dan Oetari; durasi dihitung dengan kecepatan terukurnya (±114 kata per menit). Warna seragam zaitun adalah tafsir, karena semua foto sezaman hitam-putih |
-| Versi | v0.2, 2027-01-02 |
+| Asumsi | Voice Citra, sama dengan seri Inggit dan Oetari (disetujui Rafi); durasi dihitung dengan kecepatan terukurnya (±114 kata per menit). Warna seragam zaitun adalah tafsir, karena semua foto sezaman hitam-putih |
+| Versi | v1, 2027-01-02 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -473,7 +473,7 @@ Keep the illustration style, faces, clothing, colors and composition unchanged. 
 
 **Stability:** Natural
 
-Suara diusulkan sama dengan seri Inggit dan Oetari, dan harus sama di kedua Part.
+Suara sama dengan seri Inggit dan Oetari, dan harus sama di kedua Part.
 
 - Babak 1 (hook): tenang, tanpa menekan; jeda jelas sebelum "dalam tugas yang dikira lebih aman".
 - Babak 2 (latar): hangat; "Pierre memang sengaja" sedikit tersenyum; "membawa kue" pelan; "sangat cemas" turun.
@@ -727,14 +727,15 @@ Belum terselesaikan: klaim 1 (permohonan ibu) dan 10 (perahu nelayan) masih 1 su
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1: Tempat yang Lebih Aman | 1958 sampai 15 April 1965 | Bisakah seorang ibu menjauhkan anaknya dari bahaya? | Permohonan dikabulkan; orang tua Pierre lega | konsep |
-| 2: Besok Pierre Pulang | Juli sampai Oktober 1965, lalu 1967 | Apa yang terjadi di tempat yang dikira aman itu? | Pesan terakhir sang ibu tentang selimut Pierre | konsep |
+| 1: Tempat yang Lebih Aman | 1958 sampai 15 April 1965 | Bisakah seorang ibu menjauhkan anaknya dari bahaya? | Permohonan dikabulkan; orang tua Pierre lega | disetujui |
+| 2: Besok Pierre Pulang | Juli sampai Oktober 1965, lalu 1967 | Apa yang terjadi di tempat yang dikira aman itu? | Pesan terakhir sang ibu tentang selimut Pierre | disetujui |
 
 ## Alur produksi dan checklist
 
 - [x] Tahap 1: sudut cerita dan dua part disetujui Rafi (2 Januari 2027)
 - [x] Tahap 2A: naskah dan verifikasi disetujui Rafi (2 Januari 2027)
-- [ ] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption selesai, menunggu persetujuan Rafi
+- [x] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption disetujui Rafi (2 Januari 2027)
+- [ ] Produksi dengan skill pov-produksi: "Kerjakan produksi video dari KONSEP.md ini dengan skill pov-produksi. Ini video format narasi: semua bidikan B, tanpa posisi kamu."
 
 ## Sumber
 

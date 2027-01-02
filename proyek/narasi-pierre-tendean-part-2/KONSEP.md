@@ -19,8 +19,8 @@
 | Premis | Pierre berjanji pulang esok hari ke rumah ibunya; malam itu ia dibawa pergi karena satu kata yang tak terdengar. |
 | Sudut cerita | Dibuka di hari ulang tahun sang ibu, lalu malam di Teuku Umar 40, lalu kembali ke sang ibu sampai pesan terakhirnya |
 | Hindari | Kalimat "Saya Nasution" sebagai fakta; rincian penyiksaan dan luka; adegan Lubang Buaya; menyimpulkan dalang G30S; menyalahkan sang ibu; memerintah penonton untuk sedih |
-| Asumsi | Voice sama dengan Part 1 (usulan: Citra); durasi dihitung dengan kecepatan terukurnya (±114 kata per menit). Rupa selimut dan isi kamar paviliun adalah rekaan |
-| Versi | v0.2, 2027-01-02 |
+| Asumsi | Voice sama dengan Part 1 (Citra); durasi dihitung dengan kecepatan terukurnya (±114 kata per menit). Rupa selimut dan isi kamar paviliun adalah rekaan |
+| Versi | v1, 2027-01-02 |
 
 ## Gaya visual dan konsistensi tokoh
 
@@ -817,14 +817,15 @@ Kalimat Belanda di adegan 15 benar secara tata bahasa. Belum terselesaikan: pesa
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1: Tempat yang Lebih Aman | 1958 sampai 15 April 1965 | Bisakah seorang ibu menjauhkan anaknya dari bahaya? | Permohonan dikabulkan; orang tua Pierre lega | konsep |
-| 2: Besok Pierre Pulang | Juli sampai Oktober 1965, lalu 1967 | Apa yang terjadi di tempat yang dikira aman itu? | Pesan terakhir sang ibu tentang selimut Pierre | konsep |
+| 1: Tempat yang Lebih Aman | 1958 sampai 15 April 1965 | Bisakah seorang ibu menjauhkan anaknya dari bahaya? | Permohonan dikabulkan; orang tua Pierre lega | disetujui |
+| 2: Besok Pierre Pulang | Juli sampai Oktober 1965, lalu 1967 | Apa yang terjadi di tempat yang dikira aman itu? | Pesan terakhir sang ibu tentang selimut Pierre | disetujui |
 
 ## Alur produksi dan checklist
 
 - [x] Tahap 1: sudut cerita dan dua part disetujui Rafi (2 Januari 2027)
 - [x] Tahap 2A: naskah dan verifikasi disetujui Rafi (2 Januari 2027)
-- [ ] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption selesai, menunggu persetujuan Rafi
+- [x] Tahap 2B: visual, audio, kartu Ulikan, judul dan caption disetujui Rafi (2 Januari 2027)
+- [ ] Produksi dengan skill pov-produksi: "Kerjakan produksi video dari KONSEP.md ini dengan skill pov-produksi. Ini video format narasi: semua bidikan B, tanpa posisi kamu."
 
 ## Sumber
 

@@ -18,13 +18,13 @@ Rencana seri narasi sejarah (skill narasi-sejarah), 2 Part. Pembagian part diset
 | Lembar bersama | Pierre Tendean, Ibu Pierre, Dokter Tendean, Mitzi, dan Rumah Nasution dibuat di Part 1 dan dipakai ulang di Part 2 |
 | Instrumen musik | Felt piano, gitar nilon, dan cello di kedua Part |
 | Keluarga palet | "Pelita & Bayang", sama di kedua Part |
-| Voice narator | Sama di kedua Part; diusulkan Citra (seperti seri Inggit dan Oetari) |
+| Voice narator | Sama di kedua Part; Citra, seperti seri Inggit dan Oetari (disetujui Rafi 2 Januari 2027) |
 
 ## Peta seri
 
 | Part | Rentang kisah | Pertanyaan dramatis | Titik akhir | Status |
 | --- | --- | --- | --- | --- |
-| 1: Tempat yang Lebih Aman | 1958 sampai 15 April 1965 | Bisakah seorang ibu menjauhkan anaknya dari bahaya? | Permohonan dikabulkan; orang tua Pierre lega | konsep |
-| 2: Besok Pierre Pulang | Juli sampai Oktober 1965, lalu 1967 | Apa yang terjadi di tempat yang dikira aman itu? | Pesan terakhir sang ibu tentang selimut Pierre | konsep |
+| 1: Tempat yang Lebih Aman | 1958 sampai 15 April 1965 | Bisakah seorang ibu menjauhkan anaknya dari bahaya? | Permohonan dikabulkan; orang tua Pierre lega | disetujui |
+| 2: Besok Pierre Pulang | Juli sampai Oktober 1965, lalu 1967 | Apa yang terjadi di tempat yang dikira aman itu? | Pesan terakhir sang ibu tentang selimut Pierre | disetujui |
 
 Naskah kedua part disetujui Rafi 2 Januari 2027, termasuk dua perubahan dari rencana awal: judul kerja Part 2 "Teuku Umar 40" menjadi "Besok Pierre Pulang", dan titik akhirnya bergeser dari sisi jenazah Pierre (5 Oktober 1965) ke wafatnya sang ibu (1967).
