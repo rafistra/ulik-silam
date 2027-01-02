@@ -2,12 +2,12 @@
 
 Dibuat otomatis oleh `scripts/buat-status.py` dari `proyek/*/proyek.yaml`. Jangan diedit manual.
 
-Diperbarui: 2026-12-31, 108 proyek
+Diperbarui: 2027-01-02, 110 proyek
 
 | Tahap | Jumlah | Batas |
 | --- | --- | --- |
 | Bank ide | 1 | - |
-| Brief | 0 | - |
+| Brief | 2 | - |
 | Naskah terverifikasi | 33 | - |
 | Aset | 1 | 1 / 2 |
 | Rakit & render | 2 | 0 / 2 |
@@ -15,6 +15,13 @@ Diperbarui: 2026-12-31, 108 proyek
 | Evaluasi | 0 | - |
 
 ## Ulik Silam
+
+### Brief
+
+| Proyek | Judul | Format | Lapisan | Render | Views TikTok | Views Shorts |
+| --- | --- | --- | --- | --- | --- | --- |
+| narasi-pierre-tendean-part-1 | Tempat yang Lebih Aman | Narasi, pencerita, Part 1 dari 2 | Sejarah | - | - | - |
+| narasi-pierre-tendean-part-2 | Besok Pierre Pulang | Narasi, pencerita, Part 2 dari 2 | Sejarah | - | - | - |
 
 ### Naskah terverifikasi
 
